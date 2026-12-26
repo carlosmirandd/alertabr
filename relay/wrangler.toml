@@ -1,0 +1,24 @@
+# Coletor do alertabr na Cloudflare. Publicar: npm run coletor (precisa do wrangler logado na conta do projeto).
+name = "alertabr-coletor"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false        # sem endereço público: só o relógio chama
+preview_urls = false
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[r2_buckets]]
+binding = "DADOS"
+bucket_name = "alertabr"
+
+[[durable_objects.bindings]]
+name = "COLETOR"
+class_name = "Coletor"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Coletor"]
+
+[observability]
+enabled = true

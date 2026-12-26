@@ -1,8 +1,7 @@
+# Só roda se alguém pedir (aba Actions > ci > Run workflow). As checagens de rotina são feitas no computador, com npm test.
 name: ci
 on:
-  push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:
 jobs:
   teste:
     runs-on: ubuntu-latest
@@ -12,6 +11,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/teste.mjs
-      - run: |
-          for f in relay/relay.mjs relay/monta.mjs relay/fontes.mjs site/app.js site/mapa.js site/cartao.js; do node --check "$f"; done
+      - run: npm test

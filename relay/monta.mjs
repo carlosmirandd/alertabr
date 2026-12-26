@@ -1,23 +1,26 @@
 // Junta as fontes em UM arquivo compacto (estado.json) que o site lê.
-// Os vetores s e f seguem a ORDEM de site/data/municipios.json (5.570 posições): o navegador não precisa de nomes nem de códigos.
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+// Os vetores s e f seguem a ORDEM de site/data/cidades.json (5.570 posições, códigos do IBGE em ordem crescente): o navegador não precisa de nomes nem de códigos.
+import GEO from "../site/data/cidades.json" with { type: "json" };
 import { inmet, inpe } from "./fontes.mjs";
+import { compacta, REFERENCIA } from "./focos.mjs";
 
-const GEO = JSON.parse(readFileSync(fileURLToPath(new URL("../site/data/municipios.json", import.meta.url)), "utf8"));
 const IDX = new Map(GEO.c.map((c, i) => [c, i]));
 export const TOTAL = GEO.c.length;
-const ant = { inmet: null, inpe: null }; // último resultado bom de cada fonte: se uma cair, o site continua mostrando o que tinha
+const ant = { inmet: null, inpe: null }, lido = { inmet: 0, inpe: 0 }; // último resultado bom de cada fonte e a hora dele: se uma cair, o site continua mostrando o que tinha e diz de quando é
+const lidoEm = (j, nome) => { const x = j.fontes && j.fontes[nome]; return x ? x.t || (x.ok ? j.gerado : 0) : 0; };
+export const focosDoDia = () => (ant.inpe && ant.inpe.pontos ? compacta(ant.inpe.pontos, (c) => IDX.get(c) ?? -1) : null); // focos.json: os pontos do mapa de fogo (só se o INPE respondeu nesta rodada)
 
+// previo: o arquivo que já está no ar, ou uma função que o busca (só é chamada se uma fonte cair e não houver memória dela)
 export async function monta(previo = null) {
   const fontes = {}, agora = Date.now();
-  // prazo total por fonte: uma fonte pública lenta ou fora do ar não pode segurar o ciclo (o que já temos dela continua valendo)
-  const prazo = (p, ms, nome) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(nome + " passou do prazo de " + ms / 1000 + " s")), ms))]);
+  // prazo total por fonte: uma fonte pública lenta ou fora do ar não pode segurar o ciclo (o que já temos dela continua valendo).
+  // O relógio é sempre desligado: na Cloudflare, um setTimeout esquecido manteria o objeto acordado, gastando cota à toa.
+  const prazo = (p, ms, nome) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => no(new Error(nome + " passou do prazo de " + ms / 1000 + " s")), ms); })]).finally(() => clearTimeout(t)); };
   const [a, f] = await Promise.allSettled([prazo(inmet(), 100000, "INMET"), prazo(inpe(agora), 170000, "INPE")]);
-  if (a.status === "fulfilled") { ant.inmet = a.value; fontes.inmet = { ok: true, t: agora }; }
-  else fontes.inmet = { ok: false, t: ant.inmet ? ant.inmet._t || 0 : 0, erro: String(a.reason && a.reason.message).slice(0, 120) };
-  if (f.status === "fulfilled") { ant.inpe = f.value; fontes.inpe = { ok: true, t: agora }; }
-  else fontes.inpe = { ok: false, erro: String(f.reason && f.reason.message).slice(0, 120) };
+  for (const [nome, r] of [["inmet", a], ["inpe", f]]) {
+    if (r.status === "fulfilled") { ant[nome] = r.value; lido[nome] = agora; }
+    fontes[nome] = { ok: r.status === "fulfilled", t: lido[nome], ...(r.status === "fulfilled" ? {} : { erro: String(r.reason && r.reason.message).slice(0, 120) }) };
+  }
   if (!ant.inmet && !ant.inpe) throw new Error("nenhuma fonte respondeu");
 
   const avisos = (ant.inmet || []).slice().sort((x, y) => y.sev - x.sev || y.g.length - x.g.length);
@@ -34,11 +37,14 @@ export async function monta(previo = null) {
   let focos = 0;
   if (ant.inpe) for (const [cod, o] of ant.inpe.por) { const i = IDX.get(cod); if (i == null) continue; f24[i] = o.n; focos += o.n; if (o.frp) frp[i] = Math.round(o.frp); }
 
-  const r = { v: 1, gerado: agora, fontes, resumo: { focos, alertas: alertas.filter((x) => x.h === 0).length }, alertas, s, f: f24, frp, m };
-  // Execução única (ex.: GitHub Actions) não guarda memória: se uma fonte caiu, reaproveita essa parte do arquivo anterior.
+  // focos = detecções somando todos os satélites; focosRef = só o satélite de referência do INPE, o número que se usa para comparar dias
+  const focosRef = ant.inpe && ant.inpe.pontos ? ant.inpe.pontos.filter((p) => p.sat === REFERENCIA).length : null;
+  const r = { v: 1, gerado: agora, fontes, resumo: { focos, ...(focosRef != null ? { focosRef } : {}), alertas: alertas.filter((x) => x.h === 0).length }, alertas, s, f: f24, frp, m };
+  // O coletor pode ter acabado de acordar, sem memória: se uma fonte caiu, reaproveita essa parte do arquivo anterior.
+  if (typeof previo === "function") previo = ant.inmet && ant.inpe ? null : await previo();
   if (previo && previo.v === 1 && previo.s && previo.s.length === TOTAL) {
-    if (!ant.inmet) { r.alertas = previo.alertas; r.s = previo.s; r.m = previo.m; r.resumo.alertas = previo.resumo.alertas; fontes.inmet.reaproveitado = true; }
-    if (!ant.inpe) { r.f = previo.f; r.frp = previo.frp; r.resumo.focos = previo.resumo.focos; fontes.inpe.reaproveitado = true; }
+    if (!ant.inmet) { r.alertas = previo.alertas; r.s = previo.s; r.m = previo.m; r.resumo.alertas = previo.resumo.alertas; fontes.inmet.reaproveitado = true; fontes.inmet.t = lidoEm(previo, "inmet"); }
+    if (!ant.inpe) { r.f = previo.f; r.frp = previo.frp; r.resumo.focos = previo.resumo.focos; if (previo.resumo.focosRef != null) r.resumo.focosRef = previo.resumo.focosRef; fontes.inpe.reaproveitado = true; fontes.inpe.t = lidoEm(previo, "inpe"); }
   }
   return r;
 }

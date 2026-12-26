@@ -3,14 +3,11 @@
 //    liga cada notícia aos municípios citados e junta títulos parecidos;
 //  - eventos de outras instituições: GDACS (ONU/UE: terremotos, ciclones, enchentes, secas, incêndios) e USGS (terremotos), só o que toca o Brasil.
 // Guardamos só título + link + nome da fonte. O texto das matérias nunca é copiado.
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+import GEO from "../site/data/cidades.json" with { type: "json" };
+import CFG from "./feeds.json" with { type: "json" };
 import { baixa } from "./fontes.mjs";
 import { relevante, temasDe, sem } from "../shared/relevancia.mjs";
 
-const aqui = (p) => fileURLToPath(new URL(p, import.meta.url));
-const GEO = JSON.parse(readFileSync(aqui("../site/data/municipios.json"), "utf8"));
-const CFG = JSON.parse(readFileSync(aqui("./feeds.json"), "utf8"));
 const DIAS = 7, DIAS_SEM_LUGAR = 3, MAX = 1200; // memória: notícia ligada a município fica 7 dias; sem lugar, 3
 
 export const UFN = { 11: "RO", 12: "AC", 13: "AM", 14: "RR", 15: "PA", 16: "AP", 17: "TO", 21: "MA", 22: "PI", 23: "CE", 24: "RN", 25: "PB", 26: "PE", 27: "AL", 28: "SE", 29: "BA", 31: "MG", 32: "ES", 33: "RJ", 35: "SP", 41: "PR", 42: "SC", 43: "RS", 50: "MS", 51: "MT", 52: "GO", 53: "DF" };
@@ -151,8 +148,11 @@ async function usgs() {
   });
 }
 
-export async function coletaNoticias(previo = null) {
-  const feeds = CFG.feeds.filter((f) => f.ativo !== false), fontes = {}, todas = [];
+// parte/partes: lê só uma fatia dos feeds por rodada (o coletor da Cloudflare lê um terço a cada 5 min, então cada feed é lido de 15 em 15).
+// O que veio das outras fatias continua no arquivo, pela memória logo abaixo.
+export async function coletaNoticias(previo = null, { parte = 0, partes = 1 } = {}) {
+  const ligados = CFG.feeds.filter((f) => f.ativo !== false), feeds = ligados.filter((_, i) => i % partes === parte), todas = [], ids = new Set(ligados.map((f) => f.id));
+  const fontes = partes > 1 && previo && previo.fontes ? Object.fromEntries(Object.entries(previo.fontes).filter(([id]) => ids.has(id))) : {};
   const rs = await Promise.allSettled(feeds.map(umFeed));
   rs.forEach((r, i) => {
     const f = feeds[i];
@@ -162,7 +162,7 @@ export async function coletaNoticias(previo = null) {
   // MEMÓRIA: os feeds só trazem as últimas dezenas de matérias, então o que já foi coletado continua no arquivo até vencer o prazo
   // (7 dias se cita município, 3 dias se não). É isso que dá notícia para cidade pequena. Também cobre um feed que caiu por alguns minutos.
   const agora = Date.now(), vale = (it) => agora - it.d < (it.m && it.m.length ? DIAS : DIAS_SEM_LUGAR) * 864e5 && (!it.pv || agora - it.d < 30 * 36e5);
-  const ativos = new Set(feeds.map((f) => f.nome));
+  const ativos = new Set(ligados.map((f) => f.nome));
   if (previo && Array.isArray(previo.itens)) for (const it of previo.itens) if (ativos.has(it.f) && vale(it) && !it.t.includes("\uFFFD") && (it.pv || relevante(it.t))) todas.push({ p: 3, ...it }); // o filtro de hoje vale também para o que foi guardado // fonte desativada sai junto com as suas matérias
   // junta a mesma URL e títulos muito parecidos (guarda o oficial/mais recente e conta as fontes)
   const porUrl = new Map(); for (const it of todas) if (vale(it) && !porUrl.has(it.u)) porUrl.set(it.u, it); // a versão nova (desta rodada) vem antes da guardada

@@ -1,4 +1,5 @@
-# Roda o relay na nuvem (sem o seu computador). Quem dispara a cada 5 min é o worker-cron/ (Cloudflare); o agendamento daqui é só reserva.: lê INMET + INPE e grava o estado.json no R2.
+# SÓ ENQUANTO O ENDEREÇO ANTIGO (alertabr.pages.dev) ESTIVER NO AR. Alimenta o site antigo com o coletor antigo, preso ao commit de antes da reforma.
+# O site novo não depende disto: o coletor dele roda na Cloudflare (relay/worker.mjs). Quando o endereço antigo sair do ar, apague este arquivo e a pasta worker-cron/.
 # Secrets necessários (Settings > Secrets and variables > Actions): CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID.
 # Variáveis opcionais (aba Variables): BUCKET (padrão alertabr) e PREVIO (endereço público do estado.json, para reaproveitar
 # a parte de uma fonte que tenha caído). Sem os secrets, a execução termina sem fazer nada.
@@ -16,6 +17,8 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 62064dbbeb836fb5f5803c807c7e54f766d97871 # o último commit antes da reforma
       - uses: actions/setup-node@v4
         with:
           node-version: 22
