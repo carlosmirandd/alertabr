@@ -173,7 +173,13 @@ const ACOES = {
   areas: async () => { const fc = await Lugar.leSetores(E, pede); if (!fc) return; if (!fc.features.length) return recado("O servidor do Serviço Geológico do Brasil não devolveu nenhuma área para este município."); if (!lateral.matches) fLugar.vai(0); if (mapa) mapa.areas(fc, folga()); else recado("Este aparelho não consegue mostrar o mapa detalhado."); },
   guarda: () => { const l = Dados.chaveDe(E.i, E.lugar), pos = Dados.alterna(l); recado(pos ? "Guardado em Meus lugares, neste aparelho." : "Tirado de Meus lugares."); pede(); },
   partilha: async () => { try { (await import("./cartao.js")).abre(E, D); } catch (e) { recado("Não deu para abrir o cartão agora. Copie o endereço da página."); } },
-  tema: () => { const novo = escuro() ? "claro" : "escuro"; raiz.dataset.tema = novo; try { localStorage.setItem("alertabr-tema", novo); } catch (e) { /* vale só nesta visita */ } corDoTopo(); },
+  // voltou ao tema do aparelho: apaga a escolha, e o site torna a seguir o aparelho
+  tema: () => {
+    const novo = escuro() ? "claro" : "escuro", doAparelho = matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro", segue = novo === doAparelho;
+    if (segue) delete raiz.dataset.tema; else raiz.dataset.tema = novo;
+    try { if (segue) localStorage.removeItem("alertabr-tema"); else localStorage.setItem("alertabr-tema", novo); } catch (e) { /* vale só nesta visita */ }
+    corDoTopo();
+  },
   instala: () => instala(),
   localiza: () => localiza(),
   mais: () => (mapa || pontinhos).zoom(1), menos: () => (mapa || pontinhos).zoom(-1), brasil: () => { if (E.vista === "br" && !E.so) return enquadra(true); agoraMesmo(); vai("/" + sufixo()); },
@@ -237,7 +243,9 @@ async function instala() { if (!convite) return recado("No iPhone, toque em Comp
 if (/iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone) raiz.classList.add("pode-instalar");
 
 // ---------- tema ----------
-function corDoTopo() { for (const m of $$('meta[name="theme-color"]')) { if (raiz.dataset.tema) m.content = escuro() ? "#0e1317" : "#bfd3de"; } if (mapa) mapa.tema(); pontinhos.tema(); pintaMapa(); }
+function corDaBarra() { for (const m of $$('meta[name="theme-color"]')) m.content = (raiz.dataset.tema ? escuro() : m.media.includes("dark")) ? "#0e1317" : "#bfd3de"; }
+corDaBarra();
+function corDoTopo() { corDaBarra(); if (mapa) mapa.tema(); pontinhos.tema(); pintaMapa(); }
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", corDoTopo);
 
 // ---------- tamanho da tela ----------
