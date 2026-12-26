@@ -1,5 +1,7 @@
 # Diagnóstico do alertabr
 
+> **Documento histórico.** É o retrato da versão 1, de 07/11/2026. O site foi refeito em 25/12/2026 (versão 2), e os arquivos citados aqui já não existem. O desenho atual está em [ARQUITETURA.md](ARQUITETURA.md).
+
 Data: 07/11/2026. Diagnóstico feito sem alterar código.
 
 **Como foi medido**
