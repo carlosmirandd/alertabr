@@ -1,7 +1,7 @@
-// Radar de notícias: busca no Google Notícias (RSS), junta títulos parecidos e devolve poucos itens.
+// Reserva das notícias de uma cidade: o site só chama quando os feeds do coletor têm pouco sobre ela. Busca no Google Notícias (RSS) e, sem resposta, no Bing Notícias; junta títulos parecidos e devolve poucos itens.
 // GET /api/noticias?q=<busca>&dias=3   -> { itens: [{ t, u, f, d, n }] }   (cache de 10 min na borda)
 import { relevante } from "../../shared/relevancia.mjs";
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
+const UA = "alertabr/1.0 (+https://github.com/carlosmirandd/alertabr)", ESPERA = 5000;
 const TEMAS = "(chuva OR terremoto OR alagamento OR enchente OR temporal OR queimada OR incêndio OR \"alerta\" OR \"Defesa Civil\" OR deslizamento OR seca OR \"onda de calor\")";
 const dec = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&#x([0-9a-f]+);/gi, (m, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&(amp|lt|gt|quot|#39|apos);/g, (m, e) => ({ amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", apos: "'" }[e])).trim();
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -40,8 +40,8 @@ export async function onRequestGet({ request }) {
   const cab = { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" };
   // Cada fonte pode recusar pedidos vindos de servidores (o Google responde 503 a vários endereços da Cloudflare): tenta uma, depois a outra.
   const fontes = [
-    ["google", () => fetch("https://news.google.com/rss/search?" + new URLSearchParams({ q: `${q} when:${dias}d`, hl: "pt-BR", gl: "BR", ceid: "BR:pt-419" }), { headers: { "user-agent": UA, "accept-language": "pt-BR,pt;q=0.9" } })],
-    ["bing", () => fetch("https://www.bing.com/news/search?" + new URLSearchParams({ q, format: "rss", setlang: "pt-BR", cc: "BR", qft: `interval="${dias <= 1 ? 7 : dias <= 7 ? 8 : 9}"` }), { headers: { "user-agent": UA, "accept-language": "pt-BR,pt;q=0.9" } })],
+    ["google", () => fetch("https://news.google.com/rss/search?" + new URLSearchParams({ q: `${q} when:${dias}d`, hl: "pt-BR", gl: "BR", ceid: "BR:pt-419" }), { headers: { "user-agent": UA, "accept-language": "pt-BR,pt;q=0.9" }, signal: AbortSignal.timeout(ESPERA) })],
+    ["bing", () => fetch("https://www.bing.com/news/search?" + new URLSearchParams({ q, format: "rss", setlang: "pt-BR", cc: "BR", qft: `interval="${dias <= 1 ? 7 : dias <= 7 ? 8 : 9}"` }), { headers: { "user-agent": UA, "accept-language": "pt-BR,pt;q=0.9" }, signal: AbortSignal.timeout(ESPERA) })],
   ];
   const erros = [];
   for (const [nome, busca] of fontes) {

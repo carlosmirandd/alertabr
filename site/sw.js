@@ -4,7 +4,7 @@
    - avisos, rios, focos, tremores e notícias: sempre a rede; sem rede, a última leitura (a tela diz de que horas ela é)
    - previsão do tempo, endereços e imagens de satélite: nunca passam por aqui
    As três linhas abaixo são escritas por scripts/prepara.mjs. */
-const CASCA = "alertabr-casca-b5723271e6", MALHA = "alertabr-malha-955df6244a", DADOS = "alertabr-dados";
+const CASCA = "alertabr-casca-3aaeea8c9a", MALHA = "alertabr-malha-955df6244a", DADOS = "alertabr-dados";
 const ARQUIVOS = ["/","/sobre","/privacidade","/estilo.css","/pagina.css","/manifest.webmanifest","/js/app.js","/js/avisos.js","/js/busca-ui.js","/js/busca.js","/js/cartao.js","/js/config.js","/js/contatos.js","/js/dados.js","/js/fogo.js","/js/folha.js","/js/guia-dados.js","/js/guia.js","/js/icones.js","/js/lista.js","/js/lugar.js","/js/lugares.js","/js/mapa-2d.js","/js/mapa-comum.js","/js/mapa-ponto.js","/js/mapa.js","/js/mvt.js","/js/noticias.js","/js/pecas.js","/js/quando.js","/js/regua.js","/js/rios.js","/js/risco.js","/js/rotas.js","/js/satelite.js","/js/sol.js","/js/tela.js","/js/texto.js","/js/titulos.js","/js/tremores.js","/data/cidades.json","/fonts/overpass.woff2","/icons/favicon.svg","/icons/icon-192.png"];
 const RESERVA = ["/data/vizinhos.json","/data/risco.json","/data/estacoes.json","/data/busca/indice.json","/malha/1/0/0.pbf","/malha/1/0/1.pbf","/malha/2/1/1.pbf","/malha/2/1/2.pbf","/malha/3/2/3.pbf","/malha/3/2/4.pbf","/malha/3/3/3.pbf","/malha/3/3/4.pbf","/malha/4/4/7.pbf","/malha/4/4/8.pbf","/malha/4/4/9.pbf","/malha/4/5/7.pbf","/malha/4/5/8.pbf","/malha/4/5/9.pbf","/malha/4/6/7.pbf","/malha/4/6/8.pbf","/malha/4/6/9.pbf"];
 
