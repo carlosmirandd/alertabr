@@ -15,9 +15,15 @@ test("satélite: a lista é pedida até amanhã, senão a imagem mais nova para 
   assert.match(Sat.pedido(Date.parse("2026-12-26T01:34:00Z")), /\/2026-12-25--2026-12-27\.xml$/); // 22h34 do dia 25 em Brasília
 });
 test("nuvens: a cor da NASA volta a ser temperatura, pela tabela oficial", () => {
-  const tabela = [[197, 197, 197, -19.1], [100, 100, 100, 18.5], [1, 1, 1, 56.9], [0, 255, 255, -19.6], [0, 21, 105, -30.6], [0, 255, 0, -41.1], [255, 255, 0, -51.1], [255, 0, 0, -61.1], [26, 0, 0, -70.1], [27, 27, 27, -72.1], [204, 204, 204, -79.1], [255, 127, 203, -81.1], [127, 0, 127, -91.1]]; // cor, temperatura
+  const tabela = [[197, 197, 197, -19.1], [100, 100, 100, 18.5], [1, 1, 1, 56.9], [0, 255, 255, -19.6], [0, 0, 121, -29.6], [0, 21, 105, -30.6], [0, 255, 0, -41.1], [255, 255, 0, -51.1], [255, 0, 0, -61.1], [26, 0, 0, -70.1], [255, 127, 203, -81.1], [127, 0, 127, -91.1]]; // cor, temperatura
   for (const [r, g, b, t] of tabela) assert.ok(Math.abs(Ceu.temperatura(r, g, b) - t) < 1, `${r},${g},${b}: ${Ceu.temperatura(r, g, b)} em vez de ${t}`);
-  assert.ok(Ceu.temperatura(0, 0, 0) > 30, "fora do disco da Terra não há nuvem"); assert.ok(Number.isNaN(Ceu.temperatura(200, 100, 60)), "cor que não está na tabela não vira nuvem");
+  for (const [g, t] of [[27, -72.1], [102, -75.1], [204, -79.1]]) assert.ok(Math.abs(Ceu.temperatura(g, g, g, true) - t) < 1); // o mesmo cinza dentro de uma tempestade
+  for (const c of [[176, 181, 181], [166, 176, 177], [98, 212, 218], [39, 153, 193]]) { const t = Ceu.temperatura(...c); assert.ok(t > -25 && t < -8, `mistura de cinza com azul na borda da nuvem não é temporal: ${c} deu ${t}`); } // cores de um quadro real
+});
+test("nuvens: cinza só é topo gelado quando está cercado de vermelho", () => {
+  const px = new Uint8ClampedArray(256 * 256 * 4).fill(255), cor = (x, y) => px.slice((y * 256 + x) * 4, (y * 256 + x) * 4 + 4);
+  for (let y = 0; y < 256; y++) for (let x = 0; x < 256; x++) { const d = Math.hypot(x - 128, y - 128); px.set(d < 20 ? [102, 102, 102] : d < 40 ? [120, 0, 0] : [102, 102, 102], (y * 256 + x) * 4); }
+  Ceu.pinta(px); const m = cor(128, 128), fora = cor(20, 20); assert.ok(m[3] > 240 && m[2] > m[1] + 60, "miolo da tempestade"); assert.ok(fora[3] < 8, "chão com o mesmo cinza");
 });
 test("nuvens: céu limpo é transparente, nuvem alta é branca e só o topo de temporal tem cor", () => {
   assert.equal(Ceu.tom(20)[3], 0); let antes = -1; for (let t = 6; t >= -90; t -= 2) { const [, , , a] = Ceu.tom(t); assert.ok(a >= antes); antes = a; } // quanto mais fria, mais cobre
