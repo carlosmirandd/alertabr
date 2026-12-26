@@ -1,0 +1,9 @@
+Serragem|b|5250|-14713|-56327|623
+Serragem|b|909|-6868|-39881|410
+Serragem|d|1015|-4436|-38507
+Serragem|p|1991|-11917|-38230
+Sítio Serragem|o|978|-3540|-39526
+Serragem|o|2281|-18866|-48074
+Sítio Serragem|o|1289|-6801|-38561
+Serragem I|o|1015|-4458|-38523
+Sítio Serragem|o|1250|-6795|-38567

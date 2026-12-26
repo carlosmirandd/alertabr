@@ -1,0 +1,71 @@
+Cumbíca|b|3479|-23459|-46460|88150
+Cumbuco|b|934|-3622|-38745|1461
+Cumuruxatiba|d|2139|-17113|-39188
+Cumbe|p|1076|-5513|-36913
+Cumbe|p|918|-4227|-38064
+Cumaru|p|291|-991|-48145
+Cumaru|p|1646|-7892|-35951
+Cumaru|p|646|-5484|-47267
+Sítio Cumati|p|1362|-7320|-35534
+Cumaru|p|250|-982|-47038
+Cumaru|q|174|-1298|-46951
+Cumaru|p|1380|-6732|-36269
+Cumaru|i|475|-5755|-45342
+Cumbé|q|903|-4490|-37771
+Cumaru|i|234|-674|-57403
+Comunidade Cumati Cachoeira|i|125|1340|-67241
+Cumarapita|i|125|363|-67307
+Cumaru Novo|i|83|-6375|-70739
+Cumaru|i|460|-5205|-46761
+Cumaru Dois|i|460|-5262|-46557
+Cuminho|n|1763|-10493|-37078
+Cumbi|q|461|-3368|-44542
+Cumanã|i|146|4472|-60781
+Novo Cumã|i|132|-2580|-67525
+Cumbri|q|1885|-10538|-43568
+Cumaipa|i|150|4814|-60471
+Cumaru|i|139|2952|-60060
+Cumaru|q|569|-2075|-44787
+Cumunidade São João 2|i|123|-300|-65705
+Cumaru|q|205|-1421|-47839
+Cumum|q|534|-2079|-44610
+Cumaru|i|1261|-6603|-34998
+Cumaru|i|53|-10593|-70012
+Cumaru|i|68|-9250|-70295
+Cumaru|q|598|-1976|-44655
+Lagoa Cumprida|q|886|-9330|-42822
+Sítio Cumbe|l|903|-4509|-37777
+Cumbuquinha|o|501|-4750|-43084
+Cumbe de Cima|o|1539|-7743|-35059
+Sítio Cumbé I|o|903|-4504|-37777
+Cumina|o|156|-1483|-55113
+Cumbe dos Macacos|o|1567|-7771|-35423
+Cumbe|o|1821|-10707|-37788
+Cumbe II|o|1821|-10705|-37779
+Cumbuqueira|o|1795|-10237|-37620
+Cumbe|o|1023|-3512|-38988
+Cumbe I|o|1023|-3511|-38986
+Lagoa do Cumbe|o|1023|-3515|-38970
+Comunidade Cumate|o|87|-3944|-58804
+Cumbe Quebradas|o|1952|-11688|-38052
+Cumbe|o|793|-4282|-42869
+Sítio Cumatis|o|1532|-8027|-35290
+Sítio Cumbé|o|1345|-7153|-35823
+Cumbucas|o|990|-6382|-39648
+Cumati|o|1262|-6765|-35576
+Sítio Cumati|o|1262|-6759|-35584
+Cumbe de Cima|o|1476|-7751|-35058
+Cumbe de Baixo|o|721|-5531|-41474
+Cumbe|o|982|-5334|-38782
+Cumaru|o|596|-4831|-44764
+Cumbe|l|3045|-19702|-43761
+Sítio Cumbre|o|1030|-6033|-38484
+Sítio Cumbre II|o|1030|-6028|-38478
+Sítio Cumbé|o|1357|-7161|-35707
+Comunidade Cumarú|o|52|-9806|-66983
+Cumbuca|o|627|-6396|-43063
+Sítio Cumbé|o|1322|-7344|-35807
+Cumbuco|o|802|-7142|-42712
+Sítio Cumbé|o|1311|-6909|-35287
+Cumbe 2|o|3045|-19721|-43748
+Cumeeira|o|2653|-19309|-42710

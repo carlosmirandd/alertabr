@@ -1,0 +1,6 @@
+Residencial Maripa|b|5306|-11893|-55511|584
+Vila Maripá|p|264|-2451|-55079
+Vila Maripi|i|247|-1794|-52211
+Maripe|i|137|2655|-63857
+Maripe 2|i|137|2660|-63856
+Maripuá|i|120|-7960|-67234

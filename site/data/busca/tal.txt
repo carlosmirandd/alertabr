@@ -1,0 +1,16 @@
+Talhado|b|3823|-20722|-49308|14910
+Jardim Talarico|b|3335|-20936|-48488|609
+Talhada|i|475|-5717|-45315
+Talhado|i|533|-5908|-45979
+Talismã|p|2921|-16388|-40077
+Talpari|q|166|-2787|-49671
+Talismã|i|8|-11347|-60613
+Talaoka|i|79|-4651|-70259
+Talhado|q|1412|-6873|-36909
+Talhado|q|1436|-7016|-36944
+Talismã|a|1872|-14419|-40203
+Sítio Talhado Branco|o|1477|-7519|-40573
+Condomínio Talismã|o|5422|-16886|-49620
+Praia Talmamar ou Nova|l|5050|-31277|-50942
+Sítio Talismã|o|1378|-6534|-37498
+Sítio Talismã 1|o|1378|-6519|-37486

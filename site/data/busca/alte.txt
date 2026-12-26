@@ -1,0 +1,12 @@
+Jardim Alterosas 2 Seção|b|2315|-19941|-44166|19586
+Jardim Alterosas 1 Seção|b|2315|-19950|-44156|9059
+Alterozas|b|3166|-20186|-40233|1714
+Jardim das Alterosas|b|3056|-21684|-45237|935
+Alter do Chão|d|264|-2507|-54953
+Alterosa|d|124|-3057|-69005
+Alter do Chão I|i|264|-2525|-54963
+Alter do Chão II|i|264|-2530|-54955
+Alterosas|q|3056|-21789|-45274
+Vila Alterosa|n|124|-3058|-69003
+Altelândia|a|5238|-15423|-58903
+Fazenda Alternativa|o|656|-5593|-44831

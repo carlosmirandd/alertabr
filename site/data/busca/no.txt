@@ -1,0 +1,62 @@
+Cidade Nova|b|111|-3030|-59980|124935
+Novo Aleixo|b|111|-3051|-59966|102536
+Nova Cidade|b|111|-2998|-59980|73330
+Nossa Senhora da Apresentação|b|1163|-5747|-35278|76177
+Novo Mundo|b|4005|-25489|-49296|42073
+Nova Lima|b|5122|-20386|-54566|41131
+Nova Parnamirim|b|1110|-5887|-35208|60960
+Vila Nova|b|4931|-30117|-51201|32217
+Nova Descoberta|b|1596|-8005|-34928|28697
+Lagoa Nova|b|1163|-5825|-35212|35725
+Nordeste do Amaralina|b|2162|-13010|-38473|20680
+Vila Nova|b|4447|-26284|-48907|32270
+Nova Brasília|b|2162|-12920|-38406|18746
+Nova Esperança|b|111|-3084|-60058|19326
+Novo Mondubim|b|949|-3808|-38585|18537
+Nova Petrópolis|b|3811|-23708|-46540|25585
+Nonoai|b|4931|-30092|-51217|20776
+Novo Israel|b|111|-3027|-60012|17145
+Nova Esperança|b|2162|-12845|-38375|16376
+Noroeste|b|5122|-20459|-54530|22767
+Vila Nogueira|b|3419|-23690|-46597|30746
+Novo Horizonte|b|2162|-12941|-38438|14985
+Nova Campo Grande|b|5122|-20471|-54701|20950
+Nova Suíssa|b|2309|-19933|-43977|14683
+Nossa Senhora das Graças|b|111|-3105|-60019|14568
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Novo Buritizal|b|303|19|-51084|23750
+Cidade Nova|b|2162|-12965|-38486|13292
+Cidade Nova|b|4436|-26923|-48696|27827
+Cidade Nova|b|2309|-19889|-43925|13225
+Novo Horizonte|b|3560|-23143|-47000|23004
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Novo Horizonte|b|303|95|-51047|19697
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Novo Horizonte|b|882|-5112|-42746|15252
+Nova Esperança|b|1110|-5947|-35278|22993
+Vila Nova de Colares|b|3166|-20181|-40210|16721
+Nossa Senhora da Conceição|b|1586|-7890|-34835|19701
+Nossa Senhora de Nazaré|b|1163|-5817|-35231|15052
+Nova América|b|3224|-22725|-43438|14623
+Nova Metrópole|b|934|-3771|-38657|19301
+Nova Sussuarana|b|2162|-12936|-38434|9815
+Nossa Senhora de Fátima|b|2309|-19937|-43906|9779
+Novos Estados|b|5122|-20409|-54557|13165
+Nova Constituinte|b|2162|-12862|-38463|9368
+Cidade Nova|b|303|55|-51046|16103
+Nova Brasília|b|4447|-26340|-48873|14301
+Cidade Nova|b|1163|-5842|-35235|12894
+Nova Gameleira|b|2309|-19941|-43993|8563
+Jardim Nova Era|b|3224|-22761|-43502|12309
+Novo Horizonte|b|3166|-20217|-40246|13840
+Nova Aurora|b|3183|-22721|-43399|14264
+Nova Rússia|b|4186|-25084|-50179|15801
+Nova Rosa da Penha|b|3113|-20256|-40383|15075
+Nova Mirim|b|3726|-24023|-46500|15101
+Nova Cidade|b|3247|-22807|-43024|10656
+Nossa Senhora das Graças|b|4685|-29939|-51148|14968
+Novo Aarão Reis|b|2309|-19841|-43908|7517
+Nova Vista|b|2309|-19888|-43899|7478
+Nossa Senhora das Graças|b|4701|-29214|-51191|13072
+Loteamento no Fim da IBG-050|n|3491|-21818|-48977
+Nó Cego|n|1781|-10997|-37330

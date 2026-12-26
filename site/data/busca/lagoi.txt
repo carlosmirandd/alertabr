@@ -1,0 +1,168 @@
+Lagoinha|b|3224|-22802|-43605|14183
+Lagoinha Leblon|b|2309|-19806|-43995|5758
+Lagoinha|b|16|-8765|-63852|8989
+Lagoinha II|b|3247|-22822|-42980|4424
+Lagoinha|b|2309|-19908|-43943|3115
+Lagoinha|b|3247|-22827|-42978|3423
+Lagoinha|b|3067|-18930|-48258|3252
+Lagoinha|b|3223|-22284|-42544|3057
+Lagoinha|b|946|-3896|-38440|3263
+Lagoinha|b|958|-4149|-40745|2342
+Lagoinha|b|2804|-18579|-46522|1140
+Lagoinha|b|3888|-23518|-45197|1312
+Lagoinha do Norte|b|4398|-27392|-48425|571
+Lagoinha|b|2398|-19004|-46313|1336
+Lagoinha de Fora|d|2674|-19685|-43846
+Lagoinha|d|1024|-3348|-39137
+Lagoinha|d|1042|-5084|-37910
+Lagoinha|p|2743|-16880|-43859
+Sítio Lagoinha|p|941|-7179|-39411
+Vila Lagoinha|p|57|-7741|-72485
+Lagoinha|p|1477|-7620|-40502
+Lagoinha|p|475|-5125|-44937
+Lagoinha|p|1045|-4863|-38016
+Lagoinha|p|1602|-8353|-38944
+Lagoinha|p|1675|-9443|-38017
+Lagoinha|p|977|-3735|-39676
+Vila Lagoinha|p|1546|-8873|-37409
+Lagoinha|p|665|-4292|-45291
+Lagoinha das Pedras|p|2144|-10704|-39219
+Lagoinha do Olímpio|p|2144|-10733|-39184
+Lagoinha|p|914|-4348|-38674
+Alto da Lagoinha|p|2222|-13162|-39578
+Lagoinha|p|517|-4906|-44920
+Condomínio Lagoinha|n|3544|-23298|-46014
+Lagoinha|p|2069|-11739|-40262
+Lagoinha do Ivani|p|525|-5274|-44255
+Lagoinha|p|573|-3459|-43921
+Lagoinha|p|1876|-12679|-41946
+Lagoinha ou Upamirim|p|2226|-10470|-41242
+Lagoinha|p|827|-6459|-41014
+Lagoinha|p|875|-4941|-41840
+Lagoinha|p|1491|-7362|-37338
+Lagoinha|q|2196|-10575|-40171
+Lagoinha|q|1916|-9294|-41275
+Lagoinha|n|5535|-16216|-48264
+Lagoinha|i|533|-5974|-45739
+Lagoinha|q|2642|-15341|-44204
+Lagoinha|p|2547|-16095|-42441
+Lagoinha|n|659|-2787|-42339
+Lagoinha da Cobra|q|1892|-13682|-42434
+Lagoinha|i|5175|-20878|-55184
+Lagoinha|i|5111|-20270|-56076
+Lagoinha|q|2060|-13905|-41899
+Lagoinha dos Macários|q|872|-9210|-42744
+Lagoinha|q|1908|-10739|-39492
+Sítio Lagoinha 1|q|1520|-8047|-37626
+Sítio Lagoinha 2|q|1520|-8053|-37622
+Sítio Lagoinha 3|q|1520|-8057|-37627
+Lagoinha|q|1520|-8082|-37638
+Lagoinha|i|1589|-9094|-38244
+Lagoinha / Maia|i|1014|-5626|-40796
+Lagoinha dos Potiguaras|i|1014|-5658|-40823
+Lagoinha|q|1840|-14646|-41077
+Lagoinha|i|5153|-20201|-56257
+Lagoinha|q|1749|-9953|-36825
+Lagoinha de Baixo|q|5210|-15357|-55552
+Lagoinha de Cima|q|5210|-15457|-55550
+Lagoinha|q|2184|-11064|-41644
+Lagoinha|n|4289|-25943|-49217
+Lagoinha|i|1482|-8363|-38928
+Lagoinha|n|925|-4452|-38912
+Lagoinha|i|5202|-14414|-53371
+Lagoinha|q|1442|-7498|-36650
+Lagoinha|q|2101|-14819|-40311
+Lagoinha|q|2225|-11310|-42115
+Lagoinha de Uibaí|q|2225|-11332|-42129
+Lagoinha|i|1507|-8274|-38834
+Lagoinha|q|600|-3163|-44032
+Lagoinha|q|2312|-16720|-42502
+Lagoinha|i|370|-8691|-47480
+Sítio Lagoinha|q|1431|-7804|-38078
+Lagoinha|a|3730|-21700|-51989
+Lagoinha|l|978|-3546|-39605
+Lagoinha e Boa Vista|a|2088|-11644|-41307
+Lagoinha|l|904|-4536|-38744
+Lagoinha|o|1622|-7934|-38373
+Lagoinha 2|o|1477|-7633|-40503
+Sítio Lagoinha|o|903|-4536|-37716
+Lagoinha Campos|o|924|-4594|-39339
+Lagoinha I|o|1045|-4867|-38014
+Lagoinha 1|o|1602|-8351|-38950
+Lagoinha 2|o|1602|-8354|-38942
+Lagoinha 3|o|1602|-8351|-38936
+Sítio Lagoinha|o|966|-6397|-38610
+Lagoinha das Flores|o|1065|-3365|-39293
+Lagoinha II|o|1051|-3992|-41017
+Lagoinha III|o|1051|-3993|-41024
+Fazenda Lagoinha|o|2086|-10468|-39391
+Lagoinha|o|2194|-12345|-42073
+Lagoinha|o|2064|-13122|-42879
+Lagoinha dos Coringas|o|872|-9020|-42852
+Lagoinha|o|637|-4021|-44430
+Povoado Lagoinha|o|637|-4031|-44421
+Sítio Lagoinha|o|1520|-8055|-37619
+Povoado Lagoinha|o|624|-5563|-44444
+Lagoinha|o|2088|-11684|-41322
+Lagoinha|o|919|-2971|-40439
+Lagoinha I|o|919|-2970|-40425
+Lagoinha|o|660|-3292|-43300
+Sítio Lagoinha|o|1523|-7472|-39818
+Lagoinha|o|793|-4338|-42569
+Lagoinha|o|1899|-9561|-43366
+Lagoinha|o|1059|-5309|-38132
+Lagoinha I|o|1059|-5312|-38133
+Lagoinha II|o|1059|-5318|-38132
+Sítio Lagoinha|o|1498|-8741|-36706
+Lagoinha|o|2117|-12812|-43165
+Lagoinha|o|4110|-25736|-49355
+Lagoinha|o|986|-7608|-39157
+Lagoinha|o|2946|-19990|-45165
+Lagoinha|o|2143|-10956|-39543
+Lagoinha da Cupira|o|1674|-9708|-36758
+Lagoinha dos Honorios|o|1674|-9708|-36782
+Lagoinha|o|2232|-11355|-39510
+Sítio Lagoinha|o|1332|-7277|-38088
+Lagoinha|o|963|-3989|-41025
+Lagoinha I|o|963|-3987|-41020
+Lagoinha|o|489|-5959|-43816
+Sítio Lagoinha|o|1703|-8962|-37545
+Lagoinha|o|2111|-12030|-43090
+Lagoinha|o|1753|-10323|-37103
+Lagoinhas|o|1753|-10306|-37036
+Lagoinha dos Ferreiras|o|906|-7240|-40252
+Lagoinha dos Ferreiras I|o|906|-7235|-40250
+Fazenda Lagoinha|o|2146|-12550|-39416
+Lagoinha|o|2100|-10831|-39477
+Lagoinha II|o|3080|-15564|-44051
+Lagoinha|o|2190|-12683|-39212
+Lagoinha|o|2210|-13568|-42431
+Lagoinha 1|o|562|-3625|-43174
+Lagoinha 2|o|562|-3616|-43164
+Lagoinha do Coleta|o|525|-5167|-44245
+Lagoinha|o|1932|-14814|-41852
+Lagoinha|o|3562|-24222|-47608
+Lagoinha|o|2213|-11784|-40769
+Sítio Lagoinha 1|o|1640|-7859|-38011
+Sítio Lagoinha 2|o|1640|-7861|-38007
+Lagoinha|o|1002|-5680|-39239
+Lagoinha|o|2073|-10773|-44029
+Lagoinha 1|o|1513|-8020|-35251
+Lagoinha|o|5346|-16943|-49465
+Lagoinha|o|1799|-10539|-36617
+Lagoinha|o|962|-4826|-38705
+Lagoinha I|o|962|-4821|-38707
+Lagoinha|o|2351|-19332|-44481
+Lagoinhas|o|716|-4452|-41906
+Lagoinha|o|617|-3121|-42435
+Lagoinha|o|3261|-22036|-42238
+Lagoinha|o|718|-9267|-43304
+Fazenda Lagoinha|o|3082|-15536|-43735
+Lagoinha|o|2048|-13462|-41657
+Lagoinha|o|1287|-7210|-37123
+Lagoinha|o|739|-9374|-42601
+Lagoinha|o|2957|-20634|-44982
+Lagoinha|o|641|-5027|-45166
+Lagoinha|o|3327|-24411|-49188
+Lagoinha|o|2296|-18199|-44252
+Assentamento Lagoinha|o|690|-8027|-41890

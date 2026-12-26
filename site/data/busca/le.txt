@@ -1,0 +1,166 @@
+Leblon|b|3242|-22984|-43226|37709
+Leme|b|3242|-22962|-43167|12479
+Leonor|b|4102|-23287|-51197|22222
+Jardim Leopoldina|b|4931|-30021|-51114|16151
+Leblon|b|5122|-20496|-54660|15316
+Jardim Leblon|b|2309|-19826|-43987|9018
+Levada|b|1696|-9659|-35745|9554
+Letícia|b|2309|-19807|-43978|6779
+Leblon|b|3066|-19768|-47932|8759
+Parque Leblon|b|934|-3698|-38604|7261
+Leonina|b|2309|-19952|-43963|3166
+São Leopoldo|b|4701|-29181|-51185|5558
+Jardim Leblon|b|5219|-15600|-56074|4533
+Vila Lenzi|b|4444|-26487|-49100|6366
+Leandro Bezerra de Menezes|b|989|-7222|-39289|4693
+Vila Lenira|b|3115|-19551|-40634|3517
+Lençol|b|4548|-26251|-49455|3103
+Chácara Leonina|b|2309|-19956|-43960|848
+Conjunto Residencial Léa Leal|b|4120|-23411|-51905|1426
+São Leopoldo|b|4358|-27077|-48925|1864
+Leopoldo Zarling|b|4437|-27134|-48614|2159
+Parque São Leonardo|b|3434|-23644|-46904|1430
+Leigos|b|3255|-22926|-42471|1909
+Leodoro de Azevedo|b|4683|-29373|-50800|2201
+Parque Leopoldina|b|3191|-21753|-41343|888
+Fazenda Leão|b|5024|-29661|-50979|1604
+Cidade Leonane|b|2626|-20069|-44553|1201
+Léo Alvim Faller|b|5048|-29782|-51847|1918
+Leblon|b|2287|-19578|-46946|995
+Leopoldina|b|5085|-29638|-52199|1169
+Vila Lenzi|b|4887|-28779|-51600|1622
+Leocadio Ferreira de Araujo (Bairro Goiabeira)|b|1646|-7901|-35996|1535
+Leblon|b|4164|-25514|-48519|785
+Vila Jardim Leblon|b|2309|-19822|-43990|285
+Novo Leste|b|4807|-28375|-53887|842
+Leopoldina|b|5086|-29712|-52513|1225
+Leda Barcelos|b|2287|-19611|-46935|679
+Leandro|b|4601|-26857|-52397|838
+Leonardo Barbosa|b|54|-11014|-68761|997
+Leopoldo Mees|b|4516|-27247|-49956|1026
+Leopoldina|b|2317|-21717|-43074|1112
+Leite|b|673|-5026|-42462|648
+Morro do Leôncio|b|5047|-29656|-50781|625
+Vila Leão|b|749|-6769|-43002|505
+Leal|b|4991|-30331|-54346|454
+Leão|b|1042|-5063|-37979|582
+Leimann|b|4786|-28026|-54356|509
+Leonizio Gonzatto|b|4984|-27869|-53787|478
+Leste|b|4840|-27603|-53066|580
+Leca|b|3263|-22234|-44066|205
+Cidade Leste|b|4550|-27074|-53001|378
+Levindo Valadares|b|2962|-18919|-41364|532
+Leste|b|4502|-27370|-51899|141
+Leitzke|b|4628|-31431|-52460|54
+Vila Leopoldina|d|3829|-23535|-46736
+Lerroville|d|4102|-23692|-51089
+Levinópolis|d|2642|-15267|-44277
+Leão|d|4367|-27312|-51563
+São Leonardo|d|4319|-27671|-49201
+Lelivéldia|d|2312|-16789|-42554
+Leal-Lândia|d|1366|-6961|-35410
+Morro dos Leffas|d|4741|-29344|-49872
+Leonel Rocha|d|4960|-27671|-53114
+Lerolândia|p|1416|-6975|-34982
+Lemos|q|4931|-30069|-51237
+Vila São Leandro|p|184|-1072|-47130
+Lério de Baixo|p|1628|-7822|-35809
+Lério de Cima 1|p|1628|-7823|-35821
+Jardim São Leopoldo|n|3824|-23243|-45823
+Leite|p|661|-3483|-44081
+Lençóis|p|513|-1318|-44880
+Leone|p|2098|-12970|-38951
+Le Mont|n|3411|-23629|-46955
+Centro dos Leite|p|586|-4442|-45329
+Sítio Leitão|p|1506|-7778|-37742
+Lagoa do Leite|p|1984|-11636|-41859
+Leobino|p|1685|-9265|-37733
+Leandro|p|520|-6026|-44899
+Leite|p|603|-3478|-44085
+Jardim Leonor|n|3534|-22969|-46818
+Lagoa do Leme|q|508|-4588|-43954
+Lerinha|i|475|-5610|-45443
+Leandrinho|n|1946|-12640|-38377
+Leões|q|2641|-15762|-43342
+Leite|q|541|-3479|-44088
+Leitão / Vassoural|n|3575|-23105|-46948
+Leites|n|3692|-23699|-47498
+Letreiro|p|1379|-7416|-38077
+Lagoa do Leite|q|2060|-13778|-42037
+Leites|n|3775|-23695|-47502
+São Leopoldo|i|83|-4380|-69708
+Praia do Leste|n|3498|-24667|-47420
+Leonardos|n|4212|-24418|-50883
+Leão|q|2114|-14077|-43166
+Leitão da Carapuça|q|1506|-7878|-37654
+Leite|i|544|-5339|-45725
+Leonardos|n|4056|-24420|-50883
+Leão Marinho|n|3500|-24807|-47641
+Leblon|n|1765|-10644|-36997
+Povoado Levantado|q|5429|-14030|-46680
+Leonardo Vilas Boas|i|5226|-12201|-53378
+Leão do Norte|n|4117|-23719|-51305
+Leme e Fernando Soares|n|2325|-19731|-43436
+Leoa|q|2886|-20883|-43406
+Bairro Leitzke|n|4628|-31429|-52457
+Lemos|a|1698|-8964|-35207
+Lemos 2|a|1698|-8966|-35202
+Vila Leite|o|1590|-9266|-40331
+Levada|a|591|-4345|-44206
+Leonardo da Vinci|a|293|-3175|-52057
+Sítio Leite|o|941|-7160|-39363
+Santa Leocádia|o|3164|-18719|-40103
+Conjunto Leal Landia|a|1366|-6958|-35412
+Levada|o|2201|-11741|-38970
+Leite|o|1916|-9604|-41555
+Leandrinho 2|o|1946|-12608|-38388
+Lagoa do Leite|o|1883|-14232|-41901
+Lério de Cima 2|o|1628|-7815|-35824
+Lembrada I|o|673|-4964|-42567
+Núcleo Leiteiro|o|4094|-25678|-49820
+Lembrada|o|774|-4624|-42545
+Leite|o|2064|-13040|-42607
+Lessa|o|1779|-11252|-37779
+Praia dos Lençóis|o|2091|-18285|-39653
+Lentel|o|608|-2925|-44153
+Leite|o|460|-5384|-46809
+Leites|o|2561|-18773|-42768
+Lembrança|o|793|-4179|-42694
+Bairro dos Leais|o|3842|-22553|-46751
+Lessa|o|1999|-12056|-38709
+Leão 13|o|1043|-4206|-38787
+Bairro dos Leandros|o|3516|-23440|-49184
+Leonardo|o|2082|-11373|-40451
+Bairro dos Leal|o|4154|-24302|-50844
+Bairro dos Leites|o|3291|-23428|-48314
+São Leão|o|2299|-20350|-46071
+Leolinda|o|2229|-14506|-39325
+Leandros|o|2399|-20896|-46091
+Lessa|o|2699|-20328|-41898
+Alto do Leite|o|496|-1768|-45736
+Setor Leitão|o|17|-11201|-61908
+Sítio Leite Mirim de Cima|o|1333|-6809|-35264
+Praia dos Lençóis|o|2227|-15110|-38997
+Lagoa do Leite|o|2210|-13516|-42479
+Leandro|o|2210|-13494|-42631
+Sítio Lerio - Cabatan 1|o|1621|-7573|-35518
+Sítio Lerio - Cabatan 2|o|1621|-7571|-35518
+Sítio Lerio 1|o|1621|-7568|-35522
+Sítio Lerio 2|o|1621|-7567|-35519
+Sítio Lerio 3|o|1621|-7563|-35516
+Lençol|o|3546|-24590|-48021
+Leitão|o|916|-2928|-41238
+Leitão I|o|916|-2920|-41237
+Fazenda Levada|o|1720|-9189|-35585
+Levitare|o|3844|-24228|-47796
+Lembrada|o|969|-4830|-40829
+Lembrada I|o|969|-4828|-40830
+Lembrança|o|1856|-14347|-39357
+Leite|o|2438|-22484|-45828
+Centro do Leôncio|o|549|-4540|-44974
+Leonópolis|o|4058|-25696|-51198
+Leandro|o|2276|-19589|-42973
+Lemos|o|3054|-22723|-46436
+Lemes|o|2839|-22564|-45561
+Leite|o|2470|-20410|-44357
+Leilão|o|3391|-21250|-47179

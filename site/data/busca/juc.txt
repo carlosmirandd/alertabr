@@ -1,0 +1,79 @@
+Juca Sampaio|b|1716|-9427|-36628|5176
+Juçaral|b|1495|-8215|-35228|2641
+Jucuri|b|1331|-7329|-35334|5393
+Jucutuquara|b|3174|-20309|-40320|1441
+Juçatuba|b|633|-2626|-44146|1533
+Alto do Jucá|b|967|-6384|-39291|2008
+Jucú|b|3170|-20419|-40460|1225
+Jucás|b|1006|-4798|-40067|1798
+Vila Juca Pedro|b|3393|-21150|-48981|562
+Vila Juca Menezes|b|3870|-23359|-47852|506
+Jucu|d|3173|-20421|-40327
+Jucá|d|927|-4063|-40403
+Jucuri|p|1162|-5217|-37502
+Núcleo Juca Viana II|p|2044|-9387|-40430
+Juçaral do Capistrano|p|612|-3706|-45342
+Juçaral|p|476|-2800|-43004
+Juca Ferrado|p|1628|-7843|-35802
+Juçareira|p|512|-3989|-44370
+Juçarateua do Pereira|p|291|-917|-48149
+Jucurupava|p|3775|-23610|-47522
+Juçaral|p|608|-2879|-44166
+Juca Jesuítas|p|917|-4408|-38849
+Juca do Zé Vilar|p|917|-4438|-38846
+Juçaral Mirim|p|665|-4088|-45372
+Juçaral do Saraiva|p|665|-4142|-45268
+Juçaral|p|570|-3684|-45278
+Juçateua|p|218|-680|-47752
+Juçatuba|p|536|-2681|-44015
+Juçara|p|489|-6003|-43885
+Núcleo Juca Viana I|n|2044|-9392|-40429
+Juçara|p|583|-6006|-43885
+Juçarateua|p|188|-903|-48230
+Juçaral|p|590|-2569|-44830
+Juçaral do Vital|p|644|-3877|-45272
+Juçara|q|593|-2343|-45039
+Juçara 2|q|593|-2343|-45039
+Juçaral|q|593|-2660|-45216
+Juçaral|i|475|-5839|-45126
+Lagoa de Jucá|p|1247|-7688|-35997
+Juçaral dos Pretos|q|541|-3378|-44343
+Juçaral|i|460|-5345|-46639
+Juçaralzinho|q|589|-3165|-45331
+Juçara 1|q|461|-3263|-44463
+Juçara 2|q|461|-3268|-44465
+Juçara|q|461|-3271|-44465
+Vila Juca Martins|q|480|-2452|-44799
+Juçara|q|643|-2909|-44875
+Juçaral|q|643|-2904|-44940
+Juca|i|1006|-4798|-40067
+Juçaral|q|600|-3137|-44061
+Juçaral|q|503|-2234|-44843
+Jucá Grosso|a|1045|-4807|-38420
+Jucá|o|1509|-8231|-35931
+Juçara|a|514|-5592|-47184
+Juçara|o|475|-5596|-45151
+Jucar|o|931|-4481|-38347
+Juçaral das Canoas|o|476|-2798|-43012
+Sítio Jucazinho|o|1628|-7964|-35750
+Povoado Jucaral|o|666|-3339|-45475
+Povoado Jucareira|o|637|-3984|-44370
+Sítio Juca|o|1345|-7147|-35800
+Juçareira|o|570|-3572|-45339
+Lagoa do Juca - Maracajá|o|1633|-7919|-36135
+Sítio Juçara|o|1504|-8877|-36093
+Juca|o|968|-5624|-40491
+Jucuri|o|1646|-7839|-35939
+Juçaral do Bonfim|o|586|-4527|-45457
+Juçara|o|581|-6387|-43948
+Juçara|o|585|-2837|-42686
+Juçara|o|550|-3968|-44933
+Jucazeiro|o|907|-4425|-39068
+Sítio Juca|o|1334|-7386|-35606
+Sítio Juca|o|1461|-7640|-35647
+Sítio Jucá|o|1367|-7637|-35624
+Sítio Jucá 1|o|1367|-7645|-35623
+Juçaralzinho|o|644|-3905|-45300
+Juca Antônio|o|2935|-19839|-42155
+Sítio Juca|o|1247|-7674|-36001
+Sítio Juca|o|1359|-7103|-35773

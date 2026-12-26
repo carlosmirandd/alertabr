@@ -1,0 +1,270 @@
+Agronômica|b|4398|-27578|-48535|18675
+Agronomia|b|4931|-30072|-51135|2677
+Agriões|b|3260|-22420|-42978|4208
+Agrícola|b|4753|-27657|-52309|2264
+Agro-Industrial|b|4970|-29676|-53874|1075
+Agro Brasil|b|3203|-22657|-42780|600
+Agrícola|b|5006|-28408|-54943|974
+Agronomia|b|3700|-22708|-47624|15
+Agro Cafeeira|d|4126|-25198|-53943
+Comunidade Agrícola da Paz|p|111|-2945|-60166
+Agrovila do PCA Campestre do Norte|p|882|-4882|-42739
+Agrovila do PE Recanto de Santo Antônio|p|882|-4877|-42817
+Agrovila do PAE Jacaré|p|109|-3603|-60816
+Agrovila do PAD Santa Luzia|p|57|-7770|-72393
+Agreste|p|2642|-15276|-44233
+Vila Agrícola Amigos do Bem|p|1494|-8609|-37243
+Agrupamento Quilombola Baixa dos Quelés|p|2040|-9964|-38408
+Agrupamento Quilombola Brejinho|p|2040|-10038|-38366
+Agrupamento Quilombola Serra do Noel|p|2040|-10249|-38475
+Agrovila do PDS Morena|p|121|-2073|-59310
+Agrovila da PA Indígena 6/Bloco-4|p|1528|-8770|-38340
+Agrovila N7|n|1590|-9293|-40501
+Agrovila do PE Saco do Monte Belo|p|829|-3941|-41790
+Agreste de Pau Santo|q|1509|-8346|-35902
+Agrovila do PDS Bonal|p|69|-9977|-67211
+Agrovila do PDS Nova Baixada Verde|p|69|-10050|-67539
+Agrovila do PE Boa Vista|p|721|-5319|-41348
+Setor Agrícola|p|527|-5715|-47479
+Agrovila do PAE Triunfo ou Porongaba|p|63|-8774|-72827
+Agro Alegre|p|565|-3768|-44509
+Conjunto Residencial Agreste|n|1652|-9691|-36695
+Agrovila do PCT Barra de Santo Estevão|p|1212|-5994|-35713
+Agrovila do PE Gleba XV|p|3763|-22468|-52771
+Agrovila Boa Escolha / PA Filhos da Terra|p|1691|-9105|-35793
+Agrovila Castelo Branco|n|186|-1364|-47739
+Agricolândia|p|528|-5334|-44023
+Agrovila|p|1720|-9268|-35464
+Agrovila do PE Invejada|p|672|-5355|-42270
+Agrovila do PE Pernambuquinho|p|672|-5331|-42233
+Agrupamento Indígena Xandó|n|2137|-16811|-39148
+Agrovila do PE Nova Floresta|p|5276|-10785|-51992
+Vila Agrícola|p|2090|-13025|-41446
+Agrovila do PCT Barbara|p|1227|-5669|-35527
+Agrovila do PE Vaca Brava I|p|705|-4378|-42360
+Agrovila Novo Horizonte/PA Belo Horizonte|p|1709|-8955|-35623
+Vila Agrícola Nova Jí-Paraná|n|11|-10898|-61972
+Agrovila do PDS Keno|p|5211|-11258|-54926
+Agrupamento Indígena Ramal Terra Preta|i|102|-2973|-59348
+Agreste|p|3082|-15534|-43605
+Agreste|p|1707|-9594|-37292
+Sítio Agreste Velho|p|1707|-9587|-37308
+Agrovila do PE Vila São Pedro|p|800|-3811|-42387
+Agrinesp|n|259|-1366|-48227
+Agrovila do PE Cadoz|p|773|-3599|-42474
+Agrovila do PE Projeto Piauí|p|674|-8358|-43821
+Agrupamento Quilombola Caraíbas|n|1900|-10470|-40440
+Agrupamento Quilombola São Tomé|n|1900|-10599|-40929
+Agrupamento Quilombola Tiquara|n|1900|-10464|-40547
+Agrovila São Pedro/Santa Helena|p|1225|-6124|-35929
+Agrochá|n|3744|-24532|-47880
+Distrito Agroindustrial de Morrinhos ou DAIMO|n|5472|-17694|-49144
+Agreste|q|2194|-12526|-41887
+Recanto do Agreste|n|3438|-22171|-46772
+Agrovila|n|1625|-8596|-35102
+Agrovila 01|n|2197|-13298|-43517
+Agrovila 02|n|2197|-13284|-43584
+Agrovila 03|n|2197|-13373|-43533
+Agrovila 07|n|2197|-13485|-43559
+Agrovila 10|n|2197|-13532|-43643
+Agrupamento Nova União|n|1781|-10987|-37323
+Agrovila 4|i|1944|-8666|-39428
+Agrovila do PA Santa Terezinha|i|1138|-5527|-35897
+Parque Agrinco|n|3474|-23367|-46107
+Agreste|q|2151|-13873|-43211
+Agrestinho|q|2151|-13980|-43216
+Agricultura|i|2165|-16341|-39058
+Agrovila Quinze|n|1915|-13752|-43739
+Agrovila Vinte e Três|n|1915|-13844|-43856
+Agrupamento Quilombola Angico|n|1915|-14101|-43675
+Agrupamento Indígena Jenipapeiro|i|2173|-11017|-44731
+Agrovila do PA Cordeiro|q|570|-3550|-45203
+Agrovila do PDS Baixa Verde|a|66|-10042|-67554
+Agrupamento Indígena Truká|i|2206|-9497|-40853
+Agrupamento Quilombola Jaibara dos Rodrigues II|q|461|-3278|-44484
+Agrupamento Quilombola Tremembé|n|2076|-14152|-39091
+Agreste|i|1631|-9114|-38165
+Agreste|q|2971|-15950|-43652
+Agrestinho|q|2114|-14247|-43159
+Agrupamento Quilombola Besouro|n|2184|-11123|-41787
+Agrovila do PA Paraterra|q|2697|-14644|-44007
+Agrovila Marundá|q|453|-2333|-44481
+Agrovila Pepital|q|453|-2344|-44469
+Agrovila Peru|q|453|-2326|-44492
+Núcleo Agrovale Área V|a|2044|-9462|-40439
+Agrupamento Quilombola São Tomé|n|1977|-11709|-42065
+Agricultor|i|5302|-16614|-55017
+Agreste|q|2219|-15133|-41422
+Agrovila Cerâmica Dom Bosco|o|5569|-15572|-47385
+Agrupamento Quilombola Queimado do Mendes|n|1863|-11763|-42060
+Condomínio Agro Industrial|n|3189|-22167|-41741
+Agreste|q|1876|-12700|-41841
+Agro Vila|a|3139|-19257|-39801
+Agrovila do PCA do Aricurá I|a|182|-2251|-49522
+Sítio Agreste dos Pires|q|1490|-9046|-36533
+Agroplanalto|a|450|-4592|-47183
+Agrovila 3|n|3369|-21676|-51957
+Agrovila 4|n|3369|-21708|-51942
+Agrovila do PDS Nova Esperança|a|101|-3250|-60209
+Agrovila do PA Angico II|i|1545|-8719|-38672
+Agropecuária Chamba-Avipal 12|u|5090|-30251|-51032
+Agrovila Santo Antônio da Fartura|o|5219|-15775|-55409
+Agrovila Novo engenho velho|o|16|-8770|-63931
+Agrofapi|o|3700|-22622|-47635
+Agreste de Pau Santo 2|o|1509|-8335|-35914
+Agreste de Pau Santo 3|o|1509|-8334|-35916
+Agropalma|u|281|-2542|-48763
+Agrovila Crai|u|281|-2529|-48768
+Agrovila 14|a|1828|-8713|-39428
+Agrovila 15|a|1828|-8685|-39411
+Agrovila 16|a|1828|-8690|-39399
+Agrovila 17|a|1828|-8677|-39390
+Agrovila 18|a|1828|-8701|-39402
+Agrovila 19|a|1828|-8711|-39404
+Agrovila do PE Ponta da Serra|a|828|-6622|-40869
+Agrisa|o|3186|-22604|-42151
+Agrovila do PCT Monte Alegre II|a|1122|-5524|-37473
+Agrovila Japungu|o|1416|-6986|-35020
+Agrovila Otávio Amaro/ PA Belo Horizonte|a|1709|-8960|-35604
+Fazenda Agronol|o|2061|-11960|-45736
+Agriza|u|1740|-9110|-35700
+Agrovila do Ingá|o|967|-6320|-39445
+Sitio Agreste de Carapotos|o|1535|-8172|-35616
+Núcleo Agro-Industrial Amália|u|3798|-21443|-47340
+Agrovila Bernardo Mearim|o|903|-4874|-37598
+Agrovila Bom Jesus|o|903|-4892|-37621
+Agreste|o|924|-4287|-39228
+Agreste I|o|924|-4288|-39225
+Fazenda Agrobras|o|1916|-9322|-40808
+Agrovila Passagem do Gado|o|476|-3149|-42981
+Agriza|u|1691|-9107|-35707
+Agrovila|o|1065|-3386|-39459
+Agrovila Rocha Cavalcante / PA do Pindoba|o|1750|-9096|-36054
+Agrovila Rocha Cavalcante / PA do Pindoba 2|o|1750|-9088|-36064
+Agrovila Santa Maria|o|918|-4502|-38292
+Agrovila Gangorra|o|954|-3157|-40856
+Assentamento Agrovila Itaúna|o|954|-3159|-41199
+Agrovila Horácio Belfort|o|2683|-21643|-42572
+Agrovila Capão Bonito II|o|5175|-21246|-54833
+Agrovila|o|3244|-21487|-42064
+Agrovila 40|o|1609|-8410|-39787
+Agrovila PA Chapada do Peba|o|1609|-8688|-39735
+Agrovila da Agrovale|o|1023|-3512|-39144
+Agrovila Cachoeira Alta 1|o|1480|-8829|-35243
+Agrovila Cachoeira Alta 2|o|1480|-8832|-35242
+Agrovila Linda Flor|o|1480|-8827|-35229
+Agrovila Tibiri|o|1480|-8801|-35223
+Povoado Agrovila do PA Bom Viver|o|666|-3247|-45606
+Povoado Agrovila do PA São Luís|o|666|-3246|-45602
+Agrovila 2|o|3730|-21641|-51965
+Agrovila|o|972|-4586|-40743
+Agreste|o|1005|-5902|-39817
+Agrovila 2|o|2197|-13266|-43580
+Agrovila Birigui|o|3733|-21344|-49736
+Agrovila Campinas|o|3733|-21420|-49832
+Agrovila José Bonifácio|o|3733|-21383|-49803
+Agrovila Penápolis|o|3733|-21464|-49840
+Agrovila dos 44|o|3733|-21358|-49772
+Agrovila 1|o|1938|-13196|-44765
+Vila da Agrícola Fraiburgo|o|4401|-26951|-50872
+Agrovila Ananias Fernandes|o|1762|-9718|-37862
+Agrovila Nossa Senhora Aparecida|o|1762|-9712|-37854
+Agrovila Nossa Senhora de Fátima|o|1762|-9776|-37864
+Agrovila Nova Jerusalém|o|1762|-9676|-37714
+Agrovila Santa Terezinha|o|1762|-9730|-37859
+Agrovila Serra Azul|o|1762|-9748|-37861
+Agrovila União Bom Jesus|o|1762|-9743|-37853
+Agrovila PA Serra do Meio|o|1025|-6272|-40791
+Agrovila Analício Barros do PA José Emídio Santos|o|1763|-10580|-37026
+Agrovila Boa Vista do PA José Emídio Santos|o|1763|-10551|-37060
+Agrovila Campinhos do PA José Emídio Santos|o|1763|-10553|-37006
+Agrovila Chapada da Aparecida do PA José Emídio Santos|o|1763|-10563|-36996
+Agrovila Eucalipto do PA José Emídio Santos|o|1763|-10525|-37001
+Agrovila Santa Clara|o|1763|-10530|-36987
+Agrovila Sede do PA José Emídio Santos|o|1763|-10524|-37001
+Agrovila dos Mortos - PA São José dos Milagres/São José do Capricho|o|1740|-9188|-35706
+Agreste Velho|o|1498|-8748|-36672
+Agreste|o|2117|-12845|-42960
+Agrovila Boa Paz|o|1804|-9757|-37791
+Agrovila Canudos|o|1804|-9711|-37741
+Agrovila Frei Damião do PA Lagoa das Areias|o|1804|-9763|-37596
+Agrovila Grupo Escolhido do PA Lagoa das Areias|o|1804|-9757|-37583
+Agrovila João Samariva Daniel|o|1804|-9679|-37709
+Agrovila Lagoa Grande do PA Lagoa das Areias|o|1804|-9768|-37604
+Agrovila Nossa Senhora Aparecida|o|1804|-9706|-37756
+Agrovila Nossa Senhora Aparecida do PA Lagoa das Areias|o|1804|-9776|-37844
+Agrovila Padre Cícero do PA Lagoa das Areias|o|1804|-9770|-37610
+Agrovila Paulo Freire do PA Lagoa das Areias|o|1804|-9790|-37611
+Agrovila Pereira|o|1804|-9704|-37751
+Agrovila São Cosme|o|1804|-9715|-37736
+Agrovila São Francisco do PA Lagoa das Areias|o|1804|-9796|-37568
+Agrovila São José|o|1804|-9780|-37617
+Agrovila São José do PA Lagoa das Areias|o|1804|-9684|-37705
+Agrovila São Lucas do PA Lagoa das Areias|o|1804|-9766|-37586
+Agrovila Tiradentes|o|1804|-9723|-37757
+Agrovila do PIC Santa Alice|o|3231|-22727|-43861
+Agrovila Luiz Barros Novaes|o|4036|-24173|-53053
+Agrovila 04|o|1537|-8607|-37673
+Agrovila 3|o|1537|-8562|-37679
+Agrovila do Assentamento Mãe Rainha|o|1674|-9587|-36806
+Agrovila do Assentamento Nossa Senhora Aparecida|o|1674|-9587|-36815
+Agrovila do Assentamento Padre Cícero|o|1674|-9581|-36805
+Agrovila do Assentamento Santo Antônio|o|1674|-9568|-36836
+Agrovila Recanto da União|o|923|-7007|-40226
+Agrovila Prefeitura|o|2242|-13577|-39568
+Assentamento Agroiza 1|o|1565|-9054|-40094
+Assentamento Agroiza 2|o|1565|-9057|-40087
+Agrovila Urucum|o|5150|-19153|-57631
+Assentamento Agrofaesp|o|3357|-22459|-47989
+Agrovila Coqueiro Seco / PA Maciape|o|1728|-8954|-35429
+Agrovila|o|968|-5329|-40345
+Agrovila 1 Camari|o|1704|-9086|-35699
+Assentamento Agroverde|o|938|-4245|-38477
+Agrovila Bacuri Torto|o|496|-1574|-45771
+Fazenda Agrodan|o|1482|-8671|-39161
+Agrovila|o|979|-4575|-38971
+Assentamento Agrobel|o|1006|-5045|-40009
+Agro Fátima|o|982|-5482|-38802
+Agro Fátima II|o|982|-5476|-38756
+Agro Fátima III|o|982|-5479|-38756
+Agrovila 1 Assentamento Gleba XV de Novembro|o|3763|-22473|-52805
+Agrovila 3 Assentamento Gleba XV de Novembro|o|3763|-22451|-52698
+Agrovila Agrisa - PA Fidel Castro/Pimentas|o|1691|-9094|-35716
+Agrovila Barbaco IV|o|1255|-6489|-35808
+Agrovila Macambira I|o|1255|-6504|-35784
+Agrovila São José|o|1255|-6489|-35769
+Agrovila 04 do PA 5 de Janeiro II|o|1777|-11425|-37584
+Agricert Agro Mercantil|o|5369|-17182|-51294
+Agrovila G1|o|1965|-9053|-38325
+Agrovila Assentamento São Bento|o|3606|-22440|-51982
+Agrovila do Açude Missi|o|1003|-3509|-39847
+Agrovila do PE Colônia Agrícola José Renilson Menezes|o|1791|-10084|-37753
+Assentamento Agrovilia|o|877|-7821|-42114
+Agrestinho|o|2050|-14125|-42024
+Fazenda Agroscema|o|5187|-16848|-53851
+Fazenda Agrisa|o|1988|-13849|-39283
+Agrovila do PDS Estrada Serra Azul Bento Quirino|o|3840|-21347|-47609
+Agrovila Brasil|o|2421|-15169|-45560
+Agrossolar|o|3379|-24968|-47905
+Agreste|o|1378|-6578|-37702
+Assentamento Agrícola|o|4692|-29725|-51326
+Agrovila do PDS Minas|o|65|-8267|-72843
+Agrovila|o|3165|-19678|-40698
+Sítio Agrestino|o|1713|-9495|-37182
+Agrovila Alegre/ PA Belo Horizonte|o|1709|-8961|-35632
+Agrovila Novo Horizonte/ PA Belo Horizonte 2|o|1709|-8945|-35628
+Agrovila|o|908|-6236|-40266
+Agrovila do Projeto de Assentamento Novo Taipu|o|1437|-7260|-35221
+Agrovila Belo Horizonte|o|727|-8233|-43742
+Agrovila Baixa da Pólvora/PA Boa Vista|o|1687|-8921|-35428
+Agrovila Duas Barras|o|1687|-8869|-35376
+Agrovila Espinho/PA Boa Vista|o|1687|-8931|-35436
+Agrovila Liberal|o|1687|-8839|-35423
+Agropecuária Schmidt - Granja São João|o|4844|-29087|-56216
+Agropecuária Sobradinho|o|4844|-29067|-55528
+Agrovila Lajinha|o|1393|-7650|-37028
+Agrovila Macacos|o|1393|-7633|-37047
+Agrovila|o|2052|-17613|-40324
+Agrinco|o|3968|-24860|-53033
+Agrovila Assaemi|o|3807|-21823|-51340
+Agrovila Antônio Américo Martins|o|2518|-21752|-42477

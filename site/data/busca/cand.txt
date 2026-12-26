@@ -1,0 +1,109 @@
+Candeias|b|1552|-8202|-34928|72918
+Santa Cândida|b|4005|-25366|-49232|40966
+Candeal|b|2162|-12995|-38481|13276
+Candelária|b|1163|-5845|-35219|19947
+Candeias|b|2239|-14869|-40814|18983
+Candelária|b|2309|-19812|-43972|8029
+Cândido Xavier de Sá|b|1064|-3752|-40992|4804
+Santa Cândida|b|3903|-23046|-47024|3519
+Candelária|b|3266|-22470|-44076|1918
+Vila Candosa|b|3247|-22846|-42980|1114
+Vila Cândida|b|3972|-24044|-52405|2107
+Santa Cândida|b|4451|-27813|-50362|936
+Candeal|b|1770|-11287|-37459|485
+Jardim Cândido|b|5280|-15828|-54406|84
+Candangolândia|r|5569|-15854|-47950
+São Cândido|d|2389|-19510|-42307
+Cândia|d|3715|-20897|-47986
+Candeias|d|935|-6599|-39098
+Cândido Freire|d|4786|-27931|-54372
+Candiota|d|4922|-31506|-53564
+Candeia|d|4122|-24480|-53795
+Candeia Grossa|p|1957|-12126|-38906
+Candieiro dos Carvalhos|p|5457|-16502|-48019
+Candidópolis|p|2604|-19714|-43228
+Candeias|p|1900|-10484|-40286
+Candeias|p|1824|-11161|-37886
+Candeal 2|q|1957|-12162|-38920
+Candeal|p|2021|-11212|-38020
+Candeua|p|207|-1644|-47430
+Candial|p|2096|-12639|-39105
+Candiais|p|1584|-7988|-35533
+Candiota|q|4685|-29918|-51168
+Candial|p|1917|-12721|-39394
+Candeal Pequeno|p|2163|-11839|-38998
+Candeal|p|1927|-12480|-39040
+Vila Candeuba|p|188|-918|-48180
+Candunda|p|1745|-9410|-37531
+Candeias|p|1790|-10635|-37365
+Candendês|q|2304|-21343|-43943
+Alto do Cândidos|p|1151|-6400|-38419
+Candiba|q|2231|-13441|-39236
+Candimba e Rio Vermelho|q|2231|-13442|-39260
+Candeeiro|p|773|-3507|-42368
+Candeal|q|2642|-15472|-44368
+Candealzinho|q|2642|-15234|-44458
+Candeia|p|1119|-6128|-37841
+Cândido Mariano|q|2107|-17877|-39720
+Vila Cândido|q|4367|-27514|-51144
+da Vila Candida|i|82|-2853|-57435
+Vila Cândida|n|82|-2853|-57435
+Candeias|q|2435|-18980|-43593
+Fazenda Candeias|q|1846|-12313|-39237
+Candim|i|65|-8505|-72349
+Candiota|q|4682|-31694|-53869
+Candeal|q|2172|-12081|-38861
+Fazenda Candembar|q|1914|-11942|-37949
+Candeal|q|2439|-15218|-44440
+Candinho|q|2679|-17765|-44584
+Candeal Um|o|1957|-12173|-38905
+Candeeiro|l|1535|-8257|-35616
+Candeias|a|631|-4960|-43578
+Candidópolis de Baixo|o|2604|-19723|-43230
+Candinhos|l|2946|-20164|-45238
+Candeal da Cajazeira II|o|1784|-10812|-37698
+Candial da Cajazeiras|o|1784|-11025|-37658
+Candeeiro|l|786|-3507|-42366
+Candeia|o|4975|-27786|-54462
+Santa Candida|o|1722|-10110|-36404
+Candonga|o|1892|-14132|-42403
+Candeal Grande|o|1821|-10802|-37834
+Candeal|o|2185|-12427|-38919
+Candeias|o|1779|-11263|-37894
+Candeias|o|2340|-20206|-44015
+Candeia de Cima|o|917|-4289|-38889
+Candeia do Meio|o|917|-4293|-38869
+Candeal|o|1991|-11801|-38458
+Candeal 2|o|2021|-11222|-38040
+Candeal|o|2096|-12632|-39106
+Povoado de Candiais Placas|o|1584|-7971|-35542
+Fazenda Candeal Moura|o|1999|-12103|-38760
+Candeal do Saco|o|2118|-10731|-37937
+Assentamento Candelaria|o|2242|-13710|-39487
+Candiba|o|497|-3610|-44395
+Canduru|o|1693|-9833|-36439
+Candará de Cima|o|1678|-9880|-36706
+Candeal Estrela|o|2163|-11935|-38940
+Candeias|o|2634|-19538|-43905
+Candonga|o|4136|-25559|-48802
+Candeias|o|1760|-10780|-37468
+Candeal|o|1955|-10638|-38274
+Cândidas|o|2871|-19969|-43754
+Candeal|o|2191|-11691|-38514
+Sítio Candio|o|1671|-8992|-35782
+Candeal|o|1871|-11725|-38841
+Candeia|o|1871|-11637|-38777
+Candeia Torta|o|627|-6387|-42931
+Candinhos|o|2616|-21086|-46992
+Candeio|o|792|-3710|-42508
+Sítio Candieiro|o|1591|-8197|-36720
+Cândidos|o|3092|-18681|-42677
+Candéia|o|1026|-4135|-39461
+Candeias|o|3013|-17546|-42203
+Candeias|o|2563|-20519|-43064
+Candemba|o|1914|-12070|-37913
+Candeias|o|2425|-17050|-44186
+Candeia|o|782|-5526|-42741
+Candonguinha|o|2934|-22127|-44083
+Candial|o|2912|-16006|-41774
+Vila Candinho|o|2594|-21412|-44939

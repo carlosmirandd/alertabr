@@ -1,0 +1,130 @@
+Prefeito José Walter|b|949|-3836|-38548|53455
+Presidente Dutra|b|3479|-23427|-46433|44017
+Presidente Kennedy|b|949|-3731|-38570|22685
+Presidente Roosevelt|b|3067|-18898|-48285|20198
+Presidente Kennedy|b|1509|-8287|-36001|23043
+Parque Presidente Vargas|b|949|-3826|-38600|10906
+Presidente Altino|b|3654|-23528|-46768|13699
+Presidente Vargas|b|111|-3119|-60030|5287
+Presidente Médici|b|4377|-27093|-52604|10282
+Presidente Médici|b|1293|-7253|-35912|8203
+Presidente|b|4102|-23314|-51180|5897
+Presidente Médice|b|3113|-20303|-40371|6528
+Presidente Costa e Silva|b|1162|-5215|-37310|6315
+Presidente João Goulart|b|4970|-29682|-53784|5522
+Presidente Kennedy|b|2315|-19973|-44146|3581
+Presidente Vargas|b|4701|-29158|-51147|3457
+Jardim Presidente|b|5219|-15645|-56025|2766
+Jardim Presidencial|b|11|-10872|-61974|4637
+Parque dos Presidentes|b|5058|-30020|-50156|6289
+Presidente Vargas|b|4419|-28685|-49322|5185
+Jardim Presidente Kennedy|b|3434|-23664|-46798|2569
+Parque Presidente Vargas|b|3191|-21729|-41317|1869
+Presidente Juscelino|b|239|-2968|-47358|2799
+Presidente Médici|b|171|-1361|-48255|3258
+Precabura|b|946|-3821|-38439|2873
+Premem|b|158|-3213|-52221|2316
+Presidente Vargas|b|4753|-27653|-52303|2402
+Presidente|b|4809|-29946|-50113|2215
+Preguiça|b|995|-3884|-38689|1318
+Presidente Kennedy|b|4032|-26073|-53048|1255
+Prefeito Pedro Barbosa da Silva (Bairro São José)|b|1646|-7899|-35991|2102
+Parque Presidente Juscelino|b|3191|-21759|-41346|697
+Prefeito Mauro Sampaio|b|989|-7221|-39250|650
+Previsul|b|5128|-19016|-57626|942
+Presidente Dutra|b|3182|-22573|-44168|740
+Presidente Vargas|b|5006|-28416|-54953|1257
+Prefeito José Ozair Cavalcanti (Bairro Rua Nova)|b|1646|-7906|-35990|1343
+Prefeito Manoel Claudino Sales|b|1014|-5532|-40763|1163
+Vila Presidente Médici|b|3677|-22769|-47160|675
+Prefeito Jose Marcelino de Oliveira|b|1112|-6943|-36718|1709
+Presidente Vargas|b|4096|-25415|-52400|841
+Vila Prete|b|3535|-23099|-48621|871
+Presidente Vargas|b|124|-3111|-67965|654
+Presidente Arthur Costa e Silva|b|3112|-20864|-41107|311
+Presidente Jango|b|4755|-32019|-53390|977
+Presidente João Goulart|b|4978|-29180|-54861|460
+Prefeito Vila Nova|b|4730|-28634|-53620|399
+Presidente Vargas|b|4959|-30250|-54939|306
+Presidente Getúlio Dornelles Vargas|b|4954|-28253|-54820|121
+Morro dos Pregos|b|3255|-22875|-42522|25
+Jardim Presidente Dutra|d|3479|-23452|-46440
+Presidente Kennedy|d|4379|-27249|-52118
+Presidente Juscelino|d|4562|-26421|-52903
+Prefeita Suely Pinheiro|d|1058|-5695|-38947
+Presidente Pena|d|2392|-17675|-40897
+Lagoa Preta|d|2219|-15184|-41607
+Prevenido|d|1839|-11474|-41515
+Presidente Castelo|d|5131|-22173|-54124
+Presidente Kennedy|d|4305|-25819|-52917
+Pregos|d|3016|-21760|-42890
+Preá|p|903|-4541|-37902
+Presa de Porco|p|490|-4029|-46299
+Bairro dos Prestes|p|3692|-23847|-47457
+Preá|p|943|-2821|-40412
+Preguiça|p|582|-5853|-43474
+Lagoa Preta|p|2118|-10637|-37904
+Sítio do Preguiçoso|p|1650|-9249|-37959
+Centro dos Pretos|p|525|-5210|-44233
+Preto Forro|q|3186|-22668|-42095
+Preguiça|p|1777|-11514|-37457
+Lagoa dos Pretos|q|501|-4692|-43350
+Preguiça|p|1407|-7472|-35502
+Alto dos Pretos|q|593|-2552|-45143
+Presidio de Alfenas – PRALF|n|2259|-21409|-45916
+Prevenido|q|2000|-11310|-41847
+Presidente Vargas|n|1883|-14248|-41734
+Preciosa|i|99|-6553|-62055
+Preto Velho|q|541|-3397|-44261
+Presídio de Pontes e Lacerda|n|5275|-15314|-59243
+Prequeu|i|662|-3145|-45132
+Presídio/Zutíua|i|460|-5302|-46352
+Centro dos Pretos|q|570|-3482|-45499
+Preguiça Queimada|i|466|-5234|-46201
+Preguiça Velha 2|q|563|-2941|-45099
+Preguiça Nova|q|563|-2971|-45097
+Presídio|q|1893|-11596|-41570
+Chácara do Presidente / Fazenda Sozinha|n|5414|-16418|-48988
+Lagoa Preta|q|2092|-11902|-41623
+Presidente Vargas|q|600|-3287|-44035
+Lagoa Preta|i|1718|-9273|-38004
+Lagoa Preta 2|i|1718|-9276|-37995
+Lagoa dos Pretos|q|2240|-12279|-41171
+Conjunto Residencial Prefeito José Joaquim da Silva|n|1721|-9376|-36379
+Lagoa Preta|n|2985|-19768|-44588
+Assentamento Preguiça|o|1509|-8224|-35943
+Presídio Força de Pronto Emprego de Pinheiro|l|593|-2385|-45183
+Prensa|a|1252|-6684|-38052
+Prensa|o|1778|-10657|-37476
+Presidente|a|5300|-10184|-50408
+Sítio Prensa|o|1064|-3666|-40937
+Lagoa Preta|o|506|-4198|-43583
+Comunidade Preciosa|o|131|-3790|-65033
+Preaoca|o|931|-4084|-38360
+Fazenda Lagoa Preta|o|1883|-14135|-41683
+Sítio Prensa|o|1289|-6855|-38619
+Preguinho|o|1953|-10641|-38956
+Bairro dos Prestes 2|o|3692|-23862|-47480
+Preguiça|o|1492|-8181|-36359
+Lagoa Preta|o|2134|-14499|-40439
+Assentamento Lagoa Preta|o|686|-4132|-42280
+Preguiça|o|1862|-14827|-40666
+Lagoa Preta|o|1486|-7642|-40035
+Prelado|o|3498|-24605|-47302
+Predento|o|2144|-10687|-39085
+Morro Preto|o|2971|-15837|-43783
+Centro dos Pretos|o|515|-5050|-44396
+Preguiçoso|o|1245|-7086|-35744
+Preto|o|2362|-21688|-46278
+Pregos|o|595|-3825|-44292
+Prensa|o|1521|-8451|-40645
+Preguiça de Baixo|o|1777|-11518|-37460
+Bairro dos Pretos|o|3696|-22768|-46497
+Fazenda Preces dos Rodrigues|o|1572|-8178|-38649
+Preces dos Primos|o|1572|-8206|-38787
+Lagoa dos Preto|o|3914|-26048|-49372
+Lagoa dos Pretos|o|3914|-26048|-49372
+Lagoa Preta|o|1028|-7775|-39065
+Lagoa Preta I|o|1028|-7777|-39065
+Centro dos Pretos|o|644|-3889|-45245
+Prea Agronorte|o|2551|-14903|-43367

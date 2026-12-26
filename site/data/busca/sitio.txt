@@ -1,0 +1,701 @@
+Sítio Cercado|b|4005|-25544|-49267|102293
+Sítio Mato Dentro|b|3531|-23485|-46296|21180
+Sítio do Campo|b|3726|-23992|-46420|18491
+Sítio dos Pintos - São Brás|b|1596|-8015|-34958|7996
+Sítio dos Vianas|b|3801|-23709|-46516|9776
+Sítio Novo|b|1575|-8025|-34873|4228
+Sítio dos Marcos|b|1539|-7815|-34890|5093
+Sítio Do Apicum|b|633|-2540|-44054|1150
+Sítio São Luís|b|3223|-22337|-42538|1232
+Sítio Quissamã|b|3236|-22106|-41460|2345
+Sitio Tapera|b|3056|-21688|-45238|996
+Sítio Taquaral|b|3801|-23763|-46459|219
+Sítio dos Teco|b|3801|-23754|-46460|17
+Sítio Cafezal|b|3416|-23873|-46420|30
+Sítios Novos|d|934|-3750|-38954
+Sítio Novo|d|1919|-12248|-38374
+Sítio Grande|d|2178|-12758|-45948
+Sítio do Meio|d|1917|-12810|-39247
+Sítio Alegre|d|1009|-3316|-40010
+Sítio dos Nunes|d|1527|-8048|-37835
+Sítio da Baraúna|d|1842|-10210|-39944
+Vila Sítio|d|2559|-16560|-43261
+Sítio Alto|d|4630|-29189|-53022
+Sítio Araras|d|969|-4938|-40942
+Sítio Cassemiro|d|4945|-27540|-53615
+Sítio Gabriel|d|4860|-27518|-53751
+Sítio Pica Pau|p|3067|-18887|-48446
+Sítio Santana|p|1293|-7312|-35813
+Sítio Porteiras|p|1590|-9265|-40595
+Sítio São João|p|1590|-9434|-40702
+Sítio Sabiá|p|989|-7213|-39234
+Sítio San Rafael|p|4791|-29868|-50921
+Sítio Cajarana|p|1652|-9831|-36598
+Sítio Fernandes|p|1652|-9739|-36715
+Sítio Ingazeiras|p|1652|-9872|-36566
+Sítio Poção|p|1652|-9703|-36586
+Sítio Irmãos Rodrigues|i|111|-2738|-60436
+Sítio Mochila 3|p|1531|-8927|-36559
+Sítio Cacimba 4|p|1648|-8068|-35256
+Sítio Galileia|p|1648|-8133|-35261
+Sítio Jenipapo|p|941|-7150|-39389
+Sítio Lagoinha|p|941|-7179|-39411
+Sítio Rodeador|p|941|-7104|-39440
+Sítio Guandu|p|978|-3564|-39625
+Sítio do Lúcio|p|2120|-9647|-38322
+Sítio do Tará|p|2120|-9604|-38091
+Sítio Tanques|p|967|-6417|-39346
+Sítio Aperto|p|1477|-7561|-40471
+Sítio Ponta da Serra|p|1477|-7733|-40478
+Sítio Taboca|p|1064|-3799|-40945
+Sítio Veado Seco|p|1064|-3788|-40989
+Lagoa do Sítio|p|1152|-5999|-35498
+Sítio Cajarana|p|1152|-5966|-35406
+Sítio Guarda|p|902|-4030|-38431
+Sítio Bola 1|p|1483|-8378|-36467
+Sítio Rodrigues|p|1483|-8394|-36449
+Sítio Canafístula|p|1508|-7774|-35394
+Sítio Cabeceiras|p|913|-7319|-39344
+Sítio Santa Cruz|p|913|-7368|-39368
+Sítio Belo Horizonte|p|961|-4073|-38397
+Sítio Beirada|p|903|-4526|-37732
+Sítio Neves II|p|931|-4150|-38313
+Sítio Bandeira|p|1045|-4877|-38023
+Sítio Ingá|p|1045|-4974|-37940
+Sítio Paraíso|p|1045|-4998|-38035
+Sítio Curralinho|p|1452|-6634|-38214
+Sítio Vidéu Velho|p|1578|-8008|-40419
+Sítio Furnas 1|p|1628|-7876|-35811
+Sítio Furnas 2|p|1628|-7869|-35812
+Sítio Campinho 5|p|1602|-7823|-39095
+Sítio Campinho 6|p|1602|-7824|-39101
+Sítio Campinho 7|p|1602|-7835|-39100
+Sítio dos Remédios 1|p|1485|-8195|-35813
+Sítio Cachoeira|p|966|-6387|-38711
+Sítio Grande|p|966|-6430|-39049
+Sítio Lagoa dos Milhomes|p|966|-6274|-38609
+Sítio São José|p|966|-6412|-38581
+Sítio Delgada|p|1074|-3562|-41131
+Sítio Pará|p|1074|-3556|-41131
+Sítio Canto Grande|p|992|-5178|-38198
+Sítio do Aragão|p|2177|-12433|-39315
+Sítio Sossego|p|3790|-23372|-46229
+Sítio Pedras|p|1440|-6963|-35192
+Sítio Xerém|p|1494|-8785|-37048
+Sítio Furnas|p|1396|-7417|-35866
+Sítio Gravatá de Queimadas|p|1396|-7374|-35941
+Sítio Guritiba 4|p|1396|-7355|-35919
+Sítio Olho d'Água Salgado 1|p|1396|-7407|-35910
+Sítio Armazém|p|1613|-8498|-36538
+Sítio Açude Novo|p|1613|-8512|-36517
+Sítio Gameleiro|p|1613|-8626|-36374
+Sítio Riacho das Porteiras|p|1613|-8418|-36437
+Sítio Barra|p|1051|-4053|-40846
+Sítio Pau d'Arco|p|1051|-3994|-40910
+Sítio Santo Rei|p|1051|-3995|-40897
+Sítio da Naninha|p|2086|-10498|-39403
+Sítio de Baixo|p|2086|-10485|-39520
+Sítio Jardim|p|977|-3659|-39649
+Sítio do Alegre|p|745|-3729|-42182
+Sítio Novo|p|1027|-5375|-39733
+Sítio Capoeiras|p|1566|-8645|-36302
+Sítio Seco do Rocha|p|510|-6080|-43965
+Sítio Cachoeira Dantas|p|1073|-6826|-39384
+Sítio Juazeirinho|p|1073|-6734|-39172
+Sítio Socorro|p|998|-3512|-40442
+Sítio do Meio|p|1951|-11956|-38177
+Sítio das Flores|p|1908|-10704|-39404
+Sítio do Félix|p|1908|-10690|-39436
+Sítio Velho|p|2040|-10201|-38213
+Sítio Aroeiras 2|p|1488|-7838|-35634
+Sítio Bela Vista 1|p|1488|-7779|-35530
+Sítio Lagoa de Negro|p|1488|-7832|-35685
+Sítio Ribeiro Seco 2|p|1488|-7782|-35646
+Sítio Rodeadouro 5|p|1489|-8512|-35744
+Sítio Aleixo|p|1004|-7427|-39087
+Sítio Arraial Velame|p|1004|-7210|-39205
+Sítio Cachoeira|p|1004|-7212|-39149
+Sítio Escondido|p|1004|-7273|-39161
+Sítio Passagem de Pedra|p|1004|-7270|-39222
+Sítio Riacho das Palmeiras|p|1004|-7336|-39223
+Sítio Santa Teresa|p|1004|-7264|-39233
+Sítio Terra Dura|p|1004|-7419|-39085
+Sítio Novo|p|587|-4529|-44575
+Sítio Córrego|p|1084|-5662|-37877
+Sítio Pindoba I|p|1084|-5630|-37697
+Sítio|p|2158|-11539|-37965
+Sítio das Moças|p|2027|-10792|-39966
+Sítio Novo|p|2178|-12520|-44928
+Sítio Cachoeira do Boi Morto|p|1067|-3885|-41005
+Sítio Paraíba|p|1067|-3797|-40910
+Sítio Pitanga|p|1067|-3847|-40963
+Sítio Pitanga I|p|1067|-3843|-40970
+Sítio Suminário 2|p|1067|-3875|-40935
+Sítio Tabocas|p|1067|-3807|-40949
+Sítio do Meio|p|660|-3127|-43319
+Sítio Tamanduá|p|1365|-7918|-37084
+Sítio Riachão|p|1419|-6466|-37411
+Sítio Cacimba|p|1523|-7474|-39813
+Sítio Duas Pedras - Entremontes|p|1523|-7594|-39847
+Sítio Marsal|p|1523|-7429|-39819
+Sítio Serrinha 1|p|1523|-7403|-39764
+Novo Sítio|p|324|-5870|-47960
+Sítio Caatinguinha|p|985|-4817|-37779
+Sítio Carnaubal|p|985|-4840|-37751
+Sítio Damião|p|985|-4789|-37706
+Sítio Volta|p|985|-4784|-37804
+Sítio Limoeirinho|p|1743|-9850|-36539
+Sítio Piauí|p|1743|-9841|-36553
+Sítio Pontes|p|1743|-9968|-36582
+Sítio Lagoa de Pedra|p|1321|-7012|-35893
+Sítio Açude da Porta|p|1619|-7526|-37363
+Sítio São José|p|1574|-7742|-35179
+Sítio Boqueirão|p|991|-6727|-38941
+Sítio Barrinha|p|1059|-5226|-38169
+Sítio Jenipapeiro|p|1059|-5227|-38160
+Sítio Salgadinho|n|1293|-7273|-35957
+Sítio Novo|p|1013|-4727|-40586
+Loteamento Sítio Araguary|n|3700|-22720|-47786
+Sítio Macena|p|1739|-9505|-37465
+Sítio Riacho do Salto|p|1381|-7284|-35046
+Sítio Canastra|p|1544|-7587|-40218
+Sítio de Dentro|p|4546|-27660|-48776
+Sítio Morada Nova|i|1590|-8931|-40557
+Sítio Alvinho 3|p|1345|-7160|-35897
+Sítio Imbaúba|p|1345|-7159|-35874
+Sítio Campos Novos|p|1629|-7605|-37479
+Sítio|p|2144|-10874|-39176
+Sítio Pascoal|p|2144|-10705|-39042
+Sítio Salgado|p|2144|-10717|-39024
+Sítio Ipojuco|p|1674|-9652|-36711
+Sítio Minador|p|1570|-8896|-37499
+Sítio Umbuzeiro Doce|p|1570|-8932|-37647
+Sítio do Desterro|p|1917|-12781|-39290
+Sítio do Tomás|p|2221|-10089|-39408
+Sítio dos Loiolas|p|2221|-10140|-39486
+Sítio Baxinha|p|1695|-9794|-36506
+Sítio Jequiá do Sá|p|1695|-9697|-36378
+Sítio Oiti|p|1695|-9759|-36469
+Sítio Olho d'Água 2|p|1695|-9793|-36481
+Sítio Jatobá|p|1055|-5713|-39416
+Sítio Tacaratuzinho|p|1631|-9088|-38142
+Sítio dos Pintos|p|1631|-9052|-38083
+Sítio Limão|p|963|-3907|-40904
+Sítio Dionísio|p|1683|-9542|-36753
+Sítio Colônia Agrícola|p|1683|-9559|-36640
+Sítio Pé de Serra|p|1683|-9514|-36670
+Sítio Grujau|p|1693|-9831|-36422
+Sítio Canabrava|p|1262|-6764|-35630
+Sítio Areias de Santa Cruz|p|1749|-9748|-36924
+Sítio Patos|p|1749|-9969|-37062
+Sítio Santa Cruz|p|1160|-6056|-35544
+Sítio Pintada|p|1587|-8448|-37002
+Sítio Cajazeiras|p|1331|-7319|-35407
+Sítio Tanque|p|1581|-8688|-36129
+Sítio Cajarana|p|1678|-9844|-36602
+Sítio Jaboticaba|p|1678|-9843|-36660
+Sítio Novo|p|1678|-9876|-36721
+Sítio Olho d'Água dos Dadanhos|p|1678|-9858|-36619
+Sítio Varginha|p|1678|-9866|-36668
+Sítio Chã da Pia|p|1256|-6916|-35784
+Sítio Tanques de Baixo 1|p|1576|-7706|-35585
+Sítio Novo|p|1524|-7943|-35405
+Sítio Taumatá 2|p|1355|-6988|-35303
+Sítio Barro|n|989|-7164|-39282
+Sítio Caraíbas|p|1703|-9185|-37836
+Sítio Lamarão|p|1703|-9187|-37748
+Sítio Poço Branco|p|1703|-8936|-37822
+Sítio das Flores|p|2163|-11841|-38939
+Sítio Lagoa do Barro|p|1514|-8183|-35490
+Sítio Malhadinha 1|p|1514|-8187|-35469
+Sítio Tipim|p|1514|-8210|-35486
+Sítio Limãozinho|p|1497|-8510|-36248
+Sítio Caldeirão dos Bois|p|1527|-8052|-38034
+Sítio Matolotagem|p|1527|-7854|-37850
+Sítio|p|1038|-5771|-40684
+Sítio Mariana|p|1100|-5671|-37662
+Sítio Arrombados|p|1562|-7932|-35308
+Sítio Cabelo|p|1506|-7785|-37740
+Sítio Leitão|p|1506|-7778|-37742
+Sítio Alto da Boa Vista|p|1650|-9239|-37934
+Sítio do Preguiçoso|p|1650|-9249|-37959
+Sítio Laranjeira|n|3502|-23039|-47266
+Sítio Chã do Fojo|p|1747|-9625|-36409
+Sítio Juazeiro 1|p|1747|-9627|-36516
+Sítio Olho d'Água do Luís Carlos|p|1747|-9662|-36426
+Sítio Várzea do Arroz|p|1747|-9616|-36444
+Sítio Cipoal|p|1333|-6769|-35262
+Sítio Areias|p|1259|-7557|-35770
+Sítio Barra de João Leite|p|1259|-7462|-35824
+Sítio Papagaio|p|1259|-7556|-35756
+Sítio Riachão|p|1259|-7509|-35621
+Sítio Barro Vermelho|p|1694|-9745|-36753
+Sítio Rima|n|3434|-23644|-46907
+Sítio Divisão|p|1604|-8344|-36492
+Sítio Pagão|p|1604|-8393|-36575
+Novo Sítio|p|1858|-11854|-40184
+Sítio Baixas|q|2044|-9451|-40501
+Sítio Recando da Barragem|p|1250|-6673|-38511
+Sítio Lambedouro|p|947|-6954|-39545
+Sítio Varjota|p|947|-6965|-39583
+Sítio Pingo d'Água|n|3544|-23340|-46035
+Sítio Santa Luzia|p|1502|-8373|-35730
+Sítio Mata|p|1035|-7521|-39183
+Sítio Coqueiro|p|1307|-7104|-35088
+Sítio Faveira|p|930|-4060|-40954
+Sítio de Recreio Vila Real I, II e III|n|3593|-22083|-49858
+Sítio Cachoeira do Zé Elias|p|1697|-9602|-37114
+Sítio Travessia|p|1697|-9574|-36927
+Sítio Flexeiras|n|1652|-9792|-36604
+Sítio Taquara|n|1652|-9823|-36609
+Sítio Brejinho|p|1594|-8801|-36067
+Sítio Condessa|p|1212|-5897|-35820
+Sítio Mororó|p|1049|-7149|-39719
+Sítio Mucatu|p|1388|-7379|-34861
+Sítio Barroso|p|1040|-6215|-39117
+Sítio Lagoa do Jatobá|p|1040|-6061|-39070
+Sítio Capim Açu|p|1253|-6913|-35303
+Sítio Cipoal 1|p|1253|-6816|-35350
+Sítio Cauã|p|951|-3671|-40881
+Sítio Campestre|p|951|-3714|-40810
+Sítio Jardim|p|951|-3671|-40837
+Sítio Rocha Velha|p|951|-3736|-40874
+Sítio da Lagoa|p|1965|-9265|-38283
+Sítio de Araçá|p|1526|-7474|-35269
+Sítio São Paulo|p|1030|-6074|-38431
+Sítio Jaburu|p|1666|-9059|-37584
+Sítio Pilões|p|1677|-9346|-36739
+Sítio Gravatá|p|1685|-9285|-37696
+Sítio do Céu / Tekoa Ara Hovy|i|3215|-22947|-42991
+Sítio Poços de Cima|p|1457|-7258|-37215
+Condomínio Sítio Copacabana|n|3298|-21050|-50439
+Sítio Lagoa de Dentro 1|p|1335|-6598|-35318
+Sítio das Chagas|p|1845|-10392|-38347
+Sítio Aningas 1|p|1357|-7192|-35743
+Sítio do Hermenegildo|p|1942|-12118|-44356
+Sítio Acará|p|1362|-7325|-35551
+Sítio Cumati|p|1362|-7320|-35534
+Sítio Estação|p|1362|-7328|-35493
+Sítio Pintado|p|1362|-7299|-35524
+Sítio Lagoa dos Patos|p|1564|-8666|-35921
+Sítio Peri Peri|p|1564|-8652|-35923
+Sítio Bocas|p|1181|-6420|-35286
+Sítio Pirituba|p|953|-4017|-40814
+Sítio Sapé|p|1086|-6178|-35183
+Sítio Paiolzinho|n|3447|-23571|-46353
+Sítio Lagoa do Gonçalo|p|1384|-7320|-35263
+Sítio Estreito 2|p|1081|-5350|-36805
+Sítio Gajé|p|1081|-5376|-36815
+Sítio Tabatinga|p|1081|-5319|-36779
+Sítio Eldorado|n|3539|-23377|-47271
+Sítio do Buraco|n|3539|-23269|-47226
+Sítio Cupuaçu e Boa Vista|q|151|-1740|-48872
+Sítio Gangorrinha|p|1122|-5475|-37539
+Sítio Ipueira|p|1122|-5360|-37482
+Sítio Monte Alegre|p|1122|-5392|-37485
+Sítio Sanharão|p|1378|-6637|-37618
+Sítio Macaco|p|896|-3581|-40572
+Sítio Milagre|p|896|-3606|-40588
+Sítio Silva|p|896|-3594|-40586
+Sítio Riacho dos Currais|p|1407|-7374|-35499
+Sítio da Onça|p|827|-6113|-41112
+Sítio Areia|p|1019|-4241|-38863
+Sítio Pindoba|p|907|-4378|-38989
+Sítio Calenbre|p|907|-4422|-39017
+Sítio Mãe Joana|p|1322|-7454|-35763
+Sítio de Lazer Tarumã|n|5555|-16659|-49560
+Sítio Santa Cruz|p|1239|-6053|-35542
+Sítio Craíbas de São José|p|1670|-9593|-36587
+Sítio Novo|p|530|-3391|-46068
+Sítio São Paulo|i|1531|-8802|-36487
+Sítio Baixa do Imbé|q|1531|-8970|-36570
+Sítio Caluete 1|q|1531|-8963|-36577
+Sítio Caluete 2|q|1531|-8961|-36571
+Sítio Capoeiras|q|1531|-8966|-36446
+Sítio Estrela 1|q|1531|-8974|-36457
+Sítio Estrela 2|q|1531|-8976|-36444
+Sítio João Paulo|q|1531|-8999|-36454
+Sítio Laje|q|1531|-8949|-36486
+Sítio Embaúba|q|1531|-8978|-36459
+Sítio|p|764|-7324|-41428
+Sítio do Cocal|p|796|-5668|-42621
+Sítio do Projeto|p|796|-5557|-42696
+Sítio Juripiranga|p|1341|-7325|-35227
+Sítio Pirituba|q|1648|-8111|-35340
+Sítio Basílio|p|1022|-4135|-38828
+Sítio Conceição|q|168|-1526|-48687
+Sítio Cupuaçu/Boa Vista|q|168|-1500|-48683
+Sítio São João|q|168|-1540|-48701
+Sítio das Mangueiras|i|158|-4250|-53662
+Sítio Baixio|n|941|-7169|-39384
+Sítio Bamburral|p|1688|-9063|-35268
+Sítio Santa Luzia|p|1688|-9071|-35268
+Sítio Agudo|p|1461|-7725|-35792
+Sítio da Moenda|n|3534|-22985|-46770
+Sítio Pituba|p|1088|-6494|-35011
+Sítio Jardim de Cima|p|1366|-6988|-35463
+Sítio Uruba|p|1358|-6578|-35113
+Sítio Antas do Sono|p|1448|-7172|-35230
+Sítio Novo|p|2179|-11548|-39536
+Sítio Retiro|p|932|-6139|-39824
+Sítio Areias|p|1324|-7559|-35774
+Sítio Aparecida|p|1315|-7258|-37133
+Sítio Cajá dos Martins|p|1645|-7772|-35821
+Sítio Pedregulho|p|1645|-7805|-35830
+Sítio Farias do Meio|p|1707|-9606|-37321
+Sítio Agreste Velho|p|1707|-9587|-37308
+Sítio Olho D'Água|p|1109|-6121|-38454
+Sítio Antônio Augusto S. Cravo|n|3587|-23343|-46456
+Sítio Cachoeira|n|3587|-23337|-46453
+Sítio Generosa|n|3587|-23306|-46548
+Sítio Inácio Rodrigues da Cunha|n|3587|-23373|-46663
+Sítio Matias|n|3587|-23282|-46513
+Sítio Santa Luíza|n|3587|-23286|-46518
+Sítio dos Bentos|n|3587|-23312|-46496
+Sítio dos Nunes|n|3587|-23383|-46610
+Sítio Queimadas|p|1445|-7148|-35632
+Sítio Logradouro|p|1068|-6614|-38672
+Sítio Pintada|p|1083|-6203|-37982
+Sitio do Castelo|q|223|-1761|-48557
+Sítio Bosque|q|223|-1798|-48606
+Sítio Pimentas|p|1222|-6237|-35476
+Sítio Barrinhos|p|1414|-7461|-37937
+Sítio Cana Brava|p|1311|-6943|-35200
+Sítio Veiga|q|1039|-4906|-39130
+Sítio Ponta da Serra|p|1111|-6110|-38293
+Sítio Pavilhão|q|1152|-5985|-35541
+Sítio Barros|p|1037|-5683|-38200
+Sítio Malhada Bonita|p|1410|-6699|-38662
+Sítio|q|1103|-5612|-35296
+Sítio Riacho do Meio|i|1478|-8417|-36943
+Sítio Lages 2|p|1399|-6685|-35293
+Sítio Irmão Conrado|i|131|-3404|-64577
+Sítio Cacimbas|p|1189|-6177|-38172
+Sítio Poço Comprido|p|1282|-7419|-36340
+Sítio Guadalupe|n|3540|-23141|-47097
+Sítio Novo|i|533|-5962|-45649
+Sítio Batingas|n|1716|-9444|-36617
+Sítio de Janoca|q|1874|-13148|-43389
+Sítio Jiquiri 2|p|1706|-9300|-36888
+Sítio Panelas|p|1427|-7287|-38328
+Sítio|q|2642|-15429|-44404
+Sítio Novo|q|2642|-15424|-44406
+Sítio Massapê|i|1602|-8262|-38869
+Sítio Paus Brancos|i|1602|-8236|-38914
+Sítio Rodeadouro|i|1602|-8241|-38890
+Sítio Areado|i|1602|-8234|-38898
+Sítio Boca Velha|i|1602|-8198|-38927
+Sítio Coqueiro|i|1602|-8318|-38948
+Sítio Foco do Serrote|i|1602|-8195|-38927
+Sítio Tambori|i|1602|-8109|-39239
+Sítio Paula|q|1602|-8287|-38918
+Sítio Santana|q|1602|-8185|-39238
+Sítio Cachoeirinha|i|1588|-8352|-36835
+Sítio Lage Grande|i|1588|-8419|-36711
+Sítio Tiago|i|1588|-8236|-36839
+Sítio Guaribas de Baixo|q|1485|-8361|-35903
+Sítio Santo Antônio|p|783|-6546|-41611
+Sítio Traquina|p|1106|-6256|-38424
+Sítio do Mocó|p|730|-8849|-42557
+Sítio Paul|n|1052|-3561|-38862
+Sítio Logradouro|p|1119|-6161|-37809
+Sítio Santo Antônio|p|818|-5876|-42424
+Sítio Belém|i|125|89|-69666
+Sítio Boa Vista|i|125|-71|-67154
+Sítio Boca do Juí|i|125|569|-69190
+Sítio Caa Igarapé|i|125|-132|-67118
+Sítio Campo Alto|i|125|519|-69131
+Sítio Campo Alto 2|i|125|516|-69121
+Sítio Expedito|i|125|-303|-66663
+Sítio Floresta|i|125|1075|-66844
+Sítio Ilha Grande|i|125|424|-67319
+Sítio Ilha de Cururu|i|125|166|-67333
+Sítio Ilha de Waiuru|i|125|-173|-66960
+Sítio Ilha do Forno|i|125|113|-67317
+Sítio Jandu|i|125|28|-67278
+Sítio Japiim|i|125|687|-69417
+Sítio Juruti|i|125|-158|-67059
+Sítio Laranjal|i|125|-368|-66298
+Sítio Marajó|i|125|44|-67280
+Sítio Maribene|i|125|639|-67237
+Sítio Marituba|i|125|779|-67246
+Sítio Maçarico|i|125|881|-66882
+Sítio Novo I|i|125|395|-67301
+Sítio Paraná Juca|i|125|408|-69103
+Sítio Pari Ponta|i|125|637|-69325
+Sítio Salvador|i|125|49|-67288
+Sítio Santana|i|125|273|-67320
+Sítio Santo Antônio|i|125|-487|-66487
+Sítio Santo Antônio 2|i|125|-129|-67122
+Sítio Suaçu|i|125|-188|-66834
+Sítio São Brás|i|125|288|-68675
+Sítio São José|i|125|-38|-67154
+Sítio São José 2|i|125|-32|-67156
+Sítio São José II|i|125|1071|-66842
+Sítio São Luiz|i|125|465|-69040
+Sítio São Pedro|i|125|183|-69584
+Sítio São Tome|i|125|173|-67953
+Sítio Tukandira|i|125|-24|-67174
+Sítio Uará|i|125|-199|-66806
+Sítio Umiri Ponta|i|125|-197|-66810
+Sítio Vila Nova|i|125|395|-69196
+Sítio Yuco|i|125|1144|-67221
+Sitio Acará|i|125|750|-67236
+Sitio Amanauê|i|125|80|-67284
+Sitio Bauri|i|125|758|-67237
+Sitio Capela|i|125|-371|-66272
+Sitio Itamuzinho|i|125|-74|-67130
+Sitio Puranga|i|125|-39|-67180
+Sitio Rafa|i|125|-319|-65978
+Sítio Coberda|i|125|-164|-67052
+Sítio Serrinha|i|125|625|-69319
+Sítio Tamu|i|125|-83|-67131
+Sítio Vista Alegre|i|125|-393|-66288
+Sítio Waruana|i|125|50|-67269
+Sítio Yawara Ponta|i|125|-24|-67164
+do Sitio Nazaré|q|276|-1502|-47591
+Sítio Velame|i|1494|-8637|-37251
+Sítio Farcola 1|q|1494|-8609|-37089
+Sítio Farcola 2|q|1494|-8617|-37077
+Sítio Farcola 3|q|1494|-8622|-37070
+Sítio Macambira|q|1494|-8619|-37029
+Residencial Sítio Maravilha|n|3586|-23438|-47228
+Sítio Barro Branco|q|1613|-8401|-36416
+Sítio Barro Branco 2|q|1613|-8404|-36413
+Sítio Barro Branco 3|q|1613|-8397|-36414
+Sítio Primavera|q|1613|-8493|-36422
+Sítio Primavera 2|q|1613|-8502|-36424
+Sítio Serrote|q|1613|-8495|-36398
+Sítio do Gado Brabo 1|q|1613|-8486|-36390
+Sítio do Gado Brabo 2|q|1613|-8480|-36395
+Sítio Carnaúba 2|i|1051|-4084|-40916
+Sítio Chapada|q|1051|-4074|-40919
+Sítio|q|2321|-17409|-43783
+Sítio Motorista|p|1285|-7073|-37156
+Sítio Urubu|i|980|-2964|-39797
+Sítio Angico|q|1487|-9152|-36729
+Sítio Cafundó 1|q|1487|-9247|-36608
+Sítio Cafundó 2|q|1487|-9258|-36608
+Sítio Escorrego 1|q|1487|-9261|-36593
+Sítio Escorrego 2|q|1487|-9258|-36600
+Sítio Flores|q|1487|-9234|-36751
+Sítio Flores 2|q|1487|-9262|-36747
+Sítio Flores 3|q|1487|-9225|-36739
+Sítio Amargoso|q|1487|-9273|-36697
+Sítio Angico de Cima|q|1487|-9159|-36694
+Sítio Escorrego|q|1487|-9274|-36617
+Sítio Lagoa Comprida|q|1487|-9247|-36786
+Sítio Lagoa da Pedra|q|1487|-9253|-36587
+Sítio Bom Tempo|n|958|-4195|-40746
+Sítio Alto|q|1821|-10751|-37752
+Sítio Bom Nome Bonito|i|1470|-9163|-37075
+Sítio Pinhão|q|1470|-9115|-37121
+Sítio Serra Preta|q|1470|-9233|-37097
+Sítio Lagoa da Jurema|q|1566|-8651|-36348
+Sitio Boa Vista|q|872|-9223|-42813
+Sítio Boa Sorte|q|872|-9208|-42775
+Sítio Novo|n|2714|-19931|-44492
+Sítio Novo Horácio|n|3552|-23151|-46720
+Sitio Retiro 3|q|1520|-7960|-37593
+Sítio Barra|q|1520|-8006|-37622
+Sítio Cacimba Limpa|q|1520|-8125|-37752
+Sítio Cardoso|q|1520|-8031|-37720
+Sítio Comissário 1|q|1520|-8063|-37626
+Sítio Comissário 2|q|1520|-8066|-37623
+Sítio Jati|q|1520|-7940|-37617
+Sítio Lagoinha 1|q|1520|-8047|-37626
+Sítio Lagoinha 2|q|1520|-8053|-37622
+Sítio Lagoinha 3|q|1520|-8057|-37627
+Sítio Lajedo|q|1520|-7908|-37580
+Sítio Lajedo 2|q|1520|-7909|-37585
+Sítio Queimada Nova|q|1520|-7970|-37619
+Sítio Retiro 1|q|1520|-7963|-37607
+Sítio Retiro 2|q|1520|-7961|-37603
+Sítio Retiro de Cima|q|1520|-7955|-37594
+Sítio Riacho do Meio|q|1520|-8062|-37558
+Sítio Serra da Torre 1|q|1520|-8018|-37712
+Sítio Serra da Torre 2|q|1520|-8019|-37709
+Sítio Tamboril|q|1520|-8026|-37615
+Sítio Carvalho 1|q|1520|-8142|-37618
+Sítio Carvalho 2|q|1520|-8142|-37624
+Sítio Buenos Aires|q|1520|-8085|-37651
+Sítio Caldeirão|q|1520|-7956|-37630
+Sítio Lagoa Cercada|q|1520|-8015|-37677
+Sítio Santana|q|1520|-7960|-37603
+Sítio Serra da Torre|q|1520|-8084|-37661
+Sítio Vaca Morta|q|1520|-7977|-37610
+Sítio do Meio|q|608|-3172|-44213
+Sítio da Família Cruz|q|608|-2891|-44258
+Sitio do Meio|q|616|-3200|-44427
+Sítio Jacu|p|1118|-6071|-38039
+Sítio Boa Sorte|i|1618|-8058|-38668
+Sítio Pau de Leite|i|1618|-8037|-38689
+Sítio Posses|i|1618|-7980|-38797
+Sítio São Bento|i|1618|-8029|-38731
+Sítio Dendê|q|2075|-12835|-38929
+Sítio Bom Descanso|p|1145|-6035|-35879
+Sítio São Francisco do Castanhal|i|126|-3415|-68714
+Sítio Novo|i|87|-3953|-58917
+Sítio São Francisco Chavier|i|87|-4128|-58960
+Sítio da Silva Matos|i|87|-3951|-58926
+Sítio Cipó|i|87|-4006|-58959
+Sítio Flores|q|1546|-9065|-37164
+Sítio Lagoa Barro|q|1546|-9049|-37171
+Sítio Vamos Indo|q|1546|-8822|-37257
+Sítio Marinho|i|82|-3266|-57091
+Sítio Paraíso|i|82|-3287|-57048
+Sítio Terra Nova|q|1419|-6411|-37462
+Sítio São João|q|1392|-6712|-37762
+Sítio Baixio do Meio|q|1523|-7570|-39801
+Residencial Sítio das Rosas|n|3474|-23331|-46099
+Sítio Patos|i|1743|-10008|-36624
+Sítio Patos 2|i|1743|-10010|-36630
+Sítio Lagoa Rasa|q|1299|-6313|-37656
+Sítio Pau de Leite|q|1299|-6347|-37759
+Sítio Jornal|i|5282|-11523|-53475
+Sítio Pega|q|1177|-6118|-38201
+Sítio Barreiro|p|1313|-7593|-38183
+Sítio Coroa Vermelha|i|2165|-16345|-39028
+Sitio|q|488|-3857|-42814
+Sitio Mata da Chica|i|1303|-7299|-34888
+Sítio Batinga|i|1641|-8525|-37285
+Sítio Igrejinha|i|1641|-8598|-37289
+Sítio Sanharó|q|1641|-8807|-37251
+Sítio do Boqueirão|q|1641|-8797|-37217
+Sítio do Macaco|q|1641|-8801|-37211
+Sítio do Macaco 2|q|1641|-8803|-37206
+Sítio do Macaco 3|q|1641|-8805|-37203
+Sítio dos Dé|q|1641|-8775|-37228
+Sítio lopes|q|1641|-8790|-37207
+Sítio Cacimbinha|q|1584|-8062|-35466
+Sítio Novo|q|570|-3460|-45349
+Sitio São João|q|190|-1864|-48030
+Sítio Bandeira|i|1537|-8475|-37740
+Sítio Flor|i|1537|-8592|-37582
+Sítio Menes|i|1537|-8631|-37811
+Sítio Serra do Periquito|i|1537|-8650|-37832
+Sítio Peitudo 1|i|1541|-8799|-37870
+Sítio Peitudo 2|i|1541|-8788|-37871
+Sítio Peitudo 3|i|1541|-8792|-37851
+Sítio Volta|i|1541|-8757|-37702
+Sítio São João|i|1541|-8814|-37834
+Sítio Santa Rosa|i|116|-3777|-58920
+Sítio do Estado|n|3861|-20610|-49633
+Sítio Jardim|i|1405|-6626|-35083
+Sitio|i|1060|-5003|-40131
+Sítio Motorista|p|1397|-7073|-37153
+Sítio São José 5|i|1565|-9007|-40282
+Sítio Lambedor|q|1565|-8946|-40294
+Sítio Salobro|i|1631|-9110|-38126
+Sítio Comum|q|1210|-6219|-38447
+Sítio do Conde|n|1931|-11854|-37568
+Sítio Serra Verde|q|1683|-9542|-36573
+Sítio Sambaqui|q|1519|-8604|-35954
+Sítio São Paulo de Olivença|i|137|3188|-61260
+Sítio Mucambinho|n|1678|-9899|-36686
+Sítio Lages 2|q|1726|-9471|-37697
+Sítio Lages 3|q|1726|-9480|-37701
+Sítio Lages|q|1726|-9480|-37694
+Sítio Maracajá|q|1070|-3610|-39534
+Sítio Três Lagos|n|3297|-23443|-47080
+Sítio Poço Dantas|q|1703|-8922|-37826
+Sítio Boa Sombra|n|1703|-9134|-37737
+Sítio Cacimba do Gato|n|1710|-9544|-37278
+Sítio Canjirana|q|2114|-13931|-43441
+Sítio São Francisco|i|132|-2794|-67447
+Sítio São Sebastião|i|132|-2782|-67474
+Sítio São Roque|n|3398|-23178|-47833
+Sítio Recreio|n|3601|-20103|-47946
+Sítio Abelha|q|1506|-7902|-37677
+Sítio Brejo de Dentro|q|1506|-7902|-37670
+Sítio Gregório|i|1650|-9158|-37902
+Sítio Batuque|n|1650|-9249|-37940
+Sítio Cal|q|1650|-9318|-37863
+Sítio Cabaceira|q|1467|-8523|-41069
+Sítio Cabaceira-Araça|q|1467|-8525|-41065
+Sítio Triunfo|q|1467|-8505|-41085
+Sítio Pau Amarelo|n|1747|-9658|-36456
+Sítio Porteiras|n|1747|-9635|-36502
+Sítio Pinga|q|1330|-7180|-35628
+Sítio Mundo Novo|q|2207|-12017|-41628
+Sitio Ponte|i|1006|-4811|-40067
+Sitio do Meio|i|1006|-4810|-40067
+Sitio do Sousa|i|1006|-4847|-40112
+Sítio|i|544|-5581|-45693
+Sítio Ribeirão|i|544|-5477|-45558
+Sítio Baixio|q|1536|-9310|-36975
+Sítio Retiro 2|q|1536|-9319|-36938
+Sítio Retiro 3|q|1536|-9347|-36956
+Sítio Retiro 5|q|1536|-9268|-36933
+Sítio Retiro|q|1536|-9315|-36947
+Sítio Retiro 4|q|1536|-9272|-36941
+Sítio Luzia|n|1032|-5818|-39409
+Sítio Novo|q|2046|-11112|-41968
+Sítio Igarapé da Bala|i|145|3881|-59868
+Sítio Novo|i|505|-2665|-46617
+Sítio Novo - Hotel Fazenda e Agropecuária Águas Emendadas Ltda - Nuc. Rural Sarandy|o|5569|-15519|-47564
+Sítio Pôr do Sol (Gama)|o|5569|-15981|-48107
+Sítio São João - Chácara 34|o|5569|-15746|-47583
+Sítio Chã|i|1685|-9198|-37757
+Sítio Livramento|q|1640|-7829|-38106
+Sítio Águas Claras|q|1640|-7805|-38066
+Sitio da Familia Naturi|i|5303|-11063|-53277
+Sitio Chacal|i|1572|-8122|-38721
+Sítio Croatá|i|1572|-8211|-38804
+Sítio Saco|i|1572|-8031|-38760
+Sítio Chapada|q|1456|-7638|-37912
+Sítio Domingos Ferreira|q|1456|-7637|-37919
+Sítio da Conceição|n|1830|-10646|-38043
+Sítio Riachão 2|q|1603|-9095|-36777
+Sítio Riachão 1|q|1603|-9104|-36782
+Sítio Riachão 3|q|1603|-9082|-36799
+Sítio Campinas|i|123|-504|-64981
+Sítio Escondido|i|123|-541|-65067
+Sítio Grande Vitoria|i|123|-509|-65023
+Sítio Ilha de Nazaré 1|i|123|-406|-65034
+Sítio Oiticica|i|1507|-8309|-38645
+Sítio Olho D'Água|i|1507|-8307|-38605
+Condomínio Sítio Roseiral|n|2868|-19500|-44128
+Sítio dos Crioulos|q|3136|-20800|-41409
+Sítio Ponta da Serra|i|1484|-8374|-38014
+Sitio Cutia|q|1484|-8204|-38000
+Sítio Apertado|q|1484|-8151|-38001
+Sítio Baixas do Meio 1|q|1484|-8213|-37980
+Sítio Baixas do Meio 2|q|1484|-8223|-37982
+Sítio Baixas do Meio 3|q|1484|-8232|-37987
+Sítio Maxixe|q|1484|-8204|-37989
+Sítio Pinheira|q|1484|-8199|-38005
+Sítio São Caetano de Baixo|q|1484|-8202|-38003
+Sítio Teixeira|q|1484|-8195|-37995
+Sítio Baixas|q|1484|-8187|-37982
+Sítio Queimada Grande|q|1227|-5712|-35572
+Sitio Nova Jerusalem|i|75|-3360|-68009
+Sítio Velho|q|600|-2982|-44131
+Sítio Verde|n|4134|-25083|-54256
+Sítio Queimadas dos Felipe|q|1540|-7886|-37569
+Sítio dos Arrudas|i|520|-6190|-45356
+Sítio Lagoa da Onça|n|1713|-9515|-37175
+Sítio e Recreio Ipê Gleba II|n|3719|-23157|-48137
+Sítio e Recreio Primavera|n|3719|-23151|-48106
+Sítio e Recreio Recanto do Bosque|n|3719|-23177|-48144
+Sítio e Recreio Vale verde|n|3719|-23144|-48096
+Sítio e Recreios São João|n|3719|-23232|-48108
+Sítio Saco do Pereira|q|1075|-6435|-36646
+Sítio Rolas - Luciano|q|1718|-9321|-38016
+Sítio Batalha|i|1591|-8237|-36658
+Sítio São João|n|3485|-21860|-48968
+Sítio Grossos|q|1093|-6002|-35551
+Sítio Pavilhão|q|1093|-5985|-35542
+Sitio Casemiro|i|4945|-27524|-53626
+Sítio Barbosa|n|3632|-20687|-50034
+Sítio Pilãozinho|n|1690|-9911|-36220
+Sítio Copaoba|n|1688|-9080|-35264
+Sítio Agreste dos Pires|q|1490|-9046|-36533
+Sítio Lagoa do Arroz|q|1490|-9001|-36499
+Sítio Macuca|q|1490|-9036|-36533
+Sítio Curica|q|1490|-9002|-36501
+Sítio Medeia - Batinga|q|1490|-9049|-36530
+Sítio de Santana|q|2055|-11838|-38932
+Sítio Lagoa do Mato|q|1151|-6413|-38385
+Sítio Quati|q|1151|-6413|-38383
+Sítio de Zaza|q|2172|-12042|-38858

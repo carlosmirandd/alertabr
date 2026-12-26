@@ -1,0 +1,60 @@
+Cidade Nova|b|111|-3030|-59980|124935
+Novo Aleixo|b|111|-3051|-59966|102536
+Nova Cidade|b|111|-2998|-59980|73330
+Novo Mundo|b|4005|-25489|-49296|42073
+Nova Lima|b|5122|-20386|-54566|41131
+Nova Parnamirim|b|1110|-5887|-35208|60960
+Vila Nova|b|4931|-30117|-51201|32217
+Nova Descoberta|b|1596|-8005|-34928|28697
+Lagoa Nova|b|1163|-5825|-35212|35725
+Vila Nova|b|4447|-26284|-48907|32270
+Nova Brasília|b|2162|-12920|-38406|18746
+Nova Esperança|b|111|-3084|-60058|19326
+Novo Mondubim|b|949|-3808|-38585|18537
+Nova Petrópolis|b|3811|-23708|-46540|25585
+Novo Israel|b|111|-3027|-60012|17145
+Nova Esperança|b|2162|-12845|-38375|16376
+Novo Horizonte|b|2162|-12941|-38438|14985
+Nova Campo Grande|b|5122|-20471|-54701|20950
+Nova Suíssa|b|2309|-19933|-43977|14683
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Novo Buritizal|b|303|19|-51084|23750
+Cidade Nova|b|2162|-12965|-38486|13292
+Cidade Nova|b|4436|-26923|-48696|27827
+Cidade Nova|b|2309|-19889|-43925|13225
+Novo Horizonte|b|3560|-23143|-47000|23004
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Novo Horizonte|b|303|95|-51047|19697
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Novo Horizonte|b|882|-5112|-42746|15252
+Nova Esperança|b|1110|-5947|-35278|22993
+Vila Nova de Colares|b|3166|-20181|-40210|16721
+Nova América|b|3224|-22725|-43438|14623
+Nova Metrópole|b|934|-3771|-38657|19301
+Nova Sussuarana|b|2162|-12936|-38434|9815
+Novos Estados|b|5122|-20409|-54557|13165
+Nova Constituinte|b|2162|-12862|-38463|9368
+Cidade Nova|b|303|55|-51046|16103
+Nova Brasília|b|4447|-26340|-48873|14301
+Cidade Nova|b|1163|-5842|-35235|12894
+Nova Gameleira|b|2309|-19941|-43993|8563
+Jardim Nova Era|b|3224|-22761|-43502|12309
+Novo Horizonte|b|3166|-20217|-40246|13840
+Nova Aurora|b|3183|-22721|-43399|14264
+Nova Rússia|b|4186|-25084|-50179|15801
+Nova Rosa da Penha|b|3113|-20256|-40383|15075
+Nova Mirim|b|3726|-24023|-46500|15101
+Nova Cidade|b|3247|-22807|-43024|10656
+Novo Aarão Reis|b|2309|-19841|-43908|7517
+Nova Vista|b|2309|-19888|-43899|7478
+Cidade Nova|b|3353|-22917|-46555|17815
+Novo Horizonte|b|3700|-22757|-47680|13072
+Nova Descoberta|b|1163|-5827|-35198|10359
+Novo Horizonte|b|219|-1353|-48323|19579
+Cidade Nova|b|1754|-10890|-37071|10949
+Novo Glória|b|2309|-19905|-44014|6814
+Cidade Nova|b|3242|-22910|-43202|4745
+Nova Era|b|2663|-21711|-43422|11017
+Nova Granada|b|2309|-19942|-43969|6628
+Cidade Nova|b|4701|-29172|-51235|11667
+Novo Mundo|b|5316|-15623|-56198|13212

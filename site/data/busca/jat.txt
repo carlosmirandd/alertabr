@@ -1,0 +1,164 @@
+Jatiúca|b|1696|-9650|-35707|42466
+Jatobá|b|2239|-14897|-40881|12257
+Jatobá|b|1590|-9389|-40463|9731
+Conjunto Jatobá|b|2309|-20004|-44041|3270
+Jatobá|b|2309|-19992|-44054|3210
+Jatobá|b|1377|-7050|-37275|8695
+Jatobá|b|994|-3810|-38633|5202
+Jatobá|b|973|-5800|-38313|2014
+Jatuíra|b|204|-1985|-48949|564
+Vila Jatobá|b|999|-7382|-38755|617
+Jatuarana|b|12|-9418|-61982|352
+Jateí|b|5091|-27174|-53405|126
+Jatobá|b|1057|-3723|-40331|17
+Jatobá|d|3279|-21625|-50244
+Jatobá|p|2044|-9288|-40307
+Jatobá|p|508|-4982|-44043
+Jatobá|p|469|-4322|-44936
+Jataí Ty (Cantagalo)|i|4931|-30196|-51028
+Residencial Jatibela|n|3375|-22864|-47015
+Jatobá|p|1578|-8004|-40292
+Jatobá Novo|p|2642|-15305|-44182
+Jatobá|p|920|-5127|-39755
+Alto Jatobá|p|2854|-15904|-43097
+Jatobá|p|1618|-7875|-38926
+Jatobá|p|1177|-6124|-38140
+Jatequara|i|264|-3023|-55233
+Jatobá|p|632|-6658|-43547
+Sítio Jatobá|p|1055|-5713|-39416
+Assentamento Jatobá|p|1565|-9035|-40035
+Jatobá|p|2127|-10746|-40483
+Jatobá Ferrado|p|474|-6568|-42891
+Jatobá|p|1072|-4249|-40521
+Jataí Ty (Cantagalo) (Mbyá-Guarani)|i|5090|-30193|-51020
+Jatobal|p|433|-5445|-47647
+Jatobá|p|540|-5186|-45819
+Jatobá|p|1947|-13782|-41752
+Jatiucá|p|1606|-7890|-38198
+Jatobá|p|827|-6443|-40946
+Recanto dos Jatobás|n|3352|-22891|-48519
+Jatobazinho|p|663|-5198|-48064
+Jatuarana|i|109|-3124|-60918
+Jatobá|p|682|-5883|-41116
+Jatobá Medonho|p|704|-5192|-40965
+Morro do Jati|p|704|-5394|-41078
+Jatimane|q|2231|-13348|-39055
+Jatobá|i|475|-5681|-45525
+Jatobá|q|2642|-15472|-44364
+Jatobá|i|1588|-8298|-36801
+Jatobá|q|2060|-13774|-42232
+Jatobá|i|70|-10539|-69864
+Jatobá 2|q|1908|-10758|-39500
+Jatobá|q|1908|-10746|-39501
+Sítio Jati|q|1520|-7940|-37617
+Jatobá|n|3875|-23132|-47703
+Jatobá|i|5239|-10930|-58339
+Nova Jatobá|q|1944|-8923|-39866
+Jatobá|i|236|-6974|-51257
+Jatobá|i|5270|-10766|-53117
+Jatobá|q|589|-3239|-45174
+Jatobazeiro|i|1496|-8520|-39317
+Fazenda Jatobá 5|q|1496|-8266|-39305
+Fazenda Jatobá 1|q|1496|-8274|-39322
+Fazenda Jatobá 2|q|1496|-8274|-39317
+Fazenda Jatobá 3|q|1496|-8274|-39312
+Fazenda Jatobá 4|q|1496|-8268|-39308
+Fazenda Jatobá 6|q|1496|-8279|-39302
+Jatobá|q|1496|-8278|-39300
+Alto Jatobá|q|2117|-12773|-43203
+Jatobá|i|0|-12214|-62582
+Jatimane|q|2030|-13729|-39143
+Jatuatuba 2|i|164|-3509|-56890
+Jatimane|q|2212|-13543|-39098
+Jatobá|i|1828|-8565|-39341
+Jatobá|i|544|-5567|-45662
+Fazenda Jatobá|q|2084|-10999|-40538
+Jatobá|q|2084|-10744|-40485
+Jatobá|i|1507|-8304|-38802
+Jatimane|q|2099|-13693|-39045
+Jatapuzinho|i|142|601|-59222
+Jatobá|q|1175|-6023|-37611
+Alto Jatibocas|n|3133|-20003|-40888
+Jatobá|q|2095|-12640|-43194
+Jatobazinho|q|742|-8700|-42086
+Jatobazeiro|q|886|-9308|-42777
+Dos Jatobás|l|3303|-21612|-48231
+Jataroba|q|5552|-13502|-47192
+Jatobá|a|141|1924|-60797
+Chácaras Jatoba|o|3570|-22681|-47468
+Chácaras Jatobá II|o|3570|-22584|-47293
+Jataipeba|o|3139|-19454|-40065
+Jatapu - Entre Rios|a|142|804|-59429
+Jatuarana|a|50|-9877|-62345
+Jatobá 1|o|1477|-7644|-40518
+Jatobá 2|o|1477|-7646|-40519
+Jatobá|o|1039|-5012|-39087
+Fazenda Jatobá|o|1883|-14260|-41680
+Fazenda Jatobá|o|1578|-7802|-40168
+Assentamento Jatobá|o|922|-2975|-40937
+Jatobá I|o|920|-5127|-39755
+Jatobá II|o|920|-5127|-39758
+Jati|o|894|-6071|-39572
+Sítio Jatobá|o|894|-6048|-39221
+Jatobá d'Água|o|774|-4841|-42528
+Jatubarana 1|o|1609|-8653|-40051
+Jatubarana 2|o|1609|-8654|-40057
+Jatubarana 3|o|1609|-8676|-40044
+Jatubarana 4|o|1609|-8681|-40040
+Jatubarana 5|o|1609|-8682|-40060
+Jatubarana 6|o|1609|-8718|-40064
+Jatubarana 7|o|1609|-8789|-39850
+Jatobá|o|745|-3938|-42269
+Jatobá|o|509|-4223|-43181
+Sítio Jatobá|o|1073|-6738|-39182
+Sítio Jatobá I|o|1073|-6738|-39185
+Sítio Jatobá II|o|1073|-6740|-39188
+Jataí|o|3465|-20448|-48456
+Jatobá|o|465|-2963|-41884
+Jatobá|o|998|-3478|-40364
+Jatahy|o|3265|-22277|-43337
+Jatoba Ferrado|o|483|-3505|-45655
+Jatuarana|a|1092|-6012|-36458
+Jatobá dos Tavares|o|1923|-10443|-38529
+Jatobá|o|829|-3803|-41632
+Jatobá|o|622|-3237|-42452
+Sítio Jatobá I|o|1055|-5477|-39553
+Sítio Jatobá II|o|1055|-5713|-39416
+Sítio Jatobá|o|1262|-6756|-35592
+Jatobá|o|454|-4363|-43438
+Povoado Jatobá|o|559|-1981|-46000
+Comunidade Jatuarana|o|130|-5759|-63603
+Sítio Jatobá|o|1527|-7921|-37946
+Fazenda Jatobá|o|1885|-10534|-43998
+Assentamento Novo Jatobar|o|703|-3131|-41912
+Lagoa do Jataí|o|1950|-15514|-41204
+Jatobá|o|1870|-14988|-41173
+Jatobá|o|581|-6441|-43898
+Jatobá|o|960|-4470|-40363
+Jatobá|o|1035|-7532|-39165
+Jatobá I|o|1035|-7530|-39169
+Jatobá|o|2941|-21026|-45048
+Fazenda Jatobá|o|3278|-21002|-47458
+Jatobasinho|o|1554|-8004|-36490
+Jatobá|o|3884|-21416|-51509
+Sítio Jatobá|o|1455|-7163|-36865
+Jatobá|o|433|-5468|-47613
+Jatobá|o|604|-2716|-43435
+Jatobá|o|1046|-6313|-39782
+Jatobá|l|822|-7887|-43438
+Jatobá|o|2059|-14523|-42374
+Jataí|o|3064|-16439|-44982
+Sítio Jatobazinho|o|1484|-8258|-38025
+Jatobá|o|2974|-20325|-42176
+Fazenda Jatobá|o|3485|-21790|-48987
+Alto Jatobá|o|2879|-15906|-43092
+Jatobá|o|704|-5182|-40979
+Jatobá|o|2648|-17194|-44650
+Jatobá|o|736|-5642|-42931
+Jatobazinho|o|769|-4873|-42076
+Jatobazeiro|o|825|-8089|-42008
+Jatobá|o|2977|-16534|-44419
+Jatobá|o|2656|-17709|-44049
+Assentamento Jatobá|o|869|-7497|-42332
+Sítio Jatobá|o|1418|-7135|-36658
+Jatobazinho|o|2318|-18804|-45595

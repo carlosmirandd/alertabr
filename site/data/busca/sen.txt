@@ -1,0 +1,528 @@
+Senador Camará|b|3242|-22897|-43490|107267
+Nossa Senhora da Apresentação|b|1163|-5747|-35278|76177
+Senador Vasconcelos|b|3242|-22894|-43530|32296
+Senador Hélio Campos|b|138|2799|-60763|36731
+Nossa Senhora das Graças|b|111|-3105|-60019|14568
+Nossa Senhora da Conceição|b|1586|-7890|-34835|19701
+Nossa Senhora de Nazaré|b|1163|-5817|-35231|15052
+Nossa Senhora de Fátima|b|2309|-19937|-43906|9779
+Nossa Senhora das Graças|b|4685|-29939|-51148|14968
+Nossa Senhora das Graças|b|4701|-29214|-51191|13072
+Nossa Senhora de Fátima|b|4701|-29143|-51178|10782
+Nossa Senhora da Vitoria|b|1990|-14856|-39033|14631
+Nossa Senhora do Ó|b|1586|-7896|-34830|11070
+Nossa Senhora da Conceição|b|2309|-19936|-43915|5556
+Nossa Senhora do Rosário|b|4701|-29131|-51160|9627
+Nossa Senhora Aparecida|b|3067|-18906|-48267|8021
+Nossa Senhora das Graças|b|3067|-18871|-48278|7919
+Nossa Senhora Aparecida|b|111|-3128|-60031|5092
+Nossa Senhora de Lourdes|b|4701|-29168|-51161|8574
+Vila Nossa Senhora de Fátima|b|3836|-23952|-46404|9450
+Senador Nilo Coelho|b|1652|-9731|-36697|10476
+Nossa Senhora de Lourdes|b|2663|-21770|-43325|7589
+Nossa Senhora de Fátima|b|3221|-22810|-43434|11219
+Nossa Senhora da Aparecida|b|2309|-19931|-43917|4269
+Nossa Senhora da Saúde|b|4701|-29136|-51207|7438
+Nossa Senhora do Rosário|b|4559|-27580|-48619|8739
+Nossa Senhora Medianeira|b|4970|-29705|-53810|8912
+Nossa Senhora de Fátima|b|4970|-29695|-53817|8443
+Senhora das Graças|b|2315|-19941|-44192|6964
+NOSSA SENHORA DAS GRAÇAS|b|1509|-8296|-36045|6952
+Nossa Senhora de Fátima|b|2003|-14778|-39268|8435
+Nossa Senhora da Conceição|b|1622|-7987|-38282|9848
+Nossa Senhora das Dores|b|1509|-8286|-35969|5838
+Nossa Senhora do Rosário|b|4970|-29682|-53817|6220
+Nossa Senhora de Lourdes|b|4970|-29698|-53796|5844
+Senhora de Fátima|b|2315|-19938|-44173|4895
+Jardim Nossa Senhora de Fátima|b|3434|-23644|-46819|5816
+Senador Arnon de Melo|b|1652|-9722|-36647|5663
+Senhor dos Passos|b|2309|-19906|-43949|2513
+Nossa Senhora Aparecida|b|2239|-14816|-40858|4551
+Nossa Senhora do Sion|b|3519|-24158|-46769|6925
+Nossa Senhora do Perpétuo Socorro|b|4970|-29664|-53809|4988
+Nossa Senhora das Dores|b|4970|-29690|-53792|4935
+Nossa Senhora de Fátima|b|95|-6644|-69876|8927
+Nossa Senhora das Graças|b|4479|-26872|-48681|6066
+Nossa Senhora do Amparo|b|1648|-8126|-35290|5276
+Nossa Senhora Aparecida|b|3607|-20827|-49499|6871
+Nossa Senhora da Penha|b|3173|-20357|-40325|3325
+Nossa Senhora de Fátima|b|903|-4556|-37771|6227
+Nossa Senhora Aparecida|b|2802|-20748|-46608|5410
+Senhor dos Montes|b|2973|-21126|-44262|5689
+Nossa Senhora Aparecida|b|5219|-15642|-56049|2826
+Nossa Senhora da Salete|b|4385|-28689|-49338|4051
+Nossa Senhora Aparecida|b|3115|-19527|-40637|4612
+Nossa Senhora Aparecida|b|2389|-19797|-42148|5211
+Senhor do Bonfim|b|1722|-10289|-36570|5919
+Nossa Senhora de Fátima|b|281|-2921|-48946|5445
+Nossa Senhora das Graças|b|2558|-18847|-41950|3482
+Nossa Senhora de Fátima|b|2804|-18559|-46532|4008
+Nossa Senhora das Graças|b|2176|-12973|-39247|4514
+Nossa Senhora da Conceição|b|118|-5146|-60373|7532
+Nossa Senhora Aparecida|b|5203|-13658|-57883|5546
+Vila Nossa Senhora Aparecida|b|2309|-19824|-43968|1440
+Nossa Senhora da Penha|b|1622|-7991|-38299|4150
+Nossa Senhora Montserrat|b|817|-2916|-41725|3371
+Nossa Senhora do Rosário|b|2309|-19934|-43913|1333
+Nossa Senhora Aparecida|b|4367|-27396|-51204|5344
+Senai|b|4969|-29726|-52438|3314
+Nossa Senhora de Lourdes|b|903|-4579|-37775|3992
+Nossa Senhora das Graças|b|16|-8763|-63890|2024
+Nossa Senhora de Fátima|b|3112|-20834|-41112|2698
+Nossa Senhora da Conceição|b|3139|-19387|-40073|2714
+Senai|b|4864|-29692|-51487|3883
+Nossa Senhora Aparecida|b|5180|-20795|-51710|2902
+Nossa Senhora de Nazaré|b|119|-2637|-56728|3127
+Nossa Senhora de Fátima|b|2851|-20414|-42888|3757
+Nossa Senhora de Fátima|b|11|-10882|-61900|2626
+Nossa Senhora das Graças|b|924|-4365|-39329|3173
+Vila Nossa Senhora Aparecida|b|4388|-27299|-50579|3899
+Nossa Senhora das Graças|b|2804|-18574|-46521|2346
+Nossa Senhora de Fátima|b|4501|-26792|-48658|3959
+Nossa Senhora das Graças|b|2802|-20738|-46607|2636
+Nossa Senhora de Fátima|b|3260|-22433|-42975|2281
+Nossa Senhora da Salete|b|4299|-26232|-51063|3357
+Nossa Senhora da Conceição|b|3166|-20123|-40316|1480
+Nossa Senhora das Grotas|b|2044|-9431|-40519|1918
+Nossa Senhora de Fátima|b|1045|-4938|-37959|2864
+Nossa Senhora da Conceição|b|1007|-5096|-38373|2961
+Nossa Senhora Aparecida|b|2304|-21214|-43792|2324
+Nossa Senhora de Fátima|b|1622|-7980|-38289|2500
+Nossa Senhora de Fátima|b|1953|-10508|-39029|2892
+Nossa Senhora do Perpétuo Socorro|b|95|-6673|-69860|3548
+Nossa Senhora de Fátima|b|4419|-28695|-49301|2873
+Nossa Senhora do Carmo|b|99|-7522|-63020|2847
+Nossa Senhora de Fátima|b|5128|-19019|-57655|2427
+Nossa Senhora da Conceição|b|1953|-10515|-39003|2774
+Nossa Senhora do Rócio|b|4299|-26248|-51096|2883
+Nossa Senhora Aparecida|b|4032|-26083|-53057|2326
+Senador Teotônio Vilela|b|1652|-9744|-36659|1720
+Nossa Senhora da Penha|b|3112|-20842|-41108|1843
+Nossa Senhora Aparecida|b|3112|-20845|-41102|1816
+Nossa Senhora Salete|b|4359|-26761|-51004|2457
+Nossa Senhora da Penha|b|2456|-19525|-42631|2141
+Nossa Senhora de Lourdes|b|4367|-27392|-51227|2952
+Nossa Senhora Aparecida|b|2804|-18600|-46536|1750
+Parque Nossa Senhora das Graças|b|3345|-23279|-47662|2441
+Nossa Senhora da Penha|b|2044|-9420|-40514|1481
+Nossa Senhora de Lurdes|b|4010|-25767|-53063|2664
+Nossa Senhora do Carmo|b|2304|-21240|-43767|1856
+Nossa Senhora de Lourdes|b|4601|-26860|-52402|2469
+Nossa Senhora de Fátima|b|2805|-18935|-46989|2004
+Nossa Senhora Aparecida|b|3986|-25846|-52516|3341
+Nossa Senhora da Conceição|b|3125|-20646|-40510|1738
+Nossa Senhora de Fátima|b|2967|-19317|-46048|2556
+Nossa Senhora Aparecida|b|4463|-26112|-49799|2260
+Senhor Bom Jesus|b|4367|-27390|-51237|2571
+Nossa Senhora da Penha|b|2304|-21221|-43748|1685
+Nossa Senhora Aparecida|b|2842|-17338|-44951|2209
+Nossa Senhora Aparecida|b|9|-10761|-65319|2416
+Nossa Senhora do Perpétuo Socorro|b|208|-4270|-55983|1565
+Nossa Senhora Auxiliadora|b|112|-5802|-61286|2094
+Parque Nossa Senhora do Rosário|b|3191|-21750|-41343|966
+Nossa Senhora do Carmo|b|2456|-19527|-42627|1638
+Nossa Senhora de Fátima|b|90|-4883|-66902|2518
+Nossa Senhora de Fátima|b|713|-4839|-42170|2182
+Nossa Senhora de Fátima|b|108|-7255|-64792|2122
+Vila Nossa Senhora do Rosário|b|2309|-19910|-43906|526
+Nossa Senhora de Fátima|b|1057|-3664|-40383|1196
+Nossa Senhora Aparecida|b|4401|-27051|-50929|2283
+Senharão|b|978|-3503|-39583|1356
+Vila Nossa Senhora Das Graças|b|3352|-22898|-48500|1302
+N. Senhora Aparecida|b|5259|-13826|-56088|1736
+Vila Nossa Senhora Aparecida|b|3345|-23284|-47663|1738
+Nossa Senhora do Amparo|b|3182|-22385|-44113|1155
+Nossa Senhora de Aparecida|b|134|-2536|-57752|2506
+Nossa Senhora Aparecida|b|3056|-21684|-45268|1510
+Nossa Senhora Aparecida|b|95|-6645|-69835|1961
+Nossa Senhora da Conceição|b|2850|-19225|-44989|2012
+Nossa Senhora de Fátima|b|4355|-28264|-49169|1916
+Nossa Senhora de Fátima|b|913|-7315|-39299|1433
+Nossa Senhora das Graças|b|2389|-19747|-42133|1330
+Nossa Senhora Aparecida|b|1485|-8240|-35741|1495
+Nossa Senhora de Fátima|b|684|-7874|-45209|2544
+Nossa Senhora da Saúde|b|4794|-28860|-51896|2012
+Nossa Senhora Aparecida|b|4598|-27000|-51116|1497
+Nossa Senhora da Salete|b|4379|-27216|-52015|1279
+Nossa Senhora de Fátima|b|4440|-27441|-49617|1890
+Nossa Senhora da Penha|b|4807|-28401|-53915|1252
+Nossa Senhora de Fátima|b|116|-3884|-59083|1848
+Nossa Senhora de Fátima|b|5047|-29643|-50789|1462
+Nossa Senhora Aparecida|b|5296|-14819|-56424|2279
+Nossa Senhora da Penha|b|3134|-20342|-41530|1695
+Nossa Senhora de Fátima|b|4902|-28294|-53492|1463
+Nossa Senhora de Santana|b|3181|-22463|-43830|1075
+Nossa Senhora de Fátima|b|1412|-6875|-36934|2045
+Nossa Senhora de Fátima|b|2577|-19484|-46532|1733
+Nossa Senhora do Rosário|b|4959|-30258|-54925|1430
+Nossa Senhora de Fátima|b|2754|-17842|-40379|1442
+Nossa Senhora de Fátima|b|131|-3357|-64706|1068
+Nossa Senhora do Rosário|b|3234|-22403|-44255|1923
+Nossa Senhora de Fátima|b|5080|-28512|-50936|1117
+Nossa Senhora Aparecida|b|4629|-30100|-51730|1873
+Nossa Senhora de Fátima|b|2606|-20237|-43801|1156
+Nossa Senhora Consoladora|b|4785|-27877|-52232|1753
+Nossa Senhora da Paz|b|4794|-28855|-51870|1505
+Nossa Senhora de Fátima|b|998|-3532|-40336|1272
+Nossa Senhora de Nazaré|b|81|-974|-62921|1683
+Nossa Senhora da Conceição Aparecida|b|4611|-29801|-55741|990
+Nossa Senhora da Guia|b|749|-6801|-43015|1029
+Nossa Senhora da Conceição|b|982|-5613|-38771|1592
+Nossa Senhora Aparecida|b|4209|-25769|-53538|1513
+Nossa Senhora das Graças|b|3922|-25923|-53480|1502
+Jardim Nossa Senhora de Fátima|b|3870|-23359|-47868|772
+Nossa Senhora de Fátima|b|4415|-27177|-51494|1419
+Nossa Senhora do Bom Conselho|b|1492|-8148|-36370|1056
+Nossa Senhora de Lourdes|b|713|-4832|-42175|1078
+Jardim Nossa Sra. Aparecida|b|3677|-22779|-47153|776
+Nossa Senhora das Graças|b|883|-4594|-42865|1044
+Nossa Senhora das Graças|b|3049|-19574|-42637|852
+Nossa Senhora Auxiliador|b|2851|-20408|-42890|937
+Vila Nossa Senhora de Fátima|b|3352|-22869|-48452|672
+Nossa Senhora Aparecida|b|4415|-27188|-51496|1303
+Nossa Senhora Aparecida|b|4010|-25771|-53051|992
+Nossa Senhora da Penha|b|3115|-19519|-40652|690
+Nossa Senhora de Aparecida|b|80|-3575|-59129|980
+Nossa Senhora do Carmo|b|928|-7046|-39279|1172
+Nossa Senhora do Carmo|b|4385|-28659|-49447|546
+Nossa Senhora do Rosário|b|112|-5809|-61288|877
+Nossa Senhora do Rosário|b|2842|-17319|-44909|849
+Nossa Senhora de Fátima|b|2842|-17336|-44938|838
+Nossa Senhora Aparecida|b|4539|-26959|-50426|1319
+Nossa Senhora de Fátima|b|2304|-21239|-43774|613
+Nossa Senhora das Graças|b|4355|-28284|-49145|944
+Nossa Senhora de Lourdes|b|5508|-17313|-48284|962
+Nossa Senhora de Fátima|b|999|-7386|-38782|850
+Nossa Senhora dos Navegantes|b|4962|-29082|-53214|1447
+Nossa Senhora da Conceição|b|1474|-8375|-35451|1177
+Senador Francisco Menezes Pimentel|b|1050|-4338|-40157|860
+Nossa Senhora de Lourdes|b|4446|-27179|-51519|912
+Nossa Senhora de Lourdes|b|1795|-10217|-37432|812
+Senzala|b|1330|-7293|-35604|1099
+Nossa Senhora da Piedade|b|2850|-19230|-45009|875
+Nossa Senhora dos Navegantes|b|4785|-27884|-52235|1096
+Nossa Senhora do Carmo|b|194|-1892|-55112|1109
+Nossa Senhora de Fátima|b|986|-7592|-39277|875
+Nossa Senhora das Graças|b|2883|-20225|-42645|1152
+Nossa Senhora de Oliveira|b|5080|-28493|-50933|633
+Nossa Senhora de Aparecida|b|198|-2169|-56742|1250
+Nossa Senhora Aparecida|b|81|-990|-62909|982
+Vila Nossa Senhora de Fátima|b|3056|-21692|-45241|577
+Nossa Senhora da Penha|b|4730|-28633|-53614|631
+Nossa Senhora de Fátima|b|5215|-13665|-59790|920
+Nossa Senhora Auxiliadora|b|117|-2620|-60950|952
+Nossa Senhora de Fátima|b|4237|-25827|-53480|986
+Nossa Senhora de Fátima|b|4601|-26884|-52421|591
+Nossa Senhora Aparecida|b|4747|-29245|-51866|785
+Nossa Senhora Auxiliadora|b|917|-4337|-38873|661
+Nossa Senhora de Fátima|b|990|-6522|-39524|758
+Nossa Senhora de Fátima|b|85|-2967|-57582|733
+Nossa Senhora das Graças|b|2003|-14793|-39296|349
+Nossa Senhora Aparecida|b|4956|-27775|-52808|978
+Nossa Senhora Aparecida|b|4563|-28326|-49183|830
+Nossa Senhora Aparecida|b|1028|-7835|-39072|963
+Nossa Senhora do Carmo|b|1056|-3357|-40466|1020
+Nossa Senhora da Conceição|b|3263|-22216|-43702|434
+Nossa Senhora do Amparo|b|1056|-3352|-40458|881
+Nossa Senhora das Graças|b|952|-4049|-39447|880
+Nossa Senhora do Rosário|b|952|-4050|-39453|878
+Nossa Senhora do Rosário|b|4494|-27080|-53170|652
+Jardim Nossa Senhora Aparecida|b|3335|-20950|-48489|369
+Nossa Senhora de Fátima|b|1474|-8377|-35446|612
+Senador Dinarte de Medeiros Mariz|b|1075|-6431|-36647|728
+Nossa Senhora de Fátima|b|2917|-19314|-47525|594
+Nossa Senhora Aparecida|b|4475|-27221|-50973|734
+Nossa Senhora Consoladora|b|4836|-28207|-51534|471
+Nossa Senhora Aparecida|b|894|-6083|-39464|389
+Nossa Senhora de Lourdes|b|2577|-19504|-46547|489
+Nossa Senhora de Lurdes|b|4333|-26961|-49378|644
+Nossa Senhora Aparecida|b|5151|-22562|-55155|691
+Nossa Senhora de Fátima|b|4696|-29313|-51500|392
+Nossa Senhora Aparecida|b|4433|-26231|-50782|575
+Nossa Senhora Aparecida|b|3121|-18369|-40830|418
+Nossa Senhora da Glória|b|3112|-20867|-41107|193
+Nossa Senhora de Fátima|b|951|-3749|-40808|437
+Nossa Senhora de Lourdes|b|4185|-25717|-53766|455
+Jardim Nossa Senhora Lourdes|b|3263|-22250|-43704|249
+Nossa Senhora dos Navegantes|b|3292|-22785|-48135|599
+Nossa Senhora das Graças|b|4299|-26193|-51042|232
+Nossa Senhora de Lourdes|b|4583|-28514|-49454|514
+Nossa Senhora dos Navegantes|b|916|-3023|-41142|277
+Nossa Senhora Auxiliadora|b|962|-4818|-38817|295
+Nossa Senhora Aparecida|b|2630|-18955|-49456|137
+Nossa Senhora Aparecida|b|4185|-25718|-53774|266
+Nossa Senhora Aparecida|b|3038|-19234|-42095|373
+Nossa Senhora das Dores|b|2917|-19308|-47524|244
+Nossa Senhora das Graças|b|3292|-22930|-48157|353
+Nossa Senhora das Graças|b|4579|-28833|-49838|355
+Nossa Senhora Aparecida|b|5029|-29348|-52968|342
+Nossa Senhora Aparecida|b|5061|-29441|-49908|274
+Nossa Senhora da Piedade|b|5296|-14814|-56415|233
+Nossa Senhora Aparecida|b|5065|-27615|-52850|318
+Nossa Senhora Aparecida|b|4836|-28208|-51539|159
+Nossa Senhora do Livramento|b|1071|-3317|-40554|181
+Nossa Senhora do Carmo|b|4648|-29121|-51553|79
+Nossa Senhora de Fátima|b|23|-10405|-65324|117
+Nossa Senhora de Fátima|b|4699|-28265|-51690|222
+Nossa Senhora de Lourdes|b|4828|-29488|-54688|136
+Nossa Senhora Aparecida|b|4828|-29506|-54684|124
+Nossa Senhora Aparecida|b|4451|-27763|-50339|38
+Nossa Senhora Aparecida|b|4316|-27079|-52985|109
+Nossa Senhora dos Navegantes|b|5091|-27164|-53412|109
+Nossa Senhora da Saúde|b|5001|-27776|-51610|92
+Nossa Senhora Aparecida|b|2470|-20402|-44347|84
+Nossa Senhora Aparecida|b|5192|-16855|-53033|82
+Nossa Senhora da Conceição|b|3203|-22708|-42861|9
+Nossa Senhora das Neves|b|3809|-23890|-46331|2
+Nossa Senhora do Livramento|d|1416|-7049|-34903
+Senhora das Dores|d|2304|-21196|-43642
+Nossa Senhora da Luz|d|1620|-8041|-35100
+Senhora do Carmo|d|2604|-19513|-43373
+Senador Melo Viana|d|2456|-19496|-42634
+Nossa Senhora do Ó|d|1543|-8440|-35017
+Nossa Senhora da Penha|d|3207|-21277|-41788
+Senador Carlos Jereissati|d|1018|-3889|-38611
+Nossa Senhora da Aparecida|d|4222|-23209|-51374
+Sentinela|d|2321|-17093|-43991
+Senador Mourão|d|2483|-17805|-43418
+Nossa Senhora de Fátima|d|3135|-18906|-40171
+Nossa Senhora da Candelária|d|3940|-23161|-50253
+Nossa Senhora Aparecida do Chumbo|d|5272|-15909|-57015
+Nossa Senhora das Graças|d|3134|-20384|-41538
+Nossa Senhora do Carmo|d|1592|-8240|-35421
+Nossa Senhora de Fátima|d|4836|-28471|-51572
+Senhora do Socorro|d|2435|-19137|-43152
+Nossa Senhora de Fátima|d|5116|-22084|-56599
+Nossa Senhora Aparecida|d|3924|-22964|-50269
+Nossa Senhora da Aparecida|d|3254|-22032|-42791
+Nossa Senhora da Penha|d|3995|-24715|-53250
+Nossa Senhora do Livramento|d|1006|-4992|-39980
+Nossa Senhora do Remédio|d|3771|-23548|-45964
+Nossa Senhora de Fátima|d|4984|-27819|-53750
+Nossa Senhora do Caravagio|d|4483|-28662|-49468
+Nossa Senhora da Saúde|d|4803|-28337|-51685
+Senhor Bom Jesus dos Gramados|d|4121|-26382|-52616
+Nossa Senhora Aparecida|d|5070|-29178|-52893
+Senhora da Penha|d|2530|-19103|-42146
+Senhora da Glória|d|2949|-18453|-44172
+Nossa Senhora dos Navegantes|d|4770|-27299|-52683
+Comunidade Nossa Senhora de Fátima|p|111|-3012|-60168
+Vila Nossa Senhora Aparecida|p|1590|-9253|-40427
+Nossa Senhora do Carmo|p|4436|-26965|-48760
+Nossa Senhora das Graças|p|151|-1751|-49061
+Nossa Senhora de Fátima|p|5370|-17666|-48706
+Nossa Senhora Auxiliadora|p|2611|-22390|-45429
+Comunidade Nossa Senhora do Perpétuo Socorro|p|131|-3316|-64687
+Comunidade Nossa Senhora de Fátima|p|101|-3258|-60265
+Comunidade Nossa Senhora de Lourdes|p|114|-3550|-58103
+Vila Senhora Bom Remédio|p|153|-2025|-48538
+Comunidade Nossa Senhora Aparecida - Beira Rio|n|3824|-23188|-45926
+Nossa Senhora Aparecida|p|5105|-23153|-55196
+Senador Paula Pessoa|p|1050|-4245|-40066
+Nossa Senhora de Fátima|p|214|-1980|-47523
+Nossa Senhora Aparecida|p|254|-4274|-55611
+Nossa Senhora da Conceição|q|303|290|-50715
+Nossa Senhora do Perpétuo Socorro|p|269|-2000|-47902
+Nossa Senhora Aparecida|p|201|-3556|-49025
+Nossa Senhora do Garimpo|i|264|-2324|-55196
+Nossa Senhora do Garimpo II|i|264|-2314|-55201
+Comunidade Nossa Senhora Aparecida|p|122|-2674|-59532
+Nossa Senhora do Rosário|q|2880|-19797|-44020
+Nossa Senhora do Livramento|q|5316|-15633|-56110
+Chácara Nossa Senhora Aparecida|n|3851|-23643|-46306
+Comunidade Nossa Senhora de Nazaré do Arumã|p|84|-4735|-62151
+Comunidade Nossa Senhora da Conceição|p|115|-2184|-56780
+Comunidade Nossa Senhora da Conceição|p|92|-3094|-59786
+Nossa Senhora Auxiliadora|p|5140|-23166|-54519
+Nossa Senhora da Guia|p|1349|-6956|-34880
+Loteamento Nossa Senhora do Amparo|n|3182|-22400|-44093
+Nossa Senhora de Fátima|q|151|-1718|-48888
+Nossa Senhora de Nazaré Rio Itacuruçá Alto|q|151|-1871|-48925
+Nossa Senhora de Nazaré Rio Itacuruçá Médio|q|151|-1864|-48927
+Nossa Senhora do Bom Remédio|q|151|-1765|-48873
+Nossa Senhora do Rio Acacu|q|151|-1728|-48885
+Vila Nossa Senhora Aparecida|n|2857|-22202|-45902
+Nossa Senhora de Nazaré|q|182|-2224|-49412
+Nossa Senhora da Penha|q|3164|-18545|-39957
+Nossa Senhora do Desterro dos Dois Irmãos|q|308|107|-51200
+Sentada|q|508|-4873|-44047
+Nossa Senhora Aparecida / Correnteza|i|102|-3142|-58912
+Nossa Senhora de Fátima I|i|109|-3348|-60538
+Vila Sena|p|2274|-17722|-42287
+Nossa Senhora da Conceição Mirindeua|q|223|-1884|-48495
+Nossa Senhora das Graças|q|223|-1896|-48564
+Residencial Nossa Senhora Aparecida|n|826|-7096|-41468
+Senhor do Bonfim|p|320|-8665|-49448
+Nossa Senhora Aparecida Owapu|i|5198|-15338|-52839
+Nossa Senhora Auxiliadora|i|5198|-15252|-52909
+Nossa Senhora da Guadalupe|i|5198|-15421|-52936
+Nossa Senhora da Guia|i|5198|-15357|-52848
+Nossa Senhora das Graças|i|5198|-15418|-52933
+Nossa Senhora de Fátima|i|5198|-15451|-52860
+Nossa Senhora de Aparecida|i|129|-4226|-69816
+Comunidade Nossa Senhora de Fátima|i|129|-4305|-69890
+Nossa Senhora de Nazaré do Itaboca|i|93|-4142|-63325
+Nossa Senhora do Itaboca|i|93|-3875|-63787
+Nossa Senhora do Perpétuo Socorro|p|295|947|-51997
+Nossa Senhora Aparecida Varrivento|i|114|-3853|-57873
+Nossa Senhora de Nazaré|i|114|-3680|-57077
+Senhora de Nazaré|i|114|-3866|-57174
+Nossa Senhora do Perpétuo Socorro|q|153|-1535|-48483
+Nossa Senhora do Perpétuo Socorro da Montanha|q|153|-1535|-48490
+Nossa Senhora do Rosário|q|541|-3422|-44338
+Nossa Senhora Auxiliadora|i|125|388|-67298
+Nossa Senhora da Assunção|i|125|231|-69853
+Nossa Senhora de Nazaré|i|125|-256|-66903
+Nossa Senhora de Fátima do Crauateua|q|276|-1555|-47726
+Nossa Senhora Aparecida|q|276|-1507|-47434
+Nossa Senhora das Graças|q|232|-2083|-55240
+Nossa Senhora das Graças (Paraná de Baixo)|q|232|-1898|-55513
+Nossa Senhora Aparecida|i|212|-3261|-56564
+Residencial Nossa Senhora Santana|n|1821|-10729|-37800
+Senegal|i|70|-10576|-69971
+Nossa Senhora da Conceicão da África|q|2189|-12465|-38502
+Nossa Senhora de Fátima|q|2377|-17510|-42599
+Nossa Senhora de Fátima|n|3875|-23156|-47663
+Condomínio Nossa Senhora das Graças|n|3715|-21025|-48017
+Nossa Senhora do Livramento|q|203|-1163|-47473
+Nossa Senhora de Nazaré|i|126|-3548|-69150
+Nossa Senhora da Conceição|q|202|-1412|-51651
+Nossa Senhora das Graças|q|202|-1411|-51651
+Nossa Senhora do Livramento|q|202|-1675|-51922
+Nossa Senhora do Perpétuo Socorro|q|202|-1411|-51647
+Nossa Senhora do Perpétuo Socorro do Auto Pucuruí|q|202|-1566|-51672
+Nossa Senhora de Lourdes|i|82|-3317|-57018
+Conjunto Nossa Senhora do Carmo|n|1763|-10485|-37095
+Nossa Senhora do Carmo Igarapé Ponte|q|207|-1640|-47402
+Nossa Senhora do Perpétuo Socorro da Montanha|q|207|-1669|-47368
+Nossa Senhora de Nazaré|i|124|-2992|-67824
+Nossa Senhora de Fátima|a|1590|-9108|-40737
+Senador Mansueto de Lavor|a|1590|-9039|-40291
+Nossa Senhora da Saúde|i|107|-2760|-67006
+Nossa Senhora da Conceição|q|190|-1796|-48000
+Nossa Senhora da Conceição 2|q|190|-1804|-48021
+Nossa Senhora do Perpétuo Socorro|q|190|-1791|-48051
+Nossa Senhora da Conceição Curuperê|q|190|-1791|-47994
+Nossa Senhora da Conceição Ipanema|q|190|-1718|-47951
+Nossa Senhora das Graças Vila do Cravo|q|190|-1774|-48034
+Nossa Senhora das Graças|i|116|-3884|-58679
+Bairro da Senhorinhas 1|n|3563|-23957|-47051
+Bairro da Senhorinhas 2|n|3563|-23958|-47067
+Senhorinhas|n|3563|-23942|-47049
+Nossa Senhora de Fátima|i|5153|-20368|-56137
+Nossa Senhora das Graças Vila do Cravo|q|179|-1780|-48055
+Senhor do Bonfim|q|1256|-7006|-35775
+Nossa Senhora do Perpétuo Socorro|n|5323|-16721|-49433
+Nossa Senhora de Fátima|i|84|-4389|-62072
+Nossa Sra do Carmo do Lago Genipapo|i|84|-4915|-62531
+Nossa Senhora Aparecida|i|132|-2726|-67506
+Senhôzinho|n|5103|-20405|-52891
+Nossa Senhora de Fátima|i|77|-4383|-62074
+Nossa Senhora dos Navegantes|n|2363|-19749|-50112
+Nossa Senhora de Nazaré - A|i|81|-974|-62920
+Nossa Senhora de Nazaré - B|i|81|-974|-62919
+Nossa Senhora do Rosário|q|2608|-15102|-44098
+Nossa Senhora de Fátima|i|1691|-9061|-35731
+Nossa Senhora|i|5202|-14228|-53042
+Nossa Senhora Aparecida|i|5202|-14324|-53023
+Nossa Senhora Maria Nossa Mãe|i|5202|-14309|-52998
+Nossa Senhora de Fátima|i|113|-2792|-64866
+Chácara Nossa Senhora Aparecida|o|5569|-16011|-48181
+Comunidade Nossa Senhora de Fátima - Itapeti|o|5569|-15929|-47399
+Nossa Senhora dos Remédios|n|3771|-23544|-45943
+Loteamento Nossa Senhora da Piedade|n|1651|-9672|-36307
+Nossa Senhora de Lourdes|n|4483|-28661|-49512
+Comunidade Nossa Senhora do Livramento|i|128|-2946|-58568
+Senra|n|3022|-20994|-43542
+Senegal|i|53|-10583|-69974
+Nossa Senhora de Fátima|n|2982|-20691|-46351
+Nossa Senhora Aparecida Xavante|i|5265|-15233|-53847
+Morro Nossa Senhora da Penha|n|5568|-15440|-49020
+Nossa Senhora da Guia|i|5227|-15555|-53904
+Nossa Senhora de Fátima|q|3083|-17510|-42600
+Senhor Bom Jesus dos Castores|n|3650|-20635|-49332
+Nossa Senhora do Rosário|a|1588|-8397|-36855
+Nossa Senhora de Fátima|o|882|-5269|-42730
+Nossa Senhora Aparecida|q|5396|-17290|-49373
+Nossa Senhora Aparecida|n|2987|-18408|-41334
+Nossa Senhora da Conceição|a|1795|-10188|-37703
+Nossa Senhora Aparecida|a|1795|-10114|-37412
+Nossa Senhora da Boa Hora|a|1795|-10210|-37636
+Senhor do Bonfim|n|1443|-6688|-35421
+Nossa Senhora da Conceição I|a|1609|-8821|-39917
+Nossa Senhora da Conceição II|a|1609|-8828|-39918
+Nossa Senhora Aparecida|a|460|-4851|-46906
+Sentinela do Imbé|o|3191|-21871|-41609
+Nossa Senhora Aparecida|a|518|-6799|-47016
+Nossa Senhora Aparecida|a|484|-4849|-46905
+Senhor do Bonfim|a|2173|-11159|-44675
+Senhor do Bonfim|a|1806|-9976|-37465
+Senhor do Bonfim|a|1684|-10136|-36710
+Chácara Nossa Senhora de Aparecida|o|3570|-22563|-47271
+Nossa Senhora da Conceição|a|648|-6629|-46480
+Nossa Senhora Auxiliadora|a|1873|-12918|-40700
+Nossa Senhora Aparecida|a|1791|-10118|-37789
+Senhor do Bonfim|a|1246|-6945|-35514
+Nossa Senhora Santana|a|1799|-10578|-36698
+Comunidade Nossa Senhora do Bom Remédio|o|151|-1808|-49087
+Comunidade Nossa Senhora do Perpetuo Socorro|o|151|-1790|-49108
+Nossa Senhora da Conceição|a|1122|-5387|-37626
+Fazenda Nossa Senhora da Conceição|o|3843|-21176|-47932
+Fazenda Nossa Senhora do Carmo|u|5125|-18731|-52602
+Fazenda Senhor Jesus|o|2680|-21196|-45037
+Nossa Senhora do Ó 1|o|1543|-8446|-35047
+Nossa Senhora da Penha (Rodovia Lúcio Meira)|o|3207|-21210|-41727
+Nossa Senhora Aparecida|a|1775|-10228|-37215
+Comunidade Nossa Senhora de Aparecida|o|234|-1889|-56146
+Comunidade Nossa Senhora do Perpétuo Socorro|o|101|-3178|-59932
+Seneville|o|2548|-20160|-48978
+Fazenda Nossa Senhora da Conceição|o|2851|-20356|-42800
+Senador|o|613|-3942|-45602
+Sentada|o|613|-4134|-45703
+Nossa Senhora Aparecida|o|4849|-28346|-52178
+Senhora da Serra|o|2967|-19454|-46029
+Assentamento Nossa Senhora da Glória|o|1795|-10155|-37739
+Senharol|o|1795|-10195|-37558
+Fazenda Nossa Senhora do Carmo|o|2189|-12465|-38474
+Nossa Senhora do Carmo|o|1609|-8934|-39899
+Nossa Senhora das Gracas|o|1908|-10698|-39587
+Nossa Senhora de Fátima 1|o|1489|-8483|-35609
+Nossa Senhora de Fátima 2|o|1489|-8487|-35608
+Nossa Senhora do Carmo|o|3119|-20343|-40997
+Fazenda Nossa Senhora das Graças|o|1664|-9904|-36238
+Sentada|o|665|-4348|-45448
+Comunidade Senhor do Bom Fim|o|116|-3768|-59035
+Bairro das Senhorinhas|o|3563|-23991|-47052
+Sítio Nossa Senhora das Graças|o|3563|-23895|-47089
+Fazenda Nossa Senhora dos Prazeres|o|1980|-14027|-39466
+Nossa Senhora do Perpétuo Socorro|o|304|-645|-51635
+Nossa Senhora da Conceição|o|1805|-10894|-38158
+Fazenda Nossa Senhora Aparecida - Estrada para o Jacarandá|o|1974|-14812|-39601
+Fazenda Nossa Senhora Aparecida|o|3358|-23752|-48639
+Senador Dantas|o|3673|-24607|-47821
+Senhora Santana|o|1583|-8089|-39593
+Senhora Aparecida|o|2223|-14258|-39403
+Sítio Nossa Senhora da Glória|o|4281|-23781|-52891
+Nossa Senhora Aparecida|o|2246|-20382|-42486
+Fazenda Nossa Senhora Aparecida|o|2396|-22072|-45119
+Fazenda Nossa Senhora de Fátima|o|2396|-22031|-45186
+Fazenda Nossa Senhora Aparecida - Pesqueiro|o|5121|-19346|-54182
+Fazenda Nossa Senhora|o|2665|-21249|-46538
+Senra / Cunhas|o|3022|-20988|-43558
+Nossa Senhora Aparecida|o|2236|-13054|-39312
+Nossa Senhora do Carmo|o|2236|-13051|-39337
+Sengo|o|2477|-22504|-45334
+Nossa Senhora Aparecida I|o|4581|-26620|-50617
+Nossa Senhora Aparecida II|o|4581|-26616|-50631
+Nossa Senhora Aparecida III|o|4581|-26617|-50627
+Nossa Senhora do Pilar|o|2516|-22110|-45907
+Recanto Nossa Senhora Aparecida|o|3882|-22840|-46662
+Sengo|o|2858|-22107|-44957
+Nossa Senhora dos Navegantes|o|4625|-27307|-52331
+Nossa Senhora Aparecida|o|2503|-21046|-43181
+Fazenda Nossa Senhora Aparecida|o|344|-9412|-49858
+Fazenda Nossa Senhora|o|5327|-14823|-47725
+Nossa Senhora de Fátima|o|3734|-23293|-48043
+Vila Sene|o|3839|-20659|-49962
+Vila Nossa Senhora Aparecida|o|2458|-21598|-43282
+Senadinho|o|4592|-27959|-49868

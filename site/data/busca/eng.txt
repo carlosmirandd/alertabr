@@ -1,0 +1,483 @@
+Engenho de Dentro|b|3242|-22902|-43296|42826
+Engenho Novo|b|3242|-22909|-43269|39424
+Engenho da Rainha|b|3242|-22863|-43294|24188
+Engenheiro Luciano Cavalcante|b|949|-3777|-38490|21779
+Engenho Velho de Brotas|b|2162|-12988|-38501|20225
+Engenho Velho da Federação|b|2162|-13001|-38496|19862
+Engenho Novo|b|3331|-23488|-46887|25172
+Engenhoca|b|3222|-22871|-43094|16700
+Engomadeira|b|2162|-12949|-38457|8581
+Engenho do Meio|b|1596|-8056|-34943|9849
+Engenho Pequeno|b|3224|-22751|-43425|11822
+Engenho do Mato|b|3222|-22936|-43003|12866
+Engenheiro Leal|b|3242|-22874|-43325|5200
+Engenheiro Belford|b|3249|-22806|-43378|11398
+Engordadouro|b|3560|-23158|-46926|10767
+Engenho Ilha|b|1495|-8247|-34984|13708
+Engenho Pequeno II|b|3247|-22851|-43052|7737
+Engenho do Roçado|b|3247|-22884|-42977|6694
+Engenho Maranguape|b|1586|-7920|-34842|9143
+Engenho Velho|b|1552|-8103|-35004|6123
+Centro de Engenheiro Pedreira|b|3209|-22678|-43609|11199
+Engenho Nogueira|b|2309|-19887|-43979|2359
+Engenho Braun|b|4377|-27095|-52656|4710
+Engenho da Praia|b|3211|-22314|-41724|3135
+Engenho Pequeno|b|3247|-22844|-43039|1906
+Engenho Velho|b|3434|-23662|-46862|1950
+Engenheiro Neiva|b|3475|-22773|-45169|2462
+Engenho Grande|b|3255|-22863|-42388|2352
+Engenheiro Gutierrez|b|4064|-25522|-50660|1749
+Engenho Velho|b|3203|-22727|-42807|766
+Do Engenho|b|80|-3581|-59137|786
+Vila Engenho Nogueira|b|2309|-19890|-43985|193
+Vila Engracia|b|3393|-21135|-48995|321
+Engenheiro D'Água|b|3499|-23793|-45356|215
+Engenho Novo|b|2810|-18547|-42565|263
+Engenheiro Schmidt|d|3823|-20868|-49310
+Engenheiro Passos|d|3237|-22499|-44674
+Engenho Velho|d|4379|-27233|-52201
+Engenho|b|3833|-23763|-45783
+Engenheiro Correia|d|2782|-20348|-43772
+Engenheiro Ávidos|d|1289|-6979|-38451
+Engenho do Ribeiro|d|2322|-19573|-45305
+Engenheiro Dolabela|d|2321|-17469|-44009
+Engenheiro João Tomé|d|972|-4599|-40635
+Engenheiro Rômulo Campos|d|2027|-10665|-39749
+Engenheiro Schnoor|d|2280|-17157|-42082
+Engenheiro José Lopes|d|1055|-5680|-39434
+Engenheiro Balduíno|d|3618|-20684|-49691
+Engenheiro Pontes|d|2051|-13125|-39435
+Engenho Velho|d|915|-7044|-38705
+Engenheiro Franca|d|2222|-13244|-39760
+Engenheiro Maia|d|3515|-24037|-49099
+Engenho Velho|d|5302|-15765|-56063
+Engenho Novo|d|2702|-21815|-43003
+Engenheiro Luiz Englert|d|5035|-28034|-52273
+Engenho|d|3045|-19682|-43763
+Engenho Grande|d|4607|-28207|-52128
+Engenho Muribequinha|p|1552|-8156|-35003
+Engenho Castelo|p|1495|-8302|-35097
+Engenho das Lages|n|5569|-16042|-48256
+Engenho d'Água|p|501|-4877|-43096
+Engenho|p|174|-1059|-46704
+Engenho d'Água|p|3475|-22860|-45182
+Engenho|p|2604|-19631|-43159
+Engenho da Serra|p|2680|-21301|-45150
+Engenho Boa Cica|p|1543|-8425|-35045
+Engenho Canto|p|1543|-8523|-35032
+Engenho Dourado|p|1543|-8421|-35057
+Engenho Jenipapo|p|1543|-8519|-35087
+Engenho Macaco|p|1543|-8417|-35051
+Engenho Sibiro do Mato|p|1543|-8456|-35127
+Engenho São Paulo|p|1543|-8509|-35096
+Engenho Timboassu 3|p|1543|-8357|-35191
+Engenho Novo|p|1465|-7887|-35041
+Engenho|p|476|-2816|-42962
+Engenho Planalto 1|p|1585|-7895|-35089
+Engenho Camivozinho|p|1579|-8564|-35649
+Engenho Bela Vista|p|1579|-8664|-35635
+Engenho Beleza|p|1579|-8779|-35634
+Engenho Campinas 2|p|1579|-8712|-35677
+Engenho Coiceiro|p|1579|-8620|-35609
+Engenho Esperança 1|p|1579|-8691|-35638
+Engenho Esperança 2|p|1579|-8689|-35616
+Engenho Herval|p|1579|-8701|-35652
+Engenho Humaitá|p|1579|-8691|-35678
+Engenho Jaqueira|p|1579|-8651|-35646
+Engenho Lajedo|p|1579|-8698|-35664
+Engenho Monte Pio|p|1579|-8753|-35628
+Engenho Pau Sangue|p|1579|-8702|-35622
+Engenho Riachão 1|p|1579|-8673|-35661
+Engenho Serra Azul|p|1579|-8541|-35658
+Engenho União 1|p|1579|-8600|-35662
+Engenho dos Belém|p|971|-4395|-40758
+Engenho Buenos Aires|p|1480|-8879|-35245
+Engenho Propriedade|p|1625|-8562|-35101
+Engenho Rosarinho|p|1625|-8575|-35124
+Engenho Trapiche Velho|p|1625|-8600|-35099
+Engenho Campanha|p|1598|-8537|-35289
+Engenho Segredo|p|1598|-8481|-35418
+Engenho Bálsamo da Freira|p|1511|-8699|-35789
+Engenho Harmonia 2|p|1511|-8667|-35671
+Engenho Ouricuri|p|1511|-8671|-35710
+Engenho Ousadia|p|1511|-8642|-35692
+Engenho Tabaiaré 1|p|1511|-8703|-35701
+Engenho Ajudante|p|1574|-7688|-35205
+Engenhos|p|3498|-24639|-47500
+Engenho Florescente 1|p|1469|-8746|-35489
+Engenho Privilégio|p|1469|-8725|-35505
+Engenho Diamante|p|1515|-7551|-35051
+Engenho Santa Cruz|p|1632|-8723|-35316
+Engenheiro Valente|p|5548|-16512|-48835
+Bairro do Engano|p|3603|-24008|-47158
+Engenho Limão|p|1594|-8859|-35979
+Engenheiro Taveira|n|3298|-21151|-50502
+Engenho Machado|p|1557|-8598|-35542
+Engenho Porto Seguro|p|1649|-8840|-35591
+Engenho Caixa d'Água|p|1553|-8742|-35831
+Engenho Guerra|p|1553|-8761|-35817
+Fazenda Engenho Velho|n|2902|-19841|-43815
+Engenho do Matapi|q|308|64|-51221
+Vila do Engenho|n|102|-3164|-59151
+do Engenho Tabatinga|q|1543|-8350|-35045
+Engenho|p|1827|-13297|-41810
+Jardim do Engenho|n|3622|-22949|-47291
+Engenho|p|2551|-15173|-43117
+Engenho|q|166|-2735|-49671
+Engenho Mundo Novo|q|1494|-8630|-37084
+Engenho de Baixo do Pati|n|2183|-12685|-38629
+Engenheiro Azaury|n|3936|-24494|-53568
+Engenho da Ponte|q|1888|-12644|-38863
+Engenho Novo do Vale do Iguape|q|1888|-12588|-38849
+Engenho da Cruz|q|1888|-12610|-38831
+Engenho da Praia|q|1888|-12643|-38870
+Engenho da Vitória|q|1888|-12649|-38944
+Engenho|q|2173|-10707|-44274
+Engenho da Raiz Mangalô|q|1934|-12248|-38808
+Engenho Velho|n|3405|-22480|-47413
+Engenho Siqueira|q|1632|-8748|-35102
+Conjunto Residencial Engenheiro José Monte Sobral|n|1785|-10789|-37159
+Engenho Central|n|3206|-21768|-42184
+Engenho Mundo Novo|q|1256|-6938|-35628
+Engenho|q|3032|-18391|-43492
+Engenho Siqueira|q|1599|-8662|-35150
+Engenho Novo|q|643|-2810|-44935
+Engenheiro Serra|n|3535|-23117|-48730
+Engenho|q|235|-1528|-47249
+Engenho Novo|q|235|-1528|-47249
+Engenho|q|453|-2328|-44603
+Engenho|q|470|-2951|-44333
+Engenho do Meio|q|569|-1977|-44753
+Engenho|n|2823|-19907|-45070
+Engenho|q|3430|-24526|-48069
+Engenho|q|3064|-16401|-44855
+Engenho de São João|q|2180|-12708|-39046
+Engenhoca|q|2180|-12668|-38973
+Engenho|i|2174|-12829|-39512
+de Engole|q|502|-2021|-44622
+Engenho Serra|a|1648|-8048|-35227
+Engenho II|q|5383|-13798|-47447
+Engenho Velho|q|2312|-16957|-42407
+Engenho Velho|q|2538|-16991|-42362
+Engenho do Lago|q|598|-1889|-44646
+Engenho Irrigação|o|1552|-8111|-35045
+Engenho Macujé 1|o|1552|-8153|-35083
+Engenho Macujé 2|o|1552|-8156|-35085
+Engenho Macujé 3|o|1552|-8148|-35044
+Engenho Megaípe 1|o|1552|-8205|-35050
+Engenho Megaípe 2|o|1552|-8205|-35054
+Engenho Pedra Lavada|o|1552|-8165|-35063
+Engenho Rico|o|1552|-8214|-35055
+Engenho São Salvador 1|o|1552|-8189|-35067
+Engenho São Salvador 2|o|1552|-8194|-35062
+Engenho Cachoeirinha|u|1648|-8229|-35275
+Engenho da Serra|l|2973|-21342|-44495
+Engenho Pereirinha|a|1530|-8618|-35350
+Engenho Ubu|a|1551|-7693|-34927
+Engenho d'Água|a|1777|-11475|-37543
+Engenho Condado|l|1585|-7889|-35168
+Engenho Ora 3|l|1585|-7890|-35171
+Engenho Burahem|o|1495|-8271|-35112
+Engenho Cachoeira Tapada|o|1495|-8256|-35263
+Engenho Coimbra|o|1495|-8207|-35119
+Engenho Jacobina|o|1495|-8221|-35138
+Engenho Jacobina 1|o|1495|-8205|-35096
+Engenho Matas|o|1495|-8237|-35116
+Engenho Mato Grosso|o|1495|-8241|-35098
+Engenho Novo|o|1495|-8275|-35054
+Engenho Pantorra|o|1495|-8277|-35133
+Engenho Pau Santo 1|o|1495|-8240|-35079
+Engenho Pau Santo 2|o|1495|-8241|-35070
+Engenho Sacambu|o|1495|-8259|-35114
+Engenho Sebastopol|o|1495|-8289|-35096
+Engenho Serraria|o|1495|-8349|-35023
+Engenho Universo|o|1495|-8296|-35123
+Engenho Bom Destino|l|1579|-8673|-35601
+Engenho Piau-Pena Branca|l|1579|-8595|-35656
+Engenho Pirangi 2|l|1579|-8670|-35614
+Engenho Itamata Mirim|o|1648|-8119|-35224
+Engenho Jussara 1|o|1648|-8146|-35229
+Engenho Jussara 2|o|1648|-8152|-35221
+Engenho da Serra|o|941|-7132|-39579
+Engenho da Serra 1|o|941|-7134|-39576
+Engenho da Serra 2|o|941|-7135|-39570
+Engenho da Serra 3|o|941|-7139|-39569
+Engenho Vicente Campelo|l|1598|-8515|-35307
+Engenho Novo 1|o|1539|-7878|-35043
+Engenho Novo 2|o|1539|-7878|-35033
+Engenho Novo 3|o|1539|-7882|-35026
+Engenho Pitanga|o|1539|-7891|-34997
+Engenho Harmonia|l|1511|-8672|-35696
+Engenho Califórnia|o|1620|-8004|-35142
+Engenho Cavaco|o|1620|-8053|-35075
+Engenho Oiteiro de Pedro - Teirão|o|1620|-8058|-35189
+Engenho Poço da Anta 1|o|1620|-8082|-35164
+Engenho Poço da Anta 2|o|1620|-8078|-35162
+Engenho Poço da Anta 3|o|1620|-8081|-35159
+Engenho Santa Rosa|o|1620|-8042|-35068
+Engenho Teirão 1|o|1620|-8062|-35190
+Engenho Teirão 2|o|1620|-8051|-35186
+Engenho Velho|o|2176|-13037|-39309
+Engenho Pitu|u|1592|-8220|-35346
+Engenho|o|469|-4194|-44989
+Engenho Amazonas|o|1543|-8361|-35110
+Engenho Arimbi|o|1543|-8447|-35095
+Engenho Belém|o|1543|-8378|-35164
+Engenho Bertioga|o|1543|-8394|-35117
+Engenho Cachoeira|o|1543|-8426|-35118
+Engenho Crauassu - Açude da Usina|o|1543|-8384|-35100
+Engenho Diamante|o|1543|-8488|-35158
+Engenho Dois Mundos|o|1543|-8384|-35148
+Engenho Massangana|o|1543|-8361|-35016
+Engenho Mirador|o|1543|-8399|-35099
+Engenho Pindoba|o|1543|-8465|-35087
+Engenho Providência|o|1543|-8332|-35129
+Engenho Santa Rosa 1|o|1543|-8466|-35114
+Engenho Santa Rosa 2|o|1543|-8462|-35109
+Engenho Sibirozinho|o|1543|-8450|-35136
+Engenho Tapera|o|1543|-8433|-35081
+Engenho Água Fria 1|o|1543|-8468|-35049
+Engenho Água Fria 2|o|1543|-8452|-35045
+Engenho Capricho|l|1469|-8760|-35604
+Engenho Piranji|l|1469|-8764|-35454
+Engenho Barrinha|l|1647|-7664|-35278
+Engenho Morojozinho|l|1647|-7667|-35260
+Engenho de Serra|o|2973|-21332|-44518
+Engenho Velho|o|3523|-24020|-48869
+Engenho Vermelho|l|1632|-8740|-35303
+Fazenda Engenho|o|3069|-16519|-47096
+Engano I|o|1039|-4930|-39111
+Engenho Novo 1|o|1533|-7524|-35022
+Engenho Novo 2|o|1533|-7533|-35021
+Engenho Pedra|o|1533|-7519|-35029
+Engenho d'Água|o|2782|-20276|-43608
+Engenho d'Água Capanema|o|2782|-20219|-43600
+Engenho das Lages|o|5535|-16056|-48207
+Engenho da Lagoa|o|1943|-12704|-39126
+Engenho Braço do Meio|o|1522|-8472|-35303
+Engenho Califórnia|o|1522|-8445|-35231
+Engenho Irmandade|o|1522|-8438|-35289
+Engenho Massauassu Grande|o|1522|-8256|-35266
+Engenho Paraguassu|o|1522|-8356|-35199
+Engenho Pilão|o|1522|-8316|-35355
+Engenho Timboassu 1|o|1522|-8345|-35183
+Engenho Timboassu 2|o|1522|-8355|-35193
+Engenho Três Braços|o|1522|-8427|-35238
+Engenho Catorze|o|1585|-7898|-35152
+Engenho Itaburair|o|1585|-7896|-35139
+Engenho Mussurepe|o|1585|-7926|-35101
+Engenho Ora 1|o|1585|-7879|-35176
+Engenho Ora 2|o|1585|-7878|-35182
+Engenho Planalto|o|1585|-7899|-35095
+Engenho Brejo|o|1573|-8158|-35166
+Engenho Caraúna|o|1573|-8166|-35111
+Engenho Cumaru 1|o|1573|-8181|-35162
+Engenho Cumaru 2|o|1573|-8171|-35163
+Engenho Javunda|o|1573|-8160|-35141
+Engenho São Brás|o|1573|-8217|-35078
+Engenho Timbó 1|o|1573|-8112|-35156
+Engenho Timbó 2|o|1573|-8116|-35164
+Engenho Várzea de Una|o|1573|-8088|-35182
+Engenho Barra Azul - Assentamento Serra dos Quilombos|o|1579|-8585|-35692
+Engenho Barra do Dia|o|1579|-8587|-35591
+Engenho Bongosto|o|1579|-8644|-35552
+Engenho Campinas 1|o|1579|-8716|-35677
+Engenho Caprichinho|o|1579|-8738|-35608
+Engenho Capricho|o|1579|-8758|-35602
+Engenho Catuama A|o|1579|-8660|-35601
+Engenho Cumaru|o|1579|-8539|-35602
+Engenho Diamante|o|1579|-8691|-35617
+Engenho Esperança|o|1579|-8694|-35636
+Engenho Fanal da Luz|o|1579|-8732|-35587
+Engenho Fertilidade 1|o|1579|-8547|-35609
+Engenho Fertilidade 2|o|1579|-8553|-35607
+Engenho Flor do Una|o|1579|-8632|-35615
+Engenho Monte Pio 1|o|1579|-8753|-35622
+Engenho Monte Pio 2|o|1579|-8750|-35633
+Engenho Pendanga|o|1579|-8565|-35683
+Engenho Poco|o|1579|-8617|-35580
+Engenho Proteção|o|1579|-8680|-35630
+Engenho Riachão 2|o|1579|-8674|-35664
+Engenho Santa Fé|o|1579|-8639|-35562
+Engenho Sumidouro|o|1579|-8727|-35643
+Engenho Tombador|o|1579|-8641|-35664
+Engenho União 2|o|1579|-8599|-35661
+Engenho Vista Alegre|o|1579|-8607|-35636
+Engenho Penedinho|l|1638|-7752|-35131
+Engenho Boa Vista|o|1636|-7560|-35350
+Engenho do Belém|o|971|-4396|-40759
+Engenho|o|2950|-21409|-43678
+Engenho Araguari|o|1480|-8859|-35348
+Engenho Araticum 1|o|1480|-8819|-35292
+Engenho Araticum 2|o|1480|-8829|-35257
+Engenho Bom Futuro|o|1480|-8852|-35318
+Engenho Bom Futuro 1|o|1480|-8836|-35334
+Engenho Bom Jardim|o|1480|-8853|-35294
+Engenho Camarão|o|1480|-8839|-35300
+Engenho Camocim|o|1480|-8856|-35304
+Engenho Campo Verde|o|1480|-8803|-35343
+Engenho Cerâmica|o|1480|-8830|-35175
+Engenho Jindai|o|1480|-8859|-35259
+Engenho São Domingo|o|1480|-8851|-35387
+Engenho|o|2775|-20722|-44619
+Engenho Seco|o|3012|-20076|-44118
+Engenho Brejão 1|o|1489|-8562|-35741
+Engenho Brejão 2|o|1489|-8553|-35735
+Engenho Mágico 1|o|1489|-8567|-35702
+Engenho Mágico 2|o|1489|-8567|-35700
+Engenho Pará|o|1489|-8559|-35725
+Engenho Aratangi|o|1625|-8517|-35145
+Engenho Camaragibe|o|1625|-8582|-35190
+Engenho Carneiros|o|1625|-8528|-35157
+Engenho Castelo|o|1625|-8641|-35256
+Engenho Conceição de Quilebras|o|1625|-8588|-35251
+Engenho Floresta|o|1625|-8644|-35138
+Engenho Gindaí|o|1625|-8648|-35217
+Engenho Jaciro Alto|o|1625|-8596|-35169
+Engenho Jaciro Baixo|o|1625|-8600|-35152
+Engenho Jardim 1|o|1625|-8521|-35199
+Engenho Jardim 2|o|1625|-8482|-35192
+Engenho Jardim 3|o|1625|-8523|-35196
+Engenho Piaba|o|1625|-8505|-35178
+Engenho Tinoco|o|1625|-8641|-35121
+Engenho Velho|o|972|-4621|-40811
+Fazenda Engenho Central|o|3715|-21076|-48011
+Engenho Brejo|o|1472|-7605|-35209
+Engenho Cueiras|o|1472|-7629|-35245
+Engenho Ribeiro Grande|o|1472|-7609|-35262
+Engenho Tupa|o|1472|-7675|-35218
+Engenho Vazante|o|1472|-7643|-35255
+Engenho Bela Vista|o|1548|-7438|-35201
+Engenho Boa Vista|o|1548|-7422|-35213
+Engenho Jardim 1|o|1548|-7405|-35154
+Engenho Jardim 2|o|1548|-7406|-35149
+Engenho Jardim 3|o|1548|-7408|-35151
+Engenho Jardim 4|o|1548|-7413|-35193
+Engenho Monte Carmelo|o|1548|-7486|-35099
+Engenho Recreio|o|1548|-7425|-35228
+Engenho Aripibu|o|1598|-8433|-35323
+Engenho Brejo|o|1598|-8546|-35326
+Engenho Progresso|o|1598|-8476|-35444
+Engenho Rainha dos Anjos|o|1598|-8467|-35369
+Engenho Riqueza|o|1598|-8420|-35360
+Engenho Santa Cruz|o|1598|-8531|-35332
+Engenho Segredo 2|o|1598|-8471|-35418
+Engenho São Félix|o|1598|-8575|-35278
+Engenho Boa Vista 1|o|1511|-8699|-35744
+Engenho Boa Vista 2|o|1511|-8598|-35781
+Engenho Guariba|o|1511|-8637|-35773
+Engenho Jardim|o|1511|-8726|-35708
+Engenho Limão|o|1511|-8733|-35679
+Engenho Rochedo 1|o|1511|-8693|-35698
+Engenho Rochedo 2|o|1511|-8692|-35704
+Engenho Santa Cruz 1|o|1511|-8685|-35781
+Engenho Santa Cruz 2|o|1511|-8685|-35777
+Engenho São João 1|o|1511|-8670|-35798
+Engenho São João 2|o|1511|-8671|-35796
+Engenho Tabaiaré 2|o|1511|-8708|-35715
+Engenho Cacicule|o|1574|-7717|-35206
+Engenho Teimoso|o|1574|-7698|-35246
+Engenho Grande|o|664|-3464|-44833
+Engenho Jatiuca|o|1381|-7255|-35101
+Engenho Novo|o|1381|-7287|-35154
+Sítio Engenho Novo|o|1381|-7284|-35174
+Engenho Cachoeira|o|1592|-8231|-35405
+Engenho Mocoto|o|1592|-8187|-35327
+Engenho Serra Grande|o|1592|-8209|-35326
+Engenho Tabocas|o|1592|-8262|-35358
+Engenho Constituinte|o|1469|-8682|-35443
+Engenho Curupaiti|o|1469|-8785|-35585
+Engenho Fernando Vieira 1|o|1469|-8801|-35611
+Engenho Fernando Vieira 2|o|1469|-8807|-35604
+Engenho Fernando Vieira 3|o|1469|-8809|-35602
+Engenho Florescente 2|o|1469|-8750|-35493
+Engenho Milharal|o|1469|-8651|-35470
+Engenho Souza|o|1469|-8761|-35518
+Engenho Poço Comprido|o|1647|-7684|-35404
+Vila Engenho Central|o|457|-3851|-46033
+Engenho Cipó|o|1632|-8738|-35289
+Engenho Cocauzinho|o|1632|-8796|-35328
+Engenho Coqueiro 1|o|1632|-8768|-35260
+Engenho Coqueiro 2|o|1632|-8770|-35283
+Engenho Duas Bocas|o|1632|-8736|-35237
+Engenho Novo|o|4370|-27431|-51643
+Engenho Amolar|o|1581|-8764|-36008
+Engenho Velho|o|4415|-27175|-51442
+Sítio Engenho|o|1703|-9132|-37802
+Engenho Barredo|o|2622|-20462|-44969
+Engenho Cachoeirinha|o|1599|-8657|-35261
+Engenho Paquevira|o|1599|-8708|-35183
+Engenho São Manoel|o|1599|-8723|-35160
+Engenho Vinagre|o|1476|-7736|-35096
+Engenho Campinas|o|1617|-8860|-35234
+Engenho Serra d'Água do Tanque 1|o|1617|-8852|-35192
+Engenho Serra d'Água do Tanque 2|o|1617|-8857|-35196
+Engano|o|474|-6603|-43223
+Bairro do Engenho|o|3603|-24178|-47371
+Engenho Guloso|o|1474|-8347|-35427
+Engenho Guloso 1|o|1474|-8308|-35437
+Engenho Riachão do Sul|o|1474|-8414|-35462
+Engenho Velho|o|2824|-19240|-47295
+Alto do Engenho|o|1307|-7112|-35099
+Engenho|o|2210|-13519|-42597
+Fazenda Engenho|o|2210|-13522|-42609
+Engenho Antas 1|o|1530|-8611|-35317
+Engenho Antas 2|o|1530|-8618|-35314
+Engenho Espírito Santo|o|1530|-8655|-35355
+Engenho Oncinha|o|1530|-8644|-35331
+Engenho PA Dona|o|1530|-8637|-35371
+Engenho Pacas|o|1530|-8560|-35429
+Engenho Pontable|o|1530|-8585|-35396
+Engenho Mata Limpa|o|1621|-7646|-35517
+Assentamento Engenho d'Água|o|1777|-11475|-37542
+Engenho|o|2093|-12013|-40692
+Engenho da Serra|o|2617|-22352|-44788
+Engenho|o|5538|-14450|-47510
+Engenho Bom Conselho|o|1593|-8258|-35433
+Engenho Maracujá|o|1593|-8263|-35391
+Engenho Mombuca 1|o|1593|-8254|-35445
+Engenho Mombuca 2|o|1593|-8265|-35457
+Sítio Engenho Rede Grande|o|1593|-8310|-35403
+Engenho de Serra|o|2373|-20750|-45398
+Engenho União|o|1513|-7998|-35251
+Engenho Mangue|o|1612|-8774|-35952
+Engenho Serra Grande|o|1612|-8839|-35901
+Engenho Bento 1|o|1557|-8497|-35494
+Engenho Bento 2|o|1557|-8495|-35491
+Engenho Bento 3|o|1557|-8496|-35489
+Engenho Berlim|o|1557|-8546|-35537
+Engenho Bom Gosto 1|o|1557|-8643|-35542
+Engenho Bom Gosto 2|o|1557|-8647|-35542
+Engenho Colombo|o|1557|-8619|-35544
+Engenho Ribingudo|o|1557|-8632|-35567
+Comunidade Engenho Velho|o|5252|-15773|-56144
+Engenho Veneza|o|1649|-8790|-35652
+Engenho da Bilia|o|2557|-18551|-43694
+Engenho Gruta Funda|o|1481|-8625|-35795
+Engenho Novo|o|2188|-13078|-39370
+Engenho Barra Nova|o|1553|-8722|-35746
+Engenho Fervedouro|o|1553|-8761|-35854
+Engenho Flor do Bosque 1|o|1553|-8732|-35782
+Engenho Flor do Bosque 2|o|1553|-8729|-35770
+Engenho Gulandi|o|1553|-8686|-35814
+Engenho Morcego|o|1553|-8753|-35841
+Engenho Pindoba|o|1553|-8772|-35790
+Engenho São Bento|o|1553|-8706|-35767
+Engenho Urucu|o|1553|-8779|-35822
+Engenho Várzea Velha|o|1553|-8751|-35826
+Engenho Ilha de Flores|o|1517|-8505|-35523
+Engenho Capoeira do Rei|o|1709|-8968|-35687
+Engenho Amor a Pátria|o|1571|-8865|-35715
+Engenho Oriental|o|1571|-8845|-35700
+Engenho Taboca|o|1571|-8831|-35704
+Condomínio Engenho Velho|o|3757|-21606|-47875
+Engenho Velho|o|4700|-28156|-54053
+Engenho Velho|o|2048|-13421|-41654
+Sítio Engenho Velho|o|1317|-7352|-38373
+Engenheiro Hermílio|o|3374|-23604|-48449
+Engenho dos Fernandes|o|2305|-20305|-43154
+Engano dos Porém|o|845|-6954|-41458
+Engenho|o|2386|-20853|-43635
+Engenho|o|2256|-22194|-44705
+Engenho|o|2393|-19059|-43087
+Engenho Velho|o|4874|-28481|-52507

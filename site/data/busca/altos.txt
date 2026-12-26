@@ -1,0 +1,28 @@
+Altos|b|3331|-23500|-46919|2343
+Altos do Coxipó|b|5219|-15628|-56026|1414
+Altos do Itapiracó|b|633|-2523|-44187|1759
+Altos da Glória|b|5275|-15237|-59344|1905
+Altos da Glória|b|5080|-28494|-50949|1652
+Altos da Viação Férrea|b|4788|-29410|-50865|1221
+Altos da Alegria|b|4793|-30138|-51347|469
+Altos do Higienópolis|b|3393|-21116|-48966|332
+Altos da Esperança|b|5001|-27769|-51599|296
+Altos de Anhembi|b|3292|-22794|-48138|79
+Altos Verdes|d|1764|-10377|-37610
+Altos de Galópolis|n|4701|-29240|-51134
+Condomínio Altos da Colina|n|3570|-22705|-47427
+Altos da Boa Vista|n|3502|-23081|-47255
+Residencial Altos de Itu|n|3539|-23385|-47301
+Altos de Baixo|p|4350|-28463|-49730
+Altos da Liberdade|n|3692|-23722|-47435
+Parque Altos da Serra|n|4897|-29879|-50284
+Chácaras Altos da Primavera|n|3431|-23040|-47300
+Altos dos Negros|n|3239|-22678|-44148
+Altos dos Paulos|n|1668|-9498|-37384
+Altos|o|501|-4902|-43274
+Sítio Altos|o|941|-7120|-39449
+Altos da Baixa do Frio|l|1808|-11041|-37766
+Altos Verdes|o|1762|-9607|-37846
+Sítio Altos|o|1040|-6216|-39210
+Sítio Altos I|o|1040|-6214|-39210
+Altos|o|735|-8786|-44410

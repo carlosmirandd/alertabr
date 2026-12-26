@@ -1,0 +1,56 @@
+Pestana|b|3654|-23539|-46801|12226
+Vila dos Pescadores|b|3416|-23924|-46404|9894
+Pescaria|b|1696|-9541|-35628|2579
+dos Pescadores|b|189|-8278|-49263|902
+Vila dos Pescadores|b|3175|-23037|-44179|87
+Pesqueiro|d|4864|-29815|-51383
+Pessoa Anta|d|954|-3342|-40992
+Vila dos Pescadores|p|174|-854|-46603
+Pescoço|p|1722|-10149|-36367
+Comunidade de Pescadores Boa União|p|121|-1547|-60174
+Comunidade de Pescadores Barreirão|p|513|-1305|-44991
+Vila dos Pescadores - Plataforma|p|1528|-8777|-38548
+Vila do Pesqueiro|p|280|-659|-48487
+Pesqueiro|p|925|-4448|-38955
+Peso Duro|p|433|-5588|-47523
+Pescaria|p|1988|-13756|-39095
+Pesqueiro Olhos d'Água|n|3539|-23241|-47385
+Vila Pescadores|p|36|-9078|-63308
+Pessegueiro|p|2858|-22161|-44964
+Pessegueiro|p|2732|-20357|-44005
+Vila dos Pescadores|n|3733|-21343|-49736
+Pesqueiro|q|222|-2569|-49497
+Pesquerão|i|210|-7140|-58205
+Pesqueiro|q|2738|-15181|-43133
+Pesqueiro do Apiaí|n|3669|-23586|-48615
+Vila dos Pescadores|n|3776|-22926|-50000
+Vila dos Pescadores / Marina Grandes Lagos|n|3324|-21238|-49941
+Pessegueiro|n|4413|-26401|-53505
+Recanto do Pescador|n|5462|-15411|-50957
+Vila dos pescadores|n|2518|-21766|-42412
+Pesqueiro|o|4949|-31880|-52253
+Loteamento Pesqueiro da Serra|l|5111|-20464|-55484
+Pessegueiro|o|2611|-22399|-45501
+Pescocinho|l|1684|-10118|-36543
+Comunidade de Pescadores do Castanho|o|234|-1586|-55970
+Pessegueiro|o|3609|-21569|-46965
+Pessegueiros 01|o|2523|-22786|-46259
+Pessegueiros 02|o|2523|-22794|-46246
+Pesqueiro de Cima|o|4601|-26795|-52464
+Pesqueiros Rio Mogi|o|3721|-21808|-47512
+Pesqueiro|o|2243|-11261|-43108
+Vila dos Pescadores|o|5560|-14488|-49092
+Pescoço de Felix|o|1862|-14966|-40535
+Comunidade de Pescadores Porto 55 Goiabeira|o|4039|-24215|-54314
+Comunidade de Pescadores Ponta do Rela|o|513|-1483|-44952
+Comunidade de Pescadores Congos|o|632|-6690|-43732
+Pesqueiro do Rio Miranda|o|5106|-20750|-56095
+Pescocinho 2|o|1684|-10106|-36543
+Sítio Pesqueiro II|o|2126|-14558|-42640
+Pessegueiro|o|2349|-22337|-45726
+Vila dos Pescadores Pedra Preta|o|3983|-22701|-51568
+Pesqueiro Coroné|o|2840|-22467|-45536
+Loteamento Pesqueiro do Sucuriú|o|5141|-19626|-52431
+Recanto dos Pescadores|o|5107|-22243|-52755
+Vila dos Pescadores|o|3887|-21292|-49793
+Vila dos Pescadores|o|2350|-18500|-49502

@@ -1,0 +1,15 @@
+Laticínios|b|2754|-17841|-40332|1653
+Laticínio|b|4151|-25629|-53342|915
+Latão|p|1049|-7098|-39759
+Lataia|p|298|2282|-51663
+Latu|i|5247|-10904|-53278
+Latunde|i|33|-12672|-60744
+Vila da Lata|q|4606|-31709|-54377
+Lata|o|665|-4384|-45163
+Sítio Latão de Cima|o|1049|-7102|-39772
+Sítio Latão de Cima 1|o|1049|-7103|-39769
+Sítio Latão de Cima 2|o|1049|-7108|-39766
+Sítio Latão de Cima 3|o|1049|-7107|-39763
+Sítio Latão de Cima 4|o|1049|-7112|-39768
+Sítio Latão de Cima 5|o|1049|-7113|-39769
+Assentamento Latadas|o|780|-8370|-41565

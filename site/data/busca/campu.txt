@@ -1,0 +1,4 @@
+Jardim Campus Elizius|b|5219|-15624|-56079|971
+Campus Universitário|b|2044|-9419|-40483|271
+Campus UFMG|b|2309|-19873|-43967
+Campú|i|61|-7448|-73655

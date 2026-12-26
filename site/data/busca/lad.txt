@@ -1,0 +1,52 @@
+Ladeira|b|978|-3510|-39584|4674
+Lado da União|b|4355|-28284|-49177|2826
+Nova Ladário|b|5150|-19009|-57595|2070
+Parque da Ladeira|b|231|-4255|-49948|1215
+Ladeira Grande|d|995|-3976|-38707
+Vila Ladeira Vermelha|d|270|-6363|-51305
+Ladeira do Padre Inácio|p|1888|-12590|-38890
+Ladeiras|p|622|-3408|-42558
+Ladeira|p|615|-3409|-42561
+Ladeira|p|1805|-10903|-38218
+Ladeira|p|1867|-11614|-39120
+Ladeira das Pedrinhas|q|1531|-8898|-36522
+Ladeira Grande|i|1205|-5836|-35464
+Ladeira|q|621|-2730|-44880
+Ladeira|q|461|-3375|-44565
+Ladeira|q|643|-2854|-45013
+Ladeira|q|453|-2331|-44583
+Ladeira|q|494|-3349|-45099
+Ladeira|i|191|-7775|-51134
+Ladeiras|q|1783|-10407|-36757
+Ladeira|i|1507|-8442|-38736
+Ladeira de Terra|o|882|-5027|-42632
+Ladeira Vermelha|a|510|-5994|-44217
+Ladeirinhas A|a|1783|-10459|-36762
+Sítio Ladeira de Pedra|o|1648|-8165|-35290
+Sítio Ladeira de Pedra 1|o|1648|-8173|-35275
+Sítio Ladeira de Pedra 2|o|1648|-8161|-35272
+Ladeira|o|1817|-10835|-37317
+Ladrilhos 1|o|1535|-8159|-35514
+Ladrilhos 2|o|1535|-8162|-35485
+Ladeira de Gato|o|612|-4056|-45418
+Ladeira do Gato|o|612|-4035|-45428
+Ladeira Vermelha|o|2034|-11147|-40537
+Ladeira|o|924|-4667|-39401
+Ladeira|o|1929|-11603|-39285
+Ladeira 2|o|1929|-11611|-39282
+Ladeira Santa Cruz|o|992|-5103|-37972
+Ladeira Branca|o|613|-4143|-46031
+Ladeira de Sinha|o|1938|-13405|-44372
+Ladeira do Gato|o|592|-3732|-45430
+Ladeira Vermelha|o|1048|-3321|-40303
+Fazenda Ladeira|o|2209|-14243|-41333
+Ladeira do Venâncio|o|1063|-3768|-39538
+Ladeira do Venâncio I|o|1063|-3764|-39538
+Ladeira do Venâncio II|o|1063|-3771|-39537
+Lado Direito do Piaba I|o|194|-2105|-55151
+Lado Direito do Piaba II|o|194|-2095|-55195
+Ladeirinhas B|o|1783|-10495|-36752
+Ladeirinhas B 1|o|1783|-10492|-36744
+Ladeira|o|742|-8848|-41559
+Ladeira|o|859|-6900|-41915
+Sítio Ladeira Grande|o|1702|-9451|-36415

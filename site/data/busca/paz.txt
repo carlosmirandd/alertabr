@@ -1,0 +1,37 @@
+Bairro da Paz|b|2162|-12929|-38375|20933
+Da Paz|b|111|-3057|-60030|16193
+Recanto Da Paz|b|633|-2557|-44190|2666
+Paz|b|208|-4255|-56010|1463
+Vila da Paz|b|2309|-19881|-43946|498
+Da Paz|b|102|-3141|-58422|1403
+Vila Paz|b|5006|-28415|-54970|1934
+Paz|b|127|-2561|-57867|1742
+Vila da Paz|b|4746|-29989|-51304|742
+Alto da Paz|b|990|-6521|-39518|485
+da Paz|b|973|-5805|-38305|441
+Paz de Salobro|d|1902|-11859|-41748
+Vila Paz|d|5045|-28711|-52851
+Vila da Paz|p|223|-2130|-48841
+Vila da Paz|n|3539|-23431|-47324
+Santa Paz|p|1881|-12476|-43872
+Vila da Paz|i|119|-3176|-56844
+Vila da Paz|i|114|-3789|-57204
+Vila da Paz|i|108|-7318|-65121
+Vila da Paz|q|658|-2037|-45446
+da Paz|i|544|-5469|-45567
+Paz|n|3974|-25666|-52124
+Paz|i|65|-8463|-72509
+Paz do Senhor|i|60|-9533|-72135
+Assentamento Paz na Terra|o|3066|-19483|-47943
+Santa Paz|a|1124|-5155|-36379
+Santa Paz|o|1039|-5017|-39136
+Santa Paz I|o|1039|-5019|-39143
+Santa Paz II|o|1039|-5019|-39150
+Fazenda da Paz|o|1946|-12541|-38370
+Vila da Paz Choró Beberibe|o|918|-4216|-38224
+Vila da Paz Choró Beberibe I|o|918|-4218|-38222
+Sítio Paz|o|984|-6161|-38725
+Vila da Paz|o|483|-4185|-46492
+Paz|o|1473|-8488|-36014
+Vila da Paz|o|2009|-10885|-42253
+Assentamento Santa Paz|o|875|-5160|-41811

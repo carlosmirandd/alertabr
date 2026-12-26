@@ -1,0 +1,40 @@
+Baía do Sol|b|169|-1069|-48351|3004
+Baía Alta|d|4513|-26861|-52028
+Baianópolis|d|5126|-19726|-54735
+Baia|p|4436|-26975|-48747
+Baiacu|p|291|-953|-48146
+Baiano Novo|p|594|-3837|-45040
+Baía Formosa|q|3186|-22837|-42012
+Baião|p|1030|-6019|-38450
+Morro da Baiana|n|3447|-23577|-46357
+Baianópolis|p|321|-12755|-50025
+Baia Branca|n|3587|-23329|-46651
+Baião|q|166|-2777|-49678
+Baias|q|662|-3111|-45115
+Baía Formosa|q|3179|-22811|-41977
+Baia Rica|i|9|-12036|-64788
+Baía da Coca|i|9|-11958|-64905
+Vila Baia|i|126|-3588|-69231
+Vila Baia 2|i|126|-3558|-69184
+Baiano|q|513|-1819|-44725
+Baia do Campo|q|5272|-16017|-56930
+de Baiano|q|256|-826|-48653
+Baiacu|q|536|-2781|-44048
+Baiacuaua|q|453|-2475|-44633
+Baiano|q|494|-3378|-45062
+Baiano Enche Barriga|q|494|-3355|-45051
+Baía de Miranda|l|3067|-18945|-48026
+Baiacu-Açu|q|534|-2180|-44628
+Jardim Baia Bela|n|3769|-21407|-49530
+Baião|q|314|-11803|-47246
+Vila dos Baianos|o|2956|-16108|-45075
+Lagoa do Baião|o|1899|-9629|-43325
+Sitio Baião Grande|o|1641|-8790|-37350
+Centro dos Baianos|o|586|-4470|-45307
+Povoado Baiano|o|596|-4718|-44908
+Jardim do Baião|o|1382|-7281|-38086
+Sítio Baião|o|1651|-9642|-36256
+Baía Bonita|o|3555|-22950|-46367
+Baia|o|1825|-11381|-37854
+Baiano|o|590|-2540|-44898
+Baião|o|844|-9100|-44175

@@ -1,0 +1,45 @@
+Pioneiros|b|5122|-20515|-54616|20182
+Vila Pioneiro|b|4290|-24754|-53715|18782
+Pio X|b|4701|-29159|-51188|7764
+Pio XII|b|989|-7211|-39307|8009
+Pioneiros Catarinenses|b|3980|-24975|-53484|6124
+dos Pioneiros|b|4337|-26969|-48635|7118
+Pioneiro|b|4701|-29139|-51191|4413
+Pio Corrêa|b|4385|-28675|-49360|2883
+Pio XII|b|882|-5115|-42803|1766
+Jardim Pio XII|b|3972|-24050|-52412|3440
+Pioneiro|b|4506|-26857|-52998|4441
+Pioneiro|b|5244|-13058|-55912|1829
+Residencial Pioneiro Odwaldo Bueno Netto|b|4120|-23462|-51923|1048
+Pioneiros|b|4020|-25640|-49316|1415
+Pioneiros|b|15|-11674|-61189|2033
+Pio XII|b|2626|-20086|-44579|971
+Pio X|b|4768|-29232|-51335|1039
+Pioneiro|b|4161|-24282|-53827|1307
+Piola|b|4611|-29814|-55805|733
+Pioneiro|b|5190|-9558|-57386|590
+dos Pioneiros|b|4459|-27179|-49559|404
+Pioneiros|b|8|-11547|-61031|284
+Residencial Pioneiro Honorato Vecchi|b|4120|-23460|-51923|114
+Pioneiros|b|4526|-27188|-49791|380
+Pioneiros|b|4585|-27020|-51385|126
+Pioneiro|b|3335|-20938|-48449|13
+São Pio X|d|4032|-26039|-53215
+Pioneiros|d|3468|-20508|-47833
+Pio X|d|1453|-7511|-36962
+Pio X|d|1068|-6642|-38786
+Pio X|d|4625|-27388|-52363
+Morro do Piolho|n|3832|-23636|-47139
+Jardim Pioneiro|n|3971|-25373|-49387
+Pioneiro|n|2529|-18734|-44882
+Pio IX|q|859|-6929|-41912
+Pioneira|a|1804|-9771|-37705
+Pioneira|l|1730|-10053|-36705
+Centro dos Pios|o|665|-4367|-45187
+Piões|o|2216|-11419|-39049
+Sítio Piões|o|1259|-7512|-35634
+Sítio Piões 1|o|1259|-7511|-35632
+Piões|o|2235|-11164|-40891
+Pio X|o|4256|-25689|-52854
+Piodozinho|o|644|-3778|-45217
+Condomínio Piovesana|o|3349|-22213|-48775

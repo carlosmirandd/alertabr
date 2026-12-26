@@ -1,0 +1,113 @@
+Massaranduba|b|2162|-12927|-38497|16294
+Massaranduba|b|1652|-9706|-36671|14586
+Mascarenhas de Moraes|b|5079|-29745|-57080|1905
+Massa Barro|b|5201|-16052|-57665|1464
+Massaneiro|b|4581|-26607|-50668|342
+Massapê|b|701|-4128|-41784|56
+Massaroca|d|2044|-9876|-40287
+Massacará|d|1953|-10430|-38779
+Massapê dos Paes|d|920|-4739|-39839
+Massauari|d|85|-3160|-57548
+Nova Massangana|d|1307|-7214|-35119
+Mascate|p|2663|-21894|-43497
+Massiambu|p|4491|-27834|-48650
+Massiambu Pequeno|p|4491|-27807|-48649
+Massapê|p|995|-4000|-38815
+Massangana|p|1103|-5646|-35352
+Massapê dos Dias|p|1452|-6791|-38275
+Massapé|p|1062|-5881|-40511
+Massangano|p|2851|-20469|-42892
+Massaranduba|p|1573|-8165|-35202
+Massangana|p|662|-3140|-45260
+Massaranduba|p|2158|-11512|-37882
+Massabiele|p|1321|-6973|-35900
+Massaranduba|p|1923|-10652|-38299
+Massangano|n|1590|-9442|-40568
+Vila do Massaranduba|p|200|-2139|-47181
+Mascate|p|3630|-23191|-46425
+Massaranduba|p|1858|-11962|-40221
+Massangana I|p|1307|-7158|-35157
+Massambão|p|2131|-11554|-40681
+Massapê|p|901|-3959|-39330
+Massaguaçu|n|3387|-23584|-45337
+Mascarenhas|p|2597|-18944|-44398
+Masheya|i|57|-7780|-72155
+Massaranduba|p|1737|-10060|-36869
+Massaranduba|p|2238|-17323|-39893
+Massaranduba|n|1103|-5720|-35368
+Sítio Massapê|i|1602|-8262|-38869
+Mascarenhas|i|1588|-8336|-36792
+Masarabi|i|125|1784|-67293
+Massarandupió|q|1951|-12305|-37860
+Massambará|n|3265|-22325|-43524
+Massaranduba|i|87|-4221|-59271
+Masangana|q|589|-3151|-45262
+Massapé|q|1528|-8604|-38587
+Massika|i|305|3568|-51403
+Massaranduba|q|1999|-12078|-38692
+Massepo|i|5197|-14997|-56987
+Massapê|n|1678|-9854|-36682
+Massaroca|q|1958|-10704|-40067
+Massapê Novo|i|79|-5751|-70488
+Massarabi|i|123|-317|-65915
+Massapê|i|1507|-8372|-38663
+Mascena e Quitéria|q|1142|-6309|-35345
+Mascena|q|1142|-6309|-35345
+Mascate ou Mascate Grande|a|1480|-8778|-35175
+Massapê|a|1005|-5819|-39840
+Massangana|a|1698|-8927|-35208
+Massangana 2|a|1698|-8919|-35202
+Massapê|o|1293|-7301|-35855
+Assentamento Massangano|o|1590|-9079|-40529
+Massalina|a|723|-3356|-41640
+Mascatinho/Mata Verde|a|1632|-8765|-35192
+Massangana II|a|1307|-7190|-35128
+Massain|o|3694|-22908|-45467
+Massaranduba|o|2039|-13873|-39759
+Mascatinho|o|3077|-21478|-45403
+Sítio Massapê|o|1477|-7553|-40517
+Massadiço|o|1770|-11320|-37341
+Lagoa do Massapê|o|1007|-5186|-38568
+Massapê|o|1943|-12721|-39119
+Massauassu 1|o|1522|-8301|-35277
+Massauassu 2|o|1522|-8310|-35272
+Massauassu 3|o|1522|-8318|-35289
+Massauassu 4|o|1522|-8300|-35254
+Massauassu 5|o|1522|-8275|-35251
+Massauassu 6|o|1522|-8257|-35264
+Massapê|o|1396|-7305|-35842
+Fazenda Massape|o|2220|-11081|-38640
+Massapê|o|657|-1630|-45507
+Massal|o|660|-3363|-43348
+Massaranduba|o|2021|-11091|-38122
+Massarandubal|o|467|-3605|-44644
+Massaranduba|o|457|-4006|-46153
+Massaranduba|o|1796|-10506|-37344
+Fazenda Massaranduba|o|1931|-11758|-37577
+Massaranduba|o|2133|-14707|-40461
+Massapê 2|o|1678|-9851|-36691
+Massaranduba|o|1678|-9854|-36705
+Massaranduba de cima|o|1678|-9844|-36708
+Mascarada|o|4955|-29607|-50482
+Massaranduba|o|1764|-10380|-37678
+Sítio Massapé|o|1623|-7812|-39251
+Massapê|o|979|-4639|-38958
+Massaranduba dos Lunas|o|636|-4347|-44775
+Massapê|o|1035|-7491|-39133
+Massapê de Cima|o|1339|-7083|-36523
+Fazenda Mastruco|o|2191|-11654|-38553
+Massaranduba|o|2191|-11524|-38509
+Mastruco|o|2191|-11654|-38553
+Mascote|o|2169|-15500|-39341
+Massaranduba|o|1783|-10430|-36786
+Recanto do Massapê|o|901|-3983|-39303
+Recanto do Massapê I|o|901|-3982|-39301
+Massacará|o|3090|-16817|-42301
+Massaranduba|o|2129|-13773|-39346
+Massapê|o|1844|-12183|-39217
+Sítio Massapê|o|1322|-7411|-35800
+Massapê|o|1644|-8038|-38992
+Massapê|o|1809|-10751|-37162
+Massarapuã|o|4047|-25360|-48433
+Massapê|o|1371|-6626|-36355
+Sítio Mastruz|o|1273|-6851|-38638

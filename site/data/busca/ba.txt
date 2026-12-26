@@ -1,0 +1,68 @@
+Bangu|b|3242|-22858|-43468|209302
+Barra da Tijuca|b|3242|-22998|-43374|151603
+Barra do Ceará|b|949|-3704|-38581|63477
+Bairro Alto|b|4005|-25411|-49207|42767
+Bacia do Córrego Água da Grama|b|3334|-22318|-49109|72417
+Bananal|b|3479|-23399|-46470|41168
+Baeta Neves|b|3811|-23699|-46536|47911
+Barroso|b|949|-3822|-38513|31467
+Barros Filho|b|3242|-22835|-43364|20444
+Barra de Jangada|b|1552|-8224|-34942|41214
+Barro|b|1596|-8099|-34952|30565
+Bar dos Cavalheiros|b|3199|-22794|-43322|37735
+Bacia do Córrego Água do Castelo|b|3334|-22299|-49085|43984
+Bacacheri|b|4005|-25401|-49230|23989
+Bairro da Paz|b|2162|-12929|-38375|20933
+Bacia do Córrego Água do Sobrado|b|3334|-22343|-49102|39968
+Batistini|b|3811|-23769|-46588|30087
+Barranco|b|3871|-23011|-45583|41763
+Bacia do Córrego Água Comprida|b|3334|-22330|-49038|37738
+Barreiro|b|169|-1414|-48486|22441
+Bacia do Córrego Água da Ressaca|b|3334|-22370|-49056|34868
+Barreiras|b|2162|-12944|-38459|16847
+Bandeiras|b|3654|-23556|-46815|24246
+Bancários|b|3242|-22792|-43181|11062
+Bacia do Ribeirão Vargem Limpa|b|3334|-22321|-49007|29859
+Barra|b|2162|-13006|-38528|15094
+Batista Campos|b|169|-1461|-48490|18335
+Vila Barros|b|3479|-23447|-46504|18247
+Barreirinha|b|4005|-25370|-49259|15986
+Barro Branco|b|3199|-22635|-43244|19506
+Bacia do Córrego do Pau d'Alho|b|3334|-22277|-49077|24098
+Bacia do Córrego Barreirinho|b|3334|-22296|-49057|23652
+Bancários|b|1337|-7146|-34836|16627
+Barreiros|b|4559|-27576|-48608|24432
+Bairro E|b|3241|-22510|-41948|28713
+Bairro Aruana|b|1754|-11008|-37079|17517
+Barreto|b|3222|-22865|-43102|18699
+Cidade Baixa|b|4931|-30040|-51223|13014
+Alto da Balança|b|949|-3765|-38513|10407
+Bacia do Córrego das Flores/Avenida Nações Unidas|b|3334|-22328|-49058|20003
+Barro Duro|b|1696|-9617|-35720|14389
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Bacia do Córrego Vargem Limpa|b|3334|-22283|-49035|19370
+Bairro I|b|3241|-22482|-41918|25310
+Barreiro|b|2309|-19978|-44019|9518
+Barramares|b|3173|-20433|-40352|15929
+Barbosa Lage|b|2663|-21718|-43407|15119
+Batel|b|4005|-25441|-49288|9913
+Baronesa|b|3654|-23496|-46787|13403
+Bacia do Córrego Água da Forquilha|b|3334|-22353|-49089|16078
+Bairro G|b|3241|-22500|-41934|21123
+Barrocas|b|1162|-5165|-37331|16766
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Praia da Bandeira|b|3242|-22810|-43179|5153
+Barbalho|b|2162|-12965|-38500|7195
+Barra de Guaratiba|b|3242|-23038|-43550|5091
+Batistão|b|5122|-20525|-54668|9964
+Barcelona|b|3166|-20172|-40251|11723
+Bateias|b|2239|-14858|-40869|13381
+Barro Vermelho|b|3247|-22841|-43078|9142
+Ba|i|121|-1121|-60389
+BA-290 Km-3|o|2214|-17522|-39668
+BA-084|o|1934|-12182|-38736
+BA-493 Até Ponta Aguda|o|2025|-12712|-39664
+BA-940|o|2050|-14156|-42181
+BA 678 - Ladeira da Pedra|o|2078|-15473|-39378
+BA-146|o|2095|-12104|-43339
+BA 251 - Pratas|o|2119|-15471|-39614

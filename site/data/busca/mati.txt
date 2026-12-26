@@ -1,0 +1,104 @@
+Vila Matias|b|3809|-23946|-46327|9399
+Matinha|b|3048|-17844|-41495|6541
+Matinha|b|264|-2463|-54730|4234
+Matinha|b|882|-5082|-42825|2427
+Matinha|b|1465|-7892|-34899|4624
+Matinha|b|633|-2587|-44149|3010
+Matinha|b|182|-2247|-49506|2688
+Matinha|b|2805|-18934|-47010|2338
+Matinha|b|280|-734|-48508|2957
+Matinho|b|4601|-26886|-52412|2175
+Matias|b|3236|-22102|-41459|1432
+Matias|b|743|-6201|-42147|867
+Matinha|b|204|-1983|-48958|362
+Vila Matilde|d|3829|-23541|-46524
+Matinha|d|1957|-12146|-38928
+Matias|d|1029|-3970|-39132
+Matilde|d|3101|-20557|-40813
+Matinha|p|2239|-15196|-40897
+Vila Matinha|n|5417|-16634|-49137
+Matinha dos Mendes|p|2194|-12425|-41995
+Matinha dos Pretos|q|1957|-12144|-38915
+Matias|p|2426|-20513|-44734
+Matinha|p|2004|-14273|-39058
+Matinha|p|5207|-13516|-51915
+Matinha|p|1998|-12161|-41445
+Matinha|p|1826|-11350|-37676
+Matinha I|p|456|-4264|-44429
+Matinha II|p|456|-4276|-44422
+Matinada|p|1576|-7667|-35622
+Matias 1|p|1583|-8175|-40044
+Matias 2|p|1583|-8175|-40051
+Matinha de Brito|p|2140|-11384|-41982
+Matinha|p|511|-3764|-44776
+Matinha|p|814|-5696|-43074
+Matinha I|p|485|-4357|-44959
+Matias 2|q|182|-2334|-49593
+Matias 3|q|182|-2345|-49585
+Matias 4|q|182|-2333|-49586
+Matias 5|q|182|-2327|-49586
+Matias|q|182|-2340|-49586
+Matinada|p|1461|-7670|-35625
+Matinha|p|407|-8789|-48644
+Matinha|q|469|-4276|-44680
+Matinha|n|2794|-19905|-44558
+Sítio Matias|n|3587|-23282|-46513
+Matinho|n|985|-4862|-37792
+Nova Matipu|i|5282|-12238|-53187
+Santa Matinha|i|5207|-13536|-51901
+Matinha|q|536|-2723|-43904
+Chácaras Matinha|n|3688|-20637|-51155
+Matinha|q|563|-3028|-45061
+Matinada|q|2212|-13514|-39172
+Matinha|q|2207|-12016|-41646
+Matinha|q|471|-1628|-45192
+Mati Keya Wai|i|79|-6592|-72684
+Matinha|i|1507|-8427|-38707
+Matinada de Baixo|q|2428|-18286|-42774
+Matinada|q|2428|-18281|-42775
+Matipó Grande|n|2812|-20530|-42371
+Matinha|a|2040|-9836|-38395
+Vila Matias|l|2120|-9450|-38240
+Matinha|l|465|-2900|-42023
+Matinha|o|3164|-18705|-40160
+Matinha|l|582|-5763|-43363
+Sítio Matias|o|1535|-8252|-35517
+Matinha|o|2201|-11690|-39068
+Fazenda Santa Matilde|o|3596|-21522|-48471
+Matinha|o|533|-5884|-46245
+Vila Matias|o|212|-2248|-55845
+Matinha|o|1824|-10956|-38061
+São Matias|o|977|-3692|-39547
+Matinha|o|2775|-20727|-44740
+Fazenda Matinha|o|1944|-8627|-39543
+Matimbu|o|1991|-11793|-38481
+Matinha|o|1991|-11940|-38470
+Matinha|o|564|-5451|-43148
+Matias de Cima|o|2426|-20538|-44711
+Matinha|o|665|-4131|-45325
+Matinha|o|488|-3911|-42992
+Sítio Matinhas|o|1244|-7132|-35651
+Povoado Matinha|o|456|-4247|-44437
+Matinada|o|2387|-20944|-43748
+Lagoa do Matias|o|1262|-6745|-35583
+Matinadas|o|1576|-7677|-35627
+Matinha|o|480|-2494|-44841
+Matinha|o|1506|-7742|-37756
+Matinha|o|2184|-11216|-41884
+Matias 3|o|1583|-8200|-40010
+Matinha|o|583|-6096|-43709
+Matinha|o|525|-5238|-44198
+Matinha|o|523|-5791|-44097
+Matinha|o|2609|-20436|-44432
+Matias|o|1510|-7754|-35774
+Matinha II|o|485|-4372|-44944
+Matinha|o|2855|-20652|-43041
+Matinha|o|5392|-18056|-48565
+Matinha I|o|2130|-15008|-41734
+Matinha|o|805|-4083|-42528
+Matinha|o|2787|-20415|-45724
+Matinada de Cima|o|2428|-18156|-42878
+Matinha|o|2325|-19662|-43531
+Matipó|o|2305|-20364|-43047
+Matinha|o|1780|-10134|-37128
+Matiel|o|4906|-29596|-51390

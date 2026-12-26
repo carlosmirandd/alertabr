@@ -1,0 +1,95 @@
+Aroeiras|b|882|-5008|-42795|10231
+Aroeira|b|3211|-22370|-41795|9591
+Aroeiras|b|826|-7095|-41497|4476
+Residencial Aroldo Fanaia|b|5201|-16094|-57661|1667
+Parque das Aroeiras|b|2558|-18879|-41940|801
+Aroeiras|b|2762|-19771|-43046|710
+Aroeiras|b|2315|-19989|-44220|15
+Aroeira|d|1929|-11672|-39199
+Aroeiras|d|939|-3644|-40623
+Aroeiras|d|2073|-10646|-44087
+Aroeiras|d|4903|-30309|-52328
+Aroeiras|p|903|-4571|-37986
+Aroeiras|p|1892|-14062|-42652
+Aroeira|p|1908|-10625|-39501
+Sítio Aroeiras 2|p|1488|-7838|-35634
+Aroeira|p|1958|-10841|-40112
+Aroeira|p|2069|-11717|-39954
+Aroeira|p|2121|-11961|-39564
+Aroeiras|p|970|-6815|-38656
+Aroeira|p|555|-4630|-44490
+Aroeiras|p|1776|-10449|-36522
+Aroeira Direita|p|1131|-5381|-36076
+Aroeira do Rio Corda|i|475|-5686|-45289
+Residencial Aroeiras|n|3426|-21477|-51505
+Arômbi|i|175|-3842|-52762
+Aroeira|q|2114|-14041|-43134
+Aroeira|i|5215|-12714|-59994
+Aroeiras do Miranda|l|3067|-18987|-48023
+Vila de Aroeiras|n|2609|-20321|-44617
+Arouchas|q|578|-2970|-45014
+Aroeira|q|1180|-5525|-36451
+Aroeira Vilany|a|903|-4652|-37734
+Aroeira Vilany II|a|903|-4660|-37734
+Loteamento Aroeiras|o|3066|-19110|-47899
+Aroeira Juazeirão|a|2164|-9745|-38169
+Aroeira|o|967|-6327|-39109
+Aroeira I|o|967|-6336|-39115
+Aroeira II|o|967|-6336|-39116
+Aroeira III|o|967|-6342|-39125
+Aroeiras|o|902|-4039|-38409
+Aroeiras I|o|902|-4034|-38411
+Aroeiras II|o|902|-4031|-38408
+Aroeiras III|o|902|-4032|-38405
+Aroeiras IV|o|902|-4029|-38407
+Aroeiras V|o|902|-4030|-38404
+Distrito de Aroeira|o|1929|-11673|-39169
+Aroeira|o|893|-3021|-40008
+Aroeira I|o|893|-3021|-40016
+Aroeira II|o|893|-3023|-40021
+Aroeira III|o|893|-3015|-40018
+Aroeiras|o|966|-6478|-38802
+Aroeiras I|o|966|-6480|-38803
+Aroeiras II|o|966|-6481|-38799
+Vila Aroeira|o|954|-3085|-40771
+Aroeiras|o|920|-5337|-39708
+Aroeira|o|1821|-10773|-37947
+Aroeira|o|661|-3907|-43865
+Aroeira|o|1795|-10127|-37532
+Sítio Aroeiras|o|1488|-7835|-35636
+Aroeira|o|919|-2989|-40381
+Sítio Aroeirinha|o|919|-2958|-40383
+Fazenda Aroeira|o|2036|-10279|-40176
+Aroeira|o|943|-2958|-40371
+Aroeira I|o|943|-2958|-40377
+Aroeira|o|1899|-9368|-43520
+Aroeira 1|o|1629|-7554|-37517
+Aroeira 2|o|1629|-7559|-37518
+Aroeiras 1|o|1556|-7847|-35645
+Aroeiras 2|o|1556|-7844|-35639
+Aroeiras 3|o|1556|-7842|-35635
+Aroeiras 4|o|1556|-7842|-35632
+Sítio Aroeiras|o|1556|-7845|-35633
+Aroeira|o|2143|-10986|-39775
+Aroeira|o|2056|-11591|-41783
+Aroeira Velha|o|1805|-10802|-38096
+Aroeira|o|1623|-7945|-39318
+Aroeira|o|1828|-8666|-39258
+Aroeiras|o|927|-3876|-40415
+Aroeiras I|o|927|-3888|-40412
+Aroeira|o|1942|-12177|-44264
+Aroxo|o|1813|-11318|-37421
+Aroeira Ferrada|o|1046|-6340|-39797
+Aroeiras|o|1783|-10403|-36857
+Aroeira|o|964|-5079|-38538
+Aroeira|o|1964|-11530|-42498
+Aroeira|o|1033|-4223|-40619
+Aroeira I|o|1033|-4219|-40621
+Aroeiras|o|764|-7296|-41416
+Aroeira|o|797|-6870|-41070
+Aroucas|o|2329|-20240|-44208
+Aroeira|o|3328|-24867|-48549
+Vila Aroeira|o|334|-8025|-49061
+Condomínio Aroeira|o|3604|-19918|-50151
+Aroeiras|o|854|-10140|-45181
+Aroeiras|o|1397|-7051|-37176

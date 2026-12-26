@@ -1,0 +1,9 @@
+Cidade Nobre|b|2600|-19462|-42564|15418
+Nobre|b|1586|-7941|-34873|7888
+Vila Nobre|b|129|-4240|-69933|985
+Residencial Nobre|b|3115|-19546|-40633|564
+Recanto dos Nobres|n|3829|-23798|-46753
+Recanto dos Nobres|n|3824|-23259|-45808
+Recanto do Nobres|n|3303|-21706|-48200
+Recanto dos Nobres|n|3274|-22393|-49014
+Recanto dos Nobres|n|3509|-20668|-49453

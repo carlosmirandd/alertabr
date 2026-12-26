@@ -1,0 +1,5 @@
+Loteamento Anel Viário|b|1331|-7335|-35339|1986
+Anel|d|1751|-9337|-36305
+Anequara|p|151|-1681|-49001
+Anel Contorno|q|453|-2400|-44413
+Anel da Soja|o|1961|-11460|-45615

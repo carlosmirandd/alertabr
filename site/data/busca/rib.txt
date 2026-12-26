@@ -1,0 +1,401 @@
+Ribeira|b|2162|-12917|-38497|16308
+Ribeiro de Abreu|b|2309|-19831|-43900|15498
+Ribeirópolis|b|3726|-24021|-46518|18194
+Ribeira|b|3242|-22825|-43170|3474
+Ribeirão do Lipa|b|5219|-15562|-56106|5099
+Ribeiro|b|3531|-23440|-46285|5594
+Alto Ribeirão Leste|b|4398|-27706|-48520|4410
+Alto Ribeirão|b|4398|-27705|-48538|2985
+Ribeira|b|1163|-5776|-35206|2699
+Ribeira|b|3187|-22593|-42734|6147
+Ribeirão da Ponte|b|5219|-15581|-56117|2596
+Ribeirão da Ilha|b|4398|-27715|-48561|1579
+Ribeirão das Pedras|b|4424|-26918|-49261|3090
+Ribeirão Fresco|b|4347|-26927|-49044|1732
+Ribeirão do Cavalo|b|4444|-26464|-49176|2141
+Ribeira|b|1716|-9400|-36620|2704
+Praia da Ribeira|b|3175|-22963|-44302|1799
+Ribeirão|b|3499|-23865|-45423|1734
+Ribeirão Clara|b|4510|-26761|-49193|1480
+Ribanceira|b|4422|-28218|-48682|928
+Ribeira|b|3170|-20374|-40475|810
+Ribeira|b|3236|-22118|-41466|949
+Ribeirão Herdt|b|4510|-26762|-49178|714
+Ribeirão Areia|b|4510|-26716|-49186|706
+Ribeirão dos Porcos|b|3314|-23156|-46566|371
+Ribeirão das Onças|b|3990|-25274|-49167|292
+Ribeirão Souto|b|4510|-26814|-49165|469
+Ribeirão Luebke|b|4510|-26814|-49191|432
+Ribeirinho|b|194|-1887|-55113|449
+Ribeirão Piave|b|4392|-26731|-49469|491
+Ribeirão do Ubá|b|3263|-22101|-43823|152
+Ribeirão do Tigre|b|4526|-27214|-49780|247
+Ribeirão São Paulo|b|4333|-26988|-49420|215
+Ribeirão do Salto|b|4459|-27119|-49539|143
+Ribeirão Laurentino|b|4454|-27195|-49726|161
+Ribeiro|b|2630|-18985|-49485|47
+Ribeirão Pequeno|b|4599|-26884|-49835|94
+Ribeirão Basílio|b|4454|-27244|-49699|65
+Recanto da Ribeira|b|3236|-22112|-41460|3
+Ribeiro dos Santos|d|3649|-20609|-48954
+Ribeiro Junqueira|d|2683|-21453|-42515
+Ribeirão Pequeno|d|4452|-28485|-48885
+Ribeiro do Vale|d|3473|-21070|-50710
+Ribeiros|d|2966|-21989|-45590
+Ribeirão da Folha|d|2726|-17435|-42257
+Ribeirão de Santana|d|2385|-17100|-41382
+Ribeirão do Salto|d|2024|-15818|-40227
+Ribeirão de São Domingos|d|2919|-20466|-42282
+Ribeirão do Cristo|d|3101|-20498|-40738
+Ribeirão de São Joaquim|d|3234|-22303|-44190
+Ribeirão Azul|d|627|-5955|-43091
+Ribeirão dos Cocais|d|5252|-15780|-56224
+Ribanceira|d|2996|-16470|-45104
+Ribeira|d|1282|-7429|-36365
+Ribeirão de Santo Agostinho|d|2773|-17292|-43588
+Ribeirão Bonito|d|4038|-24186|-51428
+Ribeirão de Santo Antônio|d|2337|-20919|-43245
+Ribeirão Bonito|d|3872|-23404|-49252
+Comunidade Ribeirinha Bela Vista do Jaraqui|p|111|-2994|-60408
+Comunidade Ribeirinha Ebenezer|p|111|-2992|-60185
+Comunidade Ribeirinha Pagodão|p|111|-2886|-60476
+Condomínio Ribeirão do Carmo|p|2663|-21760|-43571
+Comunidade Ribeirinha Santa Catarina|p|16|-8235|-63254
+Ribeiro do Amaro|p|3191|-21559|-41358
+Ribeira das Pedras|p|1990|-14667|-39172
+Ribanceira|p|1865|-12065|-44948
+Ribeira|p|1416|-7028|-34873
+Comunidade Ribeirinha Bela Vista|p|109|-3689|-61270
+Ribeira|p|1778|-10828|-37426
+Parque Ribeirão Orquidiama|n|3479|-23360|-46383
+Ribeira|p|902|-4001|-38482
+Ribeiro do Mel 1|p|1567|-7922|-35505
+Ribeiro|p|1207|-6117|-35248
+Ribeira|p|1852|-11180|-39019
+Ribeirão|p|3195|-22507|-42230
+Ribeirão do Cubatão|q|4447|-26197|-48843
+Comunidade Ribeirinha Novo Mastro|p|80|-3384|-59134
+Sítio Ribeiro Seco 2|p|1488|-7782|-35646
+Ribeirão do Estreito|p|2336|-16079|-44481
+Comunidade Ribeirinha Boca da Vala|p|592|-3602|-45335
+Ribeiro do Mel|p|1584|-7925|-35503
+Ribeirão|q|2239|-14880|-41062
+Ribeirão do Paneleiro|q|2239|-14838|-40858
+Comunidade Ribeirinha Indígena Felicidade|p|97|-2304|-66610
+Comunidade Ribeira|p|206|-2534|-47638
+Ribeirão|p|461|-3141|-44568
+Ribeira|p|536|-2716|-44021
+Ribeiro|p|2082|-11512|-40728
+Ribeirãozinho|p|3121|-18217|-40858
+Comunidade Ribeirinha Santíssima Trindade|p|115|-2362|-56919
+Ribeirinha|p|1730|-10037|-36663
+Comunidade Ribeirinha Praia da Justina|p|92|-3197|-59593
+Ribeirãozinho da Roça|p|527|-5801|-47361
+Comunidade Ribeirinha São João Batista|p|77|-4247|-62278
+Chácaras Ribeirão Boa Vista|n|5520|-17687|-50864
+Ribeirão Fundo de Cima|p|3562|-24183|-47747
+Ribeiro Novo|p|1246|-6961|-35569
+Ribeirão da Serra|p|3844|-24278|-47950
+Ribeiro|p|905|-4772|-40845
+Ribeira do Capim-Açu|p|2657|-15838|-40412
+Ribeirinha|q|168|-1409|-48552
+Vila Ribeiro|n|3553|-22370|-48592
+Ribeirão do Elvas|p|2859|-21204|-44067
+Ribeirão da Anta|p|4291|-23883|-50003
+Ribeirão do Fundo|p|2749|-22660|-46248
+Chácara Ribeirão Paiva|n|5489|-16147|-48052
+Ribeirão de Baixo|p|1827|-13258|-41843
+Ribeirão do Onofre|n|3587|-23246|-46564
+Ribeirinha Família Osorio|q|5128|-18997|-57643
+Ribeirão|p|2858|-22178|-44879
+Ribeira do Jambu Açu|q|223|-1753|-48493
+Ribeira|q|223|-1889|-48772
+Ribeiros|n|3492|-23778|-47069
+Jardim do Ribeirão I|n|3540|-23166|-47109
+Jardim do Ribeirão II|n|3540|-23163|-47102
+Ribeirinho|i|533|-5888|-45983
+Comunidade Ribeirinha Limeira|i|129|-4294|-69909
+Ribeirinho|q|1874|-13249|-43390
+Ribeirão Silveira|i|3338|-23728|-45814
+Ribeirinhos|q|2642|-15502|-44375
+Comunidade Ribeirinha Sagrado Coracao de Jesus|i|114|-3763|-58297
+Ribeiro|q|541|-3246|-44416
+Ribeirão do Eixo|n|2606|-20351|-43914
+Ribeirinhos Cantagalo|q|276|-1574|-47874
+Ribeirinha Vila Vinente|q|212|-2374|-56306
+Ribeirão|i|662|-3123|-45097
+Ribeirão|n|3386|-22974|-47476
+Ribeirão Grande|n|3967|-25109|-48808
+Comunidade Ribeirinha Cabeçudo|i|80|-3627|-59323
+Comunidade Ribeirinha Fazenda Curua|i|80|-3884|-59719
+Comunidade Ribeirinha Tambor|i|80|-3542|-59087
+Comunidade Ribeirinha Taquara|i|80|-3655|-59286
+Comunidade Ribeirinha da Foz do Tito ao Canarana|i|80|-4040|-59829
+Comunidade Ribeirinha Santa Margarida|i|9|-11241|-64684
+Ribeirão dos Vales|q|2377|-17652|-42405
+Ribeirão|q|2107|-17830|-39714
+Ribeirão|q|2340|-20248|-44062
+Ribeirão das Lajes|n|3231|-22682|-43876
+Ribeirão|i|23|-10302|-65141
+Ribeirão / Linha 14 B|i|23|-10365|-65082
+Ribeirão|q|1835|-17381|-39335
+Comunidade Ribeirinha Linda Conceição|i|84|-4708|-62390
+Comunidade Ribeirinha Aruma|i|84|-4748|-62158
+Comunidade Ribeirinha Igarapé do Ajara|i|84|-3794|-61313
+Comunidade Ribeirinha Rio Paraná do Cacau|i|84|-3816|-61346
+Ribeirão|q|2124|-13109|-42012
+Ribeirão de Cima|q|2124|-13182|-41924
+Ribeirão do Meio|q|2124|-13148|-41782
+Comunidade Ribeirinha Abacaba|i|130|-5849|-65127
+Comunidade Ribeirinha Serra do Divisor|i|61|-7457|-73637
+Ribeirão da Onça|n|3398|-23200|-47976
+Comunidade Ribeirinha Alegria|i|63|-8982|-72494
+Comunidade Ribeirinha Iracu|i|63|-8992|-72719
+Comunidade Ribeirinha Tapahuna|i|63|-9125|-72697
+Comunidade Ribeirinha Lago do Ataiana|i|81|-999|-62888
+Comunidade Ribeirinha Nova Israel|i|81|-169|-63292
+Ribeiro|i|544|-5502|-45543
+Sítio Ribeirão|i|544|-5477|-45558
+Ribeira|q|494|-3303|-44898
+Ribeirão|q|494|-3303|-44907
+Ribeiro|q|1877|-12080|-41320
+Comunidade Ribeirinha São Pedro do Norte|i|79|-4295|-70271
+Comunidade Ribeirinha Boa Vista|i|110|-3706|-60502
+Ribeirão Capão Comprido|o|5569|-15914|-47699
+Ribeirão Jardim|o|5569|-15976|-47413
+Ribeiro Manso|n|2529|-18862|-44792
+Ribeirinhos Família Romano Martins da Conceição|q|5156|-21174|-55839
+Ribeirão|q|468|-2838|-44110
+Ribeirão do Santo Antônio|n|3421|-21662|-46623
+de Ribanceiras|q|2996|-16471|-45104
+Ribeirão Vermelho|n|3920|-22790|-51291
+Ribeirão|q|2312|-16914|-42461
+Ribeirão da Cachoeira|q|2420|-17229|-42298
+Ribeirão dos Limas|n|3616|-22755|-46645
+Ribeirão Grande|q|3328|-24900|-48474
+Ribeirãozinho|n|2690|-21504|-44901
+Comunidade Ribeirinha Balneário Perequê|l|3478|-23910|-46194
+Ribeiras|q|1686|-9710|-37220
+Ribeira|q|1686|-9710|-37220
+Ribeiras 2|q|1686|-9704|-37228
+Ribeirão|q|2496|-18824|-43292
+Ribeirão de Trás|q|2269|-18778|-43255
+Ribeirão|q|3510|-24535|-48596
+Vila Ribeiro|a|661|-3693|-43793
+Ribeiro Aragão|a|1795|-10142|-37441
+Ribeirão|o|2663|-21624|-43390
+Ribeirão Santana II|l|3077|-21550|-45380
+Comunidade Ribeirinha Pombal|o|16|-8222|-63276
+Comunidade Ribeirinha Ressaca|o|16|-8156|-62984
+Comunidade Ribeirinha Tira Fogo|o|16|-8207|-63263
+Ribeirão|q|5552|-13777|-47261
+Comunidade Ribeirinha Caatinguinha 1|o|1590|-9445|-40688
+Comunidade Ribeirinha Caatinguinha 2|o|1590|-9448|-40683
+Comunidade Ribeirinha Caatinguinha 3|o|1590|-9460|-40667
+Comunidade Ribeirinha Caatinguinha 4|o|1590|-9459|-40672
+Comunidade Ribeirinha Caatinguinha 5|o|1590|-9450|-40703
+Comunidade Ribeirinha Caatinguinha 6|o|1590|-9436|-40698
+Comunidade Ribeirinha Prainha do Maro|o|264|-2891|-55676
+Ribeirão das Almas|o|3871|-23132|-45426
+Ribeirão Frio|o|2490|-20232|-44871
+Ribeirão do Cervo|o|2490|-20252|-44789
+Ribeirão Cacilda|o|4444|-26508|-49229
+Ribeirão Grande do Norte|o|4444|-26425|-49183
+Ribeirão Grande|o|3694|-22789|-45460
+Ribeirão da Mata|o|2804|-18540|-46463
+Ribeirão Grande|l|4452|-28528|-48895
+Ribeirão|o|4164|-25560|-48602
+Ribeirão|o|1648|-8162|-35241
+Ribeirão Marmelo|o|2287|-19619|-47179
+Ribeirão Marmelo 2|o|2287|-19594|-47081
+Ribeirão Marmelo 3|o|2287|-19590|-47073
+Ribeirão Tamanduá|o|2287|-19482|-46910
+Ribeirão São José de Baixo|o|2604|-19666|-43103
+Ribeirão São José de Cima|o|2604|-19595|-43106
+Ribeiro do Mel 6|l|1584|-7939|-35512
+Ribeirão dos Porcos|o|3815|-21992|-46858
+Ribeirão do Leme|o|3523|-23909|-48890
+Comunidade Ribeirinha Pachiba|o|593|-2580|-45098
+Ribeirão de Cima|o|593|-2561|-45196
+Ribeirão do Sítio|o|593|-2529|-45136
+Ribeira I|o|902|-4011|-38478
+Comunidade Ribeirinha Vila Araujo|l|84|-4284|-61798
+Ribeirão do Tigre|o|4528|-27272|-49686
+Comunidade Ribeirinha Pupunha|l|130|-5270|-62912
+Ribeirãozinho|o|3981|-25042|-49816
+Comunidade Ribeirinha Santo Antônio|o|234|-1891|-55934
+Ribeiro|o|1770|-11301|-37360
+Ribeira|o|1700|-9727|-35848
+Ribeirão Branco das Palmeiras|o|3744|-24447|-47759
+Ribeirão Mata Cães|o|2851|-20410|-42941
+Ribeiro Cabral|o|1567|-7889|-35391
+Ribeiro Cabral - Ilhetas|o|1567|-7898|-35390
+Ribeiro do Mel 2|o|1567|-7909|-35493
+Ribeiro do Mel 3|o|1567|-7912|-35503
+Ribeirão Bonito|o|3692|-23889|-47480
+Ribeirão Bonito de Baixo|o|3692|-23887|-47473
+Ribeirão Grande|o|3692|-23772|-47485
+Fazenda Ribeirão|o|2956|-16066|-44518
+Ribeirão Santo Antônio|o|2365|-21038|-45336
+Comunidade Ribeirinha Casa de Farinha|o|1860|-10742|-42725
+Ribeira|o|1824|-11142|-38048
+Riboleira|o|1824|-11142|-38048
+Ribeira 1|o|1852|-11163|-39019
+Ribeira dos Costa|o|4220|-24948|-49555
+Ribeirinha|o|4220|-24913|-49426
+Ribeiro Bonito|o|2352|-19858|-43605
+Sítio Ribeiro Seco|o|1488|-7778|-35644
+Ribeirão Capixaba|o|3119|-20391|-40890
+Ribeiro|o|1005|-5936|-39741
+Ribeiro das Flechas|o|1991|-11732|-38292
+Ribeirão|o|2178|-12330|-45018
+Vila dos Ribeiros|o|919|-2975|-40188
+Ribeira Grande|o|1903|-15502|-39004
+Sítio Ribeira|o|1365|-7766|-37077
+Ribeirão do Cervo|o|2426|-20289|-44780
+Ribeira 1|o|785|-3005|-41462
+Comunidade Ribeirinha Gauchinho|o|4202|-25523|-53093
+Comunidade Ribeirinha da Balsa|o|4202|-25525|-53095
+Ribeiro do Mel 2|o|1584|-7945|-35555
+Ribeiro do Mel 3|o|1584|-7956|-35556
+Ribeiro do Mel 4|o|1584|-7959|-35558
+Ribeiro do Mel 5|o|1584|-7933|-35510
+Ribeira Alta|o|2074|-13452|-40339
+Sítio Ribeiro Grande 1|o|1556|-7862|-35653
+Sítio Ribeiro Grande 2|o|1556|-7868|-35654
+Sítio Ribeiro Grande de Cima|o|1556|-7875|-35649
+Ribeirão|o|2946|-19882|-45455
+Ribeirão|o|3693|-23839|-47682
+Ribeirãozinho|o|3693|-23882|-47849
+Ribeirão das Galinhas|o|5330|-16032|-48580
+Ribeirada|o|2357|-22720|-46106
+Ribeirão Grande|o|3563|-24003|-47063
+Comunidade Ribeirinha Igarapé Mato Grosso|o|277|-1516|-49533
+Comunidade Ribeirinha Vila Coqueiro|o|277|-1464|-49629
+Comunidade Ribeirinha Vila São Paulo|o|277|-1500|-49536
+Bairro do Ribeirão|o|3699|-23037|-46395
+Ribeirão Santo Antônio|o|2369|-21391|-45786
+Comunidade Ribeirinha Aleixo|o|181|-1122|-48689
+Comunidade Ribeirinha José Joaquim|o|181|-1128|-48702
+Ribeirão do Tigre|o|4200|-25319|-48964
+Comunidade Ribeirinha Ilha de Aritingui|o|1405|-6817|-34998
+Ribeirão dos Pontes|o|3296|-24468|-48895
+Ribeiros|o|2397|-20265|-44695
+Ribeiros de Cima|o|2397|-20266|-44674
+Ribeiro|o|1568|-7522|-35467
+Ribeirão Grande|o|3291|-23471|-48258
+Ribeirão|o|2540|-16202|-43298
+Ribeirãozinho|o|445|-6313|-47456
+Ribeirão|o|3032|-18669|-43420
+Ribeirão|o|2051|-13180|-39525
+Ribeirão|o|2622|-20564|-45192
+Chácaras Ribeirão Salobro de Cima|o|5422|-17052|-49586
+Ribeirão Vermelho|o|2796|-22580|-45773
+Ribeirão|o|2097|-13184|-39525
+Ribeirinha 2|o|1730|-10038|-36671
+Comunidade Ribeirinha Monte Carmelo|o|164|-3426|-56442
+Ribeirinha|o|164|-3772|-55507
+Ribeiros|o|2385|-17158|-41516
+Ribeirão Fundo|o|4136|-25582|-48808
+Comunidade Ribeirinha Prainha I|o|170|-3129|-55133
+Comunidade Ribeirinha Prainha II|o|170|-3224|-55161
+Ribeirão Pinheiro|o|4575|-27127|-49952
+Ribeirão dos Lobos|o|4575|-27137|-50008
+Ribeirão Vermelho|o|4205|-25901|-49554
+Ribeira|o|1760|-10831|-37428
+Ribeirão Acima|o|3630|-23175|-46309
+Ribeirão do Meio|o|4289|-25926|-49147
+Ribeirão Bonito|o|3603|-24308|-47367
+Sítio Ribeirão Bonito|o|3603|-24317|-47387
+Ribeirinha|o|947|-6819|-39623
+Ribeirinha I|o|947|-6817|-39619
+Ribeirão da Antinha|o|2824|-19268|-47016
+Ribeirão do Fundão|o|2824|-19223|-47395
+Ribeirão Branco|o|3667|-23389|-45550
+Ribeirão do Sujo / Bom Jardim|o|2810|-18650|-42700
+Ribeirão do Sujo / Claudinos|o|2810|-18617|-42672
+Ribeirão Fundo|o|3562|-24272|-47764
+Ribeirão Fundo de Baixo|o|3562|-24278|-47759
+Ribeirão Santo|o|3562|-24307|-47655
+Ribeirão de João Dias|o|2028|-14992|-39989
+Ribeirão Capricórnio|o|4281|-23677|-52943
+Ribeiro dos Tapuios|o|1848|-11661|-38272
+Ribeirão da Batata|o|3546|-24897|-48098
+Ribeirão do Salto|o|3546|-24878|-48116
+Ribeirão Bonito do Chapéu|o|3984|-24818|-49296
+Ribeirão do Scheffer|o|3984|-24855|-49276
+Ribeirão Grande|o|3771|-23599|-45910
+Ribeirão do Pote|o|3771|-23600|-45857
+Ribeirão da Mata|o|2042|-13968|-39823
+Ribeirão da Areia|o|2903|-18773|-43201
+Bairro do Ribeirão Branco|o|3528|-23740|-49380
+Povoado Ribeira|o|1719|-9439|-35532
+Ribeiro Grande|o|1246|-6940|-35559
+Ribeirão Limpo|o|3158|-20078|-40501
+Ribeirão dos Pardos|o|3158|-20115|-40578
+Ribeirada 01|o|2623|-22753|-46236
+Ribeirada 02|o|2623|-22754|-46231
+Ribeiros|o|2856|-17904|-41783
+Ribeirão Santa Cruz|o|2856|-17817|-41849
+Ribeirão Santa Cruz II|o|2856|-17874|-41867
+Ribeirão Água Limpa|o|2856|-17826|-41864
+Ribeirãozinho|o|3951|-25195|-49137
+Ribeirão Santana|o|2894|-18334|-43075
+Ribeirão de Contendas|o|2894|-18367|-43010
+Ribeirão dos Cavalos|o|2466|-20802|-45573
+Ribeirão das Cobras|o|2349|-22411|-45898
+Ribeirão das Pedras|o|2349|-22366|-45814
+Ribeirão dos Morais|o|2964|-20011|-44837
+Ribeirão das Pedras|o|2517|-22442|-45981
+Ribeirão Xaxim|o|4313|-27413|-49783
+Ribeirão do Luís 1|o|3686|-24294|-47259
+Ribeirão do Luís 2|o|3686|-24278|-47246
+Ribeirão|o|2875|-20846|-44283
+Ribeirão da Onça|o|3853|-20894|-48925
+Ribeirão Seco|o|1960|-14797|-39685
+Ribeirão|o|2395|-20623|-44818
+Ribeirão Santo Antônio|o|2395|-20495|-44987
+Ribeirão|o|520|-6100|-44914
+Ribeirão Pequeno|o|2438|-22424|-45702
+Ribeirão Sozinho|o|5357|-16591|-48993
+Ribeirão Grande|o|3914|-25983|-49312
+Comunidade Ribeirinha Boca do Campo|o|603|-3307|-43989
+Ribeiro Machado|o|2882|-20112|-43773
+Ribeirão do Jorge|o|2532|-20660|-42299
+Ribeirão Grande|o|3092|-18850|-42581
+Ribeiro|o|2563|-20663|-42953
+Ribeirão Lajeado|o|4226|-23393|-51594
+Ribeirão Pau d'Alho|o|4226|-23399|-51642
+Fazenda Ribeirão Vermelho|o|2840|-22341|-45573
+Ribeira|o|1729|-9143|-35341
+Loteamento Ribeirão Leda|o|5211|-11527|-54858
+Ribeirão das Conchas|o|3689|-23154|-47995
+Ribeirão das Lajes|o|2533|-19874|-44415
+Ribeirão do Ouro|o|2533|-19793|-44451
+Ribeirão Fundo|o|2933|-21953|-46211
+Ribeirão Preto|o|2570|-21123|-42746
+Ribeirão de Areia|o|2538|-17071|-42310
+Ribeirão Bonito|o|3328|-24849|-48500
+Bairro do Ribeiro|o|3681|-22804|-46445
+Loteamento Ribeirão Vermelho|o|3490|-22899|-50057
+Ribeirãozinho|o|3275|-23528|-47915
+Ribeirão Vermelho|o|2574|-22048|-45535
+Fazenda Ribeirão Sede|o|839|-7982|-45240
+Ribeirão dos Veados|o|1864|-14075|-39559
+Ribeirãozinho I|o|2690|-21499|-44902
+Ribeirãozinho II|o|2690|-21501|-44897
+Ribeirãozinho|o|3327|-24461|-49007
+Ribeirão|o|3564|-23087|-45283
+Ribeirão Grande|o|3750|-22794|-49875
+Ribeiro 1|o|1364|-7244|-38573
+Ribeirão dos Bernardos|o|2808|-18478|-42894
+Ribeirão|o|2814|-20304|-45297
+Ribeirão Vermelho|o|2986|-22314|-45559
+Chácaras Ribeirão Grimpas|o|5515|-17158|-49218
+Ribeirão do Sotero de Baixo|o|3277|-20520|-49165
+Ribeirão dos Porcos|o|2748|-19121|-43352
+Ribeirão de Ana Correia|o|3021|-18865|-43160
+Ribeirão Manso|o|317|-6332|-47915
+Ribeirão de Santo Antônio|o|2458|-21576|-43333
+Ribeirão do Bonito|o|2615|-19422|-43354
+Ribeirão do São Pedro|o|2820|-21761|-43700

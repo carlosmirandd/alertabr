@@ -1,0 +1,173 @@
+Seminário|b|5122|-20420|-54619|7797
+Seminário|b|4005|-25449|-49305|5720
+Seminário|b|941|-7231|-39418|10454
+Seminário|b|4377|-27133|-52599|4594
+Seminário|b|4032|-26078|-53027|2253
+Seminário|b|4383|-26442|-49253|3502
+Seminário|b|4575|-27117|-50020|2419
+Seminário|b|1064|-3719|-40991|1177
+Jardim Seminário|b|4120|-23414|-51960|500
+Seminário|b|4440|-27428|-49603|413
+Seminário|b|5080|-28492|-50959|283
+Seminário|b|5045|-28635|-52862|282
+Sem Denominação|b|2245|-19144|-45441|75
+Sem Freio|p|1852|-11101|-38941
+Sempre Viva|p|1931|-11768|-37562
+Sem Denominação|n|4949|-32087|-52208
+Sem Denominação de Sapucaeira|i|1990|-14993|-39089
+Sem Denominação Barra Velha do Monte Pascoal 1|i|2137|-16889|-39440
+Sem Denominação Barra Velha do Monte Pascoal 2|i|2137|-16837|-39378
+Sem Denominação do Garimpo do Cuiu|i|208|-5926|-56548
+Sem Denominação do Igarapé do Camorim Grande|i|102|-3108|-58790
+Sem Denominação|i|21|-11884|-60377
+Sem Denominação|i|57|-7607|-72622
+Sem Denominação do Igarapé do Joari|i|93|-4530|-63531
+Sem Denominação do Paraná do Mamiá|i|93|-4048|-62924
+Sem Denominação|i|1588|-8357|-36695
+Sem Denominação I Igarapé Traíra|i|99|-7564|-62702
+Sem Denominação I Rio Maici|i|99|-7428|-62280
+Sem Denominação do Lago das Pupunhas|i|99|-7484|-62881
+Sem Denominação TI Barra Velha|i|2012|-16894|-39443
+Sem Denominação Estrada do Balaio|i|125|237|-66654
+Sem Denominação I Igarapé Cabari|i|125|349|-69765
+Sem Denominação I Igarapé Tamanduá|i|125|401|-69844
+Sem Denominação I Rio Marié|i|125|-517|-66544
+Sem Denominação I Rio Papuri|i|125|599|-69408
+Sem Denominação I Rio Xié|i|125|1750|-67252
+Sem Denominação II Igarapé Tamanduá|i|125|419|-69847
+Sem Denominação III Rio Piraiauara|i|125|1037|-68115
+Sem Denominação III Rio Uaupés|i|125|554|-69155
+Sem Denominação (Rio Negro)|i|125|325|-67312
+Sem Denominação|i|5275|-16052|-59614
+Sem Denominação|i|5155|-23055|-54212
+Sem Denominação|i|108|-9304|-67290
+Sem Denominação 1|i|108|-7572|-65327
+Sem Denominação 2|i|108|-7581|-65326
+Sem Denominação II do KM 133|i|108|-9300|-67305
+Sem Denominação do Seringal Ouro Preto|i|71|-8561|-70904
+Sem Denominação do Seringal Sacado|i|71|-8276|-70906
+Sem denominação do Furo do Uruá|i|80|-3883|-59718
+Sem Denominação|i|1470|-9109|-37113
+Sem Denominação do Alto Igarapé Floresta|i|86|-8868|-67426
+Sem Denominação do Igarapé São Francisco|i|86|-8600|-68007
+Sem Donominação do Rio Caeté|i|86|-8986|-68659
+Sem Denominação|i|157|1866|-55044
+Sem Denominação I Igarapé Sumaúma|i|95|-6777|-69736
+Sem Denominação I Igarapé Três Bocas|i|95|-6944|-69416
+Sem Denominação I Igarapé do Baú|i|95|-6995|-70557
+Sem Denominação I Rio Itucumã|i|95|-7119|-69678
+Sem Denominação I Rio Juruá|i|95|-6749|-70549
+Sem Denominação II Igarapé Sumaúma|i|95|-6760|-69736
+Sem Denominação II Igarapé Três Bocas|i|95|-6769|-69368
+Sem Denominação II Igarapé do Baú|i|95|-7057|-70534
+Sem Denominação II Rio Itucumã|i|95|-7009|-69721
+Sem Denominação III Igarapé Sumaúma|i|95|-6787|-69719
+Sem Denominação III Rio Itucumã|i|95|-7003|-69718
+Sem Denominação 1 do Igarapé Caiaué|i|87|-4202|-59266
+Sem Denominação 1 do Rio Marimari|i|87|-3951|-58922
+Sem Denominação 10 do Rio Canumã|i|87|-4196|-59245
+Sem Denominação 11 do Rio Canumã|i|87|-4193|-59236
+Sem Denominação 12 do Rio Canumã|i|87|-4188|-59231
+Sem Denominação 13 do Rio Canumã|i|87|-4184|-59226
+Sem Denominação 14 do Rio Canumã|i|87|-4181|-59221
+Sem Denominação 15 do Rio Canumã|i|87|-4124|-59164
+Sem Denominação 7 do Rio Canumã|i|87|-4206|-59266
+Sem Denominação 8 do Rio Canumã|i|87|-4206|-59264
+Sem Denominação 9 do Rio Canumã|i|87|-4203|-59262
+Sem Denominação do Igarapé Formiga|i|82|-3208|-57198
+Sem Denominação do Paraná do Ramos|i|82|-2767|-57350
+Sem Denominação do Lago do Maçarico|i|91|-3603|-59809
+Sem Denominação do Ramal do 14|i|91|-3602|-59882
+Sem Denominação do Rio Tapanã|i|91|-4149|-60551
+Sem Denominação|i|1496|-8507|-39321
+Sem Denominação|i|1528|-8600|-38574
+Sem Denominação|i|2165|-16210|-38999
+Sem Denominação 2|i|2165|-16086|-39217
+Sem Denominação|q|4546|-27694|-48784
+Sem Denominacao|i|5267|-14357|-54624
+Sem Denominacao 2|i|5267|-14339|-54649
+Sem Denominação|i|97|-2525|-65826
+Sem Denominação|i|210|-6986|-58322
+Sem Denominação do Lago Preto|i|85|-3101|-57930
+Sem Denominação|i|5114|-21737|-52457
+Sem Denominação|n|5026|-27949|-52909
+Sem Denominação do Igarapé do Repartimento|i|84|-4141|-60960
+Sem Denominação do Igarapé Azul|i|140|2816|-60590
+Sem Denominação do Vicinal Surrão|i|140|2828|-60557
+Sem Denominação|a|4030|-25435|-54491
+Sem Denominação|i|63|-9304|-72673
+Sem Denominação do Rio Bagé|i|63|-8855|-72319
+Sem Denominação do Rio Breu|i|63|-9441|-72625
+Sem denominação da Terra Indígena Tupinambá de Olivença|i|2227|-15072|-39177
+Sem Denominação I Igarape Uiauira|i|81|1180|-64798
+Sem Denominação III Rio Marari|i|81|1192|-64859
+Sem Denominação IX Rio Taruá|i|81|1569|-63961
+Sem Denominação VIII Rio Taruá|i|81|1680|-63901
+Sem Denominação X Rio Taruá|i|81|1568|-63966
+Sem Denominação XIX Rio Demini|i|81|1760|-63925
+Sem Denominação do Rio Aracá|i|81|-23|-63220
+Sem Denominação de Vila Caquetá|i|73|-9633|-67365
+Sem Denominação|i|74|-3303|-64832
+Sem Denominação|i|145|3881|-59636
+Sem Denominação da BR-307|i|79|-4417|-70144
+Sem Denominação 1 do Igarapé Sem Denominação|i|110|-3734|-60500
+Sem Denominação 10 do afluente do Lago Castanho|i|110|-3690|-60493
+Sem Denominação 12 do Lago Castanho|i|110|-3713|-60442
+Sem Denominação 13 do Lago Castanho|i|110|-3712|-60446
+Sem Denominação 14 do Lago Castanho|i|110|-3711|-60449
+Sem Denominação 15 do Lago Castanho|i|110|-3712|-60439
+Sem Denominação 16 do Lago Castanho|i|110|-3713|-60438
+Sem Denominação 18 do Lago Castanho|i|110|-3714|-60435
+Sem Denominação 19 do Lago Castanho|i|110|-3713|-60434
+Sem Denominação 2 do Igarapé sem denominação|i|110|-3735|-60499
+Sem Denominação 2 do afluente do Lago Castanho|i|110|-3708|-60498
+Sem Denominação 20 do Lago Castanho|i|110|-3712|-60431
+Sem Denominação 22 do Lago Castanho|i|110|-3690|-60434
+Sem Denominação 26 do Lago Castanho|i|110|-3706|-60485
+Sem Denominação 6 do Afluente do Lago Castanho|i|110|-3669|-60487
+Sem Denominação 7 do Afluente do Lago Castanho|i|110|-3670|-60486
+Sem Denominação 8 do Afluente do Lago Castanho|i|110|-3683|-60487
+Sem Denominação 9 do Afluente do Lago Castanho|i|110|-3686|-60490
+Sem Denominação do Lago do Poço|i|110|-3510|-60476
+Sem Denominação 1|i|5202|-14261|-53233
+Sem Denominação do Garimpo Maria Bonita|i|191|-7833|-50989
+Sem Denominação|i|4482|-27275|-48910
+Sem Denominação|i|1555|-9184|-38270
+Sem Denominação|i|5276|-10781|-51641
+Sem Denominação|i|65|-8248|-72754
+Sem Denominação 1|i|2159|-8842|-38770
+Sem Denominação 2|i|2159|-8851|-38755
+Sem Denominação I|i|5224|-11422|-53430
+Sem Denominação|n|4878|-28701|-51847
+Sem Denominação Japurá|i|105|-1878|-66995
+Sem Denominação do Rio Apoporis|i|105|-1362|-69395
+Sem Denominação|i|53|-10544|-69835
+Sem Denominação|a|1778|-10678|-37369
+Sem Denominação|a|995|-4058|-38909
+Sem Denominação 1|i|410|-10415|-49961
+Sem Denominação|n|3831|-22831|-49818
+Sem Denominação|a|1041|-5117|-39505
+Sem Denominação na Estrada Palmira Jacarici|i|2010|-15269|-39606
+Sementeira|a|1716|-9407|-36692
+Sem Denominação|n|4640|-27658|-51459
+Sem Denominação|i|1545|-8725|-38688
+Sem Denominação|q|5567|-15039|-47055
+Sem Denominação|a|1824|-11070|-37926
+Sem Denominação|n|4645|-27933|-52961
+Sem Denominação|a|3498|-24422|-47542
+Sítio Sementeira|o|1652|-9681|-36713
+Sítio Sementeira 2|o|1652|-9686|-36710
+Sítio Sementeira 3|o|1652|-9702|-36708
+Sem Denominação|a|556|-7464|-45379
+Sem Denominação|a|773|-3616|-42394
+Sem Terra|o|1900|-10257|-40344
+Sem Terra|o|2040|-9897|-38828
+Sem Terra|o|2021|-11176|-38360
+Sem Terra|o|2082|-11623|-40515
+Sempre Vida|o|1931|-11878|-37649
+Seminário|o|2487|-20599|-42133
+Sem Barra|o|2810|-18443|-42439
+Sem Terra|o|2093|-11907|-40472
+Assentamento Sem Terra|o|1605|-8121|-40411
+Sem Nome|o|2520|-18711|-47691
+Sem Peixe|o|2992|-20714|-42740

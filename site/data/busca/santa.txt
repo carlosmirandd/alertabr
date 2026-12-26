@@ -1,0 +1,703 @@
+Santa Cruz|b|3242|-22916|-43705|249130
+Santa Teresa|b|3242|-22933|-43200|35873
+Santa Etelvina|b|111|-2989|-60009|40380
+Santa Cândida|b|4005|-25366|-49232|40966
+Santa Felicidade|b|4005|-25398|-49328|32414
+Santa Rosa de Lima|b|4931|-29991|-51101|34627
+Santa Tereza|b|4931|-30073|-51226|31358
+Santa Mônica|b|3067|-18920|-48246|37665
+Santa Maria|b|1754|-10998|-37108|36114
+Santa Mônica|b|2309|-19826|-43976|21971
+Santa Cruz|b|2162|-13003|-38476|21494
+Santa Amélia|b|2309|-19840|-43978|20449
+Santa Rosa|b|3222|-22901|-43092|34112
+Santa Maria|b|3654|-23578|-46812|29184
+Santa Cruz|b|2309|-19878|-43942|19175
+Santa Cruz da Serra|b|3199|-22645|-43278|25740
+Santa Rita|b|3224|-22692|-43467|25812
+Morro Santana|b|4931|-30044|-51124|21640
+Santa Terezinha|b|3811|-23718|-46536|25641
+Santa Lúcia|b|1696|-9583|-35752|24172
+Santa Maria|b|882|-4990|-42840|21923
+Santa Efigênia|b|2309|-19924|-43920|15386
+Parque Santa Maria|b|949|-3851|-38500|14420
+Santana|b|4931|-30046|-51207|17794
+Santa Terezinha|b|2309|-19872|-44006|14073
+Santa Tereza|b|2309|-19915|-43917|13247
+Santa Catarina|b|4701|-29154|-51220|22119
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Santa Lúcia|b|3199|-22629|-43211|16449
+Santa Isabel|b|3247|-22856|-42937|15731
+Santa Tereza|b|3183|-22745|-43343|19126
+Santa Luzia|b|3247|-22790|-42983|15171
+Santa Fé|b|4701|-29121|-51181|18657
+Santa Isabel|b|5090|-30065|-51109|23997
+Santa Cruz|b|2663|-21709|-43435|17032
+Santa Quitéria|b|4005|-25461|-49311|10970
+Santana|b|1552|-8121|-34989|15013
+Santa Amélia|b|1696|-9596|-35771|12847
+Santa Inês|b|2309|-19886|-43910|8789
+Santa Felicidade|b|3980|-24992|-53464|16843
+Santa Terezinha|b|4020|-25661|-49331|21215
+Santa Lúcia|b|2309|-19965|-43948|8317
+Santa Cruz|b|3980|-24966|-53501|15541
+Santa Eugênia|b|3224|-22750|-43468|11667
+Santa Luzia|b|2663|-21791|-43344|12980
+Santa Amélia|b|3183|-22748|-43388|13367
+Santa Terezinha|b|3700|-22671|-47680|13780
+Santa Rita|b|2558|-18902|-41981|16375
+Santa Rosa|b|3067|-18882|-48282|11182
+Santa Maria|b|3812|-23634|-46553|18173
+Santa Izabel|b|5316|-15653|-56181|14466
+Santa Paula|b|3812|-23617|-46563|17622
+Santa Terezinha|b|2663|-21737|-43360|11395
+Jardim Santa Cristina|b|3801|-23701|-46515|10148
+Santa Maria|b|3066|-19759|-47957|13206
+Santa Delmira|b|1162|-5145|-37359|14012
+Santa Mônica|b|1957|-12266|-38935|10303
+Santa Maria|b|2309|-19935|-44013|6360
+Santa Cruz|b|882|-5158|-42785|8899
+Santa Rita|b|4793|-30093|-51326|19504
+Santa Rosa|b|2309|-19864|-43947|6261
+Nova Santa Marta|b|4970|-29683|-53858|12716
+Santa Isabel|b|882|-5076|-42758|8337
+Santa Luzia|b|2162|-12933|-38489|5642
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Santa Gertrudes|b|3560|-23250|-46855|10050
+Santa Branca|b|2309|-19836|-43968|5640
+Vila Santa Lúcia|b|2309|-19955|-43944|5593
+Parque Santa Fé|b|4931|-30009|-51105|6673
+Santa Regina|b|4362|-27055|-48641|15656
+Santa Rita|b|303|36|-51076|9568
+Santa Terezinha|b|4358|-27061|-48874|13835
+Santa Rosa|b|1293|-7234|-35906|9464
+Santa Tereza|b|138|2828|-60731|9055
+Santa Helena|b|2309|-19986|-44012|5156
+Santa Rosa|b|1509|-8295|-35962|9575
+Santa Efigênia|b|2663|-21801|-43358|8516
+Santa Terezinha|b|3801|-23638|-46532|7547
+Santa Isabel|b|5219|-15602|-56134|7817
+Santa Rita de Cássia|b|2309|-19954|-43941|4966
+Santa Luzia|b|111|-3140|-60005|4984
+Santa Catarina|b|3247|-22836|-43068|6795
+Santa Catarina|b|4447|-26363|-48850|7473
+Santa Mônica|b|2162|-12950|-38484|4677
+Santa Maria|b|3183|-22727|-43382|8154
+Santa Cruz|b|1293|-7244|-35910|8416
+Santa Rosa|b|3478|-23996|-46282|9549
+Santa Maria|b|3759|-22377|-47586|10628
+Santa Catarina II|b|3247|-22840|-43062|6128
+Santa Luzia|b|3067|-18941|-48230|6578
+Santa Terezinha|b|3217|-22796|-43488|10614
+Santa Martha|b|3174|-20289|-40310|8160
+Santa Inês|b|3173|-20347|-40310|6853
+Santa Maria|b|3801|-23648|-46551|5871
+Santa Bárbara|b|3222|-22879|-43049|6609
+Santa Cecília|b|4931|-30041|-51203|4640
+Santa Luzia|b|138|2809|-60756|6475
+Santa Mônica|b|1501|-8031|-35005|9678
+Santa Rosa|b|3700|-22687|-47625|6569
+Jardim Santa Helena|b|2663|-21757|-43355|6000
+Jardim Santa Tereza|b|3434|-23651|-46806|7568
+Santa Maria|b|3478|-23988|-46280|7192
+Santa Luzia|b|3753|-23695|-46386|9735
+Santa Inês|b|303|17|-51059|5916
+Santa Cecília|b|3066|-19823|-47910|6597
+Santa Fé|b|5122|-20453|-54587|4653
+Santa Luzia|b|3353|-22975|-46549|8287
+Santa Helena|b|4451|-27824|-50349|8504
+Santa Rita de Cássia|b|2663|-21736|-43340|5443
+Santa Laura|b|5219|-15619|-55990|4965
+Santa Cruz|b|3266|-22465|-44093|6803
+Santa Cruz|b|3353|-22943|-46553|7800
+Santa Maria|b|3809|-23941|-46369|5795
+Santa Cecília|b|2309|-20002|-44034|3143
+Santa Helena|b|2558|-18839|-41945|6768
+Santa Cruz|b|5219|-15608|-56046|4426
+Santa Luzia|b|2802|-20703|-46597|8257
+Santa Cruz|b|4046|-25406|-51468|6957
+Santa Sofia|b|2309|-19950|-43967|2828
+Santa Barbara|b|3113|-20354|-40393|5354
+Santa Clara|b|3066|-19786|-47899|5244
+Santa Maria|b|4377|-27110|-52602|5448
+Jardim Santa Rita de Cássia|b|3870|-23382|-47847|7192
+Santa Mônica Popular|b|3173|-20363|-40311|4437
+Santa Rita|b|2309|-20009|-44030|2573
+Santa Cruz|b|2315|-19961|-44140|4685
+Santa Teresa|b|5004|-29788|-51135|5869
+Santa Tereza|b|1110|-5930|-35284|5447
+Santa Rita|b|3173|-20347|-40333|4344
+Santa Maria Goretti|b|4931|-30006|-51175|3035
+Santa Luzia|b|3166|-20205|-40260|4037
+Santa Clara|b|3475|-22796|-45229|6978
+Santa Terezinha|b|2176|-12969|-39229|7127
+Santa Terezinha|b|4406|-26943|-48932|7737
+Santa Rita do Zarur|b|3266|-22469|-44103|4975
+Alto Santa Maria|b|817|-2946|-41744|5886
+Santa Cecília|b|2663|-21782|-43353|3779
+Santa Cruz dos Navegantes|b|3478|-23999|-46306|4651
+Santa Terezinha|b|1205|-5773|-35330|6266
+Santa Teresa|b|989|-7220|-39320|4577
+Santa Esmeralda|b|1652|-9740|-36650|4936
+Santa Inês|b|1798|-10884|-37157|5129
+Santa Cruz|b|2389|-19771|-42151|6815
+Santa Cecília|b|1798|-10890|-37124|5113
+Santa Cecília|b|3700|-22725|-47618|3845
+Santa Rita|b|5180|-20801|-51700|5674
+Santa Rita|b|4358|-27085|-48903|5494
+Santa Clara|b|264|-2425|-54714|4077
+Santa Luzia|b|3871|-23038|-45568|4220
+Santa Luzia|b|114|-3394|-57708|7280
+Novo Santa Cecília|b|2309|-20005|-44017|2061
+Santa Terezinha|b|3525|-22451|-46803|6962
+Santa Lia|b|882|-5062|-42753|2865
+Santa Catarina|b|4451|-27841|-50347|5071
+Santa Corona|b|4701|-29209|-51173|3533
+Santa Margarida|b|2309|-19973|-44022|1936
+Santa Marina|b|3726|-24009|-46492|3708
+Santa Maria|b|182|-2254|-49511|5132
+Santa Lúcia|b|3174|-20303|-40301|3800
+Santa Catarina|b|4359|-26761|-51018|6413
+Santa Bárbara|b|4385|-28687|-49383|4314
+Santa Luzia|b|4385|-28704|-49425|4308
+Santa Inês|b|2003|-14767|-39273|4480
+Santa Isabel|b|817|-2897|-41789|4657
+Santa Izabel|b|2315|-20042|-44211|3357
+Santa Luzia|b|5180|-20786|-51727|4917
+Santa Luzia|b|1722|-10278|-36565|6671
+Vila Santa Rosa|b|3609|-21466|-47019|6243
+Santa Tereza|b|3174|-20311|-40348|3490
+Santa Helena|b|4648|-29185|-51496|4920
+Santa Rita|b|1539|-7840|-34897|4925
+Santa Teresa|b|1575|-8023|-34858|3357
+Santa Luzia|b|3475|-22804|-45237|4918
+Santa Terezinha|b|3990|-25355|-49176|3862
+Nova Santa Cruz|b|1607|-7944|-36209|5116
+Santa Augusta|b|4385|-28697|-49409|3877
+Santa Terezinha|b|5180|-20794|-51724|4491
+Santa Cruz|b|2456|-19487|-42622|4948
+Santa Rosa|b|5219|-15585|-56125|2566
+Santa Terezinha|b|5111|-20464|-55766|6490
+Santa Helena|b|3174|-20309|-40294|3244
+Santa Mônica|b|3125|-20619|-40460|4452
+Vila Santa Cecília|b|3266|-22516|-44110|3445
+Santa Rosa|b|4515|-26254|-51068|7218
+Vila Santa Monica 1ª Seção|b|2309|-19818|-43994|1548
+Residencial Santa Inês|b|5219|-15590|-56056|2386
+Santa Rosa|b|151|-1729|-48880|3882
+Santa Clara|b|204|-1968|-48958|5323
+Santa Terezinha|b|2456|-19523|-42615|4552
+Jardim Santa Lúcia|b|5309|-14619|-57504|4442
+Jardim Santa Emília|b|3434|-23663|-46800|3330
+Santa Cruz|b|3139|-19335|-40061|3707
+Conjunto Santa Maria|b|2309|-19952|-43958|1507
+Parque Santa Rosa|b|3191|-21726|-41299|2576
+Santa Rosa|b|1392|-6760|-37788|6690
+Santa Terezinha|b|232|-1905|-55522|5585
+Santa Cecilia|b|3113|-20332|-40396|2806
+Santa Luzia|b|817|-2932|-41762|3675
+Santa Rosa|b|3416|-23891|-46429|4182
+Santa Maria|b|3049|-19546|-42623|4591
+Santa Mônica|b|3173|-20365|-40308|2441
+Santa Cruz|b|3811|-23843|-46597|2045
+Santa Luzia|b|131|-3343|-64697|4611
+Jardim Santa Luzia|b|3434|-23640|-46856|3054
+Santa Paula II|b|3173|-20418|-40337|2370
+Morro Santa Maria|b|3809|-23938|-46358|2501
+Santa Zita|b|2389|-19791|-42127|4256
+Santa Maria|b|281|-2941|-48959|4533
+Santa Tereza|b|131|-3352|-64718|4358
+Santa Marta|b|5219|-15575|-56101|2026
+Santa Paula|b|2558|-18833|-41996|2832
+Santa Rita|b|4864|-29696|-51498|4590
+Santa Luzia|b|3113|-20279|-40408|2471
+Santa Claudina|b|3903|-23010|-46993|4254
+Santa Vitória|b|4969|-29751|-52445|3376
+Santa Mônica|b|4451|-27799|-50373|3091
+Santa Maria II|b|3182|-22531|-44200|3038
+Jardim Santa Rosa|b|3125|-20639|-40485|3268
+Santa Luzia|b|924|-4352|-39319|3988
+Vila Santa Isabel|b|4120|-23406|-51961|2174
+Santa Terezinha|b|2804|-18602|-46526|2983
+Santa Catarina|b|2663|-21751|-43360|1933
+Santa Lúcia|b|3182|-22586|-44179|2864
+Santa Maria|b|3077|-21555|-45427|3084
+Santa Rita|b|1824|-11181|-38005|4326
+Santa Terezinha|b|2558|-18867|-41951|2434
+Santa Cecília|b|3260|-22442|-42973|2771
+Santa Luzia|b|4358|-27153|-48896|2861
+Santa Terezinha|b|5047|-29660|-50774|4151
+Vila Santa Rosa|b|2309|-19872|-43951|1092
+Santa Terezinha|b|2805|-18932|-47003|3373
+Santa Margarida|b|3125|-20678|-40516|2935
+Santa Cândida|b|3903|-23046|-47024|3519
+Jardim Santa Helena|b|4120|-23388|-51951|1941
+Santa Clara|b|3182|-22577|-44170|2626
+Santa Cruz II|b|3266|-22464|-44100|2252
+Santa Lúcia|b|219|-1391|-48335|3014
+Parque Santa Fé|b|995|-3901|-38688|3102
+Santa Marta|b|4648|-29179|-51500|2890
+Santa Efigênia|b|2304|-21207|-43765|2874
+Santa Cruz|b|5275|-15226|-59327|3839
+Santa Teresinha|b|1567|-7890|-35457|3759
+Santa Maria|b|1027|-5470|-39714|4202
+Santa Rita do Bracuí|b|3175|-22936|-44405|2497
+Santa Fé|b|3654|-23471|-46784|1501
+Santa Tecla|b|5085|-29605|-52218|3432
+Jardim Santa Maria|b|4290|-24723|-53756|2537
+Santa Rosa|b|131|-3354|-64707|3195
+Santa Clara|b|219|-1393|-48320|2784
+Santa Tereza|b|4446|-27160|-51502|4296
+Santa Rita|b|2176|-12982|-39255|2781
+Santa Rosa|b|3903|-23034|-46982|3097
+Santa Cruz|b|4400|-28717|-49455|4046
+Santa Maria Goretti|b|2044|-9421|-40499|2017
+Santa Inês|b|2315|-19965|-44213|1624
+Santa Teresinha|b|817|-2934|-41767|2242
+Jardim Santa Clara|b|3434|-23681|-46863|1934
+Sta. Helena|b|3112|-20844|-41106|2093
+Santa Izabel|b|1722|-10265|-36557|3134
+Jardim Santa Cruz|b|3972|-23998|-52364|2565
+Santa Rita|b|3700|-22756|-47589|1548
+Santa Tereza|b|1501|-8008|-34998|2212
+Santa Luzia|b|4010|-25758|-53079|3342
+Santa Edwiges|b|3475|-22764|-45197|2403
+Santa Mônica|b|4398|-27590|-48510|1372
+Santa Maria Gorete|b|1108|-6258|-36518|3451
+Santa Terezinha|b|126|-3462|-68941|3656
+Setor Santa Luzia|b|5514|-14087|-46354|3600
+Santa Rita|b|1532|-7993|-35300|3829
+Santa Efigênia|b|93|-4098|-63141|2810
+Santa Tereza|b|4949|-32047|-52082|1943
+Santa Gema|b|3990|-25313|-49170|1803
+Santa Paulina|b|4377|-27071|-52598|1691
+Santa Rita de Cássia|b|4949|-32071|-52189|1913
+Santa Clara|b|151|-1723|-48857|1996
+Santa Rita|b|4451|-27827|-50333|1972
+Santa Lúcia|b|4371|-28452|-48949|3852
+Santa Clara|b|3048|-17874|-41473|2089
+Santa Rosa|b|5047|-29634|-50758|2904
+Santa Cruz|b|2398|-18996|-46326|3580
+Santa Terezinha|b|4742|-30986|-54664|3234
+Santa Helena|b|93|-4089|-63134|2557
+Santa Efigênia|b|2606|-20263|-43787|2791
+Santa Etelvina|b|124|-3090|-67945|3424
+Santa Terezinha|b|2967|-19326|-46054|3003
+Santa Terezinha|b|4168|-26239|-52679|2261
+Santa Maria|b|4451|-27802|-50300|1841
+Santa Inês|b|3368|-23403|-46678|2232
+Santa Rosa|b|3182|-22533|-44169|1799
+Santa Clara|b|3174|-20318|-40345|1436
+Santa Paula|b|3113|-20369|-40383|1380
+Lagoa Santa|b|2558|-18838|-41977|1541
+Santa Luzia|b|2304|-21208|-43772|1953
+Santa Rosa|b|3434|-23646|-46799|1529
+Santa Cruz|b|4379|-27219|-52039|2221
+Santa Lúcia|b|2315|-19951|-44203|1272
+Santa Luíza|b|3077|-21574|-45447|1862
+Santa Catarina|b|1283|-6966|-34838|2383
+Santa Luzia|b|1539|-7883|-34913|1961
+Santa Cecília|b|2304|-21223|-43792|1922
+Santa Rosa|b|3353|-22919|-46507|1687
+Santa Helena|b|3115|-19505|-40616|1899
+Santa Luíza|b|3174|-20291|-40302|1338
+Santa Luzia|b|1567|-7869|-35447|2450
+Santa Rita|b|2606|-20256|-43817|2485
+Santa Terezinha|b|3185|-21149|-41683|2866
+Santa Cecília|b|3174|-20302|-40320|1311
+Santa Rita|b|96|-7450|-70028|3646
+Santa Rita|b|4648|-29185|-51515|1829
+Santa Rita|b|2287|-19581|-46930|1870
+Santa Terezinha|b|3677|-22785|-47134|1882
+Santa Teresinha|b|4981|-29808|-50518|2618
+Santa Luzia|b|992|-5141|-38092|2290
+Santa Rita|b|119|-2629|-56723|1922
+Santa Luzia|b|2804|-18607|-46528|1604
+Santa Lídia|b|4501|-26816|-48641|2637
+Santa Maria|b|4742|-30979|-54685|2601
+Santa Cruz|b|5201|-16085|-57691|1905
+Santa Marta|b|4683|-29371|-50842|2329
+Santa Rita|b|3475|-22813|-45183|1709
+Santa Augusta|b|4355|-28268|-49161|2610
+Santa Luzia|b|102|-3141|-58440|1714
+Santa Terezinha|b|1636|-7506|-35317|2342
+Santa Inês|b|673|-5048|-42443|2275
+Santa Terezinha|b|2287|-19604|-46935|1681
+Santa Rita|b|3182|-22557|-44108|1449
+Jardim Santa Rita|b|3434|-23683|-46804|1272
+Santa Tereza|b|4598|-27003|-51141|2115
+Santa Casa|b|2802|-20712|-46614|1634
+Jardim Santa Nilce|b|3972|-24026|-52372|1667
+Jardim Santa Clara|b|4120|-23384|-51910|1011
+Santa Luzia|b|3223|-22289|-42498|1312
+Santa Tereza|b|2304|-21227|-43786|1522
+Santa Edwiges|b|1652|-9735|-36659|1217
+Jardim Santa Terezinha|b|3532|-24121|-49337|2192
+Santa Cruz|b|3105|-19960|-40150|1621
+Santa Cruz|b|3525|-22436|-46828|1812
+Santa Maria Domingas Mazzarello|b|112|-5806|-61288|1964
+Santa Cruz|b|713|-4847|-42161|2107
+Santa Luzia|b|941|-7231|-39397|1432
+Santa Terezinha|b|3049|-19536|-42604|1697
+Santa Clara|b|4451|-27844|-50355|1316
+Santa Bárbara|b|16|-8767|-63897|895
+Santa Cruz|b|3263|-22253|-43706|1757
+Santa Terezinha|b|5080|-28507|-50930|1800
+Santa Luzia|b|112|-5811|-61299|1869
+Santa Terezinha / São Sebastião / Vila Sinhô Nogueira|b|5508|-17290|-48280|2258
+Santa Clara|b|3173|-20370|-40349|871
+Santa Cecília|b|3677|-22764|-47158|1454
+Santa Helena|b|3162|-19000|-40538|2233
+Parque Santa Fé|b|4709|-29956|-51645|2171
+Santa Clara|b|119|-2622|-56723|1501
+Santa Izabel|b|3182|-22522|-44165|1206
+Santa Helena|b|2456|-19524|-42622|1441
+Parque Santa Fé|b|3166|-20050|-40198|798
+Jardim Santa Teresa|b|3056|-21702|-45250|1608
+Santa Terezinha|b|4161|-24284|-53853|2083
+Santa Catarina|b|4768|-29213|-51335|1650
+Santa Terezinha|b|4603|-26971|-52542|2128
+Vila Santa Cecília|b|3237|-22468|-44460|1312
+Vila Santa Isabel|b|3237|-22475|-44471|1311
+Santa Rita de Cássia|b|3182|-22489|-44164|1187
+Santa Rita de Cassia|b|3166|-20130|-40248|787
+Santa Ana|b|4400|-28756|-49485|2097
+Santa Luzia|b|958|-4155|-40763|1926
+Santa Cruz|b|1770|-11278|-37448|1662
+Santa Isabel|b|3543|-21270|-48306|1609
+Jardim Santa Bárbara|b|3434|-23642|-46827|1033
+Santa Amelia|b|3209|-22663|-43591|1424
+Santa Gema|b|4598|-26991|-51191|1717
+Santa Luzia|b|116|-3893|-59097|2226
+Santa Clara|b|924|-4354|-39315|1556
+Santa Rosa|b|3185|-21132|-41686|1976
+Santa Catarina|b|2003|-14806|-39290|1103
+Alto Santa Inês|b|1584|-7972|-35580|2104
+Santa Fé|b|2315|-19955|-44206|821
+Santa Cecília|b|3049|-19585|-42652|1448
+Loteamento Santa Cruz|b|3870|-23364|-47859|1241
+Parque Santa Luzia|b|3187|-22471|-42660|1623
+Santa Rita|b|4566|-26765|-53508|1737
+Santa Rosa de Lima|b|4329|-28927|-49454|1460
+Santa Fe|b|5024|-29647|-51013|1456
+Santa Úrsula|b|1027|-5463|-39705|1803
+Santa Catarina|b|4385|-28673|-49381|994
+Vila Santa Teresinha|b|633|-2560|-44195|949
+Vila Parque Santa Maria|b|3870|-23346|-47827|1212
+Santa Catarina|b|4562|-26365|-52850|2081
+Santa Maria|b|2455|-18475|-47211|1982
+Santa Maria|b|2630|-18995|-49463|1250
+Santa Rita|b|4528|-27179|-49604|1387
+Santa Felicidade|b|0|-11924|-61988|2142
+Santa Cruz|b|4887|-28785|-51600|2020
+Santa Inês|b|5066|-27463|-53931|2023
+Santa Inês|b|3209|-22654|-43606|1241
+Santa Luzia|b|882|-5132|-42809|560
+Santa Paula I|b|3173|-20416|-40333|679
+Sta. Cecília|b|3112|-20840|-41109|944
+Santa Catarina|b|4329|-28985|-49542|1299
+Santa Isabel|b|4400|-28749|-49484|1706
+Santa Catarina|b|4486|-27492|-50124|2164
+Santa Cecília|b|3181|-22484|-43854|1186
+Santa Úrsula|b|998|-3521|-40345|1618
+Santa Helena|b|3353|-22993|-46521|943
+Santa Casa|b|3607|-20812|-49506|1355
+Santa Cruz|b|4158|-26476|-51992|1488
+Santa Clara|b|283|-2100|-56488|2059
+Jardim Santa Emilia|b|3870|-23353|-47861|1064
+Santa Luzia|b|723|-3465|-41555|1789
+Vila Santa Therezinha Do Menino Jesus|b|3352|-22903|-48444|1004
+Santa Cecília|b|1377|-7058|-37277|1116
+Santa Terezinha|b|5158|-22248|-53338|1452
+Santa Cândida|b|4451|-27813|-50362|936
+Residencial Santa Edwiges|b|2630|-18993|-49437|1105
+Santa Luzia|b|9|-10782|-65318|1511
+Santa Maria|b|5047|-29634|-50802|1398
+Santa Terezinha|b|3115|-19551|-40629|1026
+Santa Terezinha|b|1293|-7242|-35851|665
+Santa Cecília|b|3162|-19021|-40538|1632
+Santa Rosa|b|129|-4218|-69931|1232
+Jardim Santa Eliza|b|3352|-22913|-48477|955
+Santa Cruz|b|3607|-20819|-49502|1273
+Santa Cruz|b|3976|-25668|-53800|1892
+Santa Luzia|b|4587|-28502|-48992|1024
+Santa Catarina|b|3236|-22073|-41495|1805
+Santa Luzia|b|2287|-19598|-46946|1014
+Santa Barbara|b|4329|-28958|-49518|1180
+Santa Lúcia|b|5087|-28943|-51555|1752
+Santa Cruz|b|5197|-15068|-57172|1640
+Vila Santa Fé|b|2044|-9467|-40494|758
+Santa Madalena|b|2176|-12958|-39273|1020
+Santa Izabel|b|5201|-16084|-57679|1072
+Santa Maria|b|116|-3891|-59090|1625
+Santa Catarina|b|3789|-22453|-47518|1731
+Santa Cecília|b|5508|-17293|-48273|1497
+Parque Santa Clara|b|2003|-14821|-39295|806
+Santa Maria|b|2388|-20718|-42039|1517
+Santa Terezinha|b|4780|-29240|-51534|1436
+Santa Etelvina|b|75|-3369|-68192|2096
+Santa Marta|b|4671|-30833|-51818|1142
+Santa Ana|b|1636|-7515|-35327|1258
+Santa Mônica|b|3922|-25917|-53468|1681
+Jardim Santa Rosa|b|3393|-21138|-48958|901
+Santa Maria|b|1136|-6374|-37346|1851
+Santa Terezinha I|b|4730|-28624|-53624|1119
+Santa Teresinha|b|723|-3462|-41565|1436
+Santa Rosa|b|171|-1355|-48256|1061
+Santa Mônica|b|3115|-19516|-40637|850
+Jardim Santa Maria|b|3434|-23635|-46842|666
+Santa Luzia|b|134|-2531|-57757|1641
+Santa Luzia|b|3105|-19833|-40283|914
+Santa Luzia|b|940|-5200|-40666|966
+Santa Maria|b|830|-4271|-41795|1023
+Santa Terezinha|b|4683|-29374|-50817|1112
+Santa Cruz|b|2577|-19487|-46547|1421
+Santa Lúcia|b|4598|-27018|-51125|999
+Santa Rita|b|923|-7085|-40374|1333
+Santa Teresinha|b|4809|-29899|-50092|1296
+Santa Luzia|b|785|-2892|-41671|1216
+Santa Terezinha II|b|4730|-28622|-53632|950
+Santa Inês|b|3182|-22536|-44114|637
+Parque Santa Maria|b|994|-3828|-38619|561
+Santa Luzia|b|684|-7854|-45215|1512
+Jardim Santa Maria|b|3609|-21461|-47015|851
+Santa Lúcia|b|514|-5534|-47402|1455
+Residencial Santa Paula|b|3393|-21139|-49000|699
+Santa Luzia|b|5|-13118|-60553|1382
+Santa Albina|b|4859|-30139|-52045|1787
+Vila Santa Catarina|b|4654|-28684|-50431|1551
+Jardim Santa Rosa|b|5260|-14782|-57274|1374
+Santa Catarina|b|4753|-27637|-52291|689
+Santa Catarina|b|1122|-5463|-37518|1450
+Santa Terezinha|b|3162|-19032|-40541|1009
+Vila Santa Adélia|b|3870|-23338|-47852|631
+Santa Rosa|b|5201|-16048|-57679|700
+Santa Bárbara|b|4629|-30080|-51732|1314
+Santa Luzia|b|85|-2976|-57585|1062
+Santa Paulina|b|4355|-28272|-49148|956
+Santa Cecilia|b|1136|-6380|-37343|1316
+Santa Rita|b|2456|-19494|-42622|647
+De Santa Luzia|b|80|-3584|-59131|861
+Santa Tereza|b|4795|-28144|-54552|1613
+Santa Rita|b|4379|-27246|-52056|672
+Santa Líbera|b|4400|-28729|-49425|908
+Santa Rita|b|4730|-28659|-53595|752
+Santa Luzia|b|1513|-8002|-35211|1264
+Santa Fé|b|4786|-28034|-54361|1181
+Santa Rita|b|713|-4818|-42190|811
+Santa Emília|b|2388|-20739|-42020|899
+Santa Luzia|b|23|-10415|-65325|911
+Santa Cecília|b|3609|-21458|-47002|664
+Santa Cruz|b|458|-9106|-45931|1232
+Santa Maria Bertila|b|5230|-16349|-53766|1283
+Santa Mônica|b|2626|-20060|-44561|562
+Santa Clara|b|4747|-29252|-51872|944
+Santa Tereza|b|2606|-20260|-43797|685
+Vila Santa Terezinha|b|3335|-20932|-48491|610
+Santa Clara|b|946|-3868|-38484|595
+Santa Rosa|b|996|-3123|-40112|873
+Santa Rosa|b|1453|-7670|-36874|1011
+Santa Rita|b|5061|-29446|-49913|1183
+Santa Maria|b|2304|-21199|-43794|500
+Santa Tereza|b|3499|-23774|-45350|774
+Santa Tereza|b|2317|-21726|-43075|1069
+Santa Maria|b|5184|-9867|-56096|628
+Vila Santa Luzia|b|3870|-23354|-47837|479
+Santa Bárbara|b|3525|-22449|-46839|574
+Santa Inês|b|3266|-22533|-44115|358
+Santa Terezinha|b|4494|-27058|-53159|979
+Santa Helena|b|4730|-28687|-53606|607
+Vila Santa Monica 2ª Seção|b|2309|-19813|-43995|166
+Santa Maria|b|2762|-19771|-43042|917
+Santa Luzia|b|1478|-8420|-37033|534
+Vila Santa Helena|b|3870|-23356|-47847|456
+Santa Maria Goretti|b|194|-1893|-55124|954
+Santa Rita|b|4786|-28037|-54356|882
+Santa Maria|b|633|-2647|-44171|333
+Santa Lúcia|b|4708|-28073|-53063|1037
+Santa Mônica|b|3121|-18356|-40832|770
+Santa Júlia|b|4977|-33529|-53342|674
+Santa Maria|b|2737|-18867|-48871|776
+Santa Margarida|b|3115|-19522|-40614|407
+Jardim Santa Rosa|b|3870|-23367|-47849|407
+Santa Tereza|b|114|-3406|-57702|511
+Santa Efigênia|b|2883|-20230|-42622|906
+Santa Helena|b|4956|-27778|-52819|984
+Santa Bárbara|b|4671|-30849|-51793|511
+Santa Isabel|b|4991|-30363|-54332|522
+Santa Fé|b|4984|-27861|-53783|865
+Santa Catarina|b|4585|-26997|-51420|975
+Santa Tereza|b|2851|-20422|-42899|516
+Santa Helena|b|4805|-28626|-53086|726
+Santa Marta|b|4959|-30269|-54920|597
+Santa Isabel|b|5296|-14823|-56420|824
+Santa Cristina|b|3353|-22990|-46632|333
+Santa Clara|b|4400|-28739|-49480|572
+Santa Terezinha|b|2317|-21711|-43063|778
+Santa Inês|b|2456|-19485|-42625|381
+Santa Cruz|b|4601|-26889|-52406|482
+Santa Terezinha|b|993|-4852|-39578|702
+Santa Mônica|b|4401|-27019|-50931|544
+Santa Bárbara|b|3234|-22409|-44254|736
+Santa Catarina|b|4785|-27875|-52217|691
+Santa Terezinha|b|5208|-9962|-55820|819
+Morro Santa Terezinha|b|3809|-23961|-46353|220
+Santa Luzia|b|2456|-19485|-42618|356
+Jardim Santa Adélia|b|3345|-23299|-47633|424
+Santa Bárbara|b|4730|-28629|-53584|428
+Santa Bárbara|b|4333|-26978|-49368|810
+Santa Terezinha|b|3263|-22305|-43769|385
+Santa Luzia|b|5280|-15816|-54406|542
+Vila Santa Isabel|b|2433|-19923|-48371|501
+Santa Cruz|b|5080|-28475|-50926|366
+Santa Rita|b|5209|-11140|-58604|776
+Santa Clara|b|743|-6193|-42138|621
+Santa Isabel|b|2309|-19943|-43924|98
+Santa Júlia|b|4760|-28730|-52858|573
+Santa Rita|b|4984|-27855|-53774|582
+Santa Luzia|b|4252|-25834|-52721|593
+Santa Fé|b|4700|-28253|-54027|667
+Vila Santa Luzia|b|5016|-29610|-54168|516
+Santa Gertrudes|b|4573|-29104|-49610|395
+Santa Maria|b|5280|-15846|-54405|418
+Santa Rita de Cássia|b|1101|-6559|-36601|604
+Santa Cruz|b|5230|-16352|-53756|558
+Jardim Santa Helena|b|3393|-21149|-48963|227
+Santa Rita de Cássia|b|35|-10613|-62736|554
+Santa Cecília|b|3115|-19535|-40626|205
+Santa Rosa|b|3105|-19928|-40283|219
+Santa Rita|b|749|-6790|-43022|259
+Santa Rosa|b|4700|-28244|-54009|509
+Vila Santa Terezinha|b|5280|-15844|-54389|344
+Santa Terezinha|b|3989|-26400|-52349|414
+Santa Rosa|b|4828|-29490|-54697|460
+Santa Mônica|b|2287|-19571|-46953|195
+Santa Maria|b|4229|-25790|-53306|393
+Santa Fé|b|3525|-22435|-46843|222
+Centro de Santa Isabel do Rio Preto|b|3263|-22228|-44067|223
+Santa Terezinha|b|194|-1890|-55119|377
+Santa Rita|b|4663|-30124|-51956|339
+Santa Bárbara|b|4455|-28392|-49406|358
+Santa Fé|b|4630|-29339|-53095|376
+Santa Terezinha|b|2245|-19150|-45446|300
+Santa Cruz|b|4556|-26598|-48840|512
+Santa Bárbara|b|4956|-27772|-52812|398
+Santa Lúcia|b|458|-9127|-45939|368
+Santa Rita|b|4768|-29204|-51339|191
+Santa Terezinha|b|986|-7579|-39298|261
+Nova Santa Teresinha Norte|b|4809|-29893|-50092|258
+Santa Clara|b|684|-7883|-45214|328
+Vila Santa Isabel|b|4654|-28664|-50440|343
+Santa Catarina|b|4809|-29968|-50137|250
+Santa Mônica|b|5262|-14669|-52356|253
+Santa Luzia|b|1032|-5816|-39413|281
+Santa Rita|b|3121|-18365|-40850|254
+Santa Lúcia|b|4700|-28250|-54021|353
+Santa Inácia|b|3263|-22175|-43719|169
+Santa Helena|b|2296|-18106|-44260|440
+Santa Tereza|b|897|-7000|-39735|367
+Santa Fé|b|3056|-21662|-45221|153
+Alto da Santa Cruz|b|3870|-23359|-47862|127
+Vila Santa Maria|b|2626|-20061|-44615|134
+Santa Cruz|b|2850|-19202|-45002|193
+Santa Clara|b|5108|-22152|-53765|276
+Santa Izabel|b|31|-8798|-63699|201
+Santa Catarina|b|2757|-22119|-45519|340
+Santa Terezinha|b|4379|-27242|-52003|113
+Santa Helena|b|3700|-22786|-47672|59
+Santa Rita|b|3162|-19013|-40543|142
+Santa Fé|b|4795|-28152|-54560|207
+Santa Rita|b|5087|-28938|-51572|117
+Santa Clara|b|4696|-29317|-51482|101
+Santa Marta|b|3105|-19872|-40082|65
+Santa Luzia|b|4589|-28939|-49668|132
+Santa Teresinha|b|851|-5934|-42108|206
+Santa Isabel|b|4252|-25821|-52732|94
+Santa Rita|b|3888|-23493|-45102|42
+Santa Lúcia|b|4472|-27195|-50076|144
+Santa Rita|b|458|-9108|-45954|80
+Santa Maria|r|5569|-16026|-48016
+Santa Rita|b|4959|-30238|-54933|44
+Santa Rosa|b|882|-5026|-42834|9
+Santa Teresinha Norte|b|4809|-29895|-50084|32
+Santa Helena|b|2962|-18922|-41362|42
+Santa Sara|b|4401|-27042|-50927|7
+Santa Cecília|d|3829|-23539|-46649
+Santa Izabel|b|713|-4811|-42145|3
+Santa Fé|b|458|-9089|-45962|3
+Santa Cruz|b|2470|-20392|-44345|4
+Santa Maria|d|3191|-21269|-41449
+Santa Lúcia do Piaí|d|4701|-29241|-51021
+Santa Teresinha de Piracicaba|d|3700|-22678|-47679
+Santa Rosa de Lima|d|2743|-16347|-43963
+Santa Silvana|d|4916|-31441|-52310
+Santa Flora|d|4970|-29883|-53883
+Santa Eudóxia|d|3813|-21774|-47793
+Alto de Santa Helena|d|2558|-18654|-41572
+Santa Margarida Paulista|d|3447|-23525|-46371
+Santa Teresinha do Salto|d|4451|-27815|-50478
+Santa Rosa|d|941|-7259|-39355
+Santa Fé|d|941|-7165|-39530
+Santa Eliza|d|4298|-23527|-53466
+Santa Rosa|d|5410|-15089|-47185
+Jardim Santa Luzia|d|3753|-23693|-46392
+Santa Gertrudes|d|1377|-6949|-37395
+Santa Rita|d|1622|-7810|-38423
+Santa Luzia dos Barros|d|2805|-19150|-47152
+Santa Efigênia de Caratinga|d|2389|-19716|-42176
+Santa Luzia de Caratinga|d|2389|-19848|-42074
+Santa Rita do Cedro|d|2475|-18808|-44154
+Santa Tereza|d|903|-4605|-37882
+Santa Rita de Ouro Preto|d|2782|-20532|-43558
+Santa Isabel do Rio Preto|d|3263|-22228|-44067
+Santa Emília|d|5085|-29521|-52189
+Santa Tereza|d|1062|-5867|-40571
+Santa Rita Durão|d|2704|-20190|-43416
+Santa Cruz da Serra|d|10|-10653|-62586
+Santa Cruz da Concórdia|d|5047|-29737|-50847
+Santa Isabel de Minas|d|2956|-15769|-45097
+Santa Cristina|d|4907|-29689|-50851
+Santa Luzia|d|4897|-29978|-50203
+Santa Luzia da Serra|d|2655|-17613|-46036
+Santa Lúcia|d|4010|-25845|-53104
+Nova Santa Cruz|d|999|-7298|-38551
+Santa Felícia|d|894|-6084|-39219
+Santa Fé do Pirapó|d|4116|-23374|-51801
+Santa Cruz dos Lopes|d|3532|-23950|-49496
+Santa Cruz|d|3244|-21563|-42290
+Santa Cruz do Banabuiú|d|1027|-5439|-40005
+Santa Cruz do Pery|d|4388|-27434|-50644
+Santa Maria do Uruará|d|248|-2144|-53633
+Santa Isabel|d|3185|-21155|-41618
+Santa Maria do Gurupá|d|3733|-21657|-50010
+Santa Inês|d|5006|-28307|-54885
+Santa Rita|d|126|-3558|-69368
+Santa Joana|d|2612|-18025|-42852
+Santa Luzia de Minas|d|2612|-18095|-42904
+Santa Rosa|d|4900|-27864|-53230
+Santa Teresinha|d|4900|-27842|-53151
+Santa Cruz do Timbó|d|4515|-26386|-50880
+Santa Bárbara|d|4074|-24310|-51575
+Santa Bárbara|d|4664|-30506|-53642
+Santa Luzia|d|985|-4848|-37884
+Santa Helena|d|4446|-27161|-51657
+Santa Luiza|d|4696|-29316|-51410
+Santa Terezinha|d|5042|-28701|-52505
+Santa Angélica|d|3100|-20692|-41455
+Santa Rosa do Ocoi|d|4264|-25252|-54291
+Santa Rosa dos Dourados|d|2455|-18700|-47166
+Santa Maria|d|1014|-5530|-40666
+Santa Rita do Mutum|d|2751|-19955|-41563
+Santa Luzia|d|4836|-28017|-51584
+Santa Izabel|d|4558|-28110|-49989
+Santa Terezinha|d|1469|-8831|-35565
+Santa Zélia|d|3937|-23177|-51680
+Santa Terezinha|d|5142|-21913|-54707
+Santa Rita de Cássia|d|2232|-11358|-39586
+Santa Cruz da Estrela|d|3797|-21755|-47342
+Santa Bárbara|d|4748|-30433|-52488
+Santa Vitória|d|910|-6890|-38850
+Alto Santa Maria|d|3160|-19899|-40762
+Santa Luzia do Norte|d|3121|-18204|-40605
+Santa Terezinha|d|3121|-18493|-40808
+Santa Luzia|d|1070|-3649|-39529

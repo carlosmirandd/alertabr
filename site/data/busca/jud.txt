@@ -1,0 +1,49 @@
+São Judas|b|4436|-26912|-48679|7056
+São Judas|b|3700|-22718|-47636|3300
+São Judas Tadeu|b|817|-2895|-41733|2814
+São Judas Tadeu|b|3166|-20128|-40314|1554
+São Judas Tadeu|b|4337|-27026|-48600|2044
+São Judas Tadeu|b|3125|-20674|-40506|1514
+São Judas Tadeu|b|883|-4591|-42852|1861
+São Judas|b|2003|-14791|-39258|971
+São Judas Tadeu|b|3182|-22551|-44136|916
+São Judas Tadeu|b|82|-2801|-57071|1390
+Jardim São Judas Tadeu|b|3870|-23362|-47868|863
+São Judas Tadeu|b|2805|-18929|-46995|904
+Judith Bhering|b|2456|-19477|-42639|860
+São Judas Tadeu|b|2851|-20403|-42904|948
+Vila São Judas Thadeu / Jardim Dona Carolina|b|3352|-22891|-48451|653
+São Judas Tadeu|b|3115|-19533|-40619|594
+Judith Holder|b|12|-9419|-61991|837
+São Judas Tadeu|b|4010|-25750|-53051|702
+São Judas Tadeu|b|2917|-19303|-47530|822
+São Judas Tadeu|b|2626|-20066|-44588|359
+Vila São Judas Tadeu|b|5045|-28623|-52864|714
+Cidade Judiciária|b|3700|-22773|-47578|42
+São Judas Tadeu de Minas|d|2689|-16199|-44656
+São Judas Tadeu de Tabatinga|d|2989
+São Judas|d|4862|-28768|-50908
+São Judas Tadeu|d|4247|-23521|-50677
+Comunidade São Judas Tadeu|p|101|-3297|-60160
+Jardim São Judas Tadeu|n|3824|-23254|-45832
+Chácara São Judas Tadeu|n|3569|-22617|-48840
+São Judas Tadeu|i|80|-3399|-59197
+Judite|i|460|-4889|-46076
+São Judas Tadeu|q|179|-1750|-48003
+São Judas|q|179|-1732|-48067
+São Judas Tadeu|n|669|-5909|-42642
+Judeia|i|544|-5547|-45620
+São Judas Tadeu|q|2005|-12921|-41124
+São Judas Tadeu|i|123|-413|-65015
+São Judas Tadeu - B|i|123|-408|-65010
+São Judas Tadeu|n|4265|-24951|-53782
+São Judas Tadeu|n|3380|-22705|-45063
+São Judas Tadeu|a|1806|-10041|-37410
+Fazenda São Judas|o|3066|-19476|-47890
+Bairro São Judas Tadeu|o|3438|-22296|-46789
+São Judas Tadeu|a|427|-11035|-49591
+São Judas|o|2562|-20813|-45925
+São Judas|o|4045|-25132|-52770
+São Judas|o|3064|-16451|-44855
+Fazenda Judas Tadeu|o|1854|-15256|-39322
+Fazenda São Judas Tadeu|o|33|-12653|-60886

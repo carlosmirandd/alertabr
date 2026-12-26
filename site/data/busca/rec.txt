@@ -1,0 +1,522 @@
+Recreio dos Bandeirantes|b|3242|-23015|-43481|140437
+Recreio da Borda do Campo|b|3801|-23732|-46479|11340
+Recanto Paraíso|b|3759|-22391|-47588|14634
+Recantus|b|3183|-22704|-43391|9330
+Loteamento Recife|b|1590|-9362|-40477|8631
+Recanto Tropical|b|3980|-24933|-53486|7287
+Recreio|b|2239|-14864|-40837|6176
+Recreio dos Bandeirantes|b|3066|-19796|-47935|6336
+Vila Recreio|b|4102|-23300|-51158|5060
+Parque Recreio|b|941|-7203|-39421|7725
+Recanto das Acácias|b|3247|-22790|-43020|2643
+Recanto das Palmeiras|b|882|-5084|-42759|2337
+Recife|b|4587|-28486|-48996|4774
+Recreio|b|87|-4395|-59601|6998
+Recreio Ipitanga|b|2057|-12886|-38325|3627
+Novo Recanto|b|1057|-3661|-40335|3336
+Recanto Verde|b|3049|-19552|-42582|4585
+Recreio e Residencial Parque Recreio|b|830|-4254|-41774|4422
+Recanto Da Paz|b|633|-2557|-44190|2666
+Recanto|b|3112|-20851|-41120|2893
+Recanto dos Pássaros|b|5219|-15611|-56037|1745
+Recreio|b|920|-5116|-39737|4281
+Recanto do Poço|b|1283|-7020|-34841|3814
+Recanto das Orquídeas|b|3252|-22824|-42037|3231
+Recanto Verde|b|2456|-19498|-42646|2190
+Recanto dos Magnatas|b|4120|-23450|-51946|1259
+Recanto Feliz|b|4412|-26464|-49020|2560
+Recanto da Sereia|b|3125|-20573|-40405|1556
+Recanto do Sol|b|3252|-22810|-42101|1534
+Praia dos Recifes|b|3173|-20440|-40330|891
+Jardim Recanto|b|2804|-18591|-46498|1244
+Recanto dos Pássaros|b|5307|-12533|-55719|1274
+Parque Recreio|b|976|-3978|-38527|1508
+Recanto Verde|b|4385|-28706|-49376|969
+Vila Recreio|b|1005|-5737|-39623|1581
+Recanto Azul|b|3352|-22881|-48462|904
+Recreio|b|910|-6948|-38976|1559
+Recreio|b|713|-4832|-42187|1161
+Recanto Maravilha|b|3345|-23301|-47729|1020
+Recanto|b|1051|-4035|-40850|1111
+Chácara Recreio Jardim Alvorada|b|3352|-22973|-48397|749
+Recanto dos Açores|b|4398|-27498|-48506|458
+Recanto Kakogawa|b|4120|-23376|-51943|474
+Recreio|b|5047|-29656|-50789|916
+Recanto da Lagoa|b|5058|-30002|-50158|827
+Recanto Feliz|b|3105|-19684|-40264|631
+Recreio|b|4859|-30152|-52038|1557
+Jardim Recanto da Fonte|b|3434|-23643|-46854|405
+Recanto dos Magalhães|b|3203|-22806|-42891|398
+Recanto Da Amizade|b|3352|-22944|-48425|390
+Recanto das Mangueiras|b|2287|-19603|-46923|417
+Chácara Recreio Parque Laguna|b|3352|-22958|-48432|306
+Chácara Recreio Bandeirantes|b|5155|-23061|-54187|342
+Recanto da Figueira|b|3292|-22796|-48133|720
+Recanto das Pedras|b|2851|-20398|-42887|316
+Chácaras Recanto da Cachoeira|b|2558|-18897|-41939|146
+Recanto das Garças|b|2558|-18835|-41876|144
+Recanto Árvore Grande|b|3352|-22929|-48484|139
+Recanto dos Pássaros|b|5234|-11013|-55251|278
+Recanto da Serra|b|4252|-25825|-52734|158
+Recanto da Serra|b|2315|-19841|-44203|33
+Praia do Recife|b|3175|-22947|-44425|33
+Recosta|b|5083|-29383|-51228|88
+Recanto das Emas|r|5569|-15905|-48076
+Recanto dos Pássaros|b|3677|-22754|-47123|12
+Chácara de Recreio Recanto do Bosque|b|5155|-23058|-54172|6
+Recanto da Ribeira|b|3236|-22112|-41460|3
+Rechan|d|3522|-23597|-48317
+Recanto|d|971|-4459|-40594
+Recife|d|2046|-11011|-41891
+Alto Recreio|d|4956|-27680|-52840
+Recanto Maestro|d|4994|-29688|-53521
+Jardim Recanto do Sol - Ilha do Bororé|n|3829|-23808|-46641
+Recanto dos Nobres|n|3829|-23798|-46753
+Recreio|p|1057|-3811|-40696
+Recurso|p|508|-4516|-43930
+Recanto dos Amigos / Granville / Vale Verde|p|5446|-18357|-49071
+Recanto (Amanari)|p|995|-4043|-38860
+Recreio|p|967|-6257|-39340
+Recanto Campestre de Viracopos|n|3375|-23022|-47188
+Recanto do Guará|n|3375|-22784|-47064
+Recanto dos Dourados|n|3375|-22796|-46998
+Recreio|p|1916|-9209|-41050
+Condomínio Recreio Panorama|n|3754|-21317|-47820
+Recreio São Lourenço|n|3754|-21261|-47786
+Chácaras Recanto do Buquirinha|n|3824|-23094|-45907
+Recanto dos Eucaliptos|n|3824|-23229|-45843
+Recanto dos Nobres|n|3824|-23259|-45808
+Recanto dos Tamoios|n|3824|-23270|-45800
+Recreio Boa Vista / Buriquinha II|n|3824|-23100|-45918
+Alto do Recife|p|713|-4803|-42186
+Recreio|p|195|-723|-47917
+Recanto do Salto|n|4102|-23373|-51219
+Recreio do Paru|p|157|-1121|-53161
+Recanto das Aves/São Luiz Ipiguá|n|3823|-20731|-49383
+Recanto do Lago|n|3823|-20720|-49334
+Recanto do Laranjo|p|2850|-18902|-44791
+Recanto da Lagoa|n|2315|-20018|-44122
+Recanto Aprazível|n|3334|-22329|-49164
+Condomínio Recanto Aprazível|n|3452|-20514|-47497
+Condomínio Recanto da Colina|n|3452|-20582|-47340
+Recanto Portal das Minas - Paraíso dos Pássaros|n|3452|-20531|-47313
+Recreio|p|2232|-11378|-39498
+Recife|p|1902|-11891|-41718
+Chácara Recreio Internacional|n|3851|-23645|-46265
+Recreio Bela Vista|n|3851|-23655|-46312
+Recreio Santa Maria|n|3851|-23657|-46314
+Recosta|p|4990|-29468|-50663
+Condomínio Recanto|n|3570|-22543|-47220
+Condomínio Recanto dos Laranjais|n|3570|-22527|-47321
+Recanto Beira Rio|n|3570|-22714|-47468
+Recanto do Paraná|n|3570|-22585|-47306
+Recanto do Guarapari|n|3850|-22827|-47332
+Recanto Vista Alegre|n|3411|-23595|-46930
+Condomínio Recanto do Jequitibá|n|3813|-21896|-47903
+Recanto dos Pássaros|n|3813|-22054|-47792
+Recanto dos Sonhos|n|2558|-18856|-41805
+Recanto|n|3434|-23638|-46902
+Sítio Recando da Barragem|p|1250|-6673|-38511
+Recanto do Nobres|n|3303|-21706|-48200
+Recanto Nuara|p|5179|-20282|-55258
+Recanto dos Pássaros|n|3544|-23230|-46071
+Recanto das Águas|n|3285|-22718|-47206
+Sítio de Recreio Vila Real I, II e III|n|3593|-22083|-49858
+Condomínio Recanto das Águas|n|2490|-20114|-44935
+Recanto Verde|n|3524|-23597|-46967
+Recife do Lino|p|1984|-11569|-41845
+Recife dos Cardoso|p|1984|-11591|-41901
+Recife|p|1977|-11672|-42167
+Condomínio Recanto da Lagoa|n|5090|-30118|-50929
+Recanto Ana Maria|l|3829|-23881|-46701
+Recanto|n|5457|-16778|-47960
+Chácaras Recreio Monteiro|n|3298|-21216|-50515
+Chácaras Recreio Tropical|n|3298|-21206|-50516
+Recreio|p|2072|-14258|-40467
+Recanto Chácaras Paraíso|n|3780|-22740|-47469
+Recanto das andorinhas|n|3780|-22800|-47428
+Recreio Solar das Auroras|n|5546|-16793|-49134
+Recanto dos Eucaliptos|n|3539|-23256|-47170
+Condomínio Recanto dos Amigos|n|2848|-21756|-46450
+Condomínio Recanto dos Palmares|n|3314|-23227|-46621
+Recreio da Montanha|n|3314|-23228|-46667
+Recanto dos Papagaios|p|1816|-10791|-36979
+Recanto dos Jatobás|n|3352|-22891|-48519
+Recanto das Cascatas|n|3907|-23577|-47321
+Recanto da Natureza|n|3870|-23373|-47927
+Loteamento Recanto Princesa da Colina|n|3534|-23083|-46844
+Loteamento Recanto das Estrelas|n|3534|-23070|-46843
+Recanto Beira-Rio|n|3534|-22978|-46734
+Recreio Costa Verde|n|3534|-23001|-46789
+Recanto do Galo|n|2763|-19980|-43830
+Recreio da Borda do Campo|n|3753|-23765|-46455
+Recanto Feliz|n|3677|-22756|-47191
+Recanto Paranaíba|q|5446|-18499|-49244
+Recanto de Itumbiara/Recanto da Serra|n|5446|-18317|-49044
+Recanto dos Passarinhos|n|1817|-10956|-37212
+Recanto do Lago|n|2626|-20127|-44524
+Recanto dos Pequis|n|2626|-20178|-44564
+Recanto dos Pássaros|n|2626|-20121|-44548
+Recreio Mantiqueira|n|3363|-23053|-45723
+Recantão|p|5347|-15197|-50249
+Recanto do Lago|n|3587|-23332|-46615
+Recreio|p|676|-6114|-42774
+Recreio Eldorado|n|3318|-23194|-48941
+Recanto|i|475|-5674|-45296
+Residencial Recanto das Canjaranas|n|3903|-23020|-46951
+Recreio Campo Verde / Recanto dos Pinheiros|n|3492|-23642|-47291
+Recreio I|n|3492|-23651|-47148
+Recreio II|n|3492|-23687|-47124
+Condomínio Recanto do Rio do Peixe|n|3525|-22459|-46730
+Recanto União-Jacuba|n|3525|-22379|-46869
+Recanto da Lagoa|n|2534|-20545|-45628
+Recanto dos Pássaros|n|3609|-21537|-47080
+Recanto das Vertentes|n|3435|-23850|-46829
+Chácara Recanto do Mirim|n|3622|-22970|-47284
+Chácaras Recanto do Bosque|n|3622|-22952|-47257
+Chácaras Recantos dos Palmares|n|3622|-22927|-47266
+Recanto dos Pintados|p|5126|-19943|-54890
+Residencial Recanto Verde|n|1770|-11238|-37410
+Chácara Recanto Solar|n|3644|-22811|-47352
+Chácara de Recreio Represa|n|3644|-22743|-47223
+Recanto Las Palmas|n|3644|-22762|-47227
+Recanto do Guarapari|n|3644|-22827|-47329
+Chácaras Recreio Floresta|n|3547|-22685|-46956
+Chácaras Recanto Feliz|n|3409|-22642|-47127
+Chácaras Recreio Cosmópolis|n|3409|-22673|-47147
+Chácaras Recreio Danúbio Azul|n|3409|-22690|-47105
+Chácaras Recreio Mirante do Jaguari|n|3409|-22691|-47130
+Chácaras Recreio Montreal|n|3409|-22591|-47226
+Chácaras de Recreio San Remos|n|3409|-22602|-47225
+Loteamento Recreio do Uirapuru|n|3409|-22680|-47131
+Recanto Portela|n|3720|-23258|-47486
+Recreio Tupinambá|n|3720|-23355|-47480
+Loteamento Recanto Jaguari|n|3790|-23334|-46281
+Recanto Bonanza|n|3790|-23312|-46295
+Recanto do Céu|n|3790|-23299|-46240
+Recanto Feliz|n|3880|-22976|-45508
+Recanto Primavera|n|3310|-22526|-47183
+Recanto das Palmeiras / Califórnia|n|3310|-22528|-47158
+Recanto das Águas|n|3310|-22556|-47142
+Recanto do Sol|n|3310|-22557|-47194
+Recanto da Espuma|n|3822|-21629|-47019
+Recanto|q|662|-3311|-44993
+Recanto dos Pássaros|n|3586|-23426|-47258
+Loteamento Recanto dos Dourados|n|3819|-20520|-47845
+Recanto Buritizinho|i|5111|-20331|-55667
+Condomínio Recanto do Jordão|n|3377|-22754|-45558
+Condomínio Recanto do Rio Pardo|n|3551|-21058|-47828
+Recreio|n|3159|-20020|-40687
+Recanto Alpino|n|3761|-23733|-46390
+Recanto Natalino Bertoldo/Sítio Maria Joana|n|3761|-23713|-46366
+Residencial Recanto do Bosque|n|3847|-22548|-46537
+Recanto do Lazer|n|2340|-20136|-44044
+Recanto do Agreste|n|3438|-22171|-46772
+Recanto do Sol|n|3552|-23162|-46750
+Recreio More|n|3552|-23143|-46791
+Loteamento Recanto dos Pescadores|n|3645|-21567|-49241
+Recanto dos Nobres|n|3274|-22393|-49014
+Recurso|q|616|-3086|-44296
+Recanto Bacuri|i|460|-5338|-46577
+Recreação|n|1005|-5731|-39611
+Condomínio Recanto das Matas|n|5354|-16909|-48962
+Vila Recreio do Piriá|n|193|-1684|-50048
+Recanto dos Pássaros|n|3299|-23591|-47667
+Recando do Moxi|i|5304|-13317|-58334
+Recreio|q|589|-3286|-45179
+Recanto Gotas de Orvalho|i|2165|-16330|-39074
+Recanto Verde|n|4179|-25711|-51635
+Recanto Belo|n|3319|-20897|-49435
+Chácaras Recreio Cobral|n|3282|-22097|-51464
+Condomínio Recanto das Garças e Outros|n|5330|-16147|-48587
+Recanto Três Lagos|n|3699|-23112|-46453
+Recanto dos Pássaros|n|3699|-23048|-46392
+Recanto das Águas|n|3501|-20392|-51328
+Recanto de São Marcos|n|2744|-22404|-46492
+Recanto Imperial|n|2797|-19229|-44456
+Chácaras de Recreio Ouro Verde|n|3423|-22344|-48316
+Chácaras Recreio Campestre|n|3803|-22586|-47002
+Recanto do Vale Verde|n|3803|-22641|-46914
+Recanto|i|445|-6229|-47522
+Recantos Dourados|q|5323|-16759|-49440
+Recreação Cavalari / Monte Serrat / Monte Castelo|n|3466|-20802|-49264
+Recanto Sabiá|n|2634|-19548|-43786
+Recanto da Serra|n|2634|-19400|-43740
+Recanto das Araras|n|2634|-19588|-43784
+Recanto do Rio I|n|2634|-19537|-43893
+Condomínio Recanto da Serra|n|5422|-16847|-49488
+Recanto dos Eucaliptos|n|3561|-21508|-51474
+Novo Recreio|i|61|-7502|-73472
+Novo Recreio I|i|61|-7453|-73437
+Novo Recreio II|i|61|-7493|-73459
+Novo Recreio III|i|61|-7528|-73483
+Recanto Verde|i|61|-7427|-73456
+Recanto da Esperança|a|1162|-5043|-37422
+Recanto do Paranapanema|n|3669|-23351|-48906
+Recanto dos Tucunarés|n|3601|-20193|-48075
+Sítio Recreio|n|3601|-20103|-47946
+Recanto dos Cambarás|n|3535|-23271|-48645
+Loteamento Recreio|l|5122|-20570|-54687
+Recife de João André|n|1893|-11846|-41516
+Recanto do Alípio|i|5200|-12916|-58007
+Recanto dos Pássaros|n|3280|-23516|-47304
+Recanto do Cedro, Estância São Francisco e Loteamentos Tibagi I e II|n|4276|-23037|-50997
+Chácaras de Recreio Danúbio Azul|n|3483|-22687|-47099
+Recreio|n|3399|-22584|-47698
+Recanto Santa Cristina|n|3707|-22336|-49189
+Recanto dos Bandeirantes|n|3707|-22393|-49147
+Recanto dos Pássaros|n|3707|-22346|-49244
+Recanto Tranquilo|n|3696|-22734|-46549
+Recanto das Andorinhas|n|3696|-22750|-46610
+Recanto Hashem/Núcleo Rural Quintas do Vale Verde|o|5569|-15539|-47656
+Recanto do Beija Flor|o|5569|-15852|-48207
+Recanto dos Ipês|o|5569|-15969|-48145
+Recanto Arizona|n|3675|-20632|-47317
+Recanto Arizona II|n|3675|-20636|-47309
+Loteamento Recanto da Onça|n|3350|-21710|-49123
+Recanto das Garças|n|2264|-21283|-46163
+Recanto da Cachoeira I e II / Jardim do Costão do Rio Paraíba|n|3781|-23416|-45976
+Recanto Beira Rio|n|2621|-19891|-49543
+Loteamento Recanto do Sol|n|4727|-27487|-54108
+Recanto dos Pássaros|n|3578|-21537|-47660
+Recanto do Oriçanga|n|3911|-22267|-46971
+Recanto|i|5132|-20869|-55190
+Recanto Lago Dourado|n|3463|-21504|-49692
+Recreio|q|1846|-12317|-39239
+Recanto das Águas|n|3497|-23222|-46163
+Recanto Colina de Porangaba|n|3719|-23138|-48100
+Recanto da Castelo|n|3719|-23249|-48111
+Recanto da Mata|n|3719|-23155|-48137
+Recanto das Garças|n|3719|-23238|-48101
+Recanto dos Pássaros|n|3719|-23178|-48161
+Recanto Jaguari|n|3898|-22896|-46402
+Recanto Towako|n|3983|-22690|-51594
+Recanto dos Pássaros II|n|3344|-23193|-48249
+Recanto Bontorim|n|3920|-22831|-51203
+Recanto Ipanema|n|4196|-22831|-51019
+Recanto Nova Alvorada|n|3413|-20423|-47416
+Recanto Ouro Verde e Nova Alvorada|n|3413|-20425|-47422
+Recanto da Patioba|i|2019|-15938|-39516
+Recanto dos Cocais|i|571|-5920|-46933
+Recanto dos Cristãos|n|3757|-21481|-48066
+Condomínio Parque Recreio Beira Rio|n|3804|-21024|-50445
+Chácaras Recanto d'Itália|n|5534|-16458|-49313
+Condomínio Recanto Sonhado II|n|5534|-16455|-49220
+Recanto Krité|i|444|-9492|-48347
+Recanto Água Fria|i|444|-9715|-48078
+Recanto de Apertados|n|4029|-24215|-53326
+Condomínio Recanto do Lazer|n|5107|-22273|-52791
+Novo Recreio|i|68|-9086|-69943
+Recanto dos 18|n|3509|-20716|-49368
+Recanto dos Nobres|n|3509|-20668|-49453
+Recanto do Sol|n|3301|-23230|-49112
+Recanto das Aves|n|3882|-22850|-46675
+Recanto das Águas|n|3769|-21327|-49560
+Recreativo Barra Mansa|n|3769|-21235|-49522
+Loteamento Recanto dos Curimbatás|n|3598|-21198|-49497
+Loteamento Recanto dos Tucunarés|n|3598|-21203|-49509
+Recanto dos Pássaros|n|3275|-23553|-47823
+Sítio de Recreio São Francisco|n|3651|-22176|-50071
+Sítio de Recreio São Francisco de Assis|n|3651|-22174|-50094
+Recanto do Trevo|n|2325|-19754|-43479
+Recanto Cuca Fresca|n|4054|-23239|-51886
+Condomínio Recreio Pousada da Garça|n|3324|-21251|-49921
+Recanto Vista Alegre|n|3767|-21417|-49582
+Recanto das Palmeiras|l|5520|-17729|-50941
+Recanto Alto da Boa Vista|n|3749|-20463|-47505
+Recanto Piapara|n|3756|-19999|-47439
+Recanto do Sol Nascente|n|3462|-21291|-50146
+Condomínio Recanto das Águas|n|3451|-22906|-50693
+Recanto das Flores|n|3451|-22922|-50704
+Recanto do Lazer|n|4944|-28796|-53133
+Chácaras Recanto GM|o|3067|-18654|-48446
+Condomínio Chácaras Recanto das Árvores|o|3067|-19068|-48360
+Recanto do Pescador|n|5462|-15411|-50957
+Recanto das Palmeiras|n|3613|-22947|-47535
+Recanto da Castelo|n|3734|-23250|-48095
+Recanto da Natureza|i|384|-6064|-47499
+Recanto Fazenda Nata|o|4102|-23356|-51043
+Recanto da Mata|o|4102|-23373|-51080
+Recanto das Perobas|o|4102|-23369|-51073
+Recanto da Saudade|n|4267|-22704|-53148
+Chácaras de Recreio Felicidade|o|3823|-20749|-49345
+Recanto São Lucas|o|3823|-20767|-49307
+Recanto Palmeiras I|o|3700|-22729|-47866
+Recanto dos Pássaros|o|3700|-22730|-47861
+Recanto do Sabiá|o|5338|-16299|-49007
+Recanto dos Pássaros|n|3784|-21292|-47453
+Recreio|a|1089|-5223|-37616
+Recanto Santa Izabel|o|3334|-22156|-49117
+Recantão|a|466|-5208|-45972
+Recanto Bom Jardim|o|3452|-20529|-47469
+Recanto Campestre|o|3452|-20528|-47284
+Recanto Campestre Ouro Verde|o|3452|-20543|-47483
+Recanto Del Bianco|o|3452|-20505|-47354
+Recanto Lua Dourada|o|3452|-20534|-47309
+Recanto Primavera|o|3452|-20528|-47289
+Recanto Vale do Paraíso|o|3452|-20461|-47335
+Recanto das Garças|o|3452|-20441|-47350
+Recanto das Hortências|o|3452|-20491|-47480
+Recanto Feliz|o|3570|-22571|-47282
+Recanto dos Netinhos|o|3570|-22584|-47474
+Recanto das Estrelas|o|2558|-18791|-42059
+Recanto da Laje|o|5520|-17734|-50925
+Recanto São José|o|3033|-19428|-44357
+Recanto da Gineta|o|3033|-19434|-44345
+Recanto dos Girassóis|o|3033|-19574|-44262
+Recreio I|o|1057|-3811|-40686
+Condomínio Recanto das Maravilhas|o|2581|-20029|-44085
+Recanto da Concórdia|o|3539|-23240|-47147
+Recanto dos Canários|o|2804|-18685|-46556
+Recanto Pedra Branca|l|3847|-22706|-46606
+Recanto do Sabiá|o|2902|-19789|-43769
+Recreio da Serra|o|4181|-25451|-49021
+Recreio das Araras|o|2281|-18600|-48209
+Recanto|a|1147|-6169|-35520
+Condomínio Recanto dos Coqueiros|o|2287|-19510|-47035
+Recanto da Mata|o|2768|-19792|-45036
+Recanto|o|1817|-10958|-37213
+Condomínio Recanto Recreio dos Pioneiros|o|3963|-23236|-51188
+Recanto Verde 1|o|3963|-23226|-51202
+Recanto Verde 2|o|3963|-23230|-51200
+Recanto|o|1784|-10874|-37797
+Recanto da Siriema|o|2626|-20115|-44507
+Sítio Recreio|o|967|-6263|-39341
+Recreio|l|217|-967|-47452
+Recanto da Cachoeira|o|2513|-19814|-44196
+Recanto da Serra|l|2797|-19358|-44316
+Recanto da Vovó|o|5201|-15999|-57719
+Recanto Piraretã e Agua Azul|l|5114|-21736|-52260
+Recreio|o|1041|-5247|-39246
+Recreio I|o|1041|-5222|-39243
+Recanto|o|2201|-11671|-38899
+Recanto|l|1805|-10732|-38074
+Condomínio Recanto Feliz|o|2259|-21435|-46020
+Condomínio Recanto de Fama|o|2259|-21461|-45839
+Recreio|a|788|-8158|-44036
+Recanto das Sucupiras|o|2534|-20487|-45574
+Recanto do Sol Nascente|o|1874|-13200|-43347
+Recanto das Varas|o|476|-3024|-43005
+Recanto dos Ipês|o|541|-3515|-44141
+Chácaras de Recreio Ouro Verde|o|3333|-20864|-47604
+Recanto (Floresta)|o|3058|-21469|-45483
+Recanto do Tiago|o|954|-3341|-41057
+Condomínio Recanto da Cascata|o|2322|-19748|-45195
+Condomínio Recanto Dourado|o|4052|-23206|-50972
+Sítio Recreio|o|3822|-21609|-46858
+Recordação|o|2035|-13668|-39847
+Recanto do Cocal|o|599|-5352|-44475
+Recanto das Flores|l|4421|-28315|-48850
+Recanto|o|899|-3274|-39786
+Recanto I|o|899|-3276|-39785
+Recanto II|o|899|-3269|-39784
+Recanto das Garças|o|2271|-21935|-46581
+Recanto da Neblina|o|2340|-20134|-44084
+Recreio do Catigua|o|2775|-20752|-44771
+Residencial Recanto Ville|o|2632|-19822|-50320
+Recife|o|998|-3511|-40525
+Recanto Ipiranga|o|5526|-17716|-50464
+Recreação I|o|1005|-5714|-39593
+Sítio Recanto|o|1005|-5901|-39792
+Recreio|o|2088|-11447|-41410
+Recanto Furnas|l|2284|-18431|-49116
+Recanto Verde|o|1624|-8260|-37290
+Recanto Sabiá|o|1952|-11738|-38104
+Recanto Serra Azul|o|2662|-19995|-44329
+Recanto Tucunaré|o|5480|-14409|-48948
+Recanto dos Querubins|o|5480|-14207|-48839
+Recanto|o|793|-4231|-42895
+Recanto|o|1025|-6227|-40583
+Recanto Cuca Fresca|o|3418|-21869|-47534
+Recanto dos Coqueiros|o|3418|-21847|-47610
+Condomínio Recanto da Sucupira|o|2850|-18923|-44798
+Condomínio Recanto das Garças|o|2426|-20326|-44717
+Condomínio Recanto do Sossego|o|2426|-20337|-44706
+Recanto das Palmeiras|o|2426|-20413|-44722
+Condomínio Recanto do Lago|o|2433|-20033|-48188
+Assentamento Recanto dos Pássaros|o|2455|-18130|-47123
+Recôncavo|o|2142|-13475|-39533
+Recanto das Palmeiras|o|2946|-20078|-45354
+Loteamento Recanto das Flores|o|3563|-23947|-46959
+Recanto da Paineiras|o|3563|-23900|-47112
+Recanto|o|1861|-13585|-41266
+Fazenda Recanto El Shaday|o|2043|-11242|-41537
+Recantilado - Boa Esperança|o|5505|-17146|-48913
+Assentamento Recanto II|o|497|-3547|-44174
+Condomínio Recanto das Pedrinhas|o|2397|-20299|-44718
+Condomínio Recanto do Beija Flor|o|2397|-20156|-44741
+Condomínio Recanto dos Pássaros|o|2397|-20308|-44709
+Recife Novo|o|1468|-8385|-35967
+Assentamento Recanto|o|456|-4240|-44442
+Recanto dos Pássaros|o|3688|-20611|-51154
+Recrear|o|137|2908|-61021
+Recanto dos Pássaros|o|3385|-23505|-47747
+Recanto do Tietê|o|3495|-22513|-48597
+Recifinho|o|1581|-8653|-36033
+Recanto|o|935|-6560|-39201
+Sítio Recanto|o|935|-6564|-39204
+Recanto do Rio II|o|2634|-19535|-43887
+Condomínio Recanto das Araras|o|5169|-18939|-54916
+Recreio|o|703|-3100|-41822
+Recanto das Águas|o|2400|-20580|-44692
+Recanto do Riacho|l|2549|-19351|-44093
+Recanto dos Pássaros|l|2549|-19293|-44083
+Vila Recreio|o|3603|-24254|-47371
+Recanto Patury|o|5179|-20294|-55242
+Recife|o|1069|-3670|-39396
+Recanto das Traíras|o|3562|-24334|-47655
+Recurso|o|2230|-12057|-41168
+Recanto|o|2213|-11769|-40786
+Sítio Recife|o|1000|-3593|-40451
+Recanto Santo Antônio|o|3696|-22745|-46558
+Condomínio Recanto Verde|o|2326|-19615|-42433
+Recanto da Serra|o|2609|-20316|-44447
+Recanto da Serra Negra|o|2264|-21309|-46130
+Recanto 1|o|462|-3593|-42998
+Recanto Rio Grande|o|2621|-19957|-49265
+Recanto da Aldeia|o|2624|-20225|-44387
+Recreio|o|1880|-12968|-39930
+Recreio dos Viajantes|o|1880|-12967|-39930
+Recanto do Massapê|o|901|-3983|-39303
+Recanto do Massapê I|o|901|-3982|-39301
+Recanto dos Amores|o|2359|-21833|-45299
+Recanto das Aves|o|3463|-21511|-49680
+Recantos dos Sonhos|o|2441|-22179|-45993
+Recanto das Pedras|o|5361|-18153|-48873
+Recanto Primavera|o|3898|-22862|-46440
+Sítio Recanto|o|1512|-7769|-39176
+Recanto Viva Feliz|o|3485|-21937|-48910
+Recanto Santa Ida|o|3920|-22733|-51305
+Recanto das Capivaras|o|3920|-22799|-51283
+Recreio|o|2563|-20557|-42931
+Condomínio Recanto Água Viva|o|3413|-20446|-47454
+Recanto dos Amigos|o|2746|-18628|-45526
+Recanto das Garças|o|2478|-20403|-46873
+Recanto do Porto|o|2478|-20409|-46860
+Recanto da Palmeira|o|701|-4184|-41831
+Recanto|o|753|-7038|-41136
+Recanto Vila Nova|o|3253|-21750|-41995
+Assentamento Recreio|o|763|-7507|-41727
+Recreio|o|763|-7530|-41714
+Sítio Recanto II|o|1336|-6533|-37854
+Recanto dos Pescadores|o|5107|-22243|-52755
+Sítio Recanto|o|1061|-6714|-39794
+Recanto Paraíso - Barreiro de Cima|o|2588|-21235|-44979
+Recreio dos Pescadores|o|3867|-23935|-48666
+Recanto do Bacuri|o|3509|-20706|-49380
+Recanto Nossa Senhora Aparecida|o|3882|-22840|-46662
+Recreio|o|2485|-19859|-42787
+Recanto|o|699|-9148|-42936
+Recanto da Serra|o|2887|-20315|-44444
+Vila Recanto dos Amigos|o|2694|-21429|-44471
+Assentamento Recreio|o|1601|-7894|-35613
+Recanto|o|650|-6358|-43406
+Recanto Primavera|o|3608|-20608|-49491
+Recanto das Pedras|o|2251|-20933|-45475
+Condomínio Recanto do Aporé|o|5440|-19393|-51007
+Sítio Recanto|o|1390|-6397|-38519
+Condomínio Recanto dos Eucaliptos|o|3604|-19920|-50173
+Recreio|o|812|-7878|-42840
+Condomínio Recanto do Dourado|o|2583|-21117|-44781
+Chácaras Recanto do Lago|o|2250|-20046|-48192
+Recanto dos Colibris|o|2250|-20109|-48127

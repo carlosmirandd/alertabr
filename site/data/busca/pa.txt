@@ -1,0 +1,199 @@
+Paciência|b|3242|-22893|-43638|105701
+Pavuna|b|3242|-22813|-43360|95337
+Padre Miguel|b|3242|-22880|-43450|60410
+Passaré|b|949|-3813|-38532|54870
+Paripe|b|2162|-12835|-38468|52469
+Parque 10 de Novembro|b|111|-3078|-60006|45570
+Pajuçara|b|1163|-5737|-35236|56454
+Partenon|b|4931|-30063|-51188|43587
+Parque Verde|b|169|-1362|-48449|42541
+Parque Dois Irmãos|b|949|-3811|-38548|32065
+Parada de Lucas|b|3242|-22816|-43301|22069
+Parque Anchieta|b|3242|-22836|-43415|21552
+Conjunto Palmeiras|b|949|-3850|-38531|28223
+Parangaba|b|949|-3778|-38567|28060
+Nova Parnamirim|b|1110|-5887|-35208|60960
+Parque Duque|b|3199|-22796|-43288|39850
+Paupina|b|949|-3861|-38492|26446
+Jardim São Paulo|b|1596|-8082|-34944|29996
+Padre Eustáquio|b|2309|-19916|-43981|24674
+Parque Guajará|b|169|-1324|-48459|28220
+Patamares|b|2162|-12947|-38404|21086
+Paranaguamirim|b|4447|-26347|-48777|33545
+Bairro da Paz|b|2162|-12929|-38375|20933
+Papicu|b|949|-3740|-38475|20728
+Pau da Lima|b|2162|-12920|-38443|20665
+Passarinho|b|1596|-7979|-34921|24306
+Parque Fluminense|b|3199|-22732|-43318|29978
+Cidade Parque Paulista|b|3199|-22643|-43257|27210
+Passo da Areia|b|4931|-30014|-51171|22530
+Parque Araruama|b|3249|-22794|-43337|30575
+Palhano|b|4102|-23332|-51188|27106
+Padroeira|b|3654|-23554|-46809|24420
+Pau Amarelo|b|1586|-7910|-34832|31393
+Pau Miúdo|b|2162|-12961|-38483|15793
+Paulicéia|b|3811|-23667|-46586|23237
+Da Paz|b|111|-3057|-60030|16193
+Pauline|b|3183|-22737|-43366|27085
+Pae Cará|b|3478|-23949|-46292|32592
+Paratibe|b|1337|-7205|-34829|20920
+Jardim Paraíso|b|4447|-26213|-48823|23169
+Parque Potira|b|934|-3759|-38631|28186
+Parque Santa Maria|b|949|-3851|-38500|14420
+Parque da Fonte|b|4261|-25497|-49181|28614
+Parque Iracema|b|949|-3806|-38496|13669
+Patagônia|b|2239|-14879|-40863|26076
+Parigot de Souza|b|4102|-23264|-51185|22624
+Papagaio|b|1957|-12198|-38948|21505
+Paracuri|b|169|-1316|-48478|16220
+Panamá|b|5122|-20439|-54672|18196
+Parquelândia|b|949|-3737|-38560|12842
+Paraíso|b|3066|-19748|-47893|25587
+Jardim Palmares|b|3224|-22762|-43515|17945
+Paraíso|b|2309|-19922|-43905|12139
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Parque Brasil|b|882|-5007|-42838|16985
+Parque João Ramalho|b|3801|-23648|-46505|17735
+Jardim Paulista|b|1586|-7952|-34897|23119
+Paulo VI|b|2309|-19840|-43890|11915
+Passo das Pedras|b|4931|-30022|-51126|14435
+Parque das Nações|b|3801|-23637|-46521|17511
+PA Barreira Vermelha|p|1162|-5196|-37526
+Pa 151|p|151|-1772|-48774
+PA Porão dos Pirros|p|593|-2660|-45252
+PA Barroca da Vaca|p|506|-3712|-43512
+PA Paiol|p|506|-4015|-43488
+PA Padre Zozimo|p|541|-3405|-44067
+PA-140 Km-8|p|291|-804|-48065
+PA Amarra Couro|p|1860|-10727|-42713
+PA Rancharia|p|209|-5089|-49749
+PA Alto da Alegria|p|657|-1740|-45517
+Assentamento PA Chapadinha Faixa|p|656|-5746|-44835
+PA Chapada do Garoto|p|466|-4847|-45817
+PA Chupé|p|466|-5153|-45989
+PA Lagoa do Coco|p|466|-5200|-46011
+PA Pedra Preta|p|466|-4912|-45769
+PA Piçarreira|p|466|-5128|-46032
+PA Água Boa|p|466|-5015|-45891
+PA-127 Km-24|p|217|-946|-47489
+PA-127 Km-34|p|217|-859|-47467
+PA-140 Km-20|p|179|-1664|-48051
+PA Canto da Lagoa|p|567|-6209|-44353
+PA Rocinha|p|591|-4430|-44398
+PA Vila Simão|p|591|-4326|-44359
+PA Vila Vitória|p|591|-4445|-44355
+PA Claridade|p|636|-4354|-44608
+PA Três Setubas|p|636|-4297|-44499
+PA Jaqueira|p|631|-5034|-43650
+PA Santo Agostinho|p|558|-3295|-42158
+PA Riacho da Cruz do Meio|p|1265|-6745|-36021
+Vila do PA Amazonino Mendes|a|111|-2967|-60212
+PA Urumutum|i|129|-4163|-69920
+do PA Quilombo 2|q|673|-4908|-42537
+do PA Quilombo|q|673|-4912|-42529
+PA-140 Km-35|q|179|-1785|-48059
+do PA Vanessa|q|2697|-14680|-43941
+PA Água Viva|o|1590|-9332|-40692
+PA Santa Bárbara|o|934|-3828|-38915
+PA Pedro Peixoto|a|64|-10088|-67275
+PA Cosme Muniz|o|1990|-14914|-39150
+PA Ipiranga|o|1990|-15051|-39115
+PA-151 Km 8|o|151|-1734|-48721
+PA-151 Km-13|o|151|-1725|-48708
+PA-151 Km-14 I|o|151|-1712|-48690
+PA-151 Km-14 II|o|151|-1705|-48679
+PA Guanabara|o|3164|-18490|-40067
+PA Juerana|o|3164|-18751|-40247
+PA Carlos Lamarck|o|1817|-10962|-37299
+PA Emilia Maria|o|1817|-10957|-37162
+PA José Gomes MST|o|1817|-10960|-37290
+PA Canudos / Renascer / Quinin|o|1041|-5267|-39193
+PA Canudos / Renascer / Quinin I|o|1041|-5276|-39189
+PA Nova Canaã|o|1041|-5363|-39317
+PA Jacaré Grande|o|2641|-15461|-43289
+PA 140 KM 23|o|284|-2179|-48036
+PA Lopes|o|1578|-8065|-39956
+PA-252 Km-7|o|153|-1950|-48258
+PA 279|o|294|-7082|-49993
+PA Adão Preto|o|3149|-18870|-40520
+PA Boa Fé|o|3149|-18884|-40599
+PA Córrego do Augusto|o|3149|-18856|-40516
+PA Rosa de Saron|o|3149|-18882|-40735
+PA Antônio Conselheiro|o|5511|-13322|-49552
+PA Tucuns Maratoan|o|774|-4622|-42427
+PA São Benedito 1|o|666|-3298|-45579
+PA Poço da Vovó|o|2639|-15380|-43603
+Pa Jabuti|o|460|-5251|-46853
+PA Chico Mendes|o|4401|-27048|-50822
+PA Contestado|o|4401|-27134|-50813
+PA Dandara e Argemiro de Oliveira|o|4401|-26974|-50961
+PA Faxinal dos Guedes I|o|4401|-27081|-50777
+PA Faxinal dos Guedes II|o|4401|-27079|-50757
+PA Rio Mansinho|o|4401|-27080|-50819
+PA São João Maria II|o|4401|-27066|-50945
+PA Florestan Fernandes|o|1762|-9721|-37886
+PA Karl Marx|o|1762|-9828|-37901
+PA Monte Santo I|o|1762|-9673|-37753
+PA Monte Santo II|o|1762|-9667|-37730
+PA Santa Maria I|o|1762|-9782|-37936
+PA Santa Maria II|o|1762|-9770|-37939
+PA Santa Rita|o|1762|-9740|-37964
+PA Santa Rita I|o|1762|-9727|-37959
+PA Santa Rita II|o|1762|-9740|-37964
+PA Santa Rita III|o|1762|-9747|-37970
+PA Barra da Onça|o|1804|-9843|-37645
+PA Colônia Agrícola 9 de Junho|o|1804|-9800|-37826
+PA Aruega|o|2769|-17504|-41979
+PA São Domingos|o|545|-5431|-47357
+PA 140 KM 23|o|179|-1686|-48064
+PA 140 KM 26|o|179|-1713|-48071
+PA-140 Km-22|o|179|-1680|-48060
+PA Areias|o|1631|-9025|-37942
+PA Jundiaí de Cima|o|1632|-8756|-35273
+Pá Seca 1|o|1568|-7523|-35453
+Pá Seca 2|o|1568|-7522|-35471
+Pá Seca 3|o|1568|-7520|-35448
+PA Junco|o|2216|-11455|-38890
+PA Umarizeira|o|981|-4670|-39617
+PA Umarizeira I|o|981|-4674|-39627
+PA José Felix de Sá|o|1753|-10291|-37084
+PA Verino Sossai|o|3145|-18099|-40239
+PA Tico Tico|o|565|-3612|-44563
+PA Banco da Terra|o|2876|-19188|-41096
+PA Amajari|o|136|3885|-61614
+PA 35 Pedro Alvares Cabral|o|505|-2162|-46250
+PA Ivan Ribeiro|o|1782|-10654|-36919
+PA Lagoa Azul|o|2889|-19210|-46117
+PA Chafardona|o|1791|-10042|-37666
+PA Nova União|o|2736|-14411|-44404
+PA Olhos d'Água do Paraíso|o|2736|-14371|-44320
+PA Paraíso / Salobro|o|2736|-14250|-44308
+PA Quebra Anzol|o|3028|-19295|-46661
+PA Abreu e Lima|o|1816|-10759|-36948
+PA Ipiranga|o|464|-3025|-45645
+PA Sucesso|o|464|-3012|-45648
+PA Fazenda Bom Jesus I|o|3658|-19988|-50346
+PA Novo Horizonte|o|2272|-15928|-41360
+PA São José|o|571|-5773|-47141
+Pá Virada|o|1461|-7749|-35824
+PA Mororó|o|1635|-8176|-39497
+PA Aprazível|o|2367|-19565|-48578
+PA Francisca Vera|o|2367|-19606|-48547
+PA Santo Inácio do Ranchinho|o|2367|-19766|-48675
+PA Tavares|o|2367|-19566|-48668
+PA Santa Maria|o|1809|-10721|-37249
+PA Nossa Senhora das Oliveiras|o|2879|-16074|-42908
+PA Jacob Carlos Franciose|o|5145|-23765|-54672
+PA São Sebastião|o|1803|-10604|-36751
+Pá Virada|o|1645|-7749|-35823
+PA Fazenda Serrana|o|3082|-15467|-43557
+PA Repartição de Baixo|o|610|-5577|-44649
+PA Banco da Terra|o|2937|-19487|-41490
+PA Fazenda Bom Jesus I|o|3504|-19983|-50333
+PA União|o|3504|-20018|-50304
+PA Final Feliz Reta dos Patos|o|2656|-17633|-44132
+PA Irmã Dorothy|o|3084|-19548|-48325
+PA Rio do Peixe|o|3084|-19555|-48340
+PA Vinte e Um de Abril|o|3084|-19548|-48371
+PA Oziel Alves Pereira - Córrego Bom Sucesso|o|5352|-16513|-52470
+PA Oziel Alves Pereira – Córrego Caracol|o|5352|-16452|-52518

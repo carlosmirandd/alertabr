@@ -1,0 +1,669 @@
+Vila Velha|b|949|-3713|-38605|52881
+Parque Verde|b|169|-1362|-48449|42541
+Veloso|b|3654|-23564|-46804|29666
+Vergel do Lago|b|1696|-9655|-35759|26562
+Alto Vera Cruz|b|2309|-19910|-43891|18941
+Venda Velha|b|3249|-22790|-43351|27648
+Velha Central|b|4347|-26931|-49137|22783
+Velha|b|4347|-26922|-49101|19374
+Jardim Veneza|b|1337|-7164|-34909|13114
+Veneza|b|2600|-19475|-42516|20979
+Cidade Velha|b|169|-1462|-48503|10455
+Verde Lar|b|882|-5039|-42735|11544
+Ventosa|b|2309|-19952|-43973|6537
+Veraneio|b|5122|-20446|-54556|8254
+Venda da Cruz|b|3247|-22859|-43087|8221
+Parque Verde|b|3980|-24939|-53497|9719
+Vera Tereza|b|3368|-23335|-46754|11872
+Vera Cruz|b|1501|-7955|-35006|9545
+Vera Cruz|b|2309|-19910|-43896|3564
+Veneza|b|4020|-25697|-49304|7239
+Venda Nova|b|2309|-19815|-43959|2758
+Fazenda Velha|b|3933|-25574|-49405|7067
+Vermelha|b|882|-5106|-42811|3836
+Velha Grande|b|4347|-26947|-49131|4183
+Parque Vera Cruz|b|3191|-21737|-41329|3486
+Verdes Campos|b|1652|-9779|-36648|4407
+Verde Vale|b|3266|-22487|-44117|4147
+Vera Cruz|b|3615|-24078|-46635|6505
+Venâncio|b|940|-5196|-40647|5745
+Velame|b|1293|-7277|-35904|2852
+Cidade Verde|b|2315|-19983|-44195|2660
+Venda das Pedras|b|3203|-22740|-42839|3271
+Recanto Verde|b|3049|-19552|-42582|4585
+Vera Cruz|b|3113|-20338|-40374|2713
+Veneza|b|5244|-13088|-55916|4313
+Cidade Verde|b|5219|-15610|-56133|2126
+Jardim Vera Cruz|b|2558|-18901|-41956|2832
+Verdecap|b|882|-5111|-42707|1753
+Vila Verde|b|129|-4230|-69912|3998
+Vila Verde|b|3|-11433|-61485|3323
+Bairro Verde|b|3700|-22750|-47641|1927
+Verde|b|1509|-8313|-35959|1920
+Parque Verde|b|2003|-14774|-39253|2188
+Vera Cruz|b|4611|-29791|-55808|2986
+Cidade Verde|b|4746|-29996|-51301|3439
+Jardim Velho|b|1586|-7943|-34893|1552
+Veneza|b|967|-6366|-39306|2332
+Vila Verde|b|2315|-19991|-44155|1371
+Recanto Verde|b|2456|-19498|-42646|2190
+Vila Verde|b|3203|-22814|-42885|1639
+Residencial Veredas|b|2626|-20075|-44558|2161
+Nova Veneza|b|3677|-22760|-47188|2039
+Verde Mar|b|3519|-24145|-46737|1996
+Jardim Veredas I e II|b|4120|-23455|-51955|1246
+Vera Cruz|b|4385|-28670|-49377|1542
+Vederti|b|4377|-27087|-52709|1251
+Veneza|b|4601|-26874|-52416|1894
+São Vendelino|b|4648|-29142|-51539|1401
+Vermelhão|b|731|-10454|-45172|2253
+Vereador Anastácio Arruda|b|1064|-3743|-40966|1481
+Verona|b|4648|-29193|-51514|1261
+Recanto Verde|b|4385|-28706|-49376|969
+Cidade Verde|b|5215|-13655|-59805|2178
+Veneza|b|3187|-22608|-42746|1370
+Vereda Tropical|b|946|-3916|-38450|1204
+Parque Veneza|b|3187|-22477|-42661|1326
+Jardim Vertoni|b|3393|-21132|-48953|947
+Veloz|b|1550|-7775|-34893|1498
+Veredas da Cidade|b|2287|-19605|-46918|908
+Verbo Divino|b|3182|-22548|-44178|778
+Parque Verde|b|3972|-24058|-52423|934
+Verdi|b|3986|-25860|-52538|1605
+Vila Verde|b|4598|-27023|-51151|1038
+Alto do Velame|b|1045|-4954|-37975|888
+Verde Vale|b|3255|-22900|-42479|793
+Vila Velha|b|3175|-23019|-44348|593
+Venina Almeida|b|2229|-14586|-39289|1201
+Veneza|b|4168|-26256|-52670|693
+Vila Verde|b|3237|-22478|-44438|581
+Vereadora Maria Paixão|b|1064|-3727|-40966|625
+Bairro Velho|b|3532|-24118|-49344|714
+Vila Vera Cruz I|b|2309|-19907|-43897|175
+Vera Cruz|b|5041|-29425|-53021|943
+Vila Verde|b|3115|-19512|-40652|437
+Vereador Tarcisio Bezerra Galvão|b|1075|-6438|-36635|886
+Vereador João Albuquerque|b|1064|-3777|-41021|392
+Fazenda Velha|b|3353|-22934|-46664|286
+Verdinho|b|4385|-28793|-49408|263
+Parque Verde|b|1283|-7093|-34847|335
+Veloso|b|3499|-23875|-45435|400
+Praia Vermelha|b|3175|-23021|-44500|174
+Morro Verde|b|3353|-22962|-46613|170
+Praia Vermelha da Ilha Grande|b|3175|-23169|-44372|166
+Vila Verde|b|1051|-4051|-40876|253
+Vera Cruz|b|12|-9421|-62001|280
+Veneza|b|876|-7607|-40820|368
+Vila Vera Cruz II|b|2309|-19911|-43898|54
+Vermelha|b|743|-6205|-42134|267
+Vêneto|b|5080|-28521|-50944|117
+Distrito Verde|b|5155|-23106|-54206|84
+Praia Vermelha|b|3888|-23511|-45175|24
+Velosa|b|1053|-5272|-38267|64
+Praia Vermelha|b|3499|-23874|-45289|21
+Alto Vermelho|b|851|-5938|-42110|51
+Veredinha|d|2239|-15212|-41086
+Nova Veneza|d|3850|-22807|-47220
+Nova Verona|d|3164|-18777|-40363
+Vertentes|d|5079|-30059|-56520
+Vermelho|d|2750|-21108|-42452
+Vertentes do Lagedo|d|995|-4109|-38919
+Vendinha|d|4864|-29814|-51457
+Vera Cruz de Minas|d|2819|-19698|-44049
+Veredas|d|2655|-18141|-45758
+Veado Pardo|d|4849|-28526|-52250
+Veiros|d|247|-2402|-52172
+Velhacaria|d|5161|-19438|-51798
+Morro Vermelho|d|2352|-19955|-43699
+Veranópolis|d|5216|-10459|-51453
+Ventura|d|2088|-11675|-40995
+Nova Veneza|d|1067|-3843|-40996
+Vila Velha|d|305|3211|-51228
+Venda Branca|d|3390|-21950|-47119
+Venda das Flores|d|3219|-21332|-42135
+Vermelho|d|1565|-9077|-40122
+Vermelho Velho|d|2872|-20000|-42342
+Fazenda Velha|d|3398|-23194|-47875
+Vila Verde|d|3150|-18973|-40875
+Veneza|d|1583|-8305|-39888
+Vereda Grande|d|3073|-16262|-45394
+Velha Boipeba|d|1894|-13584|-38929
+Ventura|d|896|-3557|-40557
+Velame|d|944|-5879|-39247
+Vera Guarani|d|4170|-26029|-50778
+Fazenda Velha (Capão da Erva)|p|5569|-15731|-47703
+Verde Cap 3|p|882|-5145|-42695
+Jardim Vera Cruz|n|3829|-23867|-46642
+Fazenda Velha|p|1293|-7296|-35865
+Vereda|p|2239|-14767|-40805
+Vereda do Progresso|p|2239|-15116|-41061
+Lagoa Verde|p|539|-5433|-47470
+Lagoa Verde|p|2044|-9345|-40306
+Fazenda Velha|p|3033|-19562|-44226
+Fazenda Velha|p|2039|-13875|-40186
+Morro dos Ventos|p|2973|-21146|-44198
+Sítio Veado Seco|p|1064|-3788|-40989
+Alto Vermelho|p|2002|-12443|-40114
+Vereda dos Zezinhos|p|830|-4383|-41908
+Vertentes|p|830|-4401|-41762
+Vertente do Cupan|p|1953|-10653|-39181
+Vila Vera Cruz|p|153|-2107|-48234
+Lagoa Vermelha|p|1567|-7730|-35458
+Veríssimo|p|2153|-10752|-38642
+Fazenda Velha|p|659|-2764|-42423
+Vereda|p|1860|-10592|-42680
+Chácaras Vertentes do Jaguari|n|3824|-23153|-46003
+Condomínio Verana|n|3824|-23231|-45848
+Fazenda Velha|p|1492|-8196|-36193
+Fazenda Velha|p|1396|-7300|-35872
+Velame|p|2194|-12565|-41818
+Veredinha|p|2194|-12394|-41882
+Vila Verde|p|162|-1272|-46586
+Alto Vermelho|p|999|-7308|-38806
+Vereda|n|2448|-19835|-44091
+Veredinha|p|2064|-12907|-42659
+Alto Vermelho|p|1466|-7657|-37554
+Vermelho|p|1779|-11194|-37859
+Vereda|p|2905|-16234|-42065
+Vencimento|p|2183|-12660|-38616
+Sítio Velho|p|2040|-10201|-38213
+Residencial Veneza|n|3191|-21803|-41352
+Venda Seca|p|5420|-17998|-49626
+Vila das Vertentes|p|984|-6075|-38578
+São Veloso|p|658|-2036|-45436
+Vila Velha|p|2021|-11352|-38154
+Lagoa Vermelha I|p|985|-4922|-37804
+Lagoa Vermelha II|p|985|-4921|-37804
+Vertente Seca II|p|1584|-8010|-35512
+Velame|q|2239|-15248|-41082
+Velame I|p|1089|-5079|-37665
+Velame II|p|1089|-5073|-37700
+Vertentes|p|1089|-5117|-37527
+Vera Cruz|p|3218|-22488|-43437
+Vendinha|p|5433|-17672|-48376
+Vila Velha|p|1547|-7808|-34858
+Lagoa do Velho|p|1015|-4497|-38493
+Lagoa Velha|p|1902|-11829|-41641
+Praia Velha|p|500|-1100|-45892
+Venceslau ou Lelau|p|614|-2575|-45855
+Veredas|p|963|-3968|-40921
+Veneza|p|990|-6348|-39541
+Vera Cruz|p|2971|-15856|-43949
+Vila Velha|n|3871|-23114|-45627
+Veredas|p|2245|-18981|-45265
+Morro Vermelho|p|1703|-9000|-37686
+Vera Cruz|p|559|-1920|-46017
+Vereda|p|2124|-12923|-41774
+Veredas da Conquista|n|3502|-23047|-47254
+Vertente|p|628|-2961|-44843
+Verdum|p|517|-4948|-44885
+Veloziana|p|577|-4167|-45158
+Veraneio Ijal|n|3544|-23309|-46037
+Veraneio Irajá|n|3544|-23311|-46053
+Verana Parque Alvorada|n|3593|-22257|-49995
+Vertentes (Assentamento)|p|1063|-3878|-39470
+Vereda|p|675|-6494|-42734
+Recanto Verde|n|3524|-23597|-46967
+Vila Verde|n|3524|-23581|-46969
+Nova Veneza|p|648|-6471|-46511
+Lagoa Velha|p|596|-4791|-44668
+Venda Velha|p|2219|-15052|-41404
+Vereda de Canabrava|p|2084|-10671|-40835
+Condomínio Ventura|n|3298|-21044|-50528
+Vereda dos André|p|2073|-10688|-44077
+Jardim Velho|p|898|-5497|-38262
+Vermelhinha|p|772|-3534|-42167
+Lagoa Verde|p|2041|-13212|-39555
+Velha|i|2137|-16476|-39088
+Vera Cruz|n|2137|-16394|-39393
+Vertente|p|485|-4395|-45101
+Praia Vermelha|p|4421|-28276|-48751
+Veneza|p|468|-2823|-44060
+Veloslândia|p|3064|-16428|-44942
+Fazenda Velha|p|2517|-22413|-46076
+Vereda do Paraíso|p|2760|-15491|-41454
+Vereda|p|617|-3190|-42646
+Vereda dos Luís|p|617|-3174|-42608
+Vertente|p|617|-3233|-42753
+Ventu|i|158|-4317|-52680
+Lagoa do Veado|p|1794|-10320|-37412
+Veniápolis|p|5503|-16138|-49254
+Ventania|p|2019|-15907|-39560
+Veludo|p|2055|-11747|-38861
+Vereda Grande|p|1264|-7523|-36054
+Vermelha|p|712|-3826|-42633
+Vereda do Meio|p|2067|-14574|-41516
+Lagoa da Veada|p|560|-4686|-45558
+Morro Verde|p|2836|-20465|-44398
+Fazenda Velha|n|3311|-23374|-46338
+Vila Velha do Jiquiriça|q|2231|-13348|-39055
+Sítio Veiga|q|1039|-4906|-39130
+Vera Cruz|p|2649|-19150|-44048
+Condomínio Veleiros|n|3492|-23634|-47320
+Residencial Lagoa Verde de Ibiúna|n|3492|-23650|-47259
+Verava|n|3492|-23720|-47114
+Veravinha|n|3492|-23738|-47144
+Residencial Ventura|n|3572|-21694|-49778
+Veredão|p|776|-10528|-44172
+Vertentes do Mamonal|n|3706|-22027|-47452
+Velha|i|533|-5510|-45876
+Vertente|p|2579|-15693|-44201
+Morro Vermelho|p|650|-6366|-43411
+Recanto das Vertentes|n|3435|-23850|-46829
+Velho Chico|q|2642|-15600|-44410
+Morro Vermelho|q|2642|-15477|-44446
+Morro Vermelho I e Ii|q|2642|-15455|-44445
+Residencial Recanto Verde|n|1770|-11238|-37410
+Bairro dos Veados|p|3526|-24480|-49197
+Vera Cruz II|i|112|-6164|-61783
+Vereda do Cais|q|1892|-13685|-42307
+Ventura|q|1860|-10841|-42918
+Sítio Velame|i|1494|-8637|-37251
+Veloso|q|662|-3318|-44948
+Parque Veneza|n|2930|-19456|-42522
+Vila Verde|n|3195|-22484|-42015
+Vila Verde II|n|3195|-22494|-42001
+Alto Vermelho|p|1285|-7089|-37227
+Vereda dos Anacletos|q|745|-3621|-42129
+Vermelhinho|q|872|-9302|-42720
+Loteamento Vertente das Águas|n|3830|-22621|-47815
+Velha Chica|q|1520|-7990|-37586
+Verice|i|460|-4859|-46089
+Veleiro|i|2139|-16970|-39171
+Veredas|q|2197|-13385|-43483
+Vendaval|i|126|-3710|-69447
+Vera Cruz|i|126|-4110|-69476
+Velame|q|2088|-11535|-41464
+Veredinha|q|2088|-11549|-41163
+Veneno|q|2612|-17911|-43019
+Vereda da Onça|q|2336|-16352|-44358
+Vera Cruz|q|513|-1827|-44879
+Balneário Verde Rio/ Condomínio Valença|n|3325|-22145|-48749
+Jardim Veneza|n|3971|-25376|-49392
+Veneza|n|1048|-3453|-40202
+Condomínio Veredas Tropical|n|2426|-20259|-44766
+Condomínio Veredas do Lago|n|2426|-20264|-44774
+Vesperina|q|2151|-13967|-43362
+Recanto Verde|n|4179|-25711|-51635
+Vertente Seca 1|q|1584|-8013|-35503
+Vertente Seca 2|q|1584|-8025|-35503
+Vertentes do Sul|n|3319|-20925|-49500
+Vermelhinho|q|5197|-15061|-57206
+Centro Velho|q|570|-3530|-45446
+Vila Vendinha|n|5068|-29808|-51500
+Vera Cruz|q|206|-2634|-47916
+Velho Expedito|q|190|-1823|-48041
+Vila Verde|a|66|-9936|-68304
+Veloso|q|2844|-19481|-44885
+Lagoa Vermelha|i|466|-5024|-46093
+Condomínio Vereda Jatobá|n|3699|-23013|-46415
+São Veríssimo|q|256|-745|-48539
+Povoado Centro Velho|q|536|-2704|-43864
+Vermelho|q|1931|-11870|-37732
+Vereda Viana|q|2971|-15882|-43698
+Vereda da Estaca|n|5419|-15630|-50611
+Residencial Vila Verde|n|3702|-22013|-49453
+Residencial Veneza|n|3742|-22202|-51291
+Recanto Verde|i|61|-7427|-73456
+Vera Cruz|i|120|-8069|-67246
+Lagoa Vermelha|i|1828|-8566|-39323
+Vereda Lagos|q|595|-3714|-44060
+Fazenda Velha|q|636|-4365|-44655
+Veloso|q|636|-4419|-44437
+Velame|q|1893|-11688|-41469
+Venezuela|i|81|1759|-63927
+Velha|i|5200|-11156|-58329
+Lagoa Velha|i|1006|-4789|-40108
+Lagoa dos Venutos|i|1006|-4736|-39935
+Vereda Fazenda São Luiz|n|1063|-3990|-39572
+Ventura|i|544|-5563|-45489
+Vereda|q|1921|-11162|-42221
+Morro Verde|n|4112|-25841|-52202
+Vento Forte|n|3696|-22745|-46578
+Lagoa Verde|q|1839|-11277|-41435
+Lagoa Verde de Bahia|q|1839|-11258|-41450
+Velame|q|1839|-11454|-41437
+Jardim Veraneio|n|2545|-20279|-49151
+Veredão|q|876|-7488|-40898
+Fazenda Vertente|i|1572|-8274|-38679
+Veneza|q|1863|-11788|-42034
+Lagoa Vermelha|q|2092|-11971|-41570
+Morro Vermelho|i|2972|-14913|-44102
+Veredinha|i|2972|-14884|-44305
+Fazenda Velha|q|1841|-12793|-41329
+Jardim Veredas do Rio Pardo|n|3840|-21243|-47491
+Veneza|i|1507|-8451|-38655
+Chácara Velha|n|2965|-19836|-43335
+Vila Ventura|n|3489|-20995|-49260
+Veredas|q|3090|-16769|-42423
+Sítio Velho|q|600|-2982|-44131
+Sítio Verde|n|4134|-25083|-54256
+Bairro do Veloso|n|3764|-22881|-45281
+Verdão|i|1718|-9266|-38022
+Vereda Bonita|q|2331|-14782|-45234
+Vera Cruz|q|647|-1864|-44990
+Verde Floresta|i|60|-9443|-72110
+Vereda dos Cristais|n|3413|-20439|-47406
+Vereda|q|2312|-16779|-42429
+Veredas|q|2312|-16780|-42426
+Vila Ventura|q|4706|-30601|-51766
+Veredão|q|834|-8570|-41401
+Venâncio Tomé|l|1293|-7315|-36040
+Veneza|a|1620|-8027|-35204
+Lagoa do Venancio|q|763|-7805|-41749
+Sítio Velho|q|682|-5806|-40930
+Nova Vera|i|68|-9328|-70370
+Balneário Veleiro|n|4103|-24181|-52322
+Veredão|i|431|-5980|-47875
+Loteamento Veleiros de Piracaba|n|3292|-22629|-48216
+Vera Cruz|a|533|-6052|-46116
+Veríssimo|q|5415|-17973|-48175
+Fazenda Velha|n|2633|-21340|-44651
+Ventania|q|2546|-16892|-40925
+Vermelha|q|690|-7914|-41876
+Ventarra Alta|i|4752|-27809|-52267
+Veneza|a|616|-3219|-44232
+Verdelândia|n|5529|-14978|-49084
+Fazenda Vera Cruz|o|1293|-7273|-35870
+Venâncio Tomé 1|o|1293|-7322|-36039
+Morro Vermelho|o|2743|-16988|-44053
+Veado Magro 1|o|1509|-8314|-35874
+Veado Magro 2|o|1509|-8311|-35874
+Verde Floresta|a|220|-3512|-52920
+Vereda dos Cristais|o|3452|-20446|-47404
+Velho Viaduto|o|1897|-12555|-38067
+Vereda do Gato|o|2044|-9164|-40264
+Morro Vermelho|o|2490|-19990|-44949
+Vereda Funda|l|1052|-3575|-39212
+Fazenda Velha|o|3759|-22455|-47626
+Vertente|o|653|-5236|-42839
+Venda Nova|o|3260|-22342|-42842
+Nova Veneza|l|713|-4866|-42083
+Morro Vermelho|o|3522|-23766|-48094
+Centro Velho|o|501|-4433|-43005
+Chácaras Vertente do Santa Maria|o|5555|-16747|-49580
+Morro Verde|o|5555|-16554|-49440
+Ventura|o|5555|-16541|-49436
+Vila Verde|o|3077|-21601|-45402
+Sítio Veneza|o|1648|-8026|-35220
+Veredas dos Buritis|l|5354|-16847|-49028
+Verde Cidade|o|2902|-19794|-43796
+Vendinha|o|3843|-21157|-48021
+Veado|o|3340|-21327|-50357
+Vertente Córrego Santo Antônio|o|5410|-15517|-47026
+Fazenda Lagoa Vermelha|u|1740|-9342|-35630
+Veneza|o|508|-4815|-44253
+Vereda Santa Rita do Deusdete|o|508|-4427|-43771
+Recanto Verde 1|o|3963|-23226|-51202
+Recanto Verde 2|o|3963|-23230|-51200
+Vermelho|o|1778|-10647|-37469
+Vereda da Porta|l|731|-10385|-45263
+Fazenda Veneza|o|1622|-8004|-38445
+Velame de Baixo|o|2034|-11193|-40601
+Velame de Cima|o|2034|-11189|-40620
+Fazenda Veludo|o|2201|-11595|-39005
+Sítio Novo / Vertente|o|2201|-11582|-38915
+Veludo|o|2201|-11595|-39007
+Vertente|o|2201|-11587|-38897
+Veredão|o|506|-4046|-43438
+Venâncio|o|903|-4661|-37773
+Vereda Serra do Choro|o|1916|-9635|-41641
+Alto Vermelho|o|1017|-4217|-38421
+Velame|o|1900|-10524|-40439
+Vereda I|a|784|-7387|-44005
+Vereda II|a|784|-7404|-44021
+Alto Vermelho|o|1716|-9381|-36699
+Lagoa dos Veados|o|1716|-9441|-36692
+Velha Ana|o|1716|-9341|-36621
+Fazenda Velha|o|2534|-20577|-45386
+Velha Lapa Paratinga|o|1874|-13211|-43355
+Vera Cruz|o|476|-3071|-42780
+Vertente Córrego Morais|o|5393|-16218|-47437
+Vereda Grande|o|2642|-14989|-44473
+Venâncio|l|1063|-3795|-39533
+Vertentes|l|1063|-3885|-39460
+Sítio Verdinha|o|966|-6417|-39002
+Vereda Grande|o|749|-6973|-43112
+Sítio Velho|o|512|-4185|-44156
+Lagoa Vermelha 2|o|1567|-7725|-35462
+Morro Vermelho|o|3058|-21357|-45665
+Lagoa Vermelha|o|2153|-10636|-38408
+Vereda de Dentro|o|954|-3176|-41078
+Vereda do Zuza|o|954|-3183|-41215
+Vereda do Zuza I|o|954|-3184|-41211
+Vereda do Zuza II|o|954|-3186|-41206
+Vertente Rica|o|5472|-17750|-49386
+Vereda Saco|o|1860|-10578|-42698
+Sítio Velez|o|1396|-7349|-35938
+Sítio Verdes|o|1396|-7429|-35926
+Veadinho|o|1919|-12388|-38499
+Fazenda Velha|o|2086|-10430|-39359
+Vereda Malhada|o|2655|-17678|-45726
+Vereda da Malhadinha|o|2655|-17678|-45726
+Alto Vermelho I|o|999|-7308|-38806
+Vereda|o|2060|-13643|-41939
+Veredinha|o|2060|-13629|-41942
+Bairro Morro Vermelho|o|3532|-24005|-49309
+Lagoa Velha|o|971|-4339|-40770
+Lagoa Velha I|o|971|-4342|-40770
+Veneza|o|2147|-9627|-42148
+Vila Versília|o|2271|-22024|-46554
+Lagoa Vermelha|o|2938|-22235|-45849
+Vela Branca|o|1023|-3458|-39075
+Vela Branca I|o|1023|-3456|-39070
+Vela Branca II|o|1023|-3453|-39075
+Veloso|o|2340|-20161|-44340
+Povoado Veloso|o|637|-3989|-44400
+Veloso|o|637|-3998|-44410
+Morro Vermelho|o|998|-3424|-40331
+Assentamento Veneza|o|808|-7175|-41919
+Sítio Velho|o|1005|-5721|-39535
+Sítio Velho I|o|1005|-5730|-39528
+Vera Cruz|o|1005|-5865|-39942
+Vereda Mata Redonda|o|1618|-7937|-38669
+Povoado Vera Cruz|o|624|-5584|-44313
+Sítio Verdum|o|984|-6062|-38963
+Vereda|o|2178|-13026|-44748
+Vereda Alegre|o|2178|-12706|-44990
+Vereda Grande|o|2178|-12706|-44991
+Fazenda Velha|o|2280|-16774|-41917
+Vereda Grande|o|1938|-13544|-44808
+Recanto Verde|o|1624|-8260|-37290
+Vertente I|o|660|-3178|-43387
+Lagoa Verde|o|2135|-12366|-38176
+Lagoa Vermelha|o|985|-4953|-37792
+Lagoa Verde|o|3259|-22772|-42677
+Lagoa Velha III|o|943|-2888|-40218
+Velame|o|1899|-9501|-43055
+Vereda Baixa do Carpino|o|785|-3137|-41373
+Vereda Baixa do Eufrásio|o|785|-3147|-41386
+Sítio Verde|o|1739|-9542|-37380
+Vereda Seca|o|697|-9156|-44594
+Fazenda Vereda|o|3057|-18300|-45113
+Vertente da Passira|o|1584|-7968|-35461
+Vendinha|o|3319|-20956|-49477
+Morro Vermelho|o|1804|-9836|-37737
+Morro do Vento|o|2946|-20231|-45375
+Alto Vermelho|o|689|-3795|-42012
+Morro Vermelho|o|3565|-22992|-47835
+Lagoa Verde|o|904|-4613|-38717
+Vertente|o|1244|-6998|-35581
+Lagoa Verde|o|1907|-15372|-41186
+Lagoa Vermelha|o|2144|-10775|-39014
+Sítio Alto Vermelho|o|1570|-8922|-37523
+Fazenda Sítio Velho|o|1708|-9321|-36017
+Fazenda Velha|o|3405|-22465|-47381
+Velame|o|1902|-11724|-41820
+Vereda|o|1998|-12329|-41709
+Sítio Vertentes|o|1468|-8372|-36003
+Vertentes|o|1468|-8379|-35996
+Vereda|o|963|-3971|-40923
+Vereda I|o|963|-3977|-40921
+Vereda II|o|963|-3980|-40927
+Vereda|o|615|-3220|-42834
+Fazenda Sítio Velho|o|1751|-9415|-36237
+Sítio Veneza|o|910|-6885|-38874
+Vereda Salobo|o|2971|-15938|-43911
+Veredinha II|o|2971|-15976|-43939
+Sítio Veneza|o|1587|-8524|-36921
+Veneza|o|1587|-8531|-36917
+Assentamento Vereda do Meio|o|885|-6365|-41875
+Sítio Velho|o|1256|-6986|-35705
+Veados|o|2149|-11391|-44891
+Vertente|o|1042|-5039|-37927
+Vereda do Riacho|o|821|-7860|-41009
+Vendinha|o|2622|-20412|-45161
+Vereda|o|2111|-12260|-42955
+Vereda dos Maceda|o|2116|-13700|-42172
+Verônica|o|2116|-13576|-42125
+Fazenda Velha|o|2182|-12786|-39081
+Fazenda Velha|o|1885|-10744|-43631
+Vereda Duas Barras|o|1885|-10528|-44016
+Vereda do Meio|o|1885|-10571|-43662
+Sítio Velho|o|906|-7173|-40236
+Vereda da Cruz|o|1926|-14373|-44819
+Vereda da Jurubeba|o|721|-5332|-41691
+Fazenda Morro Vermelho|o|1650|-9319|-37935
+Veredinha|o|2697|-14695|-43945
+Vereda Casa Grande|o|1870|-15052|-41263
+Lagoa Verde|o|4205|-25910|-49509
+Vereda Entremontes 1|o|1583|-8218|-39885
+Vereda Entremontes 2|o|1583|-8229|-39891
+Velame|o|2190|-12706|-39173
+Assentamento Venezuela|o|1482|-8693|-38913
+Fazenda Velhas|o|2029|-13844|-41230
+Centro Velho|o|636|-4417|-44554
+Povoado Veloso|o|636|-4420|-44438
+Sítio Vereda|o|942|-4409|-40835
+Venâncios|o|2810|-18722|-42404
+Vereda Funda|o|2210|-13466|-42478
+Vereda do Toco|o|2210|-13457|-42554
+Fazenda Venâncio|o|1063|-3782|-39533
+Venâncio I|o|1063|-3783|-39536
+Vereda Boa Ação|o|1063|-3974|-39533
+Veredinha|o|675|-6283|-42825
+Veredinha do Parnaíba|o|675|-6525|-42870
+Sítio Velho|o|1810|-10575|-37418
+Fazenda Nova Veneza|o|3763|-22485|-52916
+Centro Velho|o|523|-5485|-43962
+Lagoa Verde|o|631|-5045|-43845
+Lagoa Verde 2|o|631|-5036|-43852
+Velha Canadá|o|155|-6673|-50102
+Lagoa das Velhas|o|1253|-6763|-35370
+Lagoa das Velhas 2|o|1253|-6773|-35376
+Fazenda Santa Vera|o|3366|-21712|-49510
+Fazenda Veneza|o|1909|-10302|-38997
+Veredas Batatas|o|1066|-3484|-39410
+Lagoa do Velho|o|1867|-11582|-39108
+Velho Domingos|o|1867|-11547|-39143
+Venda da Ponte|o|3258|-22096|-42659
+Centro Velho|o|511|-3764|-44947
+Comunidade Vereda|o|5538|-14284|-47365
+Vereda do Forte|o|761|-6672|-41773
+Fazenda Velha|o|2333|-21677|-46427
+Venâncio|o|916|-2913|-41248
+Condomínio Recanto Verde|o|2326|-19615|-42433
+Lagoa Velha|o|619|-4795|-44519
+Vereda dos Andres|o|2073|-10693|-44071
+Vereda Alegre|o|1942|-12164|-44415
+Vereda do Balaio|o|1942|-12206|-44469
+Vereda do Banho|o|1942|-12206|-44469
+Fazenda Vereda de Cima|o|1863|-12083|-42142
+Lagoa dos Veados|o|892|-4191|-38631
+Lagoa dos Veados I|o|892|-4203|-38601
+Lagoa dos Veados II|o|892|-4225|-38612
+Vereda Grande|o|772|-3527|-42005
+Verde|o|953|-3989|-40789
+Verde I|o|953|-3977|-40786
+Vereda de Cocos|o|1857|-12661|-44272
+Vereda do Sape|o|1857|-12308|-44338
+Vereda de São Domingos|o|1876|-12766|-41625
+Vereda|o|462|-3578|-43002
+Veredão|o|684|-7802|-45209
+Veludo|o|2562|-20830|-45889
+Fazenda Velhinhas|o|2041|-13424|-39630
+Verdadeira|o|2226|-10652|-41351
+Vespeira|o|4073|-25072|-50761
+Vereda|o|1939|-11649|-44172
+Vertente do Heráclio|o|1510|-7736|-35675
+Vertente do Heráclio – Varjão|o|1510|-7738|-35678
+Veredas do Tamanduazinho|o|3840|-21322|-47625
+Vergueiro|o|3430|-24427|-48056
+Fazenda Velha|o|2437|-21903|-45160
+Nova Vereda|o|2009|-10422|-42315
+Vereda|o|1034|-4816|-40886
+Vereda I|o|1034|-4823|-40888
+Vereda Grande|o|627|-6147|-43026
+Sítio Vertentes|o|937|-4704|-39295
+Sítio Vertentes I|o|937|-4709|-39294
+Veneza II|o|468|-2823|-44060
+Veneza|o|498|-4812|-44259
+Veremos|o|905|-4775|-40829
+Veneza I|o|827|-6118|-41150
+Veneza II|o|827|-6116|-41139
+Fazenda Velha|o|3163|-21069|-41668
+Vereda Sagrada Família|o|1879|-13322|-42668
+Morro Vermelho|o|2395|-20534|-44884
+Vereda Nova|o|1964|-11410|-42451
+Lagoa do Velho|o|1713|-9500|-37220
+Sítio Alto Vermelho|o|1713|-9494|-37188
+Verdes Campos|o|4088|-24442|-53421
+Vereda|o|1832|-13277|-42114
+Vereda|o|2157|-13257|-42123
+Vereda dos Amaros|o|617|-3185|-42630
+Vereda dos Felipes|o|617|-3188|-42638
+Fazenda Veloso|o|3658|-19994|-50422
+Lagoa do Vento|o|765|-7656|-42966
+Vereda Serra Verde I|o|1022|-4127|-38860
+Vereda Serra verde|o|1022|-4117|-38850
+Velho Paulo|o|677|-9165|-43026
+Assentamento Veredão II|o|762|-6777|-41788
+Veredão|o|762|-6773|-41804
+Lagoa da Veada|o|487|-4404|-45563
+Fazenda Lagoa Verde|o|2716|-15087|-43688
+Veredas|o|2716|-14731|-43722
+Fazenda Velha|o|2879|-15959|-43083
+Morro Vermelho|o|1711|-9386|-37723
+Sítio Verde|o|1315|-7273|-37103
+Comunidade Vertente da Água Branca|o|5534|-16500|-49291
+Vereda do Pinto|o|787|-3582|-42511
+Lagoa das Velhas|o|1949|-12920|-39537
+Fazenda Verde Minas|o|3082|-15547|-43513
+Ventura|o|2591|-22380|-46275
+Vereda|o|2048|-13566|-41607
+Povoado Vertente|o|459|-1582|-46004
+Sítio Fazenda Velha|o|1707|-9643|-37350
+Vila Fazenda Velha|o|5188|-14510|-56465
+Vila Velha|o|3867|-23950|-48720
+Vera Cruz|o|5406|-15352|-50253
+Vertente|o|560|-4663|-45427
+Vertente Grande|o|695|-4339|-42099
+Vila Verde|o|4152|-24330|-51996
+Sítio Alto Vermelho|o|1595|-7735|-37851
+Vereda Nova|o|800|-3739|-42218
+Morro Vermelho|o|2957|-20715|-45003
+Vertente|o|1658|-9771|-37216
+Vereda|o|852|-8252|-41744
+Assentamento Vereda do Curralinho|o|766|-8023|-41349
+Velho do Taipa|o|2436|-19697|-44926
+Vermelha|o|719|-3565|-41898
+Lagoa Velha|o|1447|-6719|-35430
+Fazenda Vereda das Palmeiras|o|2579|-15771|-44177
+Vereda|o|2579|-15695|-44090
+Lagoa Vermelha|o|855|-5960|-42663
+Vereda do Angelim|o|2551|-15037|-43175
+Vereda do Jacu|o|2551|-14950|-43218
+Bairro dos Venancios|o|3741|-23247|-45490
+Vereda dos Tinguis|o|874|-7482|-44036
+Vereda 3|o|747|-7802|-43014
+Sítio Velho|o|856|-6643|-41485
+Vermelha|o|856|-6741|-41424
+Vereda|o|411|-12223|-46618
+Assentamento Vereda de Dentro|o|690|-8113|-41830
+Vendinha|o|3040|-21337|-43246
+Assentamento Vereda Brejo|o|717|-8439|-41986
+Venerândia|o|5477|-13611|-49217
+Lagoa do Veado|o|1820|-10322|-37407
+Ventarra|o|4752|-27809|-52267
+Ventania|o|2432|-22149|-45382
+Vertente do Lucas|o|5399|-16237|-49297

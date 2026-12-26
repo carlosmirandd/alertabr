@@ -1,0 +1,399 @@
+Brás de Pina|b|3242|-22831|-43297|45048
+São Braz|b|4005|-25416|-49350|23547
+Nova Brasília|b|2162|-12920|-38406|18746
+São Brás|b|169|-1451|-48471|17724
+Brasília Teimosa|b|1596|-8084|-34880|16685
+Parque Brasil|b|882|-5007|-42838|16985
+Jardim Brasília|b|3067|-18898|-48303|16618
+Brasília|b|1957|-12272|-38947|16393
+Brasil|b|2239|-14858|-40855|18131
+Nova Brasília|b|4447|-26340|-48873|14301
+Brasil Novo|b|303|97|-51086|13889
+Jardim Brasil|b|1575|-8005|-34869|15318
+São Brás|b|1798|-10853|-37042|16565
+Brasil|b|3067|-18893|-48263|10442
+Brasil Industrial|b|2309|-20000|-44015|6197
+Morro Branco|b|3531|-23495|-46348|11618
+Brasília|b|3980|-24935|-53424|11125
+Nova Brasília|b|1293|-7216|-35858|10340
+Santa Branca|b|2309|-19836|-43968|5640
+Brasmadeira|b|3980|-24926|-53443|9427
+Brasília|b|1652|-9754|-36648|10824
+Brasília|b|169|-1281|-48477|5843
+Alto Branco|b|1293|-7204|-35881|8349
+Brasília|b|4102|-23322|-51138|7464
+Nova Brasília|b|882|-5051|-42829|6365
+Vila Brasil|b|4102|-23328|-51150|7149
+Vila Brasília|b|3266|-22490|-44114|8776
+Brasil|b|3353|-22931|-46550|9516
+Nova Brasília|b|11|-10887|-61916|10474
+Alto Brasília|b|1057|-3673|-40342|8690
+Praia Brava|b|4436|-26946|-48638|6790
+Brasiléia|b|2315|-19976|-44210|5778
+Brasilândia II|b|3247|-22823|-43057|3938
+Nova Brasília|b|3113|-20324|-40389|5387
+Vila Brasil|b|3203|-22783|-42931|6022
+Parque Nova Brasília|b|3191|-21744|-41359|4445
+Branquinha|b|5090|-30149|-51062|5645
+Nova Brasília|b|308|-39|-51163|6145
+Jardim Brasília|b|2315|-19953|-44187|3907
+Brasília|b|4548|-26227|-49349|6394
+Braúnas|b|2309|-19848|-44007|1988
+Brasilar|b|882|-5180|-42756|2682
+Parque Brasil 500|b|3677|-22798|-47153|5430
+Novo Brasil|b|3113|-20318|-40443|3567
+Braunes|b|3223|-22285|-42518|4357
+Nova Brasília|b|4422|-28209|-48711|6296
+Bracuí|b|3175|-22943|-44383|4082
+São Braz|b|4299|-26235|-51048|6101
+Brasília|b|158|-3196|-52214|4320
+Jardim Brasil|b|3352|-22878|-48427|4073
+Vila Brasil|b|3475|-22798|-45177|4386
+Brasilândia|b|3266|-22481|-44060|3138
+Brasília|b|4385|-28676|-49338|3223
+Nova Brasília|b|4444|-26485|-49092|3333
+Nova Brasília|b|4358|-27081|-48875|3526
+São Braz|b|1466|-7762|-37638|5478
+Brasília|b|182|-2249|-49501|3138
+Brasília|b|4974|-30882|-55500|3745
+Brasil|b|2630|-18993|-49448|3463
+Brasiliana|b|1652|-9733|-36665|2274
+Brasilândia|b|3247|-22825|-43054|1385
+Brasil|b|2804|-18598|-46526|2218
+Brandalise|b|4701|-29099|-51194|1460
+Brasília|b|1795|-10208|-37417|3311
+Praia Brava|b|3175|-23004|-44482|2018
+Conjunto Residencial Branca de Jesus Camargo Vieira|b|4120|-23402|-51896|1473
+Brasília|b|1267|-7128|-34934|2565
+Jardim Brasil|b|1716|-9415|-36641|2550
+Nova Brasília|b|4573|-29105|-49644|3340
+Jardim Brasília|b|1283|-6987|-34831|2451
+Braço do Ribeirão Cavalo|b|4444|-26466|-49196|1546
+Brasiliano|b|4977|-33530|-53349|2768
+Brasil Novo|b|2455|-18499|-47211|2530
+São Braz|b|3115|-19529|-40643|1448
+Brasília|b|1025|-6220|-40695|2213
+Nova Brasília|b|1795|-10214|-37412|1808
+Vila Brasil|b|3870|-23347|-47864|1221
+Brasília|b|1377|-7025|-37272|1279
+Brasília|b|4168|-26219|-52670|1303
+Jardim Brasil|b|4120|-23391|-51948|737
+Nova Brasília|b|3112|-20848|-41130|958
+Vila Brasília|b|967|-6348|-39294|1172
+Jardim Brasília|b|5180|-20806|-51691|991
+Jardim Brasília|b|3237|-22475|-44455|958
+Jardim Brasil|b|3393|-21146|-48977|953
+Brasília|b|4562|-26360|-52849|1583
+São Brás|b|4446|-27159|-51564|1392
+Nova Brasília|b|4379|-27259|-52014|956
+Brasília|b|1071|-3312|-40562|1733
+Brasil|b|3060|-18594|-48697|1255
+Nova Brasília|b|4611|-29803|-55766|777
+Brands|b|5085|-29626|-52177|782
+Brasília|b|4780|-29243|-51526|948
+São Brás E Macaco|b|633|-2606|-44153|469
+Brasília|b|2804|-18597|-46534|543
+Distrito de Bragantina|b|3936|-24609|-53615|811
+Praia Brava|b|4398|-27400|-48415|296
+Chácaras Braúnas|b|2558|-18835|-41915|373
+Residencial Brasília|b|5306|-11846|-55487|348
+Jardim Brasília II|b|3237|-22479|-44456|386
+Bráz Caino|b|4730|-28648|-53599|483
+Brasília|b|4378|-28599|-49319|674
+Nova Brasília|b|669|-5896|-42632|647
+Nova Brasília|b|2160|-12283|-40495|546
+Braz|b|3609|-21470|-46999|385
+Jardim Brasília|b|3989|-26413|-52375|576
+Vila Brasília|b|5045|-28627|-52855|604
+Jardim Brand|b|4433|-26250|-50798|580
+Vila Brasília|b|4593|-28518|-49313|416
+Nova Brasília|b|4435|-26370|-49904|330
+Brasil|b|4760|-28731|-52841|349
+Nova Brasília|b|2787|-20371|-45665|358
+Branco|b|1554|-7994|-36491|275
+Brasil Novo|b|3263|-22301|-43743|143
+Nova Brasileira|b|701|-4124|-41780|218
+Brasília|b|4823|-29601|-51163|113
+Brasília|b|4657|-29607|-51948|117
+Braço|b|5001|-27767|-51589|144
+Jardim Brasil|b|5230|-16349|-53775|88
+Braço Laurentino|b|4454|-27208|-49721|78
+Brazlândia|r|5569|-15682|-48204
+Brasil para Cristo|b|4628|-31444|-52452|72
+Brasilândia|d|3829|-23470|-46693
+Brás|d|3829|-23545|-46621
+Nova Brasília|d|5341|-16763|-49289
+Brás Cubas|d|3610|-23537|-46222
+Vila Nova Brasília|d|2558|-18693|-41643
+Alto da Brancal|d|3523|-24110|-48808
+Brasitânia|d|3444|-20138|-50320
+Bragantina|d|3936|-24612|-53615
+Vila Brasil|d|305|3171|-52329
+Braço do Rio|d|3116|-18427|-39940
+Lagoa Branca|d|3390|-21893|-47036
+Morro Branco|d|981|-4580|-39588
+Brasília Legal|d|164|-3946|-55582
+Vila Brasil|d|2227|-15099|-39159
+Nova Brasília do Itararé|d|3979|-23545|-49738
+Braço Forte|d|5051|-27300|-53753
+Braço|d|3430|-24637|-48293
+Novo Brasil|d|3123|-19223|-40594
+Nova Brasília|d|2154|-15514|-40621
+Braço do Sul|d|3161|-19100|-40672
+São Brás de Minas|d|2668|-18061|-46693
+Vila Brasil|p|264|-2396|-55230
+Vila Brasil|p|216|-5658|-49800
+Branquinhos|p|2490|-20058|-44962
+Assentamento Branquinho|i|111|-2897|-60132
+Nova Brasília|p|4164|-25535|-48310
+Morro Branco|p|5416|-15189|-48978
+Alto Brasil|p|533|-5625|-45767
+Braço|p|476|-2967|-43052
+Braço Verde|p|292|-1147|-46335
+Nova Brasília|p|1994|-12056|-39694
+Centro dos Brancos|p|613|-3874|-45610
+Nova Brasília|p|1824|-11052|-38052
+Bracatinga|p|4197|-25251|-51070
+Nova Brasília|p|1466|-7720|-37617
+Nova Brasília|p|2091|-18139|-39735
+Brancos|p|2040|-10092|-38446
+Braço|p|157|-829|-52757
+Brasilândia|p|5540|-16390|-50403
+Lagoa Branca|p|1991|-11622|-38371
+Braço Forte|p|518|-6650|-47400
+Alto Brasil|p|665|-4028|-45360
+Branápolis|n|5338|-16304|-48814
+Vila Brava|p|4558|-28391|-49936
+Nova Brasília|p|457|-3732|-45832
+Braço Grande|i|264|-2696|-55418
+São Brás|i|264|-2485|-54820
+Bravo Urubu|p|1796|-10402|-37209
+Lagoa do Braga|p|2082|-11422|-40374
+Brasa|p|2216|-11502|-38951
+Bragolândia|p|5521|-15259|-49790
+Jardim Brasil|n|3502|-23063|-47137
+Bairro Brasílio|p|3748|-24228|-48850
+São Braz|p|1141|-6078|-37076
+Bragança|p|3667|-23312|-45642
+Morro Branco|p|836|-6322|-42560
+Brasília|p|1793|-10355|-36619
+Nova Brasília|p|1867|-11597|-39094
+Morro Branco|p|1842|-10055|-39800
+Nova Brasília|p|646|-5399|-47225
+Conjunto Brasil Novo|p|1181|-6458|-35232
+Brazlândia|p|5561|-15508|-49635
+Brasília|q|151|-1919|-48904
+Alto Bravo|p|3090|-16775|-42460
+Branquinha 2|p|1670|-9650|-36552
+Brasilândia|p|1973|-14333|-42361
+Braga|p|2236|-12951|-39425
+Alto Bravo|p|2312|-16777|-42462
+Morro Branco|p|2179|-11501|-39509
+Braganceiro|p|3635|-24180|-48901
+Brandão|q|508|-4626|-43908
+Brasil Novo|p|215|-831|-47566
+Brasilândia|p|2543|-18398|-41950
+Braga|p|1454|-6573|-35503
+Bracatinga|p|4586|-27283|-49802
+Brasília|n|1784|-10899|-37553
+Novo Brasil|i|3105|-19859|-40123
+Loteamento Brandalise II|n|4032|-26101|-53103
+Brasileiro|p|265|-884|-47269
+Bragápolis|p|4082|-24140|-52861
+São Braz|i|5198|-15302|-52883
+Lagoa Branca|q|1900|-10291|-40752
+Morro Branco|i|533|-5822|-46130
+Brasilinha|p|2694|-21418|-44434
+Brasileiras|q|1874|-13722|-43494
+Brasileira|q|1874|-13250|-43417
+Brasileia|i|114|-3770|-57282
+São Brá|i|1588|-8354|-36757
+Brasilina|q|541|-3352|-44354
+Jardim Brasil|n|3744|-24509|-47829
+São Brás|q|2175|-12608|-38727
+Brasília|i|125|483|-67341
+Sítio São Brás|i|125|288|-68675
+Bracinho|q|166|-2733|-49615
+Bravo Urubu|p|1768|-10397|-37209
+Brasilene|p|331|-7746|-48676
+Braunas|q|2483|-18244|-43598
+Loteamento Praia Branca|n|3830|-22643|-47999
+Brabo|q|1520|-8039|-37524
+Branca|n|1653|-9499|-36086
+Alto Brasil|i|460|-5299|-46720
+Bracinho|q|207|-1818|-47222
+Brasília|q|513|-1824|-44881
+Braco Comprido|q|664|-3679|-44898
+Lagoa Branca|i|1496|-8519|-39427
+São Braz|i|1528|-8460|-38007
+Braço São João|n|4546|-27710|-48710
+Braço do Rio Azeite|n|3371|-24793|-48172
+Bracinho|q|222|-2589|-49507
+Vila Nova Brasília|q|217|-781|-47524
+Brambila|n|3169|-20362|-41095
+Brasileira|q|2114|-14076|-43116
+Bragança|i|170|-3060|-55100
+Braço do Baú|n|4420|-26801|-48897
+Bravo|n|2200|-12156|-39456
+Branca|i|5215|-13652|-59534
+Brasa Moura|q|4925|-31445|-53107
+Brasil|i|5202|-14423|-53214
+Vila Brasília|n|3707|-22454|-49231
+Nova Brasília|n|3932|-23973|-52559
+Braz-Caxi|n|3781|-23386|-45865
+Bravo|q|3090|-16755|-42453
+Morro Branco|n|3686|-24265|-47252
+Brandão|n|1773|-10015|-36959
+Brasília|q|647|-1966|-45053
+Vila Brasil|i|105|-639|-69563
+Morro Branco|q|2420|-17107|-42593
+Braço da Dúvida|i|2119|-15344|-39637
+Vila Brasino|n|4706|-30637|-51727
+Brasiliana|n|4295|-24722|-53524
+Braço Forte|q|2906|-16085|-40048
+Vila Novo Brasil|a|231|-4426|-50655
+Branquelândia|a|166|-3369|-49508
+Brasilândia|a|490|-4775|-46468
+Brasileiro|a|1653|-9546|-36067
+Brasileiro 2|a|1653|-9546|-36074
+Bairro Brasil para Cristo|n|4628|-31444|-52457
+São Braz|o|4701|-29153|-51063
+Brasil Novo|a|5282|-11817|-52333
+Brasilândia|a|484|-4772|-46469
+Braço Erguido|a|1804|-9736|-37763
+Braga|o|2239|-14863|-41062
+Povoado Brasília|o|934|-3957|-38896
+Povoado Brasília I|o|934|-3952|-38891
+Bráz Vale Verde|a|2204|-12676|-43271
+Vila Brasil|o|1865|-12103|-44934
+Jardim Branca Flor|o|3521|-23680|-46826
+Brandões|o|978|-3468|-39462
+Brandões I|o|978|-3470|-39462
+Brandões II|o|978|-3472|-39457
+Brandões III|o|978|-3473|-39457
+Vila Brasília/Brasília do Estácio|u|82|-2810|-57233
+Bratac|o|4298|-23820|-53347
+Braço do Camboriú|o|4362|-27114|-48752
+Brasilia|o|2061|-12357|-45862
+Morro Branco|o|508|-4426|-43827
+Brasilinha|o|1817|-11033|-37232
+Brás Correia|o|2794|-19829|-44683
+Bravo|o|967|-6501|-39310
+Bravo I|o|967|-6499|-39313
+Bravo II|o|967|-6499|-39316
+Bravo III|o|967|-6502|-39317
+Brasespanha|a|176|-5800|-48602
+Bravo Urubu Sapé|l|1796|-10411|-37202
+Fazenda Brasil|a|1868|-14759|-39491
+Braço Grande|o|184|-1094|-47123
+Assentamento Braço Forte|o|830|-4453|-41675
+Nova Brasília|o|830|-4264|-41717
+Bracinho|o|922|-2981|-40567
+Brasilândia|o|512|-3957|-44178
+São Brás|o|2523|-22797|-46316
+Braúna|o|2851|-20494|-42975
+Brasileirinho|o|659|-2813|-42309
+Comunidade São Braz|o|212|-2319|-56147
+Fazenda Brasil|o|3532|-24036|-49243
+Brauninha|o|2064|-12983|-42533
+Braga|o|2340|-20205|-43999
+Brasilândia|o|2775|-20614|-44738
+Braz|o|2170|-13130|-44676
+Braz de Baixo|o|2170|-13143|-44669
+Branco Peres|o|3527|-21537|-48760
+Condomínio Branco Peres|o|3527|-21556|-48824
+Sítio Brabo|o|1520|-8076|-37535
+São Braz|o|1625|-8593|-35139
+Vila dos Braganças|o|147|293|-60523
+Braúna|o|2197|-13313|-43476
+Brasas|o|1903|-15705|-38978
+Sítio Brapeci|o|1523|-7617|-39872
+Nova Brasília|o|658|-2223|-45600
+Nova Brasília|o|564|-5307|-43195
+Brandão|o|785|-3035|-41565
+Brama|o|1898|-14031|-39174
+Bravinhos|o|2398|-19006|-46418
+Vila Brasil Progresso|o|484|-4713|-46511
+Vila Brasília|o|4110|-25796|-49307
+Braço Feio|o|3371|-24881|-48210
+Vila Braz|o|3371|-24675|-48126
+Vila Brás|o|3371|-24688|-48123
+Sítio Braz|o|986|-7564|-39305
+Vila Brasilina|o|2983|-19661|-44004
+Fazenda Brasil Novo|o|3563|-23892|-47080
+Centro dos Brancos|o|466|-4884|-45678
+Vila Branca|o|466|-5049|-46111
+Povoado Morro Branco|o|652|-4226|-43657
+Lagoa das Braunas|o|2043|-11327|-41614
+Fazenda Brasilândia|o|3595|-22037|-50986
+São Braz|o|5044|-28087|-51960
+Braúna Grande|o|2310|-19266|-42521
+Assentamento Bragança|o|489|-5713|-43627
+Sítio Bravo|o|1703|-9128|-37812
+Brauninha|o|2116|-13661|-42107
+Morro Branco|o|2116|-13291|-42251
+Braquiara|o|2146|-12479|-39786
+Braço Grande|o|3673|-24768|-47884
+Braço Grande 2|o|3673|-24763|-47893
+Sítio Braga|o|1430|-7181|-38614
+Braco do Norte|o|2011|-14620|-39475
+Fazenda Brandões|o|1482|-8674|-39159
+Bragas|o|2810|-18628|-42415
+Morro Branco|o|585|-2751|-42641
+Brasibel II|o|982|-5318|-38893
+Sítio Brasília|o|1032|-5784|-39458
+Braga|o|2838|-20685|-43272
+São Braz|o|1000|-3597|-40451
+Brasileiro|o|1867|-11471|-39074
+Brasilinha|o|5565|-17040|-48546
+São Brás|o|4494|-27136|-53252
+Bracaia|o|3771|-23543|-45871
+Brasil Central|u|5567|-14882|-47167
+Bracinho dos Reis|o|761|-6725|-41784
+Braço Esquerdo|o|2253|-15541|-41500
+Braga|o|2903|-18483|-42999
+Bracinho|o|1857|-12465|-44600
+Alto Branco|o|2225|-11423|-42039
+Sítio Brasil|o|1513|-8015|-35230
+Brandões|o|2327|-22431|-46147
+Braúnas|o|2964|-19972|-44757
+Brasileira|o|831|-4011|-42767
+Braco do Norte|o|2129|-13767|-39408
+Nova Brasília|o|1844|-12154|-39203
+Branquinha|o|1670|-9651|-36556
+Nova Brasília|o|3747|-22130|-48171
+Sítio Brás|o|1626|-7655|-39575
+Lagoa do Braz 1|o|1318|-6634|-35649
+Lagoa do Braz 2|o|1318|-6635|-35643
+Fazenda Braga|o|2236|-12959|-39409
+Brauninha|o|3001|-18088|-42470
+Braúnas|o|3001|-18090|-42650
+Centro dos Brasilinos|o|415|-5462|-47731
+Povoado Bracinho|o|477|-3194|-43581
+Braúnas|o|2533|-19832|-44448
+Braga|o|2283|-20583|-42486
+Brasil Verde|o|5375|-17238|-47733
+Bairro Brandinos|o|3752|-24143|-48376
+Morro Branco|o|2048|-13447|-41557
+Fazenda Brasília|o|3831|-22631|-49655
+Bragantino|o|560|-4625|-45741
+Braz|o|1068|-6667|-38660
+Vila Brasilândia|o|2689|-16183|-44591
+Lagoa Branca|o|1802|-10576|-37755
+São Brás|o|1053|-5348|-38321
+Bravo|o|1282|-7357|-36242
+Bragança|o|3327|-24438|-48994
+Braga|o|1348|-6568|-35425
+Braga 2|o|1348|-6572|-35440
+Fazenda dos Bragas|o|2995|-18416|-42670
+Nova Brasília|o|3633|-20930|-49833
+Nova Brasília|o|601|-2414|-45811
+São Braz|o|4713|-30739|-51990
+Braga|o|1364|-7187|-38621
+Braço|o|2653|-19242|-42704
+Bairro Branco|o|3053|-22404|-46141
+São Braz|o|2764|-18330|-41442
+São Brás|o|2764|-18330|-41442
+São Braz|o|1290|-6919|-37873
+Vila Brasília|o|4357|-27343|-50770
+Fazenda Brasil Fronteira|o|42|-13408|-61351

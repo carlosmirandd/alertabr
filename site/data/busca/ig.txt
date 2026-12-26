@@ -1,0 +1,269 @@
+Igapó|b|1163|-5769|-35262|21293
+Igara|b|4685|-29899|-51160|20213
+Iguaçu|b|4020|-25639|-49327|19909
+Iguaçu|b|2600|-19476|-42553|15657
+Jardim Iguaçu|b|3224|-22742|-43469|8978
+Igarapé|b|16|-8747|-63856|9609
+Iguaçu|b|3933|-25604|-49390|14126
+Iguaçu Velho|b|3224|-22671|-43417|7044
+Iguape|b|1990|-14759|-39085|6647
+Igarapé de Fortaleza|b|303|-50|-51138|1878
+Jardim Iguatu|b|967|-6355|-39297|1820
+Igaraçu|b|817|-2946|-41789|1350
+Iguaba Pequena|b|3202|-22851|-42241|2457
+Igrejinha|b|4837|-29421|-51991|1364
+Novo Iguatu|b|967|-6367|-39315|1273
+Igaras|b|4486|-27521|-50118|1647
+Nova Iguaba|b|3202|-22824|-42210|1136
+Iguaraçu|b|1128|-5638|-36871|974
+Iguá|b|3203|-22747|-42821|202
+Igarapiapunha|b|3202|-22801|-42243|131
+Iguaçú|b|4473|-26774|-53045|124
+Iguatemi|d|3829|-23599|-46454
+Iguatemi|d|4120|-23372|-52065
+Iguá|d|2239|-14945|-40944
+Iguabinha|d|3177|-22860|-42263
+Igarapé do Lago|d|308|73|-51441
+Igara|d|2196|-10399|-40114
+Iguaçu|d|924|-4624|-39389
+Igaraí|d|3609|-21409|-46810
+Iguiporã|d|4114|-24563|-54210
+Igarité|d|1860|-11616|-43380
+Iguira|d|2243|-10608|-42660
+Iguatemi|d|2060|-13932|-41902
+Iguaibi|d|1989|-14635|-40036
+Igarói|d|1016|-6376|-39045
+Iguitu|d|1977|-11481|-42212
+Igaçaba|d|3683|-20131|-47444
+Igarapeassu|d|1564|-8672|-35927
+Igatu|d|1841|-12896|-41319
+Igarapeba|d|1612|-8804|-35880
+Igapó|d|1563|-9202|-36476
+Igrejinha do Acácio|d|3040|-21290|-43282
+Igrejinha|d|4954|-28239|-54788
+Igrejinha|d|4721|-28090|-52793
+Igarapé Grande do Curuá|p|303|764|-50122
+Igarapé do Meio|p|303|909|-50075
+Igarapé Açu|p|264|-2288|-55580
+Iguapé|p|3125|-20571|-40495
+Igreja Nova|p|1205|-5816|-35447
+Vila Igarapé Apará|p|184|-1111|-47027
+Igarapé Caruara|p|153|-2250|-48679
+Igarapé Grande|p|185|-1610|-47117
+Igarapé-Açu|p|185|-1577|-47033
+Igreja Nova 1|p|1487|-9240|-36710
+Igarapé de Pedra|p|637|-4086|-44546
+Igarapé Grande|p|657|-1416|-45300
+Igarapé das Armas|q|303|332|-51231
+Igarapé do Lago|q|303|52|-51049
+Igrejinha|p|2280|-16886|-41848
+Igarapé dos Índios|p|483|-3524|-46110
+Iguamã|p|658|-2097|-45270
+Igarapé das Pedrinhas|n|3813|-21651|-47828
+Iguapé|p|1873|-12836|-40904
+Morro de Igino|p|2046|-11144|-41960
+Igrejinha|p|3533|-24330|-47179
+Igrejinha|p|1630|-8388|-36313
+Igrejinha do Sagrado Coração|p|2856|-17792|-41888
+Igarapé da Antonia|q|151|-1750|-49091
+Igarapé Grande|p|464|-3210|-45834
+Igarapé Ajarapanema|q|182|-2377|-49436
+Igarapezinho do Rio Caji|q|182|-2109|-49197
+Igarapé Preto|q|182|-2253|-49520
+Igarapé Lourdes|i|11|-10435|-61653
+Alto Iguape|q|3125|-20576|-40524
+Igarapé do Meio|p|487|-4301|-45537
+Igarapé Grande|i|239|-2790|-46640
+Igarape São João|i|57|-7976|-72821
+Parque Residencial Igapó|n|3587|-23378|-46621
+Igarapé do Takana|i|129|-4199|-69669
+Igarapé Marupauba|q|284|-2184|-48165
+Igapó Grande|i|93|-3982|-63032
+Igrejinha|p|1689|-9706|-36988
+Igarapé Carutaua|q|204|-2169|-49191
+Igarapezinho|q|204|-2096|-49178
+Igrejinha (Sítio São João)|n|3338|-23855|-46172
+Igarapé Pedreiro|i|114|-3727|-57325
+Igrejinha|i|1602|-8284|-38942
+Igarapé Grande|i|112|-6048|-61973
+Igarapé Cará|i|125|1290|-68763
+Igarapezinho|q|166|-2798|-49670
+Igarapé Preto|q|166|-2791|-49669
+Igarapé Preto, Baixinho, Panpelonia, Teofilo|q|166|-2801|-49665
+Igarapé Açu|q|232|-1919|-55594
+Igarapé Açu dos Lopes|q|232|-1918|-55594
+Igicatu|p|2658|-16825|-42638
+Iguatemi|q|4684|-31258|-52575
+Igarapé Branco|i|108|-7478|-65221
+Nova Iguira|n|2243|-10774|-42685
+Igarape Acu TI Capivara|i|80|-3600|-59391
+Igarapé Grande|i|80|-4378|-60047
+Igarapé da Praia Grande|i|80|-3505|-59160
+Iguapenuzinho|i|80|-3471|-59115
+do Igarapé Açu|i|80|-3604|-59397
+do Igarapé Garape 1|i|80|-3398|-59176
+do Igarapé Garape 2|i|80|-3404|-59175
+do Igarapé Garape 3|i|80|-3402|-59175
+do Igarapé Iauaçuzinho 1|i|80|-3377|-59163
+do Igarapé Iauaçuzinho 2|i|80|-3386|-59156
+do Igarapé Iauaçuzinho 3|i|80|-3385|-59165
+do Igarapé Marauá 1|i|80|-3380|-59210
+do Igarapé Marauá 2|i|80|-3381|-59198
+do Igarapé Marauá 3|i|80|-3395|-59185
+Igarapé do Sampaio|i|80|-3750|-59124
+Igreja Nova|q|1487|-9239|-36710
+Igarapé Preto|i|70|-9187|-69223
+Igaraçu|q|608|-3039|-44272
+Igarapé do Anjo|i|59|-9496|-71348
+Igarapezinho|q|233|-2747|-49797
+Igarapé Preto 2|q|233|-2713|-49787
+Igarapé Preto 3|q|233|-2729|-49791
+Igarapé Preto|q|233|-2713|-49796
+Igarapé Arirá|q|233|-2106|-49792
+Igarapé Grande|i|95|-6667|-69646
+Jardim Iguatemi|n|3732|-21855|-51844
+Igapó Açu|i|87|-4434|-60102
+Igarapé do Caoera|i|87|-4451|-58661
+Igarapé Arua 1|i|82|-3248|-57071
+Igarapé Arua 3|i|82|-3255|-57070
+Igarapé Arua 4|i|82|-3262|-57068
+Igarapé Diamantino 3|i|82|-3285|-57089
+Igarapé Sapucaia Miri 4|i|82|-3267|-57024
+Igarapé Sapucaia Miri 5|i|82|-3269|-57032
+Igarapé Sapucaia Miri 6|i|82|-3270|-57041
+Igarapé Tigre 1|i|82|-3355|-57201
+Igarapé Acurau 1|q|82|-2900|-57087
+Igarapé Acurau 3|q|82|-2909|-57076
+Igarapé Acurau 6|q|82|-2910|-57055
+Igarapé Acurau 8|q|82|-2931|-57034
+Igarapé Acurau 9|q|82|-2911|-57102
+Igarapé Andirá 4|q|82|-2949|-57189
+Igarapé Campinha 2|q|82|-2963|-57088
+Igarapé Capeleiro 1|q|82|-3045|-57127
+Igarapé Chapaleiro 4|q|82|-3036|-57104
+Igarapé Chapeleiro 10|q|82|-3081|-57070
+Igarapé Chapeleiro 12|q|82|-3049|-57123
+Igarapé Chapeleiro 14|q|82|-3051|-57138
+Igarapé Chapeleiro 15|q|82|-3060|-57133
+Igarapé Chapeleiro 19|q|82|-3073|-57128
+Igarapé Chapeleiro 2|q|82|-3036|-57115
+Igarapé Chapeleiro 20|q|82|-3076|-57126
+Igarapé Chapeleiro 9|q|82|-3085|-57059
+Igarapé Matupiri 1|q|82|-2983|-57076
+Igarapé Matupiri 3|q|82|-2996|-57061
+Igarapé Matupiri 4|q|82|-2995|-57051
+Igarapé Queimadas|q|82|-2951|-57204
+Igarapé SN Andirá 1|q|82|-2945|-57193
+Igarapé SN Andirá 10|q|82|-2928|-57168
+Igarapé SN Andirá 11|q|82|-2924|-57169
+Igarapé SN Andirá 14|q|82|-2917|-57153
+Igarapé SN Andirá 15|q|82|-2916|-57151
+Igarapé SN Andirá 20|q|82|-2936|-57126
+Igarapé SN Andirá 23|q|82|-2957|-57135
+Igarapé SN Andirá 3|q|82|-2938|-57188
+Igarapé SN Andirá 32|q|82|-2975|-57180
+Igarapé SN Andirá 33|q|82|-2970|-57187
+Igarapé SN Andirá 34|q|82|-2961|-57190
+Igarapé SN Andirá 35|q|82|-2955|-57192
+Igarapé SN Andirá 37|q|82|-2987|-57191
+Igarapé SN Andirá 38|q|82|-2995|-57191
+Igarapé SN Andirá 39|q|82|-2997|-57193
+Igarapé SN Andirá 40|q|82|-3002|-57171
+Igarapé SN Andirá 46|q|82|-3036|-57178
+Igarapé SN Andirá 52|q|82|-2973|-57245
+Igarapé SN Andirá 53|q|82|-2964|-57240
+Igarapé SN Andirá 54|q|82|-2961|-57226
+Igarapé SN Andirá 55|q|82|-2952|-57221
+Igarapé SN Andirá 58|q|82|-2959|-57210
+Igarapé SN Andirá 6|q|82|-2958|-57189
+Igarapé SN Andirá 7|q|82|-2930|-57183
+Igarapé da Tapagem|i|91|-3910|-59893
+Igarapé da Tapagem 1|i|91|-3907|-59883
+do Igarapé Mamori|i|91|-3638|-59911
+do Igarapé Tanapiranga|i|91|-3809|-59848
+do Igarapé Tanapiranga 1|i|91|-3809|-59846
+Comunidade Igarapé da Roça|n|90|-4903|-66905
+Igarapé da Onça|i|305|3689|-51719
+Igarapé do Palha|i|305|3657|-51767
+Sítio Igrejinha|i|1641|-8598|-37289
+Igarapé Açu|q|222|-2634|-49440
+Igarapé do Meio|q|222|-2585|-49509
+Igarapé Preto|q|222|-2589|-49506
+Igarapé Preto|i|107|-4460|-67921
+Igarapé do Escondido|i|107|-2831|-66817
+Igarapé Done Curuperê (Dona)|q|190|-1745|-47959
+Igarapezinho|i|210|-6654|-58439
+Igarapé Preto|i|210|-6652|-58435
+Comunidade Igarapé Grande|i|100|-6988|-71210
+Igarapé Jutaí|q|179|-1734|-47887
+Igarapé do Banho|i|61|-7621|-72947
+do Igarapé Tuini|i|120|-7952|-67301
+Igarapé do Gavião II|i|92|-3465|-59472
+Igarói II|n|1016|-6376|-39060
+Iguarapiranga|q|643|-2819|-44901
+Iguaíba|q|453|-2431|-44504
+Iguaíba 2|q|453|-2427|-44509
+Igarapé Grande|i|74|-3203|-64869
+Sítio Igarapé da Bala|i|145|3881|-59868
+Igarapé do Galo|i|150|4343|-60480
+Igarapé Onça Sítio Bom Retiro|i|117|-2671|-60990
+Igarapé Pertuliano|i|117|-2473|-61086
+Igarapé do Gaspar|i|117|-1139|-61561
+Igu'Ia'O|i|5250|-14156|-55367
+Igarape Moura|i|133|-3090|-65226
+Igaioara|i|113|-2267|-65692
+Iguaçu|n|2326|-19763|-42352
+Igarapé do Curua|i|128|-2986|-58515
+Igarapé do Índio|i|103|-6649|-69244
+Iguaperiba|q|468|-2827|-44076
+Igarapé Morcego|i|75|-3379|-68405
+Iguaçu|i|5224|-11324|-53790
+Igarapé do Macedo|i|60|-9658|-72162
+Igarapé do Palha|q|300|820|-51127
+Igarapé da Areia|a|180|-1892|-46325
+Igarapé Genipaúba|l|153|-1534|-48390
+Igarapé-Açu II|l|212|-2263|-55834
+Igarapé Mamangai|l|226|-1259|-49491
+Igarapé Grande|o|151|-1778|-49090
+Igarapé Nossa Senhora da Paz I|o|151|-1697|-48960
+Igarapé Nossa Senhora da Paz II|o|151|-1673|-48966
+Igreja Velha|o|1778|-10669|-37373
+Igreja da Lapa|o|3069|-16801|-46892
+Igarapé Novo|a|301|473|-50558
+Sítio Igrejinha|o|1483|-8258|-36489
+Igarapé Açu|o|153|-1952|-48274
+Igarapé de Areia|o|613|-4115|-45980
+Igarapé do Índio|o|613|-3950|-45805
+Igarapé Mamangai II|o|226|-1245|-49496
+Igreja Nova 2|o|1487|-9234|-36712
+Povoado Igarapé dos Índios|o|666|-3331|-45479
+Igarapé Grande|o|608|-3127|-44133
+Comunidade do Igarapé Antimari|o|86|-9323|-67870
+Igarapé do Jardim|o|483|-3542|-46118
+Igarapé Grande|o|589|-3298|-45405
+Iguara|o|513|-1388|-45011
+Comunidade do Igarapé Castanha Açu|o|116|-3683|-58891
+Comunidade do Igarapé do Castanha Mirim|o|116|-3730|-58917
+Comunidade do Igarapé da Terra Preta|o|85|-3104|-57798
+Igrejinha|o|1980|-14034|-39460
+Igrejinha|o|1835|-17555|-39516
+Comunidade Igarapé Cararuçu|o|118|-5482|-60370
+Comunidade Igarapé Jacaretinga|o|118|-7573|-60683
+Igrejinha|o|5505|-17102|-48989
+Comunidade Igarapé Socó|o|61|-7386|-73145
+Igrejinha|o|2212|-13528|-39221
+Igrejinha do Divino|o|5016|-29632|-54134
+Iguará|o|573|-3472|-43897
+Igrejinha|o|2667|-17688|-41671
+Igarana|o|491|-5547|-47174
+Igarapé Dantas|o|485|-4402|-44963
+Igarapeaçu|o|590|-2533|-44837
+Igrejinha dos Vieiras|o|2506|-20161|-41817
+Igarana|o|610|-5519|-44634
+Igarana I|o|610|-5513|-44666
+Igarana II|o|610|-5513|-44671
+Fazenda Igurê|o|3456|-22248|-49599
+Igarapé do Cavalo|o|655|-3794|-45529
+Igrejinha|o|2494|-16830|-46322
+Iguariaçá|o|4817|-28806|-55382
+Vila da Igreja|o|4817|-28734|-55324

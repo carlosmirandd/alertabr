@@ -1,0 +1,545 @@
+Nova Esperança|b|111|-3084|-60058|19326
+Nova Esperança|b|2162|-12845|-38375|16376
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Conjunto Esperança|b|949|-3814|-38591|12729
+Cidade da Esperança|b|1163|-5826|-35235|18059
+Espírito Santo|b|2239|-14921|-40819|20456
+Nova Esperança|b|1110|-5947|-35278|22993
+Esplanada|b|4701|-29197|-51200|17400
+Espinheiro|b|1596|-8044|-34891|10741
+Esplanada|b|2309|-19906|-43905|7847
+Esperança|b|3203|-22713|-42827|17328
+Esperança|b|2600|-19466|-42575|16414
+Espinheiros|b|4447|-26283|-48779|10579
+Vila Esperança|b|3416|-23901|-46448|16740
+Espinheiros|b|4436|-26903|-48750|11803
+Esperança|b|1990|-14788|-39059|12237
+Esplanada|b|882|-5191|-42754|6593
+Esplanada dos Barreiros|b|3836|-23964|-46404|8644
+Nova Esperança|b|2309|-19900|-43960|4087
+Nova Esperança|b|3211|-22356|-41779|8857
+Espírito Santo|b|4931|-30149|-51217|4953
+Nova Esperança|b|16|-8725|-63887|6606
+Esplanada|b|4377|-27119|-52596|7542
+Nova Esperança|b|5219|-15644|-55964|5246
+Esplanada|b|3434|-23626|-46814|7016
+Nova Esperança|b|4337|-27030|-48612|7220
+Esperança|b|4102|-23349|-51209|4153
+Esperança|b|264|-2448|-54729|4800
+Nova Esperança|b|5079|-29768|-57093|7063
+Parque Esplanada|b|3191|-21747|-41363|4032
+Nova Esperança|b|3113|-20262|-40394|4452
+Vila Esperança|b|3525|-22422|-46832|7864
+Espírito Santo|b|2315|-19949|-44185|3966
+Nova Esperança|b|303|31|-51081|3788
+Nova Esperança|b|4347|-26888|-49052|4030
+Esplanada|b|2389|-19781|-42128|6647
+Nova Esperança|b|2003|-14847|-39350|4977
+Nova Esperança|b|1957|-12265|-38997|3239
+Vila Esperança II|b|4120|-23402|-51938|3625
+Morro da Esperança|b|882|-5071|-42807|2767
+Nova Esperança|b|3139|-19359|-40045|4747
+Nova Esperança|b|2044|-9438|-40523|4163
+Esperança|b|2309|-19993|-43989|1794
+Jardim Esperança|b|2804|-18576|-46483|4438
+Esplanada|b|2663|-21741|-43379|2662
+Morro do Espelho|b|5004|-29777|-51139|3657
+Nova Esperança|b|1652|-9773|-36640|3526
+Jardim Esperança|b|1652|-9727|-36678|3513
+Vila Nova Esperança|b|4385|-28708|-49435|3456
+Esperança|b|3048|-17881|-41502|3948
+Esperança|b|2389|-19788|-42153|4270
+Jardim Esperança|b|3475|-22786|-45179|3758
+Nova Esperança|b|1795|-10205|-37430|4748
+Vila Esperança|b|4587|-28463|-49016|3108
+Esperança|b|2558|-18838|-41952|2319
+Jardim Esperança|b|4369|-26165|-50402|3809
+Vila Esplanada|b|2309|-19854|-43920|898
+Esperança|b|59|-8173|-70345|3804
+Nova Esperança|b|3060|-18605|-48681|4218
+Esplanada|b|829|-3931|-41696|3870
+Vila Esperança|b|894|-6101|-39469|3060
+Esplanada do Xingu|b|158|-3215|-52216|2064
+Esplanadinha|b|2558|-18850|-41935|1636
+Nova Esperança|b|3182|-22566|-44163|1854
+Residencial Esplanada|b|3393|-21125|-49016|2118
+Esplanada II|b|967|-6381|-39319|2135
+Espaço Tropical|b|1757|-10907|-37009|2746
+Vila Esperança|b|2754|-17848|-40357|3020
+dos Esportes|b|4601|-26869|-52399|2467
+Espigão|b|4114|-24549|-54057|2312
+Espírito Santo|b|93|-4091|-63144|2132
+Espírito Santo|b|4753|-27641|-52284|1731
+Esperança|b|85|-2966|-57585|2807
+Vila Esperança I|b|4120|-23407|-51932|1011
+Nova Esperança|b|21|-12726|-60109|1607
+Nova Esperança|b|4412|-26475|-49012|2087
+Esplanada|b|2558|-18849|-41938|1159
+Espinheiro|b|1550|-7779|-34893|2336
+Parque Espigão|b|231|-4252|-49951|1732
+Esperança|b|4010|-25756|-53071|1909
+Esplanada do Mondubim|b|994|-3837|-38593|1033
+Parque Residencial Esplanada|b|3345|-23273|-47677|1659
+Esperança|b|4452|-28472|-48787|1850
+Vila Esperança|b|3870|-23342|-47857|1214
+Alto da Esperança|b|1584|-7972|-35586|2017
+Espigão do Bugre|b|4463|-26181|-49814|1469
+Nova Esperança|b|129|-4237|-69927|1236
+Esplanada|b|2245|-19152|-45441|1856
+Esplanada|b|2851|-20417|-42915|1250
+Vila Nova Esperança|b|3870|-23343|-47853|884
+Parque Esperança|b|1283|-7083|-34855|1021
+Vila Esperança|b|4422|-28194|-48672|1078
+Nova Esperança|b|3659|-21493|-51698|2116
+Jardim Espanha|b|4120|-23459|-51965|515
+Espírito Santo|b|5116|-22098|-56522|1466
+Espírito Santo|b|5201|-16072|-57669|862
+Nova Esperança|b|947|-6932|-39569|1461
+Esperança|b|4902|-28334|-53505|1030
+Nova Esperança|b|3049|-19529|-42615|817
+Esperança|b|4730|-28625|-53611|896
+Nova Esperança|b|99|-7510|-63041|862
+Esperança|b|3209|-22661|-43546|635
+Nova Esperança|b|96|-7434|-70020|1114
+Esperança|b|4753|-27623|-52262|580
+Esplanada I|b|967|-6376|-39304|544
+Vila Esperança|b|4168|-26221|-52686|547
+Esplanada|b|3115|-19537|-40635|497
+Jardim Esperança|b|3056|-21712|-45241|559
+Nova Esperança|b|117|-2633|-60944|953
+Nova Esperança|b|5197|-15073|-57185|775
+Vila Nova Esperança|b|5140|-23688|-54559|986
+Esplanada|b|929|-6538|-39495|851
+Esperança|b|4477|-28661|-49205|766
+Nova Esperança|b|2229|-14582|-39293|719
+Nova Esperança|b|131|-3360|-64723|423
+Esplanada do Conjunto|b|1026|-4104|-39241|803
+Nova Esperança|b|829|-3915|-41709|546
+Esplanada|b|4991|-30328|-54341|411
+Jardim Esplanada|b|3335|-20939|-48492|357
+Vila Esperança|b|4795|-28138|-54553|806
+Alto Esplanada|b|2558|-18845|-41938|219
+Jardim Esperança|b|3393|-21130|-48948|290
+Esperança|b|5108|-22153|-53772|635
+Esperança|b|4185|-25716|-53773|578
+Esplanada do Cruzeiro|b|3263|-22240|-43700|329
+Esperança|b|3182|-22527|-44200|233
+Esperança|b|3922|-25924|-53465|497
+Esperança|b|4752|-27859|-52306|872
+Esplanda do Sol|b|5259|-13838|-56088|281
+Nova Esperança|b|106|-3476|-66058|482
+Esperança|b|2606|-20228|-43804|270
+Esperança|b|4633|-28510|-53994|390
+Esplanada|b|5108|-22163|-53774|324
+Esperança|b|4805|-28646|-53098|228
+Nova Esperança|b|4391|-27002|-49767|340
+Esperança|b|4810|-29352|-51783|361
+Nova Esperança|b|4472|-27197|-50070|247
+Vila Esperança|b|2630|-18999|-49437|62
+Esperança|b|1192|-6265|-38317|158
+Nova Esperança|b|4583|-28502|-49458|142
+Esperança|b|4613|-28120|-52914|120
+Nova Esperança (Pequizeiro)|d|5219|-15729|-56045
+Nova Esperança|d|2743|-16579|-43937
+Espigão Azul|d|3980|-24823|-53466
+Espigão|d|5090|-30160|-51035
+Espinilho|d|4974|-31083|-55996
+Esperança|d|924|-4699|-39307
+Espírito Santo|d|1613|-8476|-36339
+Esperança|d|5005|-31096|-52184
+Espinilho|d|4367|-27292|-51106
+Nova Esperança|d|8|-11504|-61129
+Espacinha|d|1013|-4681|-40486
+Espírito Santo do Tauá|d|266|-1107|-48221
+Espigão|d|3742|-22194|-51358
+Espraiado|d|2114|-13980|-43346
+Espinilho Grande|d|5072|-28974|-54287
+Nova Esperança|d|261|-8440|-50043
+Espigão do Leste|d|5303|-11433|-52189
+Esperança do Norte|d|3920|-22713|-51297
+Vila Esperança|d|2501|-19045|-43043
+Espigão Alto|d|4640|-27603|-51521
+Nova Esperança|d|5168|-19291|-54964
+Espírito Santo|d|4612|-27787|-54030
+Esperança|d|4848|-29520|-51546
+Comunidade Nova Esperança|p|111|-2951|-60137
+Nova Esperança das Barreiras|p|169|-1147|-48325
+Esperança|p|882|-4912|-42836
+Espinho|p|3191|-21826|-41187
+Espinho|p|989|-7147|-39268
+Espírito Santo|p|216|-5288|-49010
+Espraiado|p|3215|-22885|-42710
+Nova Esperança|p|2039|-14026|-40139
+Comunidade Nova Esperança Kokama (Coordenaçao Indígena Kokama de Manaus)|i|111|-3016|-59872
+Espinheiro|p|1039|-4993|-38733
+Lagoa dos Espinheiros|p|1152|-5890|-35512
+Vila Nova Esperança|p|1905|-12713|-38479
+Espraiado|p|893|-2845|-40003
+Nova Esperança ou Parque Vitória|p|153|-1642|-48366
+Esperantina|p|613|-4027|-45771
+Nova Esperança|p|2153|-10739|-38508
+Espraiado|p|5472|-17528|-49222
+Esperança|p|921|-7445|-38955
+Espinhos|p|919|-2948|-40187
+Comunidade Nova Esperança|p|90|-5090|-67171
+Vila Nova Esperança|p|220|-3362|-52819
+Comunidade Nova Esperança|p|97|-2496|-66015
+Nova Esperança|p|622|-3412|-42500
+Nova Esperança|p|1568|-7496|-35420
+Nova Esperança|p|31|-8685|-63184
+Espinhos|p|1009|-3284|-40162
+Espora do Gato|p|1913|-17764|-39594
+Condomínio Espelho das Águas|n|4377|-27007|-52691
+Espírito Santo de Cima|p|703|-3279|-41711
+Nova Esperança|p|170|-2717|-54900
+Espírito Santo|p|3667|-23461|-45650
+Nova Esperança|p|2199|-12864|-43688
+Fazenda Espírito Santo|q|3186|-22646|-42086
+Comunidade Esperança do Igarapé Açu|p|117|-2826|-60785
+Vila Nova Esperança|p|139|2938|-60296
+Vila Espírito Santo|q|186|-1383|-47974
+Espíndola|p|1863|-11964|-42138
+Vila Espírito Santo|p|1220|-5208|-37131
+Nova Esperança|p|2078|-15577|-39409
+Espinheiro|p|1783|-10378|-36851
+Nova Esperança|p|814|-5613|-43028
+Esperança|p|1094|-6237|-35362
+Espírito Santo|q|151|-1700|-48562
+Vila Esperança|q|501|-4875|-43389
+Espírito Santo I|p|498|-4738|-44375
+Nova Esperança|q|182|-2269|-49636
+Nova Esperança|i|11|-10731|-61594
+Espírito Santo|q|168|-1694|-48569
+Espraiado|p|4499|-28004|-48775
+Jardim Esplanada|n|3534|-22994|-46810
+Jardim Nova Esperança|n|3534|-23093|-46842
+Nova Esperança|i|5309|-14094|-58786
+Espírito Santo|p|5484|-15038|-49439
+Nova Esperança|p|2234|-11556|-40262
+Vila Nova Esperança|q|469|-4211|-44696
+Espinho|p|2048|-13565|-41569
+Nova Esperança|i|3105|-19901|-40141
+Espinilho|p|4609|-28177|-53756
+Vila Nova Esperança|n|223|-1918|-48772
+Nova Esperança|p|1986|-11650|-39157
+Espírito Santo|q|593|-2608|-45130
+Espírito Santo 2|q|593|-2600|-45111
+Espírito Santo do Ita|q|259|-1366|-48075
+Nova Esperança|i|5198|-15471|-52859
+Nova Esperança do Jacamim|i|93|-4412|-63437
+Nova Esperança 4|q|234|-1342|-56577
+Nova Esperança|q|234|-1311|-56547
+Espírito Santo|q|234|-1746|-55870
+Novo Espaço|q|2642|-15481|-44353
+Nova Esperança|i|114|-3749|-57235
+Nossa Esperança|a|882|-5074|-42602
+Nova Esperança|a|882|-5146|-42678
+Esplanada|n|4419|-28698|-49190
+Espírito Santo|q|153|-1487|-48337
+Espinho|n|992|-5118|-38135
+Alto da Esperança|q|541|-3273|-44080
+Nova Esperança|i|125|341|-68757
+Nova Esperança II|i|125|234|-69515
+Espírito Santo|q|232|-1133|-56053
+Recanto da Espuma|n|3822|-21629|-47019
+Esperança|q|662|-3158|-45061
+Espírito Santo|n|1492|-7970|-36182
+Nova Esperança II|i|108|-7293|-64786
+Nova Esperança|p|5148|-22558|-54295
+Esperança|i|5111|-20222|-56067
+Nova Esperança|q|2035|-13536|-39962
+Nova Esperança|i|71|-8390|-71777
+Vila Esperança de Mariental|q|4094|-25715|-49626
+Vila Esperança|q|661|-3607|-43654
+Nova Esperança do Solimões|i|83|-4345|-69974
+Espírito Santo da Fortaleza de Porcinos|q|3274|-22477|-48977
+Nova Esperança|q|657|-1793|-45461
+Nova Esperança|i|460|-5236|-46555
+Nova Esperança 2|i|460|-5273|-46549
+Esperança|n|1005|-5755|-39651
+Espelho da Vida|i|59|-8957|-71396
+Nova Esperança|i|59|-8397|-70502
+Bairro Nova Esperança|i|1589|-8961|-38223
+Nova Esperança do Jandiatuba|i|126|-3503|-68856
+Nova Esperança|i|87|-4059|-58922
+Nova Esperança 2|i|87|-4057|-58923
+Espírito Santo|p|4531|-27904|-49713
+Nova Esperança|i|91|-3811|-60356
+Espraiado|n|991|-6745|-38975
+Espinhal|q|5272|-16267|-56639
+Espírito Santo|i|305|3778|-51583
+Espírito Santo|i|124|-3298|-69066
+Nova Esperança|i|124|-2975|-69575
+Nova Esperança do Gavião|i|124|-3181|-69154
+Nova Esperança|i|5267|-14096|-54079
+Espigão das Antas|n|4110|-25905|-49340
+Nova Esperança|i|23|-10327|-65102
+Esperança Sapé do Norte|q|3116|-18478|-39774
+Espirito Santo de Cima|i|107|-2653|-67050
+Espírito Santo|i|107|-2658|-67057
+Espírito Santo de Baixo|i|107|-2695|-67063
+Nova Esperança|q|1089|-5077|-37683
+Vila Esperança|q|570|-3591|-45228
+Nova Esperança|i|97|-2384|-66412
+Espanta Gado|n|2143|-10918|-39931
+Nova Esperança|i|210|-6294|-57780
+Espigão|n|2450|-16467|-44343
+Nova Esperança|q|2242|-13610|-39700
+Espinheiro|i|1631|-9099|-38178
+Esperança|q|2310|-19179|-42471
+Fazenda Esperança|q|2310|-19163|-42488
+Fazenda Espinheiro|q|1931|-11820|-37659
+Nova Esperança / Serrinha|i|0|-12082|-62601
+Espanha|q|563|-3076|-45016
+Nova Esperança|n|3358|-23805|-48625
+Espírito Santo|i|132|-2760|-67636
+Nova Esperança|i|120|-7593|-66961
+Nova Esperança de Mossoró|a|1162|-5181|-37411
+Novo Espinheirinho|a|1162|-5467|-37177
+Recanto da Esperança|a|1162|-5043|-37422
+Fazenda Nova Esperança|n|3398|-23218|-47923
+Esplanada|q|2184|-10965|-41728
+Espinho|q|2697|-14612|-43935
+Espera|q|453|-2372|-44448
+Nova Esperança|q|1894|-13487|-39048
+Espirito Santo|i|89|-6163|-64272
+Nova Esperança|i|63|-9116|-72894
+Espinheira|q|595|-3761|-44062
+Espírito Santo|i|1006|-4942|-39974
+Nova Esperança|i|544|-5512|-45562
+Espelho d'Água|n|2407|-20410|-46990
+Nova Esperança|i|150|4572|-60147
+Nova Esperança|i|79|-5464|-72196
+Nova Esperança|i|110|-3559|-60423
+Espírito Santo|i|5202|-14492|-53027
+Nova Esperança|i|113|-2430|-65084
+Espaço Cecília|o|5569|-15765|-47763
+Espírito Santo|q|1640|-7802|-38060
+Espirito Santos|i|123|-453|-64726
+Nova Esperança|i|123|478|-64567
+Espia|q|2092|-11988|-41588
+Nova Esperança|i|75|-3398|-68453
+Espinho|q|2557|-18462|-43742
+Espírito Santo|q|2275|-21518|-43673
+Esperança do Norte I|n|3920|-22717|-51248
+Esperança do Norte II|n|3920|-22700|-51272
+Espírito Santo|q|1611|-7437|-37373
+Nova Esperança|i|105|-1637|-66259
+Nova Esperança|i|53|-10800|-69817
+Espaço Livre Kawra|i|444|-9552|-48012
+Nova Esperança do Aré|a|3207|-21282|-41814
+Nova Esperança|i|68|-9225|-70288
+Espírito Santo|a|1103|-5651|-35486
+Nova Esperança II|a|1103|-5530|-35473
+Espinheiro 2|q|746|-9398|-42783
+Espinheiro|q|746|-9408|-42783
+Nova Esperança|a|1578|-8025|-40179
+Nova Esperança|i|5254|-14454|-52259
+Esperança|a|2175|-12605|-38746
+Nova Esperança|a|209|-4857|-49831
+Nossa Esperança|a|673|-5073|-42599
+Esperança|a|686|-4158|-42601
+Cidade da Esperança|n|4523|-27641|-48988
+Nova Esperança|a|2079|-12521|-38352
+Espírito Santo|o|4102|-23375|-51252
+Nova Esperança|a|1908|-10980|-39269
+Nova Esperança|a|2139|-16947|-39343
+Esperança IV|l|158|-8125|-54927
+Espinho 2|o|3191|-21840|-41175
+Nova Esplanada|a|1952|-11871|-37869
+Espírito Santo|a|1698|-8988|-35312
+Espigão|o|2743|-16878|-43851
+Assentamento Esperança|o|1590|-8920|-40731
+Assentamento Nova Esperança|o|1590|-9234|-40622
+Nova Esperança|a|1804|-9735|-37739
+Nova Esperança|a|1674|-9612|-36890
+Nova Esperança|a|1931|-11763|-37748
+Sítio Espinho|o|989|-7142|-39269
+Sítio Espinho I|o|989|-7147|-39273
+Espinhos|a|721|-5273|-41455
+Nova Esperança|a|385|-9972|-48594
+Lagoa da Esperança|l|476|-2708|-43035
+Nova Esperança|a|828|-6736|-40825
+Espinhaço da Gata|l|1588|-8308|-36631
+Nova Esperança I|l|153|-1658|-48388
+Nova Esperança|a|1791|-10005|-37559
+Nova Esplanada|a|2073|-11013|-44181
+Esperança|a|1236|-5660|-37284
+Espinhara|a|55|-9672|-68074
+Fazenda Espírito Santo|o|2848|-21703|-46560
+Espírito Santo|a|1825|-11363|-37795
+Espigão Alto|o|3933|-25702|-49372
+Esperança|o|501|-5074|-43288
+Esperança II|o|501|-5071|-43289
+Espírito Santo|o|501|-4435|-42987
+Fazenda Espinho|o|1834|-12218|-38476
+Fazenda Espuma|o|1834|-12081|-38347
+Nova Esperança (Monte Santo II)|a|1773|-9923|-37207
+Nova Esperança (Monte Santo I)|a|1773|-9932|-37215
+Vila Nova Esperança|l|147|652|-60260
+Nova Esperança|a|1660|-9232|-35991
+Nova Esperança|a|1711|-9488|-37875
+Nova Esperança 2|a|1711|-9469|-37870
+Nova Esperança 3|a|1711|-9504|-37878
+Espinheiro|o|2176|-13013|-39241
+Sítio Esperança|o|3612|-22453|-47058
+Espigão do Pacova|o|3523|-24025|-48699
+Nova Esperança|a|1180|-5270|-36359
+Sítio Espinhaço|o|913|-7345|-39405
+Espraiado|o|3056|-21723|-45257
+Espigão da Pedra|o|4329|-28856|-49401
+Esperança I|o|924|-4713|-39370
+Esperança|o|1900|-10405|-40261
+Nova Esperança|o|533|-5953|-46400
+Fazenda Espinheiro|o|1883|-14281|-41757
+Condomínio Esperança|o|3609|-21565|-47032
+Espinheiro|a|1091|-5705|-35826
+Espinheiro II|a|1091|-5720|-35832
+Comunidade Nova Esperança|l|77|-4422|-62214
+Espinhaço da Gata 2|o|1588|-8309|-36628
+Espanha|l|267|-740|-48096
+Esperinha|o|1065|-3316|-39314
+Esperinha I|o|1065|-3322|-39310
+Vila Esperança|o|541|-3373|-44276
+Espírito Santo|o|512|-3910|-44314
+Espigão|o|1722|-10068|-36449
+Fazenda Esperança|o|2851|-20392|-42861
+Esperança|o|1567|-7886|-35511
+Espíndola 1|o|1567|-7865|-35390
+Espíndola 2|o|1567|-7866|-35388
+Espíndola 3|o|1567|-7867|-35383
+Espíndola 4|o|1567|-7868|-35382
+Espíndola 5|o|1567|-7869|-35384
+Sítio Esperança|o|1567|-7891|-35512
+Espinho|o|1052|-3556|-39185
+Espigão do Norte|o|4130|-25190|-54058
+Fazenda Esperança 2|l|1705|-9361|-35837
+Nova Esperança|o|918|-4412|-38230
+Espinho|o|1860|-11044|-43116
+Assentamento Nova Esperança|o|1675|-9408|-37966
+Esperança Dois|l|895|-6659|-40610
+Sítio Espirito Santo|o|1613|-8471|-36334
+Nossa Esperança|o|1852|-11330|-39013
+Espírito Santo|o|977|-3666|-39545
+Esperança|o|883|-4389|-42878
+Nova Esperança|o|883|-4510|-42827
+Esperança|o|2243|-10783|-42726
+Espinhos|o|958|-4320|-40793
+Espinheiro|o|1821|-10694|-37799
+Sítio Espingarda 1|o|1470|-9102|-36996
+Sítio Espingarda 2|o|1470|-9086|-36985
+Espera|o|2064|-12958|-42639
+Nova Esperança|o|2064|-13073|-42450
+Espigão|o|4263|-25820|-50338
+Assentamento Esperança|l|734|-10070|-44317
+Espírito Santo|o|971|-4233|-40732
+Fazenda Espírito Santo do Carmo|o|2189|-12468|-38486
+Esperança|o|1027|-5552|-39609
+Espanta Boiada|o|2905|-16160|-41980
+Povoado Nova Esperança II|o|666|-3160|-45688
+Vila Esperança|o|666|-3196|-45645
+Esperança|o|3246|-21650|-41780
+Nova Esperança|o|637|-4045|-44442
+Lagoa da Espora|o|1908|-10695|-39480
+Sítio Espera 1|o|1488|-7789|-35541
+Sítio Espera 2|o|1488|-7792|-35544
+Sítio Espera 3|o|1488|-7797|-35538
+Assentamento Esperança|o|808|-6988|-42558
+Espalhador|o|1004|-7333|-39212
+Assentamento Vila Esperança|o|823|-4548|-41680
+Nova Esperança|o|2150|-11780|-39435
+Nova Esperança|o|2088|-11484|-40828
+Sítio Espírito Santo|o|1365|-7938|-37216
+Assentamento Nova Esperança|o|658|-2298|-45680
+Espora|o|564|-5422|-43141
+Espigão|o|2515|-14976|-42589
+Fazenda Nova Esperança|o|2165|-16380|-39415
+Espraiado|o|5042|-28713|-52553
+Nova Esperança|o|4057|-25132|-50681
+Espinho|o|1999|-11947|-38737
+Espinho|o|2074|-13868|-40502
+Espraiadinho|o|2946|-20058|-45238
+Espraiado Veloso|o|2946|-20208|-45413
+Nova Esperança|o|1985|-11844|-43294
+Esperança|o|1806|-9860|-37475
+Espinheiro|o|689|-3823|-41975
+Esporão|o|1674|-9690|-36810
+Sítio Espeto|o|1504|-8989|-36136
+Nova Esperança|o|2106|-11400|-38586
+Espaço das Moças|o|1632|-8742|-35132
+Espirradeira|o|2310|-19288|-42484
+Espinhos|o|1717|-9777|-37378
+Espinheiro|o|910|-7034|-38911
+Espinhos I|o|1009|-3286|-40164
+Espinho|o|1889|-14535|-42256
+Espinheiro|o|1678|-9930|-36656
+Espinho Preto de Baixo 1|o|1576|-7737|-35626
+Espinho Preto de Baixo 2|o|1576|-7749|-35642
+Espinho Preto de Baixo 3|o|1576|-7749|-35639
+Espinho Preto de Baixo 4|o|1576|-7750|-35637
+Espinho Preto de Baixo 5|o|1576|-7747|-35629
+Espinho Preto de Baixo 6|o|1576|-7742|-35627
+Espinho Preto de Baixo 7|o|1576|-7740|-35625
+Espinho Preto de Cima|o|1576|-7736|-35641
+Sítio Espinho Preto|o|1576|-7739|-35643
+Fazenda Espraiado|o|2111|-12478|-42821
+Espinho Branco|o|1473|-8470|-36020
+Nova Esperança|o|2114|-14372|-43234
+Espinho|o|1941|-11454|-38117
+Espera|o|1430|-7187|-38373
+Assentamento Nova Esperança|o|1467|-8465|-40873
+Assentamento Nova Esperança 1|o|1482|-8681|-39111
+Espera|o|1250|-6869|-38385
+Nova Esperança|o|669|-5935|-42641
+Povoado Esperança|o|565|-3580|-44456
+Povoado Esperança|o|2954|-19867|-42888
+Nova Esperança|o|2695|-17779|-42252
+Esperança|o|2131|-11575|-40725
+Espírito Santo|o|1047|-7125|-40313
+Espírito Santo I|o|1047|-7130|-40322
+Espírito Santo II|o|1047|-7134|-40322
+Lagoa da Espera|o|1810|-10500|-37483
+Espraiado|o|738|-5373|-42709
+Espinheiro|o|993|-4796|-39622
+Novo Esplendor|o|1921|-11110|-42164
+Nova Esperança|o|2213|-11806|-40826
+Nova Esperança|o|34|-9484|-62803
+Nova Esperança|o|2181|-13280|-43860
+Fazenda Esperança|o|1705|-9347|-35826
+Espírito Santo|o|1460|-6458|-38412
+Sítio Espinheiro|o|1395|-7129|-35979
+Lagoa da Espora|o|1791|-10056|-37746
+Sítio Esperança|o|1002|-5661|-39138
+Espírito Santo|o|2050|-14135|-42053
+Esperança|o|440|-12296|-46429
+Espírito Santo|o|895|-6616|-40300
+Bairro Espigão Bonito|o|4006|-23948|-50393
+Nova Esperança|o|1895|-11111|-40161
+Espolio|o|1988|-13887|-39375
+Nova Esperança|o|2249|-18035|-42377
+Espírito Santo|o|896|-3600|-40551
+Comunidade Esperança|o|65|-8614|-72723
+Esplanada|o|4065|-24389|-52086
+Fazenda Nova Esperança|o|2018|-14942|-39630
+Espinho|o|3002|-20358|-45070
+Sítio Espuma|o|1242|-7492|-37597
+Espinhos 1|o|1635|-8185|-39378
+Espinhos 2|o|1635|-8185|-39372
+Espigão Grande|o|4466|-28868|-49429
+Espinha do Peixe|o|3051|-19138|-45974
+Espinho|o|1759|-10510|-36521
+Lagoa do Espraiado|o|2733|-19790|-45452
+Nova Esperança|o|2274|-17779|-42254
+Espraiado|o|4847|-29735|-50179
+Espinho dos Leite|o|2048|-13578|-41525
+Assentamento Nova Esperança|o|1534|-7691|-39674
+Esperança Bendita|o|365|-8927|-48878
+Nova Esperança I|o|601|-2231|-45746
+Nova Esperança II|o|601|-2239|-45743
+Espinho|o|2296|-18071|-44082
+Espora|o|575|-6751|-43998
+Assentamento Nova Esperança|o|2640|-18376|-41742
+Fazenda Esperança|o|2374|-18506|-42652
+Espigão Alto|o|4829|-28859|-50397
+Povoado Espírito Santo|o|5390|-16404|-50603
+Espraiado|o|2801|-22239|-44297

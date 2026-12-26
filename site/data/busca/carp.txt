@@ -1,0 +1,10 @@
+Carpina|b|817|-2955|-41711|481
+Carpina|i|662|-3120|-45134
+Sítio Carpina|o|1045|-5017|-38037
+Carpina|o|1067|-3850|-40956
+Carpina I|o|1067|-3853|-40945
+Carpina II|o|1067|-3854|-40943
+Carpina III|o|1067|-3856|-40944
+Carpina|o|1967|-12574|-39139
+Sitio Carpino|o|1061|-6669|-39750
+Carpina|o|812|-8024|-42972

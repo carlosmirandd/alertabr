@@ -1,0 +1,321 @@
+São Cristóvão|b|2162|-12911|-38361|46658
+São Cristóvão|b|3242|-22900|-43222|28016
+Cidade da Criança|b|3823|-20799|-49426|59031
+Cristo Redentor|b|1337|-7160|-34877|38115
+Cristo Redentor|b|949|-3708|-38565|24580
+Cristal|b|4931|-30088|-51241|24851
+Cristo Rei|b|4005|-25434|-49243|17604
+Santo Cristo|b|3242|-22901|-43204|9936
+Cristo Rei|b|5316|-15647|-56090|28683
+Cristo Redentor|b|4931|-30011|-51157|15144
+Vila Cristina / C.H. Celso A. Pedra|b|2315|-19939|-44138|13694
+Vila Cristina|b|3700|-22746|-47663|13096
+São Cristóvão|b|1478|-8408|-37068|22380
+Jardim Santa Cristina|b|3801|-23701|-46515|10148
+Cristo Rei|b|882|-5101|-42786|9268
+Jardim Cristiane|b|3801|-23688|-46530|9595
+São Cristóvão|b|4377|-27090|-52627|11722
+São Cristóvão|b|3980|-24941|-53433|8533
+São Cristóvão|b|1778|-10685|-37408|11767
+Cristo Redentor|b|4701|-29178|-51167|6707
+São Cristóvão|b|882|-5076|-42774|4982
+São Cristóvão|b|4046|-25366|-51457|7911
+Cristóvão Colombo|b|3173|-20343|-40302|5559
+Cristo Redentor|b|5128|-19027|-57638|9816
+São Cristóvão|b|4701|-29125|-51115|5543
+São Cristóvão|b|3066|-19775|-47934|6084
+Alto Cristo|b|1057|-3686|-40360|7250
+São Cristóvão|b|1622|-7985|-38293|8827
+Cristal|b|4261|-25503|-49132|5390
+Cristo Rei|b|4377|-27071|-52636|5484
+São Cristóvão|b|3048|-17837|-41517|6943
+São Cristóvão|b|2309|-19902|-43946|2366
+Cristo Redentor|b|151|-1728|-48868|5710
+São Cristóvão|b|4837|-29445|-51964|6734
+São Cristóvão|b|102|-3131|-58433|6301
+São Cristóvão|b|3174|-20293|-40315|4131
+Cristo Redentor|b|4385|-28708|-49338|4680
+São Cristóvão|b|1607|-7955|-36209|6115
+São Cristóvão|b|4451|-27817|-50313|4747
+São Cristóvão|b|2315|-19939|-44120|3051
+São Cristóvão|b|99|-7525|-63033|5910
+São Cristóvão|b|16|-8757|-63893|2712
+São Cristóvão|b|264|-2456|-54750|2883
+Cidade da Criança|b|3726|-24072|-46589|2791
+São Cristóvão|b|4032|-26096|-53045|4311
+Cristo Redentor|b|2804|-18607|-46520|3549
+São Cristóvão|b|1716|-9413|-36636|4704
+Cristo Rei|b|5004|-29789|-51153|3147
+Cristo Rei|b|4032|-26068|-53065|4073
+São Cristóvão|b|2558|-18883|-41969|2886
+Cristo Rei|b|817|-2923|-41757|2695
+São Cristóvão|b|19|-11731|-61791|3727
+Cristo Rei|b|4753|-27666|-52260|3027
+São Cristóvão|b|4168|-26266|-52697|3032
+São Cristóvão|b|2304|-21219|-43789|2485
+Cristo Rei|b|4299|-26203|-51088|3289
+São Cristóvão|b|3266|-22533|-44119|1810
+Cristais|b|3560|-23270|-46834|1497
+São Cristóvão|b|4261|-25527|-49199|1639
+São Cristóvão|b|4587|-28521|-49055|2302
+Vila São Cristóvão|b|3870|-23337|-47862|2194
+São Cristóvão|b|4379|-27228|-51979|2500
+São Cristóvão|b|4130|-25295|-54102|2769
+Cristo Rei|b|4168|-26248|-52675|2237
+São Cristóvão|b|4794|-28848|-51868|3553
+Cristo Rei|b|5158|-22251|-53361|2730
+São Cristóvão|b|2805|-18941|-47004|2148
+Cristo Rei|b|4419|-28719|-49319|2311
+Cristo Rei|b|5310|-12736|-56512|3708
+São Cristóvão|b|4753|-27653|-52274|1839
+São Cristóvão|b|3976|-25658|-53807|3187
+São Cristóvão|b|4887|-28803|-51607|2697
+São Cristóvão|b|4385|-28681|-49359|1250
+São Cristóvão|b|5044|-28086|-52030|2669
+São Cristóvão|b|686|-4262|-42279|1973
+São Cristóvão|b|4598|-27013|-51142|1791
+São Cristóvão|b|749|-6765|-43034|1699
+São Cristóvão|b|4359|-26783|-50977|1529
+Jardim Cristina|b|3352|-22871|-48435|1193
+São Cristovão|b|5310|-12729|-56519|2548
+Cristo Rei|b|4764|-29515|-51970|1903
+Cristal do Arco-Íris|b|3|-11430|-61466|1267
+Dos Cristos|b|2850|-19223|-45008|1797
+Cristo Rei|b|3986|-25852|-52547|2056
+São Cristóvão|b|3060|-18602|-48700|1746
+Cristo Rei|b|4096|-25408|-52395|1587
+São Cristóvão|b|4773|-29051|-51181|1569
+Cidade Criança|b|1550|-7781|-34898|1590
+Cristo Rei|b|21|-12726|-60148|963
+Cristo Rei|b|87|-4398|-59593|1442
+Cristo Libertador|b|70|-9077|-68665|1276
+Cristo Rei|b|22|-11691|-62714|1582
+Cristal|b|4753|-27619|-52247|893
+Cristal|b|5080|-28518|-50942|1059
+Residencial Cristo Redentor|b|3182|-22534|-44165|710
+Cristo Rei|b|5215|-13655|-59789|1462
+São Cristóvão|b|2176|-12961|-39261|739
+Cristo Rei|b|4378|-28590|-49331|1385
+Cristo Rei|b|4550|-27088|-52997|1552
+São Cristóvão|b|4401|-27045|-50946|945
+São Cristóvão|b|4367|-27405|-51211|876
+São Cristóvão|b|3049|-19546|-42665|640
+Cristo Rei|b|1007|-5105|-38368|678
+São Cristóvão|b|2456|-19477|-42635|528
+Cristo Rei|b|46|-11767|-63033|1069
+São Cristóvão|b|2287|-19599|-46944|482
+São Cristóvão|b|4779|-27388|-53398|621
+Santa Cristina|b|3353|-22990|-46632|333
+Cristo Rey|b|9|-10785|-65347|545
+São Cristóvão|b|4229|-25773|-53318|723
+Santo Cristo|b|3181|-22475|-43823|377
+Crioli|b|830|-4269|-41753|426
+Cristo Rei|b|4252|-25815|-52730|761
+Cristo Rei|b|5018|-30159|-53556|626
+São Cristóvão|b|4366|-26390|-53065|768
+São Cristóvão|b|4396|-26830|-52296|706
+Cristo Rey|b|5208|-9970|-55815|729
+São Cristóvão|b|4926|-27333|-53050|700
+São Cristóvão|b|4535|-26983|-49997|777
+Cristal|b|4379|-27242|-52049|325
+Cristo Rei|b|4539|-26953|-50428|572
+Santo Cristo|b|1543|-8403|-35066|289
+São Cristóvão|b|4539|-26957|-50422|549
+Cristina|b|5080|-28512|-50942|325
+São Cristóvão|b|4151|-25647|-53342|549
+Cristina|b|2630|-18958|-49454|233
+Cristo Rei|b|4494|-27081|-53158|449
+São Cristóvão|b|4316|-27067|-52987|603
+Cristal|b|4926|-27338|-53065|487
+Cristalina|b|5202|-14539|-52800|404
+São Cristóvão|b|4700|-28253|-54006|493
+Chácaras São Cristóvão|b|3434|-23635|-46884|145
+Cristo Rei|b|5151|-22554|-55146|508
+Vila Crispim|b|2787|-20365|-45666|427
+Cristo Redentor|b|2720|-19219|-45968|541
+São Cristóvão|b|3263|-22241|-43703|192
+São Cristóvão|b|4956|-27782|-52794|380
+Cristo Rei|b|4229|-25791|-53304|280
+Cristo Rei|b|5229|-9943|-54902|204
+São Cristóvão|b|4836|-28229|-51516|188
+Cristo Redentor|b|4151|-25636|-53350|190
+São Cristóvão|b|4880|-29216|-52015|248
+São Cristóvão|b|4583|-28518|-49464|193
+São Cristóvão|b|3986|-25851|-52526|98
+São Cristóvão|b|4785|-27903|-52212|76
+São Cristóvão|b|5020|-29056|-51771|146
+Jardim Cristiane|b|4474|-27099|-53400|73
+Criúva|d|4701|-28876|-50978
+Vila Cristina|d|4701|-29314|-51169
+Cristália|d|1590|-8760|-40523
+Crispim Jacques|d|3048|-17828|-41146
+Cristo Rei|d|4166|-22711|-52496
+Cristo Rei|d|4979|-28171|-54366
+Cristais|d|931|-4496|-38359
+Cristalândia|d|1883|-14016|-41445
+São Cristóvão|d|4299|-26229|-51062
+Santa Cristina|d|4907|-29689|-50851
+Crisólia|d|2781|-22248|-46410
+Cristalina|d|5120|-22498|-54758
+Cricaré|d|3116|-18626|-39746
+Cristal do Norte|d|3151|-18082|-40110
+Cristo Rei|d|3976|-25599|-53764
+São Cristóvão|d|4582|-26158|-50378
+Lagoa dos Crioulos|d|1047|-7248|-40382
+Crioulos|d|1030|-6201|-38536
+Cristinópolis|d|5298|-15180|-57991
+São Cristóvão|p|1957|-12081|-38969
+Comunidade São Cristóvão|p|5244|-13307|-56042
+Cristovinho|p|826|-7054|-41507
+Comunidade Cristolândia|p|99|-7889|-63287
+Cristal|p|292|-2061|-46676
+Cristalino|p|3149|-18784|-40577
+Crioli do Joviniano|p|599|-5224|-44394
+Cristo Alves|p|195|-858|-47857
+Cristóvão|p|657|-1606|-45373
+São Cristóvão|p|1681|-9853|-36781
+Crioli|p|656|-5360|-44588
+Vila Cristalândia|p|483|-4011|-46290
+Vila Cristina|p|5144|-22364|-53920
+Cristolândia|p|217|-959|-47546
+São Cristóvão|p|217|-839|-47431
+Comunidade Cristo Bom Pastor do Pari|p|85|-3125|-57835
+Comunidade Cristo Rei|n|264|-2527|-54666
+Crissanto|p|536|-2804|-44041
+Cristóvão|p|1085|-4930|-36960
+Crioli|p|540|-5253|-45766
+Criolizinho|p|540|-5380|-45842
+Comunidade Cristo Rei|p|128|-2971|-58477
+Cristalândia|p|1882|-11837|-42759
+Cristino|p|2718|-15415|-42931
+Cristal Park|n|3795|-23494|-46971
+Crispim|p|803|-5457|-42909
+Cristal Parque|n|3454|-23269|-46791
+Crispiano|p|524|-1547|-45867
+Cristianópolis|p|2945|-16473|-40344
+Cristal|i|158|-4195|-52610
+São Cristóvão|p|1699|-9310|-37432
+São Cristóvão|p|2644|-16034|-44244
+Crispinópolis|p|2211|-11888|-39053
+Crioulo|q|1784|-10993|-37747
+São Cristóvão|n|4166|-23072|-52598
+Santo Cristo|q|223|-1895|-48525
+Crioli da Sinhá|p|532|-5411|-44392
+Cristo Redentor|i|5198|-15390|-52869
+Cristo Rei|i|5198|-15409|-52839
+São Cristóvão|i|5198|-15416|-52870
+São Cristóvão|i|284|-2496|-48125
+Crista de Igarapezinho Rio Caji|q|204|-2095|-49179
+Vila Cristina|n|3435|-23827|-46832
+Cristo Rei|i|125|-321|-67487
+São Cristóvão|q|662|-3176|-45128
+Cristal de Baixo|n|3586|-23465|-47287
+Cristal de Cima|n|3586|-23475|-47228
+Cristal do Meio|n|3586|-23461|-47269
+Crispim|i|108|-7512|-65266
+Crioulas|i|177|-3724|-49656
+Cristo Rei|i|9|-11122|-64145
+Crispim|q|657|-1674|-45363
+Crioly|i|460|-4860|-46015
+Crioly Malaquias|i|460|-4861|-46015
+Vila dos Criolis|q|486|-3755|-42782
+Cristóvão|n|3299|-23562|-47581
+São Cristóvão|p|867|-6688|-41253
+São Cristóvão|i|124|-2894|-68349
+São Cristóvão do Paranã das Panelas|i|124|-3025|-67898
+São Cristóvão|i|107|-2814|-67090
+Crioli|i|466|-4859|-46014
+Criciúma|n|3126|-20217|-41619
+Vila dos Crioulos|q|3032|-18313|-43301
+Cristo Rei|i|363|-12601|-50399
+Criativo|i|63|-9481|-72449
+Criciúma|n|4312|-26671|-52241
+Crioli I|i|544|-5475|-45681
+Crioli II|i|544|-5466|-45686
+Criolizino|i|544|-5376|-45683
+São Cristóvão|n|4438|-27148|-53713
+Cristininha|q|5369|-16967|-51812
+Recanto Santa Cristina|n|3707|-22336|-49189
+Chácara São Cristóvão|o|5569|-15750|-47703
+Cristal|n|3137|-19730|-40360
+Crispiana|q|578|-3011|-45025
+Loteamento Criciúma|n|4727|-27511|-54099
+Sítio dos Crioulos|q|3136|-20800|-41409
+Criaturas|q|498|-4716|-44203
+Cristino Potrero|i|5112|-23219|-55536
+Vila São Cristóvão|n|4542|-29168|-49747
+Recanto dos Cristãos|n|3757|-21481|-48066
+Vila Cristal|n|4150|-24482|-53875
+Cristalina|i|444|-9485|-48235
+Cristalino Tkaite|i|444|-9484|-48235
+Cristalina|i|370|-8451|-47608
+Cristo Rei|n|4554|-27037|-53578
+Cristo Rei|i|5186|-11798|-51552
+São Cristóvão|i|5227|-15714|-53816
+São Cristóvão|n|2893|-22092|-43948
+Cristalino|i|5254|-14548|-51939
+São Cristóvão|i|5254|-14541|-51924
+Cristina Alves|a|541|-3494|-44370
+Vila São Cristóvão|n|4821|-27395|-52454
+Cristo Rei|i|384|-6065|-47503
+Cristo Rei|a|121|-2048|-59783
+Cristo Rei|a|324|-5793|-48222
+São Cristóvão|a|1764|-10210|-37691
+Fazenda Crispim|a|1873|-12967|-40532
+Cristais|l|2322|-19696|-45275
+Povoado São Cristóvão|o|653|-4933|-42873
+São Cristóvão|o|653|-4928|-42882
+Cristal|o|2857|-22174|-45853
+Cristalina|o|4358|-27149|-48992
+Cristiane|a|2085|-14267|-40631
+Criciúma|o|3048|-18015|-41514
+Crisólita|o|3048|-17739|-41480
+Fazenda Cricaré|o|3164|-18551|-40030
+Criuli|o|508|-4509|-43737
+Alto do Cristo|o|1817|-11002|-37189
+Praia do Crispim|l|218|-586|-47653
+Cristais|l|1015|-4488|-38371
+Fazenda São Cristóvão|o|1041|-5098|-39547
+Cristais I|o|3087|-20780|-42842
+Criminoso|o|1716|-9460|-36533
+Cristais|o|1007|-4507|-38359
+Cristais I|o|918|-4506|-38357
+São Cristóvão|o|4010|-25713|-53092
+Comunidade Nova Criatura|o|80|-3842|-59830
+Santo Cristo|o|3244|-21606|-42305
+Criminosa|o|509|-4190|-43186
+Sítio Cristo Reina|o|1073|-6853|-39230
+Cristais|o|2780|-20567|-43619
+Cristo Rei I|o|324|-5804|-48216
+Cristais II|o|1015|-4488|-38372
+Crioulas|o|910|-6981|-38959
+Cristo Rei|o|3998|-26055|-52613
+Criancó|o|914|-4370|-38606
+Criancó I|o|914|-4369|-38617
+Criciúma|o|2512|-20856|-42623
+Cristais|o|2116|-13481|-42329
+Comunidade Cristalino 2|o|164|-3896|-55771
+São Cristóvão|o|4287|-24128|-54115
+Cristo Rei|o|828|-6859|-40620
+São Cristóvão|o|2838|-20727|-43405
+Crioulo|o|1848|-11685|-38256
+Jardim Santa Cristina|o|3696|-22802|-46558
+Crioli|o|619|-4761|-44494
+Vila das Crianças|o|1549|-7381|-37211
+São Cristóvão|o|901|-3960|-39395
+São Cristóvão|o|4292|-25582|-53265
+São Cristóvão|o|4330|-28230|-48982
+Vila São Cristóvão|o|2644|-16038|-44241
+São Cristóvão|o|3950|-25410|-53408
+Cristal|o|4619|-27345|-53207
+Fazenda São Cristóvão|o|2837|-19964|-48576
+Comunidade Criola|o|4676|-27680|-52689
+São Cristóvão|o|2503|-21023|-43132
+São Cristóvão|o|3062|-21915|-45804
+Cristal|o|2913|-20140|-42734
+Cristalina|o|850|-9093|-42953
+Cristalina|o|3045|-19623|-43670
+Crispim|o|2607|-16915|-43156
+Cristo Rei|o|4711|-27963|-53968
+Comunidade dos Crispins|o|2987|-18495|-41409
+Crioulo|o|1752|-10142|-36900

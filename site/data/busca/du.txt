@@ -1,0 +1,106 @@
+Parque Duque|b|3199|-22796|-43288|39850
+Duque de Caxias|b|5004|-29796|-51132|11767
+Duque de Caxias|b|2315|-19935|-44149|7888
+Duque de Caxias|b|5219|-15585|-56109|6329
+Duque de Caxias|b|4970|-29704|-53822|2840
+Duzentos e Quarenta e Nove|b|3266|-22531|-44127|2554
+Duda Macário|b|1953|-10493|-39009|3655
+Duque de Caxias|b|93|-4090|-63140|2266
+Duque de Caxias|b|3263|-22339|-43682|2149
+Duque de Caxias|b|5006|-28395|-54960|2660
+Duques|b|3259|-22745|-42783|2477
+Duas Pedras|b|3223|-22260|-42535|1280
+Duque de Caxias|b|171|-1367|-48246|1577
+Dutra|b|4788|-29363|-50871|1442
+Duque de Caxias|b|11|-10879|-61935|601
+Dunas da Lagoa|b|4398|-27609|-48452|311
+Dunas|b|785|-2894|-41620|315
+Praia Dura|b|3888|-23496|-45160|70
+Cidade Dutra|d|3829|-23702|-46697
+Parque Durval de Barros|d|2581|-19977|-44065
+Duas Barras do Morro|d|2088|-11970|-40973
+Duas Barras|d|3129|-20729|-40882
+Duplo Céu|d|3661|-20252|-49550
+Vila Duas Irmãs|p|2002|-12661|-40255
+Duas Estradas|p|1852|-11229|-39089
+Duarda|p|1352|-6853|-35104
+Duro|p|1781|-11026|-37328
+Sítio Duas Pedras - Entremontes|p|1523|-7594|-39847
+Duas estradas|p|1244|-7112|-35529
+Duas Vendas|p|2133|-14697|-40367
+Chácaras Duchen|n|3851|-23622|-46268
+Duas Passagens|p|2059|-14518|-42416
+Duque de Caxias|n|2214|-17512|-39848
+Duas Estivas|p|2094|-13008|-39082
+Duas Barracas|p|455|-4104|-45533
+Condomínio Chácara Duas Pontes|n|3525|-22389|-46805
+Dudu|i|99|-7748|-62314
+Dudu 2|i|99|-7731|-62319
+Duas Pedras|n|1567|-7897|-35479
+Duas Barras|n|3238|-22755|-42592
+Vila Dutra|q|166|-2914|-49658
+Vila Ducoco|i|980|-2980|-39802
+Duas Lagoas|q|2151|-13864|-43265
+Duas Antas|q|496|-1755|-45711
+Duas Barras|q|2029|-13949|-41334
+Duas Pontes|i|5215|-12904|-59946
+Duque Ventura|i|544|-5573|-45488
+Duteroi|i|5202|-14303|-53434
+Duas Serras|n|1845|-10439|-38376
+Duas Estradas|n|1651|-9688|-36290
+Duas Nações|i|60|-9177|-71956
+Dumer|n|3161|-19080|-40468
+Durão|q|2112|-12083|-38594
+Duda Balbino|n|1734|-9591|-35823
+Durval Neto|a|475|-5295|-45021
+Duabiyrej|i|5294|-10326|-60739
+Duanjurej Serrinha / Duajurej Serrinha|i|5294|-10599|-60709
+Dulcelina|n|3682|-20215|-50188
+Duas Barras II|a|1740|-9285|-35660
+Duque de Caxias|a|175|-3318|-52689
+Duques|o|3229|-22568|-43244
+Duques|o|3203|-22738|-42782
+Duas Barras I|a|1680|-9318|-35702
+Duas Cachoeiras|o|475|-5734|-45318
+Duas Bocas|o|922|-2976|-40600
+Lagoa de Duas Mães|o|1908|-10665|-39439
+Sítio Duas Passagens|o|1004|-7162|-39056
+Duas Passagens|o|2854|-15613|-42995
+Duas Barras|o|1862|-15035|-40553
+Duro II|o|1781|-11024|-37336
+Duas Barras|o|2088|-11917|-41111
+Duas Barras|o|3103|-20629|-40660
+Duas Irmãs|o|665|-4168|-45337
+Duas Irmas|o|1915|-13776|-43683
+Duvidosa|o|723|-3586|-41602
+Duas Pontes|o|2946|-20091|-45323
+Duque Estrada|o|5153|-20235|-56316
+Duas Barras|o|1998|-12153|-41423
+Duas Porteiras|o|3206|-21657|-42039
+Dunda|o|2163|-11888|-39003
+Fazenda Dulcinéia|o|938|-4257|-38484
+Duas Barra do Fojo|o|2097|-13391|-39525
+Duas Barras|o|2097|-13377|-39506
+Duas Barras do Fojo|o|2097|-13390|-39525
+Duartes|o|3398|-23212|-47850
+Lagoa Dua|o|1808|-11095|-37761
+Duas Estradas|o|1330|-7310|-35595
+Duas Irmas|o|2072|-14232|-40282
+Sítio Duas Serras|o|1442|-7501|-36834
+Balneário Dunas Altas|o|4899|-30397|-50293
+Duas Barras|o|2853|-17032|-41426
+Sítio Duas Serras|o|1591|-8233|-36723
+Duas Pontes|o|2920|-19520|-43192
+Dutras|o|3022|-21019|-43560
+Duas Barras|o|1855|-13121|-39089
+Dutras|o|2735|-21681|-45422
+Duas Lagoas|o|1252|-6673|-38022
+Duas Lagoas|o|2132|-13174|-40214
+Dumbá|o|2329|-20301|-44191
+Duas Passagens|o|2048|-13594|-41525
+Duas Barras|o|2925|-18702|-43971
+Dúvidas|o|3328|-24954|-48531
+Duas Barras|o|850|-9072|-42978
+Duas Barras|o|2653|-19210|-42710
+Dutralândia|o|5428|-14775|-49388
+Sítio Duas Lagoas|o|1423|-6668|-38026

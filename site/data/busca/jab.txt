@@ -1,0 +1,101 @@
+Jabotiana|b|1754|-10942|-37089|29352
+Jabaeté|b|3173|-20444|-40359|5366
+Jaburuna|b|3173|-20330|-40302|4298
+Jabuti|b|946|-3924|-38498|5737
+Jabuti|b|976|-3921|-38513|4112
+Jabaquara|b|3809|-23944|-46339|2093
+Nova Jaboticabal|b|3543|-21263|-48311|2894
+Jabaraí|b|3125|-20624|-40487|2278
+Jabuticabal|b|4753|-27631|-52305|2098
+Morro Jabaquara|b|3809|-23943|-46345|1299
+Jabour|b|3174|-20258|-40293|1003
+Jabacó|b|1539|-7840|-34935|1310
+Jabaquara|b|3499|-23738|-45287|12
+Jabaquara|d|3829|-23651|-46645
+Jaboatão|d|1552|-8110|-35014
+Jaburuna|d|1067|-3889|-40976
+Jabaquara|d|3103|-20685|-40679
+Jabitacá|d|1540|-7832|-37376
+Jabuti|p|476|-3107|-43071
+Jabeberi|p|1824|-11073|-37951
+Jabuticabra|p|1681|-9809|-36832
+Jabutizinho|p|211|-4491|-49118
+Jabuti|p|181|-954|-48696
+Jaburu|p|968|-5409|-40478
+Jabuti|p|163|-2253|-47463
+Sítio Jaboticaba|p|1678|-9843|-36660
+Jaboticabal|p|3271|-22511|-46586
+Sítio Jaburu|p|1666|-9059|-37584
+Jabuti|p|761|-6626|-41580
+Jaburu|p|901|-3888|-39348
+Jabaroca|p|249|-1027|-47076
+Jaburu|p|249|-993|-47210
+Jaburu|p|798|-9570|-45249
+Jabuy|i|158|-8452|-53769
+Jabaquara|q|153|-1519|-48309
+Jabuti Cachoeira|i|125|277|-69894
+Jabuticabeira|i|4328|-26394|-48716
+Jabaroca|q|662|-3316|-45007
+Jabota|i|460|-5180|-46321
+Vila Jabutituba|i|82|-2875|-56952
+Jabuti|i|466|-5270|-46187
+Jabuti|q|494|-3524|-45118
+Jaburu|i|79|-6649|-72709
+Jaborandi|i|540|-5284|-45778
+Jaborandi|q|603|-3482|-44051
+Jabuticaba|n|2145|-11488|-40120
+Residencial Jabuticabas|n|2597|-18763|-44389
+Nova Jabuticaba|a|1842|-10156|-39870
+Jabuti|o|653|-5024|-42917
+Jaboti|o|501|-5186|-43419
+Jaboticaba|o|4648|-29017|-51552
+Jaburu|o|1039|-5077|-38868
+Sítio Jaburu|o|1064|-3832|-41091
+Sítio Jaburu I|o|1064|-3829|-41084
+Sítio Jaburu II|o|1064|-3830|-41081
+Jabuti I|o|476|-3097|-43055
+Sítio Jaboticaba|o|1485|-8217|-35867
+Jabota|o|613|-3992|-45702
+Assentamento Jaboatão|o|1573|-8139|-35201
+Jabotá|o|918|-4351|-38199
+Comunidade Jabuti|o|212|-2380|-56024
+Jaburu|l|953|-3992|-40798
+Jabuti|o|2134|-14510|-40432
+Jaboticabal|o|3847|-22510|-46574
+Assentamento Jabuti|o|808|-6954|-42334
+Jaburu|o|157|-1533|-52624
+Jaburu|o|1067|-3860|-41119
+Jaburu I|o|1067|-3856|-41115
+Jaboticabeira|o|2561|-18750|-42915
+Jaboti I|o|785|-2963|-41618
+Jabuti de baixo|o|785|-2967|-41624
+Jabuti|o|467|-3598|-44723
+Jabuti|o|829|-3728|-41351
+Jabuti|o|723|-3417|-41346
+Jaboticaba|o|1758|-11154|-37643
+Jaboticabinha|o|1758|-11176|-37635
+Jabuticaba|o|1678|-9844|-36658
+Jabuticaba 2|o|1678|-9853|-36657
+Jabuticaba a Pilões|o|1678|-9853|-36657
+Jabuticaba|o|1473|-8457|-36104
+Jaboticabal|o|2333|-21665|-46359
+Sítio Jaburu|o|953|-3996|-40800
+Sítio Jaburu I|o|953|-4003|-40789
+Jaburu I|o|901|-3885|-39353
+Jaburu II|o|901|-3885|-39347
+Jabuti|o|452|-3030|-42120
+Jaboti Assado|o|629|-3500|-46184
+Jaboticabal|o|2058|-12534|-41238
+Sítio Jaboticaba|o|1600|-8248|-35694
+Jaburu|o|590|-2567|-44838
+Jaboticabal|o|2816|-22234|-45462
+Jaboti|o|526|-5040|-44280
+Jaboti|o|516|-4089|-43105
+Jabuti|o|492|-3033|-43996
+Jabuticaba|o|2597|-18778|-44371
+Bairro Jabaquara|o|3752|-24257|-48417
+Jaboticaba|o|1775|-10257|-37237
+Jaburu|o|791|-7534|-41152
+Jaboticaba Velha|o|4824|-27601|-53262
+Jabuticaba|o|4641|-27194|-53769
+Jabuticaba|o|2798|-19360|-43251

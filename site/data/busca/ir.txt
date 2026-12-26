@@ -1,0 +1,137 @@
+Irajá|b|3242|-22835|-43326|86388
+Jardim Iracema|b|949|-3721|-38584|19005
+Jardim Iririú|b|4447|-26263|-48805|26501
+Iririú|b|4447|-26274|-48823|25160
+Parque Iracema|b|949|-3806|-38496|13669
+Jardim Irmã Dolores|b|3836|-23970|-46448|24906
+Jardim Irene|b|3801|-23708|-46508|6788
+Praia de Iracema|b|949|-3721|-38516|3033
+Jardim Irene|b|4130|-25288|-54116|7408
+Novo Parque Iracema|b|995|-3916|-38693|4656
+Irmãos Fernandes|b|3108|-18750|-40893|4659
+Irmã Julia|b|1485|-8242|-35757|3737
+Parque Iracema|b|3393|-21147|-48957|3020
+Vila Irene|b|5201|-16052|-57671|3216
+Jardim Irene|b|3434|-23661|-46795|2149
+Irineu Neri|b|1817|-11008|-37225|2727
+Irmã Dulce|b|2176|-12972|-39241|2665
+Irapuã II|b|749|-6774|-43038|2886
+Irmãos Auler|b|2626|-20065|-44558|2377
+Vila Iracema|b|1005|-5751|-39639|3071
+Parque Iracema|b|995|-3907|-38682|2011
+Irapuã I|b|749|-6770|-43032|2145
+Jardim Iracema|b|3048|-17854|-41501|1588
+Irmã Dulce|b|2229|-14595|-39287|2817
+Vila Irma|b|5024|-29648|-51024|1639
+Irajá|b|1039|-4969|-39008|1086
+Irman Ribeiro|b|5158|-22244|-53335|1232
+Iraci|b|102|-3134|-58442|810
+Parque Residencial Irmãos Furquim|b|3335|-20960|-48471|666
+Vila Irmã Antonieta Farani|b|3335|-20934|-48457|583
+Irantinópolis|b|5280|-15818|-54399|656
+Irmã Dulce|b|2883|-20224|-42663|706
+Irmã Dulce|b|4978|-29182|-54868|416
+Irapuan Nobre|b|1007|-5121|-38357|277
+Iriri|b|3809|-23892|-46209|29
+Irerê|d|4102|-23505|-51125
+Iratama|d|1531|-9028|-36421
+Irapuá|d|940|-5176|-40453
+Iratinga|d|977|-3737|-39547
+Iruí|d|4950|-30208|-52632
+Irapuá|d|1013|-4725|-40451
+Iraporanga|d|1998|-12278|-41513
+Iraputã|d|4435|-26448|-50014
+Irundi|d|3122|-19925|-40450
+Irajá|d|960|-4364|-40470
+Irundiara|d|2033|-14790|-42271
+Assentamento Ireno Alves dos Santos|d|4218|-25546|-52664
+Irapé|d|3910|-23062|-49735
+Irenópolis|d|5242|-16061|-54824
+Irajaí|d|1540|-7920|-37485
+Irakitan|d|4576|-27148|-51041
+Irapuan|d|4204|-23763|-52097
+Vila Irmã Dourado|p|1590|-9142|-40567
+Irurama|p|264|-2483|-54842
+Iracema|p|186|-1188|-47948
+Irmandade os Carolinos|q|2309|-19894|-43961
+Sítio Irmãos Rodrigues|i|111|-2738|-60436
+Novo Irajá|p|3105|-19904|-40230
+Iririteua|p|195|-668|-47909
+Comunidade Iracema|p|70|-9130|-68952
+Condomínio Irene|n|3560|-23136|-46865
+Irapuã|p|786|-3634|-42391
+Irmandade do Rosário de Justinópolis|q|2880|-19792|-44013
+Iraque|p|1666|-9035|-37441
+Iraquara|p|249|-961|-47225
+Iracema - Maracajás|n|3774|-23123|-47335
+Irampam|i|158|-4414|-52637
+Irinapani / Irinapane / Irinapain|i|158|-5662|-54529
+Iriri|i|158|-4534|-54261
+Irajá|i|3105|-19904|-40222
+Irical|i|475|-5606|-45439
+Irical Mearim|i|475|-5618|-45430
+Iraelda|i|475|-5702|-45299
+Sítio Irmão Conrado|i|131|-3404|-64577
+Irapage|i|125|-385|-66247
+Irapixuna Ponta|i|125|553|-69940
+Irari Ponta|i|125|494|-67361
+Irati|i|125|221|-69474
+Iracema|i|70|-9154|-69142
+Iriwa|i|157|1376|-54744
+Irapuá|i|4664|-30315|-53198
+Irapuru|i|5267|-14009|-54098
+Irapuru / Uirapuru|i|5267|-13756|-53882
+Irecezinho|q|2056|-11676|-41769
+Irecezinho|q|1902|-11691|-41773
+Irepxi (Pempxa)|i|445|-6168|-47652
+Iritiua|q|480|-2376|-44733
+Iririzal|q|453|-2318|-44562
+Comunidade Iracema|i|63|-8956|-72605
+Irema|n|3280|-23504|-47280
+Irari 2|i|79|-4383|-70961
+Irapage|i|123|726|-65043
+Irmã Dorati|q|603|-3362|-43952
+Iraque 2|q|493|-2839|-44757
+Iraque 3|q|493|-2850|-44755
+Irineu Estrada|n|4196|-22865|-51010
+Irapuã|i|4945|-27525|-53668
+Irmã Dorothy|a|1784|-10992|-37747
+Fazenda Iracema|o|3375|-22805|-46912
+Irapuá de Cima|a|940|-5148|-40414
+Jardim Iracema|n|2320|-22329|-44534
+Irapuã (Miraguaí)|i|4860|-27528|-53672
+Assentamento Irmã Dorothy|o|1509|-8091|-36031
+Iracema|a|266|-1160|-48003
+Iraque I|a|588|-3103|-45594
+Iraque II|a|588|-3116|-45609
+Irmã Doroth - Antônio Conselheiro II|a|1631|-8961|-38202
+Irmã Adelaide|a|385|-10015|-48547
+Iracema|a|801|-3281|-41931
+Irmã Doroty Stang/Lucena|a|1729|-9167|-35450
+Santa Irene|o|3335|-20999|-48421
+Santa Irene|a|1966|-14289|-39500
+Iraque|l|1760|-10808|-37481
+Irapuá|o|1029|-3942|-39193
+Irapuá I|o|1029|-3945|-39192
+Iraque|o|2088|-11578|-40761
+Fazenda Santa Iria|o|3785|-21820|-47295
+Iricuri|o|500|-1580|-46117
+Iraquara|l|265|-962|-47227
+Íris|o|3251|-22205|-42969
+Iribui|o|480|-2433|-44690
+Santa Iria|o|715|-8163|-43069
+Sítio Irapuá|o|1430|-7120|-38563
+Iracema|o|912|-5168|-39033
+Irã|o|1666|-9041|-37443
+Assentamento Iracema|o|877|-7649|-42035
+Iririaia|o|3379|-24877|-47870
+Irineu|o|298|2439|-50925
+Vila Irene Morais|o|2275|-21301|-43723
+Iracema|o|2026|-13666|-40108
+Irapuã de Cima|o|891|-7309|-39014
+Assentamento Irmã Dorothy Stang|o|1729|-9158|-35454
+Iriapiria 1|o|4966|-28278|-53393
+Irai|o|2112|-11944|-38631
+Sítio Iracema|o|1068|-6648|-38680
+Assentamento Irajá|o|736|-5633|-42752
+Assentamento Irajá|o|680|-7312|-41664

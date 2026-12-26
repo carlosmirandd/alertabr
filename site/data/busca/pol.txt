@@ -1,0 +1,39 @@
+Centro Político Administrativo|b|5219|-15560|-56070|10168
+Polo Universitário|b|4030|-25462|-54571|5966
+Polícia Rodoviária|b|4329|-28971|-49525|5427
+Polo Centro|b|4030|-25524|-54570|2587
+Polivalente|b|2802|-20702|-46604|2747
+Polivalente|b|3105|-19818|-40271|792
+Polo|b|5007|-28981|-51062|1207
+Jardim Polastri|b|3234|-22413|-44265|766
+Polo Industrial Giordano Mestrinelli|b|3393|-21131|-49007|187
+Polo Coml. e Indl. Raul de Carvalho|b|3393|-21099|-48943|109
+Pólo Industrial Moveleiro|b|127|-2568|-57879|21
+Pólo Petroquímico de Capuava|b|3801|-23639|-46486
+Polo Industrial Tubarão|b|3166|-20230|-40244
+Polvilho|d|3370|-23409|-46841
+Polo Geraldo Fleming|p|66|-9818|-67716
+Polo Pesqueiro|p|231|-4316|-49758
+Poleiro|p|621|-2767|-44835
+Polo Benfica|n|66|-10078|-67815
+Polo Quintais e Águas Florestais|p|58|-11079|-68694
+Polônia|p|1069|-3671|-39501
+Polo Agroflorestal de Capixaba Vila Hortigranjeira|p|56|-10446|-67709
+Residencial Pollyana|n|3540|-23193|-47067
+Poleiro|q|643|-2896|-44990
+Polape|i|136|3976|-64128
+Polapiu|i|136|4033|-64424
+Polasai|i|136|3653|-63899
+Polipi|i|136|4003|-64494
+Polo Industrial I|n|3632|-20705|-50020
+Polo Hélio Pimenta|o|66|-9804|-67722
+Polo Wilson Pinheiro|o|66|-9990|-67976
+Fazenda Polinésia|a|1873|-12600|-40701
+Polo Wilson Pinheiro|l|54|-10954|-68700
+Polo da Mariana|o|57|-7684|-72801
+Policarpo|o|613|-4300|-45947
+Policas|l|2623|-22617|-46177
+Polo Industrial|o|2938|-22263|-45764
+Polpa|o|4539|-27030|-50573
+Polo Dom Moacir|o|55|-9786|-67996
+Policas|o|2749|-22614|-46178

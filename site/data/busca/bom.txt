@@ -1,0 +1,705 @@
+Bom Jardim|b|949|-3795|-38602|33720
+Bom Jesus|b|4931|-30046|-51160|24589
+Bom Retiro|b|3247|-22791|-42964|23581
+Bom Pastor|b|3183|-22757|-43378|21785
+Bom Pastor|b|1163|-5809|-35247|15585
+Bom Juá|b|2162|-12944|-38472|9918
+Bom Retiro|b|4447|-26260|-48842|14078
+Bom Fim|b|4931|-30033|-51213|10160
+Bom Clima|b|3479|-23451|-46518|10255
+Bom Jardim|b|2600|-19486|-42581|17907
+Bomba do Hemetério|b|1596|-8021|-34902|7728
+Bom Parto|b|1696|-9651|-35744|8010
+Bom Futuro|b|949|-3758|-38546|5260
+Bom Retiro|b|2315|-19935|-44199|9445
+Parque Bom Retiro|b|3677|-22791|-47182|14292
+Bom Retiro|b|4005|-25410|-49277|5001
+Bom Pastor|b|2663|-21776|-43341|7291
+Bom Jesus|b|1622|-7986|-38309|11663
+Jardim Bom Pastor|b|3801|-23679|-46551|5563
+Bom Jardim|b|1162|-5181|-37339|7907
+Bom Remédio|b|208|-4257|-55989|9756
+Bom Retiro|b|3809|-23938|-46376|5838
+Bom Princípio|b|882|-5119|-42706|4404
+Bom Jesus|b|2309|-19897|-43954|3064
+Bom Sucesso|b|1652|-9715|-36687|6545
+Bom Fim|b|4793|-30137|-51372|8394
+Bom Conselho|b|1495|-8238|-34979|5620
+Bom Pastor|b|4377|-27101|-52593|5096
+Bom Jesus|b|882|-5039|-42816|3102
+Bom Jesus|b|3067|-18903|-48275|3161
+Morro do Bom Jesus|b|1509|-8285|-35977|3596
+Bom Jesus|b|4261|-25549|-49203|3573
+Bombas|b|4349|-27142|-48515|8416
+Bom Jesus|b|4969|-29731|-52446|4798
+Bom Retiro|b|2600|-19506|-42557|3904
+Bom Sucesso|b|4359|-26803|-51005|5668
+Bom Pastor|b|3077|-21551|-45445|4436
+Bomfim|b|1770|-11266|-37449|5684
+Jardim Bom Pastor|b|3393|-21149|-48936|4301
+Bom Jesus|b|4388|-27295|-50549|5874
+Bom Pastor|b|4806|-29564|-50810|5768
+Bom Retiro|b|3260|-22425|-42958|3204
+Bom Princípio|b|4981|-29822|-50533|4897
+Bom Nome|b|992|-5140|-38083|4230
+Bom Jardim|b|208|-4272|-56001|3078
+Bom Retiro|b|3353|-22975|-46511|2587
+Bom Jesus|b|2842|-17361|-44944|3884
+Bomba de Fogo|b|2663|-21790|-43340|1614
+Bom Jardim|b|83|-4382|-70010|4023
+Bom Pastor|b|4837|-29442|-52003|2549
+Bom Abrigo|b|4398|-27612|-48596|1339
+Bom Jesus|b|5307|-12540|-55719|2033
+Bom Jesus|b|4451|-27838|-50325|1818
+Bomba|b|826|-7073|-41469|2293
+Bom Jardim|b|3560|-23131|-46997|1260
+Bom Princípio|b|1027|-5459|-39714|2886
+Bom Jesus|b|1162|-5237|-37364|1483
+Jardim Bom Sucesso|b|3789|-22457|-47540|3508
+Bom Pastor|b|4587|-28463|-49067|1778
+Bom Jesus|b|2456|-19517|-42624|1821
+Bom Pastor|b|3170|-20389|-40472|2022
+Bom Jesus|b|4683|-29342|-50803|2222
+Jardim Bom Pastor|b|3352|-22885|-48452|1506
+Bom Jesus|b|4435|-26325|-49910|2903
+Bom Jesus|b|4359|-26779|-51028|1854
+Bom Repouso|b|2315|-19939|-44207|1007
+Bom Retiro|b|4347|-26926|-49076|1006
+Bom Jardim|b|633|-2627|-44161|1094
+Bom Fim|b|4950|-29982|-52388|2195
+Bom Jesus|b|5184|-9861|-56075|1695
+Bom Jesus|b|1|-9891|-63029|1394
+Jardim Bom Clima|b|2663|-21729|-43360|768
+Bom Pastor|b|5184|-9846|-56072|1623
+Bom Sucesso|b|4671|-30842|-51816|1575
+Bom Jesus|b|934|-3702|-38683|800
+Bom Pastor|b|2304|-21234|-43765|1150
+Bom Pastor|b|3112|-20831|-41116|960
+Bom Jesus|b|2287|-19579|-46940|1128
+Bom Jesus|b|4299|-26214|-51063|1444
+Bom Retiro|b|4439|-26086|-48611|1630
+Bom Sucesso|b|70|-9057|-68666|1440
+Bom Jardim|b|4823|-29616|-51168|1786
+Bom Lugar|b|749|-6785|-43003|1238
+Vila Bom Jesus|b|2456|-19510|-42629|993
+Bom Futuro|b|1059|-5263|-38113|1261
+Bom Jardim|b|2851|-20403|-42888|815
+Bom Jesus|b|5086|-29725|-52494|1062
+Bom Sucesso|b|3060|-18585|-48712|925
+Bom Jardim|b|19|-11741|-61795|680
+Bom Jardim|b|1824|-11165|-38006|677
+Bom Sucesso|b|894|-6104|-39458|691
+Bom Pastor|b|4823|-29605|-51173|857
+Bom Futuro|b|12|-9422|-61985|693
+Bom Jesus|b|5190|-9565|-57396|1012
+Bom Jesus|b|1554|-7987|-36493|761
+Bom Pastor|b|2851|-20418|-42893|379
+Bom Jesus|b|5208|-9967|-55816|660
+Bom Jesus do Cruzeiro|b|992|-5153|-38158|344
+Bom Retiro|b|4377|-27062|-52621|170
+Bom Sucesso|b|4494|-27063|-53165|445
+Alto do Bom Princípio|b|969|-4912|-40750|418
+Bom Jesus|b|945|-6024|-38345|489
+Bom Jesus|b|992|-5159|-38118|212
+Bom Retiro|b|4746|-30129|-51501|231
+Bom Jesus|b|3989|-26413|-52338|272
+Bom Pastor|b|4926|-27335|-53054|225
+Bom Viver|b|2851|-20400|-42891|108
+Bom Pastor|b|3130|-20344|-41643|133
+Bom Princípio|b|4880|-29220|-52029|191
+Bom Jesus|b|4315|-27009|-51560|134
+Bom Retiro|d|3829|-23533|-46635
+Bom Princípio|d|934|-3953|-38892
+Bom Sucesso|d|5316|-15722|-56131
+Bom Recreio|d|4910|-28319|-52484
+Bom Sucesso de Patos|d|2804|-18590|-45912
+Bom Jesus da Cachoeira|d|2750|-21260|-42406
+Bom Jardim do Araripe|d|1477|-7706|-40562
+Bom Jardim|d|4114|-24546|-54267
+Bom Jesus|d|10|-10317|-62240
+Bom Fim do Bom Jesus|d|3362|-23287|-47058
+Bom Jardim|d|237|-3657|-50961
+Bom Jesus do Galego|d|2377|-17485|-42571
+Bom Nome|d|1618|-7991|-38623
+Bom Jardim|d|4664|-30465|-53399
+Bom Retiro|d|4179|-25700|-51392
+Bom Jesus de Angicos|d|2397|-20145|-44692
+Bom Retiro da Esperança|d|3291|-23548|-48306
+Bom Jesus do Bagre|d|2310|-19307|-42517
+Bom Jesus do Rio Preto|d|2595|-19468|-41888
+Bom Jesus do Divino|d|2487|-20596|-42263
+Bom Sossego|d|2111|-12215|-42651
+Bom Jesus|d|1430|-7015|-38395
+Bom Jardim das Pedras|d|2400|-20597|-44623
+Bom Pastor|d|2876|-19266|-41044
+Vila Bom Jesus|d|2293|-15855|-45730
+Bom Jardim|d|5250|-14549|-55872
+Vila Bom Princípio Baixo|d|4985|-27794|-54763
+Bom Jesus da Canabrava|d|2979|-18540|-42823
+Bom Jesus do Querendo|d|3220|-20982|-41850
+Bom Jesus|d|1003|-3441|-40024
+Bom Sucesso da Mantiqueira|d|2339
+Bom Sucesso|d|1450|-7187|-36378
+Bom Jesus|d|898|-5427|-38388
+Bom Jardim do Sul|d|4073|-25031|-50802
+Vila Bom Jesus de Minas|d|2421|-15201|-45468
+Bom Jesus dos Pobres|d|2192|-12812|-38780
+Bom Jesus de Cardosos|d|3072|-20344|-42774
+Bom Jesus da Palma|d|402|-12627|-47561
+Bom Jesus do Madeira|d|2532|-20724|-42423
+Bom Jesus dos Campos|d|2982|-20766|-46217
+Bom Jardim|d|4912|-29615|-51785
+Bom Fim|d|5146|-20061|-54457
+Bom Será|d|4728|-30952|-52198
+São Bom Jesus|d|4757|-27541|-53458
+Bom Retiro|d|4673|-28900|-50134
+Bom Jesus do Tabuleiro|d|2989|-18245|-42593
+Bom Jesus da Vereda|d|2578|-16785|-44751
+Bom Jesus da Vitória|d|2916|-16825|-40623
+Bom Jesus da Vista Alegre|d|2381|-19065|-41786
+Bom Retiro|d|2910|-21239|-43492
+Bom Jesus do Vermelho|d|2936|-21609|-43861
+Bom Jardim|d|4759|-27371|-54020
+Bom Retiro|d|4871|-28242|-51227
+Bom Plano|d|5099|-27252|-53720
+Vila Bom Sucesso|p|111|-3131|-59434
+Bom Retiro|p|5417|-16561|-49241
+Bom Viver|p|1957|-12296|-38864
+Bom Jardim|p|1590|-9051|-40587
+Bom Jardim|p|264|-2360|-55701
+Bom Jardim II|p|633|-2631|-44157
+Bom Jardim|p|1652|-9765|-36582
+Bom Jardim 4|p|1652|-9763|-36568
+Bom Nome|p|1652|-9667|-36695
+Comunidade Bom Jesus|n|111|-2918|-59983
+Comunidade Bom Jesus|p|102|-2970|-59279
+Bom Jardim|p|1778|-10715|-37365
+Bom Princípio|p|469|-4082|-44681
+Bom Sucesso|p|1622|-7907|-38179
+Bom Jesus|p|2698|-20288|-42167
+Bom Remédio|p|223|-3327|-48950
+Vila Bom Jesus|p|183|-6429|-50018
+Bom Futuro|p|612|-3986|-45468
+Bom Jesus|p|612|-4016|-45439
+Bom Viver I|p|593|-2415|-45152
+Bom Viver II|p|593|-2418|-45146
+Bom Jesus|p|1064|-3724|-41077
+Bom Jesus de Baixo|p|1064|-3702|-41086
+Bom Jesus|p|281|-3052|-48936
+Bom Jesus|p|114|-3606|-57984
+Bom Jardim|p|4864|-29620|-51600
+Parque Bom Futuro|n|882|-5091|-42679
+Bom Jesus|p|1062|-5533|-40063
+Bom Jesus I|p|1062|-5540|-40067
+Vila Senhora Bom Remédio|p|153|-2025|-48538
+Bom Jardim|p|185|-1960|-47220
+Vila Bom Jesus|n|3848|-23440|-47538
+Bom Gosto|p|659|-2833|-42307
+Bom Socorro|p|920|-5210|-39693
+Bom Jesus|p|1051|-4014|-40857
+Bom Jardim|p|3245|-21437|-41132
+Bom Lugar|p|3245|-21318|-41056
+Comunidade Bom Jesus|p|80|-3577|-59696
+Bom Jesus|p|247|-1874|-52644
+Vila Bom Jesus|p|745|-3817|-42164
+Bom Tempo|p|608|-2915|-44141
+Bom Sucesso|p|1197|-6344|-35949
+Bom Samaritano|i|16|-9321|-64064
+Bom Jesus|i|138|3459|-60313
+Bom Jesus da Aguada Nova|p|2280|-16930|-42044
+Bom Sucesso|p|1938|-13541|-44773
+Vila Bom Jesus|p|483|-4125|-46630
+Bom que Dói 2|p|1381|-7397|-34955
+Vila Bom Jardim|n|1590|-9101|-40531
+Bom Sucesso I|p|986|-7641|-39203
+Bom Jardim|p|217|-1013|-47583
+Vila Bom Jesus|p|217|-694|-47462
+Bom Jesus da Estrada|p|85|-3058|-57597
+Bom Prazer|p|2056|-11414|-41761
+Bom Jardim|n|3452|-20519|-47520
+Vila Bom Futuro|i|264|-2558|-55386
+Vila Bom Intento|p|262|-1430|-47466
+Bom Futuro|p|200|-2208|-47022
+Bom Lugar|p|948|-3852|-40212
+Bom Lugar|p|545|-5335|-47370
+Bom Jardim|p|1749|-10064|-36947
+Bom Remédio|p|163|-2239|-47678
+Bom Sucesso|p|1160|-6137|-35351
+Bom Jardim|p|1009|-3304|-40046
+Bom Princípio|p|1009|-3225|-40081
+Comunidade Bom Jardim|p|132|-2582|-67295
+Bom Gosto|p|572|-2834|-43985
+Bom Princípio|p|572|-2903|-44029
+Bom Princípio|p|517|-4888|-44734
+Bom Jesus|p|199|-7660|-49520
+Bom Sossego|p|523|-5508|-43863
+Bom Jardim do Centro|p|631|-5115|-43685
+Bom Destino|n|2918|-19823|-43831
+Chácara Bom Recreio|n|3759|-22347|-47600
+Bom Sucesso de Baixo|p|2339|-22499|-45576
+Bom Sucesso do Meio|p|2339|-22508|-45579
+Bom Jesus|p|1830|-10561|-38077
+Bom Jesus da Mata|p|561|-2450|-45977
+Bom Lugar II|p|1236|-5621|-37134
+Bom Nome|p|895|-6667|-40518
+Bom Retiro dos Mourão|n|3353|-22968|-46498
+Bom Jesus|p|507|-5294|-47850
+Bom Jesus|p|1198|-5893|-36609
+Bom Destino|p|3099|-18430|-40983
+Bom Remédio|q|151|-1599|-48945
+Bom Sucesso|n|3694|-22887|-45550
+Bom Princípio|p|1034|-4755|-40972
+Bom Jesus do Carú|p|629|-3575|-46178
+Bom Jesus|p|553|-4854|-45456
+Bom Princípio|n|4290|-24772|-53642
+Bom Jardim|p|2635|-16365|-40370
+Bom Jesus|p|1997|-13590|-40748
+Bom Lugar|p|796|-5614|-42750
+Bom Jesus da Boa Vista|p|3092|-18707|-42646
+Bom Fim|q|182|-2493|-49612
+Bom Futuro|q|182|-2553|-49677
+Bom Jardim|n|182|-2236|-49352
+Bom Jesus|p|1087|-5796|-37415
+Bom Retiro|p|4499|-27957|-48723
+Comunidade Bom Jesus|p|76|-3556|-61292
+Fazenda Bom Jardim|p|875|-4984|-41746
+Bom Jesus|p|1242|-7432|-37699
+Bom Jesus|p|4330|-28232|-48971
+Bom Jesus|p|651|-8209|-46050
+Bom Jardim|n|3475|-22793|-45261
+Bom Jesus|q|508|-4760|-44101
+Bom Jesus do Prata|p|2543|-18572|-41749
+Bom Jesus|p|1344|-6693|-35346
+Bom Sucesso|p|1185|-5977|-37981
+Bom Retiro|n|4168|-26117|-52639
+Bom Jesus|p|1340|-7042|-36840
+Bom Jesus Centro Ouro|q|223|-1878|-48645
+Bom Jardim|q|223|-1897|-48773
+Bom Gosto|p|1020|-4046|-40714
+Bom Jesus|p|3846|-22728|-44848
+Bom Jardim|q|2034|-11173|-40550
+Bom Jesus da Boa Vista|p|2578|-16898|-44696
+Bom Jardim|p|1746|-9599|-36443
+Bom Futuro|i|131|-3823|-65044
+Bom Jesus|i|131|-3422|-64620
+Bom Jardim|i|131|-3407|-64613
+Comunidade Bom Jesus|i|131|-3416|-64617
+Bom Jesus do Oeste|p|2436|-19854|-44805
+Bom Jesus|p|650|-6474|-43589
+Bom Jesus|i|893|-3138|-40016
+Bom Jantar|q|2642|-15560|-44482
+Bom Jardim|q|2642|-15457|-44357
+Bom Fim|n|992|-5171|-38082
+Bom Intento|i|112|-6240|-62000
+Bom Que Dói|i|112|-6063|-62052
+Bom Jesus|i|125|880|-66977
+Bom Jardim da Prata|q|2956|-15959|-44924
+Bom Jardim da Prata 2|q|2956|-15963|-44897
+Bom Retiro|n|3310|-22562|-47079
+Bom Jesus do Rosendo|p|2984|-18278|-42111
+Bom Jardim|p|2852|-16504|-45027
+Bom Sucesso|n|1673|-10202|-36333
+Bom Futuro|i|108|-7442|-65223
+Bom Jesus|i|108|-7699|-65661
+Bom Jesus 4|i|108|-9315|-67309
+Bom Viver|q|621|-2779|-44989
+Sítio Bom Tempo|n|958|-4195|-40746
+Sítio Bom Nome Bonito|i|1470|-9163|-37075
+Bom Futuro|i|9|-11220|-64963
+Bom Jesus 2|i|9|-11614|-65083
+Bom Que Dói|q|611|-2183|-45221
+Bom Que Doi 2|q|611|-2189|-45242
+Bom Sucesso|q|1108|-6207|-36480
+Bom Jesus|p|5434|-15086|-49655
+Bom Caminho|i|83|-4383|-69984
+Bom Intento 1|i|83|-4347|-70004
+Bom Intento II|i|83|-4333|-70011
+Bom Pastor 1|i|83|-4370|-69642
+Bom Jardim|q|3094|-20996|-42764
+Bom Jardim|i|460|-5173|-46762
+Bom Jesus|i|460|-5466|-46634
+Bom Jesus|q|587|-4578|-44538
+Bom Jesus|p|809|-5924|-42548
+Bom Jesus|q|233|-2398|-49753
+Sítio Bom Descanso|p|1145|-6035|-35879
+Bom Jardim do Passé II|i|126|-3451|-68777
+Bom Jesus 1|i|126|-3489|-69053
+Bom Jesus do Passe|i|126|-3458|-68804
+Bom Sucesso|i|126|-3470|-68980
+Bom Princípio|q|486|-3862|-42727
+Bom Jesus|i|87|-4777|-59918
+Bom Jardim|q|202|-1554|-51581
+Bom Jesus|q|202|-1411|-51650
+Bom Jardim|q|1952|-11912|-37853
+Bom Que Dói|q|589|-3295|-45179
+Jardim Bom Pastor|n|3971|-25392|-49386
+Bom Princípio|p|881|-6525|-42318
+Bom Sucesso|q|1014|-5684|-40860
+Bom Jesus do Tarara|i|107|-2472|-66453
+Bom Jesus|i|97|-2595|-65527
+Bom Jardim|n|5068|-29874|-51387
+Bom Pastor Peixinho Paracuni|i|116|-3845|-58357
+Bom Futuro|i|210|-8099|-57716
+Bom Jardim|i|210|-7584|-57708
+Comunidade Bom Jesus|i|135|-3100|-58105
+Bom Jardim 2|q|461|-3238|-44546
+Bom Jardim|q|461|-3242|-44551
+Bom Sossego|q|2076|-14179|-39269
+Bom Jesus|q|181|-1033|-48661
+Bom Passar|q|536|-2720|-43976
+Bom Sucesso|q|536|-2742|-43950
+Bom Jardim|q|1060|-4831|-40327
+Bom Conselho|q|1565|-8957|-40294
+Bom Sucesso|q|179|-1735|-47999
+Bom Intento|q|179|-1521|-48040
+Bom Jesus|n|1785|-10764|-37159
+Bom Sucesso|i|4435|-26702|-49688
+Bom Jesus|i|0|-11998|-62446
+Bom Sossego|i|0|-12170|-62589
+Bom Jesus|q|563|-3043|-45015
+Bom Jardim|n|2634|-19558|-43762
+Bom Passar|q|591|-4440|-44194
+Bom Jesus|i|1038|-5953|-40797
+Bom Jesus|q|496|-1454|-45724
+Bom Jesus dos Pretos|q|496|-1448|-45666
+Bom Futuro|i|132|-2764|-67641
+Bom Pastor|i|132|-2713|-67496
+Bom Futuro|i|92|-3297|-59454
+Bom Sucesso|q|2100|-10860|-39450
+Bom Jardim|q|643|-2875|-44901
+Bom Viver|q|643|-2927|-44923
+Bom Lugar|q|643|-2887|-44858
+Bom Jardim|i|164|-3786|-56814
+Jardim Bom Jesus|n|3704|-23405|-46978
+Bom Jesus|q|628|-2972|-44774
+Bom Jesus|q|453|-2395|-44410
+Bom Futuro|i|63|-8835|-72311
+Bom Lugar|i|63|-9492|-72364
+Bom Pensamento|i|63|-9501|-72346
+Bom Sossego|q|636|-4386|-44445
+Bom Sucesso dos Negros|q|562|-3570|-43314
+Bom Jesus|i|544|-5320|-45684
+Bom Sucesso|i|1691|-9055|-35721
+Bom Futuro|i|150|4342|-60096
+Bom Jesus|i|117|-2122|-61198
+Bom Jesus|i|139|3448|-59845
+Bom Jesus da Lapa|i|5202|-14258|-52989
+Bom Jesus|n|3977|-25440|-53633
+Lagoa do Bom Jesus|i|1572|-8251|-38722
+Vila Bom Sucesso|n|973|-5778|-38333
+Bom Sucesso|q|5409|-14506|-47094
+Bom Viver|q|569|-1979|-44760
+Bom Jardim|q|2903|-18564|-43042
+Bom Sucesso|q|2123|-9947|-38015
+Bom Despacho - Salinas|q|1720|-9299|-35434
+Bom Despacho|q|1720|-9283|-35434
+Bom Jesus|i|123|-427|-64767
+Bom Jardim|q|1988|-13840|-39091
+Bom Sucesso|n|46|-11825|-62923
+Bom Jesus|i|1507|-8289|-38768
+Bom Sucesso|n|2965|-19742|-43347
+Bom Jesus|i|75|-3402|-68614
+Bom Pastor|i|75|-3407|-68228
+Comunidade Bom Sossego|i|75|-3406|-68499
+Bom Jardim|q|600|-3021|-44121
+Bom Jesus dos Pretos|q|555|-4568|-44498
+Bom Futuro|i|65|-8505|-72387
+Bom Jesus|q|603|-3363|-43980
+Bom Jardim|q|1890|-11161|-40448
+São Bom Jesus|q|3975|-25178|-52105
+Bom Jesus|i|5224|-11190|-53689
+Vila Bom Jardim|n|3322|-22693|-44322
+Bom Jesus 1|i|76|-3658|-61497
+Bom Futuro|i|60|-9455|-72117
+Bom Jesus|i|60|-9429|-72113
+Fazenda Bom Jesus|i|2119|-15449|-39686
+Bom Jesus de Pirapitinga|n|2384|-20146|-42298
+Loteamento Bom Jesus|n|4429|-27089|-52145
+Bom Jardim|i|444|-9701|-48012
+Bairro Bom Jardim|n|2439|-15456|-44365
+Bom Jardim|q|2439|-15453|-44371
+Bom Princípio Velho|l|934|-3962|-38881
+Vila Bom Socorro|a|119|-2676|-56626
+Bom Bicho|q|503|-2313|-44906
+Setor Bom Tempo|n|400|-13050|-48395
+Bom Retiro|n|3634|-21010|-49481
+Bom Jesus do Monte Alto|n|2998|-22190|-45819
+Bom Jesus / São João|a|1064|-3731|-41043
+Bom Jesus|i|5227|-15647|-53863
+Bom Sucesso|i|5227|-15678|-53847
+Bom Jardim 3|l|1652|-9770|-36575
+Bom Jesus|i|5254|-14563|-52322
+Bom Lugar II|a|1076|-5628|-37082
+Bom Jesus|a|490|-4607|-46415
+Bom Jardim|a|1480|-8856|-35296
+Bom Jesus|a|666|-3282|-45737
+Bom Jesus|a|608|-3056|-44225
+Bom Jesus|a|289|-3923|-47176
+Loteamento Bom Jardim|l|5180|-20677|-51851
+Vila Bom Jesus|o|16|-8837|-64147
+Bom Jesus|i|5245|-10772|-51006
+Bom Intento|o|138|2999|-60590
+Bom Jesus|a|518|-6796|-46988
+Bom Jesus|a|1698|-8901|-35314
+Bom Conselho|a|1740|-9287|-35680
+Bom Sucesso 2|l|1622|-7908|-38169
+Condomínio Bom Jardim|o|3452|-20519|-47519
+Recanto Bom Jardim|o|3452|-20529|-47469
+Vila Bom Jesus|l|223|-1974|-48648
+Vila Bom Jesus II|l|183|-6483|-49920
+Bom Conselho|a|1717|-9691|-37436
+Bom Jardim|l|2201|-11620|-38982
+Bom Jardim|a|721|-5446|-41368
+Bom Conselho|o|2044|-9100|-40223
+Bom Jesus|o|3544|-23361|-45984
+Bom Jardim 2|o|1652|-9774|-36583
+Bom Jardim 5|o|1652|-9767|-36568
+Bom Jardim 6|o|1652|-9761|-36592
+Bom Jesus|a|1873|-12905|-41006
+Bom Jesus|a|1777|-11468|-37579
+Bom Jesus|a|136|3647|-61756
+Bom Jardim|a|2164|-9795|-38075
+Bom Jesus|a|550|-4053|-44910
+Bom Tempo|a|404|-9167|-48023
+Bom Jardim I|a|1791|-10110|-37691
+Bom Jardim II|a|1791|-10061|-37429
+Bom Jesus|a|1577|-8571|-39550
+Bom Jesus da Palha|a|1813|-11408|-37516
+Bom Jesus|a|309|1382|-50991
+Sítio Bom Jesus|o|2137|-16575|-39130
+Alto do Bom Sucesso|o|5546|-16615|-49078
+Comunidade Bom Jesus|o|151|-1764|-48952
+Bom Jardim|o|501|-5044|-43300
+Bom Sossego|o|501|-4494|-43082
+Bom Jaguar|a|5247|-10879|-54653
+Bom Jardim|o|3177|-22762|-42375
+Bom Jesus|o|978|-3121|-39535
+Vila Bom Jesus|a|644|-3808|-45295
+Bom Jesus|a|805|-3992|-42552
+Comunidade Bom Jesus|o|109|-3381|-60719
+Loteamento Bom Jesus/ Lago Azul|l|5110|-20140|-51052
+Bom Conselho|o|2176|-12992|-39179
+Bom Jardim|o|2176|-12995|-39267
+Bom Jardim|o|469|-4260|-44832
+Bom Jesus|a|712|-4021|-42518
+Fazenda Bom Jesus|o|3657|-23046|-49854
+Bom Jardim|l|2357|-22788|-46011
+Bom Sucesso|o|2794|-19948|-44575
+Bom Jesus|l|632|-6483|-43592
+Bom Jesus|a|1180|-5380|-36252
+Bom Dia|o|1041|-5232|-39555
+Bom Lugar|o|940|-5346|-40725
+Bom Retiro|o|2782|-20543|-43571
+Vila Bom Princípio|o|156|-1633|-54735
+Bom Jardim|o|1900|-10003|-40538
+Assentamento Bom Jesus|o|1045|-4832|-38438
+Assentamento Bom Jesus I|o|1045|-4821|-38438
+Comunidade Bom Jesus 2|o|101|-3212|-59957
+Bom Jesus I|o|893|-3136|-40034
+Bom Jesus II|o|893|-3135|-40010
+Bom Jesus III|o|893|-3069|-40092
+Bom Jesus IV|o|893|-3064|-40100
+Bom Jesus IX|o|893|-3092|-40083
+Bom Jesus V|o|893|-3131|-40041
+Bom Jesus VI|o|893|-3111|-40083
+Bom Jesus VII|o|893|-3108|-40081
+Bom Jesus VIII|o|893|-3107|-40083
+Bom Jesus X|o|893|-3086|-40082
+Bom Jesus XI|o|893|-3081|-40084
+Bom Jesus XII|o|893|-3138|-40013
+Bom Jesus XIII|o|893|-3121|-40045
+Fazenda Bom Jardim|o|3569|-22542|-48863
+Bom Jardim|o|2002|-12393|-40268
+Sítio Bom Viver|o|2002|-12603|-40289
+Bom Passar|o|476|-2738|-42910
+Comunidade Bom Futuro|o|114|-3514|-57653
+Comunidade Bom Jesus|o|114|-3495|-57601
+Bom Sucesso|o|1007|-5146|-38524
+Bom Sucesso II|o|1007|-5154|-38533
+Bom Sucesso III|o|1007|-5147|-38532
+Bom Jesus II|o|1062|-5533|-40063
+Bom Nome|o|1062|-5913|-39881
+Conjunto Bom Lugar|o|966|-6436|-38938
+Bom Tempo|o|1074|-3460|-41166
+Bom Tempo I|o|1074|-3465|-41168
+Bom Jardim|o|3187|-22514|-42641
+Bom Será|o|2851|-20501|-42873
+Bom Passar|a|726|-5148|-42380
+Bom Sucesso|o|1567|-7881|-35512
+Bom Retiro|o|3720|-23312|-47481
+Bom Sossego|o|613|-3781|-45681
+Bom Sucesso|o|918|-4350|-38094
+Comunidade Bom Que Dói|o|212|-2213|-56029
+Fazenda Bom Jardim|o|3822|-21684|-46875
+Fazenda Bom Jardim|o|1673|-10138|-36235
+Bom Jardim|o|673|-4999|-42483
+Bom Sucesso|o|2930|-19405|-42503
+Bom Princípio|o|883|-4779|-42864
+Bom Jardim|o|2035|-13728|-39825
+Bom Lugar|o|713|-4765|-42003
+Bom Jesus|o|548|-4513|-45119
+Bom Lugar|o|894|-6173|-39401
+Bom Nome|o|894|-6158|-39406
+Bom Nome II|o|894|-6152|-39412
+Bom lugar I|o|894|-6173|-39400
+Alto Bom Jesus I|o|958|-4131|-40753
+Sítio Bom Sucesso|l|1606|-7903|-38173
+Bom Retiro|o|4981|-29755|-50501
+Bom Jardim I|o|611|-2302|-45280
+Bom Jesus|o|971|-4369|-40666
+Assentamento Bom Jesus|o|1609|-8627|-39838
+Bom Sossego 1|o|1609|-8872|-39918
+Bom Sossego 2|o|1609|-8929|-39895
+Bom Retiro|o|2938|-22165|-45647
+Bom Jesus|o|1027|-5399|-39736
+Sítio Bom Princípio|o|1027|-5499|-39725
+Bom Tempo|o|1050|-4608|-40115
+Sítio Bom Jesus|o|1073|-6746|-39176
+Sítio Bom Jesus I|o|1073|-6748|-39173
+Sítio Bom Jesus II|o|1073|-6746|-39168
+Bom Jesus|o|465|-3090|-41928
+Bom Jardim - Centro|o|1488|-7810|-35616
+Comunidade Bom Jesus|o|86|-8837|-67378
+Bom Jardim|o|1625|-8544|-35088
+Povoado Bom de Dança|o|657|-1820|-45457
+Bom Jesus|o|2854|-15751|-43118
+Bom Jesus 2|o|2854|-15754|-43121
+Fazenda Bom Jesus|o|1653|-9588|-36142
+Bom Sucesso|o|972|-4633|-40882
+Sítio Bom Tempo|o|972|-4499|-40857
+Bom Jesus|o|1005|-5861|-39865
+Bom Princípio|o|1005|-5893|-39798
+Bom Lugar|o|587|-4641|-44643
+Bom Princípio|l|492|-2904|-44030
+Bom Jesus|o|1681|-9720|-36863
+Bom Jesus|o|1781|-11120|-37255
+Bom Princípio|o|1486|-7571|-40090
+Comunidade Bom Jardim|o|87|-5273|-59672
+Sítio Bom Futuro|o|919|-2968|-40464
+Bom Fim|o|660|-3330|-43130
+Bom Jesus|o|660|-3291|-43136
+Bom Princípio|o|660|-3223|-43097
+Sítio Bom Nome|o|1365|-7883|-36968
+Bom Nome|o|1598|-8528|-35430
+Bom Jesus|o|564|-5229|-43278
+Bom Jesus das Urtigas|o|2021|-10988|-38216
+Bom Jardim|o|1048|-3426|-40278
+Bom Jesus|o|582|-5386|-43664
+Bom Rosário|o|665|-4219|-45381
+Bom que Dói|o|1381|-7471|-34978
+Bom Jesus|o|2515|-15037|-42827
+Vila Bom Jesus II|o|484|-4504|-46741
+Bom Jardim|o|1014|-5517|-40852
+Bom Sucesso|o|986|-7637|-39200
+Bom Sucesso|o|2946|-20084|-45370
+Bom Jesus|o|5507|-15764|-49158
+Comunidade Bom Jesus do Lago da Margarida|o|116|-3690|-58360
+Bom Jardim|o|1806|-9942|-37257
+Bom Jesus|o|996|-3146|-40085
+Comunidade Bom Jesus|o|85|-3073|-57559
+Bom Sucesso|o|535|-2720|-43450
+Fazenda Bom Retiro|o|3356|-21055|-47663
+Alto do Bom Jesus|o|2144|-10717|-38844
+Bom Jesus|o|457|-3737|-45745
+Bom Lugar|o|786|-3647|-42387
+Bom Jesus|o|2450|-16548|-44306
+Bom Princípio|o|957|-4126|-38719
+Sítio Bom Sucesso|o|1695|-9705|-36563
+Bom Jesus|o|588|-2936|-45289
+Bairro Bom Retiro|o|3296|-24503|-48903
+Bom Jardim|o|990|-6538|-39671
+Bom Tempo|o|456|-4251|-44432
+Povoado Bom Tempo|o|456|-4243|-44415
+Fazenda Bom Retiro|o|1728|-9011|-35408
+Bom Jardim|o|2971|-16104|-43852
+Bom Jesus|o|304|-523|-51634
+Bom Jesus do Rio Capitão|o|304|-647|-51646
+Bom Jardim I|o|1009|-3307|-40049
+Bom Princípio I|o|1009|-3231|-40082
+Bom Princípio II|o|1009|-3224|-40085
+Bom Princípio III|o|1009|-3223|-40074
+Vila Bom Sossego|o|542|-4000|-46989
+Bom Jardim|o|1805|-10754|-38131
+Alto do Bom Sossego|o|1042|-5002|-37925
+Bom Intento|o|274|-829|-47364
+Bom Sucesso|o|2622|-20432|-44972
+Bom Jardim|o|2512|-20859|-42688
+Bom Jardim|o|2116|-13425|-42279
+Bom Sucesso|o|2116|-13648|-42092
+Bom Gosto|o|2182|-12751|-39068
+Bom Retiro|o|2699|-20394|-41979
+Comunidade Bom Intento|o|130|-5454|-63370
+Comunidade Bom Intento 2|o|130|-5584|-63849
+Bom Jesus|o|1527|-8039|-38041
+Bom Principio I|o|1038|-6027|-40765
+Bom Princípio|o|1038|-6023|-40767
+Bom Lugar|o|496|-1708|-45778
+Bom Jesus|o|2738|-15038|-42827
+Comunidade Bom Jesus|o|164|-4061|-55382
+Comunidade Bom Sossego|o|170|-2981|-54914
+Bom Jesus|o|3142|-20455|-40630
+Bom Lugar|o|1044|-4075|-40544
+Bom Passar|o|572|-2749|-43724
+Bom Viver|o|628|-2926|-44932
+Sítio Bom Lugar|o|1058|-5852|-39121
+Bom Jesus|o|2200|-12234|-39412
+Bom Jesus|o|1828|-8598|-39279
+Bom Lugar|o|577|-4037|-45184
+Bom Banho|o|960|-4380|-40367
+Povoado Bom Sossego|o|636|-4386|-44445
+Bom Jardim|o|3232|-20811|-41903
+Bom Sucesso|o|1767|-11440|-37800
+Bom Fim|o|585|-2867|-42537
+Bom Sucesso|o|585|-2790|-42615
+Bom que Dói|o|585|-2863|-42563
+Bom Abrigo|o|1932|-14924|-42115
+Fazenda Bom Abrigo|o|1932|-14926|-42117
+Bom Retiro|o|2608|-15089|-44038
+Bom Jesus|o|648|-6053|-46672
+Bom Jesus|o|1382|-7269|-38036
+Condomínio Chácaras Bom Jardim|o|2706|-20085|-44161
+Bom Jardim|o|1909|-10240|-38800
+Bom Jardim|o|494|-3444|-45040
+Bom Retiro|o|3546|-24684|-47972
+Vila Bom Intento|o|110|-3442|-60505
+Bom Sucesso|o|2181|-13496|-44050
+Bom Gosto|o|1867|-11590|-39127
+Bom Futuro|o|113|-1770|-65775
+Bom Jardim|o|113|-3230|-64589
+Fazenda Bom Jardim|o|1705|-9416|-35876
+Bom Fim|o|4985|-27781|-54815
+Bom Jesus|o|2333|-21574|-46403
+Bom Prazer|o|194|-1473|-55278
+Bom Sucesso|o|2339|-22492|-45582
+Bom Sucesso de Cima|o|2339|-22520|-45583
+Bom Sucesso|o|1071|-3398|-40567
+Bom Jardim|o|3172|-19031|-40274
+Bom Sucesso|o|2903|-18589|-43109
+Bom Jardim|o|1765|-10657|-37005
+Bom Jardim|o|2792|-19372|-44713
+Bom Sucesso|o|1843|-12044|-44644
+Bom Jesus|o|2041|-13376|-39553
+Bom Viver|o|1813|-11349|-37503
+Bom Lugar|o|672|-5203|-42015
+Bom Gosto|o|2226|-10715|-41385
+Bom Jesus|o|4073|-25025|-50780
+Fazenda Bom Prazer|o|2090|-13051|-41442
+Bom Jardim|o|3047|-20598|-42875
+Fazenda Bom Fim|o|2647|-20392|-42696
+Bom Jardim|o|2349|-22303|-45805
+Bom Jardim dos Noir|o|485|-4315|-45077
+Bom Jesus do Horizonte|o|2249|-18211|-42228
+Sítio Bom Jardim|o|1606|-7801|-38181
+Bom Mirar|o|1649|-8832|-35674
+Bom Princípio|o|905|-4722|-40728
+Bom Jardim|o|1856|-14339|-39324
+Bom Jardim|o|2341|-22594|-46373
+Bom Jardim 2|o|2341|-22590|-46377
+Bom Futuro|o|803|-5521|-42993
+Bom Jardim|o|803|-5400|-42883
+Fazenda Bom Jardim|o|3747|-22093|-48243
+Bom Lugar|o|764|-7542|-41508
+Bom Jesus|o|1832|-13363|-42011
+Bom Tempo|o|933|-4610|-40125
+Bom Tempo I|o|933|-4613|-40119
+Bom Tempo II|o|933|-4618|-40125

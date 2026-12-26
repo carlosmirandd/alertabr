@@ -1,0 +1,39 @@
+Saquarema|b|1655|-9839|-35908|927
+Saquinho|d|985|-4823|-37758
+Saquinho|p|1052|-3590|-38909
+Saquinho|p|1824|-11118|-37860
+Saquinho|p|1991|-11917|-38389
+Saquinho|p|488|-3987|-42933
+Saquaíra|p|2076|-14042|-38954
+Saquinho|p|1790|-10616|-37382
+Saquinho|q|1900|-10189|-40773
+Saquinho|i|1507|-8378|-38717
+Saquinho|o|501|-4859|-43296
+Saquinho|o|978|-3531|-39711
+Saquinho|o|1039|-4860|-39080
+Saquinho|o|826|-7120|-41466
+Fazenda Saquinho|o|2201|-11610|-39049
+Saquinho|o|2201|-11660|-39078
+Saquinho|o|1452|-6734|-38306
+Saquinho 1|o|1452|-6727|-38298
+Saquinho I|o|992|-5124|-38046
+Saquinho II|o|992|-5121|-38043
+Sítio Saquinho|o|992|-5117|-38038
+Saquinho I|o|1052|-3587|-38900
+Saquinho II|o|1052|-3588|-38903
+Saquinho II|o|1824|-11117|-37857
+Saquinho|o|2194|-12483|-41721
+Saquinho|o|2125|-10502|-42600
+Saquinho 1|o|1468|-8532|-35930
+Saquinho 2|o|1468|-8529|-35936
+Saquinho 3|o|1468|-8519|-35941
+Saquinho|o|2116|-13547|-42312
+Sítio Saquinho|o|1527|-8003|-38007
+Saquinho|o|1941|-11367|-38220
+Saquim Bruno|o|584|-6541|-43842
+Saquinho|o|761|-6666|-41792
+Assentamento Saquarema|o|672|-5283|-42098
+Saquinho|o|1475|-8885|-36312
+Sítio Saquinho|o|1336|-6487|-37865
+Saquinho|o|2597|-18713|-44227
+Sítio Saquinho|o|1061|-6756|-39767

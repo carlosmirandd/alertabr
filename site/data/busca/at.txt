@@ -1,0 +1,148 @@
+Jardim Atlântico|b|1575|-7974|-34845|36245
+Atuba|b|4005|-25386|-49205|19958
+Atalaia|b|1754|-10989|-37052|14213
+Jardim Atlântico|b|4398|-27581|-48596|12773
+Jardim Atlântico|b|239|-3018|-47356|18466
+Atuba|b|3990|-25385|-49185|12358
+Ataíde|b|3173|-20344|-40324|8743
+Parque Atalaia|b|5219|-15669|-56058|6912
+Atiradores|b|4447|-26310|-48865|6497
+Cidade Atlântica|b|3478|-23975|-46225|8561
+Atuba|b|4176|-25399|-49188|10078
+Parque Atlântico|b|3211|-22334|-41744|7120
+Jardim Atlântico|b|3166|-20139|-40188|4945
+Aterrado|b|3266|-22507|-44089|5129
+Vila Atlântica|b|3615|-24096|-46661|8073
+Jardim Atalaia|b|2558|-18912|-41949|4450
+Atrás da Banca|b|1590|-9398|-40509|3417
+Vila Átila de Paiva|b|2309|-19979|-44031|1351
+Jardim Atlântico|b|2309|-19845|-43959|1316
+Aterro|b|903|-4572|-37765|4158
+Atlântico|b|4753|-27643|-52239|3463
+Átila de Paiva|b|2309|-19978|-44029|933
+Jardim Atlântico|b|5058|-30061|-50166|2420
+Jardim Atami|b|4120|-23463|-51953|1026
+Atalaia Nova|b|1757|-10944|-37028|2225
+Atlântico|b|5118|-21134|-56491|2666
+Atalaia|b|785|-2879|-41646|1985
+Novo Atlântico|b|4753|-27634|-52230|1129
+Residencial Atlanta|b|3870|-23345|-47873|773
+Jardim Atlântico|b|1990|-14828|-39026|663
+Atlântico|b|5185|-17317|-53220|1333
+Atibaianos|b|3353|-22850|-46615|579
+Atalaia|b|1522|-8367|-35240|831
+Aterrado|b|3255|-22897|-42452|656
+Atroari|b|121|-1928|-59415|880
+Ataliba Coutinho da Rocha|b|4742|-30978|-54650|674
+Atafona|b|4629|-30070|-51720|546
+Residencial Athenas|b|5155|-23049|-54208|231
+Atlântida|b|4611|-29805|-55804|186
+Atalaia|b|4978|-29155|-54881|141
+AT|b|3345|-23255|-47687|34
+Atalaia|d|4046|-25282|-51523
+Atafona|d|4979|-28324|-54363
+Atlântida-Sul|d|4897|-29871|-50078
+Aturiaí|d|162|-1068|-46555
+Atafona|d|3248|-21638|-41020
+Atlântico|d|4977|-33742|-53373
+Atiaçu|d|5026|-28050|-52904
+Aterrado Torto|d|4516|-27275|-49883
+Atlântida|d|3450|-21576|-51214
+Atalho|p|1590|-8749|-40622
+Vila Ateuazinho|p|223|-1993|-48806
+Atins|p|476|-2571|-42747
+Aterrado|p|2258|-21884|-42782
+Aterro|p|1121|-6234|-35160
+Atodi|i|264|-2514|-55237
+Atrocal|i|264|-2580|-55303
+Atoleiro|p|1693|-9811|-36508
+Atalaia|p|1597|-8152|-35902
+Fazenda Atalaia|n|3411|-23665|-46912
+Fazenda Atalaia|n|3434|-23661|-46911
+Aterrado|n|3573|-22758|-45145
+Atapus|n|1533|-7688|-34862
+Atraca|p|655|-3686|-45587
+Atoleiro|p|3083|-17468|-42818
+Vila Atlântica|p|5256|-11058|-54820
+Aterrado|n|3880|-22960|-45568
+Aticum Bento|i|1609|-8391|-39810
+Atikum Oliveira|i|2198|-9836|-41517
+Atoleiro|q|1520|-8012|-37621
+Atjamaaj|i|15|-11501|-60487
+Aturiá do Cajari|q|302|-751|-51948
+Atywa|i|121|-1731|-60561
+Atixi Tixikxo|i|5282|-11908|-53493
+Atoleiro 2|q|1498|-8818|-36627
+Atoleiro 3|q|1498|-8829|-36612
+Atoleiro 4|q|1498|-8817|-36633
+Atoleiro 1|q|1498|-8823|-36619
+Atoleiro|q|1498|-8831|-36637
+Atsereré|i|5207|-13508|-51895
+Ati Parana|i|97|-2429|-66889
+Aterradinho|n|3291|-23466|-48448
+Atucaty|i|120|-7663|-66955
+Atikum Brigida|i|1577|-8563|-39576
+Vila Atolosa|n|4707|-28078|-54707
+Aty Mirin|i|4067|-25111|-54405
+Aticum Bento 1|i|2159|-8805|-38865
+Atílio|n|3920|-22712|-51330
+Aturua / Pacuera|i|5226|-12998|-53681
+Aterradinho|i|5196|-17029|-56586
+Atalho|n|864|-6867|-41514
+Atrás da Serra|q|841|-7254|-41775
+Balneário Atlântico|o|5122|-20492|-54467
+Atalaia|o|882|-5086|-42625
+Atracaju|a|2153|-10777|-38644
+Residencial Atlanta Park|o|3452|-20596|-47378
+Ateuá Grande|l|223|-2022|-48807
+Aterro de Baixo|o|1416|-7059|-34941
+Aterro de Cima|o|1416|-7057|-34953
+Atoleiro|o|967|-6372|-39201
+Aterrado|l|4180|-24521|-49978
+Aterro do Muzambo|o|2259|-21434|-46086
+Atalho|o|1900|-10106|-40730
+Fazenda Atlantica|o|2020|-15261|-40034
+Aterro|o|476|-2717|-42815
+Atola|o|1065|-3250|-39386
+Atola I|o|1065|-3258|-39370
+Atola II|o|1065|-3255|-39362
+Atola III|o|1065|-3254|-39354
+Atambu|o|2851|-20382|-42865
+Atrás dos Morros|o|954|-3258|-40946
+Aterrado Alto|l|4073|-24968|-50866
+Aterro|l|310|-916|-52135
+Sítio Atoleiro|o|1073|-6781|-39362
+Sítio Atoleiro I|o|1073|-6780|-39360
+Fazenda Ataliba Leonel|u|3588|-23070|-49348
+Sítio Ataim|o|2125|-9855|-43071
+Atoleiro|o|5514|-14245|-46296
+Atoleiro|o|564|-5511|-43126
+Atijolado|o|467|-3521|-44811
+Atalho|o|1043|-4175|-38834
+Atibainha Acima|o|3699|-23037|-46203
+Comunidade Nova Atlântida|o|3699|-22999|-46295
+Aterro|o|2397|-20254|-44720
+Aterro Santa Quitéria|o|2399|-21026|-46143
+Atalho|o|1038|-5956|-40743
+Atoleiro|o|572|-2859|-43810
+Atibainha|o|3630|-23178|-46325
+Atibainha Baixa|o|3630|-23122|-46276
+Aterrado|o|3771|-23569|-45873
+Vila Atrás do Cemitério|o|638|-5106|-48426
+Aterrado Alto|o|4175|-26063|-49384
+Aterradinho|o|3951|-25251|-49141
+Atoleiro|o|814|-5884|-43068
+Atalho|o|1799|-10495|-36608
+Atoleiro|o|1816|-10739|-36969
+Aterradinho|o|2580|-20366|-47103
+Sítio Atravessada|o|1644|-8062|-38938
+Aterro Sucuriú de Cima|o|2746|-18643|-45385
+Aterrado Alto|o|4476|-26579|-50221
+Atalho|o|1797|-10110|-37056
+Atrás da Serra|o|2887|-20343|-44386
+Atrás dos Morros|o|2788|-15486|-42947
+Atrás da Pedra|o|2555|-22663|-45806
+Atirado|o|2757|-22124|-45600
+Atrás do Côco|o|887|-6552|-42163
+Atrás da Serra|o|2247|-20354|-43147
+Atrás do Morro|o|2247|-20403|-43059

@@ -1,0 +1,34 @@
+Vila Ecológica|b|2309|-20012|-44019|2812
+Jardim Parque Ecológico|b|3345|-23290|-47658|831
+Eco Park Residence|b|5155|-23060|-54182|432
+Parque Ecológico|b|3345|-23296|-47655
+Condomínio Residencial Ecoville Prudente|n|3731|-22149|-51433
+Condomínio Ecológico Santa Rita|n|3352|-22954|-48409
+Residencial Ecopark|n|3870|-23279|-47823
+Residencial Ecologie|n|3534|-22942|-46707
+Eco Park|n|3363|-23161|-45727
+Condomínio Eco Vale|n|3415|-22582|-44990
+Cidade Eclética|n|5535|-15863|-48329
+Residencial Ecoville|n|1770|-11247|-37455
+Parque Ecológico Monte Alegre do Paranapanema|n|3701|-23205|-49345
+Ecatu|n|3861|-20543|-49724
+Ecolândia|n|3297|-23407|-47079
+Condomínio Residencial Eco Ville|n|3332|-21911|-50736
+Ecovillas do Lago|n|4276|-23131|-51160
+EC da Torre|o|5569|-15628|-48125
+Ecovila Santa Branca|n|5553|-16429|-49092
+Residencial Eco Park|n|3769|-21404|-49520
+Eche|i|5292|-10741|-52963
+Condomínio Ecológico Portal Serra do Carmo|o|443|-10180|-48293
+Ecovila Goura Vrindávana|o|3227|-23158|-44735
+Ecoville|o|599|-5294|-44526
+Eco Garden|o|2775|-20695|-44890
+Eco Park Club Sertãozinho|o|3274|-22412|-48972
+Ecovila da COPAC|o|4709|-30023|-51630
+Ecológico|o|829|-4052|-41686
+Ecoresort|o|2004|-14315|-38994
+Ecovila Clareando|o|3699|-23003|-46297
+Condomínio Ecoville|o|3297|-23446|-47028
+Residencial Ecológico Campo das Vertentes|o|2400|-20588|-44693
+Condomínio Residencial Eco Paraíso|o|3902|-22215|-49860
+Condomínio Ecológico Amigos da Natureza|o|3950|-25491|-53427

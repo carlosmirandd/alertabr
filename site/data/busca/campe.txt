@@ -1,0 +1,119 @@
+Campestre|b|3801|-23637|-46545|24856
+Campestre|b|3700|-22769|-47663|12353
+Campestre|b|5004|-29777|-51100|11186
+Campeche Sul|b|4398|-27698|-48498|7572
+Campeche Central|b|4398|-27675|-48503|7248
+Campeche Leste|b|4398|-27688|-48491|6063
+Campestre|b|882|-5068|-42755|5107
+Campeche Norte|b|4398|-27676|-48485|5082
+Vila Campesina|b|3654|-23543|-46769|2607
+Campestre do Menino Deus|b|4970|-29654|-53793|2665
+Campestre|b|4837|-29431|-51973|2922
+Campestre|b|4422|-28221|-48713|2134
+Campestre|b|4587|-28479|-48977|1326
+Campestre|b|1122|-5459|-37514|2174
+Campestre|b|2967|-19318|-46043|734
+Campestre|b|4377|-27144|-52613|215
+Campestre|b|3990|-25257|-49251|198
+Campeche|d|4398|-27661|-48499
+Campelo|d|3244|-21482|-42250
+Campestrinho|d|2271|-22143|-46453
+Campestre|d|938|-4254|-38530
+Campestre|d|950|-4432|-37865
+Campestrinho|d|3421|-21726|-46649
+Campestre|d|5109|-22207|-56037
+Campestre|d|5010|-28623|-54577
+Campestre|d|4964|-29435|-51537
+Recanto Campestre de Viracopos|n|3375|-23022|-47188
+Campestre|p|1065|-3355|-39290
+Campestre|p|541|-3454|-44576
+Campestre do Abreu|p|1824|-11010|-38004
+Campestre|p|2194|-12351|-41808
+Campestre|p|785|-3197|-41395
+Campestrinho|p|4110|-25789|-49296
+Campestre|p|723|-3487|-41342
+Campestre|p|1089|-5099|-37565
+Campestre|p|1647|-7666|-35311
+Campestre|p|1758|-11174|-37695
+Campestre|p|2387|-21003|-43733
+Campestre|p|568|-3453|-44579
+Campestre|n|3813|-22082|-47834
+Sítio Campestre|p|951|-3714|-40810
+Campestre|p|803|-5455|-42784
+Campestre|p|764|-7348|-41434
+Loteamento Cidade Campestre|n|1152|-5938|-35309
+Campestre|q|2034|-11292|-40464
+Campestre|n|171|-1361|-48275
+Campestre|p|747|-7768|-42987
+Campestre|p|750|-6429|-42162
+Campestre II|p|2910|-21310|-43563
+Campelo|q|166|-2739|-49756
+Campestre|q|488|-3860|-42784
+Campestre|p|2776|-21313|-43564
+Campestre|n|4364|-26229|-49293
+Campestre|n|3054|-22746|-46364
+Campestre Baixo|i|4964|-29470|-51552
+Campeche 1|l|4436|-26997|-48844
+Campeche 2|l|4436|-27014|-48848
+Campestre Norte|o|882|-4882|-42734
+Campestre|o|1509|-8215|-35886
+Recanto Campestre|o|3452|-20528|-47284
+Recanto Campestre Ouro Verde|o|3452|-20543|-47483
+Campestre da Faxina|o|4261|-25735|-49173
+Campeche|o|4436|-27007|-48841
+Campestre|o|1652|-9740|-36577
+Campestre da Penha|l|918|-4339|-37939
+Campestre|o|2782|-20565|-43527
+Campestre|o|1929|-11452|-39240
+Sítio Campestre|o|1485|-8216|-35777
+Campestre|o|992|-5001|-38191
+Campestre da Penha I|o|918|-4339|-37939
+Campestre dos Ariós|o|918|-4290|-37982
+Campestre dos Ariós I|o|918|-4294|-37973
+Campestre|o|980|-2948|-39889
+Campestre I|o|980|-2950|-39883
+Campestre II|o|980|-2948|-39883
+Campestre III|o|980|-2957|-39874
+Campestre|o|958|-4129|-40750
+Campestre do Mariano|o|661|-3700|-43940
+Povoado Campestre|o|661|-3749|-43968
+Campestre|o|1779|-11338|-37751
+Campestre|o|2780|-20581|-43699
+Campestre|o|998|-3441|-40359
+Campeste|o|1488|-7756|-35590
+Campestre|o|1681|-9761|-36818
+Sítio Campestre II|o|1681|-9754|-36804
+Campestre|o|324|-5392|-48425
+Campestre|o|2358|-22556|-46038
+Campestre dos Paulas|o|4110|-25821|-49379
+Campestre I|o|1014|-5620|-40735
+Campestre II|o|1014|-5620|-40732
+Campestre|o|2082|-11464|-40566
+Campestre|o|1695|-9744|-36572
+Campestre|o|5017|-29561|-51312
+Campestre II|o|1805|-10813|-38113
+Campestre II|o|938|-4234|-38533
+Campestre III|o|938|-4234|-38524
+Campestre|o|3994|-25653|-49581
+Campestre|o|4205|-25819|-49387
+Campestrinho|o|1694|-9803|-36759
+Campestre|o|4289|-25994|-49223
+Campestre|o|1808|-11164|-37696
+Campestre|o|1047|-7226|-40499
+Campestre de Baixo|o|951|-3714|-40798
+Campestre|o|2816|-22273|-45444
+Sítio Campestre 1|o|1644|-7984|-38937
+Sítio Campestre 2|o|1644|-7992|-38937
+Sítio Campestre 3|o|1644|-7999|-38932
+Sítio Campestre 4|o|1644|-8000|-38937
+Campestre|o|4557|-29253|-49785
+Campestre|o|2888|-21448|-43126
+Campestre|o|2104|-13024|-40108
+Campestre|o|2329|-20353|-44324
+Campestre|o|431|-6054|-47933
+Campestre de Baixo|o|2470|-20353|-44332
+Vila Campestre|o|1689|-9707|-37007
+Campestre|o|2555|-22723|-45832
+Campestre|o|769|-4845|-41896
+Campestre|o|2910|-21307|-43570
+Campestre 2|o|2776|-21318|-43569

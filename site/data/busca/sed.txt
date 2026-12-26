@@ -1,0 +1,28 @@
+Centro (Sede)|b|4663|-30118|-51963|1879
+Centro-Sede|b|3187|-22464|-42657|920
+Sede Alvorada|d|3980|-24827|-53646
+Sede Independência|d|4910|-28380|-52252
+Sede Nova Sant'Ana|d|4256|-25734|-52842
+Sede Progresso|d|4305|-25906|-53034
+Sede Aurora|d|4944|-28828|-53109
+Sedere II|p|240|-6187|-49816
+Sedere I|n|240|-6164|-49815
+Sede Belém|p|4415|-27163|-51398
+Sede|i|1496|-8516|-39424
+Sede Capela|n|4438|-27181|-53634
+Sede Núcleo Rural Tabatinga|o|5569|-15821|-47569
+Sede-Guarani|n|4107|-24458|-52575
+Fazenda Sedro|i|1507|-8265|-38703
+Sede - José Boiteux|i|4448|-26843|-49705
+Sede Ouro|n|4534|-26615|-53337
+Sede Rosário|n|4534|-26612|-53237
+Sede Urbana Municipal 2|n|4000|-25633|-53105
+Sede Velha de Abiaí|a|1388|-7421|-34854
+Sede Dom Carlos|o|4168|-26063|-52699
+Vila Sede Batalha|l|648|-5798|-46694
+Sede|o|613|-4278|-46180
+Sede|o|1005|-5761|-39679
+Comunidade Sede Ireno Alves dos Santos|o|4218|-25436|-52589
+Sede|o|1612|-8751|-35919
+Sede|o|1034|-4789|-40917
+Sede Velha|o|4633|-28516|-53970

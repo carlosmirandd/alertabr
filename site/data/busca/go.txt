@@ -1,0 +1,275 @@
+Gopoúva|b|3479|-23466|-46545|26399
+Goiânia|b|2309|-19865|-43899|15219
+São Gonçalo|b|2162|-12951|-38467|14817
+Gonzaga|b|3809|-23965|-46333|26820
+São Gonçalo|b|1590|-9381|-40549|18620
+Jardim Gonzaga|b|989|-7248|-39330|14292
+Gonzaguinha|b|3836|-23970|-46384|11360
+São Gonçalo|b|3871|-23052|-45587|9024
+Goiabeira|b|5219|-15599|-56109|5991
+Goladim|b|1205|-5772|-35282|7638
+São Gonçalo|b|2309|-19848|-43925|2322
+Goiabal|b|303|12|-51119|2643
+Jardim Goiás|b|5309|-14625|-57474|4340
+Goiabeiras|b|3174|-20273|-40306|2453
+Goiás|b|4969|-29715|-52440|3253
+Governador Roberto Silveira|b|3182|-22538|-44179|2348
+Vila Gonçalves|b|1045|-4944|-37965|3141
+Goes Calmon|b|2003|-14796|-39271|1903
+São Gonçalo Beira Rio|b|5219|-15648|-56069|1179
+São Gonçalo|b|1817|-11022|-37203|2237
+Goiabal|b|3182|-22580|-44176|1583
+Vila Gonçalo|b|2606|-20248|-43813|2271
+São Gotardo|b|4566|-26738|-53503|2380
+Jardim Gonzaga|b|3870|-23320|-47875|1597
+Governador Aquilino Mota Duarte|b|138|2765|-60712|924
+São Gonçalo|b|3113|-20326|-40413|991
+Golfe|b|3260|-22393|-42982|1228
+Conjunto Residencial Governador Parigot de Souza|b|4120|-23417|-51886|822
+Governador Marcelo Deda|b|1757|-10911|-37035|1736
+Vila Gonçalves|b|3108|-18754|-40889|1152
+Governador Gilberto Mestrinho|b|80|-3572|-59120|1118
+Godói|b|2371|-18726|-49199|1867
+Governador Plinio Coelho|b|128|-2830|-58223|1726
+São Gonçalves|b|70|-9078|-68669|847
+São Gonçalo|b|941|-7243|-39453|443
+Gobo|b|4730|-28648|-53597|423
+Goiti|b|1716|-9405|-36633|385
+São Gonçalo|b|1065|-3295|-39269|398
+Goiabeira|b|4657|-29612|-51934|315
+Sao Gonçalo|b|1192|-6259|-38310|367
+Loteamento Godoy|b|4209|-25774|-53522|180
+Goiabal|b|3236|-22129|-41507|163
+Praia das Goiabas|b|3175|-23026|-44509|28
+Governador Leonel de Moura Brizola|b|4954|-28249|-54814|35
+Governador Dr. João Durval Carneiro|d|1957|-12332|-39062
+Goialândia|d|5338|-16375|-49117
+Gonçalves Ferreira|d|1509|-8258|-35883
+Gôio-En|d|4377|-27282|-52695
+Goiabal|d|2558|-18756|-42307
+São Gonçalo do Amarante|d|2973|-21103|-44344
+Gonçalves Júnior|d|4064|-25469|-50783
+São Gonçalo do Monte|d|2606|-20235|-43741
+Gorutuba|d|2854|-15727|-43123
+Governador Portela|d|3218|-22478|-43498
+São Gonçalo do Rio das Pedras|d|3032|-18419|-43496
+São Gonçalo de Botelhos|d|2333|-21596|-46320
+Governador Lacerda de Aguiar|d|3099|-18634|-40943
+Goiasminas|d|2535|-15055|-46501
+Goianases|d|2378|-20700|-47017
+Gororós|d|2496|-18808|-43234
+Goio-Êm|d|4756|-27286|-52688
+São Gonçalo|d|5003|-28851|-50019
+Goiabas|d|2393|-19120|-43219
+Vila Gorete|p|264|-2457|-55244
+Goiabeira I|p|2044|-9806|-40614
+Goiabeira II|p|2044|-9814|-40602
+Loteamento São Gonçalo|p|653|-4990|-42879
+São Gonçalo|p|653|-5003|-42866
+São Gonçalo|p|2445|-20655|-43851
+São Gonçalo|p|978|-3563|-39603
+Goiabeira|p|2973|-21198|-44354
+São Gonçalo do Capim|p|475|-5251|-45199
+Goiabeira|p|2704|-20336|-43154
+Gostosa|p|899|-3327|-39722
+Gomes|p|3132|-20921|-40817
+Gordura|p|3094|-21063|-42823
+Goiabeira|p|823|-4484|-41467
+Góes|p|1084|-5427|-37788
+Vila Gomes|p|95|-6673|-69866
+São Gonçalo|p|919|-3057|-40308
+Golandi|p|1164|-6129|-35211
+Golandim|p|1233|-5328|-35509
+Gongo|p|1743|-9894|-36524
+São Gonçalo|p|513|-1818|-44725
+Goianópolis|p|5507|-15601|-49084
+São Gonçalo|p|981|-4667|-39537
+Praia do Góes|n|3478|-23999|-46314
+São Gonçalo 1|p|1038|-5818|-40698
+Goiataba|p|5521|-15283|-49844
+Loteamento Goiaba|n|5520|-17688|-50894
+Centro do Governo|p|546|-4961|-44759
+Vila Goiás|p|1220|-5209|-37041
+Goiás Hortigranjeiro|n|5546|-16721|-49117
+São Gonçalo|p|827|-6407|-40917
+Gonçalinho|p|1890|-11189|-40257
+Centro do Gonçalo|p|645|-5302|-44022
+Golandim|p|1688|-9136|-35287
+Goiavista|p|5456|-16576|-48840
+Goiany dos Campos|p|407|-8652|-48851
+São Gonçalo|p|932|-6270|-39930
+Goiana|p|1008|-3376|-40625
+Nova Goa|n|5509|-15424|-47521
+Jardim São Gonçalo|n|3587|-23330|-46602
+São Gonçalo|p|795|-4685|-41422
+Goiabeiras|q|902|-4026|-38464
+Gorutuba|q|2641|-15826|-43308
+Gomes|p|1271|-7476|-38108
+São Gonçalo|q|1062|-6295|-40533
+Gouveia|p|2682|-17115|-42699
+Godinhos|n|3692|-23729|-47372
+Gonçalves|n|2740|-18806|-47339
+Novo Goiás|p|5488|-16160|-50595
+Goiânia|i|71|-8389|-71293
+Goiaporá|p|5337|-16523|-51120
+Governador|i|460|-5521|-46668
+Goianinha|q|5496|-16803|-49915
+Goiabal|q|589|-3156|-45289
+São Gonçalo|q|1025|-6273|-40532
+São Gotardo|n|4773|-29085|-51190
+Recanto Gotas de Orvalho|i|2165|-16330|-39074
+São Gonçalo Ii|q|5272|-16272|-56632
+Gonzaga|q|2056|-11486|-41820
+Goiabal|q|453|-2522|-44685
+Gomes|n|2954|-19915|-42890
+Morro do Gomes|q|1977|-11683|-42117
+Goiânia|i|5202|-14543|-53200
+Gonçalves|q|2979|-18402|-42806
+Gorotire|i|191|-7757|-50849
+Gonzaga|i|1507|-8442|-38755
+São Gonçalo|i|1507|-8408|-38767
+São Gonçalo 2|i|1507|-8412|-38779
+São Gonçalo 3|i|1507|-8426|-38783
+São Gonçalo 4|i|1507|-8421|-38793
+Góis|q|2108|-12741|-42099
+Gonçalo|n|1890|-11190|-40267
+Vila Gonçalves dos Pedregais|q|4903|-30356|-52381
+Godinho|q|1853|-12156|-38503
+Bairro dos Góes|n|3862|-23884|-47583
+Gonçalves|q|2916|-16911|-40731
+Gorutuba|q|2788|-15459|-43206
+Gorutuba|q|2551|-15045|-43153
+Gorutuba|q|2413|-15339|-43162
+Golfo|n|3599|-20463|-50195
+Goiabeiras|l|3033|-19400|-44231
+São Gonçalo|q|1933|-13704|-41145
+São Gonçalo da Canjica|q|2464|-17989|-43474
+Golden Village|o|3067|-18924|-48152
+Governador João Durval Carneiro|o|1957|-12315|-39063
+Sítio do Góis|a|1084|-5424|-37792
+Goiaba|o|3191|-21943|-41239
+Gordo|o|303|760|-50717
+Governador Luis Rocha|a|518|-6933|-46950
+Os Gomes|o|1293|-7362|-35982
+Gorduras|o|2315|-20034|-44186
+Goiabeira 1|o|1509|-8363|-35986
+Goiabeira 2|o|1509|-8366|-35984
+Novo Gosto|a|1717|-9636|-37622
+Distrito de Goio-Ên|o|4377|-27240|-52758
+São Gonçalo|u|1452|-6841|-38311
+Goiabeiras|o|2490|-20199|-44880
+Gonçalves Alves|o|1057|-3748|-40615
+Governador Janary|a|309|1311|-51018
+Bairro do Goulart|o|3340|-21169|-50330
+Gomeral|o|3475|-22725|-45403
+Gomes|o|2604|-19456|-43238
+Goiabal|o|2611|-22344|-45347
+Fazenda São Gonçalo|o|3318|-22905|-48878
+Vila Gomes|o|1041|-5457|-39132
+São Gonçalo|o|940|-5185|-40596
+Goiabeira|l|1616|-8388|-35856
+Gonçalo|o|476|-3014|-43154
+Goiabal|o|2409|-21364|-42765
+São Gonçalo|o|1007|-4877|-38431
+São Gonçalo II|o|1007|-4874|-38443
+Goiabeiras|o|2704|-20357|-43251
+Gonçalão|o|1943|-12710|-39142
+Goiabeira|a|818|-5860|-42421
+Goiabeira|o|918|-4388|-37949
+Goiabal|l|2703|-22339|-45343
+São Gonçalo|o|1860|-10660|-42978
+São Gonçalo|o|3149|-18712|-40649
+São Gonçalo dos Touros|o|920|-5345|-39663
+Gouveia|o|2134|-14612|-40277
+Centro do Governo Ipiranga|o|883|-4733|-42859
+Lagoa do Governo|o|883|-4781|-42841
+Bairro dos Gomes|o|3384|-24119|-48451
+Alto do Gonçalo|o|2243|-11026|-42943
+Goiabeira|o|2243|-10897|-42956
+São Gonçalo|o|2060|-14014|-41873
+São Gonçalo|l|1484|-8116|-37897
+São Gonçalo|o|1795|-10284|-37427
+Gomes|o|2340|-20312|-44070
+Gorduras|o|2340|-20221|-44002
+Povoado dos Gordos|o|2714|-20129|-44436
+Centro dos Gomes|o|823|-4480|-41512
+Goiabeiras|o|3119|-20293|-40852
+Góis II|o|972|-4606|-40596
+São Gonçalo do Umari|o|1005|-5850|-39844
+São Gonçalo I|o|919|-3060|-40301
+São Gonçalo de Baixo|o|919|-3034|-40304
+São Gonçalo de Baixo II|o|919|-3050|-40307
+Gonçalo|o|660|-3041|-43230
+São Gonçalo|o|564|-5222|-43432
+São Gonçalo do Rio Abaixo|o|2302|-20023|-43534
+Vila do Gongo Soco|o|2302|-19953|-43547
+Gongo|o|2151|-13713|-42826
+Comunidade Goiabal|o|90|-5082|-67029
+Goela|o|1043|-4200|-38842
+Gomes|o|1861|-13649|-41381
+Goiabeira|o|1806|-10012|-37468
+Novo São Gonçalo|o|2206|-9455|-40888
+São Gonçalo|u|1356|-6843|-38319
+São Gonçalo|o|2514|-20561|-42008
+São Gonçalo I|o|615|-3447|-43052
+Gonçalves|o|4180|-24536|-49840
+Gordura|o|2726|-17268|-42361
+Gonçalves|o|2245|-19028|-45121
+Gonçalves Ferreira|o|2622|-20451|-44895
+São Gonçalo I|o|981|-4674|-39543
+Godinhos|o|2512|-20913|-42601
+Gorete|o|1812|-11029|-37445
+Sítio Goiabeira 2|o|1616|-8393|-35861
+Sítio Góes|o|1506|-7802|-37742
+Gonga do Patrício|o|584|-6504|-44024
+Gonga dos Cândidos|o|584|-6500|-44009
+Goivaras|o|1870|-15126|-41211
+Fazenda do Governo|o|3401|-20743|-48572
+Gomes Vista Verde|o|620|-3481|-43568
+Bairro Goiabeira|o|3667|-23357|-45666
+Governo I|o|912|-5322|-38988
+Sítio Goiabeira|o|1643|-8568|-36836
+Gonçalves|o|675|-6207|-42803
+Bairro dos Gomes|o|3467|-24251|-48498
+São Gonçalo|o|1000|-3627|-40460
+Gonçalo de Baixo|o|2268|-20078|-43067
+Goiabeiras|o|2333|-21698|-46476
+Gomes de Melo|o|2891|-20023|-43153
+Goiabal de Cima|o|2703|-22336|-45339
+São Gonçalo|o|1978|-12800|-42266
+Gomes|o|2290|-21311|-46185
+Sítio Golodongo|o|1651|-9618|-36349
+Gonçala|o|1813|-11312|-37519
+São Gonçalo|o|1813|-11311|-37414
+São Gonçalo|o|895|-6667|-40489
+Gonçalves|o|3698|-22595|-45144
+São Gonçalo|o|964|-4879|-38440
+Gomes|o|2665|-21287|-46555
+Goiabal|o|298|2600|-50846
+Sítio Gonçalão I|o|907|-4369|-38973
+Golfinho|o|1773|-10113|-37285
+Sítio Gonçalão|o|1011|-4365|-38971
+Bairro dos Godói|o|3898|-22880|-46391
+São Gonçalo|o|754|-7106|-40515
+Goiabas|o|2563|-20556|-43116
+Gomeiras|o|2840|-22427|-45569
+Gomes|o|2531|-19175|-43036
+Góes Artigas|o|4058|-25472|-51244
+Chácaras Goiavista - Córrego Paciência|o|5456|-16579|-48819
+Gorda ou São José da Mantiqueira|o|3091|-22421|-45138
+Sítio Goiti|o|1338|-7134|-35625
+São Gonçalo de Baixo|o|1287|-7224|-37095
+São Gonçalo de Cima|o|1287|-7229|-37113
+São Gonçalo de Cima 2|o|1287|-7231|-37095
+Sítio São Gonçalo 1|o|1287|-7220|-37081
+Bairro dos Godói|o|3882|-22846|-46686
+Sítio São Gonçalo|o|1361|-7332|-37395
+Goiabeira|o|2957|-20793|-45017
+Goiabeiras|o|2732|-20364|-44000
+Vila Góes|o|4099|-25225|-53581
+Bairro do Golfo|o|3599|-20475|-50251
+Sítio São Gonçalo|o|1417|-7069|-37410
+Assentamento São Gonçalo|o|702|-8272|-42797
+Gomes|o|759|-5994|-42538
+Comunidade dos Gomes|o|2987|-18478|-41418
+Vila Gomes|o|2772|-21894|-43951

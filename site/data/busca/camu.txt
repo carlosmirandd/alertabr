@@ -1,0 +1,30 @@
+Camurugi|b|3125|-20659|-40521|2936
+Camurupim|b|934|-3705|-38653|1391
+Camurugi|d|2212|-13481|-39091
+Camurupim|d|1354|-6743|-34943
+Camurituba Beira|p|151|-1756|-48690
+Camurupim de Cima|p|785|-3082|-41446
+Vila Camurugi|p|2212|-13500|-39097
+Camurim|p|1362|-7342|-35521
+Camurupim de Cima|p|707|-3077|-41437
+Camurro|q|476|-2787|-42858
+Camundongo|i|980|-3018|-39855
+Camutá do Ipixuna|q|202|-1694|-51977
+Povoado Camunhenga|q|570|-3418|-45149
+Camulengo|q|1861|-13539|-41183
+Camucar|q|494|-3365|-45093
+Camurugi|q|2112|-12043|-38592
+Camucim|a|1388|-7455|-34839
+Camundongo|o|1673|-10036|-36355
+Camundongo 2|o|1673|-10041|-36338
+Camundongo I|o|980|-3021|-39856
+Camucá|o|665|-4378|-45380
+Camurim Grande 1|o|1469|-8698|-35459
+Camurim Grande 2|o|1469|-8695|-35459
+Camurinzinho|o|1469|-8650|-35445
+Camucá|o|1255|-6543|-35777
+Camuca da Beira|o|494|-3359|-45083
+Sítio Camurim|o|1362|-7339|-35523
+Camucinho|o|1988|-13863|-39092
+Sítio Camucá|o|1438|-7075|-35852
+Camurim de Cima|o|975|-4724|-37818

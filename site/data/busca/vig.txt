@@ -1,0 +1,8 @@
+Vigário Geral|b|3242|-22809|-43310|34645
+da Viga|b|3224|-22739|-43439|10299
+Vigilato Pereira|b|3067|-18931|-48270|4171
+Vigia|b|264|-2477|-54700|2609
+Vigorelli|p|4447|-26224|-48768
+Vigilante|i|59|-8920|-71383
+Vigilância Campo Branco|i|164|-3639|-56434
+Fazenda Vigia|o|1831|-11917|-38797

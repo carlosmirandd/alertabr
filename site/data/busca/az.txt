@@ -1,0 +1,58 @@
+Lagoa Azul|b|1163|-5724|-35259|55607
+Azenha|b|4931|-30051|-51215|12064
+Azambuja|b|4358|-27127|-48911|4317
+Lagoa Azul|b|5219|-15636|-55998|1950
+Azteca|b|2558|-18909|-41944|1866
+Lagoa Azul|b|303|17|-51168|1380
+Lagoa Azul|b|2630|-18978|-49487|2260
+Vila Azul|b|920|-5130|-39736|1931
+Aziz Mansur|b|2433|-19912|-48388|1736
+Recanto Azul|b|3352|-22881|-48462|904
+Jardim Morro Azul|b|3609|-21471|-47011|673
+Azambuja|b|4730|-28652|-53618|527
+Lagoa Azul II|b|2630|-18998|-49493|403
+Azaléia|b|4624|-29626|-50920|744
+Vila Azul|b|5087|-28956|-51559|493
+AZ|b|3345|-23346|-47674|278
+Azul|b|5045|-28616|-52867|327
+Azagaia|b|2904|-19871|-47439|157
+Azevedo Sodré|d|4991|-30296|-54686
+Azurita|d|2714|-20010|-44472
+Lagoa Azul|d|3656|-21705|-50835
+Morro Azul do Tinguá|d|3200|-22476|-43581
+Morro Azul|d|5061|-29416|-49954
+Azambuja|d|4500|-28492|-49218
+Azinópolis|p|5511|-13104|-49201
+Bairro Morro Azul|p|4080|-24434|-49489
+Vila Azul|p|2487|-20630|-42232
+Lagoa Azul|n|3544|-23254|-45973
+Azedo|p|636|-4380|-44648
+Praia Azul|n|3285|-22741|-47239
+Lagoa Azeda|p|1690|-9966|-35976
+Lagoa Azul|n|3492|-23842|-47093
+Azeitão|q|621|-2845|-45193
+Lagoa Azul|i|5280|-15349|-53898
+Lagoa Azul II|n|3979|-23379|-49704
+Lagoa Azul|q|412|-10537|-47267
+Lagoa Azul|q|377|-10297|-47569
+Azeitona|o|3191|-21938|-41005
+Fazenda Morro Azul|o|3304|-22238|-47284
+Morro Azul 1|o|3915|-25273|-49341
+Morro Azul 2|o|3915|-25270|-49331
+Azeite|o|1535|-8241|-35517
+Fazenda Lagoa Azul|o|3069|-16536|-47299
+Fazenda Morro Azul|o|3609|-21462|-46841
+Azevém|o|1289|-6980|-38626
+Azul|o|968|-5528|-40607
+Morro Azul|o|4443|-28645|-49051
+Azevém|o|1473|-8499|-35984
+Azevém de Dentro|o|1536|-9115|-36843
+Azevém|o|1559|-8655|-36383
+Sítio Azevem|o|1395|-7121|-35973
+Azevém|o|1529|-7887|-35875
+Azevedo Cutias|o|578|-3013|-45036
+Bairro dos Azevedos|o|3555|-22927|-46248
+Azedem|o|1773|-10130|-37233
+Azevedo 2|o|733|-8741|-44097
+Fazenda Azevedo|o|1914|-12016|-37988
+Azevedo|o|2732|-20322|-43958

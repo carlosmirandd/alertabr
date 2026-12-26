@@ -1,0 +1,264 @@
+Ipanema|b|3242|-22984|-43203|37392
+Iputinga|b|1596|-8036|-34936|49944
+Ipsep|b|1596|-8110|-34922|20610
+Vila Ipiranga|b|4931|-30019|-51150|18041
+Ipanema|b|4931|-30136|-51222|13403
+Ipiranga|b|2309|-19883|-43933|10993
+Ipiranga|b|2663|-21794|-43352|16478
+Parque Ipê|b|1957|-12214|-38958|15568
+Ipiranga|b|3224|-22787|-43572|14154
+Ipê|b|4261|-25479|-49169|15428
+Ipiranga|b|4559|-27566|-48630|15123
+Jardim Ipanema|b|3801|-23687|-46502|9872
+Ipês|b|1337|-7103|-34852|8621
+Ipioca|b|1696|-9506|-35593|8116
+Ipê|b|4030|-25481|-54568|11567
+Jardim Ipanema|b|3067|-18884|-48222|7790
+Ipitanga|b|2057|-12901|-38303|11233
+Ipê|b|2309|-19870|-43906|4527
+Jardim Ipiranga|b|1648|-8131|-35294|10795
+Ipê|b|303|103|-51062|6814
+Ipanema|b|264|-2484|-54721|6676
+Ipiranguinha|b|3888|-23428|-45118|9385
+Iparana|b|934|-3695|-38625|5582
+Ipiranga|b|4102|-23323|-51158|4398
+Ipiranga|b|5079|-29777|-57072|6927
+Ipanema|b|2804|-18624|-46508|5388
+Jardim Ipê|b|2558|-18902|-41948|4240
+Ipiranga|b|3125|-20678|-40509|4953
+Ipueiras|b|826|-7065|-41447|5539
+Ipês|b|3827|-22724|-48588|5899
+Ipiíba|b|3247|-22869|-42975|1823
+Ips|b|3191|-21781|-41322|2226
+Ipiranga|b|3048|-17864|-41497|3094
+Ipê|b|4130|-25288|-54083|4130
+Jardim dos Ipês|b|5219|-15626|-56016|1732
+Ipitangas|b|3255|-22905|-42395|3236
+do Iperoba|b|4553|-26216|-48559|3512
+Jardim dos Ipês|b|5309|-14644|-57476|2358
+Residencial Ipê|b|5155|-23069|-54218|2723
+Vila Ipanema|b|2600|-19486|-42512|1462
+Ipiranga|b|87|-4393|-59589|2753
+Ipasea|b|112|-5811|-61294|2224
+Jardim Ipanema|b|4120|-23457|-51925|1100
+Ipiranga|b|2630|-18963|-49453|1674
+Parque Ipiranga II|b|3237|-22486|-44459|1516
+Parque Ipiranga I|b|3237|-22484|-44469|1493
+Ipês|b|5259|-13833|-56100|1912
+Ipiranga|b|5042|-28839|-52517|2376
+Ipiranga|b|4451|-27814|-50353|1268
+Ipepaconha|b|71|-8163|-70782|1844
+Ipase|b|940|-5187|-40662|1267
+Parque Ipiranga|b|2315|-20018|-44214|697
+Ipiranga|b|4753|-27628|-52283|1039
+Ipiranga|b|4779|-27360|-53392|1450
+Ipê|b|3230|-22521|-44003|1316
+Ipê Amarelo|b|4788|-29399|-50879|1099
+Jardim dos Ipês|b|5135|-23791|-54287|1371
+Jardim dos Ipês|b|3434|-23638|-46904|453
+Jardim Residencial Iporanga|b|3789|-22455|-47549|978
+Ipiranga|b|4956|-27792|-52808|1189
+Ipiranga|b|4313|-27387|-49822|1114
+Vila Ipiranga|b|2309|-19887|-43934|144
+Jardim Ipanema|b|3393|-21131|-48990|406
+Ipiranga|b|4809|-29939|-50109|533
+Ipanema|b|4768|-29211|-51315|376
+Ipiranga|b|4873|-28467|-52810|572
+Dos Ipês|b|4475|-27227|-50976|699
+Ipiranga|b|945|-6034|-38347|768
+Ipanema|b|4474|-27096|-53407|348
+Dos Ipês|b|4583|-28527|-49457|185
+Parque Ipiranga|b|3393|-21123|-48991|55
+Jardim dos Ipês|b|5286|-16489|-52698|168
+Parque Ipanema|b|2600|-19470|-42540|24
+Ipiranga|d|3829|-23586|-46610
+Ipiranga|d|4791|-29870|-51028
+Vila Ipiranga|d|4290|-24630|-53878
+Ipu Mazagão|d|978|-3534|-39515
+Ipoema|d|2604|-19622|-43435
+Ipiabas|d|3181|-22376|-43872
+Ipueiras dos Gomes|d|924|-4308|-39193
+Ipiranga|d|920|-5193|-39895
+Ipiúna|d|2035|-13593|-39866
+Ipuca|d|3246|-21642|-41735
+Ipaguaçu|d|998|-3500|-40277
+Ipuçaba|d|2111|-12123|-42949
+Ipuera|d|1623|-7847|-39459
+Ipueira|d|1002|-5538|-39155
+Ipueiras|d|1378|-6661|-37556
+Ipezal|d|5108|-22051|-54068
+Ipiranga|d|1208|-6318|-35784
+Ipituna|d|3253|-21771|-41996
+Ipanema|d|4118|-22677|-53094
+Ipoméia|d|4524|-26937|-51105
+Ipuaçu|d|4670|-27211|-53548
+Ipueirinha|p|1057|-3754|-40510
+Ipixuna|p|151|-1753|-48823
+Ipiranga|p|475|-5251|-45039
+Ipojuca|p|1478|-8315|-36940
+Ipueirinha|p|1929|-11609|-39434
+Ipoeira|p|2002|-12355|-40329
+Ipu Miranda|p|1065|-3433|-39294
+Ipiranga da BR|p|541|-3487|-44166
+Ipirazinho|p|1994|-12187|-39735
+Ipiranga|p|1052|-3588|-39221
+Ipanema das Pedras|n|3848|-23553|-47526
+Ipueira|p|1492|-8021|-36390
+Ipixuna|p|162|-1145|-46411
+Ipuiru|p|656|-5506|-44866
+Ipanema|p|1781|-10918|-37345
+Ipuzinho|p|1067|-3863|-40837
+Ipiranga|p|124|-2930|-69696
+Ipaupixuna|i|264|-2610|-54448
+Sítio Ipojuco|p|1674|-9652|-36711
+Ipitinga|p|163|-2279|-47726
+Ipiranga|n|3871|-23033|-45488
+Ipelândia|n|3851|-23624|-46296
+Nova Ipelândia|n|3851|-23641|-46286
+Ipiranga|p|1684|-10187|-36642
+Ipoeira|p|2216|-11423|-38908
+Iporanga|n|3478|-23904|-46156
+Ipioca de Baixo|p|1333|-6812|-35208
+Loteamento Ipê Mirim/Vida Nova|n|3813|-22045|-47929
+Ipueiras|p|1339|-7176|-36529
+Iporanga|p|3562|-24103|-47652
+Ipoeira|p|1867|-11564|-39027
+Ipanema|i|1990|-14970|-39006
+Ipanema|q|151|-1731|-48893
+Sítio Ipueira|p|1122|-5360|-37482
+Ipueiras|p|1104|-6023|-36368
+Ipiraí|p|1910|-11752|-39826
+Ipixuna|i|158|-4568|-52636
+Ipiranga|q|508|-4796|-44126
+Ipanema do Norte|p|4047|-25207|-48328
+Chácara Ipês/Condomínio Bom Jesus|n|3363|-23047|-45716
+Ipase / Maratoan|i|940|-5188|-40662
+Ipauna|i|533|-5781|-45981
+Ipauna do Jacare|i|533|-5796|-45973
+Ipu / Itayaw / José Dias / Ararete / Taymy|i|533|-5842|-45969
+Ipiranga|p|1959|-14943|-39943
+Ipueira|i|1602|-8262|-38839
+Ipanema|i|1588|-8403|-36814
+Ipanema 2|i|1588|-8401|-36836
+Ipiranga da Carmina 2|q|541|-3364|-44207
+Ipiranga da Carmina|q|541|-3361|-44220
+Ipadu|i|125|215|-67337
+Ipanore|i|125|304|-68645
+Ipiranga|q|662|-2985|-45193
+Ipaba de Mesquita|n|2930|-19408|-42427
+Ipegue|i|5111|-20232|-56047
+Condomínio Iporanga/Residencial Gran Ville|n|3377|-22696|-45513
+Ipe|i|460|-5060|-46179
+Iporangatú|i|460|-4876|-46622
+Ipiranga (Aristides Lobo)|n|3265|-22434|-43767
+Alto Ipixuna|q|202|-1413|-51645
+Nova Ipixuna|q|269|-2006|-47757
+Vila Ipiranga|n|4264|-25240|-54228
+de Ipiranga|q|1303|-7248|-34848
+Vila Ipanema|q|190|-1714|-47967
+Vila Ipanema 4|q|190|-1743|-47928
+Ipanema|q|190|-1737|-47935
+Ipiranga|i|466|-5222|-46310
+Ipirahy|i|272|-5986|-48759
+Bairro do Iperó|n|3385|-23479|-47692
+Iperozinho I|n|3385|-23462|-47688
+Iperozinho II|n|3385|-23471|-47697
+Iperozinho III|n|3385|-23463|-47699
+Ipê|q|5018|-30041|-53361
+Ipiranga|i|61|-7522|-73012
+Condomínio Ipê|n|3392|-20745|-51600
+Ipiranga|i|164|-3442|-56490
+Ipiranga|n|3431|-23087|-47377
+Bairro Ipezinho|n|3359|-20997|-50061
+Comunidade Ipanema|i|117|-2111|-61213
+Recanto dos Ipês|o|5569|-15969|-48145
+Ipanema|n|1839|-11368|-41597
+Jardim dos Ipês|n|2290|-21294|-46175
+Ipiranga|q|498|-4690|-44222
+Ipê I e Recanto dos Ipês|n|3719|-23156|-48126
+Recanto Ipanema|n|4196|-22831|-51019
+Ipioca|i|1665|-9915|-36717
+Condomínio Ipanema|n|4118|-22679|-53087
+Ipiranga Nova|i|68|-9112|-69846
+Ipiranga Velha|i|68|-9126|-69827
+Ip Wyrej|i|5294|-10519|-60852
+Ipe Wyrej 2|i|5294|-10498|-60861
+Ipsyrej / Pele|i|5294|-10737|-60620
+Ipuaçu|o|1957|-12329|-39014
+Ipê Amarelo|a|1653|-9550|-36076
+Ipê Amarelo 2|a|1653|-9550|-36070
+Ipixuna Miranda|o|303|243|-50753
+Vila Ipanema|a|542|-3963|-47009
+Ipaneminha|o|2600|-19394|-42636
+Ipueiras|a|877|-7815|-42148
+Ipanema|a|898|-5515|-38168
+Ipu|o|978|-3534|-39507
+Condomínio dos Ipês|o|2802|-20757|-46622
+Ipueiras|o|1039|-4965|-39126
+Ipueiras I|o|1039|-4964|-39116
+Ipueiras São Joaquim|o|1041|-5062|-39552
+Ipauate|a|1996|-13180|-40129
+Fazenda Ipueira|o|2201|-11567|-39025
+Ipiranga|o|1929|-11401|-39181
+Condomínio Ipê|o|3687|-21296|-50110
+Ipu|o|992|-5137|-37963
+Recanto dos Ipês|o|541|-3515|-44141
+Ipioca|o|1052|-3604|-38900
+Ipioca I|o|1052|-3587|-38895
+Ipiranga I|o|1052|-3591|-39216
+Ipixuna|o|232|-1806|-55223
+Ipu|o|920|-5289|-39801
+Ipu II|o|920|-5288|-39798
+Ipupu|o|2220|-11131|-38655
+Fazenda Ipoeira|o|2086|-10289|-39539
+Sítio Ipu|o|977|-3667|-39553
+Ipueiras|o|621|-2879|-45101
+Ipê Amarelo|o|3786|-22791|-49520
+Ipanema|o|2938|-22261|-45755
+Sítio Ipoeiras|o|1566|-8694|-36312
+Recanto Ipiranga|o|5526|-17716|-50464
+Fazenda Ipanema|o|3507|-23426|-47599
+Ipuzinho I|o|972|-4705|-40754
+Ipuzinho II|o|972|-4705|-40766
+Ipueira|o|984|-6018|-38840
+Ipueira II|o|984|-6015|-38838
+Ipu|o|1024|-3465|-39254
+Ipueira|o|1025|-6141|-40674
+Ipitanga|o|3259|-22784|-42757
+Ipitangas|o|3259|-22760|-42756
+Fazenda Ipiranguinha|o|3418|-21894|-47669
+Fazenda Ipueira Funda|o|1013|-4843|-40582
+Ipiranga|o|2142|-13461|-39485
+Ipueira|o|1014|-5562|-40700
+Ipaucu|o|245|-1212|-48871
+Parque dos Ipês|o|499|-7329|-47445
+Bairro do Iperó 2|o|3385|-23478|-47687
+Ipueiras|o|1070|-3617|-39479
+Ipueiras|o|1038|-5919|-40730
+Ipueiras|o|906|-7136|-39933
+Ipueiras I|o|906|-7133|-39933
+Ipueira|o|643|-2877|-45086
+Sítio Ipioca|o|1333|-6802|-35209
+Ipueiras|o|1482|-8680|-39151
+Ipueira|o|1858|-12015|-40063
+Ipus|o|925|-4447|-38961
+Ipus I|o|925|-4449|-38966
+Ipus II|o|925|-4450|-38981
+Condomínio Ipês Amarelos|o|3365|-21599|-46568
+Ipueira|o|926|-4286|-39206
+Ipueira|o|1867|-11555|-39024
+Ipueiras|o|1677|-9426|-36769
+Ipanema I|o|898|-5507|-38124
+Ipiranga|o|3844|-24185|-47843
+Ipuerinha|o|1033|-4240|-40669
+Comunidade Ipanema|o|2605|-18462|-41198
+Ipueiras das Pedras|o|1026|-4137|-39285
+Ipueiras|o|1061|-6717|-39808
+Ipueiras 1|o|1061|-6716|-39805
+Ipueiras 2|o|1061|-6721|-39813
+Ipueiras 3|o|1061|-6724|-39815
+Loteamento Ipoméia|o|4524|-26937|-51096
+Povoado Ipê|o|5012|-27964|-54957
+Ipueira do Brasão|o|775|-5069|-41696
+Ipanema|o|411|-11891|-46541
+Parque dos Ipês|o|2459|-21058|-44194

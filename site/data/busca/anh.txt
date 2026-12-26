@@ -1,0 +1,23 @@
+Jardim Anhangá|b|3199|-22654|-43238|12286
+Anhangabaú|b|3560|-23196|-46897|12017
+Anhanguera|b|3726|-24020|-46487|11356
+Anhumas - Estação Cezar Neto|b|3352|-22939|-48299|273
+Jardim Nova Anhembi|b|3292|-22793|-48130|276
+Anhanguera|d|3829|-23433|-46789
+Anhanduí|d|5122|-20980|-54505
+Anhumas|d|5295|-16699|-54669
+Anhumas|p|2611|-22473|-45467
+Anhumas|n|3700|-22839|-47927
+Anhumas I|n|3352|-22939|-48299
+Anhaguera|i|82|-3065|-57133
+Bairro Anhumas / Distrito Industrial Pedro José Kyrillos|n|3707|-22414|-49113
+Anhumas|o|2857|-22253|-46010
+Anhanguera|o|1778|-10793|-37446
+Anhaia|o|4136|-25525|-48844
+Anhumas de Baixo|o|2339|-22416|-45665
+Anhumas de Cima|o|2339|-22434|-45664
+Anhumas|o|3898|-22882|-46448
+Anhumas|o|2816|-22246|-45476
+Conjunto Anhanguera|o|5456|-16599|-48915
+Bairro das Anhumas|o|3301|-23155|-49017
+Anhumas|o|2461|-22607|-46020

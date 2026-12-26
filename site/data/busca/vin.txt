@@ -1,0 +1,39 @@
+Vinte e Cinco de Agosto|b|3199|-22793|-43302|14321
+Parque Residencial Vinte E Quatro De Maio|b|3352|-22933|-48444|7049
+Vinhateiro|b|3252|-22855|-42048|3980
+Vinte e Cinco de Julho|b|4548|-26264|-49381|4190
+Nova Vinhedo|b|3903|-23021|-46986|4005
+Vinte e Três de Maio|b|3173|-20448|-40335|1289
+Vinte e Quatro de Maio|b|4819|-29142|-56559|1651
+Vinhedos|b|4648|-29159|-51539|1058
+Morro Vinte e Cinco|b|4837|-29492|-51980|1123
+Vindima|b|4773|-29017|-51175|826
+Vinte e Cinco de Julho|b|4823|-29600|-51166|709
+Vinosul|b|4648|-29188|-51525|353
+Vinte e um de Abril|b|4809|-29965|-50136|507
+Vinte e Oito de Agosto|b|1022|-4142|-38845|504
+Vinte e Cinco de Julho|d|3160|-19778|-40609
+Vinhático|d|3145|-18196|-40263
+Vinhático|d|2961|-18962|-42283
+Residencial Vinícius de Morais|n|882|-5086|-42693
+Vinte e Nove|n|3813|-21911|-47806
+Vinte Mil|p|327|-5406|-48012
+Vinte Alqueires|p|2855|-20590|-43160
+Vinagreira I|p|779|-4460|-42476
+Vila do Vinagre|q|153|-1727|-48400
+Vinagre|q|541|-3393|-44330
+Vinhas|i|108|-9106|-67249
+Vinte Mil|p|343|-5408|-48006
+Vinagreira|q|513|-1821|-44698
+Vingt Rosado|a|1162|-5215|-37520
+Vinte e Um de Abril|a|1440|-7119|-35252
+Vinhas|q|1290|-6960|-37829
+Vinte e Três|a|1915|-13844|-43856
+Vintage Agropecuária Fazenda Palmeiras|o|3318|-23022|-48873
+Vinícius|a|431|-5895|-47822
+Setor Vinte e Oito|o|893|-3276|-39961
+Setor Vinte e Oito II|o|893|-3277|-39958
+Vintém|o|2938|-22208|-45653
+Fazenda Vinibrasil|o|1565|-9051|-40201
+Vintém|o|2816|-22288|-45471
+Vinagreira|o|779|-4439|-42478

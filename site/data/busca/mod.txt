@@ -1,0 +1,20 @@
+Módulo 05|b|5240|-11415|-58773|8802
+Modelo|b|4807|-28375|-53897|2591
+Jardim Modelo|b|3972|-24007|-52364|1856
+Vila Moderna|b|3237|-22476|-44450|898
+Loteamento Modena|b|3870|-23357|-47862|644
+Bairro Da Moda|b|1607|-7938|-36230|288
+Modestos|b|3353|-22869|-46591|146
+Modelo|b|4915|-28427|-53654|258
+Moderna|p|1624|-8432|-37412
+Vila Moderna|p|149|1079|-60192
+Comunidade Modelo|n|3370|-23372|-46854
+Modesto Lopes|p|815|-7064|-41622
+Modelo|a|1138|-5382|-35899
+Modelo|a|1762|-9695|-37842
+Modelo Paracrevea|u|271|-1165|-47725
+Modelo do Rio Pardo|o|3822|-21579|-46828
+Fazenda Modelo|o|2106|-11421|-38543
+Fazenda Modelo II|o|5166|-21152|-53282
+Fazenda Modelo|o|3974|-25502|-51807
+Fazenda Modelo|o|309|1226|-50896

@@ -1,0 +1,381 @@
+São Pedro|b|3654|-23542|-46814|27174
+São Pedro|b|2663|-21773|-43386|18940
+Pedro Alcântara|b|3247|-22821|-43007|13378
+São Pedro|b|3260|-22430|-42964|17171
+São Pedro|b|2309|-19946|-43937|6149
+São Pedro|b|882|-5118|-42811|7104
+Pedro Raimundo|b|1590|-9373|-40525|6723
+São Pedro|b|2239|-14857|-40896|6481
+Pedro Moro|b|4261|-25555|-49199|5969
+Parque São Pedro|b|2309|-19815|-43952|2827
+Jardim São Pedro|b|4931|-30003|-51167|3320
+Pedro Gondim|b|1337|-7115|-34846|3634
+São Pedro|b|3174|-20284|-40337|4703
+Pedro Jerônimo|b|2003|-14806|-39266|5627
+Jardim São Pedro|b|1648|-8113|-35310|5491
+São Pedro|b|2003|-14798|-39262|4889
+São Pedro|b|2558|-18845|-41929|4356
+São Pedro|b|4261|-25548|-49193|3736
+São Pedro|b|4515|-26255|-51085|7801
+Pedro Patrício|b|653|-5114|-42843|4099
+Cidade Pedro Mendes Carneiro|b|1057|-3657|-40364|3634
+São Pedro|b|2304|-21206|-43748|4075
+Parque São Pedro|b|11|-10864|-61938|3415
+São Pedro|b|4358|-27070|-48935|3162
+São Pedro|b|4377|-27097|-52589|2356
+São Pedro|b|1485|-8235|-35746|3783
+São Pedro|b|11|-10897|-61919|2670
+São Pedro|b|4479|-26907|-48646|2903
+São Pedro|b|1501|-8005|-34970|2418
+Nova São Pedro|b|3252|-22841|-42089|2681
+São Pedro|b|883|-4580|-42860|3405
+São Pedro|b|3166|-20156|-40193|1347
+Balneário São Pedro 2|b|3252|-22831|-42133|2365
+Pedro Raimundo|b|2044|-9457|-40509|1649
+São Pedro|b|2245|-19173|-45438|3711
+São Pedro|b|99|-7514|-63033|2194
+São Pedro|b|182|-2261|-49510|1634
+Balneário São Pedro|b|3252|-22836|-42130|1759
+São Pedro|b|723|-3475|-41550|2668
+Pedro Zanivan|b|4385|-28731|-49376|1235
+São Pedro|b|4530|-26270|-49550|2212
+São Pedro|b|2851|-20416|-42888|1856
+São Pedro|b|697|-9075|-44366|2289
+São Pedro|b|4451|-27809|-50339|1242
+São Pedro|b|3115|-19521|-40645|1334
+São Pedro|b|107|-2750|-66770|2239
+Residencial Pedro Maia|b|3335|-20950|-48466|1567
+São Pedro|b|4601|-26879|-52422|1718
+Parque do Pedroso|b|3801|-23730|-46504|603
+São Pedro|b|138|2826|-60663|676
+Pedro Bonini II|b|4730|-28645|-53585|1393
+São Pedro|b|4737|-29594|-51081|1676
+Jardim Pedro Borgonovi|b|3393|-21112|-48956|1009
+Jardim São Pedro|b|3|-11417|-61460|1068
+São Pedro|b|3182|-22573|-44182|834
+São Pedro|b|3607|-20804|-49516|1160
+São Pedro|b|1060|-4830|-40316|1532
+Residencial Pedro Monteleone|b|3393|-21161|-48993|881
+São Pedro|b|280|-741|-48513|1454
+Jardim São Pedro|b|3532|-24102|-49316|1142
+São Pedro|b|2287|-19585|-46941|809
+São Pedro|b|817|-2970|-41739|695
+Pedro Simplício|b|749|-6780|-43033|953
+Pedro Sales de Barros|b|1710|-9526|-37298|1268
+São Pedro|b|103|-6436|-68249|1539
+Pedro Bonini I|b|4730|-28649|-53588|870
+São Pedro|b|134|-2531|-57761|1225
+São Pedro|b|4671|-30852|-51761|666
+São Pedro|b|4773|-29055|-51189|807
+Pedro Paulino de Freitas|b|1037|-5727|-38150|1333
+Jardim São Pedro Horigome|b|3532|-24113|-49315|662
+Pedro Carlos|b|3263|-22266|-43974|412
+Pedro Pedrossian|b|5158|-22232|-53342|463
+São Pedro|b|12|-9416|-61994|482
+São Pedro Velho|b|4533|-26924|-49390|542
+São Pedro|b|3499|-23885|-45448|326
+São Pedro|b|4761|-27909|-52255|580
+São Pedro|b|3954|-26072|-52830|619
+Pedro Antônio da Silva|b|986|-7600|-39263|284
+Pedro Gomes da Costa (Pedro Gomes)|b|1059|-5235|-38128|251
+São Pedro Novo|b|4533|-26912|-49378|274
+São Pedro|b|3209|-22652|-43622|114
+São Pedro|b|4583|-28508|-49464|285
+São Pedro|b|5065|-27623|-52843|258
+Pedro Silveira|b|915|-7181|-38784|78
+São Pedro da Garça|d|2743|-16171|-43865
+Pedro do Rio|d|3229|-22333|-43133
+São Pedro|d|5134|-22183|-54673
+São Pedro da Serra|d|3223|-22317|-42330
+São Pedro|d|1531|-8798|-36485
+Pedro Versiani|d|3048|-17883|-41311
+São Pedro|d|3928|-23482|-51586
+São Pedro|d|4648|-29176|-51432
+São Pedro do Avaí|d|2698|-20198|-42185
+São Pedro de Alcântara|d|3244|-21657|-42337
+São Pedro|d|1013|-4659|-40599
+São Pedro de Rates|d|3124|-20781|-41802
+São Pedro de Viseu|d|222|-2537|-49554
+São Pedro do Florido|d|4248|-25994|-53624
+São Pedro de Itabapoana|d|3144|-21075|-41497
+São Pedro do Passa Três|d|2344|-15342|-46326
+São Pedro do Norte|d|990|-6450|-39449
+São Pedro do Jequitinhonha|d|2650|-16506|-41338
+São Pedro do Cordeiro|d|1587|-8862|-36941
+Pedro Lessa|d|3032|-18563|-43527
+São Pedro|d|3922|-25815|-53553
+Pedro Velho|d|1259|-7516|-35611
+São Pedro|d|3147|-20435|-41447
+Pedro Barros|d|3603|-24249|-47375
+São Pedro do Gavião|d|1066|-3547|-39395
+São Pedro Tobias|d|4390|-26346|-53574
+São Pedro|d|5051|-27349|-53810
+São Pedro de Caldas|d|2355|-21820|-46260
+Pedro Paiva|d|4984|-27807|-53801
+São Pedro|d|5045|-28629|-52908
+São Pedro do Glória|d|2532|-20709|-42370
+São Pedro das Tabocas|d|2817|-15661|-44328
+Pedro Neca|d|5278|-15684|-58724
+São Pedro|d|5141|-19923|-51941
+São Pedro do Iraxim|d|5001|-27695|-51620
+Pedro Gárcia|d|4661|-27602|-53698
+São Pedro do Pampã|d|3068|-17321|-40680
+São Pedro do Maratá|d|4848|-29546|-51525
+São Pedro|p|264|-2278|-55298
+São Pedro|p|216|-5280|-50424
+São Pedro do Taquara|p|3928|-23615|-51254
+Comunidade São Pedro de Iracema|p|102|-3312|-58821
+Vila São Pedro|p|57|-7724|-72741
+São Pedro|p|2611|-22513|-45403
+Lagoa do Pedro|p|903|-4650|-37989
+Pedro Ribeiro|p|1045|-4973|-37978
+São Pedro|p|1045|-4817|-38208
+São Pedro|p|1452|-6596|-38122
+São Pedro do Induá|p|185|-1735|-47174
+São Pedro|p|662|-3145|-45075
+Pedro Paz|p|1396|-7493|-35951
+São Pedro|p|611|-2459|-45494
+São Pedro|p|1023|-3455|-38961
+São Pedro|p|616|-3042|-44316
+São Pedro dos Bois|q|303|299|-50986
+São Pedro do Caranã|q|303|87|-51050
+São Pedro do Caru|p|483|-3592|-46103
+São Pedro|n|3560|-23094|-46851
+São Pedro|p|206|-2632|-47372
+Pedrolândia|p|2143|-11180|-39640
+São Pedro do Palhão|i|264|-2778|-54255
+Vila São Pedro|p|515|-5051|-44483
+São Pedro dos Morrinhos|p|3860|-21535|-47199
+São Pedro / Tijucopava|n|3478|-23906|-46171
+Pedro Lourenço|p|586|-4458|-45130
+São Pedro|p|470|-3043|-44326
+São Pedro|p|596|-4810|-44643
+Vila São Pedro|p|67|-7726|-72740
+São Pedro Bacuri|q|186|-1347|-47824
+São Pedro do Paraíso|p|3205|-21369|-41722
+São Pedro do Sucavão|p|433|-5545|-47638
+São Pedro|p|528|-5442|-44208
+Centro do Pedro|p|561|-2486|-46012
+São Pedro|p|188|-896|-48181
+Fazenda São Pedro|i|1990|-14979|-39087
+Vila São Pedro|p|229|-1063|-47326
+São Pedro|q|151|-1679|-48937
+São Pedro do Sucavão|p|438|-5548|-47638
+São Pedro|q|168|-1513|-48620
+São Pedro|p|651|-8513|-45915
+São Pedro|p|2248|-18997|-42375
+São Pedro|p|2179|-11459|-39555
+São Pedro|p|2054|-13499|-40315
+Pedros|n|2805|-18991|-47141
+Pedro Kawan|i|475|-5722|-45316
+São Pedro|p|1409|-6593|-38119
+São Pedro dos Cacetes|i|533|-5489|-45746
+São Pedro|q|284|-2160|-48129
+São Pedro|p|1689|-9673|-36990
+São Pedro 2|p|1689|-9677|-36984
+Dos Pedrosos ou Jaguari|n|3288|-22843|-46774
+São Pedro|q|476|-2792|-42881
+São Pedro|i|114|-3733|-57273
+São Pedro Uraria de Cima|i|114|-3726|-58302
+São Pedro|n|4598|-26900|-51265
+Comunidade São Pedro|i|125|-349|-66608
+São Pedro|i|125|268|-69973
+São Pedro Mirim|i|125|-208|-66792
+Sítio São Pedro|i|125|183|-69584
+São Pedro do Crauateua|q|276|-1572|-47665
+São Pedro|q|276|-1574|-47668
+Vila São Pedro|n|3790|-23280|-46244
+Comunidade São Pedro|i|108|-7916|-65738
+São Pedro|q|2086|-10229|-39377
+São Pedro de Cima|q|2086|-10213|-39377
+São Pedro (Saco Comprido)|p|1823|-10191|-36868
+São Pedro|i|80|-3726|-59238
+São Pedro do Tijoca|n|195|-824|-47857
+Loteamento Pedro Almeida Valadares Neto|n|1821|-10745|-37826
+São Pedro|q|509|-4251|-43148
+São Pedro de Veneza|i|83|-4399|-69945
+Pedros|q|1951|-11815|-38162
+dos Pedros|q|1951|-11823|-38135
+São Pedro|i|87|-4488|-60185
+São Pedro do Andirá|q|82|-2988|-57137
+São Pedro do Andirá (4)|q|82|-2988|-57177
+São Pedro do Taperão|p|2753|-18550|-42206
+São Pedro dos Migueis|q|1299|-6421|-37784
+São Pedro|q|3498|-24455|-47545
+Vila dos Pedrosos|n|3699|-23105|-46409
+São Pedro IV|q|461|-3342|-44585
+São Pedro|q|461|-3346|-44603
+São Pedro 3|q|461|-3342|-44595
+Pedrolândia|n|245|-1375|-48823
+São Pedro do Alagadiço|q|2726|-17542|-42322
+São Pedro de Cima|q|2487|-20497|-42151
+São Pedro de Cima 2|q|2487|-20478|-42155
+São Pedro de Cima 3|q|2487|-20488|-42141
+São Pedro|i|260|-1845|-46981
+São Pedro|q|643|-2901|-45004
+São Pedro do Caranã|q|306|386|-51210
+São Pedro|q|3122|-19884|-40479
+São Pedro|q|453|-2550|-44616
+São Pedro|q|636|-4374|-44667
+Pedro Yano|i|81|1402|-63026
+São Pedro|i|544|-5626|-45488
+São Pedro|i|1691|-9041|-35699
+São Pedro|i|145|4058|-60117
+Comunidade São Pedro do Puduari|i|117|-2115|-61224
+Pedro Lopes|i|79|-5005|-71747
+São Pedro|i|5202|-14267|-53029
+Santo São Pedro|i|113|-2344|-65130
+São Pedro|n|3974|-25593|-52155
+Vila São Pedro|n|3528|-23694|-49480
+Pedro Cubas|q|3430|-24518|-48291
+São Pedro|q|3430|-24523|-48405
+Pedro Cubas de Cima|q|3430|-24492|-48292
+São Pedro|q|3127|-19859|-40479
+São Pedro|i|75|-3352|-67963
+Pedro Leme|n|3764|-22887|-45301
+Fazenda São Pedro|n|3497|-23243|-46150
+Vila São Pedro|q|603|-3361|-43942
+São Pedro|q|2920|-19528|-43117
+São Pedro|q|647|-1702|-45021
+São Pedro|q|2779|-20476|-42180
+Sítio do Pedro|q|1287|-7213|-37147
+Fazenda São Pedro|q|5468|-13242|-47372
+São Pedro|q|5468|-13218|-47150
+Pedro Viana Maxakali|i|2916|-16882|-40609
+Alto São Pedro|n|766|-7930|-41195
+São Pedro|n|2893|-22110|-43887
+São Pedro|q|2541|-18033|-42028
+São Pedro - Kwasa Nova|i|41|-12357|-61356
+São Pedro|q|3510|-24523|-48404
+Pedro Teixeira|a|1440|-7125|-35165
+Comunidade São Pedro|l|151|-1678|-48939
+São Pedro|a|1653|-9530|-36150
+São Pedro|o|303|867|-50125
+São Pedro|a|1698|-8997|-35296
+Sítio São Pedro|o|1293|-7286|-36082
+Sítio São Pedro 2|o|1293|-7292|-36087
+São Pedro|o|934|-3672|-38811
+São Pedro I|o|934|-3686|-38813
+São Pedro II|o|934|-3690|-38819
+Pedro Peixoto Vila Nova Aldeia|a|69|-10093|-67535
+Pedro Peixoto Vila Pia|a|69|-9890|-67434
+São Pedro|a|591|-4473|-44425
+Fazenda São Pedro|o|3139|-19355|-39884
+Sítio São Pedro|o|3139|-19463|-39916
+São Pedro|o|501|-5106|-43277
+São Pedro II|o|501|-5096|-43278
+São Pedro II|o|3611|-22251|-46996
+São Pedro|o|3048|-17811|-41552
+São Pedro|a|630|-6383|-46759
+Chácara São Pedro|o|3657|-22880|-49852
+São Pedro|o|473|-9141|-46672
+São Pedro 1|o|2611|-22501|-45396
+São Pedro|o|2389|-19649|-42186
+Condomínio São Pedro|a|320|-8852|-49561
+Bairro Pedrosos|o|3288|-22774|-46760
+Residencial São Pedro|o|3687|-21270|-50080
+São Pedro|a|436|-11674|-48279
+Vila Pedro Mourão|o|613|-4712|-46211
+São Pedro|o|232|-1559|-55536
+Vila São Pedro|o|232|-1563|-55517
+Comunidade São Pedro|o|212|-2249|-56066
+Pedroso|o|3692|-23819|-47299
+Fazenda Pedrosa|o|2220|-11009|-39094
+São Pedro|o|4197|-25235|-50917
+Sítio São Pedro|o|977|-3683|-39548
+São Pedro|o|4010|-25741|-53034
+São Pedro|o|713|-4877|-42128
+Lagoa do Pedro|o|1795|-10125|-37585
+Lagoa do Pedro II|o|1795|-10136|-37576
+São Pedro das Perobas|o|2950|-21389|-43592
+São Pedro da Barra|o|2271|-22184|-46492
+São Pedro I|o|4746|-30072|-51616
+São Pedro do Cajari|o|302|-457|-52079
+São Pedro|o|917|-4339|-38916
+São Pedro|o|5540|-16310|-50381
+Pedro Passos|o|919|-3036|-40127
+Pedro Passos I|o|919|-3039|-40121
+São Pedro|o|919|-3110|-40238
+São Pedro|a|1179|-5561|-36060
+São Pedro|o|1392|-6870|-37876
+São Pedro|o|1598|-8515|-35331
+Pedroso|o|2781|-22297|-46498
+São Pedro da Barra|o|2781|-22185|-46488
+São Pedro|o|793|-4361|-42770
+Sítio São Pedro|o|1299|-6411|-37785
+São Pedro|o|2515|-15059|-42817
+Pedrões|o|3498|-24684|-47750
+São Pedro|o|1014|-5570|-40888
+Sítio São Pedro|o|3693|-23908|-47855
+Pedro Leão|o|1806|-9829|-37445
+Fazenda São Pedro|o|1708|-9362|-35972
+Comunidade São Pedro|o|118|-5296|-60695
+Pedro Gonçalves|o|536|-2598|-43813
+Sítio São Pedro de Baixo|o|1332|-7301|-38103
+São Pedro|o|963|-3891|-40904
+São Pedro|o|990|-6454|-39422
+São Pedro I|o|990|-6455|-39424
+São Pedro II|o|990|-6451|-39418
+Vila São Pedro|o|990|-6470|-39444
+Vila São Pedro I|o|990|-6458|-39464
+São Pedro|o|456|-4208|-44393
+São Pedro|o|304|-507|-51782
+Sítio São Pedro|o|3873|-22609|-52165
+São Pedro de Baixo (ou Santa Rita)|o|2487|-20516|-42157
+São Pedro|o|1038|-5940|-40741
+São Pedro|o|2738|-15055|-42823
+Pedro Machado|o|3994|-25670|-49499
+São Pedro|o|3994|-25758|-49549
+São Pedro|o|703|-3284|-41911
+Fazenda São Pedro|o|2100|-10956|-39362
+São Pedro|o|3669|-23358|-48726
+Pedro Damas|o|4302|-23845|-49872
+São Pedro Km 50|o|170|-2750|-54900
+Sítio São Pedro|o|1058|-5652|-38886
+São Pedro|o|2297|-22021|-44807
+Vila São Pedro|o|3603|-24325|-47500
+Pedrosos|o|2810|-18613|-42450
+Assentamento Pedro Paulo 1|o|1521|-8651|-40618
+Assentamento Pedro Paulo 2|o|1521|-8565|-40620
+São Pedro da Pedra Bonita|o|2876|-19123|-41108
+Lagoa do Pedro|o|2131|-11594|-40683
+Pedrosos|o|1047|-7264|-40492
+São Pedro do Gavião I|o|1066|-3531|-39402
+São Pedro do Gavião II|o|1066|-3530|-39399
+São Pedro do Gavião III|o|1066|-3529|-39394
+São pedro do Gavião IV|o|1066|-3531|-39402
+São pedro do Gavião V|o|1066|-3530|-39399
+São pedro do Gavião VI|o|1066|-3529|-39395
+Comunidade São Pedro|o|67|-7863|-72994
+São Pedro|o|4237|-25734|-53400
+Morro São Pedro|o|4655|-29528|-51374
+São Pedro|o|970|-6744|-38800
+Pedro Palácios|o|3127|-19872|-40362
+Povoado São Pedro|o|1882|-12081|-42198
+Vila Pedro André|o|2454|-18584|-42242
+São Pedro|o|4591|-28052|-49439
+Assentamento São Pedro|o|530|-3340|-45731
+São Pedro|o|2128|-11892|-39824
+São Pedro|o|566|-3449|-42724
+São Pedro do Itimirim|o|2428|-18214|-42923
+São Pedro dos Borges|o|2428|-18273|-42914
+São Pedro|o|4831|-28603|-54065
+Centro do Pedro Vitorino a Luiz Rocha|o|529|-5524|-44071
+Fazenda São Pedro|o|1733|-9853|-35987
+Sítio Pedro|o|1311|-6915|-35282
+São Pedro|o|451|-4232|-43387
+Vila Pedro|o|5036|-30472|-51546
+Vila Pedro Marques de Melo|o|1314|-6624|-35978
+São Pedro|o|2778|-20427|-42775
+São Pedro|o|2899|-20952|-42512
+São Pedro|o|399|-7929|-48089
+Sítio São Pedro|o|1446|-6844|-35704
+São Pedro|o|3621|-22956|-45872
+Assentamento São Pedro|o|5424|-13830|-46574
+São Pedro|o|5471|-13097|-48821
+São Pedro|o|4679|-28909|-52998
+São Pedro|o|1823|-10195|-36869
+Vila São Pedro|o|5513|-17259|-52724
+Pedro Gonçalves|o|1774|-10698|-36977
+Pedrolândia|o|5447|-16510|-50949
+São Pedro de Feliz|o|4852|-27354|-52205

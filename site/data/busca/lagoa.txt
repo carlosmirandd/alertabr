@@ -1,0 +1,703 @@
+Lagoa Azul|b|1163|-5724|-35259|55607
+Lagoa Redonda|b|949|-3825|-38460|30410
+Lagoa|b|3242|-22972|-43209|18676
+Lagoa Nova|b|1163|-5825|-35212|35725
+Lagoa|b|2309|-19810|-44000|7831
+Lagoa Grande|b|1957|-12248|-38940|8738
+Lagoa do Mato|b|1162|-5205|-37360|11218
+Lagoa Salgada|b|1957|-12265|-38912|7032
+Lagoa Seca|b|1163|-5807|-35211|5628
+Lagoa|b|4398|-27605|-48473|5052
+Lagoa Seca|b|989|-7248|-39320|6349
+Lagoa das Flores|b|2239|-14828|-40793|5383
+Lagoa|b|16|-8776|-63864|4592
+Lagoão|b|4158|-26468|-52008|9155
+Lagoa Pequena|b|4398|-27660|-48478|3183
+Lagoa de Carapebus|b|3166|-20224|-40219|3157
+Lagoa Jacaraípe|b|3166|-20129|-40209|2801
+Lagoão|b|4329|-28963|-49497|4515
+Lagoa Azul|b|5219|-15636|-55998|1950
+Lagoa|b|3211|-22388|-41843|2499
+Residencial Lagoa|b|2315|-19935|-44210|2091
+Lagoa do Sapo|b|3209|-22648|-43665|3181
+Lagoa|b|4064|-25501|-50666|3497
+Lagoa do Banana|b|934|-3639|-38751|1548
+Lagoa Azul|b|303|17|-51168|1380
+Lagoa Grande|b|2804|-18601|-46519|1940
+Lagoa Azul|b|2630|-18978|-49487|2260
+Lagoa do Toco|b|1045|-4923|-37973|2435
+Lagoa Santa|b|2558|-18838|-41977|1541
+Lagoa da Prata|b|817|-2966|-41786|1763
+Alto da Lagoa|b|4064|-25487|-50669|2120
+Conjunto Lagoa|b|2309|-19868|-43998|541
+Lagoa do Meio|b|3139|-19374|-40063|1327
+Lagoa Nova|b|1628|-7834|-35774|1680
+Centro Lagoa|b|5058|-29985|-50140|1505
+Lagoa de Dentro|b|1293|-7200|-35956|725
+Lagoa Funda|b|3125|-20652|-40502|972
+Morro da Lagoa|b|3173|-20497|-40365|518
+Lagoa do Tigre Norte|b|1014|-5529|-40786|1273
+Recanto da Lagoa|b|5058|-30002|-50158|827
+Lagoa da Serra|b|4329|-28950|-49432|685
+Lagoa|b|821|-8133|-41143|1064
+Lagoa|b|564|-5509|-43207|875
+Lagoa do Tigre Sul|b|1014|-5537|-40789|793
+Lagoa I|b|5280|-15823|-54403|736
+Lagoa|b|4959|-30249|-54935|635
+Lagoa Azul II|b|2630|-18998|-49493|403
+Lagoa|b|3314|-23244|-46632|248
+Lagoa II|b|5280|-15822|-54397|379
+da Lagoa|b|4611|-29802|-55802|255
+Lagoa dos Porcos|b|934|-3763|-38698|139
+Lagoa da Mata|b|2456|-19506|-42610|167
+Lagoa Bela|b|4773|-29019|-51196|182
+Lagoa Seca|b|967|-6341|-39308|89
+das Lagoas|b|4599|-26880|-49819|247
+Lagoa|b|4406|-26896|-48918|86
+Lagoa da Pampulha|b|2309|-19851|-43985
+Lagoa da Conceição|d|4398|-27604|-48464
+Lagoa do Bauzinho|d|5520|-17970|-50492
+Lagoa das Mercês|d|978|-3158|-39601
+Lagoa do Juvenal|d|995|-4028|-38974
+Lagoa do Barro|d|1477|-7769|-40368
+Lagoa das Pedras|d|940|-5420|-40776
+Lagoa Grande|d|1045|-4687|-38215
+Lagoa do Carneiro|d|893|-3040|-40053
+Lagoa Grande|d|1007|-5170|-38602
+Lagoa de Santo Antônio|d|2819|-19570|-44034
+Lagoa de São José|d|1487|-9266|-36705
+Lagoa Grande|d|899|-3242|-39732
+Lagoa Clara|d|2064|-13408|-42682
+Lagoa Redonda|d|2021|-11197|-38013
+Lagoa Azul|d|3656|-21705|-50835
+Lagoa Branca|d|3390|-21893|-47036
+Lagoa de São João|d|904|-4400|-38741
+Lagoa Grande|d|1907|-15308|-41398
+Lagoa dos Pires|d|2221
+Lagoa Nova|d|1055|-5579|-39582
+Lagoa do Barro|d|914|-4350|-38544
+Lagoa Grande|d|914|-4325|-38670
+Lagoa Grande de Minas Novas|d|2726|-17415|-42532
+Lagoa do Mato|d|981|-4649|-39676
+Lagoa da Cruz|d|942|-4381|-40884
+Lagoa de Fora|d|1521|-8550|-40484
+Lagoa dos Crioulos|d|1047|-7248|-40382
+Lagoa Grande|d|1977|-11611|-42108
+Lagoa Preta|d|2219|-15184|-41607
+Lagoa Bonita|d|5131|-22267|-54225
+Lagoa do Souza|d|1564|-8678|-35957
+Lagoa de João Carlos|d|1529|-7879|-35860
+Lagoa Funda|d|1866|-11747|-41826
+Lagoa do Boi|d|1866|-11910|-41746
+Lagoa do Barro|d|969|-4846|-40840
+Lagoa Funda|d|1773|-10012|-36960
+Lagoa da Estiva|d|4323|-27748|-51026
+Lagoa Bonita|d|2451|-19109|-44211
+Lagoa da Cruz|d|1595|-7713|-37919
+Lagoa de Baixo|d|2900|-16289|-42426
+Lagoa de Pau|d|2638|-19562|-42710
+Lagoa da Mata|p|882|-4924|-42681
+Lagoa Formosa|p|2239|-15220|-40991
+Lagoa José Luiz|p|2239|-15032|-40957
+Lagoa do Boi|p|2239|-14945|-40926
+Lagoa Verde|p|539|-5433|-47470
+Lagoa|p|2044|-9488|-40616
+Lagoa Verde|p|2044|-9345|-40306
+Lagoa de Pedras|p|2044|-9334|-40243
+Lagoa Seca|p|1652|-9881|-36542
+Lagoa d'Água 2|p|1652|-9651|-36651
+Lagoa Encantada|p|1990|-14621|-39141
+Lagoa da Viúva|p|3139|-19519|-39762
+Lagoa|q|2162|-12855|-38444
+Lagoa das Pedras dos Rodrigues|p|978|-3472|-39432
+Lagoa da Pedra|p|2120|-9462|-38113
+Lagoa do Rancho|p|2120|-9548|-38407
+Lagoa Perto|p|469|-4284|-44800
+Lagoa Redonda|p|967|-6381|-39201
+Lagoa Redonda II|p|967|-6283|-39225
+Lagoa do Santo Antônio|p|2793|-17142|-46822
+Lagoa do Fernando 1|p|1535|-8158|-35589
+Lagoa de Dentro 1|p|1477|-7660|-40507
+Lagoa do Santana|p|1039|-4979|-38653
+Lagoa da Floresta|p|475|-5488|-44992
+Lagoa do Angico|p|475|-5254|-45154
+Lagoa do Socorro|p|475|-5180|-45196
+Lagoa dos Bitonhos|p|1064|-3656|-41006
+Lagoa Nova|p|1152|-5943|-35392
+Lagoa do Sítio|p|1152|-5999|-35498
+Lagoa dos Espinheiros|p|1152|-5890|-35512
+Lagoa dos Félix|p|826|-7011|-41550
+Lagoa Cercada|p|1041|-5318|-39564
+Lagoa da Chave|p|1483|-8356|-36486
+Lagoa Grande|p|1103|-5637|-35386
+Lagoa do Mato|p|903|-4592|-37635
+Lagoa do Pedro|p|903|-4650|-37989
+Lagoa do Peixe|p|2196|-10425|-40173
+Lagoa do Alegre|p|1916|-9104|-41690
+Lagoa Rasa|p|1900|-10512|-40450
+Lagoa do Porco|p|1900|-10337|-40620
+Lagoa Funda|p|1045|-4804|-38404
+Lagoa da Várzea|p|1045|-5031|-38135
+Lagoa Funda|p|1883|-14102|-41665
+Lagoa de Algodão|p|1883|-14135|-41673
+Lagoa do São João|p|1883|-14157|-41974
+Lagoa do Caldeirão|p|1716|-9508|-36552
+Lagoa do Canto|p|1716|-9378|-36712
+Lagoa do Exú|p|1716|-9435|-36719
+Lagoa do Rancho|p|1716|-9449|-36691
+Lagoa dos Estrelas|p|1452|-6722|-38311
+Lagoa da Vaca|p|1628|-7860|-35808
+Lagoa da Cruz|p|830|-4458|-41698
+Lagoa das Carnaúbas|p|1007|-5075|-38590
+Lagoa do Canto|p|1007|-4570|-38293
+Lagoa do Eufrazino|p|1062|-5838|-39931
+Lagoa do Tanque|p|1953|-10613|-39035
+Lagoa Andada|p|1953|-10634|-38982
+Lagoa do Costa|p|1953|-10601|-39022
+Lagoa do Guedes|p|1953|-10519|-38869
+Lagoa|p|966|-6478|-38609
+Sítio Lagoa dos Milhomes|p|966|-6274|-38609
+Lagoa do Barro|p|1074|-3472|-41126
+Lagoa das Almécegas|p|1065|-3335|-39197
+Lagoa Vermelha|p|1567|-7730|-35458
+Lagoa do Mato|p|1052|-3602|-39101
+Lagoa Funda|p|918|-4277|-38061
+Lagoa Queimada|p|918|-4482|-38278
+Lagoa das Porteiras|p|918|-4383|-37936
+Lagoa de Dentro|p|918|-4295|-37995
+Lagoa do Arroz|p|918|-4546|-38114
+Lagoa dos Cabrinhas|p|659|-2774|-42396
+Lagoa de Fora|p|1892|-13860|-42445
+Lagoa do Mato|p|921|-7544|-39024
+Lagoa do Mato 2|p|921|-7538|-39009
+Lagoa do Mato I|p|921|-7539|-39026
+Lagoa do Félix|p|1440|-6954|-35250
+Lagoa dos Filós|p|920|-4782|-39862
+Lagoa de Pedra|p|1492|-8052|-36291
+Lagoa da Porta|p|2220|-11064|-38663
+Lagoa dos Quatis|p|2220|-11027|-39001
+Lagoa da Lage|p|1852|-11053|-39182
+Lagoa da Anta|p|1852|-11103|-39062
+Lagoa da Jurema|p|1852|-11109|-38992
+Lagoa do Boi|p|1852|-11098|-38994
+Lagoa do Curral|p|1852|-11261|-38970
+Lagoa do Mandacaru|p|2086|-10443|-39410
+Lagoa das Pedras|p|2086|-10622|-39345
+Lagoa de Cima|p|2086|-10591|-39417
+Lagoa do Meio|p|2086|-10625|-39394
+Lagoa do Saco|p|2086|-10536|-39282
+Lagoa da Camisa|q|1957|-12148|-38989
+Lagoa Suja|q|1957|-12126|-38979
+Lagoa da Negra|q|1957|-12074|-39006
+Lagoa Nova|p|2035|-13519|-40075
+Lagoa de Daniel|p|2060|-13866|-41930
+Lagoa Comprida|p|2060|-13833|-41893
+Lagoa Seca|p|548|-4901|-45136
+Lagoa do Sindó|p|548|-4859|-45281
+Lagoa do Piripiri|p|774|-4842|-42675
+Lagoa do Silvano|p|958|-4202|-40781
+Lagoa dos Mendoça|p|958|-4160|-40721
+Lagoa Seca|p|1821|-10783|-37745
+Lagoa Bonita|p|1795|-10207|-37586
+Lagoa Seca|p|745|-3755|-42172
+Lagoa da Caiçara|p|745|-3878|-42102
+Lagoa do Canto|p|872|-9070|-42663
+Lagoa Escura|p|2168|-11196|-39246
+Lagoa das Cabras|p|2168|-11155|-39333
+Lagoa Redonda|p|1951|-11943|-38001
+Lagoa da Gameleira|p|1908|-10669|-39422
+Lagoa das Moças|p|1908|-10595|-39751
+Lagoa do Curral|p|1908|-10622|-39448
+Lagoa Escondida|p|2040|-10085|-38161
+Lagoa do Inácio|p|2040|-10291|-38422
+Lagoa do Mato|p|2040|-10088|-38132
+Lagoa do Mato do Sertão|p|2040|-10026|-38544
+Lagoa Comprida|p|1488|-7783|-35482
+Sítio Lagoa de Negro|p|1488|-7832|-35685
+Lagoa 2|p|1748|-9981|-36415
+Lagoa do Sucuruju|p|823|-4473|-41591
+Lagoa da Pedra|p|2125|-9749|-42831
+Lagoa de Cima|p|2125|-9441|-43632
+Lagoa do Padre|p|2125|-9934|-42900
+Lagoa do Pontal|p|2125|-9502|-43712
+Lagoa de Cima|n|3191|-21756|-41523
+Lagoa Feia|q|3191|-21969|-41475
+Lagoa Grande|p|1681|-9861|-36786
+Lagoa Grande Jatobá|p|1681|-9759|-36750
+Lagoa Grande das Paulinas|p|1681|-9773|-36825
+Lagoa Seca 2|p|2158|-11475|-37991
+Lagoa de Baixo|p|2158|-11586|-37888
+Lagoa Limpa|p|1165|-6433|-35447
+Lagoa Seca|p|1165|-6467|-35462
+Lagoa dos Índios|q|303|10|-51121
+Lagoa Branca|p|1991|-11622|-38371
+Lagoa|p|1991|-11898|-38273
+Lagoa dos Pinheiros|p|486|-3656|-42848
+Lagoa Nova|p|624|-5498|-44424
+Lagoa da Serra|p|624|-5830|-44459
+Lagoa Nova|p|2088|-11765|-41153
+Lagoa do Cazuza|p|2088|-11618|-41453
+Lagoa Seca|p|919|-2997|-40172
+Lagoa Grande|p|3041|-15821|-42181
+Lagoa do Sal|p|1233|-5151|-35540
+Lagoa do Meio|p|2021|-11083|-38101
+Lagoa Vermelha I|p|985|-4922|-37804
+Lagoa Vermelha II|p|985|-4921|-37804
+Lagoa Seca|p|1743|-9882|-36541
+Lagoa do Monteiro|p|943|-2916|-40374
+Sítio Lagoa de Pedra|p|1321|-7012|-35893
+Lagoa da Redenção|p|1899|-9686|-43341
+Lagoa do Arroz|p|1899|-9487|-43141
+Lagoa do Nolasco|p|1923|-10479|-38377
+Lagoa do Caminho|p|582|-5400|-43630
+Lagoa do Zinca|p|582|-5433|-43615
+Lagoa de João Gomes|n|1293|-7173|-35991
+Lagoa das Pedras|p|785|-3072|-41381
+Lagoa do Barro|p|785|-3012|-41503
+Lagoa do Camelo|p|785|-3055|-41314
+Lagoa da Cobra|p|1739|-9604|-37393
+Recanto da Lagoa|n|2315|-20018|-44122
+Lagoa da Pedra|i|1590|-9006|-40294
+Residencial Lagoa de Pedra / Nina Liberato|n|1509|-8271|-36034
+Lagoa do Riacho Salgado|p|1804|-9964|-37706
+Lagoa das Pedras|p|1014|-5677|-40748
+Lagoa do Alto|p|986|-7636|-39266
+Lagoa Funda|p|1556|-7851|-35550
+Lagoa do Arroz|q|2239|-14771|-40916
+Lagoa de Maria Clemência|q|2239|-14783|-40960
+Lagoa de Melquíades|q|2239|-15272|-41049
+Lagoa dos Patos|q|2239|-14713|-40708
+Fazenda Lagoa dos Patos|q|2239|-14723|-40733
+Lagoa Torta dos Pretos|q|2239|-14840|-40884
+Lagoa da Pedra|q|2239|-14737|-40712
+Lagoa de Vitorino|q|2239|-14730|-40864
+Lagoa do Vitorino|q|2239|-14708|-40862
+Lagoa de Areia|p|1537|-8476|-37517
+Lagoa das Lontras|p|3218|-22534|-43483
+Lagoa Preta|p|2118|-10637|-37904
+Lagoa Comprida|p|466|-4986|-45848
+Lagoa Grande|p|466|-5165|-46008
+Lagoa do Cocal|p|466|-5079|-45917
+Lagoa do Mairi|p|2143|-10846|-39623
+Lagoa das Bestas|i|934|-3750|-38724
+Lagoa das Bestas / Tapeba 1|i|934|-3743|-38730
+Lagoa Redonda|p|1806|-9968|-37598
+Lagoa do Mato|p|1806|-9892|-37363
+Lagoa do Rancho|p|1806|-9980|-37432
+Lagoa João de Sá|p|996|-3207|-40288
+Lagoa Torta|p|1840|-14601|-41094
+Lagoa Nova|p|1907|-15209|-41308
+Lagoa do Timóteo|p|1907|-15212|-41245
+Lagoa da Ema|p|2144|-10679|-39124
+Lagoa do Barro|p|2144|-10910|-39136
+Lagoa do Fechado|p|2144|-10818|-39165
+Lagoa do Junco|p|2144|-10805|-39045
+Lagoa dos Cágados|p|2144|-10761|-39076
+Lagoa Nova|p|1674|-9609|-36794
+Lagoa da Angélica|p|1674|-9709|-36771
+Lagoa da Cruz|p|1674|-9654|-36757
+Lagoa do Algodão|p|1674|-9628|-36716
+Lagoa de Praia|p|1405|-6799|-34919
+Lagoa Comprida|p|1015|-4608|-38452
+Lagoa Nova|p|1015|-4443|-38576
+Lagoa do Velho|p|1015|-4497|-38493
+Lagoa Redonda|p|1972|-12984|-40127
+Lagoa de Dentro|p|2082|-11270|-40852
+Lagoa do Braga|p|2082|-11422|-40374
+Lagoa Velha|p|1902|-11829|-41641
+Lagoa Grande dos Basílios 2|p|1683|-9616|-36674
+Lagoa de Caldeirão|p|1683|-9508|-36553
+Lagoa do Capim|p|1683|-9516|-36565
+Lagoa do Félix|p|1683|-9580|-36673
+Lagoa da Pedra|p|1717|-9674|-37374
+Lagoa da Sela|p|1717|-9641|-37307
+Lagoa Grande|p|1749|-9824|-37014
+Lagoa do Mato|p|1160|-6141|-35365
+Lagoa do Morro|p|2133|-14573|-40553
+Lagoa do Terto|p|2133|-14678|-40574
+Lagoa dos Macacos|p|2133|-14682|-40527
+Lagoa Dantas|p|914|-4368|-38695
+Lagoa Nova|p|914|-4353|-38569
+Lagoa Rasa|p|1646|-7882|-35926
+Lagoa Nova|p|1726|-9425|-37717
+Lagoa do Gado|p|489|-5798|-43961
+Lagoa Doce|p|2110|-11483|-38397
+Lagoa dos Crentes|p|594|-3843|-45185
+Lagoa do Félix|p|1355|-6962|-35264
+Lagoa de Santa Cruz|p|1703|-9126|-37770
+Lagoa Comprida|p|1684|-10125|-36612
+Lagoa Grande|p|1684|-10237|-36695
+Lagoa do Canto|p|2216|-11488|-38911
+Lagoa Nova|n|3570|-22655|-47413
+Lagoa da Casca|p|1042|-5131|-37929
+Lagoa da Cruz|p|1394|-7712|-37922
+Lagoa de São João|p|1394|-7755|-37956
+Lagoa dos Três Irmãos 1|p|1597|-8031|-35918
+Sítio Lagoa do Barro|p|1514|-8183|-35490
+Lagoa do Caroá 2|p|1527|-7904|-37731
+Lagoa do Mato|p|1753|-10210|-36989
+Lagoa Funda|p|1730|-10149|-36802
+Lagoa Funda|p|1016|-6369|-38988
+Lagoa do Caroá|p|1506|-7903|-37730
+Lagoa Grande|p|1747|-9598|-36539
+Lagoa Grande|p|2184|-11057|-41654
+Lagoa Nova|p|2184|-11190|-41915
+Lagoa do Canto|p|1870|-15106|-41231
+Lagoa Suja|p|1870|-15034|-41138
+Lagoa Grande|p|1044|-4181|-40636
+Lagoa Grande Jatobá|p|1694|-9760|-36745
+Lagoa da Pedra|p|1694|-9765|-36722
+Lagoa da Lúcia|p|620|-3249|-43706
+Lagoa da Caiçara|p|2200|-12023|-39484
+Lagoa do Cipó|p|1858|-12084|-40201
+Lagoa do Mamão|p|1858|-12047|-40189
+Lagoa do Salitre|q|2044|-9489|-40616
+Lagoa Dourada|p|1955|-10646|-38248
+Lagoa Seca|p|947|-6827|-39599
+Lagoa Azul|n|3544|-23254|-45973
+Lagoa do Agostinho|p|1893|-11777|-41520
+Lagoa Queimada|p|2207|-11930|-41827
+Lagoa|p|675|-6380|-42846
+Lagoa Cavada|n|1652|-9729|-36715
+Lagoa do Coco|p|544|-5199|-45683
+Lagoa do Leite|p|1984|-11636|-41859
+Lagoa Comprida|p|1212|-5933|-35804
+Lagoa d'Água|p|1810|-10570|-37410
+Lagoa Bonita|p|596|-4781|-44824
+Lagoa Velha|p|596|-4791|-44668
+Sítio Lagoa do Jatobá|p|1040|-6061|-39070
+Lagoa do Inácio|p|1066|-3445|-39432
+Lagoa Bonita|p|2230|-12041|-40968
+Lagoa Seca|p|1124|-5133|-36356
+Lagoa do Negro|p|1965|-9257|-38460
+Sítio da Lagoa|p|1965|-9265|-38283
+Lagoa dos Patos|q|2057|-12894|-38304
+Lagoa da Cruz|p|1867|-11555|-39133
+Lagoa do Exú|p|1677|-9438|-36724
+Lagoa da Areia 2|p|1677|-9465|-36746
+Lagoa da Areia dos Marianos|p|1677|-9365|-36720
+Lagoa da Serra 2|p|1677|-9466|-36765
+Lagoa do Canto|p|1677|-9379|-36713
+Lagoa de Dionísio|p|1983|-12460|-42225
+Sítio Lagoa de Dentro 1|p|1335|-6598|-35318
+Lagoa do Roçado|p|1791|-10078|-37469
+Lagoa Nova|p|619|-4934|-44410
+Lagoa da Caridade|p|877|-7668|-42162
+Lagoa do Oscar|p|1942|-12224|-44069
+Lagoa da Jurema|p|2050|-14149|-42043
+Lagoa do Limoeiro|p|2205|-10268|-38137
+Lagoa do Barro|p|1830|-10650|-38005
+Lagoa do Peixe|p|1863|-11945|-42032
+Lagoa das Pedras|p|2233|-11542|-40059
+Sítio Lagoa dos Patos|p|1564|-8666|-35921
+Lagoa do Meio|p|2529|-18766|-45069
+Lagoa de Ouro|p|528|-5455|-44157
+Lagoa dos Porcos|p|2123|-10115|-37996
+Lagoa Clara|p|1857|-12659|-44396
+Lagoa da Macamba|p|1876|-12684|-42002
+Lagoa Redonda|p|540|-5144|-45658
+Lagoa do Coco|p|540|-5048|-45349
+Lagoa do Encontro|p|540|-5049|-45396
+Lagoa dos Ciganos|p|462|-3482|-43081
+Lagoa Verde|p|2041|-13212|-39555
+Lagoa Seca|p|871|-5826|-42732
+Lagoa do Canto|p|871|-5710|-42853
+Lagoa do Outeiro 1|p|1493|-7758|-35386
+Lagoa do Angico|p|2226|-10536|-41287
+Lagoa Pé do Morro|p|2121|-11917|-39608
+Lagoa do Curral|p|2121|-11839|-39666
+Lagoa da Pedra|p|1510|-7811|-35733
+Lagoa dos Prates|p|1906|-14435|-42892
+Lagoa das Pedras|p|901|-3898|-39424
+Sítio Lagoa do Gonçalo|p|1384|-7320|-35263
+Lagoa do Serrote|p|1184|-5577|-35692
+Lagoa Nova|p|1882|-12042|-42525
+Lagoa de Dentro|p|1882|-11956|-42574
+Lagoa dos Pretos|q|501|-4692|-43350
+Lagoa das Covas|p|734|-10230|-44240
+Lagoa do Peixe|p|905|-4805|-40826
+Lagoa dos Bois|p|905|-4713|-40757
+Lagoa d'Água de São Francisco|p|1879|-13376|-42461
+Lagoa d'Água dos Costa|p|1879|-13340|-42554
+Lagoa do Capunga|p|1790|-10580|-37315
+Lagoa Primeira|p|1773|-9984|-37067
+Lagoa Rasa|p|1773|-10040|-37349
+Lagoa do Porco|p|1773|-9979|-37195
+Lagoa Limpa|p|1187|-6105|-35607
+Lagoa das Figuras|p|1187|-6123|-35630
+Lagoa Nova|p|803|-5465|-42871
+Lagoa das Flores|p|1910|-11698|-39762
+Lagoa da Fazenda|p|2760|-15303|-41706
+Lagoa do Barro|p|2109|-10368|-38389
+Lagoa|p|2816|-22290|-45417
+Lagoa Grande|p|733|-8748|-43947
+Lagoa São Salvador|p|329|-5647|-47737
+Lagoa Queimada|p|2167|-13347|-39875
+Lagoa Grande|p|718|-9370|-43292
+Lagoa do Mato|p|718|-9315|-43342
+Centro da Lagoa|p|526|-4990|-44250
+Lagoa da Barbada|p|1021|-4698|-38006
+Lagoa do Feijão Manso|p|1021|-4676|-37977
+Lagoa Azeda|p|1690|-9966|-35976
+Lagoa do Veado|p|1794|-10320|-37412
+Lagoa|p|1644|-7979|-39081
+Lagoa do Romão|p|405|-11840|-48393
+Lagoa|p|651|-7914|-45609
+Lagoa da Cruz|p|1920|-13135|-42290
+Lagoa Seca|p|566|-3470|-42792
+Lagoa das Caraibas|p|566|-3414|-42868
+Lagoa dos Índios|q|308|-5|-51122
+Lagoa do Leme|q|508|-4588|-43954
+Lagoa do Costa|q|508|-4845|-44064
+Lagoa Nova|p|1156|-6080|-37932
+Lagoa Seca|n|5446|-18466|-49227
+Lagoa Redonda|p|1803|-10665|-36779
+Lagoa|p|5364|-15810|-46892
+Lagoa da Palha|p|1144|-6211|-35489
+Lagoa da Serra|p|543|-5830|-44457
+Lagoa das Ovelhas|p|1707|-9607|-37272
+Lagoa do Buraco|p|739|-9354|-42596
+Lagoa de Santo Antônio|q|2793|-17148|-46829
+Lagoa da Veada|p|560|-4686|-45558
+Lagoa do Jenipapo|p|560|-4695|-45576
+Lagoa Seca|p|1786|-10683|-37556
+Lagoa da Cruz|p|3927|-25891|-50219
+Lagoa do Chico|p|1143|-6371|-35616
+Lagoa de Cruz|p|1595|-7647|-37832
+Lagoa do Félix|p|1311|-6952|-35260
+Lagoa Grande|i|475|-5665|-45446
+Lagoa Grande II|i|475|-5663|-45450
+Lagoa do Mato|n|1152|-5872|-35450
+Lagoa Cercada|p|727|-8210|-43617
+Lagoa do Timbó|q|2034|-11259|-40464
+Lagoa|q|2034|-11002|-40754
+Lagoa dos Negros|p|879|-7007|-41364
+Lagoa de Santo Antônio|p|2649|-19259|-44011
+Lagoa do Ramo|q|902|-4026|-38464
+Lagoa do Curralinho|q|2201|-11725|-38946
+Lagoa dos Cavalos|p|1217|-6070|-35613
+Loteamento Lagoa do Cosmo|n|1103|-5574|-35405
+Lagoa|n|913|-7279|-39291
+Lagoa de Fora|p|1213|-5917|-35586
+Lagoa do Canto|p|1213|-5861|-35627
+Lagoa de Jucá|p|1247|-7688|-35997
+Lagoa Nova|q|2000|-11340|-41745
+Lagoa da Pedra|q|2000|-11309|-41861
+Lagoa do Zeca|q|2000|-11302|-41845
+Lagoa Azul|n|3492|-23842|-47093
+Residencial Lagoa Verde de Ibiúna|n|3492|-23650|-47259
+Fazenda Lagoa|n|5535|-15912|-48287
+Lagoa Branca|q|1900|-10291|-40752
+Lagoa Comprida|i|533|-5862|-45855
+Lagoa da Pedra|i|533|-5857|-45914
+Lagoa Grande|q|2641|-15714|-43334
+Recanto da Lagoa|n|2534|-20545|-45628
+Lagoa do Meio|n|893|-2827|-40235
+Lagoa Grande|n|3435|-23856|-46796
+Lagoa do Peixe|q|1874|-13360|-43380
+Lagoa das Piranhas|q|1874|-13182|-43471
+Lagoa Grande|q|1874|-13277|-43405
+Lagoa dos Bois|q|2642|-15667|-44527
+Lagoa|i|1588|-8340|-36738
+Lagoa 2|i|1588|-8341|-36742
+Lagoa Seca|i|1953|-10401|-38766
+Lagoa de Cima|p|850|-9061|-43023
+Lagoa do Arroz|p|799|-9730|-43928
+Lagoa de Baixo|p|758|-9327|-43720
+Lagoa do Baixão|p|758|-9329|-43693
+Lagoa Seca|p|845|-6948|-41486
+Lagoa dos Marcelinos|p|845|-6935|-41484
+Lagoa do Cajueiro|p|696|-6841|-41227
+Lagoa do Carão|p|1815|-10610|-37265
+Lagoa do Mato|q|1892|-13727|-42363
+Lagoa da Cobra|q|1892|-13677|-42417
+Lagoa da Rocha|q|1892|-14058|-42482
+Lagoa do Meio|q|1892|-14127|-42373
+Lagoa da Prata|q|2956|-15978|-45034
+Lagoa do Pau|n|1673|-10120|-36111
+Lagoa de João|q|2134|-14528|-40565
+Lagoa da Pedra|q|2483|-18238|-43608
+Lagoa da Boa Vista|n|2194|-12277|-41797
+Lagoa do Baixão|q|2194|-12630|-41874
+Lagoa dos Tamborins|p|1820|-10458|-37324
+Lagoa do Leite|q|2060|-13778|-42037
+Lagoa dos Couros|q|2060|-13755|-42119
+Lagoa Primeira 2|q|1487|-9163|-36731
+Lagoa Primeira|q|1487|-9161|-36738
+Lagoa Primeira 3|q|1487|-9163|-36713
+Lagoa Comprida|q|1487|-9196|-36807
+Lagoa da Pedra|q|1487|-9279|-36613
+Sítio Lagoa Comprida|q|1487|-9247|-36786
+Sítio Lagoa da Pedra|q|1487|-9253|-36587
+Conjunto Lagoa da Esperança|p|1174|-6254|-35399
+Sítio Lagoa da Jurema|q|1566|-8651|-36348
+Lagoa do Encanto|q|872|-9242|-42768
+Lagoa dos Martins|q|872|-9230|-42783
+Lagoa Grande|q|872|-9276|-42735
+Lagoa da Firmeza|q|872|-9282|-42826
+Lagoa das Emas|q|872|-9234|-42774
+Lagoa do Calango|q|872|-9324|-42719
+Lagoa dos Meninos|q|872|-9200|-42725
+Lagoa de Dentro|q|872|-9325|-42754
+Lagoa do Cipó|q|872|-9234|-42727
+Lagoa do Ne|q|872|-9090|-42770
+Lagoa dos Bois|q|872|-9221|-42685
+Lagoa|q|2340|-20214|-44097
+Lagoa de Barro|q|2639|-15223|-43325
+Lagoa da Roça|q|1908|-10761|-39510
+Lagoa da Baixa|q|1908|-10739|-39471
+Lagoa Cercada|q|1520|-8023|-37674
+Lagoa do Capim 1|q|1520|-7999|-37619
+Lagoa do Capim 2|q|1520|-7987|-37615
+Lagoa do Capim 3|q|1520|-7979|-37611
+Lagoa do Capim|q|1520|-7984|-37616
+Sítio Lagoa Cercada|q|1520|-8015|-37677
+Lagoa Comprida|i|460|-5057|-46557
+Lagoa Quieta|i|460|-5359|-46626
+Lagoa Torta e Barro Branco|i|460|-5283|-46726
+Lagoa de Dentro|i|460|-5376|-46493
+Lagoa do Manezinho|i|460|-5183|-46580
+Lagoa d'Água|p|809|-5915|-42500
+Lagoa Seca|n|3267|-21500|-51032
+Lagoa do Mato|n|919|-3051|-40191
+Lagoa Seca|n|3041|-15820|-42153
+Lagoa do Bento 2|q|1546|-8858|-37365
+Sítio Lagoa Barro|q|1546|-9049|-37171
+Lagoa do Bento 1|q|1546|-8872|-37371
+Lagoa do Bento|q|1546|-8855|-37368
+Lagoa|q|589|-3307|-45279
+Lagoa Mirim|q|589|-3307|-45278
+Lagoa do Mariano|q|564|-5301|-43456
+Sítio Lagoa Rasa|q|1299|-6313|-37656
+Lagoa Branca|i|1496|-8519|-39427
+Lagoa do Jacaré|q|2117|-12798|-43234
+Lagoa do Bento|q|1641|-8758|-37338
+Lagoa de Dentro|q|1014|-5701|-40802
+Lagoa de Dentro 1|q|1014|-5703|-40801
+Lagoa de Dentro 2|q|1014|-5703|-40805
+Lagoa de Dentro 3|q|1014|-5706|-40800
+Lagoa Nova|a|2239|-15005|-41010
+Lagoa do Caldeirão|a|2239|-15329|-41019
+Lagoa do Poço|n|1121|-6297|-35223
+Lagoa do Peixe ou Puiú|i|1537|-8601|-37458
+Lagoa Cocalinho|i|466|-5196|-46205
+Lagoa Vermelha|i|466|-5024|-46093
+Lagoa da Serra|a|934|-3831|-38964
+Lagoa da Volta|n|1806|-9897|-37415
+Lagoa da Serra|q|689|-3959|-42165
+Lagoa Grande|q|2769|-17245|-42081
+Lagoa do Gaudêncio|q|2056|-11485|-41795
+Lagoa dos Patos|q|2056|-11490|-41869
+Lagoa de Maria Clemência|q|1840|-14779|-40964
+Lagoa Torta dos Pretos|q|1840|-14720|-41060
+Lagoa do Meio|q|2043|-11156|-41439
+Lagoa dos Lundus|q|2043|-11157|-41469
+Lagoa do Barro|q|2043|-11270|-41519
+Lagoa do Rozeno|q|2043|-11086|-41470
+Lagoa Azul|i|5280|-15349|-53898
+Lagoa Encantada|i|5280|-15364|-53942
+Lagoa do Pires|n|2221|-10014|-39496
+Lagoa das Melancias|q|1015|-4417|-38410
+Lagoa das Pedras|q|1060|-4769|-40320
+Lagoa do Pé Leve|n|1695|-9762|-36557
+Lagoa do Zeca|q|1902|-11656|-41657
+Lagoa|i|146|3972|-60599
+Lagoa do Tabuleiro|q|1749|-9942|-36877
+Lagoa do Maracá|q|304|-294|-51659
+Lagoa|n|3297|-23489|-47020
+Lagoa do Junco|q|1805|-10928|-38197
+Lagoa Santa|q|2030|-13671|-39198
+Lagoa da Serra|n|2634|-19400|-43807
+Lagoa Seca|q|2114|-14242|-43050
+Lagoa do Canudo|q|2114|-14073|-43250
+Lagoa Bonita|n|3437|-22479|-47163
+Residencial Lagoa Bonita I|n|3437|-22490|-47168
+Residencial Lagoa Bonita III|n|3437|-22505|-47184
+Lagoa dos Bois|q|2100|-10865|-39443
+Lagoa da Cruz|q|2100|-10855|-39463
+Lagoa da Salina|q|2100|-10844|-39449
+Lagoa das Pedras|q|1650|-9318|-37870
+Lagoa do Coxo|q|1747|-9629|-36483
+Lagoa de Fora|q|2184|-11022|-41623
+Lagoa de Fora|n|4339|-29134|-49607
+Lagoa da Laje|q|2029|-13972|-41432
+Lagoa da Lage|q|2029|-13969|-41422
+Lagoa Vermelha|i|1828|-8566|-39323
+Lagoa da Pedra|i|1828|-8661|-39388
+Lagoa do Gado|q|1893|-11692|-41473
+Lagoa Azul II|n|3979|-23379|-49704
+Lagoa|n|3667|-23316|-45596
+Lagoa dos Santos|i|1006|-4810|-40108
+Lagoa Velha|i|1006|-4789|-40108
+Lagoa dos Venutos|i|1006|-4736|-39935
+Lagoa Seca|n|1767|-11470|-37789
+Condomínio Lagoa Country Club|n|4714|-30166|-50255
+Lagoa Comprida I / Lagoa Comprida II|i|544|-5303|-45704
+Lagoa da Pedra|q|1984|-11521|-41912
+Lagoa da Pedra 2|q|1984|-11496|-41887
+Lagoa dos Batatas|q|1984|-11653|-41814
+Lagoa|q|1047|-7290|-40459
+Lagoa do Cedro|q|1977|-11654|-41986
+Lagoa do Martinho|q|1921|-11200|-42022
+Lagoa do Alívio|q|1877|-11882|-41283
+Lagoa Grande|q|2228|-14746|-42834
+Lagoa Verde|q|1839|-11277|-41435
+Lagoa Verde de Bahia|q|1839|-11258|-41450
+Lagoa dos Borges|q|1839|-11397|-41535
+Lagoa do Barro|q|1839|-11308|-41481
+Lagoa Seca|n|3974|-25448|-51925
+Lagoa Nova|q|1983|-12423|-42164
+Lagoa das Carnaíbas|q|877|-7914|-41874
+Fazenda Lagoa Grande|i|1572|-8246|-38734
+Lagoa do Bom Jesus|i|1572|-8251|-38722
+Lagoa do Rocha|q|2050|-14040|-42283
+Lagoa do Sal|q|1850|-14294|-41422
+Lagoa Grande|q|2148|-11444|-39329
+Lagoa do Baixão|q|1876|-12700|-41843
+Lagoa de Sanguessuga|n|5121|-19588|-54037
+Lagoa do Cipó|q|1866|-11819|-41914
+Lagoa Nova|q|2092|-12010|-41611
+Lagoa dos Patos|q|2092|-11932|-41604
+Lagoa Damasceno|q|2092|-11935|-41460
+Lagoa Preta|q|2092|-11902|-41623
+Lagoa Vermelha|q|2092|-11971|-41570
+Lagoa dos Anjos|q|1906|-14456|-42850
+Lagoa Cercada|i|1507|-8291|-38790
+Lagoa Logradouro|i|1507|-8315|-38744
+Lagoa das Pedras|i|1507|-8472|-38655
+Lagoa Grande|i|1859|-10632|-38602
+Lagoa de Dentro|q|1125|-5812|-35502
+Lagoa da Manga|q|3090|-16697|-42404
+Sítio Lagoa da Onça|n|1713|-9515|-37175
+Lagoa|l|2663|-21869|-43491
+Lagoa do Badico|n|2109|-10333|-38366
+Lagoa Preta|i|1718|-9273|-38004
+Lagoa Preta 2|i|1718|-9276|-37995
+Lagoa Grande 2|q|603|-3371|-43953
+Lagoa Grande|q|603|-3392|-43943
+Lagoa do Junco|q|603|-3436|-43983
+Lagoa da Pedra|q|326|-12826|-46817
+Fazenda Lagoa dos Patos e Fazenda Kaagados|q|326|-12626|-46848
+Lagoa dos Pretos|q|2240|-12279|-41171
+Lagoa do Mato|i|1261|-6622|-34979
+Lagoa Grande|i|1354|-6766|-35026
+Lagoa do Ezequiel|q|2312|-16950|-42460
+Sítio Lagoa do Arroz|q|1490|-9001|-36499
+Lagoa de Pedra|q|1151|-6340|-38357
+Lagoa do Mato e Quati|q|1151|-6414|-38385
+Sítio Lagoa do Mato|q|1151|-6413|-38385
+Lagoa do Algodão|q|1668|-9461|-37427
+Lagoa do Algodão 4|q|1668|-9467|-37436
+Lagoa do Algodão 2|q|1668|-9467|-37421
+Lagoa do Algodão 3|q|1668|-9472|-37418
+Lagoa Dourada|n|3676|-21213|-51841
+Lagoa Grande|q|1822|-10637|-37111
+Lagoa Azul|q|412|-10537|-47267
+Lagoa Roçada 1|l|1509|-8051|-35990
+Lagoa do Venancio|q|763|-7805|-41749
+Lagoa dos Teixeiras|q|1827|-13339|-41632
+Lagoa Seca|n|3078|-18550|-46002
+Lagoa Salgada|l|934|-3664|-38754
+Lagoa Nova|n|1534|-7805|-39708
+Lagoa Comprida|n|1737|-10090|-36930
+Lagoa da Onça|n|945|-6021|-38342

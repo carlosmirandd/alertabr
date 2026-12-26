@@ -1,0 +1,23 @@
+Refinaria|b|501|-4858|-43349|3534
+Jardim Reflorenda|b|3352|-22911|-48435|2922
+Refugiado|d|5080|-28676|-50945
+Refúgio|p|593|-2679|-45137
+Refúgio dos Bandeirantes|n|3795|-23419|-46959
+Refúgio da Serra|n|3521|-23734|-46867
+Reforma Serra Branca|p|2095|-12410|-43273
+Reforma Agrária|n|3896|-23012|-47073
+Refinaria Abreu e Lima / Complexo Industrial de Suape|n|1543|-8384|-35020
+Reforma Alto Paraíso|q|1860|-11370|-43311
+Reforma|q|608|-3052|-44186
+Reforma|q|1985|-12019|-43324
+Reforma|q|563|-3039|-45098
+Reforma|q|1924|-11123|-38517
+Refúgio do Sol|n|2407|-20515|-46861
+Reforma|i|145|3873|-59598
+Vila Reflor|o|4401|-27024|-50808
+Reforma Genipapo 2|o|1985|-12017|-43325
+Reforma Renascer|o|2106|-11406|-38582
+Reflorestamento Fazenda Espírito Santo|u|4673|-29230|-50262
+Refúgio|o|3844|-24303|-47792
+Refrigério|o|1033|-4279|-40598
+Reforma Manuel Dias|o|2095|-12220|-43445

@@ -1,0 +1,256 @@
+Promorar|b|882|-5149|-42785|15281
+Progresso|b|2663|-21728|-43343|16191
+Promissão|b|239|-2981|-47348|25910
+Progresso|b|4347|-26982|-49078|14704
+Providência|b|2309|-19855|-43925|6957
+Vila Progresso|b|3560|-23206|-46872|7302
+Profipo|b|4447|-26369|-48840|4606
+Vila Progresso|b|3801|-23680|-46501|4288
+Professora Araceli Souto Maior|b|138|2789|-60726|4937
+Jardim Progresso|b|3478|-23932|-46288|5836
+Professora Maria Geli SPA Barreto|b|989|-7230|-39267|5204
+Provedor II|b|308|-46|-51154|6537
+Prolar|b|3113|-20257|-40428|4291
+Vila Progresso|b|3222|-22900|-43039|3840
+Progresso|b|4648|-29156|-51518|5632
+Parque Progresso|b|994|-3868|-38579|4395
+Vila Progresso|b|3809|-23940|-46349|3110
+Próspera|b|4385|-28677|-49349|3432
+Progresso|b|4548|-26231|-49372|4374
+Progresso|b|1013|-4704|-40553|6171
+Promorar|b|4451|-27829|-50361|3306
+Jardim Progresso|b|3936|-24385|-53519|5028
+Progresso|b|4377|-27142|-52589|2381
+Prosperidade|b|3812|-23612|-46550|2813
+Progresso|b|4753|-27661|-52264|3296
+Professor Gilberto da Cunha Pinheiro|b|1108|-6279|-36513|4379
+Progresso|b|4452|-28471|-48782|4236
+Progresso|b|2630|-18967|-49457|2906
+Progresso|b|4528|-27212|-49661|3066
+Provedor I|b|308|-39|-51151|2280
+Pró-Morar|b|4819|-29157|-56544|3237
+Progresso|b|4385|-28697|-49431|1537
+Jardim Progresso|b|5155|-23045|-54192|2387
+Proletário|b|3209|-22639|-43638|1831
+Próspero|b|9|-10767|-65309|2279
+Progresso|b|4959|-30258|-54902|2015
+Promorar|b|4611|-29794|-55772|1515
+Progresso|b|4566|-26752|-53501|1731
+Progresso|b|4883|-29590|-50883|2277
+Progresso|b|4611|-29798|-55815|1419
+Jardim Progresso|b|3335|-20941|-48498|1249
+Vila Progresso|b|3113|-20251|-40391|708
+Novo Progresso|b|129|-4234|-69912|1205
+Progresso|b|4864|-29679|-51454|1235
+Progresso|b|4805|-28628|-53103|1789
+Progresso|b|4807|-28401|-53911|1084
+Conjunto Providência|b|2309|-19853|-43925|318
+Provetá|b|3175|-23190|-44356|730
+dos Professores|b|2456|-19521|-42626|861
+Progresso|b|960|-4415|-40403|1591
+Progresso|b|4746|-30042|-51315|1168
+Progresso|b|3162|-19008|-40544|1223
+Professor Geraldo Neves|b|996|-3116|-40155|1269
+Progresso|b|4562|-26348|-52847|1273
+Progresso|b|4516|-27254|-49933|1438
+Vila Progresso|b|2160|-12285|-40500|1004
+Progresso|b|4708|-28048|-53066|1275
+Progresso|b|5045|-28638|-52871|1201
+Progresso|b|4467|-26754|-53180|808
+Progresso|b|4846|-29586|-55488|1306
+Vila Promorar|b|5045|-28630|-52849|1094
+Progresso|b|4730|-28609|-53620|582
+Jardim Progresso|b|3870|-23355|-47864|436
+Progresso|b|4418|-27036|-49537|720
+Progresso|b|4494|-27083|-53164|756
+Professora Mirian Ferreira|b|960|-4406|-40396|612
+Progresso|b|4969|-29773|-52396|276
+Promirim|b|3888|-23377|-44961|306
+Projetado|b|4611|-29799|-55763|327
+Projetado|b|731|-10446|-45154|412
+Pró-Morar|b|4926|-27344|-53039|565
+Vila Progresso|b|5016|-29625|-54174|479
+Vila Progresso|b|3263|-22245|-43698|249
+Projeto Piauí|b|731|-10439|-45159|339
+Progresso|b|4386|-26896|-53175|415
+Progresso|b|4692|-29681|-51329|412
+Progresso|b|2851|-20416|-42923|230
+Condomínio dos Professores (AFEMI)|b|3532|-24109|-49317|238
+Promorar|b|4700|-28263|-54014|419
+Pró-Morar|b|4786|-28023|-54353|306
+Pró Morar|b|4828|-29497|-54701|332
+Progresso|b|4628|-31409|-52402|68
+Residencial Progresso|b|3056|-21707|-45278|17
+Progresso|b|4317|-26880|-52865|50
+Progresso|d|5309|-14662|-57360
+Providência|d|2683|-21664|-42596
+Professor Souza|d|3195|-22494|-42128
+Progresso|d|5063|-27646|-54228
+Prosperidade|d|3168|-20663|-41056
+Vila Progresso|d|4630|-29258|-53055
+Professor Sperber|d|2419|-19981|-41692
+Progresso|d|5065|-27575|-52880
+Vila Progresso|d|5298|-15022|-58251
+Projeto Maria Tereza Área 21|p|1590|-9127|-40553
+Projeto Mandacaru|p|2044|-9387|-40425
+Projeto Mandacaru II|p|2044|-9403|-40314
+Providência|p|3260|-22272|-42926
+Projeto de Assentamento São Sebastião|i|111|-2969|-60196
+Projeto Boa Vista|p|533|-5640|-46204
+Professor Darcy Ribeiro|i|5122|-20466|-54531
+Vila Progresso|p|893|-2962|-40122
+Projeto Formoso|p|1874|-13253|-43631
+Promaza|p|613|-4165|-46030
+Vila Progresso|p|253|-4515|-48788
+Providência|p|608|-2907|-44170
+Projeto Apolônio Sales 1|p|1589|-8960|-38249
+Progresso|p|1598|-8477|-35437
+Projeto Maria Tereza Km-25|n|1590|-9185|-40562
+Vila Progresso|p|5086|-29800|-52503
+Promissão|p|1703|-9179|-37686
+Vila Profeta|p|67|-7773|-72645
+Promissão|p|1685|-9181|-37688
+Vila Progresso|p|3983|-22774|-51515
+Provisório II|p|2095|-12359|-43695
+Sítio do Projeto|p|796|-5557|-42696
+Progresso|p|1755|-11286|-37580
+Prodígio (Tapinoã)|q|3177|-22736|-42322
+Conjunto Residencial Professor Milton Severino|n|3304|-22336|-47353
+Promissão|q|469|-4257|-44656
+Promissão Velha|q|469|-4256|-44654
+Proteção|q|593|-2285|-45039
+Projeto MAPI - Ramal do Pavão|i|131|-3492|-64638
+Bairro Novo Progresso|i|129|-4233|-69907
+Projeto de Assentamento Novo Paraiso|i|129|-4190|-69891
+Jardim Progresso|n|3622|-22964|-47315
+Provenir|i|125|398|-67320
+Projeto Santarém|l|5569|-15910|-48200
+Progresso|p|4689|-29017|-54482
+Projeto Apolônio Sales|i|1589|-8970|-38268
+Nova Prosperidade|i|126|-3553|-69362
+Comunidade Prosperidade|i|82|-3381|-56984
+Proteção Divina|i|82|-3232|-57118
+Proteção de São Raimundo|q|589|-3326|-45301
+Providencia|q|207|-1662|-47346
+Novo Progresso|i|124|-3237|-69409
+Novo Progresso|i|5267|-13839|-53938
+Projeto Sidney Girão|i|23|-10435|-64968
+Novo Progresso|i|107|-2713|-67077
+Projeto Santa Rosa|i|1541|-8650|-37878
+Nova Providência|i|466|-5162|-46214
+Providência|q|256|-766|-48628
+Providência|q|179|-1669|-47957
+Jardim Progresso|i|5106|-20497|-55791
+Prosperidade|i|132|-2689|-67467
+Projeto Agrovila 16|i|1828|-8691|-39400
+Projeto Taboca|i|139|2341|-60178
+Chácara Próspera|o|5569|-15613|-48162
+Vila Progresso|n|4947|-29838|-53382
+Condomínio Professor Henrique José de Souza|n|2437|-21881|-45065
+Novo Progresso|i|5224|-11573|-53993
+Chácaras Próximas ao Cemitério|n|3662|-21076|-48807
+Novo Progresso|a|5281|-15528|-54218
+Projeto de Assentamento Viva Deus|l|539|-5285|-47690
+Vila Progresso|a|231|-4821|-50409
+Bairro Progresso|n|4628|-31408|-52402
+Vila Progresso|q|4628|-31411|-52410
+Projeto N11 1|o|1590|-9248|-40448
+Projeto N11 2|o|1590|-9253|-40432
+Projeto de Paraíso das Acácias|a|31|-8785|-63603
+Projeto Cercada|o|2044|-9106|-40175
+Projeto Cumaru|a|191|-7828|-50829
+Projeto Vale Verde|o|2137|-16435|-39188
+Projeto Barreiras Norte|o|1865|-12081|-44933
+Projeto Codevasf|o|1865|-12086|-44922
+Projeto Fulgêncio 5|l|1609|-8472|-39766
+Progresso|a|1077|-5449|-36745
+Projeto Apolônio Sales 2|l|1589|-8957|-38257
+Projeto Paraná|o|5410|-15104|-47455
+Próximo ao Chapadão|o|450|-4758|-47490
+Projeto Crescer III|a|1144|-6196|-35414
+Provi|a|410|-10424|-49217
+Prosperidade|o|3|-11471|-61471
+Projeto Nova Canaã|o|2000|-11312|-41802
+Novo Progresso|o|156|-1603|-54906
+Progresso|a|406|-8401|-48914
+Fazenda Promóteres|o|2642|-15008|-45230
+Projeto de Assentamento Frei Damião|o|1289|-6905|-38503
+Fazenda Progresso|o|3290|-21060|-51405
+Prosperidade 2|o|1722|-10151|-36404
+Propriedades na Rodovia Rio Negro e Solimões SP-336|o|3333|-20858|-47563
+Providência|a|334|-8067|-48875
+Vila Profiro|o|613|-4498|-46047
+Projeto Casulo|o|294|-7134|-49957
+Vila Produtiva Real|o|921|-7570|-38891
+Vila Produtiva Real I|o|921|-7568|-38891
+Vila Produtiva Real II|o|921|-7566|-38890
+Vila Progresso|o|980|-3141|-39915
+Projeto Especial Colônia Agrícola Paulo Freire II|o|1795|-10159|-37727
+Projeto Caraíbas|o|1609|-8449|-39765
+Projeto Caraíbas 1|o|1609|-8448|-39739
+Projeto Caraíbas 2|o|1609|-8430|-39768
+Projeto Fulgencio 1|o|1609|-8405|-39760
+Projeto Fulgencio 2|o|1609|-8410|-39774
+Projeto Fulgencio 4|o|1609|-8432|-39802
+Projeto Apolônio Sales 3|o|1589|-8980|-38253
+Projeto Apolônio Sales 4|o|1589|-8962|-38261
+Projeto Apolônio Sales 5|o|1589|-8973|-38242
+Projeto Califórnia Setor 3|o|1762|-9686|-37817
+Projeto Especial Adão Preto I|o|1762|-9593|-37922
+Projeto Especial Alto Bela Vista|o|1762|-9657|-37815
+Projeto Especial Ana Patrícia|o|1762|-9619|-37927
+Projeto Especial Jose Nogueira|o|1762|-9606|-37961
+Projeto Especial Manoel Dionisio Cruz|o|1762|-9606|-37914
+Projeto Especial Sebastião Eneias|o|1762|-9724|-37870
+Proveito|o|1763|-10488|-37011
+Projeto de Assentamento Poço da Umburana 1|o|1496|-8343|-39540
+Projeto de Assentamento Poço da Umburana 2|o|1496|-8336|-39526
+Projeto Especial Emília Maria|o|1804|-9853|-37844
+Projeto Especial Fidel Castro|o|1804|-9863|-37539
+Projeto Especial Florestan Fernandes|o|1804|-9852|-37725
+Projeto Especial Herbert de Souza|o|1804|-9884|-37829
+Projeto Especial Manuique|o|1804|-9756|-37715
+Projeto Especial Novo Sonho|o|1804|-10014|-37815
+Projeto Especial Ronivaldo Farias|o|1804|-9816|-37777
+Projeto Jacaré Curituba I|o|1804|-9699|-37747
+Projeto Jacaré Curituba II|o|1804|-9730|-37755
+Projeto de Irrigação Califórnia|o|1804|-9716|-37779
+Projeto de Assentamento Gameleira|o|197|-5942|-48994
+Projeto de Assentamento Pau Preto|o|197|-6009|-49037
+Projeto Sid Girão|o|23|-10081|-64971
+Fazenda Progresso|o|3390|-21794|-46994
+Projeto de Assentamento Santa Tereza|o|1469|-8834|-35579
+Projeto 40 45|o|1835|-17399|-39357
+Comunidade Prosperança|o|118|-5304|-60388
+Projeto de Assentamento Floresta|o|1060|-4930|-40389
+Projeto de Assentamento Poços|o|1060|-4968|-40180
+Projeto de Assentamento São João|o|1060|-4949|-40225
+Projeto de Assentamento São Manuel|o|1060|-4879|-40192
+Projeto de assentamento Três Casas|o|31|-9206|-63449
+Projeto Piaçava|o|1869|-16043|-39097
+Projeto de Assentamento|o|2136|-10918|-40131
+Comunidade Projeto Portal|l|5126|-19896|-55157
+Fazenda Progresso|o|2223|-14246|-39378
+Projeto Casulo|o|767|-7349|-41166
+Projeto de Assentamento  Olho d'Água|o|738|-5303|-42655
+Proximidade de Palestina|o|1000|-3621|-40428
+Procopiak|o|4003|-25822|-51047
+Projeto Esperança|o|2164|-9708|-38373
+Propriedade Água Verde|o|1638|-7804|-35184
+Vila Progresso|o|310|-923|-51707
+Pronúncia|o|1816|-10727|-36936
+Procópios|o|2454|-18668|-42260
+Pró Café|o|2853|-16755|-41498
+Promissão|o|56|-10574|-67914
+Projeto Santana|o|2095|-12160|-43569
+Morro dos Profiros|o|762|-6759|-41836
+Fazenda Profaz|o|2716|-14736|-43700
+Condomínio dos Professores|o|2533|-19908|-44409
+Novo Progresso|o|2054|-13341|-40173
+Projeto Casulo Mulher|l|5284|-15078|-58436
+Projeto de Assentamento Antônio Lafaiete de Oliveira|o|3456|-22320|-49587
+Projeto de Assentamento Margarida Maria Alves|o|3456|-22286|-49587
+Fazenda Progresso|o|874|-7505|-44209
+Projeto Jatobá|o|3070|-19390|-50367
+Comunidade dos Procópios|o|2987|-18346|-41414
+Progresso|o|4738|-27610|-53512

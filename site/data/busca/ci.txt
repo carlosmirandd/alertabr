@@ -1,0 +1,512 @@
+Cidade Industrial de Curitiba|b|4005|-25499|-49337|172510
+Cidade Nova|b|111|-3030|-59980|124935
+Cidade Universitária|b|1696|-9543|-35769|118017
+Cidade de Deus|b|111|-3021|-59948|82992
+Nova Cidade|b|111|-2998|-59980|73330
+Cidade de Deus|b|3242|-22948|-43363|30576
+Cidade da Criança|b|3823|-20799|-49426|59031
+Cinco Conjuntos|b|4102|-23257|-51144|37070
+Cidade Parque Paulista|b|3199|-22643|-43257|27210
+Jardim Cidade Universitária|b|1337|-7156|-34835|25582
+Cidade Náutica|b|3836|-23947|-46414|31627
+Cidade dos Funcionários|b|949|-3794|-38499|15486
+Cidade Nova|b|2162|-12965|-38486|13292
+Cidade Nova|b|4436|-26923|-48696|27827
+Cidade Nova|b|2309|-19889|-43925|13225
+Cidade da Esperança|b|1163|-5826|-35235|18059
+Cidade Baixa|b|4931|-30040|-51223|13014
+Cidade Satélite|b|138|2851|-60743|17831
+Cidade Nova|b|303|55|-51046|16103
+Cidade Kemel|b|3531|-23498|-46362|17106
+Cidade São Jorge|b|3801|-23679|-46485|13149
+Cidade Nova|b|1163|-5842|-35235|12894
+Cidade Velha|b|169|-1462|-48503|10455
+Cidade 2000|b|949|-3751|-38472|7835
+Nova Cidade|b|3247|-22807|-43024|10656
+Cidade Nova|b|3353|-22917|-46555|17815
+Cidade Jardim|b|4261|-25522|-49208|13826
+Cidade Alta|b|3700|-22729|-47641|12590
+Cinquentenário|b|2309|-19958|-43983|6910
+Cidade Nobre|b|2600|-19462|-42564|15418
+Cidade Nova|b|1754|-10890|-37071|10949
+Citrolândia|b|2315|-20031|-44222|12391
+Cidade Nova|b|3242|-22910|-43202|4745
+Cidade Nova|b|4701|-29172|-51235|11667
+Cidade Continental|b|3166|-20218|-40226|10852
+Cis Norte|b|1957|-12092|-38962|10013
+Cidade dos Colibris|b|1337|-7162|-34848|8103
+Cipava|b|3654|-23548|-46787|8600
+Cidade Dr. José Euclides Ferreira Gomes Júnior|b|1057|-3675|-40374|13050
+Cidade das Flores|b|3654|-23538|-46808|8316
+Cidade Nova|b|1957|-12226|-38958|8546
+Cidade Alta|b|5219|-15606|-56122|8276
+Nova Cidade|b|138|2765|-60735|8956
+Jardim Cipreste|b|3801|-23715|-46517|7311
+Cidade Jardim|b|3067|-18945|-48297|6933
+Cidade Alta|b|1509|-8312|-35982|8541
+Cinturão Verde|b|138|2803|-60707|7918
+Nova Cintra|b|2309|-19949|-43991|4544
+CIS|b|1957|-12293|-38981|7108
+Cidade Pomar|b|3166|-20144|-40272|7270
+Cidades|b|1293|-7273|-35928|7678
+Cidade Nova|b|4030|-25466|-54548|8665
+Cidade Atlântica|b|3478|-23975|-46225|8561
+Cidade da Alegria|b|3237|-22481|-44494|11173
+Centro Cívico|b|4005|-25415|-49269|4473
+Morro Nova Cintra|b|3809|-23946|-46353|7405
+Cidade Industrial II|b|4102|-23301|-51109|6601
+Cidade jardim|b|882|-5023|-42776|5557
+CIDADE JARDIM|b|1509|-8277|-35949|7118
+Cidade Alta|b|1163|-5786|-35209|5345
+Cidade Nova|b|16|-8811|-63879|6154
+Cidade Jardim de Florianópolis|b|4559|-27571|-48627|7440
+Nova Cidade|b|3203|-22751|-42850|7862
+Cidade Nova|b|653|-5109|-42876|8305
+Nova Cidade|b|3221|-22797|-43413|8792
+Cidade Jardim|b|3759|-22431|-47559|7666
+São Ciro|b|4701|-29135|-51139|5359
+Cidade Nova|b|882|-5109|-42789|4135
+Cidade Universitária|b|1590|-9395|-40475|5175
+Cinquentenário|b|4701|-29170|-51211|4858
+Cirurgia|b|1754|-10916|-37063|4041
+Cidade Gerardo Cristino de Menezes|b|1057|-3706|-40346|5367
+Parque Cidade Luz|b|3191|-21723|-41333|3896
+Cidade Nova|b|3077|-21558|-45423|5968
+Cidade do Lobo|b|16|-8805|-63885|3644
+Cigana|b|934|-3740|-38661|4007
+Parque Residencial Cidade Nova|b|4120|-23397|-51930|3516
+Cidade Universitária|b|3242|-22854|-43233|1303
+Cidade Nova|b|182|-2247|-49515|4738
+Cirolândia|b|913|-7321|-39296|5758
+Cidade Jardim|b|1478|-8431|-37076|5732
+City Bussocaba|b|3654|-23571|-46785|2632
+Cidade dos Meninos|b|3199|-22680|-43323|2440
+Cidade Alta|b|19|-11719|-61800|5872
+Residencial Cidade Jardim|b|3393|-21170|-48964|4565
+Cidade Universitária|b|1596|-8053|-34951|1819
+Cidade Nova|b|5079|-29764|-57063|4477
+Cidade Pedro Mendes Carneiro|b|1057|-3657|-40364|3634
+Cidade Jardim|b|2309|-19938|-43951|1529
+Cibratel II|b|3519|-24202|-46834|4383
+Cidade Alta|b|5240|-11420|-58787|5830
+Cidade Nova|b|3972|-24025|-52400|4459
+Cidade Verde|b|2315|-19983|-44195|2660
+Cidade da Criança|b|3726|-24072|-46589|2791
+Cidade da Barra|b|3173|-20436|-40339|2491
+Cidade Jardim|b|2842|-17355|-44920|5157
+Nova Cigana|b|934|-3746|-38658|2644
+Cidade Verde|b|5219|-15610|-56133|2126
+Nova Cidade|b|2304|-21232|-43736|3823
+Cícero Passos|b|2842|-17325|-44924|5025
+Cidade Nova|b|232|-1904|-55513|5072
+Ciclo II|b|4102|-23294|-51221|2222
+Cidade Nova|b|5229|-9952|-54919|6099
+Cidade Alta|b|4648|-29172|-51519|3670
+Cidade Mineira Nova|b|4385|-28685|-49424|2980
+Cidade Nova|b|940|-5170|-40664|4254
+Cidade Alegria|b|5079|-29773|-57065|3610
+Cidade Nova|b|3202|-22836|-42212|5865
+Cidade Alta|b|4130|-25304|-54092|4451
+Cidade Jardim|b|2558|-18910|-41970|2601
+Cidade Alta|b|5184|-9854|-56068|4308
+Cidade Nova|b|5244|-13068|-55910|3625
+Cidade Nova|b|5111|-20457|-55779|4515
+Cidade Nova|b|2558|-18834|-41967|2435
+Nova Cidade|b|1522|-8379|-35245|3962
+Ciclo III|b|4102|-23283|-51214|1730
+Cidade Universitária|b|989|-7254|-39308|2158
+Cidade Nova|b|3759|-22410|-47553|2431
+Cidade Mineira Velha|b|4385|-28694|-49419|2349
+Cinco|b|3310|-22539|-47168|3841
+Cidade Jardim Taquaril|b|2309|-19928|-43879|1000
+Cidade Nova|b|2626|-20105|-44591|2967
+Jardim Cidade Alta|b|5309|-14634|-57501|2768
+Cidade Alta|b|4329|-28938|-49502|3137
+Cidade 2000|b|940|-5158|-40667|3032
+Jardim da Cidade|b|2315|-19961|-44197|1646
+Jardim Cibele|b|4329|-28944|-49514|2973
+Centro Cívico|b|4030|-25514|-54564|1773
+Cidade Centro|b|1522|-8357|-35232|3059
+Cidade Verde|b|4746|-29996|-51301|3439
+Cidade Jardim|b|2630|-18989|-49490|2343
+Cidade Jardim|b|3700|-22718|-47642|1408
+Cidade Bela|b|5184|-9854|-56082|2683
+Cidade Nova|b|4991|-30331|-54335|2705
+Cidade Monções e Subdivisões do L. 245A (Jardim Bela Vista)|b|4120|-23445|-51948|1355
+Cidade Nova|b|1990|-14788|-39031|1782
+Cinquentenário|b|2842|-17333|-44932|2660
+Cidade Alta|b|5085|-29623|-52193|2402
+Cibrazém|b|4598|-27010|-51168|2536
+Jardim Ciranda|b|3352|-22872|-48426|1805
+Cidade Nova|b|1784|-10899|-37687|2037
+Cidade Industrial I|b|4102|-23269|-51121|1072
+Cidade Alta|b|4598|-26987|-51176|2342
+Cidade Anchieta|b|3519|-24175|-46786|1826
+Cinquentenário|b|4768|-29205|-51349|2156
+Cidade Nova|b|713|-4842|-42180|2480
+Cinco de Maio|b|4864|-29685|-51479|2114
+Cidade Jardim|b|4299|-26223|-51071|2161
+Cidade Alta|b|1051|-4039|-40862|2250
+Cidade Nova|b|5085|-29624|-52205|1912
+Cidade Limeira|b|4299|-26267|-51103|2065
+Cidade Alta|b|4981|-29821|-50518|2229
+Cidade Nova da Serra|b|3166|-20040|-40389|885
+Cidade Alta|b|4819|-29128|-56550|2154
+City Areal|b|3203|-22711|-42874|1081
+Centro Cívico|b|4329|-28952|-49496|1569
+Cidade Nova|b|946|-3901|-38478|1521
+Cidade Jardim|b|2805|-18943|-46984|1455
+Cidade Nova|b|5201|-16096|-57681|1468
+Parque Cidade Jardim|b|2850|-19242|-44990|2098
+Cidade Alta|b|4400|-28745|-49416|1991
+Cidade Nova|b|4823|-29623|-51148|2287
+Cibratel - Chácaras|b|3519|-24188|-46848|1292
+Cidade Nova|b|80|-3578|-59118|1773
+Cibratel I|b|3519|-24199|-46814|1253
+Cinquentenário|b|4379|-27229|-52014|1354
+Cidade Jardim|b|2804|-18592|-46505|1074
+Vila Cidade Jardim|b|3352|-22899|-48438|1112
+Cidade Nova|b|1051|-4043|-40861|1552
+Cidade Leonane|b|2626|-20069|-44553|1201
+Ciana|b|673|-5026|-42445|1542
+Cidade Verde|b|5215|-13655|-59805|2178
+Cipó|b|934|-3691|-38696|748
+Cidade Alta|b|3048|-17863|-41512|1052
+Cipriano de Oliveira|b|5086|-29707|-52521|1849
+Nova Cidade|b|877|-7861|-41905|2310
+Cidade Nova|b|204|-1974|-48966|1255
+Cidade Kariris|b|913|-7272|-39306|1148
+Cidade Criança|b|1550|-7781|-34898|1590
+Cidade Nova|b|83|-4391|-70020|1416
+Cidade Nova|b|4515|-26240|-51084|1519
+Jardim Ciranda|b|3335|-20939|-48486|1093
+Cidade Industrial|b|1550|-7789|-34903|1508
+Cidade Alta|b|4992|-29967|-51730|1666
+Cidade Baixa|b|4663|-30104|-51948|1671
+Cidade Alta|b|4589|-28922|-49689|1838
+Cidade Universitária|b|1045|-4948|-37975|994
+Cidade Nova|b|2804|-18618|-46515|742
+Cidade Nova|b|1038|-5853|-40706|1553
+Cidade dos Lagos|b|4046|-25345|-51470|705
+Cidade Jardim|b|5318|-10010|-51118|1523
+Cidade Alta|b|633|-2563|-44143|612
+Civit II|b|3166|-20184|-40241|442
+Cinturão Verde|b|3056|-21709|-45241|883
+Cidade Alta|b|4663|-30111|-51963|1397
+Cidade Baixa|b|4992|-29953|-51716|1343
+Jardim Cidade Alta|b|4446|-27185|-51513|1150
+Cidade Alta|b|0|-11932|-61985|1288
+Cidade Nova|b|3346|-23143|-46464|1193
+Cidade Nova|b|514|-5577|-47434|1281
+Cidade Alta|b|5201|-16072|-57677|665
+Cidade Alta|b|3187|-22459|-42661|744
+Cigana|b|1122|-5451|-37520|1291
+Cidade de Deus|b|3654|-23548|-46771|285
+Cidade Nova|b|59|-8168|-70350|813
+Cidade Nova II|b|80|-3581|-59121|753
+Cidade Nova|b|70|-9059|-68660|752
+Centro Cívico|b|4209|-25775|-53533|932
+Cidade Alta|b|8|-11517|-61011|748
+Cidade Alta|b|4386|-26898|-53169|1064
+Cidade Alta|b|46|-11767|-63043|1006
+Cidade Alta|b|5234|-11009|-55239|1251
+Centro Cidade Baixa|b|4657|-29608|-51940|892
+Cigarras|b|3833|-23730|-45402|452
+Cidade Nova|b|2851|-20423|-42894|453
+Vila Cidão|b|967|-6366|-39298|373
+Cidade Nova|b|53|-10932|-69552|831
+Centro da Cidade|b|198|-2173|-56746|803
+Cirino|b|743|-6210|-42139|665
+Cidade Nova|b|23|-10417|-65336|500
+Cidade Alta|b|4451|-27830|-50394|254
+Civemara|b|4467|-26770|-53191|455
+Cidade Nova|b|194|-1886|-55125|584
+Cidade Alta|b|4536|-26600|-53060|808
+Cidade Jardim|b|3115|-19509|-40638|224
+Centro Cívico|b|5211|-11506|-54882|561
+Cidade Baixa|b|4643|-30301|-51308|396
+Cidade Alta|b|4586|-27304|-49798|468
+Cidade Alta|b|4846|-29583|-55481|462
+Cidade Alta|b|4537|-26902|-51411|528
+Cidade da Bíblia|b|3175|-23033|-44171|144
+Cidade Leste|b|4550|-27074|-53001|378
+Jardim Cidade Alta|b|4870|-29155|-51864|409
+Jardim Cidade Serrana|b|3535|-23099|-48612|246
+Cidade Alta|b|4622|-28866|-51279|148
+Cidade Judiciária|b|3700|-22773|-47578|42
+Cidade Baixa|b|225|-2009|-54071|82
+Civit I|b|3166|-20158|-40230|37
+Cidade Jardim Mansões|b|2842|-17363|-44912|62
+Cirino Dorneles Apratto|b|4959|-30237|-54943|64
+Cidade D'água|b|4853|-29324|-52105|137
+Cidade Ademar|d|3829|-23674|-46662
+Cidade Dutra|d|3829|-23702|-46697
+Cidade Lider|d|3829|-23566|-46504
+Cidade Tiradentes|d|3829|-23594|-46406
+Cidade Kemel|d|3711|-23515|-46362
+Cidade Universitária|b|2626|-20054|-44577
+Cipó dos Anjos|d|1039|-5012|-38731
+Cipó-Guaçu|d|3435|-23878|-46793
+Cimbres|d|1588|-8341|-36828
+Cipolândia|d|5111|-20129|-55393
+Cipó|d|1005|-5650|-39568
+Cinco da Boa Vista|d|4696|-29351|-51613
+Cibele|d|5443|-15424|-50116
+Cisterna|d|2207|-11929|-41857
+Cintra Pimentel|d|4147|-22847|-52910
+Cinquentenário|d|5074|-27654|-54587
+Cisneiros|d|2790|-21440|-42359
+Cirilândia|d|5527|-15359|-49376
+Cinturão verde|p|635|-2648|-44227
+Cidade Luz|n|3829|-23885|-46645
+Cipó|n|3829|-23889|-46774
+Cipoal|p|264|-2550|-54726
+Cipiá|i|111|-3053|-60303
+Cicerolândia|p|1416|-7251|-34984
+Cisterna|p|5381|-17996|-47875
+Parque dos Cisnes|n|5417|-16576|-49241
+Centro do Cirilo|p|469|-3968|-44695
+Cipó|p|1064|-3691|-41040
+Alto Cidade Universitária|n|3375|-22787|-47064
+Cipó|p|1045|-4962|-38153
+Cipó|p|1953|-10449|-38864
+Cigano do Israel|p|512|-4048|-44204
+Cidade Viva Capão Seco|p|5175|-21046|-54683
+Lagoa de Cima|p|2086|-10591|-39417
+Lagoa de Cima|p|2125|-9441|-43632
+Cidade Alta|n|16|-8703|-63994
+Lagoa de Cima|n|3191|-21756|-41523
+Cidade de Palha|q|3191|-21724|-41315
+Cigana|p|656|-5383|-44785
+Cibrazem|p|624|-5614|-44365
+Cidade Parquelândia|n|3610|-23478|-46251
+Cipó|p|467|-3580|-44624
+Vila Cimira|p|222|-2508|-49277
+Ciriquiti|p|2751|-19965|-41612
+Cipoteua|p|218|-904|-47728
+Citusa|p|466|-5247|-45901
+Centro do Cizino|p|614|-2526|-45820
+Cidade Alta|p|580|-2701|-44902
+Cipoal|p|1967|-12584|-39034
+Cipó|p|2124|-13098|-41965
+Sítio Cipoal|p|1333|-6769|-35262
+Cidapar|p|180|-1797|-46474
+Cigana|p|180|-2238|-46438
+Lagoa do Cipó|p|1858|-12084|-40201
+Jardim de Cima|p|950|-4496|-37790
+Cigana|p|2131|-11619|-40395
+Cinturão|p|544|-5333|-45534
+Circo|p|1984|-11444|-41972
+Cipó|p|523|-5454|-43929
+Sítio Cipoal 1|p|1253|-6816|-35350
+Cipoeiro|p|505|-2255|-46223
+Cipó de Leite|p|2123|-10211|-37786
+Lagoa dos Ciganos|p|462|-3482|-43081
+Condomínio Cilos|n|3780|-22784|-47364
+Condomínio Cidadelle House|n|1990|-14789|-39237
+Centro do Ciríaco|p|507|-5252|-47819
+Cidade Nova 1|n|3539|-23385|-47334
+Cidade Nova 2|n|3539|-23387|-47349
+City Castelo|n|3539|-23410|-47352
+Cinco Irmãos|i|11|-10635|-61649
+Cipó|p|549|-4642|-45046
+Cigana|p|644|-3800|-45208
+Cinco Chagas|q|308|21|-51236
+Cipoal dos Pretos|q|508|-4847|-44108
+Cigana|p|1792|-10361|-36981
+Cidade Nova|p|975|-4720|-37843
+Cidade Jardim|n|3908|-20400|-49947
+Cidade Jardim|n|3587|-23313|-46587
+Jardim Cinco Lagos de Santa Maria|n|3587|-23312|-46539
+Cinco Lagoas|p|1297|-6807|-35819
+Cipó|p|781|-4389|-41646
+Loteamento Cidade Campestre|n|1152|-5938|-35309
+Cipaúba|n|826|-7055|-41416
+Cibrão|p|2542|-18210|-41596
+Alto Cigano|q|2196|-10465|-40197
+Cidade Nova|q|2196|-10437|-40191
+Cidade Eclética|n|5535|-15863|-48329
+Cigana Branca|i|129|-4098|-69563
+Cinco Ilhas|p|2995|-18346|-42551
+Cipoal Rio do Pacajá|q|246|-2782|-50454
+Cicilândia|p|399|-7696|-48025
+Residencial Cidade Jardim|n|1770|-11237|-37461
+Cinturão Verde|n|19|-11733|-61824
+Cigana|q|541|-3483|-44241
+Lagoa de Cima|p|850|-9061|-43023
+Cipoal|q|232|-1728|-55458
+Ciríaco|n|3692|-23736|-47410
+Loteamento Cidade Bela|n|1207|-5976|-35247
+Cidade Nova|n|2930|-19471|-42505
+Cipoal|q|2060|-13765|-42240
+Cisqueiro|q|2377|-17687|-42522
+Lagoa do Cipó|q|872|-9234|-42727
+Comunidade Cidade Nova|i|83|-4306|-69550
+Cidade Nova|q|1951|-11955|-38062
+Cidade Nova|q|608|-2926|-44252
+Cidade de Deus|q|608|-2929|-44259
+Cigana|i|460|-5237|-46744
+Sítio Cipó|i|87|-4006|-58959
+Loteamento Cinco Corações|n|1574|-7777|-35236
+Cidade Universitária|n|697|-9084|-44327
+Cigano|q|285|-1053|-46911
+Cinturão Verde|n|3341|-23558|-46024
+Cipó|a|2239|-15333|-41050
+Loteamento Cidade Nova|n|1089|-5068|-37632
+Cidade Nova|n|3623|-20720|-48031
+Cidade Morena|i|5195|-10579|-59383
+Povoado Cituba|q|245|-1203|-48859
+Cinzento|q|2133|-14596|-40565
+Residencial Cidade Jardim|n|3803|-22593|-46912
+Cipozal|i|445|-6238|-47487
+Fazenda Cipó|q|2634|-19354|-43656
+Cidadezinha|i|130|-6794|-66686
+Cipoeiro|q|1038|-5829|-40843
+Condomínio Cidade Praiana|n|3601|-20156|-48032
+Cidade Nova|q|562|-3688|-43288
+Cia Norte|i|544|-5575|-45686
+Cipó|q|631|-5084|-43696
+Cigana|q|494|-3376|-45141
+Cinza|q|494|-3364|-45199
+Cigano|q|569|-2071|-44785
+Jardim Cidade Nova|n|2290|-21412|-46149
+Cinco Minutos|i|297|1148|-52668
+Lagoa do Cipó|q|1866|-11819|-41914
+Cidade Nova 2|i|2972|-14888|-44085
+Cipó|q|2095|-12141|-43320
+Cigana Grande|q|603|-3475|-44013
+Cipó dos Monteiros|q|1284|-6952|-38716
+Cidade dos Cânyons|n|2968|-20658|-46289
+Ciríaco|q|359|-5415|-48572
+do Cipó|q|2646|-17131|-42334
+Cipó 1|q|2944|-18486|-43234
+Cipó 2|q|2944|-18473|-43227
+Cidade da Esperança|n|4523|-27641|-48988
+Cikel|a|460|-4984|-46758
+Vila Cinquenta e Oito|o|3191|-21314|-41462
+Fazenda de Cima|l|1784|-10868|-37792
+Cícero Mendes|o|264|-2855|-54247
+Cipó Cortado|a|545|-5194|-46910
+Cipó Cortado 2|a|545|-5143|-46917
+Lagoa da Cigana|a|545|-5241|-47005
+Cimba|a|2113|-11003|-41012
+Vila Cícero|o|1057|-3734|-40486
+Vila Cícero I|o|1057|-3732|-40482
+Nova Cintra|a|67|-7822|-72664
+Alto dos Cinquenta|o|3223|-22349|-42426
+Cicerolândia 1|o|1416|-7247|-34980
+Cidade Industrial Munguba|u|157|-908|-52429
+Cipriano Lopes|l|985|-4780|-37824
+Cipó|o|1784|-10964|-37616
+Comunidade Nova Cidade Garimpona|l|5195|-10135|-59484
+Comunidade Cícero|o|57|-7946|-72943
+Cipó de Baixo|o|1039|-4778|-38882
+Cipó dos Miguéis|o|1039|-5001|-38711
+Cipó dos Miguéis I|o|1039|-5008|-38704
+Cidade das Águas|o|593|-2518|-45121
+Cipoal|o|506|-4158|-43499
+Cione (Fazenda Uruanã)|u|938|-4373|-38483
+Fazenda Nova Cintra|o|3288|-22616|-46859
+Cidade Jardins|o|476|-2783|-42847
+Cigana|o|476|-3110|-43051
+Sítio Cidade 1|o|1628|-7912|-35789
+Sítio Cidade 2|o|1628|-7908|-35787
+Sítio Cidade 3|o|1628|-7898|-35786
+Sítio Cidade 4|o|1628|-7907|-35790
+Cigano 2|o|1770|-11243|-37438
+Cipoada|o|1007|-5253|-38650
+Cipoal|o|1074|-3445|-41013
+Cipoal I|o|1074|-3452|-41018
+Cipoal|o|1065|-3557|-39335
+Cipoal I|o|1065|-3566|-39332
+Cipoal|o|1325|-6857|-35408
+Círculo Dezoito|o|3822|-21553|-46858
+Cinco Umbuzeiros|o|2220|-10975|-38915
+Povoado Cipó|o|621|-2765|-44949
+Cipó|o|999|-7502|-38773
+Cipó I|o|999|-7504|-38776
+Sítio Cipó|o|894|-6153|-39509
+Cipoal|o|899|-3363|-39805
+Cipo de Contendas|o|2064|-12929|-42660
+Cipó|o|971|-4355|-40616
+Cinco Rios|o|2189|-12585|-38545
+Cinco Estradas|o|1779|-11194|-37800
+Cimental|o|2091|-18013|-39640
+Cimauma|o|637|-4055|-44556
+Vila dos Ciganos|o|2639|-15115|-43946
+Lagoa do Cigano|o|1908|-10696|-39473
+Cipó de Baixo|o|823|-4479|-41567
+Sítio Cipaúba|o|1618|-7835|-38901
+Lagoa de Cima|o|2158|-11569|-37901
+Cilândia|o|3265|-22472|-43555
+Cipo de Leite|o|2027|-10831|-40000
+Lagoa de Cima|o|624|-5561|-44455
+Sitio Cipó|o|1624|-7975|-37212
+Assentamento Cipoal|o|658|-2315|-45624
+Cipoal|o|658|-2165|-45601
+Morro do Cipó|o|4573|-29079|-49699
+Cipoal|o|1584|-7970|-35485
+Cimasa|o|484|-4436|-46621
+Fazenda de Cima|o|731|-10445|-44836
+Cipoteua Mirim|o|206|-2395|-47741
+Sítio Cidade|o|928|-7079|-39307
+Fazenda de Cima|o|2143|-11121|-39583
+Cinturão verde|o|3501|-20417|-51354
+Comunidade Cipotuba|o|118|-5802|-60223
+Cidade Nova|o|1917|-12668|-39248
+Morro de Cima|o|497|-3586|-44301
+Sítio Cipó|o|990|-6388|-39475
+Lagoa de Cima|o|1683|-9569|-36709
+Cinzeiro|o|1693|-9900|-36460
+Cizino|o|1693|-9820|-36433
+Cigana II|o|568|-3575|-44494
+Cis Norte|o|2163|-12059|-38989
+Cipó|o|2116|-13452|-42410
+Cipó Branco|o|1812|-11079|-37489
+Cione|o|938|-4380|-38443
+Sítio Cipó|o|1527|-7785|-37956
+Cipoal|o|2738|-15290|-42859
+Cinzero|o|1885|-10762|-43705
+Bairro das Cinzas|o|3924|-23099|-50252
+Sítio Cidade|o|1016|-6314|-39020
+Lagoa de Cima|o|3080|-15595|-44024
+Cilindro / Estrela Dalva|o|2620|-16503|-41502
+Cipozinho|o|1808|-11135|-37680
+Cigana|o|1893|-11679|-41548
+Cigana 1|o|1893|-11683|-41559
+Cigana|o|96|-7226|-69624
+Lagoa de Cima|o|2207|-12050|-41611
+Cical|o|675|-6316|-42807
+Lagoa de Cima|o|675|-6329|-42716
+Cirilo|o|3443|-23472|-49529
+Sítio Cipoal|o|1253|-6817|-35344
+Cidade de Deus|o|2191|-11496|-38609
+Cipó|o|1000|-3636|-40421
+Sítio Cidade|o|1030|-6108|-38459
+Sítio Cidade I|o|1030|-6120|-38466
+Sítio Cidade II|o|1030|-6114|-38463
+Loteamento Residencial Cidade Jardim|o|2979|-18520|-42735
+Vila Cigana|o|646|-5457|-47347
+Lagoa de Cima|o|1983|-12517|-42288
+Sítio Cipó|o|1002|-5712|-39186
+Sítio Cipó I|o|1002|-5725|-39189
+Sítio Cipó II|o|1002|-5708|-39187
+Sítio Cipó dos Corro|o|1002|-5732|-39184
+Cidade Nova|o|2728|-16229|-44118
+Cidade Nova|o|871|-5952|-42731
+Cinco Caminhos|o|1010|-3842|-40724
+Cidade da Fraternidade|o|5333|-14346|-47603
+Cidade Nova|o|2657|-15888|-40192
+Cipó|o|3002|-20244|-45065
+Chácara dos Cinco Alqueires|o|5469|-15719|-51535
+Cipoal de Utinga|o|1366|-6946|-35418
+Jardim de cima|o|1366|-6997|-35457
+Fazenda Cid Moreira|o|2391|-22154|-45665
+Cisplatina|o|1380|-6719|-36258
+Cipó|o|800|-3826|-42378
+Cipó|o|945|-5920|-38234
+Cicerlândia|o|5360|-15260|-51140
+Vila Cipó|o|5032|-30621|-51627
+Fazenda Citrícola|o|3459|-21709|-48372
+Cinzeiro|o|1761|-10178|-36992
+Cidreira|o|2484|-20462|-43077

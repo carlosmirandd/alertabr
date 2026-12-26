@@ -1,0 +1,74 @@
+Redenção|b|111|-3054|-60043|33648
+Lagoa Redonda|b|949|-3825|-38460|30410
+Redinha|b|1163|-5751|-35217|16343
+Redentor|b|3183|-22750|-43362|8484
+Reduto|b|169|-1446|-48493|5168
+Redenção|b|882|-5118|-42794|2667
+Redenção|b|3174|-20278|-40329|3468
+Redenção|b|1162|-5148|-37335|2726
+Redenção|b|1648|-8117|-35274|3438
+Redentor|b|1567|-7875|-35455|3913
+Rede Nova|b|749|-6786|-43051|2371
+Parque Redenção|b|4753|-27646|-52233|1591
+Praia Redonda|b|4587|-28498|-48989|1422
+Redondo|b|0|-11936|-62002|2365
+Jardim Redentor|b|3182|-22562|-44112|363
+Nova Redenção|b|23|-10412|-65329|586
+Redonda|b|882|-5122|-42747|72
+Redenção|b|2363|-19544|-49482|92
+Lagoa Redonda|d|2021|-11197|-38013
+Lagoa Redonda|p|967|-6381|-39201
+Lagoa Redonda II|p|967|-6283|-39225
+Lagoa Redonda|p|1951|-11943|-38001
+Redenção|p|2125|-10257|-43689
+Redentor|n|3191|-21780|-41396
+Lagoa da Redenção|p|1899|-9686|-43341
+Lagoa Redonda|p|1806|-9968|-37598
+Lagoa Redonda|p|1972|-12984|-40127
+Redonda|p|1085|-4944|-36980
+Redenção|p|1200|-6274|-35424
+Redonda|p|965|-4648|-37482
+Redenção|p|52|-10007|-67039
+Lagoa Redonda|p|540|-5144|-45658
+Lagoa Redonda|p|1803|-10665|-36779
+Morro Redondo|q|2194|-12522|-42001
+Morro Redondo|q|661|-3600|-43811
+Redenção|i|1496|-8509|-39354
+Morro Redondo|q|5197|-15298|-56940
+Redenção|q|391|-11666|-47569
+Redenção (Jacubinha)|q|391|-11660|-47569
+Morro Redondo|n|2325|-19768|-43500
+Morro Redondo|o|3033|-19519|-44297
+Vila Redonda|u|484|-4491|-46667
+Lagoa Redonda I|o|967|-6379|-39202
+Sítio Lagoa Redonda|o|967|-6287|-39236
+Lagoa Redonda|o|1039|-4975|-38863
+Lagoa Redonda|l|1867|-11551|-39093
+Lagoa Redonda|o|2064|-13035|-42662
+Reduto|o|510|-6198|-44066
+Lagoa Redonda|o|1073|-6632|-39206
+Morro Redondo|o|808|-7055|-42335
+Redenção|o|660|-3196|-43402
+Morro Redondo|o|5480|-14202|-48213
+Fazenda Redenção|o|1381|-7359|-34983
+Lagoa Redonda|o|829|-3932|-41830
+Redondo|o|2171|-13053|-44065
+Lagoa Redonda|o|1728|-8985|-35412
+Lagoa Redonda|o|1683|-9610|-36632
+Redonda I|o|965|-4648|-37488
+Redonda II|o|965|-4660|-37477
+Morro Redondo|o|3061|-17202|-42719
+Lagoa Redonda|o|1812|-10971|-37518
+Lagoa Redonda|o|2210|-13581|-42445
+Lagoa Redonda|o|583|-6258|-43925
+Redondo|o|494|-3360|-44927
+Lagoa Redonda|o|1723|-10404|-36416
+Morro Redondo|o|2058|-12434|-41279
+Redondo de Baixo|o|1284|-6944|-38649
+Redondo do Meio|o|1284|-6945|-38646
+Sítio Redondo|o|1284|-6951|-38659
+Morro Redondo|o|2457|-16665|-42255
+Lagoa Redonda|o|2215|-12267|-38676
+Fazenda Morro Redondo|o|1986|-11746|-39106
+Reduto|o|2303|-21206|-42272
+Lagoa Redonda|o|1780|-10110|-37113

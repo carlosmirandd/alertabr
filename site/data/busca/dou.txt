@@ -1,0 +1,95 @@
+Doutor Laureano|b|3199|-22766|-43297|38863
+Dr. Silvio Leite|b|138|2824|-60741|10082
+Cidade Dr. José Euclides Ferreira Gomes Júnior|b|1057|-3675|-40374|13050
+Doutor Airton Rocha|b|138|2767|-60758|8560
+Dr. Silvio Botelho|b|138|2802|-60742|7576
+Dr. Fábio Leite I|b|5219|-15571|-56025|5769
+Dr. Albuquerque|b|5122|-20501|-54603|3490
+Vila Doutor Laurindo|b|3870|-23346|-47835|4817
+Dr. Gilberto Machado|b|3112|-20855|-41118|3409
+Parque Dr. Beda|b|3191|-21784|-41322|2377
+Doutor José Milton Machado|b|1778|-10693|-37445|3831
+Dr José Ózimo da Silva Câmara|b|1062|-5996|-40291|4047
+Residencial Doutor Pedro Paschoal|b|3335|-20917|-48484|3678
+Morro Dourado|b|921|-7475|-38978|3559
+Vila Dr. Julinho|b|633|-2552|-44082|1869
+Doutor Laerte Laender|b|3048|-17877|-41511|2163
+Jardim Dourado|b|5180|-20767|-51702|1959
+Dr. Florencio Aquino Guimarães|b|4987|-28669|-56013|2494
+Doutor José Simões|b|992|-5156|-38090|2259
+Doutor Juvêncio de Andrade|b|1057|-3659|-40347|1451
+Parque Dourado|b|1108|-6253|-36514|2561
+Doutor Geraldo Xavier|b|2304|-21232|-43793|1721
+Doutor Mesquita|b|3181|-22469|-43840|1875
+Dr. Rosinha|b|4671|-30860|-51794|2056
+Doutor José Bezerra|b|1108|-6243|-36529|2160
+Doutor Ayub|b|4819|-29137|-56543|2181
+Dr. Alberto Simonet|b|80|-3589|-59135|2005
+Doutor Ari Lunardi|b|4603|-26963|-52543|2106
+Jardim Dourado|b|4120|-23408|-51906|747
+Dr. Pedro Pezzuti|b|2287|-19600|-46931|1158
+Doutor Romário Araújo de Oliveira|b|4611|-29805|-55752|1189
+Doutor Victor Konder|b|4575|-27108|-50004|1835
+Dr. Afonso Walter M. Pinto|b|1050|-4313|-40149|1379
+Dr. Ivo Isidoro De Assis|b|1588|-8382|-36728|1026
+Dr. Moacyr Dias|b|4742|-30988|-54649|943
+Dr. Valmir Gomes Sanches|b|4742|-30987|-54656|893
+Dr. Ernildo Gonçalves|b|1646|-7905|-35983|988
+Dr. Dácio|b|4991|-30348|-54344|620
+Dr. Lanes Leal Petrola|b|908|-6324|-40155|607
+Doutor Onézimo Maia|b|1132|-6018|-37404|587
+Dourados|d|961|-4102|-38454
+Doutor Lund|d|2819|-19647|-44009
+Douradinho|d|2693|-21749|-45758
+Doutor Oliveira Castro|d|4039|-24253|-54266
+Dourado|d|957|-4085|-38733
+Douradilho|d|4643|-30430|-51476
+Doutor Edgardo Pereira Velho|d|4869|-30696|-50568
+Dr. Sá Fortes|d|2275|-21285|-43752
+Doutor Elias|d|3261|-22197|-42250
+Doutor Loréti|d|3243|-22052|-42049
+Doutor Antônio Paranhos|d|4256|-25611|-53011
+Dourado|d|4625|-27429|-52231
+Doutor Campolina|d|2649|-19311|-44002
+Recanto dos Dourados|n|3375|-22796|-46998
+Dourado|p|1007|-5036|-38326
+Doutor Privat|p|954|-3038|-40837
+Vila Dourado|p|209|-4864|-49947
+Dourados|p|2515|-15032|-42897
+Lagoa Dourada|p|1955|-10646|-38248
+Alto Douro|i|86|-8835|-67701
+Praia Dourada|i|82|-3243|-57095
+Dourado|n|1698|-8943|-35175
+Dourado|q|570|-3384|-45314
+Parque Dr. Ruy Brasil|n|5505|-17173|-49208
+Residencial Doutor José Trindade|n|1758|-11151|-37612
+Douros|q|562|-3714|-43211
+Lagoa Dourada|n|3676|-21213|-51841
+Dourados|n|3301|-23236|-49022
+Doutor Mattos|o|3191|-21428|-41548
+Lagoa Dourada|a|2117|-12431|-43204
+Dourada|a|1751|-9358|-36250
+Dourados|o|2793|-17409|-46535
+Dourados|o|2805|-18896|-46920
+Doutor|o|2782|-20333|-43616
+Vila Doutor Brito|o|533|-5826|-46113
+Douradinho|o|3692|-23797|-47546
+Condomínio Recanto Dourado|o|4052|-23206|-50972
+Doutor Mattos|l|3193|-21431|-41552
+Lagoa Dourada|o|2271|-22123|-46582
+Sítio Lagoa Dourada|o|2271|-22086|-46601
+Fazenda Dr. Rodrigues Mesquita|o|3828|-23878|-48048
+Dourado|o|1048|-3383|-40084
+Douradinho|o|2455|-18596|-47258
+Fazenda Douradimho|o|3116|-18245|-39864
+Lagoa Dourada|o|2744|-22494|-46496
+Vila Doutor Nelson|o|1527|-7946|-37796
+Dourados|o|2210|-13554|-42442
+Fazenda Dourado|o|3366|-21738|-49516
+Fazenda Dourado|o|1906|-14429|-42773
+Dourado|o|962|-4858|-38706
+Sítio Dourado|o|1512|-7739|-39171
+Doutor Elias 2|o|3261|-22211|-42250
+Dourado|o|3062|-21811|-45846
+Lagoa Dourada|o|782|-5527|-42708
+Chácara Dourados|o|5515|-17289|-49233

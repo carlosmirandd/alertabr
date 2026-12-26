@@ -1,0 +1,43 @@
+Viégas|b|4671|-30873|-51821|5834
+Vieira|b|4444|-26466|-49040|3760
+Vieira|b|633|-2555|-44054|1065
+Vieira|b|4991|-30320|-54347|883
+Vietnã|b|4599|-26873|-49833|240
+Vieira Machado|d|3147|-20498|-41334
+Vieiras Bravos|d|2373|-20733|-45133
+Jardim Vieira|n|3610|-23455|-46200
+Vieira|p|1035|-7563|-39165
+Vieiras|p|2954|-19956|-42977
+Vieira|n|3260|-22272|-42729
+Vieira|q|1210|-6213|-38441
+Vieira|q|2810|-18549|-42552
+Centro dos Vieiras|q|603|-3395|-44059
+Comunidade Vieira|l|109|-3257|-60667
+Alto Vieiras|o|3223|-22277|-42716
+Alto de Vieira|o|3223|-22260|-42703
+Vieiras|o|2804|-18732|-46669
+Povoado dos Vieira|o|612|-3800|-45475
+Vieira|o|1994|-12090|-39718
+Sítio Vieira|o|921|-7579|-38894
+Vieirinha|o|3692|-23768|-47314
+Vieira Cortez|o|3226|-22202|-43366
+Sítio Vieiras|o|984|-5991|-38873
+Vieiras|o|4159|-25492|-50299
+Vieira|o|592|-3799|-45476
+Vieiras|o|2637|-22251|-46619
+Vieira|o|1927|-12529|-39015
+Vieira I|o|1035|-7555|-39169
+Vieira II|o|1035|-7551|-39170
+Vieira III|o|1035|-7545|-39169
+Vieiras|o|3696|-22807|-46552
+Fazenda Vieira|o|1667|-9385|-36089
+Viega|o|2204|-12874|-43406
+Lagoa dos Vieiras|o|895|-6480|-40262
+Vieiras|o|2624|-20137|-44356
+Vieiras|o|2823|-19970|-45065
+Povoado Vieira|o|1718|-9171|-38051
+Vieira de Baixo|o|2732|-20307|-43983
+Vieira de Cima|o|2732|-20300|-43962
+Vieira|o|1963|-11563|-39701
+Vieira|o|2393|-19095|-43166
+Vieiras|o|3096|-22536|-45397

@@ -1,0 +1,166 @@
+Batistini|b|3811|-23769|-46588|30087
+Batista Campos|b|169|-1461|-48490|18335
+Batel|b|4005|-25441|-49288|9913
+Batistão|b|5122|-20525|-54668|9964
+Bateias|b|2239|-14858|-40869|13381
+Batingas|b|1652|-9810|-36625|4954
+Bateas|b|4358|-27050|-48900|5154
+Batel|b|4046|-25397|-51480|4750
+Jardim Batista|b|3434|-23682|-46814|2247
+Vila Batista|b|3173|-20337|-40335|1571
+Bateias|b|4406|-26987|-48912|2252
+Battisti|b|5085|-29604|-52169|1657
+Batalhão|b|923|-7081|-40367|1613
+da Bates|b|4451|-27792|-50291|750
+Vila Batik|b|2309|-20001|-44041|223
+Morro do Batista|b|3237|-22474|-44446|490
+Batalhão|b|673|-5032|-42456|576
+Batuva|b|4974|-30861|-55518|222
+Vila Batista|b|514|-5534|-47389|155
+Bate-Pé|d|2239|-14870|-41128
+Bateias|d|3970|-25356|-49507
+Batovi|d|4991|-30445|-54573
+Batatuba|d|3699|-23089|-46413
+Batatal|d|3206|-21713|-42132
+Batinga|d|2016|-16936|-40500
+Batoque|d|898|-5432|-38285
+Bateias de Baixo|d|4364|-26089|-49258
+Batateira|d|1481|-8561|-35830
+Batovira|d|4938|-29252|-52252
+Batovi|d|5312|-15862|-53513
+Batista Botelho|d|3648|-23004|-49404
+Alto do Batista|p|817|-2916|-41797
+Vila do Batista|p|102|-3287|-58249
+Batoque|p|902|-4002|-38237
+Batinga|p|1483|-8379|-36445
+Bateia de Baixo|p|3692|-23861|-47508
+Vila Batista|p|209|-5326|-49521
+Batatal|q|3191|-21820|-41638
+Bate-Vento|p|513|-1309|-44895
+Batatas|p|1619|-7454|-37364
+Bate-Pau|p|3232|-20982|-42092
+Batovi|n|3759|-22389|-47614
+Batista|p|2157|-13055|-42230
+Batizar 1|i|5309|-14406|-58488
+Batizar 2|i|5309|-14394|-58485
+Vila Batista|i|119|-3219|-56820
+Batuba|q|593|-2288|-45095
+Sítio Batingas|n|1716|-9444|-36617
+Fazenda Batalha|q|1874|-13249|-43421
+Nova Batalhinha|q|1874|-13664|-43478
+Vila Batista|i|114|-3746|-57150
+Batatal|q|153|-1585|-48319
+Batateiras|p|625|-7029|-44981
+Batelão|n|3245|-21307|-41012
+Batedeira|i|980|-2990|-39785
+Vila Batista|i|87|-4047|-58933
+Batoque|q|919|-3169|-40286
+Batinga|i|1641|-8530|-37269
+Sítio Batinga|i|1641|-8525|-37285
+Batista|n|1014|-5698|-40759
+Batedor|i|107|-3482|-67436
+Batalha de Baixo|i|97|-2622|-65710
+Batimbal|n|904|-4383|-38833
+Batpranoro|i|279|-3798|-51611
+Batalha|q|536|-2718|-43961
+Batinga|n|2744|-22424|-46533
+Batatas|q|1902|-11685|-41770
+Sítio Batuque|n|1650|-9249|-37940
+Batateira|q|2184|-11082|-41584
+Batateira|q|1894|-13485|-38961
+Lagoa dos Batatas|q|1984|-11653|-41814
+Bate Pé|q|471|-1708|-45098
+Comunidade Bate Papo|i|133|-2729|-65356
+Bateias|q|1876|-12772|-41894
+Batoque|q|1010|-3957|-40697
+Batalha|q|2156|-14339|-42124
+Vila Batista|i|4146|-25299|-52570
+Sítio Batalha|i|1591|-8237|-36658
+Batieiro|q|2420|-17034|-42537
+Batinga|q|1490|-9050|-36553
+Batuva|q|4047|-25109|-48204
+Batoque|q|1020|-3964|-40695
+Batoque I|q|1020|-3961|-40695
+Baturité|a|506|-3642|-43602
+Batalha|a|1874|-13650|-43471
+Batalha|a|1065|-3356|-39393
+Chácaras Batalha|n|3316|-22134|-49275
+Batalha ou Casulo I|a|460|-5582|-46805
+Batuquinho|o|2239|-15014|-40941
+Batata da Terra|a|545|-5288|-47035
+Batalha|o|653|-5033|-43014
+Batista|o|151|-1763|-48941
+Batalha|o|501|-4858|-43118
+Batatinha|o|2120|-9560|-38331
+Batata|o|2626|-20175|-44563
+Sítio Batinga|o|1477|-7642|-40456
+Batateira|o|940|-5442|-40922
+Batedor|o|3415|-22506|-45026
+Bate Bico|o|1900|-10461|-41109
+Batom|o|1929|-11460|-39307
+Vila Batista|o|1007|-5245|-38672
+Batalha I|o|1065|-3348|-39394
+Comunidade Batata|o|212|-2404|-55920
+Bateia de Cima|o|3692|-23868|-47482
+Batistas|o|2365|-20867|-45370
+Batata|o|1824|-11107|-37957
+Comunidade Batinga|o|2930|-19339|-42560
+Batatal|o|2483|-18277|-43866
+Batedor|o|899|-3261|-39741
+Batatal|o|1795|-10175|-37440
+Batedeira|o|2064|-13256|-42875
+Batatan|o|2075|-12752|-39045
+Batata|o|2197|-13226|-43780
+Baturite Lado Esquerdo|o|95|-7036|-69741
+Sítio Batente|o|1523|-7557|-39704
+Batalha|o|991|-6650|-38958
+Batalha II|o|991|-6655|-38960
+Batingas|o|1544|-7654|-40116
+Batateira II|o|2142|-13483|-39314
+Batatal|o|2946|-20029|-45144
+Comunidade Bate Papo|o|97|-2423|-65381
+Batim|o|996|-3165|-40150
+Bate Quente|o|1980|-14166|-39485
+Lagoa do Batista|o|1840|-14622|-40736
+Batente|o|1015|-4632|-38496
+Batente I|o|1015|-4634|-38483
+Batinga de Cima|o|2744|-22449|-46517
+Batista|o|3291|-23489|-48522
+Batalha|o|914|-4261|-38620
+Batalha|o|489|-5855|-43913
+Baterias|o|1597|-7982|-35772
+Batedor|o|915|-7042|-38737
+Batateira Mangabeira|o|2184|-11096|-41561
+Batista|o|1259|-7509|-35735
+Bairro Batista do Meio|o|3748|-24147|-48725
+Lagoa do Batista|o|2200|-12057|-39293
+Sítio Batateira|o|1301|-7402|-38455
+Vila Batista|o|3603|-24315|-47524
+Batente de Pedra|o|1330|-7286|-35631
+Batalha|o|2223|-14221|-39528
+Bateeiros|o|2954|-19990|-42971
+Assentamento Batalha 2|o|648|-6293|-46626
+Batinga|o|1810|-10538|-37462
+Batinga|o|1723|-10440|-36394
+Batalha|o|3707|-22309|-49225
+Batista|o|3696|-22752|-46523
+Batelão|o|2169|-15347|-39296
+Sítio Batinga|o|1603|-9003|-36743
+Morro das Batatas|o|4772|-29425|-51312
+Batista|o|2823|-19976|-44971
+Batalha dos Tavares|o|627|-6309|-43213
+Batista|o|1825|-11415|-37815
+Sítio Batinga|o|1606|-7879|-38154
+Batalhão|o|2031|-14525|-43525
+Batalha|o|2395|-20603|-44853
+Batatal|o|2395|-20553|-44789
+Batateira 1|o|1481|-8588|-35819
+Batateira 2|o|1481|-8586|-35813
+Batateira 3|o|1481|-8590|-35806
+Batizal|o|2996|-16478|-45490
+Fazenda Bateria|o|1729|-9149|-35472
+Vila Batista|o|3008|-21717|-44957
+Batista|o|2649|-19234|-43973
+Bate Estaca|o|2814|-20285|-45135
+Batalha|o|741|-4156|-41210
+Batedor|o|696|-6867|-41269

@@ -1,0 +1,152 @@
+Novo Mundo|b|4005|-25489|-49296|42073
+Munhoz Júnior|b|3654|-23501|-46806|28944
+Novo Mundo|b|5316|-15623|-56198|13212
+dos Municípios|b|4337|-27007|-48640|12560
+Parque Novo Mundo|b|3191|-21726|-41312|5360
+Mundo Novo|b|2663|-21779|-43350|2927
+Parque Novo Mundo|b|3345|-23263|-47672|5941
+dos Municípios|b|4359|-26772|-51034|4366
+Vila Municipal|b|3560|-23178|-46893|2057
+Municipal|b|4648|-29176|-51533|3145
+Novo Mundo|b|3067|-18919|-48216|1614
+Novo Mundo|b|4032|-26064|-53078|3045
+Mundo Novo|b|5047|-29657|-50758|3318
+Municipal|b|5080|-28486|-50934|2632
+Munu|b|2606|-20266|-43824|1815
+Mundstock|b|4807|-28405|-53908|991
+Novo Mundo|b|2630|-18968|-49474|862
+Jardim Munique|b|4120|-23372|-51963|474
+Municipal|b|4864|-29698|-51470|790
+Novo Mundo|b|4486|-27482|-50121|397
+Chácaras Muniz|b|2842|-17348|-44896|103
+Munguba|d|1065|-3344|-39219
+Mundaú|d|1065|-3182|-39374
+Mundo Novo de Minas|d|2254|-19744|-41355
+Mundaú|d|1070|-3618|-39584
+Munguba|d|1736|-9061|-36197
+Mundo Novo|d|3120|-20633|-41806
+Mundo Novo|d|4679|-28894|-53064
+Munduruku / Tukano|i|5569|-15754|-47916
+Munduruku (Linha Ramal Água Preta)|i|111|-2861|-59956
+Mundo Novo|p|1954|-16263|-39584
+Munim|p|476|-3056|-43062
+Mundo Novo|p|1065|-3275|-39319
+Jardim Novo Mundo / Terras de São Lucas|n|3848|-23551|-47532
+Munguba|p|659|-3022|-42393
+Mundo Novo|p|745|-3813|-42155
+Mundo Novo|p|460|-5513|-46790
+Mundo Novo|p|1944|-9646|-39572
+Mundo Novo|p|1619|-7592|-37194
+Mundo Novo|p|1975|-13366|-41213
+Mundo Novo|p|1694|-9716|-36755
+Mundo Novo|p|1623|-7616|-39394
+Mundo Novo|p|950|-4513|-37835
+Munin|p|1231|-6217|-35116
+Mundo Novo|p|5200|-12651|-58045
+Conjunto Residencial Mundo Novo|n|1652|-9710|-36753
+Mundelândia|p|540|-5277|-45816
+Mundo Novo dos Pretos|q|653|-5244|-43129
+Mundinho|p|2009|-11028|-42180
+Jardim Novo Mundo|n|3539|-23394|-47339
+Mundo Novo|p|1711|-9488|-37807
+Mundo Novo|q|1622|-7772|-38343
+Novo Mundo|p|560|-4785|-45657
+Mundial|i|475|-5871|-45376
+Mundo Novo|q|2641|-15795|-43311
+Parque Municipal Adalgiso Batoni e Parque Turístico|n|3288|-22653|-46747
+Novo Mundo 1|q|1494|-8616|-37064
+Novo Mundo 2|q|1494|-8618|-37055
+Mundico|q|611|-2199|-45064
+Munim Mirim|q|608|-2932|-44258
+Nova Munduruku|i|5239|-10883|-57553
+Mundo Novo|i|1589|-9089|-38233
+Mundo Novo - Juazeiro|i|1589|-9086|-38224
+Muniz|q|589|-3164|-45303
+Novo Mundo|i|5267|-14142|-53967
+Novo Mundo|i|5280|-15294|-53913
+Residencial Mundo Novo|n|1694|-9711|-36753
+Muncunum|q|1958|-10679|-40131
+Sítio Mundo Novo|q|2207|-12017|-41628
+Mundo Novo|i|1006|-4873|-40087
+Munu'y|i|297|1076|-52548
+Mundubi|q|2092|-11954|-41664
+Munin Mirim|q|468|-2821|-44114
+Muniz|q|2312|-16957|-42423
+Novo Mundo|a|1045|-4700|-38221
+Mundo Novo|o|882|-4950|-42748
+Mundéus|o|3191|-21668|-41210
+Munguba|a|306|610|-51901
+Novo Mundo|a|385|-9525|-48517
+Mundéu da Onça|a|1793|-10368|-36671
+Mundo Novo|o|653|-4981|-42964
+Novo Mundo|o|3929|-23463|-51386
+Novo Mundo|a|1292|-7908|-36850
+Mundo Novo|o|961|-4119|-38413
+Mundo Novo I|o|961|-4138|-38411
+Mundo Novo II|o|961|-4122|-38422
+Mundo Novo|o|903|-4518|-37831
+Mundo Novo|o|1874|-13276|-43302
+Mundo Novo|o|1485|-8147|-35656
+Mundo Novo|o|1860|-10659|-42904
+Fazenda Munduri|a|1979|-12644|-40855
+Mundo Novo|o|2220|-11204|-38832
+Mundo Novo 2|o|2134|-14479|-40578
+Mundo Novo|o|1051|-4007|-40877
+Mundo Novo I|o|1051|-4008|-40872
+Sítio Mundo Novo|o|1051|-4003|-40876
+Mundo Novo|o|686|-3948|-42265
+Mundo Novo|o|883|-4413|-42830
+Muniz|o|1821|-10739|-37742
+Munguba|o|1023|-3540|-38988
+Vila Munguba|o|1023|-3540|-38977
+Mundo Novo|o|1073|-6681|-39223
+Mundo Novo I|o|1073|-6669|-39218
+Mundo Novo II|o|1073|-6668|-39215
+Mundo Novo III|o|1073|-6674|-39226
+Mundo Novo IV|o|1073|-6672|-39226
+Muniz|o|2352|-19756|-43688
+Mundo Novo|o|518|-6754|-47222
+Mundão|o|1624|-8186|-37485
+Mundo Novo|o|1698|-8880|-35338
+Mundé|o|1763|-10424|-37047
+Mundo Novo Malhada|o|1899|-9555|-43343
+Centro do Mundico|o|665|-4320|-45281
+Mundo Novo|o|488|-3976|-43160
+Fazenda Mundo Novo|o|3357|-22176|-48024
+Munder|o|615|-3350|-42883
+Mundo Novo|o|968|-5193|-40270
+Mundo Novo|o|935|-6457|-39143
+Sítio Muntuns|o|1514|-8209|-35455
+Munduri|o|1885|-10676|-43641
+Mundo Novo do Anhaia|o|4136|-25555|-48867
+Novo Mundo|o|4136|-25542|-48717
+Mundo Novo|o|572|-2829|-43756
+Mundo Novo 2|o|1694|-9724|-36759
+Mundo Novo|o|669|-5937|-42679
+Sítio Mundo Novo 1|o|1621|-7636|-35463
+Sítio Mundo Novo 2|o|1621|-7642|-35464
+Mundo Novo|o|1977|-11674|-42054
+Mundo Novo de Cima|o|2046|-11084|-41977
+Mundo Novo|o|1040|-6235|-39209
+Mundo Novo I|o|1040|-6238|-39209
+Mundo Novo|o|1782|-10463|-36889
+Mundo Novo|o|1564|-8748|-35888
+Assentamento Mundo Novo|o|1493|-7760|-35339
+Munduri|o|2092|-11889|-41647
+Mundo Velho de Baixo|o|2894|-18216|-43033
+Mundo Velho de Cima|o|2894|-18205|-43122
+Mundo Velho do Meio|o|2894|-18196|-43105
+Mundo Novo|o|969|-4838|-40858
+Mundo Novo I|o|969|-4839|-40860
+Mundo Novo|o|1606|-7850|-38208
+Mundo Novo|o|907|-4408|-39013
+Sítio Mundo Novo|o|907|-4413|-39011
+Mundo Novo|o|2760|-15341|-41747
+Mundo Novo|o|1832|-13370|-42130
+Mundo Novo|o|2067|-14683|-41416
+Novo Mundo Conquista|o|560|-4822|-45690
+Mundo Novo|o|2485|-19867|-42710
+Munduri|o|810|-7313|-40953
+Fazenda Mundo Novo|o|857|-3942|-41376
+Mundo Novo|o|2708|-19734|-42653
+Assentamento Novo Mundo|o|702|-8150|-42794

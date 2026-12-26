@@ -1,0 +1,254 @@
+Angelim|b|882|-5180|-42782|43092
+Angelica|b|882|-5205|-42763|4567
+Nova Angra|b|3175|-22973|-44292|7761
+Jardim Ângela|b|3434|-23679|-46802|6388
+Angola|b|2315|-19959|-44202|3058
+Vila Angélica|b|653|-5110|-42845|3394
+Vila Angélica|b|3870|-23329|-47864|3342
+Jardim Angélica|b|4385|-28706|-49399|1920
+Conjunto Residencial Angelo Palmas|b|4120|-23456|-51941|1243
+Angorá|b|976|-3977|-38537|1268
+Angelim|b|239|-2989|-47358|1046
+Ângelo Furian|b|4915|-28416|-53656|175
+Jardim Ângela|d|3829|-23692|-46775
+Ângelo Frechiani|d|3115|-19309|-40684
+Angueretá|d|2475|-19145|-44642
+Angical|d|2000|-11239|-41755
+Angicos de Minas|d|2336|-16096|-44390
+Angustura|d|2258|-21748|-42675
+Santa Angélica|d|3100|-20692|-41455
+Angico|d|2069|-11675|-40291
+Angaturama|d|2873|-21481|-42402
+Angelim|p|473|-7458|-46125
+Angelim|p|593|-2641|-45150
+Lagoa do Angico|p|475|-5254|-45154
+Angico Torto|p|826|-6952|-41575
+Angicos|p|2475|-18873|-44468
+Angico|p|1900|-10409|-40312
+Angical do Dnocs|p|830|-4362|-41707
+Angical|p|599|-5451|-44461
+Angico|p|1795|-10267|-37530
+Angico|p|1908|-10677|-39385
+Angicos|p|2854|-15802|-43009
+Angico|p|2178|-12328|-45003
+Chácara Santo Ângelo|n|3610|-23584|-46243
+Conjunto Santo Ângelo|n|3610|-23589|-46231
+Santo Ângelo|n|3610|-23602|-46234
+Angico|p|1899|-9625|-42751
+Angico dos Dias|p|1899|-9330|-43397
+Angélica|p|1647|-7684|-35363
+Lagoa da Angélica|p|1674|-9709|-36771
+Angatuba|p|3673|-24615|-47861
+Angical|p|584|-6477|-44096
+Angelim|p|585|-2755|-42578
+Angico|p|1977|-11491|-42272
+Angical|p|2073|-10870|-44008
+Angélica|p|1126|-5460|-36789
+Angical|p|2226|-10714|-41352
+Lagoa do Angico|p|2226|-10536|-41287
+Angico Branco|p|452|-3058|-42175
+Angico|p|1832|-13445|-42104
+Angelim Iii|q|3164|-18722|-39873
+Angélica|p|2132|-13295|-40190
+Angico Grande|q|1622|-8036|-38570
+Angico|n|1622|-8001|-38339
+Angico|q|2034|-11069|-40512
+Fazenda Angolana|n|3832|-23585|-47178
+Angicos|p|1053|-5355|-38324
+Jardim das Angélicas|n|3540|-23136|-47072
+Angico Branco|i|533|-5830|-45973
+Angico|q|4611|-29480|-56125
+Santo Ângelo|i|114|-3665|-56996
+Angico dos Lúcios|i|1602|-8240|-38820
+Angical|q|2956|-15950|-44855
+Angico 2|q|1487|-9152|-36738
+Angico de Baixo|q|1487|-9135|-36723
+Angico de Baixo 2|q|1487|-9144|-36729
+Angico de Baixo 3|q|1487|-9149|-36707
+Sítio Angico|q|1487|-9152|-36729
+Angico|q|1487|-9183|-36725
+Angico de Cima|q|1487|-9126|-36738
+Angical de Cima|q|1487|-9168|-36678
+Sítio Angico de Cima|q|1487|-9159|-36694
+Angelim|n|3246|-21605|-41841
+Angico Torto|i|460|-5126|-46216
+Novo Angico|i|460|-5134|-46221
+Angolá|q|2075|-12790|-38924
+Angico|q|1624|-8329|-37596
+Alto do Angelim|i|483|-3635|-45497
+Angelim|q|589|-3222|-45238
+Angical|q|2336|-16301|-44464
+Angico|q|1915|-14101|-43676
+Angelim|i|484|-4804|-46594
+Angelim II|i|484|-4818|-46601
+Angelim 1|q|3116|-18430|-39732
+Angelim 2|q|3116|-18482|-39871
+Angelim 3|q|3116|-18500|-39973
+Angelim Disa|q|3116|-18488|-39931
+Angical|q|570|-3576|-45357
+Angicão|q|2043|-11080|-41399
+Santa Angela|i|5280|-15621|-53963
+Santo Angelo|i|5280|-15335|-53881
+Angical de Baixo|q|821|-8155|-41101
+Angical|q|821|-8147|-41135
+Angico|q|2114|-13956|-43402
+Angico|q|2136|-10998|-40149
+Nova Angico|i|544|-5552|-45628
+Angical|i|145|4164|-59833
+Angico|q|2084|-10689|-40480
+Angola|n|3781|-23371|-45898
+Angola de Cima|n|3781|-23372|-45881
+Vila Angélica|n|3951|-25229|-49121
+Angico de Demésio|i|1507|-8338|-38812
+Angola|n|905|-4752|-40809
+Angico|q|1847|-10688|-40480
+Chácara Santa Ângela|n|3308|-22674|-48680
+Angelim|i|444|-9470|-48366
+Angelim|q|503|-2280|-44916
+Angical 2|q|728|-7208|-42240
+Angical 3|q|728|-7225|-42239
+Angical|q|728|-7217|-42241
+Angaí|n|4022|-25514|-50460
+Angical de Cima|q|667|-8242|-41055
+Vila Anglo|n|3324|-21250|-49953
+Lagoa do Angico|q|746|-9343|-42725
+Angical|q|746|-9434|-42748
+Angical|q|859|-6934|-41895
+Angolar|o|882|-5215|-42707
+Angolar 2|o|882|-5220|-42708
+Angicos II|a|1062|-6095|-40189
+Angelinópolis ou KM 50|a|166|-3353|-49799
+Angras de Antonina|n|3323|-23488|-49608
+Angelim|a|686|-4173|-42561
+Angujtapua|i|5294|-10651|-61129
+Angico Torto|a|1546|-8948|-37313
+Chácaras Angico E Macaúba|o|3066|-19111|-47884
+Fazenda Santo Ângelo|o|3066|-19524|-47935
+Vila Angelim|a|200|-2236|-47043
+Angico|a|1749|-9842|-36983
+Angical|a|489|-5660|-43774
+Angicos|a|939|-3634|-40857
+Angico Branco|a|721|-5196|-41402
+Chácara Santo Ângelo|o|3544|-23269|-46145
+Angelim|l|745|-3934|-42333
+Santa Angélica|a|482|-1792|-46161
+Angicos|o|2794|-19790|-44618
+Angelim|o|967|-6414|-39214
+Fazenda Angico|o|1622|-7998|-38353
+Angelim|o|475|-5827|-45324
+Angelina|o|3573|-22670|-45141
+Angical|o|826|-7163|-41589
+Sítio Angical|o|1916|-9269|-40693
+Angico|l|1730|-10150|-36770
+Angico Galheiro|o|533|-6129|-46371
+Povoado Angico|o|533|-5720|-45967
+Angico|o|2641|-15508|-43300
+Angical dos Cavalcantes|o|830|-4319|-41847
+Assentamento Angico|o|1007|-4783|-38520
+Angicos Barro Branco|o|1062|-6097|-40177
+Angelim|o|1065|-3291|-39439
+Angico|o|1860|-11184|-43649
+Angico Alto|o|1396|-7396|-35934
+Angical|o|686|-4222|-42469
+Angico|o|2194|-12518|-41950
+Angico|o|2243|-11113|-43013
+Angu|o|2060|-13644|-42004
+Angico|o|548|-4744|-45177
+Angolinha|o|3244|-21607|-42241
+Angical|o|2064|-13159|-42858
+Angico|o|2170|-13083|-44705
+Angelim|o|972|-4428|-40789
+Angical|o|587|-4642|-44602
+Angical I|o|587|-4639|-44598
+Angical III|o|587|-4629|-44608
+Fazenda Angico|o|1944|-8731|-39674
+Angelim|o|2088|-11651|-40950
+Sítio Angiquinho|o|1365|-7812|-37078
+Angelim|o|793|-4327|-42594
+Angás|o|1763|-10379|-37103
+Angico - Barra da Forquilha|o|1528|-8491|-38503
+Angical|o|2515|-14984|-42828
+Angical|o|829|-3843|-41418
+Lagoa dos Angicos|o|2978|-15223|-41839
+Sítio Angico dos Gomes|o|990|-6496|-39459
+Fazenda Santo Ângelo|o|3357|-22259|-48255
+Angical|o|456|-4179|-44382
+Angelim|o|1262|-6772|-35560
+Angico de Cima|o|910|-6932|-38913
+Angico de Cima I|o|910|-6928|-38913
+Angico de Cima II|o|910|-6924|-38913
+Sítio Angico|o|910|-6921|-38931
+Angicos|o|2726|-17123|-42682
+Assentamento Angical|o|885|-6276|-41893
+Angico|o|2110|-11346|-38241
+Povoado Angical|o|606|-7565|-46980
+Angico I|o|935|-6553|-39054
+Angico II|o|935|-6553|-39058
+Angico III|o|935|-6551|-39060
+Sítio Angico|o|935|-6548|-39064
+Angico|o|1703|-9100|-37737
+Sítio Angellim|o|1245|-7026|-35705
+Angical|o|2116|-13582|-42126
+Fazenda Angico|o|2100|-10786|-39394
+Angical|o|2184|-11169|-41728
+Angico de Baixo|o|1044|-4119|-40567
+Angico|o|1955|-10688|-38249
+Angelim|o|2227|-15280|-39276
+Angelim|o|942|-4420|-40790
+Angicos|o|927|-3867|-40583
+Angola|o|583|-6107|-43687
+Angelim|o|929|-6635|-39669
+Assentamento Vila Angelim|o|993|-5034|-39544
+Angico|o|2046|-10958|-41960
+Lagoa do Angico|o|2046|-10902|-41749
+Angicos|o|1040|-6148|-39256
+Angicos I|o|1040|-6150|-39258
+Angicos II|o|1040|-6135|-39249
+Angicos III|o|1040|-6143|-39244
+Angicos|l|3030|-15804|-43008
+Angico|l|1545|-8678|-38658
+Angico|o|1965|-9133|-38429
+Sítio Angicos|o|1012|-7095|-39723
+Sítio Angicos I|o|1012|-7095|-39720
+Angelim|o|926|-4175|-39309
+Assentamento Angelim|o|34|-9355|-62372
+Angical|o|2228|-14822|-42815
+Angical|o|761|-6723|-41496
+Angelim|o|550|-4029|-44852
+Fazenda Santa Ângela|o|3845|-20760|-48796
+Angical 3|o|2073|-10918|-43965
+Angico|o|2152|-11056|-38458
+Angico 3|o|1863|-11968|-42018
+Angical dos Marotos|l|815|-7064|-41660
+Angical|o|1876|-12700|-41728
+Angical|o|462|-3528|-43048
+Angical|o|684|-8615|-45355
+Angelim|o|672|-5437|-42313
+Angico|o|2155|-13567|-41718
+Angelim|o|452|-3050|-42150
+Angicos|o|2395|-20569|-44851
+Angelim|o|1816|-10855|-37025
+Angicos|o|1033|-4303|-40583
+Angico|o|2760|-15340|-41801
+Angu Cru|o|2816|-22193|-45404
+Sítio Angico|o|1512|-7709|-39190
+Assentamento Novo Angical|o|733|-8902|-44161
+Angelim|o|2193|-10856|-40304
+Sítio Angico|o|1341|-7364|-35189
+Ângelo|o|2563|-20605|-42966
+Sítio Angico Torto 1|o|1644|-7893|-39014
+Sítio Angico Torto 2|o|1644|-7895|-39009
+Angical|o|1284|-6997|-38670
+Sítio Angico|o|1665|-9948|-36759
+Angical|o|763|-7556|-41672
+Sítio Angola|o|1436|-6963|-37143
+Assentamento Angelim|o|704|-5333|-41226
+Angicos I|o|1053|-5356|-38326
+Angical|o|844|-8914|-44177
+Assentamento Angico|o|775|-4854|-41574
+Sítio Angico|o|1271|-7380|-38200
+Angico|o|371|-5680|-47505
+Sítio Angicos|o|1420|-6860|-37667
+Sítio Angicos 1|o|1420|-6865|-37685
+Angico Branco|o|744|-8120|-43600
+Sítio Angiquinho|o|1295|-7878|-36544

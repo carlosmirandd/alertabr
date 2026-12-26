@@ -1,0 +1,40 @@
+Conquista|b|1990|-14799|-39046|15327
+Alto da Conquista|b|1575|-7981|-34899|6240
+Nova Conquista|b|239|-2996|-47378|8351
+Conquista|b|264|-2451|-54754|2427
+Conquista|b|3174|-20277|-40324|2308
+Conquista|b|177|-3772|-49572|3422
+Nova Conquista|b|1377|-7062|-37281|2179
+Vila Nova Conquista|b|883|-4570|-42856|2787
+Nova Conquista|b|3105|-19828|-40251|1344
+Nova Conquista|b|5219|-15547|-56036|683
+Conquista|b|2558|-18911|-41963|778
+Conquistinha|b|3066|-19789|-47873|10
+Conquista|d|2000|-11332|-41778
+Conquista II|p|3223|-22255|-42657
+Nova Conquista|p|21|-12985|-60287
+Nova Conquista|p|533|-5587|-45987
+Nova Conquista|p|2175|-12483|-38769
+Nova Conquista|p|666|-3243|-46222
+Nova Conquista|p|2160|-12168|-40906
+Conquista|p|2043|-11375|-41739
+Conquista|p|2113|-10831|-41213
+Conquista|p|1893|-11816|-41505
+Conquista do Rio Pardo|a|2239|-15358|-40972
+Conquista|i|4338|-26396|-48651
+Conquista Tetequera Linguado|i|4338|-26406|-48643
+Conquista|n|2985|-19716|-44601
+Nova Conquista|a|594|-3799|-45086
+Conquista|o|3223|-22236|-42643
+Conquista 2|o|3223|-22260|-42663
+Assentamento Conquista Nonoaiense|l|4746|-30051|-51336
+Nova Conquista|o|1817|-10942|-37208
+Nova Conquista|l|466|-5087|-46012
+Nova Conquista|a|1180|-5396|-36244
+Nova Conquista|o|1985|-11849|-43287
+Assentamento Nova Conquista|o|1482|-8373|-38960
+Conquista|o|2617|-22260|-44826
+Conquista|o|2333|-21646|-46413
+Nova Conquista|o|550|-4034|-44831
+Nova Conquista|o|726|-5043|-42192
+Fazenda Conquista|o|2278|-19322|-44258

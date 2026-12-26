@@ -1,0 +1,4 @@
+Jardim Comodoro|b|5219|-15643|-56043|1035
+Jardim Comodoro|b|3532|-24113|-49318|646
+Comorongo|p|1588|-8356|-36627
+Comondongo|o|1748|-10034|-36358

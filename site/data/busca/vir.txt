@@ -1,0 +1,51 @@
+Vila Virgínia|b|3531|-23491|-46355|11265
+São Virgílio|b|4701|-29196|-51142|4845
+Virgem Santa|b|3211|-22334|-41819|5900
+Viradouro|b|3222|-22904|-43083|2795
+Virgínia|b|3478|-23978|-46214|2764
+Jardim Virgínia|b|4064|-25491|-50652|2118
+Virgem de Fátima|b|3209|-22635|-43656|1672
+Jardim Virgínia|b|4032|-26052|-53062|1659
+Viradouro|b|1522|-8365|-35228|1086
+Viracopos|b|3187|-22564|-42687|869
+Virgínia|b|2309|-19945|-44020|94
+Viração|d|1523|-7477|-39843
+Virgínio|d|2731|-14835|-44368
+Alto da Viração|p|1957|-12353|-38899
+Virgília|p|476|-2829|-42905
+Viração|p|1858|-11874|-40112
+Viração Grande|p|507|-5268|-47868
+Virgem das Graças|p|2853|-16945|-41354
+Jardim Virgínia|n|3744|-24525|-47814
+Viração|q|2040|-10264|-38468
+Viração|i|1060|-4972|-40141
+Viração|i|1006|-4970|-40141
+Virgilândia|n|2382|-16093|-43593
+Virtude|q|569|-1953|-44764
+Viração|q|1851|-12207|-38106
+Vira Copos|n|5469|-15564|-51745
+Vila Sítio Vira Mão|l|1590|-9262|-40533
+Virgulino Ferreira|a|1622|-8180|-38484
+Viração ou Nossa Senhora de Fátima|a|1588|-8444|-36625
+Viração|o|508|-4511|-44068
+Viração|o|1041|-5381|-39477
+Viração|o|1062|-5918|-39884
+Fazenda Viradouro|o|2569|-21236|-46650
+Santa Virgínia|a|822|-7972|-43346
+Fazenda Santa Virgínia|o|2220|-11160|-38856
+Viração|o|1489|-8464|-35779
+Virgínio|o|1544|-7651|-40196
+Viração|o|948|-3912|-40254
+Viração|o|1576|-7658|-35542
+Viradouro|o|580|-2706|-45032
+Viração|o|1250|-6768|-38430
+Fazenda Viração|o|1928|-12803|-39131
+Viração|o|1928|-12846|-39299
+Santa Virgínia|o|1871|-11496|-38766
+Vira Mão|o|1871|-11722|-38862
+Virada|o|2823|-19949|-45016
+Vira Vira|o|2090|-12825|-41519
+Fazenda Viração|o|1709|-9006|-35561
+Fazenda Santa Virgínia|o|5171|-21488|-52395
+Viramão|o|825|-8177|-42092
+Comunidade dos Virgílios|o|2987|-18387|-41346

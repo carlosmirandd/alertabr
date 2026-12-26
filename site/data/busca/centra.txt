@@ -1,0 +1,42 @@
+Central|b|3823|-20807|-49380|82295
+Setor Central - C|b|3754|-21179|-47810|14890
+Central|b|303|36|-51059|13810
+Central Carapina|b|3166|-20219|-40276|6180
+Central|b|308|-38|-51174|8274
+Central|b|4975|-27856|-54457|8249
+Jardim Central|b|2973|-21142|-44239|4428
+Central|b|1588|-8369|-36714|3470
+Central|b|280|-728|-48519|2009
+Central|b|969|-4912|-40769|2218
+Central|b|2398|-18999|-46315|1354
+Setor Central|b|5514|-14092|-46369|1239
+Jardim Central|b|3182|-22526|-44184|653
+Central|b|1075|-6437|-36639|1557
+Central|b|5262|-14677|-52357|833
+Central|b|2630|-18970|-49471|275
+Central Parque|b|3112|-20827|-41167|207
+Vila Central|b|3237|-22473|-44451|235
+Central|b|4730|-28643|-53598|268
+Central|b|4840|-27600|-53072|466
+Central|b|2851|-20419|-42917|184
+Central de Santa Helena|d|2488|-18754|-41565
+Central|i|16|-9508|-66301
+Vila Central|p|140|2414|-60671
+Centrão|p|517|-4921|-44946
+Central Linha 10|i|3|-11110|-61334
+Chácaras Central|n|3644|-22814|-47330
+Central Santa Cruz|n|3959|-24700|-53376
+Central|q|1921|-11132|-42113
+Central|i|150|4456|-59889
+Centralzinho|q|494|-3362|-45182
+Central|i|5202|-14407|-53037
+Central|q|503|-2198|-44830
+Centralito|l|3980|-24981|-53355
+Central Sareré|i|5217|-14793|-59398
+Central|a|1877|-12040|-41359
+Centrão II|o|637|-4084|-44579
+Comunidade Central São José|o|86|-8973|-67864
+Central|u|1809|-10715|-37213
+Central|o|2242|-13657|-39580
+Central do Maracá|o|304|-184|-51654
+Centrão|o|528|-5322|-44200

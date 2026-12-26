@@ -1,0 +1,142 @@
+Coqueiro|b|169|-1345|-48440|49790
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Coqueiros|b|4398|-27607|-48581|13396
+Coqueiral|b|1596|-8087|-34969|9427
+Coqueiral de Itaparica|b|3173|-20364|-40304|12677
+Coqueiros|b|2309|-19900|-44022|6850
+Coqueiral|b|3980|-24952|-53490|8881
+Coqueiro|b|1628|-7864|-35768|8136
+Coqueiral|b|994|-3869|-38624|4444
+Coqueiral|b|3105|-19933|-40142|3853
+Coqueiral|b|2309|-19916|-44025|1276
+Coqueiro|b|978|-3498|-39576|2026
+Coqueiral|b|3255|-22929|-42539|1884
+Vila Coqueiros|b|967|-6388|-39309|1734
+Coqueiros|b|5048|-29809|-51847|2716
+Coqueirinho|b|996|-3117|-40148|1677
+Parque dos Coqueiros|b|4709|-29961|-51640|1203
+Coqueiro|b|785|-2908|-41579|1140
+Coqueiro|b|941|-7271|-39431|496
+Coqueirinho|b|256|-770|-48518|670
+Coqueiros|b|3202|-22821|-42201|633
+Jardim dos Coqueiros II|b|3393|-21184|-49005|187
+Jardim dos Coqueiros|b|3393|-21169|-49001|183
+Coqueiral|b|1|-9919|-63020|24
+Coqueiros|d|2075|-12718|-38934
+Coquinhos|d|1840|-14464|-40691
+Coqueiral|d|5250|-14539|-55976
+Coqueiros|p|3191|-21885|-41310
+Coqueiros|p|934|-3629|-38806
+Coquelândia|p|539|-5318|-47654
+Coqueiro Alto|p|2137|-16557|-39160
+Coqueiros|p|1205|-5806|-35313
+Coqueiro|p|931|-4116|-38315
+Coqueiro|p|195|-748|-47813
+Coqueiro|p|465|-2861|-42090
+Coqueiros|p|3228|-22375|-43350
+Coqueiro|p|622|-3278|-42322
+Coqueiro|i|934|-3629|-38805
+Coquinho|p|1031|-4056|-38271
+Coqueiro de Arembepe|n|1897|-12773|-38209
+Coqueirinho I|p|950|-4501|-37844
+Sítio Coqueiro|p|1307|-7104|-35088
+Coquinho|p|544|-5197|-45515
+Coque|p|1621|-7584|-35525
+Vila Coqueiros|p|2621|-19837|-49637
+Alto do Coqueiro|p|2202|-11479|-40274
+Coquinho|p|907|-4402|-39041
+Coqueiro do Magu|p|617|-3134|-42531
+Coqueiro|p|2038|-11501|-37400
+Comunidade Coqueiro|p|2248|-19127|-42609
+Fazenda Coqueiros|q|2203|-12702|-38391
+Coqueiros|p|2112|-12046|-38701
+Coqueiro|p|2122|-12151|-38695
+Coqueiro|q|2034|-11177|-40525
+Coqueiros|p|2649|-19188|-44092
+Coqueiros|q|1103|-5594|-35406
+Coquinho II Itaipava|i|533|-5474|-45813
+Sítio Coqueiro|i|1602|-8318|-38948
+Coqueiro|p|273|-845|-47952
+Coqueiro|i|1494|-8634|-37252
+Coqueiro|i|71|-8436|-70842
+Coquerito|i|5167|-21656|-54438
+Coqueiro|i|59|-9209|-70887
+Coqueiro|q|2075|-12716|-38935
+Alto dos Coqueiros|n|1164|-6086|-35192
+Coqueiro|i|4764|-29557|-51897
+Coqueiro|q|2117|-12707|-43194
+Coqueiro|n|986|-7566|-39282
+Coqueiral|n|3723|-21102|-49430
+Coqueiro 2|q|453|-2449|-44642
+Coqueirinho|i|145|3626|-59975
+Coqueiros|q|2084|-10996|-40522
+Coqueiro|q|1983|-12641|-42040
+Coqueiro|q|578|-3048|-44916
+Coqueiro|q|600|-3105|-44016
+Coqueiro|n|2045|-16827|-40051
+Coqueirinhos|i|1354|-6740|-34932
+Coqueiro Nordgakidi|i|444|-9581|-48272
+Coqueiro|q|4047|-25096|-48227
+Coqueiro|i|370|-8547|-47640
+Coqueiro|i|4599|-26801|-49747
+Coqueiro|a|870|-5712|-41322
+Coqueiros|o|3033|-19513|-44216
+Coqueiro|o|2604|-19518|-43209
+Coqueiro|o|1817|-11009|-37281
+Sítio Coqueirinho|o|995|-4075|-38945
+Coqueiro Rural|o|2698|-20222|-42063
+Coqueiros|o|2513|-19735|-44328
+Vila Coqueiro|o|476|-2766|-42800
+Coqueirinho|o|2819|-19667|-44043
+Coqueiro|o|966|-6423|-38618
+Coqueiro II|o|966|-6420|-38613
+Coqueiro III|o|966|-6417|-38604
+Coqueiro|o|1722|-10225|-36635
+Coqueiro|o|686|-4035|-42283
+Coqueiro|o|2060|-13653|-41824
+Coqueiro|o|2064|-12943|-42856
+Sítio Coqueiro|o|1004|-7291|-39180
+Coqueiro|o|1862|-14848|-40521
+Coqueiro|o|2135|-12332|-38266
+Coqueiros|o|2135|-12318|-38270
+Recanto dos Coqueiros|o|3418|-21847|-47610
+Coquinho|o|582|-5735|-43079
+Coqueiro|o|2946|-20015|-45262
+Comunidade Vila Coqueiro II|o|277|-1468|-49601
+Vila Coqueiro I|o|277|-1466|-49603
+Coqueiro do Alagamar|o|1031|-4049|-38260
+Coqueiro do Alagamar I|o|1031|-4053|-38260
+Coqueiro do Alagamar II|o|1031|-4051|-38267
+Coqueiro do Alagamar III|o|1031|-4047|-38273
+Coqueiro do Alagamar IV|o|1031|-4047|-38267
+Coqueiro|o|1931|-11955|-37666
+Coqueiros|o|2540|-16638|-43511
+Comunidade Coqueiro Campo|o|2726|-17339|-42600
+Coqueiros - Salatiel|o|2825|-21099|-45056
+Coqueiros|o|2796|-22603|-45769
+Centro do Coquinho|o|523|-5676|-44050
+Coqueiro|o|1928|-12853|-39301
+Coqueiro|o|2181|-13756|-43979
+Lagoa do Coqueiro|o|2070|-14628|-43657
+Coqueiro|o|1871|-11616|-38781
+Sítio Coqueiro|o|1610|-7859|-35858
+Coqueiro|o|1936|-13862|-44346
+Coqueiro|o|1813|-11358|-37534
+Coqueiros|o|2466|-20820|-45479
+Coqueiro|o|452|-2859|-42094
+Coqueirinho|o|962|-4898|-38804
+Comunidade Coqueiro|o|3064|-16361|-44853
+Coqueiro|o|1964|-11423|-42682
+Assentamento Coqueirinho|o|816|-10126|-44487
+Coqueiro|o|2859|-21086|-44074
+Coqueiros I|o|2248|-19121|-42612
+Coqueiros|o|2758|-21093|-44629
+Sítio do Coqueiro|o|2087|-11695|-42859
+Sítio Coqueiro Alto|o|1595|-7677|-37800
+Coqueiros|o|2923|-21295|-45427
+Coqueiros (Furtados)|o|2923|-21300|-45429
+Coqueiro|o|2989|-18247|-42709
+Coqueiros|o|4322|-27471|-48970
+Coqueiro de Espinhos|o|2732|-20317|-43968
+Coqueiro|o|788|-8078|-43812
+Coqueiros|o|2995|-18352|-42612

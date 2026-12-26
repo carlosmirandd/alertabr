@@ -1,0 +1,154 @@
+Jardim Vitória|b|2309|-19852|-43876|18163
+Parque Vitória|b|633|-2515|-44205|15383
+Jardim Vitória|b|5219|-15543|-56068|9863
+Vitória|b|2162|-12993|-38526|4416
+Vitória|b|2309|-19862|-43888|4496
+Vitória Régia|b|264|-2474|-54721|5641
+Vitória Régia|b|5316|-15695|-56122|4779
+Vitorino Braga|b|2663|-21750|-43341|3522
+Vila Vitória|b|3801|-23687|-46510|2891
+Jardim Vitória|b|2044|-9425|-40513|3920
+Vital Brasil|b|3222|-22907|-43095|2889
+Vitória da Conquista|b|2309|-20015|-44024|1536
+Jardim Vitória|b|2003|-14803|-39273|3459
+Vitória Régia|b|208|-4237|-55991|3517
+Jardim Vitória|b|3434|-23653|-46799|2754
+Santa Vitória|b|4969|-29751|-52445|3376
+Nova Vitória|b|264|-2443|-54750|2252
+Jardim Vitória|b|3211|-22380|-41797|2266
+Jardim Vitória|b|4120|-23385|-51939|1436
+Vitória|b|5144|-22306|-53839|3525
+Fazenda Vitali|b|3115|-19551|-40643|1873
+Vitória Régia|b|5201|-16104|-57673|2063
+Vitória|b|5080|-28492|-50941|2127
+Vila De Vitoriana|b|3352|-22780|-48401|1551
+Vila Vitória|b|4452|-28495|-48783|2256
+Vitória|b|4010|-25747|-53074|2148
+Jardim Vitória|b|5229|-9952|-54891|2406
+Da Vitória|b|70|-9074|-68652|2100
+Vitória Régia|b|119|-2635|-56741|1390
+Vitória|b|2850|-19224|-45016|1263
+Vitassay|b|3345|-23307|-47670|982
+Vitória Régia|b|5307|-12536|-55746|647
+Jardim Vitória|b|3162|-19013|-40547|994
+Vitória|b|5259|-13834|-56096|740
+Residencial Vitória|b|3345|-23293|-47659|657
+Vitória|b|4696|-29294|-51510|706
+Vitoriense|b|4977|-33520|-53355|665
+Jardim Vitória|b|5234|-11013|-55238|921
+Jardim Vitória Régia|b|85|-2977|-57591|474
+São Vítor|d|2558|-18820|-41688
+Vitoriana|d|3352|-22781|-48399
+Vitória da Conquista|d|231|-5041|-50603
+Santa Vitória|d|910|-6890|-38850
+Vitorino|d|1597|-8154|-35926
+Vitorinos|d|2266|-20986|-43538
+Vitória|d|4802|-28177|-51759
+Vitória|p|501|-4894|-43119
+Santa Vitória dos Cocais I|p|2456|-19453|-42703
+Vitória dos Bragas|p|593|-2607|-45095
+Santa Vitória|p|475|-5101|-44959
+Vitória|p|2175|-12538|-38756
+Vitória|p|305|3880|-51795
+Lagoa de Vitorino|q|2239|-14730|-40864
+Lagoa do Vitorino|q|2239|-14708|-40862
+Santa Vitória|p|515|-5047|-44354
+Santa Vitória|p|563|-3058|-45047
+Vitória|p|3476|-23360|-48146
+Vital Brasil|p|550|-4079|-44942
+Condomínio Vitória Régia|n|3314|-23193|-46613
+Vitório|p|801|-3289|-42114
+Residencial Vita Verdi|n|3896|-22977|-46970
+Vitoriano Veloso|p|2859|-21099|-44118
+Santa Vitalina|i|5309|-14477|-58129
+Vitória da União|p|6|-13008|-61127
+Santa Vitória do Gama|q|593|-2370|-44961
+Jardim Santa Vitória|n|3832|-23578|-47163
+Vila Vitória|i|940|-5180|-40676
+Jardim Vitória|n|3540|-23141|-47087
+Nossa Vitória|a|882|-5176|-42678
+Jardim Vitória|n|3744|-24425|-47871
+Vitória|i|108|-7448|-65418
+Jardim Vitória|n|2930|-19441|-42530
+Assentamento Vitória|n|3680|-22367|-48713
+São Vitor|q|872|-9283|-42707
+Jardim Vitória|n|3557|-21041|-49668
+Vitória|i|59|-8143|-70442
+Vitória|i|656|-6061|-44804
+Balneário Santa Vitória|n|4950|-29997|-52386
+Santa Vitória|i|126|-3605|-69240
+Santa Vitória do Cuatá 1|i|82|-3189|-57096
+Vitória da Fé|q|269|-1978|-47794
+Vitória Perin Cezarino|n|3760|-22843|-47594
+Jardim Vitória|n|3693|-23793|-47743
+Nova Vitória|i|146|4500|-60942
+Santa Vitória|i|120|-7819|-67038
+Santa Vitória 1|i|120|-7801|-67034
+Santa Vitória Cinco|i|120|-7770|-67054
+Santa Vitória Dois|i|120|-7797|-67039
+Santa Vitória Três|i|120|-7794|-67046
+Alto da Vitória|i|5202|-14270|-53377
+Vitorino 1|q|1577|-8582|-39514
+Assentamento Santa Vitória|q|1727|-9324|-37279
+Santa Vitória|i|5285|-13413|-51840
+Vitória|i|5224|-11501|-53847
+Vitória|n|3408|-22235|-47563
+Condomínio Fazenda Vitória|n|3734|-23232|-48066
+Vitória I|a|1609|-8944|-39918
+Vitória II|a|1609|-8968|-39922
+Condomínio Residencial Vitória|n|3355|-21151|-50172
+Vitória|a|518|-6739|-47436
+Chácaras Santa Vitoria|o|3570|-22543|-47329
+Condomínio Vitoria|o|3570|-22688|-47450
+Vitória|a|385|-9878|-48565
+Vitória de São Roque|a|1767|-11528|-37698
+Vitória da União|a|1813|-11407|-37497
+Vitória|a|65|-8364|-72765
+Vitória da Conquista|l|666|-3235|-46330
+Vitória|a|1709|-8951|-35618
+Vitória|o|1648|-8067|-35246
+Vitória Régia|a|319|-6691|-48697
+Vitória I|a|312|-6560|-47500
+Vila Vitória|u|228|-5210|-49195
+Santa Vitória|a|1201|-5225|-35989
+Vitor|o|637|-3990|-44425
+Vitória|o|823|-4560|-41726
+Vitor Meirelles|o|1962|-13726|-39468
+Alto da Vitória|o|1888|-12663|-38926
+Bairro dos Vitalinos de Baixo|o|3563|-23949|-47156
+Viturina Cachoeirinha|o|928|-7084|-39220
+Vitória|o|1806|-9932|-37234
+Vila Vitorassi|o|4244|-25429|-54472
+Assentamento Nova Vitória|o|3152|-18399|-40254
+Vitória|o|1826|-11410|-37673
+Vitória|o|615|-3506|-42631
+Vila Nova Vitória|o|542|-4077|-47187
+Vitorino 1|o|1597|-8144|-35928
+Vitorino 2|o|1597|-8159|-35930
+Vitorino 3|o|1597|-8149|-35936
+Vitória|o|1927|-12483|-38972
+Fazenda Vitória|o|981|-4656|-39448
+Fazenda Vitória I|o|981|-4644|-39463
+Vitorino|o|906|-7229|-40168
+Vitorino I|o|906|-7230|-40166
+Vitório|o|480|-2514|-44897
+Vila Vitoriana|o|2685|-21827|-43724
+Fazenda Vitória|o|3825|-23833|-46899
+Vitória 4|o|3476|-23367|-48133
+Santa Vitória|o|558|-3379|-42219
+Fazenda Vitor Thaler|o|5470|-17435|-51090
+Santa Vitoria|o|468|-2885|-44068
+Vitória|o|969|-4840|-40636
+Assentamento Vitória|o|905|-4825|-40657
+Viturino|o|827|-6139|-40883
+Santa Vitória|o|2438|-22506|-45822
+Fazenda Vitória|o|1729|-9154|-35408
+Vitipoca|o|2130|-14984|-41729
+Vitópolis|o|3992|-23604|-50488
+Fazenda Vitória 2|o|2047|-15084|-39567
+Vitorinos|o|3035|-22108|-45838
+Vitória|o|4099|-25255|-53523
+Santa Vitória|o|955|-6922|-39298
+Santa Vitória I|o|955|-6920|-39291
+Vituruna|o|2913|-20212|-42758
+São Vitorino|o|3014|-20062|-42815

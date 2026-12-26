@@ -1,0 +1,61 @@
+Santa Teresa|b|3242|-22933|-43200|35873
+Telégrafo|b|169|-1426|-48487|38300
+Tenoné|b|169|-1317|-48437|36692
+Santa Tereza|b|4931|-30073|-51226|31358
+Santa Terezinha|b|3811|-23718|-46536|25641
+Santa Terezinha|b|2309|-19872|-44006|14073
+Santa Tereza|b|2309|-19915|-43917|13247
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Santa Tereza|b|3183|-22745|-43343|19126
+Teresópolis|b|4931|-30088|-51204|13072
+Jardim Terezópolis|b|2315|-19952|-44119|19566
+Tejipió|b|1596|-8090|-34958|9835
+Santa Terezinha|b|4020|-25661|-49331|21215
+Santa Terezinha|b|3700|-22671|-47680|13780
+Teotônio Vilela|b|1990|-14808|-39061|17221
+Santa Terezinha|b|2663|-21737|-43360|11395
+Jardim Telles de Menezes|b|3801|-23697|-46510|9258
+Teixeira Dias|b|2309|-19987|-44018|5756
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Tejuco|b|2973|-21155|-44276|17631
+Santa Terezinha|b|4358|-27061|-48874|13835
+Santa Tereza|b|138|2828|-60731|9055
+Santa Terezinha|b|3801|-23638|-46532|7547
+Testo Salto|b|4347|-26853|-49156|8824
+Jardim Novo/Terra Nova|b|3759|-22450|-47578|10904
+Santa Terezinha|b|3217|-22796|-43488|10614
+Teixeiras|b|2663|-211791|-43363|7013
+Teixeirão|b|16|-8744|-63840|7235
+Jardim Santa Tereza|b|3434|-23651|-46806|7568
+Santa Teresa|b|5004|-29788|-51135|5869
+Santa Tereza|b|1110|-5930|-35284|5447
+Tessele Junior|b|5244|-13045|-55922|7721
+Santa Terezinha|b|2176|-12969|-39229|7127
+Teso Duro|b|501|-4828|-43338|6061
+Santa Terezinha|b|4406|-26943|-48932|7737
+Santa Terezinha|b|1205|-5773|-35330|6266
+Santa Teresa|b|989|-7220|-39320|4577
+Santa Terezinha|b|3525|-22451|-46803|6962
+Terra Nova|b|5219|-15581|-56070|3047
+Terra Preta|b|109|-3291|-60637|5675
+Teixeirão|b|3|-11428|-61432|5542
+Tenente Jardim|b|3222|-22866|-43081|3031
+Santa Tereza|b|3174|-20311|-40348|3490
+Novo Terceiro|b|5219|-15614|-56133|2684
+Santa Teresa|b|1575|-8023|-34858|3357
+Santa Terezinha|b|3990|-25355|-49176|3862
+Nova Terra|b|633|-2575|-44153|3723
+Tenente Jardim|b|3247|-22863|-43078|2351
+Santa Terezinha|b|5180|-20794|-51724|4491
+Santa Terezinha|b|5111|-20464|-55766|6490
+Santa Terezinha|b|2456|-19523|-42615|4552
+Santa Terezinha|b|232|-1905|-55522|5585
+Santa Tereza|b|131|-3352|-64718|4358
+Terra Vermelha|b|3173|-20445|-40349|2286
+Novo Tempo II|b|2630|-19005|-49481|3665
+Santa Terezinha|b|2804|-18602|-46526|2983
+Novo Tempo|b|3049|-19558|-42667|3787
+Santa Terezinha|b|2558|-18867|-41951|2434
+Terceiro|b|5219|-15619|-56096|1712
+Santa Terezinha|b|5047|-29660|-50774|4151
+Te Yi Kuê|i|5120|-22597|-54959

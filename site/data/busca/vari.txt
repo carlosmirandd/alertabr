@@ -1,0 +1,10 @@
+Parque das Varinhas|n|3610|-23602|-46248
+Vila da Varig|p|483|-4191|-46484
+Variante I|p|2184|-11153|-41816
+Fazenda Variante|p|4188|-22780|-51349
+Vari Isko|i|57|-7784|-72120
+Varinawa|i|57|-7770|-72213
+Variante|i|540|-5387|-45855
+Varig|o|1609|-8960|-39911
+Varinhas|o|2163|-11897|-38950
+Sítio Variante|o|1032|-5858|-39432

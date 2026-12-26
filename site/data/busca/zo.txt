@@ -1,0 +1,46 @@
+Zona 1|b|3987|-23651|-52616|12144
+Zona 8|b|3987|-23683|-52634|11745
+Zona 4|b|3987|-23657|-52587|8920
+Zona 3|b|3987|-23667|-52588|8080
+Zona 7|b|3987|-23675|-52612|7107
+Zona 2|b|3987|-23648|-52609|6866
+Zona Industrial 1|b|4447|-26247|-48881|3158
+Zona 6|b|3987|-23672|-52634|6380
+Zona 5|b|4143|-23193|-52193|6557
+Zona 3|b|4143|-23177|-52214|5587
+Zona Norte|b|4902|-28275|-53504|4233
+Zona 2|b|4143|-23176|-52193|4723
+Zona Nova|b|5058|-30003|-50139|3653
+Zona 1|b|4143|-23185|-52200|4545
+Zona Nova Sul|b|5058|-30017|-50142|2021
+Zoobotânico|b|882|-5043|-42777|624
+Zona 5 (Armazens)|b|3987|-23667|-52616|1352
+Zona 4|b|4143|-23193|-52206|1867
+Zona Central|b|2245|-19157|-45448|1848
+Zona Centro Oeste|b|85|-2971|-57588|1235
+Zona Sul|b|4991|-30351|-54327|747
+Zona Militar|b|131|-3370|-64714|663
+Zootecnia|b|4864|-29720|-51483|103
+Zona Industrial 2|b|4447|-26293|-48808|44
+Zona 6|b|4143|-23206|-52197|57
+Zona Militar|b|1590|-9376|-40473|1
+Zona de Expansão Urbana|b|514|-5550|-47358|5
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Zona Rural|p|928|-7087|-39302
+Zona Rural I|p|271|-1255|-47664
+Zona Especial de Negócios|n|3241|-22423|-41868
+Zona Rural|i|80|-3657|-59655
+Zona Turística e Balneária|n|4443|-28701|-49029
+Zona Rural|q|494|-3377|-45063
+Zona de Urbanização Específica de São Benedito|n|4796|-29522|-51436
+Zoró|i|5294|-10858|-60781
+Zona de Expansão Urbana II|n|3643|-20859|-50268
+Zona Baldasso|o|4701|-29141|-50965
+Zona de Expansão Urbana I - Asilo Casa Vovó Jerônima|n|3574|-20978|-50228
+Zona Rural Riacho da Serra|o|1929|-11536|-39373
+Fazenda Zorem|o|3684|-22771|-46858
+Zoador|o|510|-6257|-44040
+Zoada|o|2252|-17030|-41089
+Zona da Lagoa|o|4732|-29600|-52023
+Sítio Zombaria|o|1591|-8253|-36646
+Zootecnia|o|1356|-6830|-38319

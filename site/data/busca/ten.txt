@@ -1,0 +1,43 @@
+Tenoné|b|169|-1317|-48437|36692
+Tenente Jardim|b|3222|-22866|-43081|3031
+Tenente Jardim|b|3247|-22863|-43078|2351
+Alto do Tenente|b|1073|-6802|-39321|1244
+Tenente Bandeira|b|4959|-30249|-54945|1253
+Tenente Esequias Pierre de Lima (Bairro do Cruzeiro)|b|1646|-7911|-35991|1367
+Tenório Cavalcanti|b|1716|-9400|-36625|792
+Tenório (Praia Vermelha)|b|3888|-23463|-45053|332
+Tenondé Porã|i|3829|-23851|-46650
+Tenondé Porã 2|i|3811|-23901|-46604
+Tenebre|p|1587|-8828|-36940
+Tentugal|p|260|-1326|-47036
+Tenório|p|1527|-8034|-37955
+Tenente Marques|i|21|-11660|-60118
+Tenguaete|i|3690|-24251|-46943
+Tenharim|i|99|-7937|-62097
+Tenharim-Transamazônica|i|99|-7867|-62243
+Tenondé (Mbyá-Guarani)|i|4671|-30804|-51752
+Tenórios|n|3692|-23765|-47387
+Tenharim do Igarapé Preto|i|118|-8569|-61176
+Tenharim do Igarapé Preto 2|i|118|-8566|-61166
+Tenharim do Igarapé Preto 3|i|118|-8572|-61171
+Tenharim do Igarapé Preto 5|i|118|-8571|-61160
+Tenharim do Igarapé Preto 7|i|118|-8582|-61159
+Tenharim do Igarapé Preto 8|i|118|-8585|-61167
+Tenda|q|2838|-20719|-43272
+Tenaa|i|297|1122|-52588
+Tenda Rancharia|i|2972|-14942|-44078
+Tentugal|a|1617|-8862|-35174
+Tenórios|a|1793|-10337|-36732
+Sítio Tenente I|o|966|-6372|-38605
+Sítio Tenente II|o|966|-6359|-38614
+Tenentes|o|2523|-22780|-46332
+Tenda|o|2194|-12376|-41786
+Tenente|o|1980|-14137|-39351
+Tendas|o|2116|-13519|-42180
+Tendais|o|2373|-20751|-45344
+Tenente|o|4442|-29097|-49864
+Sítio Tenório|o|1553|-8710|-35816
+Lagoa do Tenente|o|1699|-9205|-37259
+Tenda|o|1904|-11877|-39118
+Tenda|o|2270|-20568|-42797
+Tenório de Baixo|o|1458|-6940|-36609

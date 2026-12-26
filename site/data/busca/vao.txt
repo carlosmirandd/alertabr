@@ -1,0 +1,12 @@
+Vão do Marco|p|630|-6332|-46700
+Vão das Palmeiras|q|2194|-12558|-41836
+Assentamento Vão de Dentro|i|518|-6771|-47395
+Vão das Almas|q|5333|-14135|-47528
+Vão do Moleque|q|326|-12935|-46933
+Vão das Almas|q|5383|-13460|-47340
+Vão do Moleque|q|5383|-13792|-47460
+Vão Grande|i|444|-9435|-48257
+Vão das Almas|q|5552|-13776|-47262
+Vão do Moleque|q|5552|-13774|-47261
+Vão Grande|o|510|-6188|-44179
+Vão de Taboca|o|684|-7879|-44938

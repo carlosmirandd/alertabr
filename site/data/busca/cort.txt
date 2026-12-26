@@ -1,0 +1,28 @@
+Vila Cortes|b|3259|-22730|-42719|4753
+Corta Vento|b|3260|-22421|-42986|1541
+Corticeira|b|4412|-26458|-48917|1228
+Corta Mão|d|1837|-13072|-39503
+Corta Lote|q|2239|-15143|-41033
+Cortado|p|689|-4184|-42002
+Corta Falcão|p|2056|-11419|-41930
+Cortado|p|761|-6634|-41795
+Cortado|p|672|-5211|-42023
+Cortume|i|1602|-8287|-38869
+Morro Cortado|q|5272|-15800|-56691
+Corte de Pedra|n|2142|-13509|-39450
+Corte|q|3078|-18518|-45903
+Corte de Pedra|o|3263|-22273|-43921
+Corte do Meio II|o|673|-5047|-42525
+Corte Branco|o|972|-4489|-40725
+Corte Branco I|o|972|-4485|-40726
+Corte Branco II|o|972|-4476|-40730
+Fazenda Corte Grande|o|1952|-12057|-37755
+Cortesias|o|3371|-24755|-48169
+Corta Mão|o|2051|-13162|-39454
+Corte Peixoto|o|2097|-13400|-39555
+Corte Vermelho|o|1858|-11989|-40121
+Corte Preto|o|3562|-24276|-47616
+Corte Peixoto|o|2041|-13385|-39572
+Sítio Corta Bainha|o|1322|-7341|-35753
+Sítio Corte Grande|o|900|-6795|-40001
+Cortado|o|4891|-29726|-53052

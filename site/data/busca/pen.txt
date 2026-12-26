@@ -1,0 +1,107 @@
+Penha|b|3242|-22838|-43276|58516
+Penha Circular|b|3242|-22832|-43286|36725
+Vila da Penha|b|3242|-22843|-43310|21950
+Jardim da Penha|b|3174|-20285|-40295|26720
+Penedo|b|1620|-8028|-35020|9875
+da Penha|b|3191|-21797|-41289|4929
+Penha|b|2802|-20719|-46626|7584
+da Penha|b|3174|-20298|-40311|4738
+da Penha|b|4451|-27810|-50283|5538
+Penha|b|2309|-19876|-43913|2069
+Penha|b|3353|-22942|-46521|3819
+Alto da Penha|b|941|-7243|-39410|3503
+Morro Penha|b|3809|-23932|-46343|2342
+Península|b|3478|-23987|-46196|2415
+Penha|b|1337|-7165|-34798|648
+Parque Pentagna|b|3263|-22241|-43692|1387
+Penitenciária|b|697|-9071|-44366|1559
+Penha|b|2558|-18885|-41991|723
+Vila Penzo|b|5109|-22190|-55957|1806
+Penha|b|4422|-28114|-48727|532
+Penha|b|3236|-22144|-41517|484
+Centro de Pentagna|b|3263|-22159|-43753|253
+Penha|d|3829|-23527|-46550
+Penido|d|2663|-21722|-43539
+Penha do Cassiano|d|2558|-18897|-42200
+Penedo|d|995|-3972|-38745
+Pentagna|d|3263|-22159|-43753
+Penedia|d|2352|-19846|-43646
+Penha de França|d|2612|-18031|-43070
+Penha do Capim|d|2254|-19669|-41252
+Penha do Norte|d|2446|-19121|-41402
+Pendanga|d|3127|-19865|-40406
+Penha do Coco|d|2419|-20010|-41586
+Penha Longa|d|2422|-22059|-43091
+Senhora da Penha|d|2530|-19103|-42146
+Vila da Penha|p|16|-9861|-65267
+Penitenciária Regional de Timon|p|653|-5058|-42918
+Jardim Penedo|p|995|-3955|-38741
+Penitenciária Agrícola do Monte Cristo|n|138|2894|-60690
+Penteado|p|624|-5766|-44384
+Penedo|p|2178|-12391|-45097
+Penha|p|1024|-3373|-39140
+Penha|p|217|-653|-47472
+Penitenciária Ahmenon Lemos Dantas|n|5316|-15738|-56198
+Comunidade Alto Pentecoste|p|61|-7466|-72957
+Vila da Penha|p|144|2591|-61459
+Penitenciária Ferrugem|n|5306|-11973|-55567
+Penafiel|p|2219|-15184|-41430
+Pendão Vermelho|p|1866|-11887|-41839
+Penachinho|p|1872|-14309|-40429
+Comunidade Pensamento|p|4107|-24335|-52683
+Penha|p|2563|-20559|-43110
+Pena Preta|i|129|-4237|-69762
+Penedo|p|2895|-21008|-44279
+Pendurado|i|1588|-8297|-36709
+Penha Longa|n|291|-994|-48185
+Pena Branca|q|2956|-15946|-44840
+Penha|n|2237|-12983|-38620
+Penteado|q|661|-3529|-43996
+Penedos|n|2845|-20511|-46088
+Pentecostes/Rio Itucuma|i|95|-7141|-69673
+Penedo|n|3208|-22444|-44526
+Penedo|i|100|-6836|-70738
+Penedo Tucandeira|i|100|-6846|-70729
+Penitenciária|n|3561|-21481|-51444
+Loteamento Península dos Nobres|n|3601|-20100|-47993
+Nova Pentecoste|i|544|-5569|-45671
+Penedinho|n|1723|-10396|-36490
+Penitenciária Serra Azul I e II|n|3840|-21245|-47538
+Penha|n|4499|-28067|-48714
+Pensamento|i|60|-9519|-72337
+Penha do Aramirim|q|2248|-18942|-42454
+Península do Sol|n|2982|-20699|-46210
+Penanduba|o|1552|-8164|-35032
+Vila da Penal|o|16|-8707|-63843
+Pensamento|o|3191|-21990|-41202
+Pendência|l|1325|-6890|-35467
+Sítio Penha|o|1057|-3669|-40470
+Penha|o|508|-4357|-43726
+Povoado Pendanga|o|473|-7602|-46033
+Penha|o|2794|-19807|-44698
+Pendência|o|940|-5275|-40869
+Pendência I|o|940|-5276|-40865
+Penteado|o|3435|-23925|-46872
+Sítio Penedo 1|o|1602|-8211|-39177
+Sítio Penedo 2|o|1602|-8203|-39175
+Pendência|o|1062|-5924|-40478
+Pensa Bem|o|1051|-4133|-40859
+Penha|l|896|-3580|-40566
+Penhora|o|2561|-18928|-42815
+Penha|o|2781|-22175|-46344
+Penha|l|1809|-10708|-37232
+Sítio Pendência|o|991|-6658|-38852
+Penereiro (Santa Izabel)|o|2795|-21491|-45750
+Penedo|o|715|-8063|-43065
+Penha|o|585|-2836|-42567
+Penha de Cima|o|2767|-21103|-46446
+Penas|o|2562|-20792|-46114
+Vila dos Penedos|o|2856|-17741|-41709
+Assentamento Penicilina|o|814|-6012|-43046
+Peniche|o|2823|-19973|-45020
+Penca de Banana|o|2894|-18370|-42911
+Penedo|o|1964|-11635|-42746
+Vila Pendura Saia|o|3072|-20292|-42702
+Península do Garrafão|o|2580|-20339|-47024
+Pendanga|o|718|-9158|-43254
+Penha|o|2391|-22083|-45644

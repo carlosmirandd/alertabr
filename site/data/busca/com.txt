@@ -1,0 +1,60 @@
+Complexo do Alemão|b|3242|-22861|-43274|54202
+Compensa|b|111|-3105|-60059|73111
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Comendador Soares|b|3224|-22744|-43487|23431
+Comasa|b|4447|-26279|-48803|20526
+Comercial Norte|b|1267|-7150|-34920|8522
+Comerciário|b|4385|-28688|-49364|5807
+Praia Comprida|b|4559|-27605|-48626|5043
+Vila dos Comerciários|b|4164|-25570|-48566|6428
+Comercial|b|308|-50|-51180|6811
+Comportas|b|1552|-8182|-34972|3506
+Setor Comercial|b|5306|-11855|-55508|3883
+Comiteco|b|2309|-19955|-43924|1661
+Das Comunicações|b|129|-4233|-69930|5064
+Comprida|b|882|-5119|-42767|2022
+Comércio|b|2162|-12963|-38507|971
+Combate|b|1039|-4975|-39033|2694
+Jardim Comodoro|b|5219|-15643|-56043|1035
+Comunidade Urbana de Samambaia|b|3125|-20617|-40495|1430
+Comercial|b|3237|-22466|-44445|1405
+Comdusa|b|3174|-20287|-40334|852
+Compasa|b|669|-5896|-42645|2332
+Comendador Travassos|b|1816|-10783|-37054|2625
+Centro Comercial|b|5262|-14663|-52356|1572
+Vila Comboni|b|3162|-19027|-40530|1356
+Comunidade Urbana de Palmeiras|b|3125|-20527|-40437|790
+Comunidade Urbana de Lagoa Dourada|b|3125|-20554|-40456|790
+Comendador Ananias Arruda|b|917|-4316|-38884|1217
+Da Comara|b|129|-4256|-69943|893
+Centro Comercial Pinheiros|b|4486|-27504|-50113|1452
+Comercial|b|208|-4275|-55983|674
+Comunidade Urbana de Andana|b|3125|-20590|-40469|608
+Comunicação|b|78|-7187|-59884|1075
+Vila Comboni|b|4451|-27804|-50330|500
+Comunidade Urbana de Taquara do Reino|b|3125|-20685|-40592|471
+Jardim Comodoro|b|3532|-24113|-49318|646
+Comunidade Urbana de Jaboticaba|b|3125|-20590|-40437|419
+Comum|b|3255|-22899|-42433|345
+Comunidade Urbana de Reta Grande|b|3125|-20658|-40618|143
+Comunidade Urbana de Amarelos|b|3125|-20524|-40470|142
+Comunidade Urbana de Maxinda|b|3125|-20669|-40541|140
+Comunidade São Francisco de Assis|b|3972|-24053|-52419|24
+Comendador Venâncio|d|3207|-21181|-42104
+Comandaí|d|4979|-28165|-54216
+Comandatuba|d|2227|-15354|-38988
+Comércio|d|1928|-12844|-39225
+Comur|d|4184|-23077|-52961
+Comunidade Indígena Nova Esperança|p|111|-2747|-60430
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Comunidade Agrícola da Paz|p|111|-2945|-60166
+Comunidade Arara|p|111|-3013|-60400
+Comunidade Julião|p|111|-3009|-60208
+Comunidade Lindo Amanhecer|p|111|-2652|-60609
+Comunidade Monte Sinai|p|111|-2735|-60572
+Comunidade Nossa Senhora de Fátima|p|111|-3012|-60168
+Comunidade Nova Canaã|p|111|-2620|-60036
+Comunidade Nova Esperança|p|111|-2951|-60137
+Comunidade Nova Jerusalém|p|111|-2669|-60610
+Comunidade Ribeirinha Bela Vista do Jaraqui|p|111|-2994|-60408
+Comunidade Ribeirinha Ebenezer|p|111|-2992|-60185

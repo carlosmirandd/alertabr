@@ -1,0 +1,426 @@
+Fonseca|b|3222|-22879|-43084|46317
+Forquilhas|b|4559|-27579|-48672|30318
+Parque da Fonte|b|4261|-25497|-49181|28614
+Fortaleza|b|3479|-23378|-46446|14981
+Fortaleza|b|4347|-26869|-49068|15363
+Forquilhinhas|b|4559|-27597|-48642|15941
+Fortaleza Alta|b|4347|-26852|-49054|5855
+Forqueta|b|4701|-29208|-51271|5216
+Jardim Fortaleza|b|5219|-15616|-55994|3987
+Fosfato|b|1465|-7896|-34892|7524
+Fonte Nova|b|308|-20|-51175|6362
+Bairro da Fonte|b|108|-7270|-64803|6950
+Fortaleza|b|308|-47|-51143|4615
+Fonte Boa|b|131|-3351|-64726|5248
+Fomento|b|967|-6401|-39303|4271
+Vila Formosa|b|2309|-19999|-44030|1260
+Forte São João|b|3174|-20318|-40325|2056
+Fontes|b|5042|-28827|-52517|4457
+Fonte Santa|b|3260|-22400|-42946|2237
+Fósforo|b|4064|-25479|-50655|3178
+Formosa|b|653|-5109|-42831|2046
+Formate|b|3113|-20379|-40395|1223
+Jardim do Forte|b|4671|-30850|-51825|1957
+Jardim Fortaleza|b|3677|-22752|-47159|1434
+Fonte Grande|b|3174|-20313|-40337|961
+Formoso|b|5118|-21115|-56500|2158
+Vila Formosa|b|4463|-26129|-49816|1600
+Fortaleza|b|86|-8777|-67363|1821
+Fortaleza|b|2851|-20397|-42899|1564
+Vila Formosa|b|4347|-26938|-49070|754
+Praia Formosa|b|3105|-19994|-40152|1121
+Fonte dos Matos|b|830|-4282|-41769|1176
+Vila Fonseca|b|4684|-31409|-52684|1233
+Fonseca|b|2003|-14821|-39270|760
+Morro Fontana|b|3809|-23938|-46334|577
+Morro da Fortaleza|b|3175|-23005|-44313|717
+Forquilha|b|1018|-3960|-38613|702
+Fortunato|b|4158|-26479|-51965|807
+Fortim|b|4974|-30900|-55532|634
+Forrozão|b|1469|-8711|-35517|852
+Folha Seca|b|3888|-23477|-45166|538
+Folga|b|2160|-12284|-40492|788
+Vila Formosa|b|3352|-22895|-48502|381
+Jardim Fortunato Minghini|b|3870|-23360|-47876|395
+Fortaleza|b|4950|-29990|-52379|615
+Forno Velho|b|3187|-22579|-42718|501
+Formosa|b|1283|-6981|-34829|429
+Jardim das Fontes|b|4683|-29327|-50782|462
+Fogão Gaúcho|b|5047|-29637|-50789|425
+Forte|b|4398|-27437|-48519|170
+Praia da Fortaleza|b|3888|-23527|-45168|300
+Vila Fonseca|b|4654|-28674|-50428|468
+Fonte das Palmeiras|b|701|-4135|-41791|452
+Bairro Fortaleza|b|684|-7845|-45223|124
+Fome|b|3499|-23745|-45264|49
+Foz do Rio Bubu|b|3113|-20285|-40363|15
+Vila Formosa|d|3829|-23570|-46540
+Fortaleza do Abunã|d|16|-9781|-65529
+Vila Formosa|d|5134|-22086|-54506
+Formoso|d|1874|-13245|-43653
+Fortaleza|d|4864|-29696|-51592
+Forquilha|d|918|-4585|-38027
+Fontanillas|d|5240|-11337|-58339
+Forninho|d|4664|-30366|-53401
+Forqueta|d|4626|-29375|-52038
+Lagoa de Fora|d|1521|-8550|-40484
+Fonseca|d|2268|-20160|-43299
+Forte|d|5538|-14309|-47290
+Fortaleza|d|4757|-27493|-53463
+Forqueta Baixa|d|5083|-29329|-51245
+Vila Formosa de Minas|d|2885|-16761|-40555
+Morro do Forno|d|4866|-29321|-49981
+Formigueiro|d|4651|-28551|-53877
+Formigueiro|p|635|-2700|-44243
+Formosa|p|882|-5235|-42673
+Jardim das Fontes|n|3829|-23865|-46754
+Lagoa Formosa|p|2239|-15220|-40991
+Forte Velho|p|1416|-6990|-34875
+Forquilha|p|995|-4034|-38838
+Alto Fogoso|p|469|-4119|-44576
+Vila Formosa|p|2698|-20302|-42067
+Fortaleza|p|593|-2638|-45204
+Fontainha|p|903|-4618|-37605
+Formosa|p|830|-4303|-41633
+Forquilha|p|966|-6490|-38762
+Fazenda Força e Fé|p|613|-4656|-46222
+Lagoa de Fora|p|1892|-13860|-42445
+Fontinha|p|1824|-11100|-38023
+Fomento|p|2134|-14619|-40297
+Formosa|p|686|-4230|-42431
+Foz do Imbassaí|p|2079|-12457|-37962
+Morro do Fortunato|q|4398|-27580|-48532
+Fortaleza|p|666|-3199|-45650
+Forquilha|p|1004|-7352|-39199
+Fortaleza|p|657|-1573|-45492
+Vila Fogão Queimado|p|236|-7206|-50664
+do Formigueiro|q|303|252|-51172
+Formoso|p|1991|-11718|-38292
+Fornalhão|p|1067|-3797|-40864
+Forquilha|p|3371|-24841|-48217
+Formosa|p|622|-3437|-42390
+Fortaleza|p|217|-625|-47542
+Fonseca|p|2450|-16499|-44056
+Foveira|p|1015|-4561|-38431
+Formosa|p|2082|-11465|-40645
+Fortaleza|p|272|-6008|-48824
+Alto Formoso|p|615|-3405|-42604
+Fontes|p|1160|-6085|-35388
+Fontes II|p|1160|-6092|-35406
+Folha Grossa|p|445|-6293|-47442
+Comunidade Foz do Tapauá|p|130|-5763|-64393
+Folha Miúda de Baixo|p|1694|-9731|-36766
+Fortaleza do Gustavo|p|577|-3992|-45170
+Comunidade Foz do Arara|p|63|-8942|-72763
+Vila Foz do Breu|p|63|-9410|-72716
+Forquilha|p|595|-3798|-44236
+Folguedo|p|596|-4731|-44887
+Fortaleza|p|596|-4837|-44650
+Forquilha|p|1666|-8994|-37502
+Vila Foz do Paraná dos Mouras|p|67|-7875|-72759
+Formiga|p|511|-3843|-44853
+Forte|p|761|-6736|-41770
+Fontes e Bosques Além Grei|n|3759|-22306|-47547
+Formosa|p|953|-4047|-40802
+Formosa|p|684|-8674|-44888
+Formosa|p|1866|-11865|-41829
+Vila Formosa|p|1895|-11065|-40128
+Forquilha|p|2009|-11145|-42285
+Comunidade Forte das Graças|p|106|-3641|-66103
+Morro do Fogo|p|1832|-13362|-42095
+Formosa|p|792|-3665|-42570
+Formosa|p|5082|-29582|-52639
+Vila Formosa|p|4011|-23477|-53304
+Fogueteiro|n|3475|-22905|-45146
+Formoso|i|5309|-14601|-58030
+Fortaleza do Patauá|i|109|-3158|-60739
+Vila Formosa|p|5107|-22012|-52512
+Formosa|p|2065|-9598|-39100
+Bairro Formigas|p|3867|-24015|-48678
+Formigas 2|p|3867|-24007|-48681
+Foxa de Lajeado|i|4837|-29481|-51995
+Formiga|p|2122|-12142|-38694
+Formosa|i|475|-5777|-45380
+Lagoa de Fora|p|1213|-5917|-35586
+Forquilha|p|959|-4215|-38953
+Forquilha|n|284|-2504|-48389
+Forte do Castelo|q|284|-2221|-48162
+Formosinha|p|5558|-17636|-50407
+Alto Formoso|p|709|-7548|-41858
+Fortaleza|q|1874|-12872|-43323
+Sítio Foco do Serrote|i|1602|-8195|-38927
+Forquilha Grande|i|99|-7365|-62272
+Fortaleza|i|99|-7143|-63117
+Fortaleza|q|153|-1572|-48342
+Fonseca|p|2659|-18274|-42459
+Formiga ou Vila União|p|334|-7942|-49070
+Forquilha|n|1052|-3545|-38913
+Bairro Fortaleza|i|125|-134|-67088
+Fortaleza (INCRA 9)|l|5569|-15767|-48168
+Fogo|q|166|-2799|-49668
+Bairro da Fonte - A|i|108|-7268|-64802
+Bairro da Fonte - B|i|108|-7269|-64803
+Nova Fortaleza|i|108|-7546|-65302
+Praia do Forte|n|2079|-12565|-38003
+Forte Príncipe da Beira|q|9|-10771|-65313
+Formosa|i|460|-5372|-46466
+Formiguinha|i|59|-9370|-71024
+Formoso|i|59|-9126|-70759
+Forninho|q|486|-3770|-42794
+Morro do Fortunato|q|4404|-28023|-48665
+do Forno|i|87|-4461|-60168
+Fortuna|p|430|-6455|-47734
+Formigas|q|589|-3215|-45233
+Fortaleza|q|513|-1739|-44833
+Formiga|n|1888|-12575|-38922
+Fojo|q|2004|-14342|-39108
+Foz do Cravo|q|190|-1737|-47985
+Formiga|i|466|-5205|-46288
+Nova Fortaleza|i|466|-5059|-46173
+Fomento|q|461|-3318|-44590
+Folha-Miúda|n|1674|-9705|-36795
+Foz Jutaí|q|179|-1662|-47946
+Forquilha do Campo|q|588|-2887|-45235
+Forquilha do Campo 2|q|588|-2903|-45248
+Fortaleza de Cristo|q|588|-3035|-45278
+Folha Branca|i|1631|-9111|-38162
+Fortaleza|q|304|-304|-51737
+Formigão|i|445|-6244|-47486
+Fortaleza|i|84|-4708|-62304
+Vila Fonte Nova|i|140|2479|-60703
+Foz do Ipixuna - A|i|130|-5627|-63194
+Foz do Ipixuna - B|i|130|-5633|-63195
+Fortaleza|i|164|-3714|-56784
+Fordlândia|n|164|-3826|-55495
+Lagoa de Fora|q|2184|-11022|-41623
+Lagoa de Fora|n|4339|-29134|-49607
+Povoado Forras|q|1808|-10974|-37921
+Foz do Tejo|i|63|-9072|-72254
+Bairro Fogaça|n|3979|-23422|-49747
+Formigueiro|i|45|-12333|-62836
+Alto da Fonseca|q|2838|-20624|-43316
+Comunidade Fonte de Luz|i|74|-3087|-64969
+Fontoura|i|376|-11345|-50697
+Forges|q|1782|-10623|-36972
+Fortaleza|i|110|-3719|-60519
+Fortaleza 1|i|110|-3732|-60521
+Fortaleza 2|i|110|-3731|-60519
+Fortaleza|q|2204|-12863|-43384
+Forges|i|2972|-14871|-44335
+Forte Príncipe da Beira|q|7|-12426|-64422
+Morro do Fogo|q|2421|-15506|-45398
+Folhal|q|600|-3134|-44086
+Foz do Nilo|i|65|-8497|-72456
+Foz do Nilo 1|i|65|-8493|-72468
+Fonseca|q|1353|-7733|-38181
+Formigas|n|3322|-22701|-44324
+Nova Fortaleza|i|60|-9352|-72078
+Forte|i|1261|-6670|-34956
+Fogueteiro|n|3737|-22549|-44777
+Formigueiro|n|3773|-22847|-47713
+Fortaleza|i|444|-9649|-48108
+Formosa Kuiwdezakere|i|444|-9616|-47992
+Fonte Platina|n|3270|-21947|-46686
+Nova Fortaleza|i|68|-9106|-69977
+Forno Velho|i|370|-8477|-47563
+Fortaleza Fazenda Frade|q|859|-6992|-41915
+Foz do Chopim|n|4000|-25562|-53106
+Fonseca|q|2944|-18494|-43223
+Formoso|n|3821|-22642|-44512
+Povoado Forte|q|1768|-10379|-37148
+Forte|q|1768|-10380|-37137
+Fortaleza|a|1795|-10159|-37772
+Formiga|q|383|-10336|-46518
+Fomento|a|808|-6985|-42071
+Vila Fortaleza ou Patrimônio|a|460|-5057|-46764
+Foz do Rio Jamari|o|16|-8458|-63502
+Vila Formosa|a|2197|-13269|-43599
+Foz do Gurijuba|o|303|873|-50286
+Forno III|l|1778|-10770|-37391
+Formoso Ou Catitu|q|2279|-21296|-43349
+Lagoa Formosa 2|o|2239|-14950|-41026
+Lagoa Formosa Esquerda|o|2239|-14974|-41019
+Fonte Nova|a|140|2478|-60703
+Sítio Forquilha|l|931|-4085|-38355
+Assentamento Fonte Viva|o|2044|-9360|-40256
+Fazenda Fortaleza|o|3303|-21877|-48013
+Forquilha|o|2490|-20093|-44959
+Fortaleza|o|2490|-20076|-44902
+Fortaleza|o|501|-4837|-43050
+Formoso|l|1951|-11860|-38080
+Forquilha|o|978|-3253|-39525
+Formoso|o|3237|-22638|-44507
+Chácaras Forquilha|o|5381|-17889|-47683
+Formiga|o|2604|-19520|-43365
+Fonseca|o|2680|-21265|-44888
+Lagoa do Forno|o|1778|-10761|-37406
+Forquilha I|o|995|-4030|-38830
+Fortuna|a|1336|-6540|-37826
+Fazenda Forquilha|o|1041|-5301|-39544
+Fazenda Forquilha I|o|1041|-5303|-39546
+Sítio Forquilha|o|1041|-5332|-39574
+Alto de Fora|o|2201|-11719|-38999
+Forquilha|o|931|-4075|-38362
+Forquilha I|o|931|-4076|-38358
+Formoso|o|1017|-4211|-38540
+Formoso I|o|1017|-4222|-38537
+Formoso II|o|1017|-4218|-38545
+Formosa do Rio Corda|o|533|-5985|-45494
+Fortaleza|o|1929|-11405|-39202
+Fazenda Fortaleza|o|3609|-21445|-46823
+Fome|o|476|-2921|-42765
+Formiga|o|476|-2871|-42906
+Forquilha|o|476|-2862|-42854
+Lagoa de Fora|o|1628|-7926|-35713
+Lagoa de Fora - Tamanduá de Cima|o|1628|-7925|-35722
+Fonte Nova|o|1770|-11190|-37482
+Formiga 1|o|1953|-10531|-39020
+Sítio Forquilha|o|966|-6429|-39007
+Assentamento Fortaleza|o|749|-7022|-43048
+Povoado Forquilha|o|512|-4213|-44096
+Forjos|o|2523|-22862|-46285
+Forjos 02|o|2523|-22868|-46285
+Forquilha I|o|918|-4518|-37972
+Forquilha II|o|918|-4601|-38186
+Fonte Viva|o|2220|-11282|-38755
+Formosa II|o|686|-4226|-42450
+Formoso|o|686|-4280|-42495
+Fazenda Lagoa Formosa|o|2086|-10201|-39507
+Formosa|o|2194|-12463|-41973
+Folha Larga|o|883|-4720|-42740
+Fortuna|o|999|-7443|-38830
+Forquilha|o|2243|-11008|-42965
+Formosa|o|2060|-13836|-42037
+Forquilha|o|894|-6063|-39477
+Sítio Fortuna|o|894|-6213|-39371
+Sítio Fortuna I|o|894|-6213|-39375
+Lagoa de Fora|l|2868|-19481|-44129
+Fortaleza|o|745|-3872|-42289
+Fonte Grande|o|1779|-11337|-37748
+Povoado Fortal|o|666|-3158|-45699
+Povoado Fortaleza|o|666|-3291|-45623
+Formosa 1|o|808|-6870|-42146
+Folha Larga|o|1748|-9902|-36397
+Fortuna|o|1005|-5855|-39580
+Fortuna I|o|1005|-5859|-39581
+Sítio Fonte Grande|o|2075|-12743|-38929
+Praia da Fome|o|3499|-23742|-45269
+Forquilha|o|2178|-12537|-44949
+Fornalhão I|o|1067|-3797|-40864
+Fortaleza|o|660|-3243|-43376
+Sítio Formigueiro|o|985|-5027|-37708
+Sítio Formigueiro II|o|985|-5014|-37688
+Sítio Formigueiro III|o|985|-5021|-37696
+Forno Velho|o|793|-4238|-42899
+Sítio da Forquilha|o|3828|-24014|-48013
+Formiguinha|o|2426|-20416|-44863
+Fomento|o|1740|-9328|-35588
+Forquilha do Cabral|o|3057|-18514|-45111
+Fonte da Serra|o|1999|-11976|-38769
+Formigueiro|o|2098|-12850|-39033
+Alto Formoso|o|622|-3397|-42535
+Fortuna|o|928|-7047|-39401
+Fortaleza|o|2369|-21252|-45863
+Sítio Forte|o|1647|-7672|-35341
+Centro do Fogoió|o|457|-3788|-45735
+Fazenda Fortaleza|o|2076|-14249|-39323
+Fortaleza|o|245|-1295|-48975
+Fazenda Formosa|o|3595|-22409|-51174
+Formosa|o|2014|-15142|-40732
+Forquilha|o|2310|-19234|-42435
+Lagoa Formosa|o|2133|-14706|-40520
+Sítio Forno|o|1646|-7963|-36043
+Formoso|o|489|-5567|-43838
+Lagoa de Fora|o|2209|-14302|-41195
+Fogo Pouco|o|2216|-11451|-38926
+Lagoa de Fora|o|2116|-13461|-42274
+Sítio Formigueiro|o|1616|-8522|-35861
+Sítio Formigueiro 1|o|1616|-8530|-35852
+Sítio Formigueiro 2|o|1616|-8530|-35847
+Assentamento Foz do Rio Amambaí|o|5143|-23298|-53869
+Fazenda Fortaleza|o|3669|-23303|-48839
+Forges|o|1878|-12894|-42675
+Fornos|o|721|-5231|-41421
+Lagoa de Fora II|o|2184|-11016|-41632
+Fonte Nova|o|2620|-16611|-41500
+Fazenda Fortuna|o|1583|-8099|-39901
+Sítio Forquilha|o|1058|-5918|-39097
+Fortaleza|o|3147|-20353|-41402
+Foz São Francisco|o|3073|-16223|-45539
+Formiga|o|2400|-20587|-44611
+Lagoa Formosa|o|2029|-13867|-41299
+Fortim I|o|950|-4535|-37916
+Forquilha|o|3515|-23775|-49317
+Lagoa de Fora|o|927|-4007|-40458
+Sítio Formigueiro|o|1453|-7634|-37025
+Fazenda Formosa|o|1691|-9021|-35784
+Fornos|o|1656|-9690|-37152
+Sítio de Fora|o|1030|-6007|-38476
+Fortaleza|o|67|-7909|-72853
+Lagoa do Forte|o|761|-6719|-41782
+Lagoa Formosa|o|1335|-6551|-35356
+Sítio Lagoa Formosa|o|1335|-6580|-35345
+Sítio Foz|o|973|-5890|-38355
+Fazenda Formigas|o|1936|-13843|-44473
+Forquilha|o|772|-3457|-42204
+Formosa|o|3430|-24571|-48100
+Formosa|o|3844|-24300|-48025
+Forno Velho|o|627|-6161|-43066
+Assentamento Forquilha|o|964|-5022|-38490
+Assentamento Fortaleza|o|3343|-22051|-48485
+Comunidade Formigueiro|o|65|-8236|-72956
+Comunidade Foz do Natal|o|65|-8341|-72735
+Fazenda Fortaleza|o|3198|-22105|-42379
+Forquilha|o|2395|-20553|-44831
+Forquilha de Baixo|o|2395|-20565|-44827
+Forquilha de Cima|o|2395|-20585|-44806
+Forquilha do Meio|o|2395|-20571|-44812
+Fazenda Fortaleza|o|3421|-21579|-46750
+Formiga|o|1033|-4308|-40593
+Formiga I|o|1033|-4302|-40593
+Lagoa de Fora|o|2760|-15194|-41708
+Folgador|o|2109|-10308|-38432
+Sítio Fortaleza|o|1626|-7583|-39461
+Fonte Rica|o|551|-5961|-43347
+Fontinha|o|617|-3126|-42457
+Forno de Telha|o|1973|-14200|-42243
+Fogão de Lenha|o|2920|-19477|-43111
+Fortaleza|o|2236|-12877|-39438
+Fomento|o|493|-2867|-44692
+Fortaleza|o|549|-4553|-45011
+Folha Seca|o|415|-5501|-47732
+Folheiro|o|2840|-22360|-45569
+Folha Larga|o|2859|-21039|-44011
+Formiga|o|5536|-13774|-46628
+Formosa|o|2071|-14257|-41827
+Fortaleza|o|4517|-29158|-49938
+Formosa|o|835|-9453|-44723
+Formoso|o|2933|-22122|-46307
+Fonte Nova|o|2112|-11959|-38704
+Fazenda Formosa|o|1935|-14952|-41812
+Formigas|o|3054|-22707|-46416
+Folha Larga|o|712|-3883|-42478
+Forqueta|o|4847|-29536|-50246
+Povoado Formiga|o|459|-1607|-45838
+Formoso|o|2412|-17324|-41560
+Fortes|o|2391|-22125|-45629
+Formosa|o|610|-5517|-44658
+Lagoa de Fora|o|781|-4385|-41553
+Formigueiro|o|1986|-11710|-39107
+Folheta|o|2574|-22031|-45472
+Lagoa de Fora|o|1410|-6778|-38534
+Nova Fortaleza|o|959|-4223|-38989
+Sítio de Fora|o|959|-4253|-38980
+Assentamento Folha Miúda|o|724|-4548|-42018
+Folha Miúda|o|724|-4539|-42011
+Fortaleza|o|813|-8695|-44293
+Forquilha|o|4921|-27243|-53622
+Forquilha|o|2251|-20933|-45451
+Forges|o|1769|-10664|-37138
+Fojos|o|2986|-22336|-45464
+Forros|o|2986|-22333|-45536
+Forros|o|3621|-23008|-45838
+Forros|o|2408|-21201|-44542
+Fortaleza|o|2308|-21965|-43485
+Formiga|o|678|-7098|-44251
+Fonte de Fátima|o|869|-7709|-42354

@@ -1,0 +1,36 @@
+Vivi Xavier|b|4102|-23261|-51166|28071
+Vivendas do Arvoredo|b|4102|-23355|-51177|7599
+Viva Itaituba|b|208|-4253|-56018|2824
+Vivendas do Parque|b|3345|-23301|-47652|738
+Vivenda|b|4991|-30340|-54339|647
+Condomínio Vivenda Nova Petrópolis|n|5569|-15628|-47720
+Vivendas do Lago|n|3848|-23482|-47542
+Cidade Viva Capão Seco|p|5175|-21046|-54683
+Viveiro|p|197|-6240|-49284
+Vivaldo|p|1808|-11153|-37682
+Vila Vivenda|n|3539|-23380|-47357
+Vivendas do Engenho d'Água|n|3534|-22963|-46799
+Loteamento Vivenda do Solemar|n|3318|-23210|-48977
+Viva Cidade|n|288|-3790|-49710
+Condomínio Vivendas do Japi|n|3540|-23201|-47032
+Vivo|q|611|-2161|-45004
+Vivendas de Pedra Azul|n|3119|-20375|-41046
+Jardim Viviane|n|3971|-25376|-49399
+Vivenda do Broa|n|3536|-22172|-47898
+Vivenda do Sol / Jardim do Costão do Rio Paraíba|n|3781|-23409|-45978
+Vivendas dos Lagos|n|4869|-30543|-50417
+Viva Deus|q|1851|-12229|-38221
+Residencial Jardim Vivendas|n|3632|-20702|-50042
+Vivi|i|5226|-12681|-52964
+Condomínio Vivenda dos Pescadores|n|4012|-23589|-52285
+Viverá|a|1138|-5423|-35990
+Nova Vivência|l|1440|-7139|-35225
+Povoado Viva Deus|o|653|-5138|-43082
+Viveiro|o|593|-2393|-45201
+Viva Verde|o|3498|-24616|-47518
+Condomínio Vivendas de Taruaçu|o|2980|-21594|-42938
+Vivert|o|2328|-21152|-44903
+Viveiro|o|1928|-12792|-39189
+Condomínio Vivendas dos Lagos|o|2575|-19447|-42244
+Recanto Viva Feliz|o|3485|-21937|-48910
+Condomínio Vivendas da Serra Negra|o|3002|-20185|-45014

@@ -1,0 +1,727 @@
+Nossa Senhora da Apresentação|b|1163|-5747|-35278|76177
+Cidade da Criança|b|3823|-20799|-49426|59031
+Vila da Penha|b|3242|-22843|-43310|21950
+Jardim das Oliveiras|b|949|-3781|-38504|26351
+Praia da Costa|b|3173|-20333|-40280|38352
+Bairro da Paz|b|2162|-12929|-38375|20933
+Jardim das Margaridas|b|2162|-12896|-38358|20637
+da Luz|b|3224|-22758|-43473|23823
+Da Paz|b|111|-3057|-60030|16193
+Parque da Fonte|b|4261|-25497|-49181|28614
+Nossa Senhora das Graças|b|111|-3105|-60019|14568
+da Cerâmica|b|3224|-22734|-43476|20049
+Jardim das Américas|b|4005|-25459|-49229|15059
+Jardim da Penha|b|3174|-20285|-40295|26720
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Cidade da Esperança|b|1163|-5826|-35235|18059
+Parque das Nações|b|3801|-23637|-46521|17511
+Morro da Liberdade|b|111|-3139|-60001|11761
+Alto da Boa Vista|b|3242|-22961|-43261|8079
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Alto da Balança|b|949|-3765|-38513|10407
+Vila da Prata|b|111|-3108|-60047|10635
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Damas|b|949|-3752|-38549|10148
+Nossa Senhora da Conceição|b|1586|-7890|-34835|19701
+da Palhada|b|3224|-22759|-43531|14200
+Jardim das Palmeiras|b|3067|-18947|-48313|11987
+das Nações|b|4337|-26980|-48649|20950
+Nossa Senhora das Graças|b|4685|-29939|-51148|14968
+da Posse|b|3224|-22735|-43459|10921
+Nossa Senhora das Graças|b|4701|-29214|-51191|13072
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Praia da Bandeira|b|3242|-22810|-43179|5153
+Alto da Rua XV|b|4005|-25427|-49251|8102
+da Viga|b|3224|-22739|-43439|10299
+Parque das Américas|b|3066|-19775|-47958|13854
+Morro da Conceição|b|1596|-8020|-34914|8217
+Jardim das Flores|b|3654|-23537|-46794|9265
+Parque das Bandeiras|b|3836|-23985|-46496|11988
+Nossa Senhora da Vitoria|b|1990|-14856|-39033|14631
+das Graças|b|3183|-22759|-43395|9787
+Alto da Glória|b|4005|-25420|-49262|6242
+Nossa Senhora da Conceição|b|2309|-19936|-43915|5556
+Cidade das Flores|b|3654|-23538|-46808|8316
+Vila das Flores|b|2315|-19931|-44182|9785
+Nossa Senhora das Graças|b|3067|-18871|-48278|7919
+Parque das Nações|b|1110|-5930|-35224|10949
+Jardim da Luz|b|3434|-23674|-46812|11145
+Alto das Pombas|b|2162|-13001|-38514|4986
+da Mina|b|3221|-22814|-43405|12758
+da Prata|b|3224|-22759|-43418|6933
+Praia das Gaivotas|b|3173|-20376|-40313|8219
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Bairro Novo das Indústrias|b|2309|-19975|-43997|4560
+Nossa Senhora da Aparecida|b|2309|-19931|-43917|4269
+Jardim das Palmeiras|b|5203|-13647|-57916|16115
+Nossa Senhora da Saúde|b|4701|-29136|-51207|7438
+Cidade da Alegria|b|3237|-22481|-44494|11173
+Danon|b|3224|-22771|-43503|5827
+Alto da Bondade|b|1575|-7985|-34910|7746
+da Barra|b|4337|-27010|-48601|9987
+Alto da Serra I|b|5219|-15580|-56025|5770
+Residencial Centro da Serra|b|3166|-20117|-40286|6131
+Nossa Senhora da Conceição|b|1622|-7987|-38282|9848
+Alto da Conquista|b|1575|-7981|-34899|6240
+da Penha|b|3191|-21797|-41289|4929
+Praia da Baleia|b|3166|-20174|-40191|4660
+da Glória|b|4347|-26969|-49057|5302
+da Várzea|b|4451|-27836|-50308|7023
+Alto da Mangueira|b|994|-3887|-38630|5357
+da Penha|b|3174|-20298|-40311|4738
+da Penha|b|4451|-27810|-50283|5538
+Alto da Conceição|b|1162|-5200|-37349|4484
+Praia da Armação do Itapocorói|b|4501|-26795|-48612|9018
+Da Expectativa|b|1057|-3674|-40349|4737
+Morro da Esperança|b|882|-5071|-42807|2767
+Alto da Boa Vista|b|1267|-7132|-34940|6313
+Nossa Senhora da Penha|b|3173|-20357|-40325|3325
+Alto da Maravilha|b|2044|-9422|-40504|4164
+Alto da XV|b|4046|-25383|-51459|4515
+Morro da Glória|b|2663|-21750|-43354|3040
+Alto da Nação|b|1575|-8001|-34854|3482
+Bairro da Fonte|b|108|-7270|-64803|6950
+Nossa Senhora da Salete|b|4385|-28689|-49338|4051
+Alto da Bonança|b|994|-3862|-38575|3727
+Vila da Fábrica|b|1501|-8012|-34981|4043
+Nossa Senhora da Conceição|b|118|-5146|-60373|7532
+Cidade da Criança|b|3726|-24072|-46589|2791
+Cidade da Barra|b|3173|-20436|-40339|2491
+Alto da Alegria|b|913|-7302|-39294|4675
+Alto da Aliança|b|2044|-9447|-40498|3122
+Alto da Boa Vista|b|3113|-20323|-40363|2710
+Jardim Alto da Boa Vista|b|5309|-14659|-57464|4079
+Vila da Luz|b|2309|-19856|-43895|1365
+Nossa Senhora da Penha|b|1622|-7991|-38299|4150
+Alto da Penha|b|941|-7243|-39410|3503
+Recanto Da Paz|b|633|-2557|-44190|2666
+Alto da Boa Vista|b|1784|-10905|-37691|3479
+Morro da Caixa D'água|b|3175|-23003|-44320|2820
+Nossa Senhora da Conceição|b|3139|-19387|-40073|2714
+da Gruta|b|4379|-27234|-52051|3023
+Nossa Senhora da Salete|b|4299|-26232|-51063|3357
+Jardim da Cidade|b|2315|-19961|-44197|1646
+Nossa Senhora da Conceição|b|3166|-20123|-40316|1480
+Alto da Caixa D'Água|b|1543|-8516|-35122|2642
+Nossa Senhora da Conceição|b|1007|-5096|-38373|2961
+da Reta|b|4553|-26240|-48596|3013
+Alto da Bela Vista|b|2967|-19303|-46048|3255
+da Brusque|b|4451|-27823|-50329|1997
+Vila da Inabi|b|1501|-8016|-34970|2059
+Nossa Senhora da Conceição|b|1953|-10515|-39003|2774
+Parque da Represa|b|3677|-22770|-47194|2242
+Nossa Senhora da Penha|b|3112|-20842|-41108|1843
+Alto da Tijuca|b|4369|-26159|-50394|2691
+Praia da Ribeira|b|3175|-22963|-44302|1799
+Nossa Senhora da Penha|b|2456|-19525|-42631|2141
+da Lapa|b|5180|-20779|-51705|1908
+Alto da Glória|b|4158|-26478|-52012|2731
+Lagoa da Prata|b|817|-2966|-41786|1763
+Alto da Boa Vista|b|5180|-20768|-51720|1818
+Nossa Senhora da Penha|b|2044|-9420|-40514|1481
+da Enseada|b|4553|-26227|-48505|2453
+Jardim da Serra|b|3166|-20117|-40321|1075
+Nossa Senhora da Conceição|b|3125|-20646|-40510|1738
+Alto Da Palmeira|b|1543|-8519|-35120|1863
+da Liberdade|b|14|-10714|-62258|2625
+Alto da Boa Vista|b|1501|-8015|-34981|1591
+Nossa Senhora da Penha|b|2304|-21221|-43748|1685
+Morro da Glória II|b|3175|-22995|-44309|1498
+da Praia dos Amores|b|4337|-26961|-48633|1568
+Alto da Lagoa|b|4064|-25487|-50669|2120
+Alto da Boa Vista|b|998|-3522|-40350|2411
+Recanto da Sereia|b|3125|-20573|-40405|1556
+Da Várzea|b|100|-7061|-71679|2783
+Alto da Colina|b|2804|-18574|-46490|1408
+Alto da Bela Vista|b|1465|-7912|-34896|1660
+da Vila da Glória|b|4553|-26223|-48679|1995
+Cidade Nova da Serra|b|3166|-20040|-40389|885
+Alto da Glória|b|4064|-25469|-50638|1939
+Jardim da Colina|b|4010|-25729|-53067|2108
+Alto da Colina|b|5259|-13832|-56089|1845
+Da Vitória|b|70|-9074|-68652|2100
+Vila da Paz|b|2309|-19881|-43946|498
+Alto da Boa Vista|b|1013|-4709|-40578|2257
+Alto da Boa Vista|b|4978|-29210|-54859|1891
+Da Paz|b|102|-3141|-58422|1403
+Jardim da Infância|b|3162|-19013|-40539|2025
+Nossa Senhora da Conceição|b|2850|-19225|-44989|2012
+Alto da Esperança|b|1584|-7972|-35586|2017
+Morro da Glória I|b|3175|-22998|-44312|1065
+da Fé|b|1004|-7249|-39138|1788
+Alto da Cadeia|b|998|-3518|-40342|1744
+Nossa Senhora da Saúde|b|4794|-28860|-51896|2012
+Nossa Senhora da Salete|b|4379|-27216|-52015|1279
+Nossa Senhora da Penha|b|4807|-28401|-53915|1252
+Da Luz|b|90|-4875|-66879|1766
+Nossa Senhora da Penha|b|3134|-20342|-41530|1695
+Alto da Liberdade|b|1048|-3451|-40210|1656
+da Estação|b|4593|-28535|-49321|1903
+Vila da Amizade|b|2309|-19924|-43981|353
+da Praia Grande|b|4553|-26310|-48559|1306
+Alto da Seriema|b|564|-5518|-43208|1556
+Parque da Ladeira|b|231|-4255|-49948|1215
+Fazenda da Laje|b|3223|-22212|-42539|775
+Nossa Senhora da Paz|b|4794|-28855|-51870|1505
+Morro da Boa Vista|b|3175|-23008|-44520|761
+Morro da Lagoa|b|3173|-20497|-40365|518
+da Bates|b|4451|-27792|-50291|750
+Nossa Senhora da Conceição Aparecida|b|4611|-29801|-55741|990
+Alto da Glória|b|1795|-10216|-37397|1177
+Nossa Senhora da Guia|b|749|-6801|-43015|1029
+da Luz|b|4010|-25734|-53057|1137
+Morro da Fortaleza|b|3175|-23005|-44313|717
+Nossa Senhora da Conceição|b|982|-5613|-38771|1592
+Jardim Da Mina/Alv.De Barra Bonita/Vila Real De Barra Bonita|b|3352|-22696|-48294|721
+da Chapada|b|4451|-27793|-50269|669
+Da Comara|b|129|-4256|-69943|893
+Alto da Queiroz|b|920|-5123|-39740|993
+Da Liberdade|b|100|-7039|-71693|1258
+Alto da Bronze|b|4657|-29602|-51927|1614
+Alto da Cruz|b|749|-6763|-43004|908
+Alto da Boa Vista|b|1039|-4965|-39012|805
+Nossa Senhora da Penha|b|3115|-19519|-40652|690
+Alto da Boa Vista|b|1006|-4797|-40059|1373
+Vila da Petrobrás|b|3175|-23004|-44231|598
+da Vila Elizabeth|b|5072|-29084|-53822|1238
+Recanto da Lagoa|b|5058|-30002|-50158|827
+Morro da Carioca|b|3175|-23009|-44322|539
+Alto da Tubiba|b|1377|-7071|-37284|641
+Nossa Senhora da Conceição|b|1474|-8375|-35451|1177
+Lagoa da Serra|b|4329|-28950|-49432|685
+Da Memória|b|90|-4867|-66884|940
+Vila da Serra|b|4897|-29886|-50247|793
+Da Pista|b|70|-9071|-68654|813
+Praia da Chácara|b|3175|-23003|-44300|496
+Nossa Senhora da Piedade|b|2850|-19230|-45009|875
+Da Creche|b|100|-7049|-71689|920
+Morro da Cruz|b|3175|-22989|-44309|466
+Jardim Recanto da Fonte|b|3434|-23643|-46854|405
+da Gruta|b|4440|-27416|-49609|855
+Morro da Cegonha|b|4753|-27623|-52270|535
+da Canoa|b|4624|-29609|-50924|1275
+Vila da Paz|b|4746|-29989|-51304|742
+Da Caixa|b|90|-4863|-66886|797
+Nossa Senhora da Penha|b|4730|-28633|-53614|631
+Alto da Guia|b|749|-6791|-43017|599
+Parque da Água Fria|b|3263|-22233|-43706|569
+Alto da Bela Vista|b|926|-4226|-39199|940
+da Vila Gaúcha|b|5072|-29080|-53825|863
+da Ponte|b|5251|-14450|-56811|1333
+Da Vila Sônia|b|107|-2745|-66774|707
+da Pedreira|b|5072|-29092|-53839|796
+Recanto Da Amizade|b|3352|-22944|-48425|390
+da Gaúcha|b|4659|-28730|-54893|1208
+Alto da Glória|b|4576|-27100|-51246|1049
+Alto da Colina|b|4237|-25826|-53477|783
+Nossa Senhora da Conceição|b|3263|-22216|-43702|434
+Parque da Rua do Porto|b|3700|-22723|-47656|227
+da Figueira|b|4593|-28525|-49330|624
+Alto da Olaria|b|713|-4816|-42179|472
+Alto da Bela Vista|b|4629|-30081|-51726|699
+Morro da Glória|b|4593|-28527|-49318|599
+Centro da Cidade|b|198|-2173|-56746|803
+Morro da Ana|b|830|-4272|-41774|387
+Alto da Alegria|b|891|-7375|-39050|689
+Alto da Colina|b|4010|-25746|-53061|399
+Morro da Saudade|b|830|-4272|-41767|352
+Praia da Fortaleza|b|3888|-23527|-45168|300
+Alto da Paz|b|990|-6521|-39518|485
+Bairro Da Moda|b|1607|-7938|-36230|288
+Alto da Pedra|b|4654|-28662|-50436|622
+da Integração|b|4624|-29610|-50915|640
+Alto da Glória|b|4168|-26235|-52711|268
+Recanto da Figueira|b|3292|-22796|-48133|720
+Nossa Senhora da Glória|b|3112|-20867|-41107|193
+da Cooperativa|b|4229|-25774|-53311|440
+da Lagoa|b|4611|-29802|-55802|255
+da Paz|b|973|-5805|-38305|441
+Balneário da Praia de João Francisco de Paula|b|3236|-22206|-41478|371
+Da Glória|b|134|-2525|-57736|380
+Chácaras Recanto da Cachoeira|b|2558|-18897|-41939|146
+Parque da Bica|b|4925|-31455|-53109|354
+Alto da Caixa d’Água|b|1453|-7676|-36888|351
+Parque da Banheira|b|2398|-18995|-46310|293
+da Estação|b|4624|-29627|-50932|439
+Vila da Boa Esperança|b|4956|-27789|-52792|418
+Praia da Longa|b|3175|-23134|-44310|145
+Cidade da Bíblia|b|3175|-23033|-44171|144
+Praia da Caçandoca (Pulso e Raposa)|b|3888|-23565|-45222|176
+Lagoa da Mata|b|2456|-19506|-42610|167
+Parque da Serra|b|5309|-14623|-57529|157
+Alto da Floresta|b|935|-6599|-39065|253
+Praia da Fazenda|b|3888|-23359|-44854|150
+Morro da Cruz|b|5047|-29638|-50777|181
+Alto da Serra|b|3199|-22592|-43261|68
+Chácara Da Serra|b|3100|-20754|-41533|214
+Jardim da Torre|b|3393|-21108|-48954|131
+Alto da Santa Cruz|b|3870|-23359|-47862|127
+Da Liberdade|b|85|-2968|-57575|218
+Nossa Senhora da Piedade|b|5296|-14814|-56415|233
+Alto da Delegacia|b|926|-4225|-39194|224
+da Ponte|b|5194|-14454|-56827|242
+da Fita|b|4316|-27081|-52985|261
+Jardim da Serra|b|4606|-31864|-54165|288
+Alto da Bela Vista|b|962|-4819|-38822|196
+Recanto da Serra|b|4252|-25825|-52734|158
+Alto da Bela Vista|b|1112|-6940|-36725|201
+Vila da Alegria|b|4654|-28692|-50437|121
+Recanto da Serra|b|2315|-19841|-44203|33
+Alto da Colina|b|4351|-26737|-52398|180
+Bairro da Vila|b|3263|-22166|-43765|55
+Morro da Antena|b|4584|-28548|-49145|103
+Da Torre|b|5296|-14807|-56413|71
+Nossa Senhora da Saúde|b|5001|-27776|-51610|92
+Fazenda da Chácara|b|2626|-20066|-44572|35
+Vila da Amizade|b|3111|-20125|-41295|71
+Nossa Senhora da Conceição|b|3203|-22708|-42861|9
+Praia da Porta (Lag, Fig, Galheta)|b|3888|-23582|-45259|8
+Lagoa da Pampulha|b|2309|-19851|-43985
+Recanto da Ribeira|b|3236|-22112|-41460|3
+Alto da Serra|b|3811|-23841|-46462
+Lagoa da Conceição|d|4398|-27604|-48464
+Alto da Serra|d|4377|-27031|-52788
+Nossa Senhora da Luz|d|1620|-8041|-35100
+Nossa Senhora da Penha|d|3207|-21277|-41788
+Alto da Brancal|d|3523|-24110|-48808
+Alto da União|d|4807|-28454|-53859
+Nossa Senhora da Aparecida|d|4222|-23209|-51374
+Nossa Senhora da Candelária|d|3940|-23161|-50253
+Nossa Senhora da Aparecida|d|3254|-22032|-42791
+Lagoa da Cruz|d|942|-4381|-40884
+Nossa Senhora da Penha|d|3995|-24715|-53250
+Sítio da Baraúna|d|1842|-10210|-39944
+Vila da Grama|d|3261|-22183|-42108
+Lagoa da Estiva|d|4323|-27748|-51026
+Nossa Senhora da Saúde|d|4803|-28337|-51685
+Lagoa da Cruz|d|1595|-7713|-37919
+Santa da Pedra|d|2977|-16628|-44491
+Senhora da Penha|d|2530|-19103|-42146
+Senhora da Glória|d|2949|-18453|-44172
+Lagoa da Mata|p|882|-4924|-42681
+Alto da Viração|p|1957|-12353|-38899
+Vila da Penha|p|16|-9861|-65267
+da Gamboa|q|3242|-22895|-43199
+Alto da Boa Vista|p|4030|-25415|-54510
+Vila da Tampa|p|216|-5405|-50119
+da Torre|q|5569|-15610|-48124
+Lagoa da Viúva|p|3139|-19519|-39762
+Vila da Conceição|p|4362|-27111|-48699
+Lagoa da Pedra|p|2120|-9462|-38113
+Comunidade da Palestina|p|109|-3284|-60582
+Vila da Paz|p|223|-2130|-48841
+Bairro da Sambra|p|3523|-24035|-48884
+Lagoa da Floresta|p|475|-5488|-44992
+Lagoa da Chave|p|1483|-8356|-36486
+Vila da Maravilha|p|259|-1417|-48226
+Alto da Cheia|p|903|-4581|-37724
+Lagoa da Várzea|p|1045|-5031|-38135
+Alto da Boa Vista|p|893|-2863|-40062
+Lagoa da Vaca|p|1628|-7860|-35808
+Lagoa da Cruz|p|830|-4458|-41698
+Alto da Várzea|p|966|-6510|-38668
+Da Cocaia|n|3811|-23780|-46499
+Chácaras da Planície|n|3848|-23564|-47542
+Vila da Conceição|p|921|-7427|-39002
+Morro da Pedra|p|5047|-29700|-50896
+Morro da Pedra|p|4907|-29696|-50891
+Bairro da Pernambucana|n|3824|-23246|-45819
+Lagoa da Porta|p|2220|-11064|-38663
+Lagoa da Lage|p|1852|-11053|-39182
+Lagoa da Anta|p|1852|-11103|-39062
+Lagoa da Jurema|p|1852|-11109|-38992
+Sítio da Naninha|p|2086|-10498|-39403
+Lagoa da Camisa|q|1957|-12148|-38989
+Lagoa da Negra|q|1957|-12074|-39006
+Lagoa da Caiçara|p|745|-3878|-42102
+Lagoa da Gameleira|p|1908|-10669|-39422
+Vila da Terra|p|3248|-21772|-41160
+Lagoa da Pedra|p|2125|-9749|-42831
+Alto da Bela Vista|p|1781|-10946|-37402
+Nossa Senhora da Conceição|q|303|290|-50715
+Lagoa da Serra|p|624|-5830|-44459
+Assentamento da Antiga Estação da Passagem|p|3708|-21020|-48174
+Vila da Varig|p|483|-4191|-46484
+Alto da Bela Vista|p|2135|-12443|-38312
+Lagoa da Redenção|p|1899|-9686|-43341
+Lagoa da Cobra|p|1739|-9604|-37393
+Recanto da Lagoa|n|2315|-20018|-44122
+Morro da Mantiqueira|n|3809|-23857|-46367
+Lagoa da Pedra|i|1590|-9006|-40294
+Alto da Cabeceira|q|2239|-14730|-40807
+Lagoa da Pedra|q|2239|-14737|-40712
+Lagoa da Ema|p|2144|-10679|-39124
+Condomínio Recanto da Colina|n|3452|-20582|-47340
+Alto da Cruz|p|457|-3959|-46026
+Centro da Rosa|p|457|-3816|-45848
+Lagoa da Angélica|p|1674|-9709|-36771
+Lagoa da Cruz|p|1674|-9654|-36757
+Vila da Curva|p|179|-1733|-48068
+Lagoa da Pedra|p|1717|-9674|-37374
+Lagoa da Sela|p|1717|-9641|-37307
+Alto da Boa Vista|n|3851|-23630|-46303
+Vila da Ponte|p|594|-3923|-45119
+Lagoa da Casca|p|1042|-5131|-37929
+Lagoa da Cruz|p|1394|-7712|-37922
+Alto da Maricota|p|586|-4471|-45548
+Vila da Penha|p|144|2591|-61459
+Bairro da Ponte|p|3669|-23476|-48636
+Sítio Alto da Boa Vista|p|1650|-9239|-37934
+Parque da Grama|n|3502|-23180|-47166
+Alto da Lagoinha|p|2222|-13162|-39578
+Lagoa da Pedra|p|1694|-9765|-36722
+Lagoa da Lúcia|p|620|-3249|-43706
+Lagoa da Caiçara|p|2200|-12023|-39484
+Bairro da Represa|p|3630|-23145|-46358
+Jardim da Balsa II|n|3285|-22701|-47382
+Alto da Cruz|p|1984|-11756|-41910
+Condomínio Recanto da Lagoa|n|5090|-30118|-50929
+Sítio da Lagoa|p|1965|-9265|-38283
+Lagoa da Cruz|p|1867|-11555|-39133
+Lagoa da Areia 2|p|1677|-9465|-36746
+Lagoa da Areia dos Marianos|p|1677|-9365|-36720
+Lagoa da Serra 2|p|1677|-9466|-36765
+da Estrada Castanhal-Inhangapi|q|186|-1345|-47914
+Alto da Fumaça|p|550|-4011|-44927
+Morro da Palha|p|4455|-28401|-49364
+Lagoa da Caridade|p|877|-7668|-42162
+Lagoa da Jurema|p|2050|-14149|-42043
+Lagoa da Macamba|p|1876|-12684|-42002
+Alto da Cruz|p|2225|-11485|-42037
+Lagoa da Pedra|p|1510|-7811|-35733
+Morro da Baiana|n|3447|-23577|-46357
+Bairro da Usina|n|3353|-22879|-46636
+Nossa Senhora da Guia|p|1349|-6956|-34880
+Condomínio Alto da Boa Vista|n|5546|-16762|-49103
+Bairro da Raposa 2|p|3844|-24457|-47948
+Vila da Paz|n|3539|-23431|-47324
+Chácara Alto da Boa Vista|n|2848|-21772|-46639
+Alto da Cruz|p|438|-5723|-47750
+Sítio da Onça|p|827|-6113|-41112
+Alto da Cajazeira|p|1847|-10590|-40275
+Lagoa da Fazenda|p|2760|-15303|-41706
+Bairro da Ressaca|p|3837|-23659|-47694
+Centro da Lagoa|p|526|-4990|-44250
+Condomínio da Anta|n|3077|-21592|-45393
+Condomínio da Barra|n|3077|-21603|-45386
+Morro da Arara|q|3164|-18632|-39984
+Nossa Senhora da Penha|q|3164|-18545|-39957
+Lagoa da Barbada|p|1021|-4698|-38006
+Recanto da Natureza|n|3870|-23373|-47927
+da Floresta Estadual Metropolitana|i|4181|-25430|-49075
+Condomínio Parque da Fazenda|n|3534|-23079|-46849
+Sítio da Moenda|n|3534|-22985|-46770
+Lagoa da Cruz|p|1920|-13135|-42290
+Bairro da Estação|p|3410|-20495|-49803
+Alto da Fumaça|p|644|-3920|-45264
+Vila da Barragem – Sanchuri|n|5079|-29542|-56811
+Morro da Mantiqueira|n|3416|-23856|-46368
+da Ponte|i|21|-11639|-60451
+Lagoa da Palha|p|1144|-6211|-35489
+Lagoa da Serra|p|543|-5830|-44457
+Condomínio Fazenda da Penhora|n|2626|-20181|-44555
+Vila da Capelinha|p|3250|-21377|-41939
+Vila da Paz|i|119|-3176|-56844
+Bairro da Cachoeirinha|p|3629|-23477|-45408
+Alto da Luanda|q|1622|-7772|-38343
+Lagoa da Veada|p|560|-4686|-45558
+Jardim da Montanha|n|3587|-23406|-46624
+Lagoa da Cruz|p|3927|-25891|-50219
+da Caçandoca|q|3888|-23562|-45222
+da Fazenda Picinguaba|q|3888|-23345|-44839
+Comunidade da Volta|n|2513|-19764|-44183
+Nossa Senhora da Conceição Mirindeua|q|223|-1884|-48495
+Alto da Boa Vista|q|961|-4132|-38494
+Alto da Serra|n|3832|-23583|-47069
+da Estrada da Agrovila|i|131|-3413|-64733
+da Estrada da Agrovila 2|i|131|-3412|-64730
+da Estrada das missões 3|i|131|-3385|-64704
+Lagoa da Pedra|q|2000|-11309|-41861
+Alto da Maravilha|q|2196|-10464|-40218
+Condomínio da Rua Dourado|n|3572|-21546|-49663
+da Base|q|1017|-4148|-38505
+Residencial Fazenda da Grama|n|3540|-23060|-47081
+Residencial Loteamento da Prata|n|3540|-23064|-47068
+Nossa Senhora da Guadalupe|i|5198|-15421|-52936
+Nossa Senhora da Guia|i|5198|-15357|-52848
+Lagoa da Pedra|i|533|-5857|-45914
+Jardim da Liberdade|n|281|-2948|-48980
+Vila da Lucila|q|234|-1514|-56092
+Recanto da Lagoa|n|2534|-20545|-45628
+Fazenda da Ilha|n|3435|-23817|-46787
+Vila da Paz|i|114|-3789|-57204
+Alto da Esperança|q|541|-3273|-44080
+da Estrada do Igarapezinho|i|112|-5792|-61291
+Nossa Senhora da Assunção|i|125|231|-69853
+Bairro da Praia|i|125|-134|-67080
+Bairro da Serra|p|3510|-24554|-48679
+Lagoa da Cobra|q|1892|-13677|-42417
+Lagoa da Rocha|q|1892|-14058|-42482
+Bairro da Figueira|n|3790|-23285|-46166
+Lagoa da Prata|q|2956|-15978|-45034
+Recanto da Espuma|n|3822|-21629|-47019
+Bairro da Fonte - A|i|108|-7268|-64802
+Bairro da Fonte - B|i|108|-7269|-64803
+Vila da Paz|i|108|-7318|-65121
+Lagoa da Pedra|q|2483|-18238|-43608
+Lagoa da Boa Vista|n|2194|-12277|-41797
+Lagoa da Pedra|q|1487|-9279|-36613
+Sítio Lagoa da Pedra|q|1487|-9253|-36587
+Conjunto Lagoa da Esperança|p|1174|-6254|-35399
+Nossa Senhora da Conceicão da África|q|2189|-12465|-38502
+Sítio Lagoa da Jurema|q|1566|-8651|-36348
+Lagoa da Firmeza|q|872|-9282|-42826
+Alto da Boa Vista|n|2714|-20100|-44406
+Lagoa da Roça|q|1908|-10761|-39510
+Lagoa da Baixa|q|1908|-10739|-39471
+Sítio da Família Cruz|q|608|-2891|-44258
+Alto da Tapera|q|2040|-10036|-38379
+Sítio da Silva Matos|i|87|-3951|-58926
+Alto da Floresta|n|1164|-6083|-35198
+Residencial Alto da Boa vista|n|3412|-21332|-47717
+Nossa Senhora da Conceição|q|202|-1412|-51651
+da Vila Candida|i|82|-2853|-57435
+Vila da Paz|q|658|-2037|-45446
+da Ingazeira|q|1528|-8622|-38629
+Bairro da Serra|n|3842|-22596|-46631
+da Rua 357|q|4546|-27696|-48787
+da Rua Jacob Knabben|q|4546|-27693|-48781
+da Rua Princesa Leopoldina|q|4546|-27722|-48811
+Loteamento da Praia|n|5110|-20040|-51030
+Morro da Onça|q|3116|-18606|-39795
+Nossa Senhora da Saúde|i|107|-2760|-67006
+Da Ilha|n|3693|-23710|-47635
+Nossa Senhora da Conceição|q|190|-1796|-48000
+Nossa Senhora da Conceição 2|q|190|-1804|-48021
+Nossa Senhora da Conceição Curuperê|q|190|-1791|-47994
+Nossa Senhora da Conceição Ipanema|q|190|-1718|-47951
+Bairro da Cachoeirinha|n|3563|-23917|-47067
+Bairro da Senhorinhas 1|n|3563|-23957|-47051
+Bairro da Senhorinhas 2|n|3563|-23958|-47067
+Lagoa da Serra|a|934|-3831|-38964
+Lagoa da Volta|n|1806|-9897|-37415
+Lagoa da Serra|q|689|-3959|-42165
+Morro da Várzea|q|689|-3917|-42035
+da Cachoeira|i|5195|-10194|-59680
+Bairro da Fé|q|588|-3022|-45250
+Bairro da Ressaca|n|4180|-24510|-49987
+Bairro da Canguera|n|3385|-23490|-47722
+Alto da Serra|i|22|-11904|-62518
+Lagoa da Serra|n|2634|-19400|-43807
+Recanto da Serra|n|2634|-19400|-43740
+Condomínio Recanto da Serra|n|5422|-16847|-49488
+Recanto da Esperança|a|1162|-5043|-37422
+Lagoa da Cruz|q|2100|-10855|-39463
+Lagoa da Salina|q|2100|-10844|-39449
+Lagoa da Laje|q|2029|-13972|-41432
+Lagoa da Lage|q|2029|-13969|-41422
+Lagoa da Pedra|i|1828|-8661|-39388
+Bairro da Laranjeira|n|3667|-23397|-45669
+Alto da Serra do Mar|q|3239|-22877|-44222
+Fazenda da Cachoeira|q|4925|-31588|-53139
+da Paz|i|544|-5469|-45567
+Lagoa da Pedra|q|1984|-11521|-41912
+Lagoa da Pedra 2|q|1984|-11496|-41887
+Bairro da Mata|q|1984|-11546|-41973
+Alto da Fonseca|q|2838|-20624|-43316
+Alto da Vitória|i|5202|-14270|-53377
+Bairro da Grama|n|3771|-23528|-45876
+Fazenda da Barra|n|3404|-22832|-48101
+Vila da Mãe d'Água.|q|1305|-7017|-37987
+Chácara da Cruz|q|5046|-30668|-51397
+Sitio da Familia Naturi|i|5303|-11063|-53277
+Sítio da Conceição|n|1830|-10646|-38043
+Loteamento Recanto da Onça|n|3350|-21710|-49123
+Recanto da Cachoeira I e II / Jardim do Costão do Rio Paraíba|n|3781|-23416|-45976
+Vila da Saudade|n|1560|-8698|-36169
+Vila da Cruz|q|2092|-11951|-41647
+da Vila Barbosa|i|128|-2964|-58482
+Praia da Solidão|n|4869|-30702|-50483
+Lagoa da Manga|q|3090|-16697|-42404
+Sítio Lagoa da Onça|n|1713|-9515|-37175
+Recanto da Castelo|n|3719|-23249|-48111
+Recanto da Mata|n|3719|-23155|-48137
+Balneário da Prainha do Rio Ivaí|n|4254|-23932|-51833
+Lagoa da Pedra|q|326|-12826|-46817
+da Missão|i|4945|-27496|-53629
+Recanto da Patioba|i|2019|-15938|-39516
+Bairro da Roseira I|n|3410|-20468|-49850
+Bairro da Figueira|n|3737|-22549|-44789
+Bairro da Barra|n|3616|-22722|-46692
+Alto da Boa Vista|q|1711|-9507|-37826
+Conjunto Alto da Barra|n|1655|-9821|-35928
+Alto da Boa Vista|q|1827|-13243|-41659
+Parque da Mantiqueira|n|3806|-22824|-45749
+Lagoa da Onça|n|945|-6021|-38342
+Condomínio Alto da Serra|n|5523|-16594|-49643
+Nossa Senhora da Guia|i|5227|-15555|-53904
+Lagoa da Caraíba|q|746|-9377|-42821
+Lagoa da Caraíba|q|886|-9285|-42783
+Lagoa da Pedra|q|886|-9288|-42797
+Lagoa da Firmeza|q|886|-9281|-42829
+Alto da Madeira|q|1686|-9707|-37240
+Morro da Manteiga|n|5073|-29446|-51420
+Morro da Estrela|a|414|-10542|-48802
+Recanto Alto da Boa Vista|n|3749|-20463|-47505
+Lagoa da Gameleira|q|866|-9265|-42666
+Praia da Varzinha|l|5090|-30318|-50908
+Vila da Lata|q|4606|-31709|-54377
+Balneário da Capela|n|2402|-21343|-44531
+Lagoa da Graça|n|3766|-20148|-51005
+Alto da Conceição|n|2942|-21825|-42857
+Chácaras da Pedreira Inderp|o|3754|-21261|-47785
+Cidade da Esperança|n|4523|-27641|-48988
+Recanto da Castelo|n|3734|-23250|-48095
+Lagoa da Nega|o|1957|-12073|-39010
+Nossa Senhora da Conceição|a|1795|-10188|-37703
+Nossa Senhora da Boa Hora|a|1795|-10210|-37636
+Recanto da Natureza|i|384|-6064|-47499
+Nossa Senhora da Conceição I|a|1609|-8821|-39917
+Nossa Senhora da Conceição II|a|1609|-8828|-39918
+Recanto da Mata|o|4102|-23373|-51080
+Lagoa da Baixa do Nascimento|a|872|-8915|-42904
+Lagoa da Toca|a|2198|-10210|-42088
+Recanto da Saudade|n|4267|-22704|-53148
+Vila da Penal|o|16|-8707|-63843
+Núcleo da Usina São João|u|3304|-22423|-47357
+Alto da Cabaceira|o|1590|-9440|-40560
+Lagoa da Cigana|a|545|-5241|-47005
+Lagoa da Cachoeira|a|1726|-9577|-37692
+Residencial Chácara da Barra|o|3570|-22640|-47486
+Lagoa da Onça|a|363|-11632|-49850
+Vila da Barragem|a|1561|-7875|-35341
+Lagoa da Esperança|l|476|-2708|-43035
+Recanto da Laje|o|5520|-17734|-50925
+Residencial da Laje|o|5520|-17727|-50882
+Chácaras da Barra|o|2490|-20095|-44886
+Fazenda da Usina|o|2490|-20079|-45068
+Lagoa da Onça|a|2199|-12808|-43648
+Nossa Senhora da Conceição|a|648|-6629|-46480
+Recanto da Gineta|o|3033|-19434|-44345
+Alto da Maravilha|o|2918|-19703|-43880
+Loteamento Alto da Glória|o|5306|-11967|-55500
+N. S. da Conceição|a|1793|-10388|-36670
+Lagoa da Chapada|o|653|-5102|-43056
+Recanto da Concórdia|o|3539|-23240|-47147
+Alto da Felicidade|a|1182|-5366|-36613
+Fazenda da Mata|o|2848|-21667|-46547
+Nossa Senhora da Conceição|a|1122|-5387|-37626
+Alto da Felicidade|a|1077|-5447|-36652
+Vila da Palha|o|3048|-17921|-41501
+Lagoa da Extrema 1|l|1618|-7829|-38805
+Lagoa da Cruz I|o|978|-3432|-39601
+Lagoa da Cruz II|o|978|-3434|-39607
+Lagoa da Cruz III|o|978|-3435|-39599
+Lagoa da Cruz IV|o|978|-3435|-39602
+Lagoa da Cruz V|o|978|-3425|-39602
+Lagoa da Cruz VI|o|978|-3447|-39604
+Morro da Corredeira|o|3304|-22230|-47253
+Fazenda da Pedra|o|2304|-21303|-43658
+Alto da Bacabinha|o|508|-4521|-43880
+Recanto da Mata|o|2768|-19792|-45036
+Alto da Cascalheira|o|1817|-10975|-37254
+Alto da Bela Vista|l|1584|-7981|-35540
+Alto da Vassoura|o|995|-4029|-38844
+Alto da Taboca|o|469|-4100|-44712
+Nossa Senhora da Penha (Rodovia Lúcio Meira)|o|3207|-21210|-41727
+Bairro da Cabiúna|o|3313|-22691|-50412
+Recanto da Siriema|o|2626|-20115|-44507
+Praia da Ponta Aguda|o|3888|-23587|-45267
+Loteamento da Estrada Mangas - Cachoeira do Amor|l|1633|-7978|-36081
+Povoado Fazenda da Ponte|o|2513|-19871|-44359
+Recanto da Cachoeira|o|2513|-19814|-44196
+Recanto da Serra|l|2797|-19358|-44316
+Alto da Colonia|o|3523|-23721|-48910
+Bairro da Barra|o|3523|-24077|-48709
+Bairro da Invernada|o|3523|-24096|-48605
+Chácaras da Chapada|l|2397|-20088|-44817
+Lagoa da Volta|l|1468|-8506|-35898
+Recanto da Vovó|o|5201|-15999|-57719
+Comunidade da Lage|o|2389|-19797|-42069
+Comunidade da Laje|o|2389|-19780|-42106
+Lagoa da Onça 1|o|1477|-7683|-40504
+Lagoa da Onça 2|o|1477|-7688|-40498
+Lagoa da Pedra|o|1039|-4984|-38668
+Morro da Ilha|o|2201|-11637|-38880
+da Jiboia|a|1658|-9870|-37221
+Lagoa da Pedra|o|2196|-10611|-40047
+Bairro da Balsa|o|3706|-22013|-47298
+Fazenda da Paz|o|1946|-12541|-38370
+Lagoa da Barra|o|1900|-10426|-41164
+Lagoa da Roca|o|1900|-10494|-40428
+Lagoa da Telha|o|533|-5647|-45888
+Fazenda da Serra|a|775|-4880|-41621
+Alto da Caixa Dagua|o|1929|-11589|-39194
+Lagoa da Vaca|o|1929|-11487|-39250
+Comunidade da Estrada do Caldeirão|o|101|-3258|-60223
+Comunidade da Terra Preta 1|o|101|-2922|-60946
+Fazenda da Palmeira|o|3288|-22653|-46838
+Alto da Boa Vista I|o|893|-2862|-40066
+Lagoa da Mangabeira|o|893|-2977|-40011
+Lagoa da Volta|o|893|-2825|-40256
+Alto da Tapera|o|830|-4204|-41832
+Alto da Bala|o|1007|-4858|-38354
+Assentamento Lagoa da Terra|o|1007|-4875|-38538
+Lagoa da Franca|o|1953|-10628|-39039
+Alto da Várzea dos Batistas|o|966|-6501|-38667
+Alto da Várzea dos Batistas II|o|966|-6512|-38662
+Parque da Fronteira|l|738|-5310|-42717
+Alto da Cana|o|512|-4130|-44028
+Vila da Usina Olho d'Água|u|1526|-7426|-35257
+Alto da Cruz|o|613|-3846|-45694
+Núcleo da Fazenda Maratá|o|613|-4319|-46231
+Lagoa da Bolacha|o|918|-4307|-38005
+Lagoa da Bolacha I|o|918|-4306|-37995
+Lagoa da Bolacha II|o|918|-4311|-37998
+Lagoa da Joana|o|918|-4316|-37996
+Vila da Paz Choró Beberibe|o|918|-4216|-38224
+Vila da Paz Choró Beberibe I|o|918|-4218|-38222
+Jardim da Luz|o|5472|-17875|-49149
+Condomínio Recanto da Cascata|o|2322|-19748|-45195
+Lagoa da Vaca|o|921|-7501|-38861
+Bairro da Serra|o|3692|-23791|-47575
+Lagoa da Aparecida|o|1860|-11051|-43835
+Lagoa da Onça|o|1860|-11007|-43081
+Lagoa da Serra|o|1860|-10898|-43552
+Sítio Lagoa da Enxada|o|1494|-8712|-37272
+Lagoa da Pedra|o|2134|-14507|-40515
+Lagoa da Onça|o|1852|-11318|-39054
+Lagoa da Pedra|o|1852|-11156|-39025
+Lagoa da Picada|o|1852|-11112|-39015
+Lagoa da Prata|o|2930|-19436|-42434
+Alto da Graça|o|686|-4195|-42618
+Alto da Estrela|o|2194|-12487|-41722
+Lagoa da Porta|o|2194|-12409|-41594
+Alto da Serra|o|2035|-13619|-39982
+Morro da Ameixa|o|3245|-21498|-41220
+Lagoa da Carnaúba|l|1094|-6269|-35423
+Lagoa da Pedra|o|2060|-13791|-41902
+Alto da Lapa|o|4094|-25804|-49653
+Chácaras da Rodovia Ângelo Cavalheiro|o|3841|-21234|-47644
+Lagoa da Serra|a|863|-7530|-42601
+Alto da Serra|o|4048|-25856|-48960
+Senhora da Serra|o|2967|-19454|-46029
+Lagoa da Mata|o|1795|-10243|-37403
+Lagoa da Mata|o|1779|-11362|-37776
+Alto da Fazenda do Campo|l|3198|-22156|-42559
+Lagoa da Porca|o|1023|-3518|-39013
+Lagoa da Porca I|o|1023|-3517|-39019
+Centro da Floresta|o|510|-6235|-44121
+Recanto da Neblina|o|2340|-20134|-44084
+Fazenda da Saudade|o|3246|-21561|-41816
+Fazenda Lagoa da Pedra|o|1908|-10715|-39497
+Lagoa da Espora|o|1908|-10695|-39480
+Lagoa da Pindoba|o|1908|-10709|-39475
+Jardim da Onça|o|1614|-8257|-36185
+Lagoa da Casa - Sítio Aroeiras 1|o|1488|-7829|-35629
+Lagoa da Casa - Sítio Aroeiras 2|o|1488|-7827|-35627
+Lagoa da Casa 1|o|1488|-7827|-35631
+Lagoa da Casa 2|o|1488|-7821|-35630
+Sítio Lagoa da Pedra|o|1004|-7218|-39214
+Comunidade da BR 317 KM 38|o|86|-9004|-67210
+Bairro da Conceição|o|2693|-21688|-45976
+Lagoa da Caatinga|o|2125|-9982|-42557
+Lagoa da Serra|o|1681|-9861|-36781
+Lagoa da Trovoada|o|1681|-9827|-36827
+Lagoa da Extrema 2|o|1618|-7825|-38816
+Núcleo da Indústria Caldatto|l|4366|-26513|-53106

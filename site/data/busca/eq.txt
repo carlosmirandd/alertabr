@@ -1,0 +1,4 @@
+Jardim Equatorial|b|138|2817|-60768|13128
+Jardim Equatorial|b|303|8|-51068|1667
+Equador|b|308|-12|-51136|137
+Equitos|o|1048|-3492|-40195

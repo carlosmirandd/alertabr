@@ -1,0 +1,28 @@
+Residencial Coxipó|b|5219|-15651|-56032|7256
+Coxipó|b|5219|-15628|-56059|5600
+Coxilha|b|4977|-33530|-53372|3263
+Coxipó da Ponte|d|5219|-15606|-56044
+Coxipó do Ouro|d|5219|-15458|-55980
+Coxilha Grande|d|5080|-28222|-50921
+Coxilha Rica|d|4070|-26007|-52805
+Coxilha do Lageado|d|4755|-32058|-53208
+Coxilha Seca|d|5060|-27541|-52209
+Coxilhão|d|4770|-27399|-52621
+Coxilha dos Campos|p|4684|-31467|-52678
+Coxi|q|3164|-18722|-39857
+Coxo|q|1874|-13510|-43368
+Coxilha Negra|q|5005|-31243|-52180
+Coxi|q|3116|-18586|-39740
+Lagoa do Coxo|q|1747|-9629|-36483
+Coxilha da Cruz|i|4643|-30420|-51454
+Coxo|q|600|-2983|-44113
+Coxilha Grande São Pedro|o|5080|-28237|-50936
+Coxilha São José|o|4664|-30598|-53523
+Coxos|o|2143|-10964|-39610
+Coxa|o|910|-7002|-38888
+Coxó|o|1583|-8044|-39836
+Coxilha do Maçarico - Passo São Lucas|o|5016|-29745|-54437
+Coxilhão do Meio|o|4255|-25661|-50239
+Coxo|o|814|-5707|-43042
+Coxilha Bonita|o|3944|-25882|-53638
+Coxilha Bonita|o|4711|-28050|-53893

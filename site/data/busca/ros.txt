@@ -1,0 +1,401 @@
+Santa Rosa de Lima|b|4931|-29991|-51101|34627
+Santa Rosa|b|3222|-22901|-43092|34112
+Vila Rosali|b|3249|-22792|-43376|21723
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Rosa dos Ventos|b|3224|-22748|-43505|13772
+Nova Rosa da Penha|b|3113|-20256|-40383|15075
+Santa Rosa|b|3067|-18882|-48282|11182
+Rosarinho|b|1596|-8032|-34897|7271
+Santa Rosa|b|2309|-19864|-43947|6261
+Santa Rosa|b|1293|-7234|-35906|9464
+Santa Rosa|b|1509|-8295|-35962|9575
+Rosa dos Ventos|b|1110|-5924|-35278|10935
+Santa Rosa|b|3478|-23996|-46282|9549
+Santa Rosa|b|3700|-22687|-47625|6569
+Rosa Maria|b|1817|-10924|-37115|10514
+Roseira de São Sebastião|b|4261|-25528|-49124|5974
+Vila Rosina|b|3368|-23389|-46733|7786
+Roselândia|b|4892|-29644|-51136|5296
+Rosa Elze|b|1817|-10924|-37105|6574
+Vila Santa Rosa|b|3609|-21466|-47019|6243
+Rosa da Penha|b|3113|-20350|-40383|3343
+Santa Rosa|b|5219|-15585|-56125|2566
+Santa Rosa|b|4515|-26254|-51068|7218
+Santa Rosa|b|151|-1729|-48880|3882
+Parque Santa Rosa|b|3191|-21726|-41299|2576
+Santa Rosa|b|1392|-6760|-37788|6690
+Santa Rosa|b|3416|-23891|-46429|4182
+Vila Rosa|b|4892|-29680|-51135|3027
+Roseira|b|3560|-23124|-46809|2157
+Rosário de Fátima|b|3166|-20232|-40272|1979
+Jardim Santa Rosa|b|3125|-20639|-40485|3268
+Rosário|b|1495|-8312|-35017|2615
+Jardim Rosa Garcia II|b|3870|-23366|-47852|3051
+Vila Santa Rosa|b|2309|-19872|-43951|1092
+Vila Roseana Sarney|b|633|-2545|-44079|2165
+Parque Rosário|b|3191|-21774|-41329|1695
+Santa Rosa|b|131|-3354|-64707|3195
+Santa Rosa|b|3903|-23034|-46982|3097
+Rosane|b|3247|-22820|-43055|1211
+Jardim Rosa Garcia|b|3870|-23362|-47855|2336
+Rosário|b|2804|-18579|-46518|2067
+Santa Rosa|b|5047|-29634|-50758|2904
+Santa Rosa|b|3182|-22533|-44169|1799
+Santa Rosa|b|3434|-23646|-46799|1529
+Santa Rosa|b|3353|-22919|-46507|1687
+Rosário|b|913|-7315|-39305|2224
+Jardim do Rosário|b|2630|-18983|-49447|1859
+das Rosas|b|4762|-29636|-51168|2025
+Roseira|b|3181|-22500|-43818|1535
+Roseira|b|3990|-25290|-49129|1095
+Santa Rosa|b|3185|-21132|-41686|1976
+Santa Rosa de Lima|b|4329|-28927|-49454|1460
+Vila Rosa|b|2804|-18612|-46526|1058
+Rosário|b|1485|-8237|-35758|1473
+Vila Rosa|b|4709|-29959|-51634|1794
+Santa Rosa|b|129|-4218|-69931|1232
+Jardim Santa Rosa|b|3393|-21138|-48958|901
+Santa Rosa|b|171|-1355|-48256|1061
+do Rosário|b|4950|-29988|-52386|1313
+Alto do Rosário|b|913|-7318|-39310|921
+Rosário|b|3314|-23191|-46580|643
+Rosa|b|4396|-26843|-52262|1596
+Jardim Santa Rosa|b|5260|-14782|-57274|1374
+Vila Rosa|b|5140|-23666|-54565|1416
+Santa Rosa|b|5201|-16048|-57679|700
+das Rosas|b|4883|-29579|-50901|1131
+Chácara das Rosas|b|3056|-21694|-45263|690
+Santa Rosa|b|996|-3123|-40112|873
+Santa Rosa|b|1453|-7670|-36874|1011
+Rosário|b|2398|-18994|-46316|779
+Vila Rosa|b|4732|-29519|-51996|1042
+Jardim Santa Rosa|b|3870|-23367|-47849|407
+Rosário|b|2765|-19164|-47675|770
+Rosário|b|2851|-20423|-42907|446
+Vila Rosa|b|4737|-29601|-51091|351
+Rosa|b|5018|-30169|-53576|402
+Santa Rosa|b|3105|-19928|-40283|219
+Santa Rosa|b|4700|-28244|-54009|509
+Santa Rosa|b|4828|-29490|-54697|460
+Rosamaria|b|2577|-19474|-46539|354
+Alto do Rosário|b|2720|-19225|-45968|517
+Rossetti|b|4593|-28510|-49312|127
+Santa Rosa|b|882|-5026|-42834|9
+Rosário de Minas|d|2663|-21708|-43619
+Santa Rosa de Lima|d|2743|-16347|-43963
+Rosália|d|3593|-21997|-49977
+Santa Rosa|d|941|-7259|-39355
+Santa Rosa|d|5410|-15089|-47185
+Rosário do Pontal|d|2851|-20342|-42909
+Roseta|d|3666|-22543|-50598
+Roselândia|d|5354|-16863|-49042
+Rosal|d|3185|-20961|-41734
+Rosalândia|d|5540|-16469|-50420
+Rosário|d|1938|-13953|-46198
+Santa Rosa|d|4900|-27864|-53230
+Santa Rosa do Ocoi|d|4264|-25252|-54291
+Santa Rosa dos Dourados|d|2455|-18700|-47166
+Roseiral|d|2751|-19906|-41366
+Rosário|d|1001|-7300|-38983
+Balneário Rosa do Mar|d|4497|-29263|-49671
+Santa Rosa|d|3778|-21289|-48871
+Rosário|d|4633|-28562|-53954
+Rosário do Rio Grande|d|2631|-21236|-44836
+Santa Rosa|d|4691|-30205|-50498
+Rosário|d|1139|-6279|-37777
+Santa Rosa|p|264|-2516|-54853
+Santa Rosa do Mentai|p|264|-2665|-55603
+Santa Rosa|p|3260|-22243|-42775
+Santa Rosa da Meia Ponte|p|5446|-18337|-49611
+Santa Rosa|p|1543|-8452|-35107
+Santa Rosa|p|967|-6318|-39207
+Santa Rosa|p|57|-7667|-72812
+Rosário|p|1041|-5412|-39548
+Rosarial|p|3492|-23667|-47246
+Vila Santa Rosa|p|184|-1184|-47131
+Santa Rosa|p|893|-3123|-40064
+Santa Rosa|p|476|-3089|-43044
+Rosário|p|1994|-11988|-39691
+Santa Rosa dos Teodoros|p|659|-2959|-42384
+Santa Rosa dos Thomaz|p|659|-2947|-42372
+Santa Rosa|p|2086|-10215|-39464
+Santa Rosa|p|2319|-21196|-45570
+Rose|p|2168|-11210|-39357
+Santa Rosa|p|656|-5991|-44802
+Vila Santa Rosa|p|211|-4520|-49406
+Rosa|q|303|232|-51101
+Rosa Benta|p|2088|-11564|-40829
+Rosário|p|483|-3636|-45770
+Roseira II|n|3560|-23122|-46808
+Vila Santa Rosa|p|207|-1930|-47345
+Santa Rosa|i|934|-3694|-38789
+Santa Rosa 2|i|934|-3691|-38783
+Santa Rosa I|i|934|-3654|-38766
+Santa Rosa IV|i|934|-3641|-38777
+Roseira|p|1840|-14637|-40715
+Centro da Rosa|p|457|-3816|-45848
+Chácara das Rosas|q|4685|-29918|-51168
+Santa Rosa|p|163|-2303|-47832
+Rosarinho|p|2146|-12480|-39742
+Santa Rosa|p|1623|-7818|-39149
+Centro do Rosa|p|525|-5124|-44333
+Santa Rosa|p|1536|-9260|-36934
+Santa Rosa|p|1654|-9361|-35556
+Rosário|p|1909|-10080|-38996
+Rosário|p|1867|-11523|-39119
+Santa Rosa|p|1942|-12255|-44351
+Santa Rosa|p|528|-5341|-43886
+Alto do Rosário|p|1947|-13716|-41739
+Santa Rosa|p|468|-2843|-44080
+Rosápolis|p|896|-3622|-40521
+Santa Rosa|p|498|-4645|-44335
+Roseira|n|3611|-22318|-46856
+Centro do Rosa|p|526|-5118|-44340
+Rosa de Luxemburgo|n|3907|-23576|-47490
+Santa Rosa / Independência|p|3240|-22075|-43501
+Roseirinha|p|3091|-22421|-45097
+Jardim Santa Rosa|n|3753|-23687|-46397
+Rosa Vermelha|i|109|-3285|-60552
+Rosiléia Cinta Laiga / Paibi|i|21|-11502|-60436
+Rosanela|p|3442|-22574|-52472
+Santa Rosa|n|3063|-21085|-42983
+Morro das Rosas|p|2054|-13322|-40254
+Chácara Roseirinha|n|3363|-23078|-45727
+Roseira|n|3587|-23378|-46613
+Vila Rosa|n|3587|-23310|-46583
+Santa Rosa|p|51|-10197|-62019
+Santa Rosa|q|593|-2776|-45232
+Santa Rosa|i|475|-5666|-45492
+Santa Rosa|q|4975|-27866|-54476
+Santa Rosa|p|857|-4112|-41185
+Rosário|p|719|-3586|-41796
+Rosalina|q|4329|-28930|-49479
+Condomínio Santa Rosa|n|5535|-16209|-48304
+Rosalinda|i|533|-5820|-45976
+Rosa de Saron|q|284|-2285|-48163
+Santa Rosa|n|1929|-11507|-39332
+São Rosário|q|153|-1919|-48197
+Santa Rosa|q|541|-3280|-44410
+Comunidade Santa Rosa|i|125|1465|-68286
+Santa Rosa|i|125|866|-69133
+Santa Rosa (Japú)|i|125|409|-69377
+Santa Rosa II|i|125|-223|-66816
+Santa Rosa da Vigia|n|291|-961|-48089
+Santa Rosa|q|662|-3208|-45005
+Santa Rosa I|q|662|-3019|-45202
+Santa Rosa|i|108|-8061|-66174
+Santa Rosa|q|621|-2816|-45072
+Comunidade do Rosarinho|i|80|-3654|-59063
+Rosarinho|i|80|-3432|-59267
+Santa Rosa|q|661|-3618|-43719
+Santa Rosa ou Guajará|i|70|-10421|-69653
+Rosário|q|611|-2355|-45401
+Rosa|q|657|-1889|-45447
+Santa Rosa|q|657|-1890|-45446
+Santa Rosa|q|616|-3140|-44410
+Santa Rosa dos Pretos|q|616|-3144|-44327
+Santa Rosa|n|2036|-10096|-39868
+Santa Rosa|q|589|-3269|-45197
+Santa Rosa|p|832|-6980|-43940
+Santa Rosa|q|513|-1824|-44880
+Santa Rosa|q|664|-3686|-44907
+Santa Rosa|i|1528|-8594|-38577
+Santa Rosa|q|467|-3450|-44773
+Santa Rosa do Ermírio|n|1804|-9999|-37754
+Rosa Machado|n|3231|-22559|-43816
+Santa Rosa|i|1537|-8607|-37437
+Sítio Santa Rosa|i|116|-3777|-58920
+Santa Rosa|n|884|-8276|-44569
+Santa Rosa|n|1674|-9643|-36757
+Rosário|q|256|-863|-48646
+Santa Rosa de Lima|n|3144|-21115|-41268
+Santa Rosa 2|q|643|-2854|-44947
+Santa Rosa|q|643|-2862|-44938
+Santa Rosa|q|636|-4364|-44532
+Santa Rosa 2|q|562|-3577|-43321
+Santa Rosa|q|562|-3580|-43330
+Rosário|q|471|-1687|-45057
+Santa Rosa|q|471|-1623|-44969
+Santa Rosa|q|494|-3513|-45086
+Santa Rosa|i|5202|-14362|-53043
+Comunidade Roseli Nunes|o|5569|-15574|-47513
+Santa Rosa / Cruzeiro|n|3220|-21043|-42015
+Santa Rosa|q|1640|-7850|-38060
+Santa Rosa|q|2073|-10804|-44079
+Santa Rosa|q|569|-2130|-44782
+Santa Rosa|n|1701|-9586|-36320
+Rosendo|q|2092|-11977|-41616
+Condomínio Sítio Roseiral|n|2868|-19500|-44128
+Roseiral|n|2868|-19501|-44128
+Santa Rosa 2|q|468|-2851|-44086
+Rosário|q|3090|-16826|-42383
+Rosário de Baixo|q|3090|-16826|-42372
+Rosário de Cima|q|3090|-16812|-42379
+Roseira Velha|n|3764|-22891|-45287
+Jardim Rosa Helena|n|3497|-23213|-46159
+Rosário|q|647|-1701|-45056
+Vila Santa Rosa (Itaroquem)|n|4982|-28492|-55330
+Bairro da Roseira I|n|3410|-20468|-49850
+Roseli Nunes|a|1784|-10857|-37670
+Santa Rosa|n|3509|-20695|-49394
+Santa Rosa|q|1272|-7223|-36241
+Rosário|a|1103|-5660|-35339
+Santa Rosa|n|1542|-7699|-37494
+Santa Rosa|q|2541|-18064|-41942
+Rosa de Luxemburgo|a|1770|-11105|-37344
+Roseli Nunes|a|1770|-11250|-37359
+Condomínio Santa Rosa|n|5462|-15525|-50710
+Santa Rosa do Jardim|a|659|-2867|-42254
+Rosalândia do Tocantins|n|394|-10577|-49014
+Santa Rosa|o|3191|-21415|-41283
+Rosely|a|1681|-9739|-36857
+Vila Roseli Nunes|a|484|-4810|-46894
+Santa Rosa II|l|967|-6317|-39206
+Santa Rosa|n|4649|-27679|-53310
+Santa Rosa|o|3066|-19659|-47822
+Roseira de Campo Largo 1|o|4261|-25700|-49209
+Roseira de Campo Largo 2|o|4261|-25716|-49177
+Roseira de Campo Largo 3|o|4261|-25703|-49200
+Roseira de Campo Largo 4|o|4261|-25706|-49188
+Rosa e Silva|a|1632|-8770|-35259
+Roseiras|o|2490|-20238|-44776
+Rosely Nunes|a|2005|-12930|-41152
+Fazenda Santa Rosa|o|3353|-23016|-46574
+Santa Rosa 2|o|3260|-22246|-42765
+Rosário|o|501|-4918|-43281
+Santa Rosa|o|501|-5064|-43455
+Santa Rosa (Córrego das Posses)|a|2610|-17324|-41640
+Chácara Santa Rosa|o|3077|-21585|-45407
+Santa Rosa 2|l|1084|-5732|-37758
+Rosário|o|4648|-29058|-51543
+Comunidade Rosarinho|o|109|-3223|-60767
+Assentamento Rosa Luxemburgo|o|1817|-10891|-37238
+Assentamento Rosa Luxemburgo II|o|1817|-10890|-37238
+Rosas|o|2680|-21295|-45061
+Santa Rosa I|o|967|-6315|-39207
+Santa Rosa III|o|967|-6319|-39195
+Santa Rosa IV|o|967|-6319|-39200
+Santa Rosa IX|o|967|-6310|-39230
+Santa Rosa V|o|967|-6318|-39201
+Santa Rosa VI|o|967|-6310|-39222
+Santa Rosa VII|o|967|-6310|-39225
+Santa Rosa VIII|o|967|-6311|-39219
+Santa Rosa X|o|967|-6310|-39233
+Santa Rosa XI|o|967|-6311|-39234
+Santa Rosa XII|o|967|-6313|-39234
+Sítio Santa Rosa|o|1064|-3656|-40999
+Rosário|o|2201|-11717|-39058
+Santa Rosa|o|5535|-16210|-48313
+Rosado|a|1186|-5006|-36836
+Santa Rosa II|o|476|-3084|-43045
+Santa Rosa|o|1588|-8414|-36757
+Rosa Mendes|l|3696|-22774|-46549
+Santa Rosa|o|613|-4044|-45671
+Fazenda Santa Rosa|o|294|-7035|-50092
+Roseira|o|3692|-23733|-47490
+Roseiral|o|3692|-23745|-47571
+Rosílio|o|920|-5009|-39663
+Santa Rosa|o|686|-4286|-42455
+Comunidade do Rosarinho 1|o|80|-3660|-59071
+Santa Rosa|o|611|-2363|-45471
+Fazenda Santa Rosa|o|971|-4414|-40669
+Roseiras|o|2938|-22217|-45626
+Rosário|o|1779|-11258|-37758
+Santa Rosa|o|1073|-6858|-39455
+Santa Rosa I|o|1073|-6859|-39459
+Santa Rosa II|o|1073|-6860|-39459
+Fazenda Rosário|o|3465|-20424|-48235
+Povoado Santa Rosa|o|637|-4004|-44478
+Vila Rosário|o|608|-2901|-44264
+Comunidade Rosa Mística|o|230|-7708|-55208
+Santa Rosa II|o|656|-5956|-44705
+Povoado Vila Roseana Sarney|o|624|-5676|-44245
+Lagoa da Rosa|o|2178|-12936|-44656
+Sítio Rosário|o|1024|-3448|-39144
+Fazenda Santa Rosa|o|3828|-23921|-48023
+Vila Rosa|o|1025|-6237|-40688
+Roseno|o|1059|-5537|-38010
+Santa Rosa|o|785|-3308|-41440
+Roseira|o|4221|-26040|-49752
+Santa Rosa|o|3228|-22348|-43489
+Rosas|o|2358|-22628|-46109
+Roseta|o|2358|-22659|-46100
+Roseira|o|3100|-20872|-41532
+Santa Rosa|o|466|-4907|-45979
+Santa Rosa I|o|996|-3123|-40113
+Povoado Santa Rosa|o|535|-2761|-43508
+Fazenda Santa Rosa|o|1674|-9640|-36748
+Fazenda Santa Rosa|o|1708|-9223|-35845
+Condomínio Rosa de Saron|o|4244|-25391|-54407
+Comunidade Santa Rosa|o|118|-5285|-60614
+Santa Rosinha|o|588|-3052|-45388
+Vila Rosa|o|2344|-15570|-46717
+Bairro Roseiras|o|3296|-24455|-48855
+Assentamento Rosa de Saron|o|3357|-22475|-47989
+Santa Rosa|o|2971|-15820|-44126
+Fazenda Rosanela|o|3873|-22557|-52412
+Santa Rosa|o|3417|-22960|-44818
+Sítio Santa Rosa|o|1703|-9084|-37707
+Comunidade Rosa Mística|o|2487|-20635|-42146
+Roseira|o|2362|-21716|-46309
+Santa Rosa|o|591|-4367|-44232
+Vila Rosa|o|938|-4335|-38526
+Vila Rosa I|o|938|-4337|-38526
+Santa Rosa|o|1038|-5691|-40689
+Santa Rosa I|o|1038|-5693|-40702
+Santa Rosa II|o|1038|-5696|-40691
+Santa Rosa|o|4288|-24474|-50485
+Santa Rosa|o|1926|-14049|-44469
+Rosetinha|o|2297|-21971|-44836
+Fazenda Santa Rosália|o|2824|-19409|-46860
+Fazenda Santa Rosália 2|o|2824|-19409|-46860
+Santa Rosa|o|565|-3676|-44606
+Santa Rosa|o|602|-2582|-45373
+Rosa Gomes|o|2685|-21848|-43944
+Santa Rosa|o|583|-6250|-43785
+Santa Rosa|o|596|-4816|-44812
+Fazenda Santa Rosa|o|1654|-9358|-35565
+Fazenda Rosali|o|3546|-24648|-48006
+Santa Rosa|o|113|-3216|-64592
+Vila Rosa|o|4947|-29709|-53309
+Santa Rosa|o|4455|-28453|-49417
+Rosa|o|573|-3383|-43745
+Santa Rosa de Cima|o|1279|-6305|-37493
+Fazenda Santa Rosa|o|2204|-13141|-43592
+Santa Rosa|o|1560|-8771|-36110
+Santa Rosa|o|1992|-12289|-39242
+Santa Rosa|o|309|1128|-50473
+Rosas|o|2671|-20868|-43977
+Santa Rosa|o|3143|-19405|-40616
+Rosolem|o|3857|-23425|-49420
+Santa Rosa|o|1265|-6755|-36084
+Loteamento Santa Rosa|o|4214|-23355|-49761
+Rosas|o|2466|-20735|-45579
+Fazenda Santa Rosa|o|3910|-23019|-49715
+Fazenda Santa Rosa|o|962|-4751|-38534
+Vila Santa Rosa|o|556|-6856|-45178
+Centro do Rosa|o|530|-3348|-46259
+Rosilândia|o|530|-3373|-45665
+Santa Rosa|o|1832|-13541|-42036
+Santa Rosa de Baixo|o|1832|-13549|-42034
+Vila Rosa|o|3072|-20302|-42684
+Rosa Verde|o|2532|-20699|-42316
+Roseira|o|2276|-19556|-42988
+Roseira|o|3091|-22385|-45148
+Vila Rosa|o|4517|-29171|-49977
+Rosário|o|1036|-7009|-40092
+Sítio Rosilha|o|1324|-7637|-35807
+Santa Rosa|o|2087|-11786|-42865
+Rosário|o|2477|-22506|-45221
+Santa Rosa|o|1904|-11887|-39117
+Rosários|o|3054|-22683|-46353
+Sítio Rosilho|o|1595|-7751|-37801
+Roseira|o|2301|-21729|-46348
+Fazenda Santa Rosa|o|1864|-14105|-39571
+Roseiras|o|2713|-18423|-43033
+Rosendinho|o|2984|-18277|-42102
+Rosetinha|o|2484|-20463|-43260
+Fazenda Santa Rosa|o|3277|-20468|-49068
+Fazenda Roseira|o|4674|-28725|-51180
+Roseira|o|2386|-20927|-43713
+Rosas|o|2798|-19358|-43130

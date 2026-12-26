@@ -1,0 +1,79 @@
+Moreninha|b|5122|-20555|-54574|24494
+Moreira|b|3607|-20809|-49517|5522
+Moreiras|b|894|-6106|-39445|3459
+Morro do Moreno|b|3175|-22987|-44232|1820
+Jardim Moreschi, Jardim Carolina e Alto da Boa Vista|b|4120|-23404|-51953|675
+Setor Vila Morena|b|5514|-14099|-46369|1023
+Morena|b|78|-7197|-59895|1103
+Jardim Moreschi|b|3393|-21134|-48955|518
+Moreira|b|5062|-29486|-50805|174
+Moreira César|d|3694|-22918|-45362
+Morello|d|3123|-19141|-40468
+Moreira|p|1716|-9456|-36609
+Moreira 2|p|1716|-9474|-36616
+Morena|p|1952|-11745|-38115
+Centro dos Morenos|p|665|-4284|-45201
+Moreira|p|2082|-11400|-40452
+Moreira|p|1035|-7565|-39073
+Morenos|p|892|-4162|-38662
+Condomínio Moretti|n|3553|-22324|-48605
+Jardim Moreira|n|3622|-22935|-47286
+Moreira 1|q|541|-3472|-44348
+Moreira 2|q|541|-3473|-44349
+Moreira|q|541|-3404|-44350
+Moreiras|n|3586|-23476|-47198
+Moreiras / Residencial Capua|n|3586|-23492|-47198
+More|i|5270|-10592|-53429
+Vila dos Morenos|n|5068|-29865|-51459
+Cidade Morena|i|5195|-10579|-59383
+Moreninha|n|4234|-24960|-54260
+Moreira|i|5153|-20252|-56359
+Morenos|q|1998|-12310|-41580
+Moreira de Baixo|q|1650|-9307|-37863
+Vila Moreira|n|2717|-20285|-42325
+Moreré|q|1894|-13612|-38908
+Morena|i|5224|-11933|-53553
+Loteamento Praia Morena|n|3301|-23210|-49139
+Morenos|q|699|-9250|-42878
+Moreiras|q|2886|-20825|-43550
+Moreira 3|l|1716|-9462|-36614
+Fazenda Morena|o|1865|-11767|-45726
+Moreno|a|2105|-12776|-41165
+Lagoa dos Moreiras|o|967|-6479|-39317
+Moreiras|o|2805|-19072|-47174
+Moreira|o|2782|-20611|-43491
+Moreira|l|877|-7890|-41809
+Fazenda Moreno|o|1440|-7067|-35161
+Moreira|o|977|-3747|-39442
+Moreira dos Angicos|o|999|-7316|-38809
+Bairro Moreira|o|3384|-23907|-48471
+Lagoa do Moreira|o|980|-2935|-39877
+Morena|o|1781|-10971|-37377
+Moreira|o|984|-6035|-38663
+Moreira I|o|984|-6040|-38664
+Moreira II|o|984|-6046|-38665
+Moreira III|o|984|-6026|-38667
+Moreira IV|o|984|-6027|-38662
+Moreira V|o|984|-6031|-38662
+Moreira VI|o|984|-6029|-38666
+Moreira|o|2135|-12318|-38235
+Moreiras|o|2387|-20971|-43739
+Moreira|o|2297|-22004|-44872
+Moreira I|o|1035|-7565|-39064
+Moreira|o|1069|-3733|-39425
+Moreira I|o|1069|-3728|-39421
+Moreira II|o|1069|-3744|-39441
+Moreira III|o|1069|-3741|-39438
+Moreira IV|o|1069|-3746|-39444
+Moreira V|o|1069|-3737|-39436
+Bairro dos Morettis 1|o|3555|-22937|-46267
+Bairro dos Morettis 2|o|3555|-22942|-46266
+Moreira|o|1011|-4354|-39005
+Moreira|o|2157|-13112|-42255
+Moreira|o|742|-8627|-42122
+Moreira|o|3091|-22290|-45132
+Moreira|o|2067|-14598|-41549
+Moreira|o|2305|-20321|-43010
+Moreira|o|2886|-20872|-43469
+Moremba de Baixo|o|2372|-20952|-45136
+Moreiras|o|2936|-21643|-43907

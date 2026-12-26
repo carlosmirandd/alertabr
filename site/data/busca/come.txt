@@ -1,0 +1,20 @@
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Comendador Soares|b|3224|-22744|-43487|23431
+Comercial Norte|b|1267|-7150|-34920|8522
+Comerciário|b|4385|-28688|-49364|5807
+Vila dos Comerciários|b|4164|-25570|-48566|6428
+Comercial|b|308|-50|-51180|6811
+Setor Comercial|b|5306|-11855|-55508|3883
+Comércio|b|2162|-12963|-38507|971
+Comercial|b|3237|-22466|-44445|1405
+Comendador Travassos|b|1816|-10783|-37054|2625
+Centro Comercial|b|5262|-14663|-52356|1572
+Comendador Ananias Arruda|b|917|-4316|-38884|1217
+Centro Comercial Pinheiros|b|4486|-27504|-50113|1452
+Comercial|b|208|-4275|-55983|674
+Comendador Venâncio|d|3207|-21181|-42104
+Comércio|d|1928|-12844|-39225
+Comendador Rafael|n|3167|-19164|-40192
+Comércio|l|310|-923|-52065
+Vila Come e Deita|o|3072|-20296|-42694
+Come Calado|o|2809|-17446|-41125

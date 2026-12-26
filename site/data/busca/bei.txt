@@ -1,0 +1,157 @@
+Beiru / Tancredo Neves|b|2162|-12946|-38448|38329
+Beira-Linha|b|2309|-19837|-43896|3836
+Beira Mar|b|3836|-23959|-46405|7536
+Beirol|b|303|16|-51065|6591
+Beija Flor|b|2309|-19836|-43869|1881
+Beira Rio|b|882|-5110|-42774|2348
+Beira Rio|b|19|-11739|-61772|4746
+Beira Rio|b|3475|-22794|-45183|2888
+Jardim Beira Rio|b|3237|-22473|-44499|1586
+Beira-Rio|b|3209|-22629|-43663|1245
+Beira Rio|b|4709|-29950|-51625|1738
+Beija Flor|b|5259|-13836|-56093|1015
+Beira Rio|b|82|-2807|-57066|1158
+Beira Rio|b|917|-4320|-38886|989
+Beira Rio|b|933|-4645|-40203|1294
+Beira Rio|b|4737|-29594|-51094|841
+Beira Rio|b|960|-4411|-40399|916
+Beira Rio|b|4412|-26499|-48994|629
+Beira Rio|b|973|-5810|-38315|952
+Beira Rio|b|1757|-10913|-37040|631
+Beira Rio|b|4563|-28330|-49176|878
+Beira Rio|b|883|-4585|-42870|574
+Beira Rio|b|905|-4745|-40830|920
+Beira Rio|b|58|-11019|-68742|725
+Beira Rio|b|4568|-26928|-53008|711
+Beira Rio|b|5185|-17314|-53212|553
+Beira-Rio|b|5128|-18995|-57649|296
+Beira Rio|b|15|-11693|-61180|391
+Parque Beija Flor|b|5155|-23066|-54188|267
+Beira Rio|b|4535|-26987|-50015|484
+Beira Rio|b|982|-5614|-38760|261
+Beira Rio|b|2996|-16367|-45066|274
+Beira Rio|b|4728|-31008|-52050|269
+Beira Mar|b|785|-2879|-41662|159
+Beira Rio|b|1209|-6453|-36877|163
+Beira Rio|b|731|-10446|-45164|65
+Beira Rio|d|2963|-18180|-45252
+Beira do Taí|p|3191|-21821|-41157
+Beiru|q|2162|-12944|-38443
+Sítio Beirada|p|903|-4526|-37732
+Beira Mar|p|1588|-8500|-36659
+Beira Mar|p|195|-742|-47930
+Beijarana|i|16|-9236|-64221
+Beira do Rio|p|2088|-11589|-40790
+Beira Rio|p|2258|-21710|-42730
+Beira Mar|p|217|-715|-47583
+Condomínio Beira d'Água|n|3570|-22690|-47386
+Recanto Beira Rio|n|3570|-22714|-47468
+Beija-Flor|p|1873|-12482|-40642
+Beija-Flor|p|3052|-21133|-43084
+Beira Rio|n|3780|-22737|-47453
+Loteamento Beira Rio e Porta do Sol|n|3539|-23414|-47210
+Chácaras Beira do Rio|n|3774|-23156|-47380
+Beira Rio|q|3164|-18675|-40065
+Condomínio Beija-Flor|n|3534|-22941|-46727
+Recanto Beira-Rio|n|3534|-22978|-46734
+Beija Flor|i|102|-2918|-59323
+Beija Flor IV|i|102|-2937|-59440
+Beira Córregos|n|2513|-19782|-44225
+Beira Rio|i|475|-5681|-45535
+Beira Rio|q|1874|-13247|-43420
+Morro do Beija Flor|i|125|109|-69934
+Beija-Flor|p|2961|-18966|-42318
+Beira Rio|i|460|-5001|-46689
+Beira Rio Zutiua|i|460|-5303|-46364
+Beira Rio|i|5239|-10905|-57547
+Beija Flor|i|95|-7010|-69711
+Beira Rio|n|1762|-9642|-37785
+Beira Lago|q|589|-3296|-45177
+Beira Rio Horehusikro|i|5282|-11608|-52961
+Beira Campo|q|467|-3489|-44656
+Beira Rio|q|570|-3499|-45245
+Beija Flor 2|i|122|-2692|-59696
+Beija Flor II|i|122|-2792|-59633
+Beija Flor III|i|122|-2641|-59485
+Beirajuba|q|163|-2055|-47744
+Beira Rio|i|1009|-3239|-40132
+Beira do Fanado|q|2726|-17145|-42632
+Beira Campo|q|5026|-27985|-52905
+Beija-Flor|n|2634|-19566|-43882
+Condomínio Beira Rio|n|3601|-20156|-48071
+Beira Rio|i|5200|-11278|-58319
+Beija Flor|i|145|3594|-59881
+Recanto do Beija Flor|o|5569|-15852|-48207
+Condomínio Beira Rio|n|4286|-22640|-52710
+Recanto Beira Rio|n|2621|-19891|-49543
+Beira do Ypijona|i|297|966|-52474
+Beira Rio|n|3840|-21333|-47471
+Beira-Linha|n|2841|-21673|-42357
+Beiradão|i|106|-2855|-65845
+Beira Rio|q|2312|-16950|-42463
+Beira Capivari|q|2420|-17019|-42529
+Residencial Beira Rio|n|3804|-20831|-50547
+Beija Flor|i|68|-9161|-70186
+Jardim Beira Rio|n|3769|-21362|-49480
+Beira de Costa|q|472|-2765|-44638
+Condomínio Beira Rio|n|4066|-22576|-51957
+Beira da Mata|i|5301|-14463|-53450
+Condomínio Beira Rio|o|3067|-18889|-48046
+Beira Córrego|q|2348|-19520|-44461
+Beira Córrego|q|2537|-19483|-44547
+Bairro Beijamin Constant|n|4628|-31464|-52394
+Beija-Flor|o|3610|-23425|-46156
+Beiradão|u|239|-3339|-46875
+Comunidade Beira-Linha|n|2518|-21734|-42451
+Beiradão|l|223|-2223|-48776
+Chácaras Beira Rio|o|2490|-20156|-44819
+Beira Rio|a|1873|-12995|-40579
+Beira Rio|o|1865|-12079|-44957
+Beira Rio|o|2039|-14016|-40039
+Beira Sol|o|995|-4091|-38942
+Beira Rio|a|2105|-12814|-41161
+Beira Rio|o|1969|-14164|-42648
+Beira Rio|a|1292|-7888|-36860
+Setor Chácaras Beira Rio Corda|o|475|-5561|-45254
+Sítio Beirada I|o|903|-4531|-37733
+Beira Rio|o|1916|-9374|-40832
+Beira Rio|l|3763|-22524|-53001
+Beira Rio|o|3187|-22571|-42853
+Beira-Chão|l|3205|-21387|-41692
+Vila Beira Rio|o|1440|-7159|-35221
+Beijuí|o|673|-4983|-42600
+Assentamento Beingard|o|1609|-8636|-40064
+Beira Serra|o|2340|-20242|-43982
+Comunidade Beira Rio|o|5270|-10221|-54971
+Beira Rio|o|2135|-12375|-38249
+Beira do Campo 2|o|513|-1810|-44880
+Beira Rio|o|2426|-20464|-44888
+Beira Rio|o|2904|-20008|-47425
+Beira da Pista|o|2357|-22740|-46136
+Beira do Rio|o|5048|-29707|-51955
+Assentamento Beira Rio|o|1565|-9034|-40224
+Beira do Rio|o|2051|-13204|-39368
+Beira do Campo|o|480|-2426|-44820
+Beira-Rio|o|2620|-16581|-41536
+Beira Rio - Manga de Baixo|o|1482|-8765|-38855
+Sítio Beira Rio|o|3603|-24268|-47450
+Beira do Lago|o|585|-2774|-42658
+Sítio Beira de Rio|o|1671|-8861|-35806
+Beira do Rio|o|1871|-11658|-38790
+Condomínio Beira Rio|o|2710|-19517|-45005
+Beira do Campo|o|537|-3665|-45061
+Beira Rio|o|576|-2934|-45670
+Beira Rio|o|1939|-11797|-44419
+Vila Beira Rio|o|2095|-12333|-43289
+Beira da Lagoa|o|816|-10257|-44650
+Residencial Beira Rio I|o|4196|-22896|-50954
+Beirigos|o|3002|-20313|-45037
+Beira de Cerca|o|1904|-11865|-39176
+Beira Rio|o|607|-5952|-47427
+Beira Rio|o|2998|-22104|-45781
+Beira Rio|o|810|-7336|-40925
+Beira Lago|o|2593|-19064|-47945
+Beija-Flor de Baixo|o|1802|-10588|-37707
+Beija-Flor de Cima|o|1802|-10589|-37719
+Beira Rio|o|777|-9200|-43112
+Residencial Beira Rio|o|2777|-19770|-44808

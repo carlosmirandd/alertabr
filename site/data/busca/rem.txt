@@ -1,0 +1,70 @@
+Remédios|b|3654|-23519|-46756|4990
+Remédios II|b|308|-52|-51164|3952
+Remédios I|b|308|-48|-51163|3938
+Remonta|b|2663|-21696|-43388|2218
+Vila Remor|b|4446|-27178|-51545|1490
+Remanso|b|4030|-25595|-54528|461
+Alto do Remédio|b|1107|-6412|-36800|248
+Remanso|b|117|-2626|-60936|147
+Remédios|d|2108|-12794|-42214
+Bairro dos Remédios|p|3824|-22921|-45920
+Remanso|p|533|-5745|-45991
+Remanso|p|2642|-15690|-44567
+Sítio dos Remédios 1|p|1485|-8195|-35813
+Remanso|p|659|-2864|-42289
+Vila dos Remédios|p|177|-3559|-49464
+Remanso|p|465|-2998|-41848
+Remela|p|1951|-12308|-37906
+Remanso|p|147|-1387|-61731
+Vila dos Remédios|p|266|-1089|-48193
+Remanso 2|n|3411|-23637|-47050
+Remanso Azul/São José|n|3285|-22749|-47250
+Comunidade Novo Remanso|n|102|-3209|-59024
+Remanso|i|475|-5660|-45503
+Remansinho|q|2642|-15690|-44567
+Novo Remanso|i|114|-3739|-57022
+Remanso 2|n|3900|-23634|-47040
+do Remanso|i|80|-3695|-59108
+Remanescente da Ilha de Marambaia|q|3214|-23050|-43977
+Remanso|q|1609|-8794|-39827
+Remanso do Limão|i|59|-9667|-71395
+Fazenda Remanso 2|q|1496|-8575|-39477
+Remédios|q|453|-2432|-44521
+Remanso|i|2608|-14999|-44008
+Remansinho|i|79|-5966|-70620
+Fazenda Remanso 3|q|1577|-8569|-39488
+Fazenda Remanso|q|1577|-8578|-39480
+Remanso|q|1841|-12795|-41329
+Remanescente Rio do Meio|q|4073|-24922|-50855
+Remanso|q|2058|-12664|-41331
+Remanso|q|1759|-10430|-36470
+Remi Soares|a|475|-5474|-45100
+Remanso|q|598|-1975|-44653
+Remetedeira 2|a|1735|-9388|-37288
+Remansinho|l|465|-3009|-41849
+Remédio|a|1235|-5936|-37847
+Remissão|o|1064|-3704|-41069
+Remissão I|o|1064|-3697|-41068
+Remissão II|o|1064|-3680|-41067
+Sítio dos Remédios 2|o|1485|-8178|-35819
+Sítio dos Remédios 3|o|1485|-8160|-35804
+Remetedeira|o|1735|-9379|-37304
+Comunidade do Remanso|o|80|-3699|-59110
+Sítio Remenda|o|1488|-7815|-35592
+Comunidade Remanso|o|86|-9086|-68343
+Vila Remanso Grande Dois|o|126|-3741|-68901
+Remanso das Cobras|o|2178|-12519|-45236
+Remanso|o|919|-3132|-40378
+Comunidade Remanso|o|97|-2494|-66064
+Remédio|o|968|-5283|-40422
+Remendo|o|1684|-10232|-36664
+Sítio Remanso|o|2399|-21010|-46137
+São Remo|o|3603|-24028|-47259
+Bairro Remedinho dos Prazeres|o|3667|-23600|-45652
+Remanso|o|675|-6499|-42862
+Remanga|o|1977|-11732|-41973
+Fazenda Remanso|o|2202|-11395|-40204
+Remanso|o|2155|-13879|-41514
+Remédio|o|1484|-8353|-38140
+Bairro dos Remédios|o|3629|-23462|-45479
+Remanso do Fogo|o|2915|-16685|-45240

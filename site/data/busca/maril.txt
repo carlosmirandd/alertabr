@@ -1,0 +1,15 @@
+Jardim Marilândia|b|3173|-20358|-40348|6545
+Marilândia|b|2309|-19997|-44048|1297
+Mariluz|b|4809|-29926|-50104|2817
+Jardim Marília|b|5275|-15229|-59313|1996
+Marilene|b|4680|-29686|-52797|1333
+Jardim Marilú|b|3182|-22578|-44182|663
+Mariluz Norte|b|4809|-29913|-50098|855
+Mariluz C|b|4809|-29918|-50099|592
+Marilândia|d|2622|-20365|-44928
+Marilu|d|4065|-24419|-52204
+Jardim Marilda|n|3829|-23798|-46688
+Marilândia|p|321|-12986|-49591
+Bairro Marilândia|n|262|-1351|-47592
+Marilândia|n|3306|-21945|-48892
+Marilopes|o|1784|-10931|-37612

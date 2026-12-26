@@ -1,0 +1,157 @@
+Alto da Balança|b|949|-3765|-38513|10407
+Balneário de Carapebus|b|3166|-20221|-40211|8304
+Balneário|b|4398|-27580|-48582|5674
+Balneário Ponta da Fruta|b|3173|-20510|-40373|5166
+Praia da Baleia|b|3166|-20174|-40191|4660
+Baldeador|b|3222|-22876|-43063|4335
+Balneário|b|3175|-23000|-44307|3017
+Balneário das Conchas|b|3252|-22827|-42152|3009
+Balneário São Pedro 2|b|3252|-22831|-42133|2365
+Baltar|b|4991|-30339|-54308|2314
+Balneário São Pedro|b|3252|-22836|-42130|1759
+Baleia|b|3833|-23763|-45670|1622
+Balneária|b|3811|-23772|-46545|602
+Baleia|b|3252|-22880|-42125|690
+Balduíno|b|2371|-18718|-49205|886
+Balneário Pratas|b|4550|-27078|-53053|737
+Balneário Tropical|b|3677|-22763|-47176|264
+Balneário da Praia de João Francisco de Paula|b|3236|-22206|-41478|371
+Balneário Caverá|b|4611|-29816|-55770|200
+Balneário Laguna Internacional|b|4452|-28455|-48773|121
+Baleia|b|2309|-19934|-43893|5
+Baleia|d|978|-3149|-39440
+Balneário Morro dos Conventos|d|4329|-28941|-49374
+Baltazar|d|3244|-21582|-42142
+Balseiros|d|972|-4670|-40794
+Baluarte|d|2125|-9476|-43542
+Balbina|d|121|-1935|-59422
+Bálsamo|d|5166|-20388|-53944
+Balneário Rosa do Mar|d|4497|-29263|-49671
+Balanços|d|1284|-6995|-38748
+Balanças|d|987|-7737|-39049
+Baliza|d|4782|-27605|-52166
+Balaio|p|1852|-11360|-39067
+Alto dos Balbinos|p|1681|-9798|-36802
+Balança|p|1681|-9757|-36875
+Bálsamo|p|3060|-18491|-49012
+Balandro|p|480|-2456|-44772
+Jardim da Balsa II|n|3285|-22701|-47382
+Baliza|p|2941|-21021|-45008
+Bálsamo|n|1652|-9821|-36597
+Condomínio Balneário Esmeralda|n|5090|-30325|-50922
+Baldum|p|1126|-5558|-36874
+Bálsamo da Linha 1|p|1553|-8713|-35781
+Balneário Água Limpa|n|2763|-20217|-43959
+Balneário São Lourenço|n|4666|-30012|-53007
+Balança 1|i|924|-4424|-39097
+Balança 2|i|924|-4420|-39090
+Balbino|n|931|-4022|-38221
+Balneário Tropical|n|3338|-23752|-45839
+Balaeiro|q|2642|-15611|-44460
+Balaio|i|125|389|-66649
+Balneário Guaratiba|n|2139|-17420|-39204
+Balneário Adriana|n|3788|-20242|-50986
+Balneário João Ferreira|n|4950|-29983|-52339
+Balneário Santa Vitória|n|4950|-29997|-52386
+Balieiro|q|165|-2795|-49976
+Balneário Reino dos Lagos|n|2850|-19204|-45033
+Balneário Verde Rio/ Condomínio Valença|n|3325|-22145|-48749
+Jardim Balneário Vale do Tietê|n|3325|-22097|-48768
+Condomínio Balneário Quintas do Lago|n|2426|-20271|-44752
+Balneário Público Municipal|n|3740|-22320|-50972
+Balalaica|i|206|-3072|-47924
+Balieiro|q|179|-1658|-48069
+Condomínio Balneário Mangaba|n|2245|-18996|-45350
+Balneário Dreger|n|4798|-27521|-54233
+Balawau|i|81|1807|-63785
+Balawau / Atabai|i|81|1763|-63919
+Balneário Carreiro|n|5033|-28706|-51853
+Setor Balneário|n|376|-10778|-49641
+Balneário Santo Antônio|n|3536|-22178|-47886
+Baliza|q|1877|-11950|-41341
+Balneário Ilha Redonda|n|4494|-27158|-53080
+Balde|q|1685|-9234|-37755
+Balanço|q|1572|-8138|-38869
+Balaio|i|123|322|-65201
+Balneário Público Municipal|n|3735|-22186|-50574
+Balneário Mostardense|n|4869|-31152|-50812
+Balneário da Prainha do Rio Ivaí|n|4254|-23932|-51833
+Balneário Porto Seguro|n|3920|-22752|-51194
+Bálsamo da Linha|n|1553|-8719|-35783
+Bálsamo|i|5146|-20058|-54700
+Balneário Veleiro|n|4103|-24181|-52322
+Balneário Atlântico|o|5122|-20492|-54467
+Balneário Renascer do Sol|n|4066|-22570|-51969
+Balneário da Capela|n|2402|-21343|-44531
+Balsa do Rio Abunã|o|16|-9674|-65450
+Baltazar|o|3191|-21857|-41173
+Balbino dos Santos|q|5529|-14978|-49084
+Balança dos Fazendeiros|a|2081|-17402|-40267
+Bálsamo 2|o|1652|-9827|-36605
+Bálsamo 3|o|1652|-9838|-36586
+Balaiada|a|573|-3395|-43852
+Balança|o|1483|-8243|-36483
+Bairro da Balsa|o|3706|-22013|-47298
+Balduino|o|1900|-10405|-40632
+Fazenda Balaio|o|1929|-11520|-39186
+Balneário Costa do Toropi|l|4832|-29274|-53946
+Balaieiro|o|2642|-15614|-44468
+Alto da Bala|o|1007|-4858|-38354
+Balneário Passo do Julião|l|5016|-29492|-54228
+Balualto|o|232|-1457|-55598
+Baluarte|o|713|-4796|-42205
+Balaio|o|2938|-22249|-45577
+Balança 1|o|1488|-7830|-35567
+Balança 2|o|1488|-7826|-35569
+Alto dos Balbinos 2|o|1681|-9794|-36801
+Balança 2|o|1681|-9751|-36884
+Balneário Passo do Silvestre|o|4819|-29422|-56437
+Balsa|o|3498|-24650|-47396
+Bairro dos Baldins|o|3699|-23115|-46428
+Condomínio Balneário do Lago Residence Club|o|2397|-20243|-44756
+Balsa|o|3978|-24857|-50294
+Vila da Balsa|o|2966|-21947|-45684
+Fazenda Balança|o|1749|-9740|-36902
+Sítio Balsamo|o|1245|-7034|-35755
+Balbinos|o|2399|-20866|-46159
+Sítio Balsamo|o|915|-7144|-38749
+Sítio Bálsamo II|o|915|-7144|-38730
+Sítio Bálsamo III|o|915|-7144|-38741
+Fazenda Balisa|o|1858|-12048|-40095
+Balança|o|3603|-24269|-47395
+Alto da Baliza|o|2691|-19975|-45651
+Baleia|o|463|-1386|-45125
+Balanço|o|1536|-9061|-36832
+Sítio Balanço|o|1255|-6535|-35725
+Balneário Londero|l|4744|-27412|-54418
+Balneário do Argemiro|o|2230|-12046|-41132
+Balneário Nova Cachoeira|o|4276|-23889|-50963
+Sítio Bálsamo|o|1030|-5951|-38448
+Balança|o|3258|-22150|-42720
+Balança 2|o|3258|-22146|-42736
+Condomínio Balneário da Lagoa|o|2710|-19498|-45011
+Baltazar|o|1813|-11395|-37568
+Balneário Cascatinha|l|4612|-27837|-54143
+Balaios|o|4073|-25025|-50848
+Baltazar|o|1880|-13045|-39796
+Comunidade Baltazar|o|1880|-13045|-39797
+Balneário Dunas Altas|o|4899|-30397|-50293
+Balneário Terra Nova|o|3379|-24994|-47945
+Balaios|o|2351|-19362|-44340
+Baliza|o|402|-13221|-47862
+Balaio|o|2816|-22224|-45509
+Bálsamo da Linha 2|o|1553|-8718|-35783
+Balneário Passo do Angico|l|5056|-29512|-54273
+Balsa|o|5392|-18354|-48804
+Balsa do Corumbazul|o|5392|-18280|-48825
+Balanço|o|487|-4276|-45451
+Balcão de Pedra|o|2023|-13352|-39959
+Balaio|o|5347|-15093|-50405
+Sítio Baldinho|o|1280|-6381|-37803
+Balsa|o|4077|-23656|-50046
+Balança|o|2434|-19926|-41687
+Balceiro|o|696|-6965|-41298
+Sítio Balanço|o|1393|-7767|-37103
+Balsa do Gouveinha|o|2601|-18629|-49916
+Balança|o|888|-7579|-41483
+Baltazar|o|2615|-19388|-43364

@@ -1,0 +1,205 @@
+Jurunas|b|169|-1471|-48494|53985
+Jurere Leste|b|4398|-27443|-48486|5234
+Jurema|b|2239|-14867|-40847|5344
+Jurema|b|4261|-25546|-49141|5470
+Jurujuba|b|3222|-22935|-43119|3770
+Jurere Oeste|b|4398|-27447|-48508|2603
+Juruá|b|131|-3352|-64712|2686
+Jardim Jurema|b|3434|-23658|-46806|1422
+Jurerê|b|4398|-27460|-48475|886
+Juremal|b|1073|-6790|-39306|1660
+Vila Jurandir|b|3532|-24115|-49348|1287
+Jurandir Maia de Azevedo (Jurandir Maia)|b|1059|-5241|-38142|717
+Jureia|b|3833|-23759|-45791|89
+Jurema|d|934|-3756|-38623
+Juremal|d|2044|-9730|-40357
+Juritianha|d|893|-2897|-40007
+Jurupema|d|3865|-21367|-48570
+Jurucê|d|3551|-21065|-47745
+Jurema|d|985|-4813|-37816
+Juremal|d|1003|-3466|-39893
+Jurama|d|3172|-18994|-40271
+Juréia|d|2739|-21282|-46362
+Jurumirim|d|2883|-20140|-42680
+Jurupeba|d|3661|-20312|-49383
+Juraci|d|2077|-13236|-40879
+Juritis|d|3462|-21204|-50175
+Jurubeba|p|476|-3128|-43044
+Vila Jurubatuba|n|3811|-23787|-46504
+Residencial Juritis/Residencial Jatobá|n|3824|-23255|-45827
+Jurubeba|p|1613|-8638|-36467
+Lagoa da Jurema|p|1852|-11109|-38992
+Juriti|p|1165|-6427|-35547
+Jurará|p|159|-845|-50113
+Juriti|n|1509|-8210|-35970
+Juremal|p|1089|-5102|-37544
+Jurema|p|2144|-10788|-39124
+Jurema dos Vieras|p|1015|-4592|-38487
+Vila Jurema|p|1015|-4602|-38485
+Jurema Norte|p|963|-3935|-40941
+Jurema Sul I|p|963|-3941|-40924
+Jurema Sul II|p|963|-3942|-40923
+Juracitaba|p|2081|-17454|-40103
+Juracitaba|p|1913|-17456|-40104
+Jurigue|i|5295|-16549|-54501
+Jurema|p|1955|-10661|-38141
+Lagoa da Jurema|p|2050|-14149|-42043
+Jurema|p|1456|-7531|-37911
+Jurema|p|1830|-10645|-38131
+Juremal|p|898|-5450|-38226
+Jurema|p|1978|-12716|-42276
+Jureminha|p|1384|-7313|-35301
+Jurema|p|2059|-14475|-42460
+Jurema|p|1334|-7409|-35546
+Sítio Juripiranga|p|1341|-7325|-35227
+Juruãti|i|158|-4555|-52667
+Jurema da Boa Esperança|p|2172|-11939|-38871
+Juriti|i|475|-5683|-45286
+Vila Jurema|i|131|-3438|-64807
+Jurema|p|911|-6706|-38790
+Jurumenha|p|1176|-5727|-35658
+Jurupari Cachoeira|i|125|1216|-69363
+Juruti|i|125|626|-67248
+Sítio Juruti|i|125|-158|-67059
+Jururu|i|232|-235|-55661
+Juruti|i|212|-2172|-56090
+Juruti Velho|q|212|-2365|-56292
+Juriti Velho|n|212|-2401|-56307
+Jurupará|n|3692|-23648|-47449
+Juremal|q|2243|-10636|-42670
+Jurua|i|460|-5070|-46190
+Nova Jurema|i|460|-5361|-46733
+Jurapoko|i|302|1269|-53000
+Jurussaca|q|285|-1014|-46874
+Jurema|q|2114|-13992|-43216
+Jurema|a|1162|-5027|-37325
+Juraraitá|q|480|-2457|-44693
+Jurema|q|1924|-11138|-38457
+Jurema|i|544|-5543|-45610
+Jurema 2|i|544|-5540|-45608
+Jurupiranga|q|471|-1647|-45237
+Comunidade Juruama|i|74|-3134|-64882
+do Juraci|i|136|3640|-60926
+Comunidade Jurupari|i|113|-3082|-64737
+Jurema|q|2205|-10283|-38079
+Juruá II|i|540|-5376|-45911
+Jurubeba|n|2965|-19737|-43386
+Jurema|q|1851|-12193|-38257
+Jurema|i|1718|-9247|-37978
+Jurimago|i|68|-9575|-70556
+Jurumirim|q|3510|-24549|-48511
+Jurema|a|1675|-9463|-37917
+Jurema|o|1957|-12078|-38995
+Juriti 2|o|1509|-8219|-35975
+Jurema|l|899|-3095|-39655
+Jurumirim|o|3522|-23426|-47951
+Jurtunaíba|o|3177|-22637|-42264
+Juruqui|o|3915|-25342|-49370
+Vila Juriti|o|967|-6381|-39204
+Juru|o|2611|-22381|-45423
+Jurema|o|1041|-5028|-39337
+Fazenda Juremeira|o|2201|-11634|-39025
+Jurema|o|2201|-11636|-38926
+Jurimera|o|2201|-11634|-39027
+Juritanha Buriti|o|893|-2912|-39981
+Jurema|o|1485|-8199|-35733
+Jurema|o|1953|-10454|-38915
+Jurema da Mata|o|1953|-10442|-39030
+Jurupariteua|o|153|-1819|-48357
+Sítio Jurema|o|992|-5098|-38039
+Fazenda Jurema|o|1065|-3335|-39206
+Jurumirim|o|3744|-24500|-47735
+Jurema|o|1994|-12325|-39798
+Vila Juruparana|o|613|-4650|-46054
+Jurandir Belizário|a|435|-5213|-48432
+Comunidade Juruti Açú|o|212|-2391|-56268
+Jurema|o|1860|-11093|-43193
+Sítio Jurubeba - Sítio Cabacas - Sítio Malhada dos Tiros|o|1613|-8649|-36431
+Jurema|o|2086|-10609|-39308
+Jurema Nova 1|o|1636|-7498|-35370
+Jurema Nova 2|o|1636|-7500|-35370
+Juremal de Baixo|o|2243|-10628|-42669
+Jurema|o|2060|-13953|-41793
+Jurema|o|894|-6025|-39473
+Jurema I|o|894|-6027|-39474
+Jurema I|o|899|-3098|-39654
+Jurema II|o|899|-3113|-39654
+Jurema 1|o|2064|-12953|-42448
+Jurema 2|o|2064|-12964|-42434
+Jurupari I|o|154|163|-50648
+Jurupari II|o|154|35|-50584
+Jurupari III|o|154|79|-50612
+Sítio Jurema|o|1488|-7789|-35638
+Jurema|o|2854|-15669|-42929
+Jurema|o|460|-5339|-46736
+Jurema|o|1618|-7967|-38666
+Fazenda Jureminha|o|2150|-11947|-39484
+Sítio Jurema|o|984|-6172|-38720
+Jurubeba|o|1067|-3883|-40992
+Jurubeba I|o|1067|-3884|-40990
+Jurubeba II|o|1067|-3885|-40989
+Sítio Juremal|o|1419|-6400|-37458
+Juruparana|u|552|-4558|-44957
+Jureminha|o|985|-4877|-37801
+Jurema|o|1899|-9590|-43360
+Assentamento Jurema|o|991|-6718|-38914
+Juremal|o|2515|-14681|-43120
+Jurema|o|1999|-12043|-38800
+Juremal|o|996|-3174|-40439
+Juremal I|o|996|-3177|-40432
+Sítio Juriti|o|2206|-9474|-40922
+Jurucutoca|o|535|-2380|-43656
+Fazenda Jurumirim - Olaria Tijoforte|o|3516|-23429|-48973
+Jurema|o|1015|-4612|-38481
+Jurema dos Vieiras|o|1015|-4603|-38477
+Sítio Jurema Sul|o|963|-3938|-40934
+Jurema|o|990|-6451|-39414
+Jurema I|o|990|-6450|-39407
+Fazenda Juruá|o|968|-5383|-40335
+Jurema|o|1785|-10761|-37223
+Fazenda Jurema|o|2216|-11472|-38902
+Jurema|o|2216|-11476|-38896
+Juremal|o|2116|-13624|-42186
+Juremal do Grama|o|2116|-13558|-42251
+Jurema|o|1753|-10295|-37064
+Lagoa da Jurema|o|1753|-10323|-37117
+Jurema|o|1941|-11599|-38200
+Jurubatuba|o|3673|-24740|-47887
+Jurema|o|572|-2789|-43691
+Jurubeba|o|1955|-10661|-38263
+Jurema|o|979|-4490|-39066
+Jure|o|927|-4053|-40474
+Jure I|o|927|-4057|-40480
+Juriti|o|927|-3943|-40413
+Fazenda Jurema|o|1924|-11137|-38454
+Fazenda Jurema|o|1697|-9535|-37049
+Alto da Jurema|o|2210|-13602|-42487
+Jurema Nova I|o|912|-5165|-38947
+Jurema nova|o|912|-5166|-38945
+Povoado Jurara|o|544|-5268|-45558
+Jurema|o|2191|-11576|-38534
+Jurema|o|1677|-9324|-36721
+Jurema|o|1791|-10002|-37551
+Jurema|o|2233|-11634|-40114
+Jurema|o|684|-8015|-45003
+Sítio Jurema|o|1563|-9155|-36455
+Jurema|o|1378|-6572|-37607
+Sítio Jurema|o|1484|-8343|-37992
+Juremal|o|716|-4528|-41867
+Lagoa da Jurema|o|718|-9343|-43284
+Jurema|o|649|-6469|-44291
+Jurema|o|1028|-7807|-38962
+Jurema|o|2172|-12032|-38818
+Jurema da Boa Espera|o|2172|-11941|-38871
+Jurema dos Milagres|o|2172|-12032|-38818
+Juremas|o|1324|-7541|-35849
+Jurubeba|o|2102|-11683|-39671
+Jurema|o|2211|-11904|-39023
+Jureminha|o|2048|-13430|-41607
+Assentamento Jurema|o|704|-5088|-41183
+Jurema|o|952|-4088|-39508
+Sítio Jurema|o|1372|-7186|-37680
+Sítio Jurema|o|1601|-7921|-35624
+Sítio Jurema|o|1359|-7132|-35786
+Sítio Jurema|o|1346|-6594|-38168
+Jurema|o|2870|-20677|-43914

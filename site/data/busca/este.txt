@@ -1,0 +1,35 @@
+Novo Esteio|b|4763|-29848|-51183|6085
+Morro Estevão|b|4385|-28736|-49359|2362
+Estevam Carraro|b|4753|-27652|-52254|529
+Estelita Coelho Marins|b|3112|-20846|-41132|383
+Esteves|b|3263|-22291|-43744|115
+Esteios|d|2691|-19925|-45703
+Santo Estevão Velho|d|1846|-12399|-39145
+Estêvão de Araújo|d|2283|-20612|-42534
+Estevão|p|1834|-12184|-38363
+Vila Ester|p|613|-4651|-46134
+Centro do Estevinho|p|515|-5092|-44433
+Esteio|p|1810|-10549|-37372
+Santo Estevão|i|158|-4382|-53656
+Santo Estevão|p|839|-7510|-45106
+Santo Estevão|q|153|-1911|-48183
+Santo Estêvão|n|2183|-12723|-38620
+Esteio|q|453|-2533|-44586
+Estevão|i|150|4443|-60438
+Santo Estevão|o|475|-5783|-45220
+Santo Estevão|o|966|-6241|-38760
+Santo Estevão|o|2035|-13644|-39782
+Sítio Santo Estevão|o|1059|-5290|-38020
+Sítio Santo Estevão I|o|1059|-5288|-38021
+Sítio Santo Estevão II|o|1059|-5286|-38021
+Sítio Santo Estevão III|o|1059|-5284|-38019
+Fazenda Esteirinha|o|4036|-24207|-53179
+Centro do Estevinho I|o|515|-5081|-44428
+Lagoa do Estevão|o|1984|-11597|-41851
+Fazenda Esterlina|o|2169|-15372|-39448
+Estevão Pinto|o|2702|-21883|-43007
+Santo Estevão|o|2575|-19495|-42236
+Esteves|o|2347|-21394|-46362
+Comunidade Estevão|o|1021|-4641|-38091
+Estevão|o|2338|-18984|-42756
+Estevão|o|856|-6726|-41453

@@ -1,0 +1,61 @@
+Realengo|b|3242|-22881|-43434|167027
+Recreio dos Bandeirantes|b|3242|-23015|-43481|140437
+Restinga|b|4931|-30147|-51145|62448
+Redenção|b|111|-3054|-60043|33648
+Lagoa Redonda|b|949|-3825|-38460|30410
+Represa|b|3823|-20803|-49311|46995
+Rebouças|b|4005|-25445|-49265|13799
+Retiro|b|3266|-22498|-44120|26337
+Redinha|b|1163|-5751|-35217|16343
+Residencial Integração|b|3067|-18912|-48206|16135
+Registro|b|1957|-12238|-38882|14003
+Rendeiras|b|1509|-8281|-35922|15463
+Região Urbana Homogênea XII|b|2848|-21837|-46568|20572
+Recreio da Borda do Campo|b|3801|-23732|-46479|11340
+Renascença|b|882|-5099|-42742|10416
+Renascença|b|2309|-19890|-43940|7315
+Retiro|b|3560|-23180|-46909|11145
+Recanto Paraíso|b|3759|-22391|-47588|14634
+Parque Residencial Piracicaba|b|3700|-22676|-47706|11136
+Resgate|b|2162|-12962|-38464|5946
+Renascer|b|303|76|-51050|10547
+Santa Regina|b|4362|-27055|-48641|15656
+Recantus|b|3183|-22704|-43391|9330
+Região Urbana Homogênea XXII|b|2848|-21798|-46528|12834
+Redentor|b|3183|-22750|-43362|8484
+Jardim Nova República|b|3416|-23920|-46427|14053
+Região Urbana Homogênea III|b|2848|-21790|-46598|12013
+Jardim Nova República|b|3247|-22851|-43005|6563
+Residencial Coxipó|b|5219|-15651|-56032|7256
+Loteamento Recife|b|1590|-9362|-40477|8631
+Parque Residencial Laranjeiras|b|3166|-20199|-40250|7254
+Reduto|b|169|-1446|-48493|5168
+Região Urbana Homogênea XIII|b|2848|-21853|-46567|10270
+Região Urbana Homogênea X|b|2848|-21799|-46566|10258
+Região do Lago|b|3980|-24959|-53436|7683
+Região Urbana Homogênea XVIII|b|2848|-21790|-46548|9966
+Retiro São Joaquim|b|3203|-22748|-42897|8782
+Recanto Tropical|b|3980|-24933|-53486|7287
+Residencial Centro da Serra|b|3166|-20117|-40286|6131
+Real Copagri|b|882|-5053|-42816|5205
+Real Parque|b|4559|-27567|-48642|7561
+Nova República|b|264|-2468|-54719|7042
+Residencial Jacaraípe|b|3166|-20135|-40206|5653
+Resistência|b|3174|-20273|-40319|6811
+Ressacada|b|4436|-26931|-48675|7070
+Remédios|b|3654|-23519|-46756|4990
+Recreio|b|2239|-14864|-40837|6176
+Residencial 2000|b|3066|-19773|-47868|6361
+Recreio dos Bandeirantes|b|3066|-19796|-47935|6336
+Real|b|3726|-24061|-46554|6016
+Vila Recreio|b|4102|-23300|-51158|5060
+Região Urbana Homogênea VIII|b|2848|-21801|-46575|7700
+Vila Real|b|4337|-27009|-48630|7993
+Região Urbana Homogênea IV|b|2848|-21780|-46591|7271
+Parque Recreio|b|941|-7203|-39421|7725
+Parque Residencial Juazeiro|b|2044|-9495|-40465|6201
+Região Urbana Homogênea XV|b|2848|-21792|-46558|6859
+Vila Resende|b|3700|-22709|-47657|4924
+Parque Residencial Tubarão|b|3166|-20151|-40238|4420
+Regomoleiro|b|1205|-5787|-35291|7560
+Re Kuju|i|4784|-28325|-52045

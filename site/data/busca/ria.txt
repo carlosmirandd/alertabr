@@ -1,0 +1,668 @@
+Riachuelo|b|3242|-22902|-43255|10514
+Riachão|b|3224|-22743|-43523|11228
+Riacho Doce|b|1696|-9562|-35656|5833
+Riachão|b|1509|-8283|-35958|5221
+Riachão|b|976|-4000|-38525|7846
+Parque Riachuelo|b|3191|-21758|-41309|2181
+Vila do Riacho|b|3105|-19749|-40044|3024
+Riacho III|b|2315|-19946|-44076|1819
+Riacho São Francisco|b|924|-4345|-39321|2528
+Riachinho|b|1073|-6796|-39289|2979
+Riachuelo|b|11|-10898|-61927|1807
+Praia do Riacho|b|3125|-20691|-40513|1803
+Riacho Doce|b|1778|-10679|-37448|1217
+Riacho Doce|b|219|-1382|-48291|1037
+Riacho do Navio|b|1522|-8363|-35217|1238
+Riachuelo|b|4978|-29194|-54857|1204
+Rialto|b|3182|-22582|-44266|761
+Riacho Fundo|b|749|-6759|-42998|1078
+Riachuelo|b|4459|-27151|-49527|1452
+Riachinho|b|686|-4240|-42299|660
+Riacho Fundo|r|5569|-15884|-48019
+Riacho Fundo II|r|5569|-15906|-48048
+Riacho Grande|d|3811|-23778|-46531
+Riacho da Guia|d|1834|-11956|-38376
+Riacho|d|3105|-19749|-40046
+Riacho Vermelho|d|967|-6212|-39296
+Riacho Verde|d|1039|-4950|-39091
+Riacho da Cruz|d|2642|-15337|-44249
+Riacho da Pedras|d|1050|-4585|-39947
+Riacho Verde|d|1073|-6871|-39368
+Riacho Seco|d|1944|-8777|-39670
+Riachão|d|1025|-6147|-40640
+Riacho do Meio|d|1619|-7536|-37373
+Novo Riachinho|d|2738
+Novo Riachuelo|d|17|-11084|-61660
+Riacho Grande|d|906|-7139|-39962
+Riachão|d|915|-7217|-38726
+Riacho Pequeno|d|1482|-8439|-39032
+Riacho do Sertão|d|1697|-9562|-36991
+Riachão do Utinga|d|2230|-12040|-41143
+Riacho do Meio|d|1554|-8031|-36571
+Riachão|d|1003|-3545|-39848
+Riacho Fechado|d|1630|-8369|-36218
+Riachão|p|989|-7121|-39291
+Riachinho|p|1162|-5140|-37426
+Riacho Grande|p|1162|-5145|-37451
+Riacho da Maçaroca|p|2044|-9305|-40193
+Riacho do Meio|p|1205|-5737|-35446
+Riacho da Palha|p|995|-4088|-38881
+Riacho do Feijão|p|1152|-6000|-35512
+Riacho do Sangue|p|1152|-5922|-35374
+Riacho do Meio 1|p|1478|-8415|-36937
+Riachão 2|p|976|-3997|-38518
+Riacho Santo|p|1716|-9376|-36685
+Riacho do Meio|p|476|-3083|-42994
+Riacho Velho|p|1700|-9725|-35861
+Riacho do Pedro|p|1722|-10320|-36457
+Riacho|p|1076|-5732|-37044
+Riacho do Meio do Carmo|p|659|-2954|-42564
+Riacho do Meio do Cezarino|p|659|-3061|-42687
+Riacho Fundo|p|1824|-11191|-37916
+Sítio Riacho das Porteiras|p|1613|-8418|-36437
+Riacho Verde|p|686|-4293|-42353
+Riacho da Onça|p|2086|-10534|-39369
+Riacho das Pedras|p|1908|-10762|-39360
+Riachão São José|p|2040|-10184|-38199
+Riacho Seco|p|1004|-7296|-39154
+Sítio Riacho das Palmeiras|p|1004|-7336|-39223
+Riachão|p|917|-4275|-38836
+Riacho Grande|p|2178|-12332|-44926
+Riacho|p|919|-2996|-40260
+Sítio Riachão|p|1419|-6466|-37411
+Riachão|p|2135|-12375|-38281
+Sítio Riacho do Salto|p|1381|-7284|-35046
+Riacho do Capinão|p|1915|-13921|-43862
+Riacho Dantas|p|2160|-12212|-40702
+Lagoa do Riacho Salgado|p|1804|-9964|-37706
+Riacho Fundo|p|986|-7685|-39121
+Riacho das Pedras|p|1043|-4217|-38781
+Riachão|p|1674|-9624|-36899
+Riacho de Pedra|p|2221|-9956|-39206
+Riacho Seco|p|1931|-11965|-37665
+Riachão|p|1693|-9847|-36435
+Riacho da Jacobina|p|1749|-9848|-37101
+Riachão do Pintor|p|2149|-11631|-45021
+Riacho da Lagoa|p|2051|-13175|-39365
+Riacho Frio|p|2111|-12405|-42890
+Riachinho|p|2738|-15300|-43020
+Sítio Riachão|p|1259|-7509|-35621
+Riacho Fundo 2|p|1694|-9790|-36710
+Riacho do Mel|p|1505|-8737|-36562
+Riacho dos Alexandres|p|1697|-9519|-37096
+Riacho das Pedras|p|1063|-4059|-39550
+Riacho do Meio do Cezarino|p|585|-3058|-42684
+Riachão|p|2199|-12901|-43890
+Riacho do Meio|p|1040|-6128|-39065
+Riachão|p|1965|-9325|-38256
+Riachão|p|2070|-14635|-43746
+Riachão|p|2050|-14146|-42063
+Riachão do Norte|p|892|-4179|-38693
+Riachão de Aricobé|p|1843|-12078|-44395
+Riacho do Marco|p|1813|-11346|-37607
+Riachão|p|1895|-10941|-40263
+Riacho|p|1971|-10765|-38307
+Sítio Riacho dos Currais|p|1407|-7374|-35499
+Riacho|q|1834|-11957|-38378
+Riacho Dantas|p|1499|-8728|-36348
+Riacho Fresco|p|1019|-4166|-38893
+Riacho do Cedro|p|1964|-11676|-42618
+Riachão|p|764|-7281|-41404
+Riacho da Serra Branca|p|2095|-12355|-43285
+Riachão|p|617|-3136|-42505
+Riacho d'Água|p|1157|-5458|-35388
+Riacho da Telha|p|1995|-11800|-42669
+Riacho Doce|n|3553|-22294|-48500
+Riachão|p|549|-4549|-45045
+Riacho Verde I|p|1644|-7911|-38962
+Riacho Verde II|p|1644|-7903|-38959
+Riacho da Mata|p|805|-4043|-42667
+Riacho|n|2120|-9572|-38223
+Riacho Seco|q|508|-4613|-43931
+Riacho Seco 2|q|508|-4604|-43928
+Riacho Verde|p|1061|-6756|-39783
+Riacho de Areia|p|2596|-19521|-44396
+Riacho dos Cavalos|p|5468|-13240|-46839
+Riacho Fundo|p|1266|-7600|-36298
+Sítio Riacho do Meio|i|1478|-8417|-36943
+Riacho da Jacobina|p|1658|-9845|-37106
+Riacho das Pedras|p|2330|-16615|-46085
+Riacho do Sobrado|n|1916|-9279|-40752
+Riacho Grande|q|1916|-9363|-41282
+Riachinho|i|533|-5997|-45767
+Riacho Fundo do Meio|i|1716|-9384|-36682
+Riacho Fechado I|p|1091|-5667|-35809
+Riachinho|q|2642|-15538|-44513
+Riacho Novo|q|2642|-15348|-44230
+Riacho do Buriti|q|2642|-15487|-44358
+Riacho do Meio 1|q|1588|-8439|-36900
+Riacho do Meio 2|q|1588|-8433|-36899
+Riacho do Meio 3|q|1588|-8428|-36894
+Riacho do Meio 4|q|1588|-8425|-36885
+Riachão|p|685|-6554|-42078
+Riacho da Vaca|q|1892|-13820|-42273
+Riacho Bom Jardim|q|2956|-15834|-44826
+Riacho do Mel|q|2194|-12414|-41762
+Riacho Santo Antônio - Jitaí|q|2079|-12440|-37955
+Riacho dos Paes|n|2198|-9821|-41764
+Riacho Novo|q|1520|-8152|-37635
+Riacho do Meio 2|q|1520|-8027|-37564
+Riacho do Meio 3|q|1520|-8021|-37590
+Riacho do Meio 4|q|1520|-8022|-37615
+Riacho dos Porcos|q|1520|-8141|-37609
+Sítio Riacho do Meio|q|1520|-8062|-37558
+Riacho do Meio|q|1520|-8055|-37572
+Riachinho|i|460|-5472|-46710
+Riacho das Pedrinhas|q|2027|-10736|-40030
+Riacho Seco|q|1546|-8852|-37267
+Riacho Seco 2|q|1546|-8838|-37269
+Riacho Seco e Caboclo|q|1546|-8850|-37266
+Riacho dos Porcos|q|1624|-8039|-37497
+Riacho Grande|n|1952|-12066|-37741
+Riacho Fundo / Colinas de Saint Germain|n|3299|-23574|-47593
+Riacho das Pedras|q|2336|-16330|-44295
+Riachuelo|q|513|-1921|-44804
+Riacho Seco|q|2151|-13617|-42940
+Riacho Fundo|i|1496|-8485|-39398
+Riacho do Ouro|i|1528|-8574|-37912
+Fazenda Riacho Negro|i|1528|-8668|-38293
+Riacho dos Porcos|q|2117|-12832|-43216
+Riachinho 1|i|1641|-8592|-37317
+Riachinho 2|i|1641|-8591|-37336
+Riacho do Gado|n|1629|-7618|-37546
+Riacho|q|2043|-11098|-41470
+Riacho do Sangue|q|2043|-11352|-41664
+Riachão das Flores|q|2242|-13625|-39427
+Riacho|q|536|-2732|-43993
+Riacho do Mel|q|1998|-12335|-41492
+Riacho do Peixe / Brejo da Jaqueira|q|1468|-8381|-35967
+Riacho do Peixe 1|q|1468|-8395|-35966
+Riacho do Peixe 2|q|1468|-8395|-35959
+Riacho do Gado / Pé-de-Serra dos Mendes|q|1468|-8385|-35930
+Riachão do Sambaquim|q|1519|-8599|-35953
+Riachinho|i|445|-6177|-47454
+Riachão do Sambaqui|q|1581|-8590|-35992
+Riacho dos Negros|q|861|-8260|-42315
+Riacho do Anselmo|q|861|-8194|-42284
+Riachão|q|2030|-13695|-39213
+Riacho do Meio|q|1885|-10656|-43562
+Riacho das Pedrinhas|q|1958|-10734|-40035
+Riacho do Mulugu|q|1958|-10716|-40043
+Riacho do Silva|q|1958|-10799|-40089
+Riachão|q|1958|-10764|-40046
+Riachão|q|562|-3603|-43384
+Riachão|q|1536|-9078|-36802
+Riacho|q|1984|-11545|-41987
+Riacho Branco|i|1691|-9064|-35764
+Riacho Largo|q|1921|-11188|-42229
+Riacho de Pedra de Baixo|q|1518|-7971|-35641
+Riacho|q|2084|-10789|-40637
+Riacho Fundo - Ruralzinha|o|5569|-15887|-48044
+Riachão|q|1983|-12564|-42043
+Riachão do Abel|q|573|-3333|-43790
+Riacho Grande 1|i|1572|-8227|-38804
+Riacho Grande 2|i|1572|-8232|-38810
+Riacho Grande 3|i|1572|-8236|-38803
+Riacho do Meio|q|1572|-8125|-38732
+Riacho das Pedras|q|1572|-8126|-38727
+Riacho das Pedras|q|2728|-16319|-44283
+Sítio Riachão 2|q|1603|-9095|-36777
+Sítio Riachão 1|q|1603|-9104|-36782
+Sítio Riachão 3|q|1603|-9082|-36799
+Riacho das Pedras|q|2155|-13579|-41808
+Riachinho|i|2972|-14887|-44205
+Riacho Comprido|i|2972|-14875|-44194
+Riacho do Brejo 1|i|2972|-14817|-44193
+Riacho do Brejo 2|i|2972|-14796|-44192
+Riacho Dos Buritis|i|2972|-14858|-44379
+Riacho Sacutiaba e Sacutiaba|q|2241|-11461|-43900
+Riacho da Sacutiaba e Sacutiaba|q|2241|-11509|-43988
+Riacho dos Negros|q|814|-5776|-43077
+Riacho Grande|i|1507|-8251|-38791
+Riacho Olho d'Água|i|1507|-8430|-38780
+Riacho do Simão 1|i|1507|-8484|-38637
+Riacho Fundo|q|1484|-8210|-38002
+Riacho Fundo 2|q|1484|-8205|-38006
+Riacho Fundo 4|q|1484|-8218|-38006
+Riacho Fundo-Malhada dos Bois|q|1484|-8212|-38012
+Riacho Fundo-Malhada dos Bois 2|q|1484|-8217|-38016
+Riacho Fundo 3|q|1484|-8196|-38051
+Riachão|q|600|-3126|-44018
+Riacho Grande|q|600|-3112|-44107
+Riachão|q|603|-3501|-44024
+Riacho Grande|n|3322|-22673|-44199
+Riacho Antônio Dias|n|1742|-9280|-35387
+Riacho Salgado|n|1711|-9484|-37835
+Riacho Fundo|q|763|-7786|-41731
+Riacho dos Padres|n|810|-7335|-40931
+Riachão|q|5468|-13256|-46892
+Riacho Branco|q|2015|-12194|-38066
+Lagoa do Riacho|q|886|-9294|-42805
+Riacho do Campo|l|3033|-19441|-44365
+Riacho do Mel|a|661|-3648|-43868
+Riachão|a|1489|-8568|-35756
+Riacho das Ostras|a|2139|-17181|-39305
+Riacho do Anselmo|q|824|-8192|-42282
+Riacho dos Negros|q|824|-8086|-42287
+Riacho do Navio|a|1528|-8614|-38465
+Riacho do Meio|o|2743|-16822|-43956
+Riacho do Pontal - Sítio Icozeira|o|1590|-9009|-40459
+Riacho dos Algodões|o|1590|-9388|-40741
+Riachão 2|o|1509|-8232|-35915
+Riachinho|o|2239|-15090|-40755
+Riachinho II|o|2239|-15122|-40751
+Riachão|o|934|-3785|-38701
+Fazenda Riacho|u|2793|-17475|-46732
+Riacho Grande|a|1717|-9716|-37477
+Riachão|a|1749|-9776|-36958
+Sítio Riachão II|o|989|-7102|-39272
+Riacho de Palmeira|a|1989|-14625|-39951
+Riacho da Massaroca|o|2044|-9300|-40201
+Riacho Doce|o|5329|-15793|-48334
+Riacho do Campo II|o|3033|-19441|-44369
+Vila Riachão|a|537|-3593|-45019
+Riacho dos Cavalos|a|2204|-12871|-43514
+Novo Riacho da Cruz|a|1265|-6740|-36005
+Riacho da Cruz|a|1265|-6739|-36042
+Riachinho|o|1865|-12137|-45116
+Fazenda Riacho Magro|o|501|-4996|-43043
+Riacho do Cesto|o|1416|-6915|-34998
+Riachuelo|a|555|-4551|-44373
+Riacho da Vaca|a|803|-5429|-42831
+Riacho Fundo|o|941|-7130|-39596
+Riacho Severino|o|978|-3565|-39514
+Fazenda Riachuelo|o|3304|-22263|-47253
+Riacho Dantas|o|2176|-13065|-39188
+Riachão|o|2176|-13010|-39197
+Riacho Verde|o|995|-4053|-38768
+Riacho Verde I|o|995|-4048|-38768
+Fazenda Riachão|o|1732|-9481|-35865
+Riacho|o|2513|-19756|-44382
+Riacho do Meio|o|1039|-4885|-39069
+Riacho do Meio I|o|1039|-4888|-39071
+Riacho dos Bois|o|1039|-4931|-39089
+Povoado Riacho Vermelho|o|826|-7114|-41422
+Riacho Verde|o|1041|-5365|-39602
+Riacho Verde I|o|1041|-5360|-39592
+Riacho das Areias|l|2245|-18900|-45148
+Riacho Fundo|o|506|-3701|-43544
+Riacho do Meio 2|o|1478|-8429|-36936
+Sítio Riacho do Meio|o|913|-7362|-39328
+Sítio Riacho do Meio I|o|913|-7365|-39332
+Sítio Riacho do Meio II|o|913|-7368|-39335
+Riachão|l|1527|-8000|-38080
+Riacho dos Algodões|o|1916|-9357|-40822
+Riachão|o|1900|-10355|-41118
+Riacho Santo 2|o|1716|-9372|-36690
+Riacho do Morro|o|1929|-11644|-39297
+Riacho dos Nogueiras|o|1452|-6629|-38269
+Sítio Riachão dos Anísios|o|1452|-6769|-38323
+Riachinho|o|476|-2986|-42884
+Riacho do Meio|o|1289|-7006|-38595
+Sítio Riacho Fundo|o|1289|-6939|-38456
+Sítio Riacho da Arara|o|1289|-6988|-38568
+Sítio Riacho da Arara 1|o|1289|-6987|-38579
+Riacho do Padre|l|925|-4444|-38885
+Sítio Riacho dos Veados 1|o|1485|-8206|-35873
+Sítio Riacho dos Veados 2|o|1485|-8204|-35868
+Sítio Riacho dos Veados 3|o|1485|-8212|-35877
+Riacho das Varas|o|1062|-5910|-40025
+Riacho do Santo Antonio|o|1953|-10401|-39056
+Riacho Pedra Branca|l|1212|-5868|-35765
+Riacho Fundo|o|966|-6185|-38741
+Riacho dos Cavalos|o|966|-6557|-38900
+Riacho do Mato|a|770|-7052|-43564
+Riachão|o|1065|-3494|-39292
+Assentamento Riachão|o|954|-3366|-41311
+Riacho dos Mitoa|o|954|-3053|-40515
+Riachão|o|1494|-8566|-37084
+Riacho Fundo|o|1492|-8031|-36378
+Riacho do Pedro|o|1492|-8142|-36237
+Sítio Riacho do Meio|o|1396|-7443|-35868
+Sítio Riacho do Meio 1|o|1396|-7437|-35901
+Sítio Riacho das Furnas|o|1613|-8583|-36461
+Riacho do Peixe|o|2220|-11196|-38891
+Fazenda Riacho do Boi|o|1852|-11244|-38901
+Riacho do Boi|o|1852|-11243|-38903
+Riacho do Pereira|o|1852|-11239|-39052
+Riacho|l|4409|-28343|-49009
+Riacho Fresco|o|977|-3745|-39535
+Riacho|o|2194|-12494|-41863
+Riacho das Palmeiras|o|2194|-12346|-41865
+Riacho do Ouro|o|2035|-13592|-39842
+Riacho Dantas|o|2060|-13660|-41810
+Riacho da Salina|o|2060|-13760|-42000
+Riacho do Mel|o|894|-6147|-39315
+Riacho da Cruz|o|661|-3609|-43653
+Riacho do Chico|o|1795|-10149|-37418
+Riacho do Largo|o|1795|-10291|-37431
+Riachão|o|1795|-10270|-37473
+Riacho Fundo|o|2064|-12989|-42690
+Riacho Seco|o|2064|-13179|-42646
+Riacho da Gameleira|o|2064|-13144|-42660
+Riacho da Ponta do Morro|o|2064|-13090|-42646
+Riacho Claro|o|2189|-12430|-38413
+Riacho São Pedro|o|1609|-8383|-39811
+Riachão|o|1027|-5520|-39796
+Sítio Riacho|o|1027|-5406|-39675
+Riacho do Meio|o|1073|-6678|-39197
+Riacho do Meio I|o|1073|-6676|-39197
+Riacho Grande|o|2198|-10097|-41381
+Riacho Parnaíba|o|1029|-3941|-39176
+Riacho da Porta|o|1029|-3753|-39280
+Riacho Fundo|o|998|-3530|-40410
+Riachão dos Farias|o|998|-3392|-40439
+Riacho d'Água|l|1172|-5447|-35388
+Riacho da Prata|o|1951|-11992|-38246
+Fazenda Riachinho|o|1908|-10677|-39309
+Riacho do Meio de Cima|o|1520|-8054|-37577
+Riacho Seco|o|608|-2931|-44193
+Sítio Riacho do Tanque 1|o|1488|-7808|-35677
+Sítio Riacho do Tanque 2|o|1488|-7804|-35678
+Riachoelo|o|808|-6923|-42218
+Sítio Riacho Seco 1|o|1489|-8397|-35697
+Sítio Riacho Seco 2|o|1489|-8410|-35696
+Sítio Riacho Seco 3|o|1489|-8400|-35724
+Sítio Riacho Seco 4|o|1489|-8420|-35686
+Riacho Sujo|o|1748|-10001|-36389
+Riacho das Várzeas|o|2854|-15804|-43068
+Riacho da Lapa|o|972|-4653|-40783
+Riacho da Lapa I|o|972|-4656|-40775
+Riacho da Lapa II|o|972|-4659|-40778
+Riacho do Padre|o|917|-4427|-38866
+Riachinho|o|1781|-11030|-37399
+Alto do Riachão|o|2027|-10896|-39892
+Riacho de Cima|o|919|-3007|-40265
+Sítio Riacho Verde|o|1365|-7915|-37188
+Riachão|o|1419|-6461|-37404
+Riacho Fechado|o|1392|-6998|-37909
+Riacho do Meio|o|2135|-12362|-38328
+Sítio Riacho|o|1523|-7471|-39741
+Riachão|o|3259|-22806|-42735
+Riacho Seco|o|1743|-9859|-36528
+Riacho Seco 2|o|1743|-9856|-36534
+Sítio Riacho do Boi|o|1321|-7006|-35813
+Riachão|o|1619|-7526|-37283
+Riacho Verde|o|1048|-3515|-40166
+Riacho Fechado|o|1013|-4683|-40582
+Assentamento Riacho dos Bois|o|1496|-8422|-39396
+Riacho Seco|o|1528|-8616|-38505
+Riacho do Navio 1|o|1528|-8621|-38470
+Riacho do Navio 2|o|1528|-8625|-38441
+Riacho Grande|o|1739|-9476|-37458
+Riachinho|o|488|-3773|-43088
+Riacho Seco|o|488|-3807|-42948
+Riacho de Pedra|o|1584|-7965|-35635
+Riachão|o|1592|-8158|-35422
+Riacho|o|2946|-19985|-45370
+Riacho das Pedras I|o|1043|-4220|-38780
+Fazenda Riacho das Pedras|o|1861|-13648|-41280
+Riacho Seco de Cima|o|928|-6950|-39225
+Riacho Seco do Meio|o|928|-6949|-39218
+Riacho Dantas|o|1980|-13910|-39514
+Riacho Grande|o|904|-4428|-38765
+Riacho de Areia|o|1244|-7073|-35522
+Riacho da Palha|o|1674|-9631|-36792
+Riacho do Canto|o|2242|-13609|-39684
+Riacho Doce|o|1633|-7840|-36126
+Lagoa do Riacho|o|1015|-4503|-38533
+Sítio Riacho do meio|o|1055|-5448|-39547
+Riacho Fundo 1|o|1565|-9055|-40085
+Riacho Fundo 2|o|1565|-9060|-40094
+Riacho Fundo 3|o|1565|-9056|-40082
+Riacho do Recreio|o|1565|-9001|-40150
+Riacho do Papagaio 1|o|1615|-8808|-36391
+Riacho do Papagaio 2|o|1615|-8810|-36382
+Sítio Riacho do Umbuzeiro|o|1615|-8810|-36424
+Riacho do Meio|o|974|-3884|-39845
+Riacho das Almas|o|1998|-12344|-41707
+Riachão|o|1998|-12197|-41765
+Riacho da Onça|o|1332|-7310|-38230
+Riacho do Saquinho|o|1332|-7270|-38099
+Riacho do Meio|o|1826|-11423|-37676
+Riachão|o|1683|-9541|-36681
+Riachão 2|o|1683|-9590|-36627
+Riacho do Meio|o|968|-5725|-40424
+Riacho do Meio I|o|968|-5720|-40415
+Riacho dos Macacos|o|1749|-9881|-37017
+Riachinho|o|914|-4238|-38616
+Riachinho I|o|914|-4242|-38617
+Riacho|o|1249|-7292|-34954
+Riacho Direito 1|o|1646|-7848|-35950
+Riacho Direito 2|o|1646|-7853|-35955
+Riacho Direito 3|o|1646|-7844|-35944
+Riacho Direito 4|o|1646|-7848|-35943
+Riacho do Mel|o|1581|-8624|-36038
+Riacho Seco|o|935|-6653|-38966
+Riacho Seco I|o|935|-6644|-38966
+Riachão|o|2149|-11907|-44863
+Riachão dos Coelhos|l|1291|-7155|-35344
+Fazenda Riachão do Sobrado|o|2209|-14313|-41198
+Riachinho|o|2216|-11424|-38870
+Riacho|o|2216|-11510|-39001
+Riacho da Lama|o|2051|-13174|-39357
+Riachão|o|2051|-13123|-39389
+Riacho Grande|o|1394|-7723|-38032
+Riachão de Cambiriba|o|1989|-14605|-40108
+Riacho 1|o|1597|-8200|-35887
+Riacho 2|o|1597|-8166|-35973
+Riachinho|o|2111|-12307|-42877
+Riacho Verde|o|981|-4534|-39501
+Fazenda Riachinho|o|1738|-8985|-36081
+Riachinho|o|2116|-13636|-42110
+Riacho da Madeira|o|2116|-13447|-42271
+Riachão|o|2116|-13410|-42281
+Riachinho|o|2124|-12971|-41782
+Riacho Seco|o|1812|-10998|-37498
+Sítio Riacho|o|938|-4306|-38538
+Sítio Riacho I|o|938|-4308|-38529
+Sítio Riacho II|o|938|-4308|-38526
+Sítio Riacho III|o|938|-4311|-38532
+Sítio Riacho Doce 1|o|1497|-8498|-36251
+Sítio Riacho Doce 2|o|1497|-8516|-36286
+Sítio Riacho Doce 3|o|1497|-8491|-36259
+Sítio Riachão|o|1497|-8471|-36251
+Sítio Riacho dos Barreiros|o|1527|-7938|-38015
+Riacho|o|1038|-5789|-40654
+Riacho Grande|o|1038|-6022|-40807
+Riacho da Onça|o|1038|-5949|-40767
+Riachão do Vinhatico|o|2097|-13366|-39494
+Riacho Quente|o|2738|-15317|-42878
+Riacho Seco|o|2738|-15189|-42868
+Sítio Riachão|o|1430|-7086|-38532
+Sítio Riachinho 1|o|1467|-8528|-40859
+Sítio Riachinho 2|o|1467|-8535|-40864
+Riacho de Areia|o|2222|-13376|-39656
+Riacho do Meio|o|2222|-13181|-39620
+Riacho das Flores|o|1044|-4152|-40531
+Riacho das Flores I|o|1044|-4149|-40532
+Riacho das Flores II|o|1044|-4152|-40535
+Riacho das Flores III|o|1044|-4148|-40540
+Riacho das Flores IV|o|1044|-4145|-40532
+Riacho Fundo|o|1694|-9793|-36704
+Riacho do Estaleiro|o|1760|-10734|-37497
+Recanto do Riacho|l|2549|-19351|-44093
+Riacho Grande|o|581|-6350|-43889
+Riacho do Bonito|o|2029|-13866|-41283
+Riachão do Acude|o|2029|-13811|-41408
+Riacho Verde|o|947|-7021|-39627
+Riacho Verde I|o|947|-7018|-39616
+Riachão|o|2037|-13157|-39205
+Riacho Verde I|o|960|-4403|-40553
+Riacho dos Bois|o|828|-6927|-40822
+Riacho Palmeiras|o|930|-4226|-40974
+Sítio Riacho do Padre|o|925|-4437|-38876
+Sítio Riacho do Padre I|o|925|-4433|-38898
+Riacho Verde|o|1069|-3718|-39450
+Riacho Verde I|o|1069|-3707|-39442
+Riacho Verde|o|1006|-4806|-40016
+Riacho das Pedras I|o|1063|-4066|-39558
+Riacho das Pedras II|o|1063|-4064|-39554
+Riacho das Pedras III|o|1063|-4064|-39554
+Riacho das Pedras IV|o|1063|-4066|-39558
+Riachão|o|1767|-11475|-37815
+Riacho do Meio II|o|562|-3717|-43203
+Riachão|o|675|-6147|-42964
+Riacho Seco|o|1932|-14972|-42123
+Riacho Grande|o|1536|-8984|-36831
+Riachinho|o|1810|-10510|-37500
+Riacho do Meio|o|1032|-5764|-39389
+Riacho do Meio|o|929|-6733|-39375
+Riacho dos Poços|o|1873|-12716|-40591
+Riacho do Mel|o|993|-5002|-39560
+Riachinho|o|1777|-11508|-37496
+Riacho Comprido|o|1887|-12534|-39119
+Riachão de Cima|o|1253|-6898|-35328
+Riachão|o|2230|-12044|-41131
+Riachãozinho|o|1877|-12163|-41354
+Riachão|o|1782|-10538|-36904
+Riacho das Éguas 1|o|1554|-8084|-36464
+Riacho das Éguas 2|o|1554|-8085|-36459
+Riacho do Jacu|o|1554|-8004|-36443
+Riacho Fundo|o|2213|-11801|-40712
+Fazenda Riacho|o|2084|-10784|-40637
+Riacho da Morena|o|1965|-9359|-38276
+Riachão Grande|o|1928|-12797|-39221
+Riacho Grande|o|1867|-11558|-39066
+Riacho do Mauricio|o|1666|-8996|-37532
+Sítio Riacho do Olho d'Água|o|1666|-9114|-37562
+Riachinho|o|2140|-11342|-42027
+Riacho Seco|o|2007|-14249|-39882
+Riacho Dantas|o|2224|-13937|-39517
+Riacho das Onças|o|2335|-16865|-45913
+Riacho do Campo|o|2335|-16865|-45913
+Riacho Seco|o|1842|-10447|-39966
+Riacho do Exú|o|1460|-6469|-38350
+Riacho do Serrote|o|1685|-9322|-37727
+Riacho Grande|o|1305|-6996|-38004
+Riacho Grande 2|o|1305|-6998|-38014
+Riacho Verde|o|1002|-5558|-39209
+Riacho do Barro|o|2710|-19493|-45170
+Riacho do Mari|o|1555|-9260|-38253
+Riacho|o|1830|-10567|-38104
+Riacho das Pedras|o|1830|-10676|-38139
+Fazenda Riachão|o|1850|-14327|-41548
+Riacho do Carneiro|o|1455|-7326|-36824
+Riacho Seco|o|898|-5635|-38189
+Riachão|o|618|-2833|-43106
+Riachão de Dentro 1|o|1564|-8692|-35930
+Riachão de Dentro 2|o|1564|-8697|-35935
+Riachão de Dentro 3|o|1564|-8705|-35936
+Riacho do Barro|o|2529|-18803|-44923
+Riachão|o|2529|-18614|-45138
+Riacho de Areia|o|1976|-14940|-39999
+Riacho de Areia|o|2792|-19485|-44763
+Riachão|o|1843|-12087|-44391
+Riachão|o|2123|-10135|-38067
+Riacho da Cerca|o|1857|-12378|-44446
+Assentamento Riacho da Madeira|o|1577|-8593|-39616
+Riacho Verde|o|1326|-7207|-35491
+Sítio Riacho do Jardim|o|1279|-6381|-37463
+Fazenda Riachão|o|2728|-16384|-44260
+Riacho Novo|o|2041|-13317|-39563
+Riacho da Prata|o|2041|-13331|-39601
+Sítio Riacho Direito|o|1529|-7908|-35891
+Riacho da Formiga|o|1992|-12208|-39347
+Riacho do Endireitou|o|2101|-14790|-40284
+Riacho Verde|o|1046|-6632|-39787
+Riachinho|o|814|-5789|-43084
+Riacho do Paulo|o|901|-3893|-39399
+Riacho do Paulo I|o|901|-3892|-39398
+Riacho do Paulo II|o|901|-3883|-39389
+Riachinho|o|1971|-10751|-38274
+Rialcema|o|5517|-15217|-49531
+Riacho da Carnaúba|o|2009|-10923|-42487
+Riachão|o|2009|-11019|-42168
+Riacho Escuro|o|1479|-8481|-35665
+Riacho do Mel|o|1563|-9152|-36471
+Riacho Fundo|o|627|-6488|-42880
+Riacho do Carro|o|1882|-11873|-42666
+Riacho do Gado|o|962|-4779|-38589
+Riacho Verde|o|969|-4824|-40856
+Riacho dos Currais|o|1407|-7379|-35516
+Riacho do Mel|o|905|-4715|-40702
+Riacho dos Ventos|o|2557|-18599|-43977
+Sítio Riacho Dantas|o|1499|-8728|-36354
+Riacho Fundo|o|1438|-7065|-35886
+Riacho|o|2395|-20490|-44895
+Riachão|o|1964|-11241|-42526
+Riachão|o|2058|-12217|-41320
+Riacho do Cipó|o|1600|-8348|-35632
+Sítio Riacho do Mel|o|1713|-9501|-37151
+Riacho Seco|o|1033|-4221|-40587
+Riacho Fundo|o|1832|-13409|-42028
+Riacho Aroeira|o|792|-3700|-42596
+Riacho de Areia|o|2157|-13070|-42247
+Riacho Alegre|o|2188|-13108|-39388
+Riacho da Prensa|o|2188|-13078|-39460
+Riachão 1|o|2188|-13097|-39426
+Riachão 3|o|2188|-13067|-39425
+Povoado Riacho|o|2193|-10862|-40403
+Riacho do Mel|o|1475|-8882|-36237
+Riacho do Buriti|o|2817|-15594|-44237
+Riacho da Ponte|o|2996|-16338|-45100
+Riacho da Areia|o|765|-7546|-42935
+Fazenda Rialta|o|1854|-15330|-39473
+Riachão|o|1459|-6515|-38522
+Riacho Seco|o|2236|-12979|-39413
+Fazenda Riacho do Meio|o|1709|-9035|-35566
+Riacho|o|1853|-12036|-38578
+Riachão|o|1853|-12071|-38518
+Riachinho|o|1021|-4782|-38049
+Sítio Riacho dos Porcos|o|1699|-9298|-37417
+Riachinho|o|1644|-7847|-39005
+Riacho Verde 3|o|1644|-7906|-38962
+Riacho Verde 4|o|1644|-7917|-38964
+Riacho do Padre de Baixo|o|1284|-6884|-38647
+Sítio Riacho do Meio|o|1284|-6942|-38693
+Fazenda Riacho Seco|o|1635|-8210|-39408
+Riacho Verde|o|944|-5873|-39313
+Riacho de Natuba|o|1367|-7639|-35582
+Riacho de Natuba 1|o|1367|-7633|-35589
+Vila Riachuelo|o|2879|-15859|-43065
+Riacho da Cachoeira|l|1296|-7046|-38341
+Riacho|o|1742|-9276|-35384
+Riacho|o|2390|-17324|-43183
+Riacho do Silva|o|2023|-13511|-39911
+Sítio Riachão|o|1264|-7547|-35976
+Riacho da Cruz|o|1408|-7780|-36004
+Riacho Santa Maria|o|712|-3951|-42432
+Sítio Riacho Verde 1|o|1061|-6761|-39791
+Sítio Riacho Verde 2|o|1061|-6761|-39788
+Riacho dos Caldeirões|o|2065|-9099|-39027
+Riachão|o|1580|-9031|-36288
+Sítio Riachão|o|1356|-6787|-38349
+Sítio Riachão dos Anísios|o|1356|-6770|-38323
+Riacho de Baixo|o|728|-7310|-42240
+Riachuelo|o|1663|-8877|-35553
+Riacho Fundo|o|2947|-15226|-42747
+Riacho Dantas|o|2103|-13908|-39529
+Riacho do Padre|o|810|-7340|-40935
+Riacho Fundo de Baixo|o|1266|-7601|-36290
+Riacho do Meio|o|1266|-7694|-36165
+Riacho das Pedras|o|841|-7103|-41862
+Riacho|o|2646|-17175|-42312
+Sítio Riacho do Meio|o|1372|-7340|-37799
+Sítio Riachão dos Coelhos|o|1291|-7137|-35344
+Riacho Grande|o|1775|-10194|-37322
+Riachão|o|1775|-10285|-37180
+Sítio Riacho do Ingá|o|1746|-9575|-36440
+Riacho de Areia|o|2010|-14997|-39674
+Sítio Riachão|o|1500|-8000|-38085
+Sítio Riacho de Algodão|o|1304|-7704|-36684
+Riacho Fundo|o|724|-4650|-41982
+Sítio Riacho Verde 1|o|1243|-7101|-38255
+Sítio Riacho Verde 2|o|1243|-7103|-38265
+Riacho da Areia|o|2969|-16871|-44326
+Riacho dos Alcinos|o|1463|-6622|-38272
+Sítio Riacho|o|1463|-6615|-38272
+Riachinho da Salgada|o|866|-9205|-42535
+Riacho Oleria|o|2656|-17710|-44146
+Riacho dos Santos|o|2364|-16422|-44730
+Riachinho|o|418|-8681|-47005
+Riachinho|o|863|-7541|-42604
+Sítio Riachão II|o|1360|-6534|-37726
+Sítio Riachão das Pedras|o|1360|-6541|-37738
+Sítio Riachão das Pedras 1|o|1360|-6534|-37741
+Sítio Riachão das Pedras 2|o|1360|-6546|-37743
+Riacho|o|748|-7493|-41775

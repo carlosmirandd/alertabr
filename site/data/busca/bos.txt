@@ -1,0 +1,38 @@
+Bosque|b|3823|-20726|-49357|43009
+Bosque da Saúde|b|5219|-15590|-56077|3582
+Bosque|b|3903|-23017|-46967|4660
+Bosque das Mansões|b|4559|-27585|-48627|932
+Bosque do Repouso|b|4385|-28704|-49362|859
+Bosque|b|4388|-27294|-50589|1488
+Jardim do Bosque|b|3335|-20923|-48503|1172
+Bosque dos Ipês|b|11|-10868|-61983|899
+Jardim do Bosque|b|3393|-21127|-48964|602
+Bosque de Capela|b|4692|-29694|-51317|1338
+Bosque Santa Teresinha|b|749|-6764|-43019|620
+Do Bosque|b|70|-9072|-68659|630
+Bosque do Junqueira|b|3870|-23338|-47841|340
+Bosque|b|20|-11904|-61781|792
+Bosque do Embu|b|3434|-23648|-46858|122
+Condomínio Bosque dos Ipês|b|2287|-19544|-47017|75
+Bosque da Ribeira|b|3236|-22119|-41478|82
+Bosque Capuava|b|3434|-23625|-46877|23
+Bosque|d|4666|-29902|-52902
+Bosque|b|4209|-25766|-53535
+Bosque 2|p|1293|-7179|-36021
+Bosque das Palmeiras|n|3375|-22786|-47041
+Condomínio Bosque de Notre Dame|n|3375|-22829|-46967
+Loteamento Bosque Dias Tavares|n|2663|-21645|-43494
+Bosque|n|1293|-7177|-35998
+Sítio Bosque|q|223|-1798|-48606
+Bosque dos Eucaliptos|n|3644|-22801|-47326
+Condomínio Bosque das Águas|n|1585|-7918|-35041
+Bosque das Colinas|n|1207|-5972|-35282
+Bosque de Santana|n|1561|-7846|-35287
+Vila Bosco|n|25|-12511|-61615
+Residencial Bosque do Saguí|n|3413|-20456|-47423
+Bosque|o|476|-2748|-42750
+Fazenda Bosque|o|1698|-8959|-35249
+Condomínio Bosque das Seringueiras|o|2860|-19211|-48778
+Fazenda do Bosque|o|2399|-20924|-46141
+Fazenda do Bosque|l|2549|-19335|-44156
+Bosque Verde|o|1853|-12090|-38462

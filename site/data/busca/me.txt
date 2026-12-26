@@ -1,0 +1,485 @@
+Méier|b|3242|-22903|-43283|39700
+Messejana|b|949|-3827|-38493|43205
+Meireles|b|949|-3728|-38500|38374
+Menino-Deus|b|4931|-30055|-51224|27961
+Vila Metalúrgica|b|3801|-23622|-46539|22258
+Vila Menck|b|3654|-23501|-46769|22240
+Jardim Meriti|b|3249|-22787|-43368|26158
+Jardim Metrópole|b|3249|-22764|-43336|21157
+Mercês|b|4005|-25422|-49293|12290
+Nova Metrópole|b|934|-3771|-38657|19301
+Medeiros|b|3560|-23180|-46997|14151
+Melvi|b|3726|-24036|-46533|15115
+Morro do Meio|b|4447|-26325|-48911|12023
+Medianeira|b|4931|-30065|-51210|8749
+Meia Praia|b|4437|-27134|-48601|21999
+Mercês|b|3066|-19746|-47951|11511
+Conjunto Metropolitano|b|934|-3757|-38660|11153
+Metalúrgicos|b|3654|-23566|-46813|8146
+Nossa Senhora Medianeira|b|4970|-29705|-53810|8912
+Mecejana|b|138|2824|-60688|6594
+Meggliolário|b|2663|-21744|-43347|5404
+Memorare|b|882|-5046|-42817|4342
+Vila Melo|b|3836|-23957|-46380|5576
+Meia Praia|b|4479|-26862|-48651|8380
+Meudon|b|3260|-22440|-42943|6359
+Menino Jesus|b|4970|-29683|-53797|5363
+Praia do Meio|b|1163|-5779|-35195|3671
+Novo México|b|3173|-20370|-40319|3818
+Novo México|b|3247|-22867|-43050|2895
+Cidade dos Meninos|b|3199|-22680|-43323|2440
+Meio da Serra|b|3199|-22590|-43268|2414
+Vila Merlo|b|3113|-20257|-40404|3193
+Jardim Meudon|b|3260|-22437|-42953|3962
+Melo Viana|b|2456|-19501|-42631|4312
+Medianeira|b|4701|-29172|-51198|2495
+Mestre Antônio|b|934|-3707|-38670|2509
+Parque Residencial Mestre Álvaro|b|3166|-20163|-40270|2063
+Medianeira|b|4897|-29896|-50237|4516
+Metropol|b|4385|-28645|-49430|2329
+Menino Deus|b|5244|-13078|-55931|2918
+Mendonça Clark|b|817|-2904|-41784|2136
+Menino Deus|b|4981|-29862|-50514|3382
+Meaipe|b|3125|-20737|-40549|2173
+Jardim Menino Deus II|b|3335|-20913|-48500|2639
+Medianeira|b|5047|-29663|-50758|2900
+Menino Deus|b|4168|-26238|-52687|2214
+Medianeira|b|4746|-29993|-51315|2856
+Menin|b|3353|-22898|-46498|1422
+Menino Jesus|b|4991|-30318|-54308|1972
+Lagoa do Meio|b|3139|-19374|-40063|1327
+Merepe|b|1543|-8495|-35004|1497
+Metalúrgico|b|3182|-22541|-44113|1129
+Meladão|b|749|-6796|-43039|1505
+Medianeira|b|4768|-29218|-51332|1406
+Parque dos Meninos|b|3252|-22828|-42139|1135
+Medianeira|b|4902|-28289|-53491|1487
+Jardim Menino Deus I|b|3335|-20924|-48499|1033
+Medianeira|b|5087|-28947|-51546|1547
+Menino Deus|b|4962|-29095|-53208|2009
+Mestre Neco|b|928|-7042|-39280|1408
+Metalúrgica|b|3181|-22469|-43833|814
+Da Memória|b|90|-4867|-66884|940
+Menino Deus|b|4446|-27197|-51514|892
+Medeiros|b|4991|-30322|-54316|713
+Vila Melo|b|3056|-21693|-45241|648
+Vila Mestre Antônio|b|633|-2549|-44077|367
+Medianeira|b|4663|-30113|-51967|805
+Medianeira|b|4611|-29803|-55793|497
+Melo|b|4366|-26397|-53075|1006
+Medianeira|b|4836|-28212|-51506|664
+Medianeira|b|4626|-29396|-51963|712
+Medianeira|b|5018|-30162|-53568|702
+Novo México|b|3181|-22467|-43814|406
+Menino Deus|b|898|-5517|-38274|717
+Medalha Milagrosa|b|2363|-19531|-49481|653
+Medianeira|b|5041|-29424|-53029|703
+Merlot|b|4648|-29187|-51535|265
+Menegaz|b|4604|-27438|-51529|765
+Melvin Jones|b|4730|-28629|-53619|274
+Medeiros|b|5072|-29092|-53835|239
+Medianeira|b|4926|-27333|-53065|237
+Menino Jesus|b|4477|-28636|-49211|40
+Vila Medeiros|d|3829|-23488|-46583
+Parque Meia Lua|d|3544|-23262|-45964
+Lagoa das Mercês|d|978|-3158|-39601
+Mestre Caetano|d|2902|-19862|-43758
+Melhoramentos|b|3368|-23377|-46761
+Melo Viana|d|2513|-19708|-44181
+Menino Jesus|d|1905|-12713|-38449
+Mendanha|d|2483|-18110|-43525
+Melgaço|d|3119|-20189|-40760
+Sítio do Meio|d|1917|-12810|-39247
+Mel|d|990|-6399|-39579
+Melo|d|1309|-6585|-36109
+Menino Jesus|d|3147|-20403|-41429
+Mercês de Água Limpa|d|3006|-21041|-44605
+Mercadinho|d|2390|-17406|-42918
+Medianeira|d|4609|-28233|-53696
+Mendonça|d|3083|-17543|-42756
+Medeiros dos Gerais|d|2832|-20446|-44270
+Messianópolis|d|5467|-16489|-50692
+Loteamento Medeiros|p|66|-9857|-67758
+Bairro dos Mendes|p|3411|-23764|-47026
+Vila das Mercês|p|1495|-8318|-35099
+Mesquita|q|5569|-16040|-47867
+Vila do Meio|p|174|-977|-46753
+Meireles|p|2794|-19856|-44671
+Centro do Meio|p|475|-5304|-45300
+Vila Melão|p|902|-4046|-38425
+Meia Légua|p|1533|-7599|-34918
+Meia Hora|p|2000|-11295|-41820
+Vila Menino Deus|p|204|-1930|-49142
+Melancia|p|1953|-10576|-39096
+Mestre Campos|p|1953|-10514|-38786
+Mendubim I|p|1076|-5628|-36916
+Mendubim III|p|1076|-5642|-36933
+Mendes 1|p|1567|-7827|-35472
+Medeiros|p|918|-4588|-38094
+Mendes|p|1207|-6000|-35304
+Lagoa do Meio|p|2086|-10625|-39394
+Alto do Meio|p|713|-4800|-42118
+Lagoa dos Mendoça|p|958|-4160|-40721
+Melancia|p|465|-3039|-42103
+Sítio do Meio|p|1951|-11956|-38177
+Melancias|p|1084|-5743|-37849
+Melancial I|p|233|-2537|-49900
+Melancia|p|1911|-11392|-39975
+Mel da Pedreira|q|303|284|-51025
+Sítio do Meio|p|660|-3127|-43319
+Lagoa do Meio|p|2021|-11083|-38101
+Mexeriqueira|p|785|-2961|-41489
+Melancia|p|1556|-7874|-35614
+Lagoa de Melquíades|q|2239|-15272|-41049
+Melquíades|q|2239|-15266|-41045
+Melos|p|2844|-19622|-44947
+Comunidade Menino Deus do Curuçá|p|85|-3161|-57547
+Melancia|p|2106|-11366|-38490
+Meirús|p|1717|-9682|-37396
+Alto do Meio|p|1581|-8562|-36004
+Melancia de Baixo|p|965|-4759|-37292
+Melancias de Cima|p|965|-4776|-37286
+Mendonça|p|199|-7733|-49434
+Melancias|p|942|-4356|-40954
+Melos|p|2223|-14267|-39421
+Medrado|p|1842|-10301|-39765
+Melancia|p|1630|-8392|-36261
+Lagoa do Meio|p|2529|-18766|-45069
+Melancias|p|558|-3423|-42260
+Bairro do Menin|n|3353|-22894|-46498
+Meio da Mata|i|2137|-16849|-39278
+Melos|p|2671|-20937|-43957
+Médio Itacuruçá|q|151|-1848|-48935
+Melancias|p|2718|-15404|-42815
+Merces|p|2108|-12743|-42233
+Mestiço|p|827|-6455|-41327
+Melancia|p|792|-3700|-42669
+Melancia|p|1334|-7432|-35565
+Melancieira|p|2085|-14270|-40575
+Menino Deus|q|182|-2252|-49510
+Menino Jesus|q|182|-2278|-49523
+Mearim|p|645|-5211|-43943
+Fazenda do Meio|p|816|-10379|-44757
+Menkragnotire Velho|i|158|-8668|-54213
+Melancias|p|2687|-15893|-44363
+Melancias|p|2644|-15893|-44365
+Mercês|q|1543|-8401|-35010
+Mercês 2|q|1543|-8390|-35006
+Mercês 3|q|1543|-8393|-35004
+Mesquita|q|5387|-16081|-47870
+Medeiros|p|4047|-25376|-48455
+Bairro dos Messias|p|4145|-23471|-50488
+Melos 1|p|2839|-22487|-45489
+Melos 2|p|2839|-22484|-45497
+Mearim|q|1041|-5470|-39359
+Melancia|p|1410|-6715|-38562
+Melancias|q|931|-4409|-38407
+Mesipi Turu|i|234|1996|-55857
+Menino Jesus Ii|q|204|-2168|-49188
+Menino Jesus do Rio Caji|q|204|-2115|-49201
+Lagoa do Meio|n|893|-2827|-40235
+Menino de Deus|i|114|-3772|-57304
+Menino Jesus de Acará|q|153|-1499|-48302
+Mejkare|i|270|-7437|-51821
+Comunidade Merces|i|125|-182|-66851
+Melo Franco|i|125|562|-70045
+do Médio Rio Negro|i|125|-181|-66962
+do Médio Rio Negro I|i|125|-195|-66818
+Menino Jesus|q|276|-1514|-47360
+Medeiros|n|4342|-26717|-48740
+Lagoa do Meio|q|1892|-14127|-42373
+Mestre Minervino|q|2956|-15902|-44681
+Melhora|q|662|-2967|-45178
+Mendeslândia|p|4138|-22861|-51772
+Comunidade Menino Jesus|i|80|-3702|-59749
+Meninos de Fora|q|1470|-9236|-37052
+Mendes|q|611|-2395|-45456
+Lagoa dos Meninos|q|872|-9200|-42725
+Melo Franco|n|2340|-20199|-44121
+Sítio do Meio|q|608|-3172|-44213
+Sitio do Meio|q|616|-3200|-44427
+Menino Jesus de Praga|p|1118|-6078|-38117
+Menino Jesus|q|193|-1600|-50208
+Meu Sonho|i|87|-4475|-60382
+Metuktire|i|5270|-10337|-53038
+Merepy Syna|i|121|-399|-60305
+Centro do Meio 1|q|589|-3195|-45324
+Centro do Meio I|q|589|-3193|-45327
+Centro do Meio II|q|589|-3205|-45308
+Medianeira das Graças da Boa Vista|q|207|-1643|-47363
+Meriba|i|5267|-14073|-54086
+Menino Jesus|q|222|-2502|-49582
+Menerua Grande|i|97|-2780|-66078
+Sítio Menes|i|1537|-8631|-37811
+Merere|i|116|-4473|-58500
+Lagoa do Meio|q|2043|-11156|-41439
+Meme|q|536|-2780|-44037
+Lagoa das Melancias|q|1015|-4417|-38410
+Meio Centro|q|1998|-12308|-41566
+Medeiros|q|4748|-30886|-52608
+Meia Légua 1|q|563|-3071|-45063
+Meia Légua|q|563|-3085|-45068
+Meloinho 2|q|643|-2876|-44878
+Mejôkrikatejê|i|172|-5149|-48882
+Medeira|q|636|-4423|-44450
+Mercês|q|2210|-13633|-42371
+Merejo|i|1006|-4871|-40050
+Sitio do Meio|i|1006|-4810|-40067
+Meruoca|u|882|-4824|-42751
+Mendes|q|471|-1726|-45135
+Méria|i|74|-3202|-64855
+Méria II|i|74|-3204|-64852
+Meró|i|150|4724|-60515
+Melancias|n|1066|-3586|-39427
+Mercedes Bens|a|5306|-11498|-55691
+Mela|q|494|-3323|-45011
+Mehri|i|117|-1304|-61365
+São Meireles|i|79|-5359|-72878
+Bairro dos Mendes|n|3696|-22756|-46561
+Loteamento Messias Moreira|n|1667|-9404|-36090
+Meu Chão|n|2545|-20275|-49143
+Mestre|q|2903|-18757|-43220
+Melancieira|q|2092|-11951|-41647
+Menino Jesus de Petimandeua|q|205|-1357|-47862
+Melancia|q|1718|-9280|-38040
+Menino Jesus de Guajerutiua|q|534|-2081|-44560
+Centro do Meio|q|492|-3217|-43968
+Mehinako|i|5226|-12603|-53420
+Mendonça|q|2531|-19274|-43015
+Sítio Medeia - Batinga|q|1490|-9049|-36530
+Medeia|q|1490|-9040|-36530
+Mearim dos Leandros|q|797|-6833|-40999
+Jardim Meridien|n|3571|-22495|-46634
+Sítio Mendes|q|1595|-7713|-37881
+Meriore Eda|i|5227|-15622|-53048
+Meruri|i|5227|-15552|-53079
+Fazenda do Meio|q|746|-9432|-42775
+Fazenda do Meio 2|q|746|-9438|-42775
+Fazenda do Meio 3|q|746|-9442|-42779
+Mergulhão|n|3756|-20063|-47437
+Sítio do Meio|a|2027|-10842|-39720
+Mellos|a|1698|-8914|-35291
+Mel de Abelha|a|1915|-14031|-43730
+Centro do Meio II|a|594|-3866|-45151
+Vila Menanes|a|559|-1919|-46033
+Novo México|o|3570|-22689|-47318
+Menino Jesus|a|938|-4345|-38389
+Sítio do Meio|l|1716|-9457|-36686
+Mendonça|o|2490|-20222|-44930
+Sítio Mendes 3|l|1567|-7819|-35466
+Menino Jesus|a|1831|-11752|-38657
+Medio II|o|151|-1750|-48966
+Médio I|o|151|-1739|-48985
+Merêncio|a|1731|-9221|-36379
+Meruoquinha|l|998|-3587|-40377
+Mestre Campos|o|3048|-17713|-41495
+Meu Rancho|a|1188|-5412|-35633
+Lagoa das Mercês I|o|978|-3166|-39579
+Mel|o|978|-3450|-39673
+Mergulhão de Cima|o|978|-3269|-39549
+Mergulhão dos Norbertos|o|978|-3265|-39549
+Sítio do Meio|o|978|-3523|-39528
+Comunidade Menino Deus|o|109|-3560|-60897
+Melão|o|995|-4072|-38818
+Melão II|o|995|-4069|-38818
+Melão III|o|995|-4069|-38814
+Melão IV|o|995|-4064|-38821
+Sítio Melancia 3|l|1556|-7870|-35618
+Medeiros|o|2513|-19651|-44445
+Centro do Meio|o|612|-4038|-45486
+Sítio do Meio|o|1064|-3662|-41022
+Mesa de Pedra|o|826|-7118|-41480
+Meleiros|o|2475|-18809|-44686
+Sítio Melo|o|913|-7308|-39394
+Meio Centro do Curicaca|o|156|-1975|-54541
+Sítio do Meio|o|1900|-10168|-40293
+Sítio Melancias|o|1045|-4933|-37891
+Sítio Melancias I|o|1045|-4934|-37898
+Sítio Melancias II|o|1045|-4935|-37908
+Sítio Melancias III|o|1045|-4932|-37904
+Lagoa do Meio|o|1929|-11578|-39171
+Comunidade Menino Deus|o|114|-3630|-58228
+Melões|o|1007|-5207|-38272
+Melões II|o|1007|-5202|-38271
+Melo dos Pinheiro|o|966|-6271|-38570
+Melo dos Pinheiros|o|966|-6271|-38570
+Melancia|o|1943|-12646|-39181
+Sítio Merereba|o|1325|-6861|-35402
+Mendes 2|o|1567|-7821|-35462
+Mendes 3|o|1567|-7833|-35475
+Sítio Mendes 2|o|1567|-7829|-35466
+Melancias dos Josés I|o|1052|-3611|-39216
+Centro do Meio|o|613|-3929|-45727
+Melancia|o|954|-3186|-41313
+Mendes|o|2177|-12446|-39202
+Morro do Meio|o|5047|-29740|-50762
+Mear|o|2134|-14525|-40316
+Sítio do Meio|o|1051|-3995|-40846
+Bairro dos Mellos|o|3377|-22777|-45654
+Mendonça|o|1352|-6785|-35199
+Centro do Meio|o|548|-4504|-45058
+Lagoa dos Mendonça|o|958|-4162|-40724
+Melancia|o|1795|-10242|-37571
+Jardim do Meio|o|1023|-3484|-39056
+Sítio Messias|o|1027|-5511|-39732
+Memória|o|510|-5908|-44078
+Mestiça|o|2905|-16093|-42334
+Lagoa do Meio|o|872|-9024|-42766
+Melancia|o|1029|-3765|-39141
+Meruoquinha I|o|998|-3587|-40375
+Melancia|o|2352|-19801|-43541
+Centro Melgaço de Baixo|o|3119|-20209|-40707
+Melgacinho|o|3119|-20241|-40705
+Melgaço de Baixo|o|3119|-20217|-40724
+Melancia|o|460|-5407|-46456
+Centro do Meio|o|587|-4631|-44563
+Lagoa do Mel|o|1681|-9741|-36853
+Fazenda do Meio|o|1944|-8804|-39723
+Sítio Menfins|o|1365|-7905|-37006
+Sítio Melancia|o|1523|-7551|-39614
+Fazenda Meri Pobo|o|985|-4831|-37704
+Lagoa do Meio|o|793|-4212|-42898
+Lagoa do Meio|o|1763|-10408|-37068
+Centro do Meio|o|513|-1876|-44750
+Condomínio Meneses|o|2850|-19100|-45085
+Melos|o|1923|-10560|-38441
+Meia Lua|o|3971|-25280|-49466
+Meia Lua dos Freitas|o|3971|-25272|-49433
+Mendes|o|582|-5710|-43584
+Sítio do Meio|o|582|-5591|-43621
+Alto dos Mendes|o|1059|-5361|-38068
+Meia Légua|o|2358|-22678|-46058
+Melancias|o|829|-4021|-41711
+Sítio Melancia 2|o|1556|-7878|-35621
+Lagoa do Meio|o|1541|-8840|-37717
+Mercador|o|2143|-10973|-39681
+Povoado Melancia|o|652|-4290|-43955
+Meia Mata|o|996|-3138|-40119
+Povoado Meia Mata|o|996|-3140|-40085
+Lagoa do Mel|o|1674|-9645|-36743
+Lagoa do Meio|o|632|-6335|-43804
+Melancia|o|1917|-12604|-39339
+Medrado|o|1902|-11874|-41672
+Medroso|o|1683|-9633|-36640
+Sítio do Meio|o|1749|-10028|-36863
+Lagoa do Meio|o|1587|-8509|-36913
+Lagoa do Meio|o|914|-4347|-38652
+Mendonça|o|1331|-7264|-35400
+Centro do Meio dos Davi|o|654|-4532|-44653
+Mendes|o|489|-5708|-43593
+Meneses|o|489|-5764|-43886
+Sítio do Meio|o|606|-7720|-46747
+Praia das Melancias|o|965|-4761|-37279
+Sítio do Meio|o|1070|-3597|-39555
+Melindrosa|o|594|-3932|-45195
+Melancias|o|909|-6990|-40060
+Centro dos Melos|o|580|-2737|-45029
+Meio de Campo|o|1967|-12566|-39106
+Fazenda do Meio|o|2362|-21611|-46196
+Mendonça|o|591|-4467|-44254
+Povoado Vila Mendes|o|591|-4332|-44302
+Alto do Meio|o|1941|-11614|-38220
+Lagoa do Meio|o|1764|-10319|-37678
+Melo 1|o|1309|-6612|-36085
+Lagoa do Meio|o|703|-3102|-41873
+Melancieira|o|2146|-12378|-39520
+Meião|o|480|-2521|-44876
+Vila do Meio|o|480|-2556|-44725
+Mexerica|o|2717|-20227|-42288
+Bairro Medeiros|o|3748|-24222|-48840
+Centro do Meio|o|517|-4955|-44945
+Menezes|o|2190|-12700|-39203
+Bairro Melamico|o|3603|-24248|-47457
+Melancias|o|2029|-14058|-41351
+Meia Légua|o|1808|-11118|-37646
+Jardim Meridien|o|3271|-22492|-46634
+Povoado Fazenda Mearim|o|521|-6596|-46157
+Mergulhão|o|3926|-25262|-48744
+Lagoa do Melador|o|2810|-18447|-42569
+Mercês|o|2810|-18641|-42442
+Meladinho|o|585|-2779|-42561
+Mendonça|o|1937|-10311|-37923
+Mendonça|o|1339|-7044|-36603
+Mendonça II|o|1339|-7059|-36638
+Mendonça III|o|1339|-7042|-36620
+Sítio Mendonça da Pista|o|1339|-7063|-36609
+Meios|o|1984|-11521|-41947
+Metal|o|596|-4693|-44975
+Sítio do Meio|o|1530|-8591|-35434
+Sítio Mercador Gonçalinhos|o|1253|-6924|-35317
+Sítio Mercador de Cima|o|1253|-6928|-35328
+Metade da Estrada|o|1782|-10619|-36844
+Mendes|o|1928|-12850|-39201
+Sítio Melo|o|1030|-6199|-38587
+Sítio Melo I|o|1030|-6201|-38583
+Centro do Meio|o|511|-3791|-44706
+Centro dos Medeiros|o|546|-5100|-44740
+Medonho|o|194|-1886|-55166
+Melancia 2|o|1863|-11876|-42070
+Sítio Melancia|o|1630|-8386|-36259
+Lagoa do Meio|o|898|-5540|-38277
+Melancia|o|1857|-12310|-44470
+Sítio Meladinho|o|1603|-8962|-36783
+Sítio do Meio|o|2041|-13223|-39561
+Lagoa do Meio|o|1529|-7962|-35855
+Medeiros|o|2624|-20279|-44465
+Meloso|o|1866|-11944|-41735
+Lagoa dos Meninos|o|2092|-12085|-41399
+Meninos|o|3430|-24565|-48151
+Merces de Fortaleza|o|2894|-18227|-43183
+Meia Laranja|o|2466|-20762|-45568
+Melancia|o|2009|-10795|-42199
+Lagoa do Meio|o|1882|-11999|-42530
+Melancias|o|964|-4924|-38573
+Sítio Melancia|o|1484|-8321|-38037
+Sítio Melin|o|1484|-8194|-37978
+Melos|o|3006|-20877|-44591
+Sítio do Meio|o|1499|-8775|-36314
+Mescla|o|2586|-19918|-44713
+Medina|o|2619|-19148|-41851
+Mesquita|o|5061|-29510|-49984
+Comunidade Merquilândia|o|2635|-16412|-40204
+Núcleo Mercedina|o|5115|-22330|-53178
+Fazenda Merces|o|2218|-12375|-38616
+Melancias dos Tabosas|o|1054|-3618|-39223
+Melancias dos Tabosas I|o|1054|-3640|-39229
+Melancias dos Tabosas II|o|1054|-3629|-39226
+Mesina|o|2960|-20874|-42792
+Melado a Rio do Peixe|o|2236|-12939|-39419
+Lagoa do Meio|o|816|-10245|-44490
+Menino Jesus|o|76|-3646|-61503
+Chácaras Mendonça|o|3002|-20234|-44930
+Mendonça|o|3002|-20224|-44934
+Mesquita|o|2531|-19198|-42900
+Sítio do Meio|o|566|-3463|-42888
+Melosa|o|1036|-7077|-40051
+Sítio Melancias|o|1036|-7081|-39958
+Sítio Melancias I|o|1036|-7088|-39991
+Mearim II|o|797|-6805|-41024
+Lagoa do Meio|o|1454|-6593|-35476
+Mendes|o|1595|-7710|-37875
+Mesinhas|o|1771|-10218|-37315
+Melancia dos Leite|o|945|-6047|-38276
+Mesinhas|o|1775|-10217|-37314
+Melo|o|2325|-19756|-43518
+Bairro dos Melos|o|4307|-24712|-49481
+Melo|o|2931|-19210|-43676
+Bairro Mendonça|o|3755|-23826|-49557
+Messias Gomes|o|2988|-19969|-42676
+Melos|o|2497|-20133|-42927
+Sítio Melancia|o|1601|-7891|-35613
+Melancias|o|853|-7237|-42461
+Medeiros de Baixo|o|2832|-20447|-44265
+Medeiros de Cima|o|2832|-20456|-44296
+Mendes|o|1263|-6588|-36257
+Melancia|o|1780|-10085|-37204
+Lagoa da Merenda|o|736|-5647|-42788
+Merengo|o|2913|-20153|-42814
+Sítio do Meio|o|1712|-10031|-36860
+Fazenda do Meio|o|411|-11997|-46468
+Medeiros|o|2814|-20327|-45296
+Mexeriqueira|o|2653|-19175|-42693
+Sítio do Melo|o|1393|-7738|-37051
+Sítio do Meio|o|1702|-9445|-36421
+Sítio do Meio|o|1725|-9464|-36313
+Medeiros|o|3004|-19326|-43162

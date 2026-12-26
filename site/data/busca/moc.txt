@@ -1,0 +1,174 @@
+Mocambinho|b|882|-5026|-42814|24132
+Vila Mocó|b|1590|-9386|-40505|4752
+Mocambo|b|16|-8768|-63902|624
+Mocós|b|1636|-7519|-35308|1383
+Mocosinho|b|1636|-7515|-35308|1359
+Mocoquinha|b|3609|-21462|-46997|1170
+Vila Moca|b|4747|-29230|-51875|480
+Nova Mocajuba|d|174|-1287|-46881
+Mocambo|d|119|-2456|-57281
+Mocambeiro|d|2719|-19546|-44028
+Mocambinho|d|2854|-15853|-43061
+Mocambo|d|996|-3223|-40320
+Mococa das Gerais|d|2744
+Moçambo|d|2752|-21333|-46571
+Mocambo|d|1983|-12703|-42327
+Sítio Mochila 3|p|1531|-8927|-36559
+Mocambo|q|4931|-30037|-51226
+Mocambo|p|259|-1242|-48124
+Mocozeiro|p|2000|-11258|-41820
+Mocambo|p|292|-1224|-46195
+Mocó|p|2153|-10649|-38407
+Mocambo|p|2956|-16060|-44813
+Mocambo do Vento|p|1860|-10829|-42883
+Comunidade Mocajubinha|p|162|-1179|-46588
+Mocambo|p|2060|-13737|-42238
+Mocotó|q|4398|-27606|-48544
+Mocós|p|745|-3877|-42135
+Mocambo|p|2170|-13280|-44562
+Núcleo Mocambinho|p|2639|-15093|-44016
+Lagoa das Moças|p|1908|-10595|-39751
+Mocambo|p|248|-2233|-53858
+Sítio das Moças|p|2027|-10792|-39966
+Mocambinho|p|488|-4022|-42851
+Praia do Mocoóca|p|217|-632|-47539
+Mocambinho|p|2540|-16656|-43668
+Mocal|p|471|-1673|-45020
+Mocotó|p|1286|-6574|-35836
+Mocambo de Baixo|p|2070|-14331|-43723
+Mocó|p|2253|-15581|-41508
+Mocajatuba|p|188|-910|-48236
+Mocambo da Delinha|p|516|-4108|-42984
+Mocambo|q|3125|-20515|-40509
+Mocó|p|1242|-7490|-37645
+Mocambinho|p|701|-4148|-41913
+Mocorongo|q|508|-4835|-44088
+Mocó de Cima|p|1426|-6942|-38183
+Mocambinho|p|862|-3707|-41914
+Sítio do Mocó|p|730|-8849|-42557
+Mocambo|q|212|-3100|-56587
+Moçoroca|q|662|-3221|-45003
+Mocambo|q|2321|-17527|-43831
+Mocambo da Cachoeira|q|2194|-12553|-41722
+Mocambo|q|611|-2318|-45185
+Mocambo|q|2639|-15086|-44011
+Mocó|q|1520|-8042|-37710
+Mocambo do Rio Azul|q|2158|-11634|-37851
+Mocambo / Cacimba de Negros|q|1546|-8978|-37472
+Mocambo|q|1546|-8988|-37486
+Mocambo|q|1806|-9786|-37411
+Mococa 1|n|2744|-22402|-46502
+Mococa 2|n|2744|-22400|-46493
+Mococa 3|n|2744|-22401|-46507
+Mocajuba|q|179|-1557|-48106
+Mococa|i|4154|-24012|-50767
+Mocó|q|2124|-13169|-41691
+Mocambo|q|1753|-10198|-37134
+Mocambo|q|2017|-12907|-38673
+Mocambo|q|235|-1555|-47143
+Mocajubal 2|q|453|-2290|-44493
+Mocagituba 3|q|453|-2551|-44644
+Mocajituba|q|453|-2540|-44638
+Mocajubal 1|q|453|-2543|-44654
+Mocagituba|q|453|-2556|-44654
+Mocajituba I|q|453|-2540|-44646
+Mocambo|q|636|-4371|-44523
+Mocobeu|q|1977|-11705|-42023
+Moçoroca|q|494|-3271|-45064
+Mocó|q|1677|-9280|-36769
+Mocambo|n|1772|-10556|-37635
+Mocobeu|q|1863|-11802|-42057
+Mocó|q|1727|-9339|-37445
+Mocambo|a|501|-4741|-43024
+Mocó dos Pretos|q|2312|-16984|-42437
+Moça Santa|q|2420|-17011|-42604
+Mocambo|q|2172|-12024|-38865
+Mocó|q|2172|-12094|-38839
+Mocambo|q|834|-8352|-41389
+Mocó|q|2538|-17059|-42377
+Vila Moça Bonita|a|237|-3686|-50205
+Mocotó|o|3191|-21864|-41715
+Mocotó 1|l|1628|-7849|-35820
+Moçambique|a|2005|-13028|-40964
+Mocambo|a|1841|-12905|-41235
+Mocó|a|1841|-12569|-41088
+Mocambo|o|1865|-12279|-45028
+Sítio Mochila 1|o|1531|-8942|-36553
+Sítio Mochila 2|o|1531|-8933|-36552
+Mocambo|o|978|-3530|-39646
+Vila Mocotó|l|279|-3699|-51996
+Sítio Mocambo|l|1695|-9770|-36442
+Mocambo|o|940|-5269|-40796
+Mocotó 2|o|1628|-7853|-35818
+Mocotó 3|o|1628|-7844|-35818
+Mocotó 4|o|1628|-7842|-35817
+Mocó|o|1007|-4653|-38387
+Mocambo|o|1953|-10406|-38897
+Mocambo I|o|1953|-10406|-38898
+Mocambo II|o|1953|-10394|-38893
+Mocó|o|512|-4133|-44106
+Mocó|o|1052|-3539|-39188
+Mocambo de Baixo|o|2956|-16047|-44821
+Sítio Moco|o|1494|-8659|-37160
+Mocambo I|o|1824|-10862|-38116
+Mocambo II|o|1824|-10820|-38039
+Alto do Mocambo|o|2194|-12409|-41869
+Mocambo|o|883|-4613|-42696
+Mocambo|o|999|-7393|-38702
+Mocambo|o|774|-4886|-42610
+Mocambo|o|1795|-10166|-37558
+Mocotó|o|1073|-6793|-39210
+Mocotó I|o|1073|-6785|-39219
+Mocambo|o|465|-3137|-42018
+Assentamento Mocha|o|808|-7093|-42319
+Mocambo da Onça|o|2854|-15605|-43024
+Fazenda Mocambo|o|1911|-11257|-40019
+Mocambo|o|1991|-11929|-38412
+Sítio Mocotó|o|991|-6688|-39036
+Mocambinho|o|697|-9366|-44531
+Mocambo|o|2117|-12550|-43174
+Mocó de Baixo|l|1426|-6940|-38174
+Mocoré dos Cosmes|o|1015|-4592|-38522
+Mocambo|o|2082|-11290|-40826
+Mocó|o|2082|-11538|-40616
+Mocambo|o|2797|-19233|-44399
+Mocó de Cima|o|974|-3766|-39775
+Mocó|o|885|-6277|-41604
+Sítio Mocó|o|1524|-7979|-35442
+Mocó|o|2163|-12006|-38967
+Moça Branca|o|1394|-7764|-37966
+Moça Branca 2|o|1394|-7765|-37968
+Mocós|o|1473|-8480|-36025
+Sítio Moça Branca|o|1527|-7783|-37961
+Mocó|o|2146|-12445|-39783
+Mocó|o|1623|-7893|-39273
+Moçambique|o|1069|-3619|-39314
+Mocambo|o|1937|-10286|-38018
+Mocambo|o|1932|-14715|-42002
+Mocambo|o|1777|-11455|-37492
+Sítio Mocotó|o|1286|-6561|-35847
+Mocambo de Cima|o|2070|-14345|-43731
+Mocambo|o|1842|-10462|-40003
+Sítio Mocambo|o|1456|-7522|-37955
+Moçambinho|o|2529|-18635|-44911
+Mocó|o|2155|-13667|-41631
+Sítio Mocós|o|1582|-8901|-36619
+Mocó|o|1846|-12395|-39213
+Mocó|o|2080|-13798|-42990
+Povoado Mocambo Velho|o|516|-4078|-42955
+Mocambo do Pedro|o|875|-4796|-41749
+Mocambo I|o|477|-3072|-43415
+Mocambo II|o|477|-3059|-43420
+Sítio Mocois|o|1264|-7640|-35875
+Mocambo do Alto|o|2087|-12001|-43097
+Mocambo do Branco|o|2087|-11736|-42976
+Mocozinho|o|2104|-12997|-40007
+Fazenda Mochinha|o|1707|-9598|-37268
+Mocambo|o|688|-5779|-42532
+Mocambo|o|802|-7235|-42803
+Mocós|o|1053|-5331|-38296
+Mocós I|o|1053|-5333|-38291
+Mocós II|o|1053|-5331|-38290
+Mocó|o|709|-7564|-41869
+Mococa|o|2402|-21404|-44521
+Mocoqinha - Santa Barbara|o|2402|-21397|-44535

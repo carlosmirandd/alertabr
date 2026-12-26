@@ -1,0 +1,143 @@
+Baixinha|b|501|-4851|-43335|313
+Baixio|b|3519|-24186|-46796|146
+Baixio Velho|b|915|-7170|-38789|191
+Baixio do Exu|b|1073|-6803|-39306|108
+Baixio das Palmeiras|d|941|-7253|-39385
+Baixio da Donana|d|990|-6351|-39682
+Baixinha|d|2222|-13114|-39605
+Baixio Grande|d|898|-5452|-38120
+Baixio|d|944|-5903|-39205
+Baixio do Popó|p|989|-7182|-39360
+Baixio dos Ferreiras|p|967|-6394|-39434
+Baixio|p|1900|-10395|-40330
+Baixio do Boi|p|921|-7507|-39030
+Baixio|p|1952|-12103|-37692
+Baixio|p|988|-2954|-40494
+Baixio|p|904|-4395|-38778
+Baixio dos Ferreira|p|990|-6401|-39436
+Baixinha da Pindobeira|p|1927|-12502|-38935
+Baixio|p|1038|-5905|-40776
+Vila Baixinha|p|2222|-13115|-39605
+Baixinhos|p|180|-1937|-46388
+Baixio|p|1873|-12779|-40565
+Baixio de Cima 1|p|1610|-7824|-35919
+Baixio-Castanhola|p|1610|-7844|-35914
+Baixinha|p|2856|-17850|-41702
+Baixio|p|936|-3081|-41253
+Baixinha dos França|p|1211|-5259|-35810
+Sítio Baixio|n|941|-7169|-39384
+Baixinha|p|875|-5114|-41823
+Baixio|p|864|-6851|-41461
+Baixinhas|p|1037|-5696|-38198
+Baixio do Cacimbinha|p|755|-7185|-41324
+Baixinha|q|1900|-10024|-40714
+Baixinha|p|855|-5968|-42638
+Baixinha|q|166|-2673|-49702
+Sítio Baixio do Meio|q|1523|-7570|-39801
+Baixinha|q|1999|-12096|-38741
+Baixiu|q|5197|-15333|-57000
+Baixio do Maia|i|1014|-5643|-40821
+Baixinha|q|222|-2664|-49693
+Baixinha|q|2212|-13541|-39112
+Sítio Baixio|q|1536|-9310|-36975
+Baixio|q|1536|-9342|-36996
+Baixinho|q|494|-3335|-45132
+Baixio do Boi|a|1618|-7865|-38854
+Baixio|o|1509|-8372|-35977
+Baixio da Cacimbinha|l|1602|-8212|-39208
+Baixio dos Oitis|o|941|-7289|-39374
+Sítio Baixiozinho|o|967|-6271|-39353
+Baixio dos Cordas|o|913|-7298|-39366
+Baixio das Cobras|o|931|-4398|-38409
+Baixio do Macários|o|931|-4402|-38371
+Baixio|o|1716|-9418|-36703
+Baixinha da Aroeira|o|893|-3008|-40013
+Baixio dos Henriques|o|1289|-6837|-38530
+Baixio do Gravata - Gravata Triunfo|o|1602|-8168|-39300
+Baixio do Tanque|o|1602|-8064|-39244
+Baixinha|o|922|-2924|-40582
+Baixio|o|1007|-5202|-38556
+Baixio dos Lorenssi|o|966|-6388|-38640
+Sítio Baixio da Roncadeira|o|966|-6587|-38816
+Sítio Baixio da Roncadeira II|o|966|-6542|-38745
+Sítio Baixio da Roncadeira III|o|966|-6536|-38747
+Baixio do Boi I|o|921|-7511|-39025
+Baixio do Boi II|o|921|-7509|-39021
+Baixio do Boi III|o|921|-7517|-39026
+Baixio do Boi IV|o|921|-7520|-39019
+Sítio Baixio dos Bastos|o|921|-7620|-39002
+Sítio Baixio dos Bastos II|o|921|-7616|-39028
+Sítio Baixio dos Bastos III|o|921|-7621|-39020
+Baixinha 1|o|1492|-8115|-36355
+Baixinha 2|o|1492|-8111|-36351
+Baixinha|o|673|-4935|-42537
+Baixio da Aguada|o|2194|-12284|-42002
+Baixio do Angical|o|2194|-12334|-41966
+Sítio Baixio|o|1735|-9359|-37238
+Baixinha|o|980|-3151|-39940
+Sítio Baixio|o|894|-6044|-39713
+Baixios|o|899|-3292|-39757
+Baixio|a|1400|-6563|-35683
+Baixio|o|998|-3479|-40480
+Baixio|o|972|-4520|-40735
+Baixio da Roça Velha|o|1618|-7895|-38807
+Baixio do Boi Sede|o|1618|-7884|-38855
+Baixios|o|2158|-11580|-37950
+Baixio II|o|919|-2957|-40500
+Sítio Baixio|o|991|-6800|-39022
+Baixinha|o|488|-3810|-43060
+Baixinha dos Flores|o|488|-3800|-43050
+Sítio Baixio dos Gonzaga|o|1544|-7596|-40213
+Baixio do Maia I|o|1014|-5648|-40821
+Baixio do Minas|o|986|-7622|-39174
+Baixio|o|1985|-12057|-43109
+Baixio dos Ferreiras I|o|990|-6401|-39442
+Baixio dos Ferreiras II|o|990|-6402|-39441
+Baixio|o|1683|-9513|-36652
+Baixinha Pindobeira|o|1927|-12503|-38930
+Baixinha|o|2116|-13412|-42257
+Sítio Baixio dos Ramos|o|906|-7234|-40142
+Baixio|o|942|-4426|-40856
+Baixio II|o|942|-4424|-40848
+Baixio de São Roque|o|942|-4420|-40848
+Sítio Baixinha|o|942|-4417|-40790
+Baixio do Fumo|o|1035|-7518|-39074
+Baixio do Fumo I|o|1035|-7524|-39076
+Baixio do Mouco|o|1047|-7233|-40296
+Centro dos Baixinhos|o|596|-4838|-45154
+Baixinha|o|2046|-11059|-42023
+Baixio dos Bernardes|o|1012|-7041|-39722
+Sítio Baixio dos Clementinos|o|1030|-6179|-38533
+Sítio Baixio dos Clementinos I|o|1030|-6182|-38538
+Sítio Baixio dos Clementinos II|o|1030|-6180|-38536
+Sítio Baixio dos Clementinos III|o|1030|-6182|-38521
+Sítio Baixio dos Clementinos IV|o|1030|-6179|-38537
+Sítio Baixio dos Silvestre|o|1030|-6151|-38480
+Baixinha|o|2217|-13556|-39614
+Baixinha|o|2007|-14195|-39815
+Baixio de Cima 2|o|1610|-7816|-35915
+Baixio de Cima 3|o|1610|-7820|-35912
+Baixio do Eliseu|o|1608|-8241|-40508
+Baixio dos Rodrigues|o|1608|-8064|-40486
+Baixio|o|905|-4786|-40828
+Baixio|o|827|-6473|-41358
+Povoado Baixio|o|1670|-9641|-36562
+Sítio Baixio das Cobras|o|1512|-7687|-39254
+Baixio dos Moisés|o|1028|-7805|-39081
+Alto do Baixinho|o|644|-3808|-45225
+Fazenda Baixinha|o|2132|-13203|-40446
+Baixinha|o|1949|-12899|-39575
+Assentamento Baixinha|o|704|-5298|-41195
+Assentamento Baixio da Serrinha|o|704|-5242|-41333
+Assentamento Baixio do Saco|o|704|-5228|-41352
+Sítio Baixio dos Gaviões|o|1068|-6604|-38660
+Baixio|o|945|-6010|-38390
+Baixio Grande|o|911|-6696|-38717
+Baixio Grande I|o|911|-6707|-38739
+Baixio Grande II|o|911|-6709|-38741
+Baixio Grande III|o|911|-6711|-38738
+Baixio do Canto|o|911|-6706|-38835
+Assentamento Baixio da Cacimbinha|o|755|-7184|-41309
+Baixio do Geminiano|o|755|-7171|-41343
+Sítio Baixio|o|1627|-7560|-37697
+Baixio dos Belos|o|737|-7964|-40692

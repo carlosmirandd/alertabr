@@ -1,0 +1,221 @@
+Planalto Ayrton Senna|b|949|-3834|-38573|37890
+Plataforma|b|2162|-12896|-38483|25752
+Planalto|b|1163|-5852|-35256|37166
+Planalto|b|3811|-23700|-46570|35138
+Planalto|b|2309|-19834|-43949|18501
+Planalto|b|111|-3065|-60058|17834
+Planalto da Boa Esperança|b|1337|-7196|-34860|14331
+Planalto Serrano|b|3166|-20129|-40280|16042
+Planalto|b|3067|-18935|-48314|12643
+Planalto|b|4701|-29187|-51168|12137
+Planalto|b|5122|-20453|-54629|6777
+Planalto Treze de Maio|b|1162|-5221|-37339|9880
+Planalto|b|1652|-9725|-36663|8843
+Jardim Planalto|b|3700|-22745|-47672|7088
+Planalto|b|882|-5058|-42777|5315
+Planalto|b|3139|-19348|-40053|8232
+Jardim Planalto|b|1110|-5929|-35254|6966
+Planalto Carapina|b|3166|-20206|-40269|5282
+Planalto|b|5219|-15583|-56038|4431
+Planalto Caucaia|b|934|-3746|-38665|5156
+Planície da Serra|b|3166|-20153|-40243|3644
+Planalto|b|4168|-26240|-52738|6746
+Planalto|b|16|-8736|-63842|3582
+Planalto|b|4975|-27885|-54482|6596
+Jardim Residencial Planície|b|3191|-21722|-41300|3399
+Planalto|b|1465|-7906|-34920|5938
+Jardim Planalto|b|3677|-22749|-47172|5559
+Platina|b|3654|-23497|-46762|2865
+Planalto Renascer|b|1039|-4959|-39036|5179
+Planalto Boa Esperança|b|653|-5151|-42831|3952
+Planalto da Catumbela|b|1045|-4943|-37986|5110
+Jardim Planalto|b|4763|-29858|-51138|4635
+Platô do Piquiá|b|86|-8793|-67326|5782
+Planalto|b|940|-5193|-40683|3589
+Planalto|b|19|-11716|-61783|3866
+Planalto|b|2558|-18851|-41975|2275
+Planalto da Bela Vista|b|1045|-4928|-37988|3289
+Platina|b|2630|-18976|-49474|2761
+Plínio Coelho|b|107|-2750|-66776|3897
+Planalto|b|3173|-20353|-40340|1256
+Planalto da Piracicaba|b|1050|-4343|-40153|3014
+Planalto|b|2804|-18634|-46495|1835
+Planeta|b|3113|-20293|-40397|1347
+Planalto|b|4974|-30873|-55520|2216
+Jardim Planalto|b|3115|-19545|-40625|1846
+Planalto Sambaíba|b|749|-6765|-42999|2287
+Planalto|b|4794|-28843|-51902|3118
+Planalto Universitário|b|1039|-4968|-39024|1721
+Planalto|b|3105|-19796|-40280|1609
+Planalto Formosa|b|653|-5113|-42831|1319
+Planalto|b|4837|-29427|-51984|1635
+Jardim Planalto|b|3870|-23343|-47869|1443
+Planalto|b|22|-11686|-62712|2568
+Planalto|b|989|-7248|-39308|997
+Planalto Aeroporto|b|1007|-5078|-38372|1671
+Plano Piloto|b|3936|-24409|-53518|1945
+Planalto Norte|b|1065|-3264|-39274|1335
+Planalto|b|225|-1990|-54072|1311
+Planalto|b|4696|-29297|-51514|1663
+Planalto|b|990|-6517|-39518|1533
+Planalto Bela Vista|b|749|-6784|-43032|1070
+Placa|b|968|-5406|-40299|1498
+Planalto|b|4805|-28637|-53091|1505
+Planalto|b|4768|-29222|-51344|906
+Planalto|b|124|-3088|-67955|1155
+Planalto|b|4648|-29166|-51501|649
+Planalto|b|4788|-29391|-50877|951
+Planalto|b|5080|-28515|-50942|805
+Planalto|b|23|-10403|-65331|1019
+Planalto|b|4747|-29228|-51885|1080
+Planalto|b|1025|-6211|-40700|952
+Planalto|b|5033|-28708|-51948|1111
+Planalto|b|4516|-27262|-49924|1074
+Planalto|b|4959|-30244|-54941|821
+Planalto|b|905|-4753|-40831|1198
+Jardim Planalto|b|3056|-21695|-45244|611
+Jardim Planalto|b|4611|-29808|-55812|582
+Planalto|b|4730|-28616|-53619|614
+Planalto|b|4902|-28278|-53517|629
+Planalto|b|923|-7081|-40385|749
+Planalto|b|194|-1882|-55121|905
+Planalto|b|5116|-22097|-56527|772
+Planalto|b|4622|-28853|-51295|895
+Conjunto Residencial Planville|b|4120|-23395|-51958|262
+Planalto|b|514|-5528|-47398|835
+Planalto|b|967|-6353|-39292|396
+Planalto dos lemos|b|935|-6627|-39063|602
+Plataforma|b|3615|-24132|-46691|376
+Planalto|b|5320|-14367|-56976|992
+Plácido de Castro|b|53|-10940|-69559|684
+Planalto|b|2296|-18107|-44256|769
+Planalto do Sol|b|3230|-22500|-44015|359
+Planalto|b|5001|-27776|-51590|337
+Planalto do Cadeiras|b|935|-6611|-39050|122
+Planalto dos Diamantes|b|5194|-14476|-56841|141
+Planaltina|r|5569|-15617|-47651
+Plano Piloto|r|5569|-15875|-47878
+Plano Alto|d|5079|-29767|-56522
+Planalto|d|4379|-27159|-51862
+Planalto de Minas|d|2483|-17650|-43323
+Plácido Martins|d|904|-4519|-38719
+Planalto do Sul|d|3873|-22315|-52246
+Planalto|d|4727|-27472|-54181
+Planalto do Oeste|d|4150|-24402|-54047
+Planalto|d|908|-6325|-40247
+Novo Planalto|d|5055|-27358|-54125
+Plautino Soares|d|3038|-19153|-42170
+Planalto do Cauipe|p|934|-3640|-38806
+Planalto do Cauipe 1|p|934|-3640|-38814
+Planalto Cipoal|p|264|-2535|-54728
+Vila Planalto|p|264|-2564|-54715
+Placas|p|2120|-9650|-38362
+Novo Planalto ou Quatro Bocas|p|231|-4458|-50477
+Vila Plano Dourado|p|270|-5201|-50818
+Planalto|p|3290|-20952|-51334
+Chácaras da Planície|n|3848|-23564|-47542
+Vila Planalto|p|290|-3649|-53487
+Placa de Araioses|p|465|-3056|-42013
+Planície / Ponta da Lama / Veiga|n|3191|-21838|-41433
+Placas|p|5507|-15678|-49046
+Placas|p|1633|-7895|-36098
+Placa do José Pereira|p|1015|-4554|-38595
+Planalto|p|1902|-11807|-41776
+Chácaras Planalto, Jardim Horizonte e Novo Horizonte|n|3484|-22880|-47256
+Planalto Verde|p|5369|-17333|-51537
+Planalto|p|2205|-10393|-38178
+Placas 1|p|1529|-7967|-35913
+Placa Luar|p|4085|-24143|-51701
+Placa de Santo Antônio|p|5242|-16119|-54851
+Novo Planalto|p|5408|-16678|-50301
+Planalto|p|2032|-13607|-44513
+Placas|p|566|-3568|-42686
+Novo Planeta|p|5190|-9388|-57226
+Plaina|p|5484|-15117|-49502
+Placas|p|519|-7064|-46594
+Placa de Piedade|p|1491|-7297|-37263
+Placa|i|3|-11248|-61186
+Planalto Cinturão Verde|n|3|-11396|-61434
+Jardim Planalto|n|3368|-23385|-46671
+Vila Planalto|n|183|-6404|-49848
+Planalto|i|475|-5671|-45387
+Planicie|i|475|-5687|-45347
+Planalto Verde|n|3832|-23514|-47096
+Planalto São Luiz|p|2|-13375|-60415
+Planaltina|i|533|-5866|-45928
+Planalto|i|533|-5878|-45903
+Planície|i|533|-5870|-45918
+Chácaras Planalto do Bosque|n|3543|-21265|-48354
+Placa|i|234|-844|-57665
+Planalto da Serra|n|3288|-22693|-46735
+Chácaras Planalto|n|3622|-22979|-47384
+Planalto Paraíso|n|3491|-21740|-48800
+Comunidade do Plano|i|125|-310|-65992
+Pluma Agrovícola|u|5569|-15890|-48163
+Placas|n|177|-3996|-49511
+Platina|n|4245|-23315|-50009
+Plataforma|n|3645|-21602|-49264
+Jardim Planalto|n|3733|-21529|-49843
+Planura Verde|n|5540|-16475|-50384
+Planalmira|n|5324|-16054|-48857
+Planalto|i|544|-5534|-45516
+Placa|i|145|4178|-60525
+Novo Planalto|n|46|-11900|-63095
+Planalto Íris|n|1945|-14442|-40050
+Novo Plano|n|33|-12448|-61103
+Planalto I|a|450|-4540|-47141
+Vila Planalto|l|989|-7186|-39346
+Planalto da Serra Verde|n|3289|-22228|-47717
+Placa|n|5529|-14837|-49031
+Planalto do Retiro|a|1233|-5254|-35647
+Planalto Rural|o|2743|-16899|-43867
+Planalto|a|466|-5107|-46044
+Planalto Cauípe|o|934|-3644|-38807
+Novo Plano|a|355|-11763|-46973
+Placas|o|1865|-11830|-46271
+Fazenda Planalto 1|o|1416|-7048|-34985
+Fazenda Planalto 2|o|1416|-7066|-34984
+Planalto|u|157|-871|-52606
+Planalto 2|o|450|-4580|-47222
+Vila Planalto|o|940|-5040|-40590
+Planalto Serra Dourada|l|192|-6422|-49735
+Planalto|a|1186|-5139|-36887
+Planalto do Mel|a|1186|-5105|-36936
+Planalto Verde|l|5179|-20465|-54835
+Fazenda Planaltos Boreasa|u|828|-6540|-40801
+Planalto|a|5319|-10440|-55279
+Planalto|o|1585|-7878|-35102
+Planalto 1|o|1585|-7856|-35116
+Povoado Planalto|o|613|-4126|-46142
+Placas|o|918|-4300|-38013
+Placas I|o|918|-4302|-38011
+Placas II|o|918|-4303|-38010
+Placa de Piedade|l|1549|-7297|-37262
+Placa|o|661|-3608|-43661
+Planalto do Jardim|o|1023|-3484|-39062
+Planalto do Jardim I|o|1023|-3484|-39060
+Planalto do Jardim II|o|1023|-3489|-39063
+Placa Violão|o|656|-5343|-44689
+Placas e Moderna|o|1624|-8416|-37388
+Planalto do Araguaia|u|5199|-12113|-51728
+Fazenda Platina|o|2860|-19518|-48921
+Planada Boa Vista|o|484|-4575|-46734
+Fazenda Planalto|o|5129|-18211|-53204
+Placa|o|1861|-13586|-41268
+Placa da Ocara|o|1015|-4519|-38567
+Placa da Ocara I|o|1015|-4530|-38578
+Placa da Ocara II|o|1015|-4523|-38572
+Novo Planalto|o|140|2287|-60759
+Placa do Recurso|o|470|-3074|-44323
+Planeta Água|o|2407|-20464|-46877
+Placa|o|2213|-11869|-40857
+Placas|o|1460|-6456|-38374
+Placa|o|772|-3555|-42167
+Placas 2|o|1529|-7960|-35914
+Placas|o|2009|-10772|-42390
+Placas|o|2965|-19892|-43357
+Planta|o|1816|-10713|-36934
+Planalto|o|549|-4529|-45011
+Bairro da Placa|o|4038|-24148|-51480
+Planalto de Fátima|o|2459|-21041|-44170
+Placa 28|o|3768|-21850|-51009

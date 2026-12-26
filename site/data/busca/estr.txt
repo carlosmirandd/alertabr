@@ -1,0 +1,427 @@
+Estrela do Oriente|b|2309|-19966|-43988|6595
+Estreito|b|4398|-27592|-48577|9290
+Estrela Dalva|b|5122|-20425|-54554|6630
+Estrela|b|4186|-25112|-50172|8566
+Estrela do Norte|b|3247|-22821|-43037|4432
+Estrada Nova|b|4444|-26471|-49127|6759
+Estrada das Areias|b|4424|-26927|-49234|8501
+Estrela|b|2309|-19949|-43941|1534
+Estrelinha|b|3174|-20294|-40347|2480
+Estradinha|b|4164|-25528|-48515|2369
+Estrela|b|4566|-26711|-53525|2862
+Parque das Estrelas|b|713|-4847|-42171|2790
+Estrela|b|3989|-26413|-52365|1022
+Estrada José de Lemos|b|100|-7041|-71688|773
+Estradinha|b|4424|-26898|-49279|511
+Estreito|b|4471|-28837|-49634|528
+Estrada Vila Nova|b|926|-4224|-39185|85
+Estrela|d|913|-7280|-39267
+Estrela|d|5080|-28074|-50969
+Nova Estrela|d|19|-11726|-61551
+Estrela do Norte|d|3114|-20585|-41314
+Estreito|d|5000|-31822|-51745
+Estrada Nova|d|3206|-21812|-42137
+Estrela de Rondônia|d|17|-11303|-61781
+Estrela de Jordânia|d|2657|-15855|-40277
+Estrela da Barra|d|2401|-19905|-50726
+Nova Estrela|d|4327|-27151|-52205
+Estrada do Oeste 2|p|4447|-26195|-48881
+Estrada da Penal|p|16|-8539|-63545
+Vila Estrela de Rondônia|p|16|-8670|-63992
+Estrada do Leite|p|3191|-21966|-41657
+Estreito|p|1293|-7265|-35993
+Comunidade Estrada Velha|p|66|-9874|-67785
+Comunidade Estrada de Porto Acre|p|66|-9871|-67775
+Comunidade Estrada Nova|p|264|-2548|-54672
+Estrada|p|967|-6366|-39153
+Estreito|p|475|-5235|-44876
+Lagoa dos Estrelas|p|1452|-6722|-38311
+Estrela do Amanhã|i|5122|-20467|-54532
+Estrada da Citrama|p|292|-1579|-46537
+Estrada do Gado|p|921|-7459|-39074
+Estreito|p|5511|-13414|-49053
+Estreito do Norte|p|1489|-8393|-35721
+Estrada do Procópio em César de Souza|n|3610|-23506|-46114
+Estrada do Procópio em Sabaúna|n|3610|-23505|-46113
+Estrada Nova|p|1743|-9928|-36593
+Estreito|p|2515|-14835|-42816
+Estrada do Dae|n|3411|-23653|-46931
+Estreito|p|703|-3325|-41889
+Estrema|p|1467|-8559|-40851
+Estreito|p|2228|-14823|-42806
+Estrela de Maceió|p|191|-9125|-51343
+Estrela do Pará|p|191|-9490|-51157
+da Estrada Castanhal-Inhangapi|q|186|-1345|-47914
+Sítio Estreito 2|p|1081|-5350|-36805
+Estrela 2|q|1531|-8981|-36442
+Estrela 3|q|1531|-8980|-36437
+Sítio Estrela 1|q|1531|-8974|-36457
+Sítio Estrela 2|q|1531|-8976|-36444
+Estrela 1|q|1531|-8984|-36448
+Estrela de Baixo|q|1531|-8900|-36504
+Estrada Ajarapanema|q|182|-2385|-49433
+Estrada Arimandeua|q|182|-2405|-49435
+Estrada do Aripijó|q|182|-2421|-49441
+Estrada do Bituba|q|182|-2356|-49414
+Estrela do Mar|i|158|-4603|-52606
+Estrada Velha do Rio Pardo|n|3329|-20402|-48486
+Condomínio Estrada Real|n|2604|-19664|-43380
+Estrada de Novo Remanso|i|102|-3055|-58969
+Estrada José Cândido Sbruzzi|n|3363|-23136|-45710
+Loteamento O Estribo|n|3318|-23226|-48966
+Estrada dos Canjicas|n|3311|-23345|-46336
+Estrada Nova|q|593|-2565|-45132
+Estrela|q|593|-2607|-45121
+Estrela|i|475|-5694|-45319
+Alto Estrela|q|961|-4140|-38490
+Estrada das Missões|i|131|-3379|-64713
+Estrada das Missões 2|i|131|-3383|-64707
+da Estrada da Agrovila|i|131|-3413|-64733
+da Estrada da Agrovila 2|i|131|-3412|-64730
+da Estrada das missões 3|i|131|-3385|-64704
+Estreito|p|722|-3327|-41882
+Estrela da Paz|i|129|-4217|-69581
+Chácaras Estrada Mococa-Tambaú|n|3609|-21540|-47093
+da Estrada do Igarapezinho|i|112|-5792|-61291
+Estrada|i|125|221|-69518
+Estrada Parauari 1|i|125|-116|-67105
+Estrada Parauari 2|i|125|-105|-67098
+Estrela da Manhã|l|5569|-15730|-47652
+Estrada da Cruz Grande|n|3575|-23107|-46968
+Estrela|i|662|-3146|-45148
+Estrada de Rafael|q|662|-3121|-45174
+Estrada do Outeiro dos Regios|q|621|-2750|-44965
+Estrada da Água Santa|n|3377|-22679|-45550
+Estrada de Autazes - AM 254|i|80|-3575|-59438
+Estrada Novo Ceu|i|80|-3524|-59284
+Estrada da Maratona|n|3761|-23738|-46359
+Estrada da Pedreira Redmix|q|608|-2917|-44249
+Estrela d'Alva|p|5337|-16594|-51130
+Estrela Divina 2|q|657|-1769|-45466
+Estrela Divina|q|657|-1723|-45473
+Estrada Baixa|q|233|-2323|-49760
+Estreito|q|2197|-13725|-43659
+Estrela do Norte|i|95|-6874|-70205
+Nova Estrela de Natal|i|126|-3471|-69021
+Estreito|q|1546|-9100|-37256
+Estrela Azul|n|12|-9222|-62042
+Estrela|i|305|3377|-51692
+Alto Estrela|q|2117|-12694|-43178
+Estreito|q|1915|-13827|-43611
+Estrada da Baré|i|97|-2505|-66074
+Estreito 2|q|689|-3933|-42048
+Estreito|q|689|-3922|-42040
+Estrada Matinha|n|3373|-21256|-47318
+Estreito|q|861|-8358|-42256
+Estrada de Madureira|q|643|-2872|-44897
+Estrada da Raposa|q|628|-2958|-44791
+Estrela de Baixo|q|1058|-5915|-39027
+Nova Estrela|i|5215|-13342|-59721
+Estrada do Itapeva|n|3667|-23376|-45660
+Estreito|q|2210|-13554|-42460
+Estrada do Eloi|i|81|-994|-62915
+Chácaras Estrada Prainha|n|3365|-21571|-46619
+Nova Estrela|i|139|3344|-59846
+Estrela|i|5202|-14337|-53210
+Nova Estrela|i|113|-2459|-65061
+Estrada da Vida|o|5569|-15777|-48197
+Estrela da Manhã - INCRA 6|o|5569|-15667|-48135
+Condomínio Estrela Dourada|n|4151|-25544|-53336
+Loteamento Estrada Velha|n|4622|-28833|-51282
+Estrada para Fonte Nayada|n|3840|-21305|-47658
+Estreito|i|1507|-8288|-38852
+Estrada Silvestrini|n|4026|-23626|-52047
+Estrada Pedregulho|n|3920|-22757|-51234
+Sítio Estrondo|q|1185|-6046|-38035
+Estrada da Matinha|o|5417|-16565|-49105
+Estrada do Country Club|n|3806|-22813|-45705
+Estreitinho|q|3328|-24877|-48546
+Estrada Municipal Agenor Guedes|n|3549|-23308|-45709
+Estreitinho|q|3913|-24895|-48559
+Estrada Vaca Morta|i|5382|-16426|-49482
+Morro da Estrela|a|414|-10542|-48802
+Estrada Santa Bárbara|o|3824|-22863|-45913
+Estrada da Pedra Vermelha|o|3824|-22865|-45936
+Estrada do Bugre|o|3824|-22853|-45929
+Estrada do Taquari / Pinheirinho|o|3824|-23069|-45850
+Estrada do Peixe|o|1957|-12052|-39233
+Estrada Correnteza - Olhos D'água|o|3191|-21962|-41187
+Estrada do Mulaco|o|3191|-21971|-41102
+Estrada Porto de Areia|n|4076|-23630|-52235
+Estrada Pedrinhas 1|o|1590|-9294|-40336
+Estrada Pedrinhas 2|o|1590|-9232|-40316
+Estrada da Tapera|o|1590|-9470|-40623
+Estrada das Sete Voltas Km-10|o|3871|-23089|-45426
+Estradas das Caieiras|o|3871|-23139|-45448
+Estrada dos Contrões|o|3229|-22238|-43048
+Recanto das Estrelas|o|2558|-18791|-42059
+Estrada Perobas Goiabal|o|3203|-22800|-42765
+Estrada do Rio Bonito|o|3223|-22405|-42432
+Estrada Guará Góes Artigas|o|4046|-25441|-51268
+Estrela do Norte|a|1557|-8574|-35569
+Estrela|o|2137|-16761|-39236
+Estrada Sertão de Mambucaba|o|3175|-22952|-44564
+Estrada do Malacacheta|o|3694|-23042|-45449
+Estrada da Prainha|o|1865|-12256|-45055
+Estrada Buriti Doce Alto Alegre|o|501|-4960|-43126
+Estrada da Usina|o|4290|-24794|-53734
+Estrada para Cafe Gloria|o|2214|-17404|-39645
+Estrada Bonita|l|2632|-19756|-50116
+Estrada Santa Cruz|o|4164|-25605|-48627
+Estrada São Pedro|o|3970|-25014|-49602
+Estrada Barra Nova|o|978|-3567|-39695
+Estrada para Gangorra|o|978|-3438|-39639
+Estrada Capelinha - Pedra Selada|o|3237|-22344|-44472
+Estrada da Fazenda Valparaíso|o|3237|-22462|-44665
+Estrada Usina São João|o|3304|-22401|-47454
+Estrada Beira Rio|o|3164|-18703|-40060
+Estrada Beira Rio 2|o|3164|-18664|-40078
+Estrada Para o Aterro|o|3164|-18638|-40199
+Estreito|o|3329|-20556|-48366
+Estrada Kilombo|o|2281|-18731|-48035
+Estreito|l|985|-4930|-37851
+Estrada Manoel Castro Guimarães|o|3475|-22862|-45145
+Estrada da Prata|o|3963|-23199|-51290
+Estrada Para Jatobá|o|469|-4284|-44969
+Vila Estrada|o|967|-6355|-39144
+Estrada Boiadeira|o|3908|-20491|-49984
+Estrada Dorândia_Turvo (RJ-141)|o|3181|-22396|-43994
+Loteamento da Estrada Mangas - Cachoeira do Amor|l|1633|-7978|-36081
+Estrada de Camocim|o|1535|-8274|-35567
+Estrada do Caxito|o|1535|-8270|-35561
+Estrada de Gergelim - Ferrovia Lado Poente|o|1477|-7848|-40493
+Estrada Esmeria Maria Rodrigues|o|3311|-23331|-46301
+Estrada Municipal Vicente Matheus|o|3311|-23390|-46287
+Estrada dos Fernandes|o|3311|-23380|-46288
+Estrada Geral do Sertão do Trombudo|o|4437|-27133|-48644
+Estrada Grande|o|593|-2609|-45228
+Estrada da Forquilha|o|593|-2555|-45215
+Estrada para BR-116|o|2201|-11619|-38985
+Estrada de Lagoa do Ramo|o|1508|-7801|-35270
+Estrela do Oeste|a|2|-13407|-60693
+Estrada|o|3335|-21066|-48535
+Estrada Capão Alto|o|3981|-24702|-49870
+Estrada Velha de Monte Gordo|o|1946|-12597|-38180
+Assentamento Estrela Oito|l|5154|-24003|-54328
+Estrada de Vanvana a Campo Formoso|o|1900|-10490|-40296
+Estrada Vila Nova dos Poções|o|2641|-15663|-43312
+Estrada Cajazeira a Riacho do Morro|o|1929|-11665|-39287
+Estrada Que Liga Coite a Santa Rosa|o|1929|-11521|-39318
+Estrada da Onça Sentido Conceição do Coité|o|1929|-11627|-39276
+Estrada do Alagadiço|o|1929|-11463|-39321
+Estrada para o Riacho do Morro|o|1929|-11643|-39288
+Estrada Fazenda Harmonia|o|3263|-22193|-43752
+Estrada Fazenda Santa Marta|o|3263|-22259|-44084
+Estrada Mangalarga|o|3263|-22210|-44040
+Estrada Serra da Glória|o|3263|-22255|-43658
+Comunidade da Estrada do Caldeirão|o|101|-3258|-60223
+Chácaras Estrada Manoel Barbosa|o|3609|-21490|-47040
+Estreito|o|830|-4417|-41933
+Estrada Antônio Carlos Fernandes Rosa|o|4864|-29758|-51492
+Estreito|o|922|-3054|-41061
+Estrela|o|1065|-3238|-39300
+Estrela I|o|1065|-3244|-39296
+Estrela II|o|1065|-3247|-39290
+Estrela IV|o|1065|-3247|-39290
+Estrada Rio Friburgo|o|3187|-22568|-42831
+Estrada Lagoa do Couro|o|1567|-7860|-35466
+Estrada do Galdino|o|613|-3889|-45861
+Nova Estrela|a|435|-5266|-48327
+Estreito dos Martins|o|954|-3255|-41305
+Estrada para Sítio Santo Estevão|o|2177|-12429|-39294
+Chácaras Estrada Serrinha|o|5432|-16201|-49568
+Estrada Barreiros|o|1440|-7108|-35282
+Estrada da Ribeira 1 / Serrote Santa Maria|o|1852|-11205|-39022
+Estrada da Roca Dentro Ate a Divisa|o|1852|-11137|-39254
+Alto da Estrela|o|2194|-12487|-41722
+Estrelinho|o|999|-7359|-38841
+Estrada da Bamburra|o|3245|-21511|-41144
+Estreito|o|3245|-21530|-41139
+Estrada do Ribeirão Bonito|o|4245|-23385|-50029
+Estreito|l|969|-4826|-40846
+Estrela Dalva|l|2351|-19350|-44368
+Estrada Santana|o|4263|-25877|-50314
+Estrada da Bica|o|2189|-12469|-38477
+Estrada Colônia - Ponto|o|3246|-21666|-41879
+Estrada das Toquinhas|o|4220|-25164|-49282
+Fazenda Nova Estrela|o|2091|-18049|-39959
+Estrela|o|637|-4050|-44459
+Estrada Entre Rios Lagoa Redonda|o|1951|-11953|-38029
+Estrelinha|o|1908|-10687|-39594
+Estrada da Pedreira Redimix|o|608|-2923|-44247
+Estrada do Sítio|o|2158|-11535|-37970
+Estrada do Engenho|o|3265|-22263|-43448
+Estrada Lagoa Grande a Baixa Grande|o|1991|-11898|-38321
+Estrada da Assembleia a Pau Ferro|o|1991|-11735|-38335
+Estrada Nova|o|486|-3698|-42729
+Estreito|o|486|-3773|-42690
+Povoado Estrada Inhuma|o|624|-5581|-44269
+Estrada do Patrimônio|o|4182|-24739|-51733
+Estrada do Igarapé Grande MA|o|483|-3539|-45674
+Estrada Velha|o|589|-3204|-45225
+Estrema|o|2336|-16178|-44469
+Estreito|o|1763|-10540|-37064
+Estreito de Baixo|o|1763|-10539|-37063
+Estreito de Cima|o|1763|-10453|-36973
+Estrada do Campo de Cascavel|o|3971|-25264|-49480
+Estreito|o|582|-5781|-43263
+Estrada de Boca do Campo|o|664|-3656|-44984
+Estrada de Florestinha|o|664|-3660|-44978
+Estrada do Paior|o|664|-3628|-44946
+Estrada para Barcelos|o|1898|-14048|-39035
+Estrada do Quilombo|o|3228|-22364|-43346
+Estreito do Magro|o|2515|-14809|-42837
+Estrada do Alto Bonito|o|484|-4727|-46596
+Estrada da Rocinha|o|4110|-25823|-49329
+Estreito Grande|o|2173|-11019|-44615
+Estrada das Pedras - Vera Cruz|o|3218|-22507|-43436
+Estrada Entre Rios|o|5086|-29843|-52489
+Estrada Linha Henrique D'Avila|o|5086|-29812|-52542
+Estrada Passo das Pedras|o|4690|-31851|-52673
+Estrada da Balsa|o|3060|-18381|-48795
+Estrela da Ilha|o|3501|-20412|-51301
+Estrada Mineirinho|o|457|-3703|-45928
+Estrada Marau|o|2076|-14164|-39000
+Comunidade Estrela do Norte|o|118|-6472|-60056
+Estrada Comunidade do Km-10|o|4248|-26053|-53640
+Estrada Km-13|o|4248|-26081|-53564
+Estrada Sobradinho|o|3230|-22546|-44006
+Estrada Rio Lama|o|4001|-23807|-53104
+Assentamento Estrela Dalva|o|1565|-8655|-40086
+Assentamento Estrela|o|4154|-24184|-50875
+Comunidade da Estrada Doutor Ozias Monteiro|o|94|-3779|-62030
+Estrada Alto das Pedrinhas|o|4748|-30572|-52501
+Estrada Mumbuca|o|3373|-21269|-47249
+Estrada Municipal|o|3373|-21267|-47248
+Estrada Pau Branco|o|910|-6919|-38866
+Estrada dos Angicos|o|914|-4348|-38556
+Estrada Santana Varzinha|o|1678|-9857|-36665
+Estrada Santana a Pilões|o|1678|-9853|-36664
+Estrada Vila|o|2063|-15672|-40414
+Estrada da Usina|o|3417|-22963|-45035
+Estrada Camacan Km-25 – Água Preta|o|1896|-15496|-39511
+Estrada Guanabara|o|1896|-15565|-39426
+Estrada Jareci-Itaju|o|1896|-15288|-39604
+Estrada Piabanha|o|1896|-15490|-39583
+Estrada Rio Pardo Nanci|o|1896|-15571|-39501
+Estrada de Jurtunaíba|o|3257|-22617|-42304
+Estrada Real|o|580|-2705|-44909
+Estrela Gaúcha|o|3986|-25751|-52450
+Estrada Grande|o|1927|-12470|-39029
+Estrada do Curral Preto|o|192|-5900|-49509
+Estrada Ingazeira|o|2124|-12923|-41848
+Estrela|o|586|-4414|-45163
+Estrada da Casa Nova|o|2113|-10859|-41032
+Estrada Geral Carijos|o|4495|-26373|-50258
+Estrada de Carnaíba Velha 1|o|1506|-7787|-37754
+Estrada de Carnaíba Velha 2|o|1506|-7788|-37759
+Estrada de Carnaíba Velha 3|o|1506|-7787|-37764
+Estreito|o|1650|-9249|-37888
+Estrada do Pantanal|o|4136|-25508|-48860
+Estrela|o|1583|-8255|-39742
+Estrada da Serraria|o|1561|-7833|-35356
+Estrada do Urucu|o|628|-3009|-44856
+Estrada Para Cedro|o|3603|-24322|-47553
+Estrada do Fau|o|3603|-24251|-47451
+Estrada do Kiri|o|3603|-24146|-47286
+Estrada Paredão|o|3917|-23934|-54018
+Estreito|o|2029|-13948|-41282
+Estrada do Rosario|o|3431|-23015|-47346
+Estrada Fazenda Cocalinho|o|521|-6604|-46223
+Estrada para São José|o|2227|-15115|-39288
+Estrada Fazenda Santana|o|3239|-22785|-44204
+Estrada Passa Três - Piraí|o|3239|-22684|-43990
+Estrada da Valela|o|3763|-22624|-53094
+Estrada Ribeirão Fundo Km-6|o|3562|-24213|-47737
+Sítio Estreito|o|1253|-6787|-35393
+Estrada para São José|o|2028|-15062|-40107
+Estrada Toca do Urubu|o|1877|-11927|-41238
+Estrada Limpo|o|1848|-11699|-38171
+Estrada do Sítio a Chapada|o|1848|-11712|-38256
+Chácara Estrada do Galante|o|3884|-21370|-51581
+Estreito|o|1928|-12867|-39288
+Estrada da Água da Onça Km-3|o|4079|-23042|-51688
+Alto das Estrelas|o|3696|-22765|-46581
+Estrada Nova|o|3696|-22792|-46553
+Estrada para Paulo Afonso|o|2164|-9745|-38241
+Estrada Quati|o|2268|-20067|-43079
+Estrada Santa Terezinha|o|3404|-23054|-48093
+Estrada Ilha|o|3974|-25664|-52345
+Estrada dos Quebrados|o|3188|-21622|-42007
+Estreito|o|1772|-10540|-37498
+Estrada Rio Pardo|o|2355|-21869|-46305
+Estrada Rio Verde|o|2355|-21875|-46390
+Estrada dos Matos|o|2355|-21792|-46296
+Estribeira|o|1942|-12274|-44402
+Estrada de Tabuleiros|o|2050|-14163|-42181
+Estrada Bandeira|o|462|-3503|-42996
+Estrela|o|578|-3029|-44965
+Estrada Margens do Rio Pardo|o|2078|-15547|-39378
+Estrada Várzea de Cima|o|2155|-13554|-41662
+Estrada Palmital Augusto Milani|o|3951|-25253|-49028
+Estrada Lajeado Sununu|o|4107|-24344|-52544
+Estrada São João Bara do Vora|o|4151|-25561|-53311
+Estrada Lagoa Bonita|o|2156|-14222|-42004
+Estrada Umbaúba Gabriel|o|2156|-14339|-42156
+Lagoa Estreita|o|1510|-7730|-35699
+Estrada Rancho|o|3840|-21323|-47475
+Estrada São Pedro|o|3178|-22181|-43060
+Estreito I|o|969|-4811|-40861
+Estreito II|o|969|-4813|-40856
+Estreito III|o|969|-4811|-40862
+Estrela|o|553|-4935|-45472
+Estrada da Embratel|o|3686|-24000|-47104
+Estrada do Caracol|o|3686|-24251|-47245
+Estrada do Kiri|o|3686|-24162|-47216
+Estrada de Almadina|o|1960|-14811|-39649
+Estrela|o|2395|-20533|-44798
+Chácaras Estrada Poço de Água|o|5357|-16589|-48984
+Estrada de Cruzlândia|o|1997|-13509|-40750
+Estrada Cajueiro|o|2018|-14861|-39464
+Estrada Sertão da Bocaina|o|3322|-22760|-44387
+Estrada Ribeirão|o|4196|-22888|-50945
+Estreito|o|3002|-20277|-44946
+Fazenda Estrela do Sul - Taquari|o|2119|-15390|-39636
+Estrada de Monte Belo|o|2038|-11626|-37526
+Estrada Grande Brasino|o|4706|-30615|-51734
+Estrela|o|2055|-11787|-38924
+Fazenda Estrela|o|2055|-11787|-38927
+Estrada do Facão|o|566|-3430|-42974
+Estrada da Cajazeira|o|1665|-10017|-36754
+Lagoa da Estrada|o|1822|-10630|-37103
+Estrada Barreiro Mato Queimado|o|4041|-25256|-50808
+Estrada Água Branca de Cima|o|4041|-25231|-50774
+Estrada Para Barra Grande|o|5067|-27511|-52989
+Estrada Nova I|o|4476|-26488|-50235
+Estrada Nova II|o|4476|-26481|-50232
+Estrada Nova III|o|4476|-26493|-50234
+Estrada Nova IV|o|4476|-26492|-50232
+Estrada da Lagoinha|o|2588|-21209|-44958
+Estrada da Pedreira|o|3509|-20637|-49415
+Estrada do Farol|o|3508|-22467|-47645
+Estrada da Embratel|o|2262|-19001|-41998
+Estrada Destilaria|o|4092|-23578|-52424
+Estreito dos Paixão|o|795|-4587|-41467
+Estrada Odilon Vieira de Almeida|o|3549|-23292|-45701
+Estrada dos Mendes|o|3549|-23282|-45675
+Estrela do Norte|o|3154|-18339|-40587
+Estrada Prates|o|2528|-16584|-40685
+Estrada Bituva dos Machado|o|4022|-25580|-50458
+Estrada Vicinal Pref. Oswaldo de Paula Cardoso|o|3846|-22704|-44859
+Estrela|o|451|-4215|-43396
+Estrada Pirapó|o|5036|-30518|-51655
+Estrada Para Arroio Camocica|o|4843|-27613|-51645
+Estrada Novo Anajá|o|655|-3841|-45552
+Estrada Iraras|o|3997|-25990|-51956
+Estrada para Altão|o|1689|-9686|-37039
+Estrada da Ventania|o|4066|-22773|-51943
+Estrada para Colônia Nova|o|4606|-31658|-54117
+Estrada Sertãozinho|o|3968|-24933|-53050
+Estrada Toropi Jari|o|4830|-29373|-54241
+Estrada MG-133 (1)|o|2828|-21467|-43268
+Estrada MG-133 (2)|o|2828|-21500|-43277
+Estrada do Cancan|o|3782|-20021|-50908
+Estrada para Cachoeirinha|o|3782|-20075|-50897
+Estrela do Sul|o|4874|-28507|-52524
+Estrada Para Balsa|o|2560|-18455|-47771
+Estrada Lagoa Vermelha|o|4620|-28550|-51549

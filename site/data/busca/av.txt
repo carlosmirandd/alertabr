@@ -1,0 +1,63 @@
+Aventureiro|b|4447|-26243|-48807|42944
+Aviário|b|1957|-12297|-38927|20935
+Aviação|b|3726|-24015|-46444|15298
+Aviso|b|3139|-19404|-40053|11061
+Parque Avenida Pelinca|b|3191|-21760|-41333|4988
+Aviação|b|4261|-25518|-49175|5003
+Aviação|b|151|-1724|-48875|6123
+Aviação|b|5085|-29611|-52204|5283
+Avaí|b|4412|-26465|-48968|5045
+Jardim das Avenidas|b|4329|-28947|-49463|2987
+Avenida|b|4969|-29706|-52441|2331
+Avelino Leal|b|71|-8149|-70772|2251
+Avenida|b|1824|-11172|-38010|1606
+Parque das Avenidas|b|4573|-29103|-49631|1661
+Aviação|b|4977|-33505|-53349|1313
+Avenida Central|b|4788|-29363|-50858|917
+Aventureiro|b|3175|-23188|-44320|108
+AV|b|3345|-23326|-47672|8
+Avencas|d|3593|-22274|-50113
+Avelar|d|3228|-22329|-43418
+Avelino Paranhos|d|4760|-28951|-52953
+Avaí do Jacinto|d|2635|-16028|-40412
+Ave Verde|p|882|-4958|-42797
+Avaí|p|3207|-21132|-41893
+Avencas|p|1535|-8072|-35502
+Recanto das Aves/São Luiz Ipiguá|n|3823|-20731|-49383
+Avenida Sergipana|p|2021|-11321|-38093
+Avenida do Paiol|l|3829|-23787|-46774
+Avaré Golf Country|n|3318|-23058|-48956
+Ava Canoeiros Jatoba|i|5465|-13759|-48223
+Avá-Canoeiro Jatobá|i|5465|-13725|-48241
+Avaeté|i|5142|-22172|-54883
+AVIFRAN|o|5569|-15591|-47550
+Avenida Fluvial|n|3306|-22014|-48894
+Recanto das Aves|n|3882|-22850|-46675
+Avibras|o|3544|-23320|-45809
+Avença|o|1535|-8116|-35477
+Avencal|o|3523|-24014|-48579
+Ave Maria|o|593|-2371|-45059
+Ave Maria II|o|593|-2374|-45046
+Avelinos|o|1007|-5157|-38594
+Avieira|o|1994|-12090|-39717
+Avecuia do Alto|o|3720|-23299|-47516
+Avelinos|o|2365|-20876|-45400
+Avarandado|o|460|-5546|-46760
+Avenida Pv Centro do Vinute|o|624|-5563|-44230
+Aviação|o|4664|-30550|-53443
+Avícola Maurieia|o|1381|-7366|-35004
+Avencas 2|o|1584|-8066|-35491
+Avencal I|o|4110|-25925|-49404
+Avencal II|o|4110|-25916|-49399
+Aviação I|o|2310|-19207|-42470
+Aviação Ii|o|2310|-19197|-42461
+Ave Maria|o|1430|-7139|-38293
+Avencal|o|4061|-25010|-50607
+Avenida Maria Luiza|o|3200|-22501|-43584
+Recanto das Aves|o|3463|-21511|-49680
+Avenida|o|2454|-18639|-42151
+Avatinguara|o|2371|-18772|-49072
+Avelinos|o|3092|-18819|-42639
+Avelinos II|o|3092|-18807|-42634
+Avelar|o|802|-7155|-42649
+Avilar|o|1692|-8996|-35539

@@ -1,0 +1,107 @@
+Chico de Paulo|b|4444|-26481|-49122|4118
+Chico de Paula|b|3809|-23932|-46368|2631
+Chicolândia|b|116|-3904|-59093|3664
+Chico Leandro|b|1027|-5454|-39729|1530
+Jardim Chico Piscina|b|3609|-21481|-47005|823
+Chico Jerônimo|b|956|-3917|-40393|1163
+Chicó|b|117|-2623|-60956|839
+Chico Lázaro|b|106|-3482|-66063|939
+Chiapetta|b|5072|-29067|-53827|672
+Chico Mendes|b|5080|-28495|-50912|433
+Chinês|b|3809|-23933|-46337|116
+Chica Cobra|b|3263|-22293|-43756|210
+Chicó|b|3700|-22786|-47642|78
+Morro Chico de Paula|b|3809|-23936|-46355|2
+Chicolomã|d|4981|-29966|-50599
+Chile|d|964|-4883|-38454
+Vila Chico do Rádio|p|539|-5437|-47469
+São Chico|p|208|-6416|-55966
+Centro do Chico|p|512|-4112|-44180
+Chico|p|1073|-6816|-39340
+Chiqueiro das Cabras|p|1004|-7337|-39199
+Chipaia|p|181|-1106|-48689
+Chinaré|p|1684|-10263|-36672
+Chico Gomes|p|1756|-10780|-37339
+Residencial Chico Narrina|n|151|-1733|-48839
+Centro do Chico Linhares|p|629|-3535|-46201
+Chiado|q|3164|-18644|-40061
+Lagoa do Chico|p|1143|-6371|-35616
+Vila do Chico|q|234|-1511|-56096
+Loteamento Chico Romano|n|3684|-22729|-46868
+Loteamento Chindubinha|n|1781|-11000|-37326
+Chico Patriarca|q|919|-3137|-40285
+Chifre de Bode|q|1717|-9709|-37317
+Chico Mendes|a|5295|-16171|-54687
+Chiquitana / Fazendinha|i|5246|-16240|-59479
+Chico Naru|i|544|-5285|-45701
+Chicão|q|2092|-11965|-41652
+Chico Mendes II|a|2137|-16573|-39389
+Chico Kurumim|i|60|-9412|-72113
+Bairro Chico Vieira|i|105|-1880|-66993
+Chifre de Bode|q|1715|-9704|-37317
+Chico Mendes/Bebidas|a|1750|-9110|-35895
+Chico Mendes (Bico Peba)|a|1585|-7958|-35107
+Chico do Sindicato / Ouricuri 3|a|1653|-9531|-36178
+Chico Mendes|a|1233|-5322|-35811
+Chico Mendes I|a|484|-4718|-46868
+Vila Chico Mendes II|a|484|-4760|-46874
+Chibe|l|284|-2500|-48361
+Chico Mendes|a|1777|-11528|-37547
+Fazenda Chiqueirão|o|2848|-21798|-46644
+Chico Rego|a|1122|-5412|-37573
+Vila Chiqui|l|1073|-6796|-39329
+Chico Santana|a|1188|-5451|-35750
+Chico Mendes|a|1711|-9513|-37849
+Comunidade Chico Preto|o|57|-7940|-72971
+Chico Paulo|o|475|-5240|-45235
+São Chico|o|903|-4646|-37586
+São Chico I|o|903|-4644|-37582
+São Chico II|o|903|-4648|-37589
+Fazenda Chiqueiro|o|1900|-10535|-40480
+Chico Mendes I|a|1402|-7133|-35286
+Chico Mendes II|a|1402|-7146|-35302
+Chico Mendes II|a|2834|-19723|-42416
+Assentamento Chico Mendes|o|966|-6155|-38739
+Chico I|o|1073|-6814|-39340
+Chico II|o|1073|-6810|-39338
+Chico III|o|1073|-6810|-39338
+Chifre Quebrado|o|1614|-8347|-36112
+Chico Pereira|o|972|-4490|-40742
+Chico Pereira I|o|972|-4489|-40756
+Chico Pereira II|o|972|-4494|-40739
+São Chico|o|972|-4556|-40780
+São Chico I|o|972|-4558|-40784
+Chindubinha II|o|1781|-11007|-37356
+Sítio Chicão|o|1544|-7597|-40216
+Chico Pereira|o|2118|-10665|-37897
+Assentamento Chico Mendes|o|2242|-13627|-39702
+Chico Lopes|o|2242|-13622|-39589
+Chico Mendes|o|2242|-13618|-39700
+Povoado Chico Lopes|o|2242|-13622|-39589
+Chico dos Santos|o|2795|-21584|-45835
+Chicão 1|o|1597|-8097|-35938
+Chicão 2|o|1597|-8093|-35937
+Chicão 3|o|1597|-8099|-35941
+Chicão 4|o|1597|-8094|-35949
+Chico Pereira|o|1506|-7751|-37769
+Chimbuva|o|4289|-25928|-49278
+Sítio Chiqueiro|l|1657|-9588|-36458
+Chico Dias|o|1049|-7060|-39756
+Chico Correia|o|1965|-9174|-38466
+Chicuru|o|1559|-8683|-36393
+Chicolateira|o|2891|-20026|-43154
+Chiquinha|o|1610|-7829|-35900
+Chica|o|1564|-8701|-35926
+Chicha|o|528|-5280|-44217
+Chico Antônio|o|672|-5379|-42320
+Chicique|o|964|-5043|-38511
+Chimarrão|o|5061|-29490|-49993
+China|o|3022|-21043|-43542
+Chifre|o|2610|-17420|-41606
+Chico Ferreira|o|3013|-17709|-42175
+Chimarra|o|1775|-10172|-37300
+Sítio Chiqueiro|o|1746|-9587|-36447
+Centro do Chiquinho|o|641|-5089|-45217
+Fazenda Chimarrão|o|5327|-14831|-47698
+Chico Alves|o|2944|-18495|-43278
+Chico Alferes|o|4934|-27776|-54986

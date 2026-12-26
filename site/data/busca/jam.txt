@@ -1,0 +1,34 @@
+Jamaica|b|4102|-23312|-51197|10889
+Jambeiro|b|2057|-12837|-38329|6823
+Jardim Jamaica|b|3801|-23682|-46532|1909
+Jamaica - Praia|b|3519|-24229|-46877|2659
+Jamaica - Interior|b|3519|-24203|-46910|1984
+Jardim Jamila|b|2630|-18993|-49481|438
+Alto Jamari|b|1|-9925|-63078|351
+Jamari|b|1|-9903|-63060|281
+Jamaica|d|3426|-21512|-51619
+Jamacaru|d|1004|-7409|-39128
+Jamapará|d|3254|-21880|-42681
+Jambreiro|p|2137|-16811|-39166
+Jamanxim|p|286|-5127|-56113
+Jambuaçu|q|223|-1885|-48761
+Jamic|i|284|-2692|-48286
+Jamary|q|234|-1465|-56612
+Jamari dos Pretos|q|657|-1883|-45379
+Jaminawá|i|59|-9348|-71023
+Jamari dos Pretos|q|658|-2041|-45446
+Jambre|n|5480|-14301|-48273
+Jamamadi|i|84|-3974|-61428
+Jamari|q|628|-2934|-44802
+Jambuaçu|n|271|-1122|-47699
+Alto Jamari|i|35|-10709|-63455
+Jamari|i|35|-10552|-63187
+Jamic|o|3544|-23285|-46074
+Jambreiro|o|2604|-19703|-43314
+Jambeiro|o|2175|-12500|-38816
+Fazenda Jamaica|o|3786|-22851|-49705
+Jambreiro|o|2971|-15974|-44194
+Fazenda Jamaica|o|3713|-22196|-50273
+Jambeiro|o|2810|-18537|-42585
+Jambreiro|o|2531|-19292|-43086
+Jambeiro|o|2544|-18100|-42748

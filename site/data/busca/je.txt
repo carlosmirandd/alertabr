@@ -1,0 +1,314 @@
+Jereissati Setor D|b|994|-3881|-38618|11403
+Jeremias|b|1293|-7204|-35899|8599
+Jereissati Setor A|b|994|-3875|-38620|6920
+Jereissati Setor C|b|994|-3881|-38610|5892
+Jereissati Setor B|b|994|-3875|-38614|5028
+Residencial Jequitibás|b|5306|-11996|-55519|4559
+Jereissati Setor E|b|994|-3886|-38617|4030
+Jesus de Nazaré|b|303|47|-51065|2664
+Jesus de Nazareth|b|3174|-20318|-40303|2631
+Jeremias|b|1953|-10503|-39002|4391
+Parque dos Jequitibás|b|3789|-22441|-47538|5061
+Jequitibás|b|3827|-22723|-48563|4137
+Jerusalém|b|131|-3355|-64722|2770
+Jequitibá|b|3105|-19828|-40278|2430
+Jerônimo de Medeiros Prado|b|1057|-3675|-40335|1405
+Vila Jessé|b|3056|-21692|-45252|1549
+Nova Jerusalém|b|1039|-4996|-39009|1374
+Jesuítas|b|917|-4331|-38889|1744
+Novo Jequitibá|b|3105|-19830|-40280|1182
+Jeronimo Santana|b|12|-9430|-61999|1299
+São Jerônimo|b|3056|-21701|-45237|922
+Jericó|b|1048|-3459|-40205|1121
+Jesus Menino|b|1146|-6099|-36459|1263
+Jenipapeiro|b|830|-4284|-41793|752
+Jericó|b|1034|-4752|-40934|895
+Jequitibá|b|4161|-24286|-53825|457
+Jeniparana|b|633|-2582|-44128|19
+Jenipapeiro|d|904|-4324|-38819
+Jerusalém|d|2595|-19409|-42001
+Jenipapo|d|1604|-8278|-36515
+Jericó|d|1640|-7783|-38025
+São Jerônimo dos Poções|d|2368|-19573|-46201
+Jeroaquara|d|5406|-15375|-50500
+Comunidade Nova Jerusalém|p|111|-2669|-60610
+Sítio Jenipapo|p|941|-7150|-39389
+Jessé Guimarães|p|174|-1322|-46855
+Jenipapo|p|1205|-5801|-35427
+Comunidade Jericó|p|102|-2927|-59311
+Jenipapo de Olho d'Água|p|2034|-11264|-40602
+Jenipapeiro|p|966|-6462|-38796
+Jenipapeiro|p|992|-5154|-38040
+Residencial Fazenda Jequitibá|n|3848|-23574|-47519
+Jesuíno Marcondes|p|4197|-25308|-51018
+São Jerônimo|q|5219|-15500|-55933
+Jenipapo de Cima|p|2086|-10520|-39417
+Jesus|q|1957|-12251|-38956
+Jenipapeiro|p|608|-2887|-44133
+Jenipapeiro|p|1164|-6132|-35175
+Comunidade Nova Jerusalém|p|121|-1476|-60272
+Jenipapo|p|1743|-9902|-36597
+Jequitaia|p|1899|-9676|-43331
+Sítio Jenipapeiro|p|1059|-5227|-38160
+Jeju|p|665|-4218|-45223
+Jenipapo|p|1345|-7166|-35910
+Jericoacoara|p|988|-2797|-40514
+Jeritaco|p|1537|-8377|-37620
+Jeju|p|262|-1336|-47538
+Jerimum|p|1633|-7845|-36178
+Jerimum 2|p|1633|-7851|-36174
+Jenipapo|p|1917|-12709|-39339
+Comunidade Nova Jerusalém|p|122|-2628|-59739
+Sítio Jequiá do Sá|p|1695|-9697|-36378
+Jejum|q|5316|-15627|-56105
+Jenipaúba|p|257|-1129|-48263
+Jenipapo|p|1684|-10045|-36593
+Jejuí|p|586|-4554|-45261
+Jenipapo|p|1753|-10333|-37146
+São Jerônimo|p|643|-2874|-44923
+Jenipapo|p|2222|-13252|-39716
+Jenipapo|p|517|-4909|-44978
+Residencial Jequitibá|n|3544|-23344|-46065
+Jenipapo dos Jonas|p|544|-5124|-45431
+Jenipapo|p|1867|-11491|-39119
+Jenipapo|p|1246|-6974|-35513
+Jenipapo do Jonas|p|540|-5121|-45428
+Jenipaúba da Laura|p|188|-994|-48275
+Jenipapo|p|491|-5521|-47206
+Nova Jerusalém|p|5374|-14161|-49121
+Jenipaúba|q|151|-1762|-48897
+Residencial Jerônimo de Camargo|n|3314|-23139|-46602
+Jenipapeiro|p|468|-2880|-44134
+Jenipapo|q|501|-5193|-43330
+Jenipatuba|p|1773|-9939|-37113
+Jenipapo|p|2193|-11028|-40392
+Jenipaúba|p|534|-2074|-44546
+Vila Jequié|p|1854|-15281|-39391
+Jeneraja|i|158|-4034|-52582
+Residencial Jequitibá|n|3340|-21314|-50367
+Jenipapo|p|1776|-10476|-36574
+Nova Jerusalém|i|102|-3116|-58885
+Jenipapo|n|1784|-10883|-37512
+Residencial Jenipapo|n|1784|-10887|-37518
+Residencial Jequitibá|n|3363|-23065|-45715
+Lagoa do Jenipapo|p|560|-4695|-45576
+Jenipapo|i|475|-5669|-45379
+Jerusalém dos Ouvires|i|475|-5701|-45237
+Jeribá|p|2791|-16843|-40398
+Jenipapo Kanindé|i|902|-3970|-38281
+Jenipapo|p|1429|-7251|-35295
+Jardim Jemima|n|3492|-23650|-47204
+Jesus de Nazaré|i|5198|-15519|-52953
+Nova Jerusalém / Sagrada Família|i|5198|-15359|-52864
+Nova Jerusalém|i|129|-4231|-69788
+Nova Jerusalém|i|114|-3784|-57209
+Bairro Jerivá|n|3345|-23266|-47707
+Jerusalém|i|125|1726|-69619
+Jesus|q|4158|-26493|-51999
+Jenipapo de Baixo|n|2086|-10548|-39402
+São Jerônimo|q|621|-2860|-45078
+Jenipapo|p|1820|-10485|-37337
+Jenipapo|p|1174|-6317|-35391
+Jesus|q|5560|-14531|-49132
+Jenipapo|i|460|-5186|-46765
+Jerusalém|i|460|-5366|-46611
+Jeromão|n|3788|-20254|-50992
+Jericó|q|1962|-13720|-39513
+Jenipapo|q|564|-5201|-43346
+Comunidade Nova Jerusalém|i|91|-3469|-59862
+Jetimana|q|1898|-13940|-39115
+Jejum|q|5272|-16267|-56647
+Jejyty|i|3498|-24685|-47515
+Jenipapo dos Ribeiros|i|484|-4827|-46600
+Jericó|i|5267|-13961|-53948
+Jerusalém|i|5267|-14115|-54079
+Jenipapeiro Atikum|i|2173|-11020|-44736
+Nova Jerusalém|i|97|-2271|-66432
+Nova Jerusalém|n|1153|-5243|-36378
+Jenipapo|i|210|-6709|-57429
+Jericó|q|2242|-13710|-39523
+São Jerônimo|i|5280|-15583|-53982
+Jenipapo|n|1695|-9761|-36524
+Jesus|q|22|-12175|-63117
+São Jerônimo|q|1038|-5792|-40861
+São Jerônimo 1|q|1038|-5783|-40863
+São Jerônimo 2|q|1038|-5791|-40860
+São Jeronimo|i|120|-7647|-66660
+Jerucu|q|453|-2499|-44560
+Nova Jerusalém|i|77|-4362|-62063
+Jericó|q|602|-2563|-45277
+Comunidade Jerusalém|i|81|-422|-64591
+Jenipapinho|i|544|-5544|-45613
+Jericó|i|544|-5505|-45552
+Jesus|q|1984|-11545|-41976
+Jequitibá|q|2093|-12055|-40497
+Nova Jerusalém|i|150|4386|-60103
+Jericoa|i|293|-3418|-51811
+Nova Jerusalém|i|5202|-14475|-53209
+Jerusama|i|297|1231|-52907
+Jenipapo 3|q|2628|-16653|-41886
+Nova Jerusalém|i|62|-9383|-69944
+Jequitiba|q|3090|-16799|-42336
+Nova Jesuania|i|75|-3385|-68432
+Sitio Nova Jerusalem|i|75|-3360|-68009
+São Jerônimo|i|4251|-23739|-50742
+Jeremias|i|105|-1774|-66903
+Jerusalém|i|571|-5907|-46782
+Jesus|q|3051|-18760|-45878
+Jenipapinho|i|444|-9506|-48102
+Jenipapo|i|444|-9451|-48067
+Nova Jerusalém|i|444|-9682|-48055
+Jenipapo|n|258|-718|-49175
+Jenipapinho|n|2412|-17434|-41484
+Fazenda Jenipapo|o|1696|-9462|-35731
+Jequitibá Rosa|n|2549|-19285|-44071
+Jerusalém|i|5254|-14239|-52020
+Jesus Maria José|i|5254|-14281|-52084
+São Jesus Cristo|i|5254|-14274|-52057
+jeová|i|5254|-14315|-52097
+Loteamento Jequitibá|n|3518|-21921|-48887
+Nova Jerusalém|l|4298|-23585|-53637
+Comunidade Jesus Me Deu|l|102|-3042|-58587
+Jenipapeiro|a|786|-3646|-42477
+Jerusalém I|a|588|-3085|-45552
+Nova Jerusalém II|a|588|-3066|-45555
+Chácaras Jeová|o|3570|-22657|-47418
+São Jerônimo|o|3570|-22462|-47314
+Jenipapo|o|1652|-9679|-36619
+Jenipapeiro|o|501|-4910|-43004
+Jerusalém|a|1227|-5565|-35648
+Jenipapo|o|1834|-12232|-38482
+São Jerônimo|o|3048|-17703|-41617
+Sítio Jenipapeiro|o|941|-7089|-39375
+Sítio Jenipapo 1|o|941|-7145|-39384
+Jenipapo|l|1681|-9795|-36775
+Jenipapo|o|978|-3201|-39573
+São Jerônimo|o|978|-3493|-39510
+São Jerônimo I|o|978|-3487|-39524
+Jenipapo|o|473|-7480|-46065
+Jenipapeiro|o|967|-6302|-39259
+Jenipapeiro I|o|967|-6303|-39263
+Jenipapeiro II|o|967|-6315|-39275
+Jerivá|o|2611|-22379|-45441
+Jenipapo dos Jonas|o|475|-5728|-45211
+Jenipapo da Lambança|o|2034|-11023|-40587
+Comunidade Jerusalém|l|132|-2614|-67167
+Jerusalém|a|318|-9921|-47870
+Jenipapeiro I|o|966|-6461|-38792
+Jenipapeiro II|o|966|-6465|-38794
+Jenipapeiro III|o|966|-6466|-38795
+Jenipapo|o|1074|-3530|-41218
+Jenipapeiro I|o|992|-5153|-38042
+Jenipapeiro II|o|992|-5154|-38040
+Jenipapo|o|1052|-3545|-39193
+Jenipapo I|o|1052|-3542|-39192
+Fazenda Jenipapo|o|2175|-12429|-38840
+Jenipapeiro|o|921|-7494|-38922
+Sítio Jenipapeiro|o|921|-7491|-38914
+Jenipapo|o|1492|-8172|-36369
+São Jerônimo|o|673|-4976|-42426
+Jenipapeiro|o|686|-4122|-42573
+Jenipapo|o|599|-5324|-44400
+Jerimum|o|1487|-9082|-36724
+Jenipapo|o|1821|-10716|-37902
+Jenipapo|o|971|-4262|-40720
+Jenipapo I|o|971|-4269|-40723
+Jenipapo II|o|971|-4268|-40720
+Fazenda Jenipapo|o|1609|-9012|-39949
+Jenipapeiro|o|1027|-5410|-39723
+Jericó|o|1027|-5377|-39674
+Jenipapo|o|510|-6060|-43988
+Assentamento Nova Jerusalém|o|872|-8764|-42779
+Jequitibá|o|2091|-18074|-39743
+Fazenda Jenipapo|o|1951|-11984|-38229
+Jeramataia|o|1520|-8291|-37614
+Jequia|o|2040|-10105|-38268
+Sítio Jerimum|o|1004|-7271|-39175
+Sítio Jerimum I|o|1004|-7268|-39177
+Jenipapeiro|o|1005|-5756|-39527
+Jerimum|o|1005|-5695|-39644
+Jenipapo dos Gomes|o|656|-5640|-44939
+Jerusalém 1|o|1618|-7784|-38905
+Jerusalém 2|o|1618|-7792|-38907
+Fazenda Jenipapo|o|2197|-13228|-43811
+Jenipapeiro I|o|919|-2943|-40178
+Jenipapo|o|1938|-13361|-44525
+Jenipapo dos Brejeiros 1|o|1419|-6514|-37478
+Jenipapo dos Brejeiros 2|o|1419|-6506|-37472
+Jenipapo dos Lucos|o|1419|-6487|-37475
+Jenipapo dos Lúcios|o|1419|-6497|-37480
+Jequitia|o|2135|-12354|-38320
+Jenipapeiro|o|793|-4264|-42877
+Jenipapinho|o|1899|-9586|-43014
+Sítio Jenipapeiro|o|1299|-6285|-37681
+Sítio Jenipapeiro 2|o|1299|-6289|-37672
+Chácaras Jenipapo|l|5553|-16394|-49047
+São Jerônimo|o|723|-3482|-41617
+Jenipapo|o|1934|-12229|-38722
+Povoado Jeju|o|570|-3429|-45296
+Comunidade Jenipapo|o|97|-2596|-66603
+Jenipapeiro|o|1001|-7378|-38945
+Jenipapeiro I|o|1001|-7228|-38966
+Jenipapeiro II|o|1001|-7230|-38971
+Jerimum 3|o|1633|-7859|-36169
+Jerimum 4|o|1633|-7859|-36174
+Jerico|o|1060|-5186|-40388
+Sítio Jequiá do Sá 2|o|1695|-9696|-36373
+Jenipapeiro|o|1055|-5591|-39266
+Jenipapeiro I|o|1055|-5592|-39269
+Jenipapeiro II|o|1055|-5593|-39262
+Jenipapo|o|1749|-10027|-36893
+Jesus de Nazaré|o|304|-567|-51620
+Nova Jerusalém|o|304|-712|-51691
+Jenipapo|o|1678|-9903|-36605
+Vila Nova Jerusalém|o|140|1932|-60706
+Jetiboca de Cima|o|2512|-20858|-42556
+Jenipapo|o|2182|-12809|-39104
+Jenipapo|o|1941|-11450|-38139
+Jeniparana|o|480|-2549|-44777
+São Jerônimo II|o|643|-2879|-44915
+Jenipapo|o|2190|-12732|-39170
+Jerimum|o|1250|-6629|-38356
+Jenipapeiro|o|870|-5746|-41348
+Jerimum|o|1063|-3850|-39695
+Jerimum I|o|1063|-3850|-39695
+Sítio Jenipapeiro|o|1049|-7195|-39687
+Sítio Jenipapo|o|1253|-6929|-35295
+Sítio Jenipapo|o|1395|-7177|-35927
+Sítio Jenipapo de Cima|o|1395|-7164|-35923
+Sítio Jenipapo de Cima 2|o|1395|-7168|-35918
+Jerimum|o|1335|-6548|-35222
+Jenipapo|o|1831|-11940|-38729
+Jenipapo|o|619|-4924|-44452
+Nova Jerusalém|o|1942|-12224|-44436
+Jenipapeiro|o|1071|-3266|-40815
+Jequiezinho|o|2072|-13876|-40543
+Sítio Jenipapo|o|1246|-6985|-35508
+Sítio Jenipapo|o|1479|-8436|-35587
+Fazenda Jequitibá|o|3863|-21417|-46648
+Alto Jequitibá|o|3090|-16784|-42170
+Jeronimo|o|2108|-12832|-42226
+Jerusalém|o|464|-2987|-45740
+Assentamento Jerusalém|o|2901|-16412|-40553
+Vila Lagoa Jequitibá|o|2167|-13315|-39962
+Fazenda Jericó|o|1709|-8902|-35639
+Fazenda Jenipapo|o|1853|-12154|-38579
+Jequitibá|o|2533|-19855|-44400
+Jenipapeiro|o|860|-3792|-42479
+Jenipapeiro|o|779|-4560|-42590
+Jequiezinho|o|2104|-13024|-40108
+Jenipapo|o|1904|-11771|-39071
+Jenipapo|o|2112|-11979|-38619
+Jenipapão|o|2412|-17456|-41561
+Assentamento do Jenipapo|o|560|-4691|-45588
+Jenipapeiro|o|728|-7291|-42099
+Jenipapo|o|725|-3565|-41478
+Jenipapo|o|800|-3791|-42345
+Fazenda Jenipapo|o|2430|-16267|-41745
+Chácaras São Jerônimo|o|5444|-19155|-50741
+Jenipapo|o|1775|-10286|-37165
+Assentamento Jequi|o|720|-7751|-40925
+Jequi|o|720|-7718|-40942
+Jenipapeiro do Meio|o|1243|-7098|-38221
+Jenipapo|o|777|-9266|-43157
+Jequitibá|o|2411|-20650|-43456

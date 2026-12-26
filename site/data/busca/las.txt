@@ -1,0 +1,11 @@
+Jardim Las Vegas|b|3801|-23696|-46532|11978
+Las Palmas|b|3478|-24005|-46278|2839
+Lasmar|b|2449|-21190|-45431|570
+Recanto Las Palmas|n|3644|-22762|-47227
+Lasasi|i|137|2758|-62222
+Lasasipi|i|137|2973|-63900
+Lasquinha|i|3998|-25958|-52413
+Las Casas / Ronekore|i|241|-7871|-49952
+Las casas|i|241|-7918|-49922
+Lasseamento|o|533|-5388|-46117
+LASA Água Azul - SA|u|5375|-17252|-47692

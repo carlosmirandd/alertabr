@@ -1,0 +1,292 @@
+Jardim Catarina|b|3247|-22791|-43000|66278
+Catete|b|3242|-22927|-43180|22295
+Catumbi|b|3242|-22920|-43197|12201
+Santa Catarina|b|4701|-29154|-51220|22119
+Catolé|b|1293|-7237|-35880|20844
+Catiapoã|b|3836|-23957|-46388|14903
+Santa Catarina|b|3247|-22836|-43068|6795
+Santa Catarina|b|4447|-26363|-48850|7473
+Cata Preta|b|3801|-23720|-46513|6809
+Santa Catarina II|b|3247|-22840|-43062|6128
+Catarina|b|882|-5123|-42780|4651
+Cataratas|b|3980|-24956|-53405|5964
+Santa Catarina|b|4451|-27841|-50347|5071
+Santa Catarina|b|4359|-26761|-51018|6413
+Caturrita|b|4970|-29670|-53841|4024
+Catarcione|b|3223|-22292|-42513|3228
+Santa Catarina|b|2663|-21751|-43360|1933
+Catanduvas|b|3077|-21563|-45440|2848
+Catirina|b|1293|-7204|-35942|1638
+Cataguá|b|3871|-23073|-45560|1627
+Santa Catarina|b|1283|-6966|-34838|2383
+Catarina Fontana|b|4379|-27245|-52038|1925
+Catumbi|b|749|-6775|-43013|2039
+Catavento|b|826|-7083|-41454|1677
+Santa Catarina|b|4768|-29213|-51335|1650
+Santa Catarina|b|2003|-14806|-39290|1103
+Santa Catarina|b|4385|-28673|-49381|994
+Santa Catarina|b|4562|-26365|-52850|2081
+Cataratas|b|4030|-25592|-54496|869
+Santa Catarina|b|4329|-28985|-49542|1299
+Santa Catarina|b|4486|-27492|-50124|2164
+Santa Catarina|b|3236|-22073|-41495|1805
+Santa Catarina|b|3789|-22453|-47518|1731
+Nova Catende|b|1511|-8673|-35732|1502
+Vila Santa Catarina|b|4654|-28684|-50431|1551
+Santa Catarina|b|4753|-27637|-52291|689
+Santa Catarina|b|1122|-5463|-37518|1450
+Nova Catanduva|b|3393|-21128|-48949|508
+Santa Catarina|b|4585|-26997|-51420|975
+Santa Catarina|b|4785|-27875|-52217|691
+Alto Caturité|b|1584|-7973|-35584|550
+Santa Catarina|b|4809|-29968|-50137|250
+Catarina Bresolin Mastella|b|4915|-28418|-53650|382
+Santa Catarina|b|2757|-22119|-45519|340
+Catuana|d|934|-3685|-38912
+Cati|d|4974|-30608|-55982
+Cataguarino|d|2409|-21296|-42727
+Catuçaba|d|4991|-30071|-54122
+Catimbau|d|1494|-8592|-37248
+Catanduva Grande|d|4981|-29741|-50668
+Catolé|d|1005|-5953|-39737
+Catuaí|d|5239|-11453|-57613
+Catolezinho|d|2014|-15114|-40443
+Catuni|d|2540|-16237|-43265
+Catanduvas do Sul|d|3994|-25709|-49465
+Catolé da Pista|d|1032|-5942|-39526
+Catingal|d|2072|-14045|-40562
+Catiara|d|3028|-19172|-46672
+Catequeses|d|2249|-18101|-42215
+Catuíra|d|4319|-27663|-49402
+Catuçaba|d|3826|-23247|-45204
+Catajás|d|2945|-16629|-40345
+Vila Santa Catarina|d|4557|-29194|-49835
+Cateriangongo|d|2272|-16086|-41506
+Catuné|d|3055|-20920|-42147
+Catolés|d|1827|-13292|-41846
+Catuporanga|d|4152|-24491|-51961
+Santa Catarina|d|4963|-28075|-54846
+Nova Catanduva|d|5290|-16564|-54302
+Catarina|p|934|-3785|-38747
+Catavento|p|3033|-19343|-44174
+Comunidade Catalão|p|101|-3154|-59916
+Catolé|p|1492|-8109|-36233
+Catucá|p|1636|-7475|-35404
+Santa Catarina|p|548|-4566|-45179
+Catingueira|p|1023|-3453|-38971
+Catete|p|236|-6765|-50873
+Catuaba|p|2036|-10240|-40202
+Catuni|p|2036|-10344|-40182
+Catuzinho|p|2021|-11288|-38234
+Catu Grande|p|2021|-11266|-38165
+Catolé|p|1025|-6126|-40702
+Santa Catarina|p|207|-1809|-47312
+Catita|p|269|-1832|-47748
+Catolé de Baixo|p|1299|-6323|-37701
+Catu da Estrada|p|1099|-6293|-35134
+Catarina|p|2113|-10832|-41312
+Catana Nova|p|1831|-11848|-38826
+Catana Velha|p|1831|-11828|-38845
+Vila Santa Catarina|p|1220|-5263|-36996
+Catolé dos Mendonças|p|1228|-6150|-35768
+Catolé de Casinhas|p|1510|-7765|-35727
+Catuzinho|q|1834|-12045|-38434
+Fazenda Catuzinho|q|1834|-12054|-38431
+Catingueira|p|1540|-7742|-37313
+Catalão|q|182|-2392|-49435
+Catucá|q|469|-4151|-44678
+Catolé|q|1622|-8048|-38609
+Catolé 2|q|1622|-8055|-38606
+Catolé dos Índios Pretos|q|1622|-8053|-38606
+Cateaua|p|598|-1918|-44624
+Cateté|i|533|-5808|-45974
+Catituaia|q|153|-1529|-48325
+Catarina|q|541|-3211|-44081
+Povoado Catarina|q|541|-3203|-44081
+Catutiba|p|2658|-16905|-42682
+Catanduba|i|980|-3109|-39953
+Catu|n|2237|-13101|-38788
+Catolé|q|2064|-12947|-42703
+Catuabo|q|2040|-10288|-38493
+Chácara Catâneo Ângelo|n|3827|-22797|-48541
+Catolé|q|1618|-8059|-38626
+Cateto|p|3414|-22777|-50806
+Catama|i|5197|-15081|-57146
+Catum|i|210|-8013|-57220
+Santa Catarina|i|100|-7330|-71846
+Catumba|q|2397|-20087|-44759
+Santa Catarina|q|453|-2554|-44618
+Catanho|q|2838|-20746|-43311
+Catàmjê|i|376|-10977|-49850
+Catuaba|q|1877|-11855|-41308
+Catuabinha|q|1877|-11870|-41302
+Santa Catarina|i|5202|-14488|-53188
+Catedral da Família|o|5569|-15728|-48181
+Catingueiro|o|5569|-15572|-47941
+Catuabo|q|1772|-10461|-37551
+Catuaba|q|1863|-11814|-42040
+Cataua|i|2671|-20828|-44008
+Catulés|n|3028|-19067|-46482
+Caturia 1|i|75|-3299|-68568
+Caturia 2|i|75|-3301|-68560
+Catolé|n|1011|-4354|-39024
+Catingueira|n|891|-7345|-39055
+Vila Catres|n|4474|-27175|-53533
+Catuzinho|q|1853|-12048|-38442
+Catuabo|q|1794|-10457|-37546
+Bairro Catarinense|n|4031|-24139|-53856
+Catitu|q|2538|-16993|-42362
+Santa Catarina|i|4803|-28380|-51700
+Santa Catarina|a|2175|-12618|-38747
+Catalunha II|a|1609|-8984|-40028
+Catucá|a|1740|-9293|-35664
+Catingueira|a|1089|-5141|-37696
+Catalunha I|a|1565|-9034|-40031
+Catolé|o|989|-7206|-39227
+Catiboaba|u|1883|-14242|-41723
+Catrapo|l|1722|-10238|-36635
+Santa Catarina|a|5112|-22756|-55615
+Catolé|o|967|-6330|-39384
+Santa Catarina|l|1001|-7237|-38975
+Sítio Catolé|o|1477|-7756|-40443
+Catete de Baixo|o|475|-5527|-45332
+Catinga do Moura|o|2034|-10933|-40721
+Catarina Mendes|o|2782|-20336|-43519
+Comunidade Católica Fé em Deus|o|284|-2127|-48095
+Comunidade Católica Santa Rita|o|284|-2120|-48045
+Sítio Catolé|o|1289|-6863|-38529
+Sítio Catolé dos Dantas|o|1289|-6857|-38494
+Sítio Catolé dos Marcelinos|o|1289|-6853|-38478
+Catende Azul|o|1953|-10596|-38846
+Catingueira|o|966|-6541|-38666
+Catingueira II|o|966|-6551|-38677
+Catolé|o|1325|-6954|-35460
+Catimbau|o|3238|-22786|-42616
+Sítio Catonho|o|1494|-8667|-37222
+Catolé|o|920|-5310|-39703
+Catolé I|o|920|-5305|-39703
+Catolé II|o|920|-5302|-39702
+Catolé 2|o|1492|-8104|-36237
+Catolé|o|1396|-7459|-35917
+Catolé 1|o|1396|-7451|-35909
+Sítio Catolé de Napoleão 1|l|1510|-7774|-35722
+Sítio Catanduva|o|999|-7418|-38754
+Sítio Catanduva I|o|999|-7417|-38758
+Sítio Catanduva II|o|999|-7415|-38753
+Catanduba I|o|980|-3063|-39909
+Catanduba II|o|980|-3062|-39913
+Catanduva|o|894|-6101|-39535
+Catanduva I|o|894|-6105|-39543
+Catingueira|o|894|-6110|-39127
+Catolés 1|o|2064|-12953|-42689
+Catolés 2|o|2064|-12943|-42708
+Vila Catarina|l|205|-1470|-47814
+Catinguinha|o|465|-3024|-41882
+Fazenda Catana|o|1951|-12086|-38128
+Sítio Catolezinho|o|1005|-5793|-39667
+Catolé|o|984|-6048|-38936
+Catolé II|o|984|-6050|-38936
+Catolé de Baixo|o|1938|-13551|-44776
+Santa Catarina|o|1365|-7787|-37095
+Sítio Santa Catarina|o|1365|-7785|-37108
+Sítio Santa Catarina 2|o|1365|-7781|-37106
+Sítio Catolé de Baixo|o|1299|-6319|-37699
+Sítio Catolé de Baixo 2|o|1299|-6325|-37689
+Sítio Cativo|o|1532|-8004|-35335
+Catinguinhas|l|1803|-10698|-36863
+Catarina|o|829|-3907|-41436
+Catete|o|1999|-11959|-38730
+Catupi|o|5068|-29672|-51647
+Catinguinha|o|622|-3351|-42376
+Bairro do Cateto|l|3849|-20722|-50921
+Catuné|o|1806|-9931|-37451
+Sítio Santa Catarina|o|1001|-7232|-38974
+Catarina|o|1840|-14610|-40711
+Catolenho|o|2014|-15060|-40518
+Catinguinha|o|1998|-12184|-41533
+Sítio Catolé|o|1332|-7304|-38192
+Catanduva|o|3978|-24962|-50046
+Catarina|o|914|-4303|-38687
+Catarina I|o|914|-4308|-38692
+Catarina II|o|914|-4316|-38691
+Catumbi|o|2752|-21490|-46504
+Catioca|o|3417|-23155|-44994
+Catolé|o|909|-6835|-39740
+Santa Catarina|o|3196|-22103|-41817
+Cataca|o|2446|-19345|-41692
+Catanduvas|o|3994|-25697|-49474
+Catingueira|o|915|-7162|-38687
+Sítio Catijereba|o|1333|-6800|-35217
+Sítio Catijereba 2|o|1333|-6808|-35234
+Sítio Catijereba 3|o|1333|-6801|-35244
+Catete|o|1505|-8755|-36587
+Sítio Catolé 1|o|1623|-7932|-39321
+Sítio Catolé 2|o|1623|-7932|-39331
+Sítio Catolé 3|o|1623|-7941|-39325
+Catingueira dos Frutuosos|o|947|-6934|-39432
+Alto dos Catarinos|o|669|-5942|-42635
+Catolé|o|1389|-7025|-36068
+Catinguinha|o|2207|-12120|-41688
+Catolé|o|1536|-9019|-36815
+Sítio Catolé dos Bentos|o|1032|-5740|-39452
+Catarina|o|993|-4869|-39357
+Catolé|o|1040|-6237|-39149
+Catitu|o|2219|-14843|-41273
+Catolé|o|1012|-7183|-39654
+Catonho|o|1559|-8765|-36368
+Sítio Catita|o|1671|-8941|-35807
+Loteamento Santa Catarina|o|3696|-22822|-46578
+Catingueiro|o|761|-6686|-41672
+Catolé da Pista|o|1457|-7262|-37152
+Catespero II|o|194|-1872|-55165
+Sítio Catolé|o|1335|-6658|-35159
+Sítio Catimbau 1|o|1603|-8939|-36681
+Sítio Catimbau 2|o|1603|-8938|-36679
+Catolé|o|1510|-7768|-35731
+Catolé de Casinhas 2|o|1510|-7762|-35728
+Catolé de Casinhas 3|o|1510|-7761|-35724
+Catolé de Casinhas 4|o|1510|-7760|-35721
+Sítio Catolé de Napoleão 2|o|1510|-7781|-35717
+Sítio Catolé de Napoleão 3|o|1510|-7785|-35723
+Sítio Catolé de Napoleão 4|o|1510|-7771|-35729
+Sítio Catolé de Napoleão 5|o|1510|-7768|-35728
+Sítio Catolé de Napoleão 6|o|1510|-7783|-35714
+Sítio Catolé de Napoleão 7|o|1510|-7791|-35715
+Catarina|o|2421|-15563|-45180
+Sítio Catimbau|o|1582|-8930|-36681
+Sítio Santa Catarina|o|3343|-22072|-48488
+Catitu|o|1019|-4172|-38885
+Catitu de Baixo|o|1019|-4174|-38881
+Comunidade Cateto|o|4223|-24641|-52366
+Sítio Catuca|o|1322|-7337|-35795
+Cata|o|2347|-21468|-46345
+Catuana|o|933|-4742|-40211
+Catingueira|o|754|-7047|-40534
+Catitu de Baixo|o|1022|-4166|-38883
+Catolé|o|1342|-7568|-37837
+Catana Velho|o|2055|-11794|-38863
+Catingueiro|o|5456|-16572|-48916
+Catolezinho|o|944|-5879|-39284
+Santa Catarina|o|4561|-27473|-50692
+Catete|o|2112|-11975|-38698
+Caturrita Colônia Nova|o|5067|-27522|-52939
+Catita do Meio|o|2701|-19557|-44744
+Catolés de Cima|o|1827|-13284|-41882
+Sítio Catolé|o|1288|-6490|-35407
+Catolé|o|945|-6004|-38328
+Catalão II|o|858|-5544|-41879
+Catingueirinha|o|1037|-5677|-38216
+Catolé|o|1247|-7713|-36022
+Sítio Catolé|o|1348|-6489|-35411
+Catanduvas|o|3062|-21810|-45748
+Lagoa Catarina|o|2541|-18075|-41950
+Catanduva|o|3076|-15305|-42345
+Catolezinho|o|1274|-6488|-37951
+Sítio Catolezinho|o|1274|-6492|-37954
+Catolé|o|671|-7140|-40845
+Catuaba|o|747|-7775|-42945
+Catiguá|o|2461|-22644|-45985
+Catingueiro|o|418|-8850|-47140
+Cata|o|2709|-22470|-45148
+Santa Catarina|o|4311|-27630|-51101
+Catingueiro|o|420|-11449|-46849

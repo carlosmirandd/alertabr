@@ -1,0 +1,37 @@
+Santos Dumont|b|1696|-9556|-35795|21185
+Santos Dumont|b|1754|-10896|-37083|21850
+Santos Dumont|b|5004|-29741|-51142|30142
+Santos Dumont|b|3221|-22805|-43426|14095
+Santos Reis|b|1110|-5917|-35271|6869
+Santos Reis|b|1163|-5763|-35199|4727
+Santos Dumont|b|3173|-20357|-40319|4111
+Santos Dumont|b|2842|-17342|-44930|5468
+Santos Dumont|b|2558|-18840|-41907|3094
+Santos Dumont|b|1478|-8408|-37085|4117
+Santos Dumont|b|5180|-20799|-51719|3053
+Santos Dumont|b|3980|-24990|-53512|2116
+Santos Dumont|b|995|-3908|-38690|3058
+Santos Dumont II|b|2558|-18838|-41895|2168
+Santos Dumont|b|171|-1367|-48239|3318
+Santos Dumont|b|3174|-20303|-40316|1606
+Santos Reis|b|3174|-20283|-40334|1372
+Santos Dumont|b|4611|-29802|-55757|2167
+Santos Dumont|b|3115|-19522|-40650|1694
+Santos Dumont|b|5201|-16089|-57654|1233
+Santos Dumont|b|1824|-11185|-37987|1423
+Santos Dumont|b|4598|-26997|-51142|1204
+Santos Dumont|b|4377|-27142|-52627|533
+Santos|b|5018|-30169|-53590|917
+Santos Reis|d|4864|-29602|-51501
+Santos Dumont|p|508|-4531|-43940
+Santos Reis|p|2584|-16169|-44962
+Lagoa dos Santos|i|1006|-4810|-40108
+Santos Reis|i|5202|-14383|-53048
+Santos Anjos|n|4769|-29586|-53486
+Alto dos Santos|o|1957|-12031|-38951
+Santos Rocha|q|5081|-29884|-52126
+Santos|o|156|-1722|-54401
+Santos Cosmos|o|920|-5169|-39703
+Santos Dumont|o|4435|-26449|-49884
+Fazenda Santos Apóstolos|o|1691|-9079|-35765
+Santos Vaz|o|4804|-28566|-52553

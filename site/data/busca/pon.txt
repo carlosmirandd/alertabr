@@ -1,0 +1,537 @@
+Ponta Negra|b|1163|-5884|-35177|35151
+Ponta Verde|b|1696|-9660|-35703|28591
+Ponte Grande|b|3479|-23495|-46542|25562
+Ponta da Praia|b|3809|-23984|-46301|34898
+Ponta Negra|b|111|-3048|-60090|18359
+Ponta Grossa|b|1696|-9661|-35757|18381
+Ponto Novo|b|1754|-10934|-37076|21014
+Ponto Chic|b|3224|-22722|-43470|16685
+Ponte dos Carvalhos|b|1495|-8235|-34986|23063
+Ponta Grossa|b|169|-1307|-48485|11743
+Ponte Nova|b|5316|-15630|-56104|16650
+Ponta Grossa|b|4931|-30182|-51206|8939
+Ponte do Imaruim|b|4491|-27633|-48650|12832
+Ponta Aguda|b|4347|-26904|-49047|10158
+Ponta da Terra|b|1696|-9664|-35715|7167
+Ponte São João|b|3560|-23181|-46875|9180
+Pontezinha|b|1495|-8225|-34964|9474
+Ponta D'Areia|b|3222|-22881|-43126|5657
+Balneário Ponta da Fruta|b|3173|-20510|-40373|5166
+Ponto Central|b|1957|-12254|-38951|4438
+Ponta das Canas|b|4398|-27405|-48426|4326
+Pontal da Barra|b|1696|-9691|-35774|3343
+Pontal|b|1990|-14813|-39033|5968
+Pongelupe|b|2309|-20008|-44007|2434
+Ponto de Parada|b|1596|-8029|-34893|2382
+Ponte Alta|b|3266|-22532|-44133|4332
+Ponte Seca|b|3753|-23729|-46413|5229
+Pontal de Santa Mônica|b|3125|-20621|-40449|4900
+Ponte|b|501|-4880|-43367|4588
+Pontalzinho|b|2003|-14786|-39279|3432
+Ponta da Fruta|b|3173|-20502|-40359|2317
+Ponta de Matos|b|1283|-6970|-34832|3788
+Pontilhão|b|2304|-21213|-43768|2751
+Ponta de Baixo|b|4559|-27633|-48634|2019
+Ponta Russa|b|4358|-27132|-48876|2523
+Pontal da Cruz|b|3833|-23781|-45404|2833
+Ponte Alta|b|2315|-19921|-44187|1538
+Ponte da Saudade|b|3223|-22318|-42520|1877
+Vila Ponta Porã|b|2309|-19920|-43919|744
+Ponte|b|3314|-23105|-46557|1882
+Ponte Grande|b|4451|-27806|-50296|1857
+Pontal do Norte|b|4439|-26179|-48600|2770
+Nova Ponta da Fruta|b|3173|-20524|-40370|1082
+Ponta do Ambrósio|b|3252|-22863|-42047|1692
+Ponte Seca|b|4696|-29309|-51499|2500
+Pontal de Camburí|b|3174|-20289|-40298|1075
+Ponta de Campina|b|1283|-7031|-34835|1825
+Ponte Alta|b|3314|-23028|-46670|1324
+Ponte Alta|b|3182|-22542|-44133|1229
+Ponte Alta|b|3560|-23168|-46832|827
+Pontal das Garças|b|3173|-20394|-40339|799
+Ponto Chic|b|4418|-27055|-49547|2418
+Ponte Nova|b|920|-5134|-39741|1676
+Ponte Funda|b|3263|-22211|-43716|1392
+Ponta do Seixas|b|1337|-7157|-34796|542
+Pontes|b|5018|-30173|-53584|1997
+Pontal|b|1042|-5080|-37993|1565
+Ponta da Serra|b|976|-3961|-38529|942
+Ponte Nova|b|4299|-26218|-51091|1033
+Ponta do Caju|b|4164|-25526|-48511|675
+Alto Pontes|b|1068|-6647|-38700|1777
+Ponte Nova|b|2456|-19529|-42600|616
+Ponto Certo|b|1567|-7872|-35443|757
+Ponte Vermelha|b|3181|-22510|-43817|594
+Ponta do Papagaio|b|4491|-27847|-48588|403
+Ponte Sêca|b|4819|-29121|-56548|753
+Residencial Ponte Alta|b|3182|-22538|-44127|408
+da Ponte|b|5251|-14450|-56811|1333
+Ponta do Sapê|b|3175|-22988|-44323|382
+Vila Ponta das Pedras|b|4452|-28492|-48786|590
+Pontal|b|3175|-22948|-44328|346
+Ponte Preta|b|940|-5167|-40675|443
+Ponta Leste|b|3175|-23043|-44241|325
+Ponta Porã|b|3434|-23629|-46877|281
+Ponte Andrade|b|3181|-22502|-43810|367
+Pontal|b|5061|-29468|-49929|690
+Pontilhão do Retiro|b|3263|-22099|-43854|261
+Ponta da Cruz|b|3175|-22957|-44330|127
+Ponte de Ferro|b|5250|-14721|-56325|279
+Ponta Azeda|b|3499|-23744|-45346|207
+da Ponte|b|5194|-14454|-56827|242
+Pontal do Piraqueaçu|b|3105|-19947|-40153|80
+Ponta Grossa|b|3888|-23457|-45039|74
+Ponta De Serrambi|b|1543|-8558|-35013|48
+Ponte Preta|b|3181|-22467|-43864|42
+Ponta das Canas|b|3499|-23729|-45338|42
+Ponta do Partido|b|3175|-22932|-44323|11
+Ponta da Ribeira|b|3175|-23002|-44347|8
+Ponta dos Castelhanos|b|3175|-23171|-44095|5
+Ponte Rasa|d|3829|-23508|-46490
+Ponta Negra|d|3215|-22952|-42748
+Pontal do Ipiranga|d|3139|-19195|-39712
+Ponta da Serra|d|941|-7119|-39428
+Ponte do Cosme|d|2304|-21280|-43774
+Ponto Chique do Martelo|d|2304|-21359|-43937
+Ponte do Silva|d|2698|-20335|-42081
+Ponta de Pedras|d|1533|-7629|-34810
+Pontevila|d|2534|-20535|-45584
+Pontalete|d|3058|-21454|-45668
+Ponta de Ramos|d|195|-738|-47816
+Ponte Nova de Capelinha|d|2377|-17641|-42678
+Pontes Filho|d|5053|-29452|-51718
+Alto Pongal|d|3103|-20722|-40782
+Ponte Vermelha|d|5172|-19472|-54427
+Pontões|d|3097|-20199|-41046
+Ponte Alta de Minas|d|2388|-20707|-42216
+Poncianos|d|2433|-19886|-48208
+Ponte dos Ciganos|d|2450|-16471|-44382
+Ponte de Itabapoana|d|3144|-21204|-41460
+Ponta da Areia|d|1913|-17748|-39226
+Ponto do Marambaia|d|2385|-17185|-41484
+Ponte Firme|d|2866|-18037|-46422
+Pontina|d|1330|-7201|-35645
+Pontal da Santa Cruz|d|1049|-7209|-39735
+Pontal do Peba|d|1723|-10354|-36299
+Pontinha do Cocho|d|5121|-19017|-53899
+Pontões do São João do Manhuaçu|d|2974|-20372|-42113
+Ponte Alta do Araguaia|d|5469|-15888|-51784
+Pontão Santo Antônio|d|4700|-28178|-53984
+Ponte Segura|d|3015|-22535|-46237
+Ponte Queimada|d|4651|-28770|-53882
+Ponta Grossa dos Fidalgos|p|3191|-21944|-41340
+Ponta Grossa|p|303|719|-50796
+Ponta do Curuá|p|303|750|-50272
+Ponta do Morro|p|2743|-16761|-43755
+Ponta da Serra 1|p|1590|-9242|-40685
+Ponta da Serra 2|p|1590|-9247|-40678
+Pontal|p|2044|-9080|-40202
+Ponta Grossa|q|2162|-12746|-38530
+Ponta de Areia|q|2162|-12754|-38517
+Ponte Nova|p|3260|-22225|-42906
+Ponta do Bacuriteua|p|174|-988|-46742
+Ponte do Pancas|p|3115|-19424|-40689
+Ponto Maneca|p|1954|-16328|-39670
+Sítio Ponta da Serra|p|1477|-7733|-40478
+Nova Ponta Branca|p|593|-2447|-45094
+Ponta Branca|p|593|-2445|-45116
+Ponta de Santana|p|593|-2472|-45092
+Pontal Alegre|p|1041|-5396|-39096
+Comunidade Ponta Alegre|p|114|-3597|-57944
+Ponteira|p|1602|-8096|-39103
+Ponte Nova|p|185|-2102|-47379
+Ponta Mofina|p|1722|-10381|-36552
+Ponta do Aterro|p|613|-4083|-45927
+Comunidade Ponta do Campo|p|112|-6043|-61861
+Ponta d'Água|p|918|-4226|-38114
+Ponta Negra|p|226|-1624|-49225
+Ponta de Urumajó|p|162|-966|-46614
+Ponta Negra|p|3227|-23346|-44607
+Ponta da Trindade|p|3227|-23349|-44723
+Ponto de Cacimba|p|3245|-21412|-41139
+Ponta Grossa|p|2237|-13009|-38723
+Ponte Coberta|p|3225|-22677|-43811
+Ponte Velha|p|2170|-13183|-44620
+Ponta d'Água|p|2198|-10152|-42081
+Pontinha I|p|2139|-17190|-39394
+Lagoa do Pontal|p|2125|-9502|-43712
+Ponta de Souza|p|2075|-12745|-38917
+Ponta Baixa|p|2027|-10508|-39892
+Ponto Novo|p|2150|-11960|-39494
+Ponta d'Água|p|2088|-11703|-40960
+Ponte de Mateus|p|2178|-12960|-44810
+Ponta Grossa|p|589|-3268|-45108
+Sítio Pontes|p|1743|-9968|-36582
+Ponto Alegre|p|1498|-8748|-36675
+Ponte Nova|p|2946|-20154|-45236
+Ponto Velho|p|1861|-13608|-41069
+Ponto Novo|p|2143|-10846|-39600
+Ponte Nova|p|2980|-21499|-42986
+Ponte Alta|n|3066|-19700|-47653
+Ponte do Massambão|p|2082|-11546|-40677
+Ponta de Terra|p|179|-1613|-48060
+Pontal|p|1717|-9653|-37362
+Ponta Grossa|p|965|-4633|-37507
+Vila da Ponte|p|594|-3923|-45119
+Nova Ponte|p|5441|-15016|-49578
+Ponte de Jequiriçá|p|2051|-13173|-39318
+Ponto Chique|p|1989|-14567|-39946
+Ponto Chique|p|1753|-10241|-37149
+Ponta dos Soares|p|480|-2372|-44675
+Bairro da Ponte|p|3669|-23476|-48636
+Poncionários|p|5340|-16553|-49973
+Ponto de Mari|p|2069|-11818|-40170
+Ponta d'Água|p|2199|-12778|-44038
+Ponta Bom Jesus|p|267|-737|-48105
+Pontal|p|1777|-11476|-37399
+Ponta da Serra|p|1066|-3593|-39463
+Ponte Funda|p|5565|-16808|-48435
+Pontal|p|1871|-11536|-38839
+Pontinópolis|p|5303|-11496|-51316
+Ponta da Várzea|p|1863|-11928|-42038
+Ponta de Pedra do Araguaia|p|275|-5437|-48511
+Ponto da Pinha|p|2148|-11499|-39382
+Ponta da Serra|p|2123|-10028|-37843
+Ponte do Pasmado|p|2628|-16425|-41727
+Ponciana|p|1081|-5336|-36796
+Ponta dos Mangues|p|1799|-10554|-36576
+Pontal|p|2009|-11038|-42204
+Ponto da Cascata|n|2848|-21846|-46678
+Ponta Grossa|p|4421|-28332|-48840
+Ponto Novo|p|1945|-14305|-40022
+Ponto|p|2193|-10829|-40377
+Ponta de Terra|q|182|-2437|-49295
+Ponta do Jardim|p|524|-1389|-45748
+Ponta de Pedra|p|1690|-9974|-36035
+Pontinha do Bacuriteua|q|174|-987|-46741
+Ponte de Itabatinga|p|2038|-11618|-37534
+da Ponte|i|21|-11639|-60451
+Pontão|p|425|-6868|-49100
+Ponto Chique|p|2094|-13046|-39132
+Ponta das Peças|p|4047|-25459|-48334
+Pontal|q|2793|-17222|-46859
+Ponta da Serra 1|q|1622|-8241|-38250
+Ponta da Serra 2|q|1622|-8234|-38239
+Ponta da Serra 3|q|1622|-8246|-38257
+Ponunduva|n|3370|-23337|-46925
+Loteamento Ponta dos Cambarás|n|3318|-23213|-48985
+Loteamento Pontão do Remanso|n|3318|-23181|-48984
+Ponta do Morro|q|5201|-16517|-58227
+Ponte Nova|p|3010|-22783|-45744
+Sítio Ponta da Serra|p|1111|-6110|-38293
+Ponte Nova|n|3573|-22700|-45127
+Ponta do Mato|n|1103|-5689|-35462
+Pontal da Esmeralda|n|2259|-21331|-45970
+Ponto Chique|p|1775|-10244|-37149
+Ponta D'Água|i|533|-5348|-46217
+Ponta d'Água II|i|533|-5350|-46205
+Ponta d'Água I|i|533|-5347|-46207
+Ponte Preta|n|3525|-22472|-46681
+Ponkuru|i|234|-437|-58085
+Ponte Alta|p|3327|-24466|-48968
+Ponto do Astério|p|1959|-14958|-39895
+Ponta d'Areia|q|1770|-11277|-37436
+Pontal do Jacaré I e II|n|3491|-21807|-48897
+Ponta da Serra|p|1712|-10065|-36756
+Ponta Natal|i|112|-5551|-60787
+Ponta Tigre|i|125|1723|-69751
+Ponta da Pá|i|125|-115|-67138
+Ponte de Santo Antônio|p|2653|-19154|-42750
+Pontes|p|1679|-10256|-36384
+Ponoto|i|232|2211|-55830
+Ponte Grande|q|232|-1807|-55330
+Ponte de Pedra|i|5203|-13572|-57357
+Nova Ponte|q|2035|-13753|-39728
+Ponciano|i|80|-3502|-59481
+Ponciano 2|i|80|-3501|-59474
+Ponta da Pedra- Igarapé do Furinho|i|80|-3534|-59171
+Ponta das Pedras|i|80|-3534|-59174
+Ponte Nova|p|2316|-21569|-43787
+Pontal da Barra|q|1757|-10748|-36862
+Pontal da Areia|q|661|-3480|-44078
+Pontal da Areia 2|q|661|-3479|-44073
+Ponta|q|611|-2053|-45160
+Ponte Alta|n|3552|-23006|-46715
+Ponta Grande|q|657|-1886|-45233
+Ponta do Mangue|q|657|-1667|-45367
+Ponto Alto|n|3119|-20288|-40817
+Pontal Flora|n|3732|-21889|-51880
+Ponta Alegre|i|82|-3315|-57047
+Vila Ponta Alegre|i|82|-3285|-57071
+Ponta Grande|q|589|-3280|-45242
+Ponta da Areia|q|589|-3194|-45142
+Ponta do Curral|q|589|-3258|-45225
+Ponta do Mangue|n|1698|-8952|-35173
+Ponte Alta|n|3474|-23452|-45959
+Ponta d'Areia|q|513|-1867|-44859
+Ponta da Ilha|i|1496|-8542|-39447
+Ponta de Caeira|q|1898|-13974|-39000
+Ponto Central|n|2165|-16145|-39290
+Ponte|q|2117|-12559|-43102
+Ponta Bonita|q|467|-3454|-44630
+Ponta da Várzea|i|1641|-8593|-37305
+Ponta do Rio Acariquara|q|222|-2542|-49483
+Ponte Nova|i|5195|-9987|-59608
+Ponta Alegre|i|118|-4882|-59989
+Pontinha|q|2797|-19376|-44457
+Ponte|q|588|-2956|-45330
+Ponta da Formiga|q|588|-2865|-45270
+Ponto Geral|i|146|4649|-60782
+Ponta da Cafusa|q|563|-3137|-44955
+Ponta do Evaristo|i|130|-5811|-63314
+Ponta de Areia|q|2017|-12904|-38662
+Pontal 2|q|480|-2584|-44782
+Pontal|q|480|-2583|-44775
+Ponta Alta|i|164|-3535|-56862
+Ponto de Serra Preta|n|2200|-12135|-39335
+Ponta Seca|q|453|-2374|-44475
+Ponta d'Areia|q|453|-2161|-44520
+Ponta da Terra|i|81|-772|-63143
+Ponte Quebrada|i|81|1513|-62811
+Ponta da Areia|q|463|-1588|-45125
+Sitio Ponte|i|1006|-4811|-40067
+Ponta Seca|q|471|-1552|-45195
+Ponta da Castanha|i|74|-3531|-64968
+Ponta da Serra|i|136|3612|-60880
+Ponto Alegre|q|2084|-10851|-40532
+Ponte Pênsil|n|3533|-24313|-47179
+Ponte|i|191|-7738|-50957
+Loteamento Nova Ponte|n|2765|-19143|-47689
+Loteamento Nova Ponte / Almeida Campos|n|2765|-19539|-47609
+Vila Ponta de Pedra|n|275|-5453|-48906
+Ponta da Praia|n|3500|-24697|-47455
+Ponte Alta|n|3781|-23439|-45960
+Ponta|q|1988|-13860|-39071
+Ponta d'Areia|n|1799|-10450|-36607
+Sítio Ponta da Serra|i|1484|-8374|-38014
+Ponte da Estiva Ourinhos|q|5252|-15847|-56419
+Condomínio Pontal das Garças/Condomínio Águas de Igaratá|n|3497|-23212|-46103
+Pontal de Areia|q|603|-3479|-44078
+Ponte Quinca Mariano|n|5392|-18313|-48562
+Pontal do Boqueirão|n|1688|-9151|-35288
+Pontal do Lago|n|2478|-20388|-46900
+Pontal|i|5190|-8100|-58284
+Ponto da Cascata|n|3270|-21848|-46682
+Nova Ponte|q|2013|-13779|-39676
+Ponta d'Água|a|475|-5756|-45009
+Ponta do Morro|q|841|-7196|-41722
+Ponte dos Machados|n|2325|-19726|-43431
+Ponta da Serra|q|780|-8767|-41463
+Pontal do Mararape|a|5259|-13072|-56644
+Pontal das Garças|n|2251|-20922|-45460
+Ponte Nova|n|2547|-16257|-42521
+Ponta d'Água|a|465|-2991|-41966
+Ponta do Mel|a|1085|-4957|-36883
+Condomínio Ponderosa|o|3570|-22561|-47345
+Ponta da Serra|o|1057|-3659|-40605
+Ponta da Serra / Caimã|a|1830|-10514|-37959
+Pontal do Ouro|o|3139|-19205|-40170
+Ponte Nova 2|o|3260|-22257|-42922
+Pontilhão|o|151|-1867|-48872
+Pontal Santa Clara|o|2848|-21820|-46516
+Ponde do Rio Branco|o|1865|-12010|-44945
+Ponta d'Água|o|1865|-12261|-45010
+Ponte|o|817|-3010|-41812
+Pontal do Funil|o|3237|-22524|-44547
+Fazenda Ponte São Marcos|o|5381|-17883|-47645
+Ponte Guinca Mariano|o|2281|-18335|-48565
+Condomínio Pontal do Lago - Barreiro de Cima|o|2680|-21146|-45015
+Ponte Alta|o|2680|-21260|-45034
+Ponto Chique|o|2176|-13028|-39151
+Ponto das Três Vendas|o|2630|-18790|-49653
+Ponte de Madeira|o|473|-7476|-46063
+Ponta Alegre|l|217|-711|-47505
+Ponte Queimada|o|2793|-17247|-46735
+Praia da Ponta Aguda|o|3888|-23587|-45267
+Ponte Alta|o|2611|-22443|-45506
+Ponte Santo Antônio|o|2611|-22486|-45387
+Ponta da Serra|o|1477|-7737|-40477
+Ponta d'Água|l|2971|-15968|-43926
+Povoado Nova Ponta Branca|o|593|-2448|-45102
+Ponta do Mel|a|1186|-5062|-36776
+Ponte Queimada|o|5085|-29651|-52135
+Ponte Alta|l|3630|-23267|-46478
+Ponta do Buriti|o|476|-2842|-42840
+Loteamento Ponte do Grego|l|5179|-20176|-55085
+Ponto Chique|a|333|-9866|-48747
+Ponta d'Água|o|1289|-6955|-38605
+Pontal|l|631|-5272|-43786
+Ponto Certo|o|1943|-12707|-39156
+Ponte Funda|o|3409|-22610|-47144
+Ponta da Várzea|o|1722|-10314|-36419
+Ponta d'Água II|o|918|-4224|-38133
+Ponto d'Água|o|918|-4215|-38121
+Ponto d'Água I|o|918|-4221|-38130
+Pontal / Barra do Pará|l|2710|-19260|-45123
+Ponta do Socorro|l|309|1212|-50666
+Ponta do Mato|o|686|-4056|-42340
+Ponta da Juatinga|o|3227|-23292|-44509
+Ponte do Bagaço|o|3108|-18816|-40803
+Ponta do Gi|o|4452|-28422|-48745
+Ponta do Morro|o|2064|-13100|-42657
+Pontilhão|o|4263|-25934|-50561
+Ponta d`Areia do São Bento|o|611|-2318|-45444
+Ponte Preta|o|2950|-21445|-43500
+Ponta Grossa|o|465|-2980|-41971
+Ponta da Banca|o|1908|-10651|-39719
+Ponta da Serra|o|1614|-8286|-36153
+Pontal|o|1625|-8558|-35217
+Ponta Grossa|o|657|-1587|-45356
+Ponche Verde|o|4742|-31179|-54725
+Pontinha 2|o|2139|-17206|-39385
+Ponta do Mato|o|1991|-11923|-38365
+Sítio Ponto Central|o|984|-5924|-38764
+Pontezinha|o|2178|-12970|-44652
+Ponte do Gravatá|o|2280|-16922|-42133
+Ponte do Setúbal|o|2280|-16976|-42251
+Ponta da Serra|o|2036|-10239|-40132
+Pontal do Sul|o|4187|-25551|-48378
+Ponte Alta|o|2561|-18864|-42981
+Ponta da Bacaba|o|589|-3279|-45361
+Ponte Preta|o|2781|-22339|-46436
+Ponta de Mangue|o|1698|-8955|-35180
+Ponte das Vilelas|o|2426|-20406|-44631
+Ponte Seca|o|3656|-21776|-50920
+Ponte do Mangai|l|2644|-16002|-44339
+Pontal|o|467|-3580|-44815
+Pontal|o|3498|-24674|-47447
+Ponte de Pedra|o|2946|-20156|-45395
+Ponte Alta|o|3693|-23922|-47804
+Ponto Dez|o|2098|-12984|-38959
+Ponte Nova|o|2357|-22793|-46053
+Ponte de Zinco|o|2357|-22769|-46194
+Pontal|o|2844|-19711|-44913
+Ponto da Pedra|o|1861|-13593|-41331
+Pontal|o|175|-2757|-52952
+Ponte dos Canudos|o|1806|-9943|-37249
+Ponte das Amoras|o|2369|-21301|-45835
+Ponte São José dos Dourados|o|3501|-20434|-51262
+Pontes|o|2744|-22444|-46437
+Ponto Azul|o|1826|-11428|-37664
+Bairro da Ponte|o|3291|-23477|-48625
+Bairro da Ponte 2|o|3291|-23479|-48624
+Fazenda Pontes|o|1931|-11886|-37654
+Ponte Rio Crumai|o|1931|-11782|-37611
+Ponte do Crumai|o|1931|-11774|-37604
+Ponta da Serra|o|1717|-9646|-37357
+Pontal 2|o|1717|-9655|-37363
+Ponte Alta|o|2299|-20011|-46066
+Ponta d'Água|o|489|-5866|-43952
+Ponta da Serra|o|1805|-10766|-38066
+Ponta Alta|o|580|-2683|-44891
+Pontal das Águas|o|2399|-20969|-46069
+Ponte Alta|o|2622|-20399|-45067
+Ponte do Funil|o|3061|-17326|-42802
+Comunidade Ponta do Paiol|o|130|-5768|-63689
+Ponte dos Cachorros|l|2320|-22305|-44514
+Ponte de Terra|o|2097|-13320|-39499
+Ponte Preta|o|3037|-20055|-41998
+Ponte de Jandira|o|703|-3099|-41892
+Ponte do Chopim|u|3997|-26364|-52004
+Ponte Martiniano|o|1950|-15422|-40925
+Ponte Alta|o|4136|-25466|-48872
+Ponto Certo|o|2190|-12708|-39162
+Ponte Pedro Nunes|o|2212|-13668|-39346
+Ponto Seco|o|2212|-13514|-39303
+Ponte dos Padres|o|521|-6443|-46130
+Ponto de Mairi|o|2069|-11825|-40172
+Ponto Certo|o|565|-3773|-44587
+Ponta da Serra|o|828|-6618|-40862
+Ponta da Serra|o|870|-5423|-41251
+Ponta da Várzea|o|675|-6297|-42795
+Ponte do Inferno|o|2328|-21106|-44766
+Ponta da Serra|o|1049|-7117|-39804
+Pontal|o|1887|-12606|-39229
+Ponte de Ferro|o|2871|-19987|-43813
+Ponta Aguda|o|2025|-12713|-39661
+Ponta de Areia|o|1793|-10445|-36605
+Fazenda da Ponte|l|2269|-18754|-43350
+Ponte Nova|o|2979|-18360|-42719
+Ponto de Firmo|o|2224|-14064|-39544
+Pontal|o|546|-5016|-44930
+Ponte Nova|o|2891|-20000|-43246
+Pontilhão do Córrego Palmeiras|o|2326|-19836|-42265
+Pontal|o|2710|-19264|-45123
+Pontal 2|o|2710|-19230|-45140
+Ponta d'Água|o|1936|-13708|-44313
+Pontal|o|2562|-20723|-46066
+Ponte Funda|o|2562|-20783|-45833
+Ponta da Serra|o|2624|-20185|-44487
+Ponte de Zinco|o|2623|-22772|-46204
+Assentamento Ponta d'Água|o|814|-5888|-42863
+Ponta de Areia|o|1799|-10499|-36655
+Ponte Coronel|o|2965|-19849|-43253
+Pontal do Leste|o|3379|-25297|-48091
+Ponte Nova|o|2964|-19990|-44896
+Ponte Alta|o|2108|-12939|-42162
+Pontal|o|590|-2588|-44774
+Ponte Alta|o|2341|-22458|-46379
+Ponte Nova|o|2341|-22567|-46366
+Fazenda Ponte Queimada|o|3072|-20278|-42652
+Ponte Alta|o|3898|-22874|-46470
+Ponte Alta do Anhumas|o|3898|-22859|-46444
+Ponte Alta|o|2855|-20686|-43101
+Fazenda Pontas Brancas|o|1661|-9486|-36944
+Ponte de Pedra|o|5501|-17172|-50844
+Ponte Grande|o|3022|-21043|-43609
+Pontal|o|1901|-13068|-44114
+Ponte Nova 1|o|3261|-22166|-42132
+Ponte Nova 2|o|3261|-22162|-42139
+Ponte de Zinco|o|3261|-22206|-42190
+Pontal|o|645|-5273|-43788
+Pontal da Serra|o|891|-7414|-39081
+Ponte Funda|o|2286|-19922|-45194
+Ponte Funda|o|2840|-22320|-45649
+Ponta d'Água|o|1881|-12438|-43897
+Ponte de Pedra|o|2800|-20645|-44576
+Ponte Santo Antônio|o|2807|-20839|-42931
+Ponte Sobre o Rio Grande|o|2758|-21290|-44630
+Condomínio Pontal do Lago|o|3950|-25496|-53427
+Ponte do Rio Negro|o|3253|-21846|-42134
+Ponto de Pergunta|o|3253|-21736|-41983
+Ponto do Quiche|o|1904|-11821|-39221
+Ponte Furada|o|2298|-19340|-43903
+Ponte Coberta|o|3023|-20452|-42415
+Pontal do Abaeté|o|2963|-18040|-45191
+Ponte Preta|o|3250|-21313|-41867
+Pontalete|o|2412|-17370|-41519
+Ponte Rio Preto|o|2412|-17419|-41514
+Ponte Alta|o|2516|-21988|-46014
+Ponte Alta 2|o|2516|-22014|-46034
+Ponte Nova|o|2013|-13768|-39691
+Pontinha|o|3008|-21684|-45021
+Ponte Alta|o|2485|-19837|-42650
+Ponte Alta de Cima|o|2485|-19837|-42651
+Ponte Nova 02|o|3010|-22785|-45751
+Ponte Alta|o|2255|-21965|-44636
+Ponto Chic|o|1771|-10285|-37285
+Ponto Chique|o|1771|-10286|-37284
+Vila Pontão ou Vila Preguiça|o|2937|-19448|-41431
+Ponte do Rio Ribeira|o|4307|-24795|-49272
+Ponte Pratos|o|5069|-27607|-54392
+Pontaleiro|o|5032|-30645|-51602
+Pontaleiro Cerro Chato|o|5032|-30633|-51608
+Ponta do São João|o|472|-2722|-44711
+Bairro Pontes|o|3327|-24452|-49072
+Ponte Nova|o|2480|-21497|-42985
+Pontal|o|2725|-19155|-42600
+Ponte do Rio|o|2370|-20683|-42673
+Ponte Alta|o|2985|-19727|-44562
+Ponto Chique|o|1948|-12886|-39159
+Pontão dos Correias|o|4778|-28901|-53165
+Ponta d'Água|o|783|-6462|-41663
+Ponte Alta|o|2404|-22019|-44492
+Ponta da Serra|o|856|-6720|-41336
+Ponte do Lourenço Velho|o|2986|-22352|-45487
+Pontal do Peba|o|1679|-10341|-36305
+Ponta da Serra|o|815|-7089|-41676
+Sítio Ponta da Serra|o|1270|-6456|-38532
+Fazenda Ponte Alta|o|3277|-20540|-49106
+Ponte de Pedra|o|2498|-22187|-45114
+Ponte de Cimento|o|2748|-19151|-43334
+Ponte Alta|o|3021|-18863|-42981
+Ponte de Tábua|o|2777|-19791|-44712
+Pontinha|o|2524|-21516|-45854
+Ponte Nova|o|3018|-22160|-46113
+Ponte São Marcos|o|5400|-18109|-47692
+Ponte Rio Indaiá|o|2415|-19103|-45753

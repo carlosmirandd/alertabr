@@ -1,0 +1,60 @@
+Engenho de Dentro|b|3242|-22902|-43296|42826
+Engenho Novo|b|3242|-22909|-43269|39424
+Engenho da Rainha|b|3242|-22863|-43294|24188
+Engenheiro Luciano Cavalcante|b|949|-3777|-38490|21779
+Engenho Velho de Brotas|b|2162|-12988|-38501|20225
+Engenho Velho da Federação|b|2162|-13001|-38496|19862
+Encantado|b|3242|-22897|-43304|12405
+Encruzilhada|b|1596|-8036|-34891|15249
+Engenho Novo|b|3331|-23488|-46887|25172
+Engenhoca|b|3222|-22871|-43094|16700
+Engomadeira|b|2162|-12949|-38457|8581
+Engenho do Meio|b|1596|-8056|-34943|9849
+Enseada|b|3478|-23981|-46239|17372
+Engenho Pequeno|b|3224|-22751|-43425|11822
+Encruzilhada|b|3809|-23954|-46326|14077
+Engenho do Mato|b|3222|-22936|-43003|12866
+Engenheiro Leal|b|3242|-22874|-43325|5200
+Engenheiro Belford|b|3249|-22806|-43378|11398
+Engordadouro|b|3560|-23158|-46926|10767
+Engenho Ilha|b|1495|-8247|-34984|13708
+Engenho Pequeno II|b|3247|-22851|-43052|7737
+Engenho do Roçado|b|3247|-22884|-42977|6694
+Engenho Maranguape|b|1586|-7920|-34842|9143
+Engenho Velho|b|1552|-8103|-35004|6123
+Centro de Engenheiro Pedreira|b|3209|-22678|-43609|11199
+Enseada dos Corais|b|1495|-8317|-34958|6608
+Engenho Nogueira|b|2309|-19887|-43979|2359
+Engenho Braun|b|4377|-27095|-52656|4710
+Jardim Novo Encontro|b|2044|-9424|-40493|4052
+Enseada do Suá|b|3174|-20313|-40292|3465
+Enseada de Jacaraípe|b|3166|-20111|-40182|2390
+Engenho da Praia|b|3211|-22314|-41724|3135
+Engenho Pequeno|b|3247|-22844|-43039|1906
+Encruzilhada de São João|b|1485|-8247|-35764|4617
+Encano Baixo|b|4424|-26896|-49190|4259
+Encano do Norte|b|4424|-26868|-49206|4051
+Enseada De Serrambi|b|1543|-8562|-35026|3429
+Encantada|b|946|-3848|-38451|3681
+Eneias Ferreira de Aguiar|b|2805|-18966|-47001|3353
+Encruzo da Enseada|b|3175|-22985|-44308|2607
+Encosta do Sol|b|4762|-29670|-51179|3573
+Engenho Velho|b|3434|-23662|-46862|1950
+Engenheiro Neiva|b|3475|-22773|-45169|2462
+Encanto Verde|b|1110|-5876|-35273|1691
+Encanto Igarassu|b|1539|-7854|-34903|2225
+Engenho Grande|b|3255|-22863|-42388|2352
+Enseada|b|3833|-23727|-45422|2206
+da Enseada|b|4553|-26227|-48505|2453
+Enéas Alves de Oliveira|b|1062|-6003|-40288|1804
+Engenheiro Gutierrez|b|4064|-25522|-50660|1749
+Encosta do Sol|b|4563|-28338|-49178|2377
+Engenho Velho|b|3203|-22727|-42807|766
+Encosta da Serra|b|5062|-29510|-50795|1401
+Distrito de Encantado do Oeste|b|3936|-24414|-53653|1121
+Enio Sayago|b|4819|-29133|-56565|1088
+Enseada|b|3888|-23491|-45091|748
+Do Engenho|b|80|-3581|-59137|786
+Enseada|b|3175|-22987|-44315|486
+Vila Engenho Nogueira|b|2309|-19890|-43985|193
+Enseada das Estrelas|b|3175|-23115|-44207|481

@@ -4,7 +4,7 @@
 import { baixa } from "./fontes.mjs";
 import { BACIAS, urlMapa, urlRelatorio, estacoesDoMapa, relatorio } from "../shared/sace.mjs";
 
-const ESPERA = 25 * 60e3, GUARDA = 48 * 3600e3, MAX_RELATORIOS = 40, MIN = 6e4;
+const GUARDA = 48 * 3600e3, MAX_RELATORIOS = 40, MIN = 6e4;
 
 // executa em grupos pequenos para não pesar no servidor deles
 export async function aosPoucos(lista, n, faz) {
@@ -12,7 +12,6 @@ export async function aosPoucos(lista, n, faz) {
   await Promise.all(Array.from({ length: Math.min(n, lista.length) }, async () => { while (k < lista.length) { const i = k++; try { out[i] = { ok: true, v: await faz(lista[i]) }; } catch (e) { out[i] = { ok: false, erro: String(e.message || e).slice(0, 80) }; } } }));
   return out;
 }
-export const venceu = (previo, agora = Date.now(), espera = ESPERA) => !(previo && previo.v === 1 && agora - previo.gerado < espera);
 
 // A leitura tem duas partes, que o coletor pode fazer em execuções separadas (cada uma com o próprio limite de pedidos):
 // 1) a situação de todas as estações, pelo mapa de cada bacia -> { est, ler: [estações com relatório a abrir], falhou: [bacias] }

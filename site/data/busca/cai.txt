@@ -1,0 +1,278 @@
+Cais do Porto|b|949|-3715|-38470|22749
+Caiobá|b|5122|-20525|-54690|22062
+Caixa D'água|b|2162|-12958|-38493|15465
+Caiçaras|b|2309|-19900|-43967|12520
+Caiçara-Adelaide|b|2309|-19905|-43976|9140
+Caiçara|b|3726|-24048|-46528|15964
+Alto Caiçaras|b|2309|-19897|-43975|6729
+Caixa d'Água|b|3871|-23050|-45567|12000
+Caixa D'Água|b|1575|-7996|-34902|10857
+Caimbé|b|138|2825|-60717|8039
+Caiçara|b|5122|-20484|-54653|5507
+Caixa D'água|b|2057|-12871|-38322|8563
+Nova Caiçara|b|1057|-3669|-40378|6721
+Caiuca|b|1509|-8284|-35985|5297
+Caioçara|b|3314|-23179|-46616|5045
+Caititus|b|1652|-9739|-36656|3916
+Morro da Caixa D'água|b|3175|-23003|-44320|2820
+Nova Caieiras|b|3368|-23380|-46749|3442
+Caiará|b|1620|-7987|-35045|2576
+Alto da Caixa D'Água|b|1543|-8516|-35122|2642
+Caiçaras|b|2304|-21216|-43751|2150
+Caiçara|b|1648|-8117|-35326|2069
+Caixa D'Água|b|3181|-22472|-43819|2335
+Caiçaras|b|2804|-18574|-46514|1746
+Caixa D'água|b|1953|-10501|-39022|2354
+Caiçara|b|3112|-20844|-41154|1582
+Alto dos Caiçaras|b|2804|-18567|-46510|1629
+Caixa D'Água|b|749|-6778|-43021|1908
+Caixa D'água|b|8|-11521|-61012|2323
+Caieira|b|3181|-22466|-43820|1546
+Caiacanga|b|4398|-27768|-48572|789
+Caixa D'Água|b|1588|-8351|-36694|1687
+Caixa D'Água|b|830|-4261|-41770|1579
+Caiu do Céu|b|4897|-29885|-50262|1502
+Caixa D'Água|b|2388|-20727|-42029|1575
+Caixa D'água|b|3903|-23036|-46910|1039
+Caixa D'Água|b|3255|-22894|-42444|808
+Caixa D'Água|b|973|-5820|-38305|1378
+Caieiral|b|951|-3754|-40828|1294
+Da Caixa|b|90|-4863|-66886|797
+Caiari|b|16|-8761|-63906|270
+Caieira|b|4398|-27811|-48559|252
+Caixa d'Água|b|1025|-6215|-40700|696
+Cairú|b|4780|-29257|-51513|667
+Cairú|b|4455|-28391|-49400|803
+Caixa d'Água|b|933|-4650|-40194|827
+Caiubura|b|3338|-23875|-46186|416
+Caixa d'Água|b|4755|-32031|-53398|606
+Alto da Caixa d’Água|b|1453|-7676|-36888|351
+Caixa D'água|b|4412|-26453|-48931|237
+Caieira|b|3175|-22957|-44314|38
+Caioca|d|1057|-3675|-40237
+Caiçarinha da Penha|d|1622|-8121|-38135
+Cairari|d|223|-2515|-49043
+Caiçara|d|924|-4310|-39451
+Caimbé|d|1953|-10422|-38868
+Caitá|d|4263|-25772|-50549
+Caiçara|d|943|-2858|-40411
+Caio Prado|d|979|-4654|-38943
+Caipu|d|929|-6632|-38328
+Caité|d|5302|-15966|-55538
+Caiçarinha|d|937|-4679|-39266
+Caiapó|d|2841|-21689|-42420
+Caiubi|d|2019|-15909|-39895
+Caixa D'Água da Esperança|d|3050|-21134|-44118
+Caiçara|d|1061|-6706|-39672
+Caiçara|d|5406|-15526|-50161
+Caititu|p|1590|-8675|-40566
+Caibeiras|p|1509|-8164|-36138
+Caiçara|p|2239|-14773|-40832
+Caiçara|p|501|-4431|-42917
+Caiçara I|p|2120|-9439|-38286
+Caiana|p|1103|-5588|-35272
+Comunidade Cairara|p|131|-3641|-64543
+Caixa d'Água|p|1994|-12334|-39949
+Caiçara|p|1052|-3523|-39192
+Lagoa da Caiçara|p|745|-3878|-42102
+Caiçara|p|465|-3066|-41912
+Caiçara da Praia|p|465|-2741|-41919
+Caiçara|p|1520|-8266|-37733
+Cai Coco|p|616|-3140|-44344
+Caiçara|p|1911|-11346|-40052
+Vila Caiçara|p|87|-4259|-59420
+Alto do Caixão|q|4916|-31486|-52484
+Alto Caixão|q|4916|-31455|-52500
+Caicubi|p|141|-1030|-62100
+Caiana|p|935|-6675|-39064
+Comunidade Caité|p|132|-2588|-67396
+Caiuas|i|5134|-22197|-54787
+Lagoa da Caiçara|p|2200|-12023|-39484
+Caiçara I|p|1063|-3915|-39523
+Caiçara II|p|1063|-3915|-39522
+Caiçarinha|p|1268|-6772|-35500
+Caingangue Por Fi Ga|i|5004|-29768|-51097
+Caititu|p|1789|-10728|-37126
+Caitano|p|511|-3798|-44855
+Caimbongo|p|1983|-12672|-42240
+Caiquiama|q|151|-1623|-48805
+Caixa D'água|q|2039|-13851|-40091
+Caititu|p|1019|-4180|-38881
+Caiçara|p|801|-3269|-42052
+Cainquiama|q|168|-1567|-48765
+Caixa d'Água|n|3896|-23011|-46923
+Cais|p|1688|-9078|-35276
+de Caieiras Velha|i|3105|-19921|-40174
+Alto do Cai Nágua|p|2013|-13729|-39613
+Caio Martins|n|2513|-19858|-44310
+Caiambé|i|131|-3533|-64412
+Caiçara|p|1176|-5791|-35672
+Caiubura I|n|3338|-23874|-46185
+Caiubura II|n|3338|-23878|-46193
+Caipe|i|1588|-8310|-36725
+Caiapé|i|112|-5598|-60997
+Caiçara|p|1168|-6450|-38297
+Caititu|q|2194|-12547|-41879
+Bairro Caí|n|3362|-23279|-47108
+Alto do Caixão|q|5005|-31260|-52321
+Caiana|n|2693|-21602|-45945
+Caititu|i|5304|-13341|-58448
+Caititu 1|i|1496|-8528|-39363
+Caititu 2|i|1496|-8521|-39373
+Caititu|q|2117|-12883|-43085
+Caimbongo|q|1888|-12685|-38815
+Caiçara|n|3231|-22665|-43849
+Cairari|q|222|-2583|-49503
+Caiana dos Crioulos|q|1244|-7104|-35698
+Caiçara|n|923|-7095|-40364
+Vila dos Caites|q|179|-1675|-48092
+Caiçaua|n|257|-1242|-48325
+Caicaua|q|453|-2392|-44485
+Cairu|q|1894|-13490|-39047
+Caixa d'Água|i|136|4006|-64497
+Cainagua 1|i|110|-3451|-60522
+Cainagua 2|i|110|-3473|-60524
+Cainã|i|110|-3446|-60501
+Caiana dos Criolos|q|1357|-7108|-35714
+Caiçara|i|5247|-10860|-53222
+Caieira|i|1354|-6720|-34948
+Alto Caititu|q|2312|-16993|-42429
+Caititu de Baixo|q|2312|-16950|-42458
+Caititu do Meio|q|2312|-16957|-42461
+CAIP|a|239|-2945|-46745
+Caiana dos Matias|q|1445|-7189|-35662
+Caititu|q|737|-7936|-40809
+Caititu|q|1686|-9699|-37250
+Caio Prado 1|a|1770|-11197|-37456
+Caiana dos Criolos|q|1359|-7100|-35717
+Caima (Cia. Agroindustrial de Monte Alegre)|u|208|-4335|-56219
+Caípe|a|1796|-10568|-37176
+Caiçara|o|1897|-12468|-38201
+Caiçara Juscelino Kubitschek|o|1897|-12496|-38231
+Caiacatinga|o|3539|-23240|-47425
+Caiçara I|o|501|-4423|-42912
+Caio Prado Junior|a|1816|-10810|-37036
+Caio Prado|o|3304|-22422|-47274
+Caípe Novo|o|1817|-11018|-37137
+Caípe Velho|o|1817|-11035|-37169
+Caititu|l|1629|-7606|-37529
+Caipora|o|1535|-8282|-35639
+Sítio Caixão|o|1535|-8298|-35575
+Caixeiral|o|4974|-30818|-55470
+Caiçara|l|1527|-7797|-37857
+Bairro Caixeiro|o|3706|-21963|-47304
+Sítio Cai Cai 2|l|1562|-7904|-35295
+Alto da Caixa Dagua|o|1929|-11589|-39194
+Caiçara dos Batistas|o|1452|-6747|-38335
+Caititu|o|893|-2866|-40183
+Caiai 1|o|1628|-7843|-35699
+Caiai 2|o|1628|-7844|-35701
+Sítio Caiçara 2|o|1289|-7017|-38580
+Sítio Caiçara 3|o|1289|-7022|-38589
+Cais|o|920|-5147|-39692
+Caiçara|o|1492|-7973|-36173
+Sítio Caixa d'Água|o|1396|-7393|-35980
+Comunidade Cairu|o|108|-7238|-64977
+Comunidade Caiçara Bela Vista|o|3227|-23253|-44631
+Caimbra|o|1795|-10202|-37645
+Caititu de Veredinha|o|2064|-12907|-42669
+Caiçara|o|2905|-16237|-42284
+Caiçara II|o|465|-3054|-41913
+Sítio Caiana|o|1488|-7811|-35701
+Caixetas|o|2693|-21661|-45957
+Caiaque|o|460|-5384|-46898
+Caiçara|o|587|-4630|-44546
+Caititu de Baixo|l|1022|-4169|-38879
+Caititu|o|1618|-7969|-38706
+Vila do Cai Duro|o|1781|-11088|-37236
+Cai d'Água|o|3079|-17622|-44692
+Caititu|o|1938|-13535|-44764
+Caicara|o|1762|-9651|-37990
+Comunidade Caiçara Ilha do Maciel|o|4187|-25555|-48408
+Fazenda Caicara|o|1523|-7626|-39693
+Caieiras|o|4664|-30556|-53410
+Caiçara|o|985|-4751|-37800
+Caiçara de Baixo|o|943|-2871|-40412
+Caiçara de Baixo I|o|943|-2869|-40417
+Sítio Caixa D'Água|o|991|-6832|-39115
+Caí de Baixo|o|4110|-25905|-49439
+Caibrero|o|1806|-10026|-37396
+Caiçarinha|o|689|-3924|-42237
+Caiçara|o|1001|-7225|-39071
+Fazenda Caiman|o|5153|-19965|-56308
+Caiçara|o|963|-3897|-40854
+Caiçara I|o|963|-3900|-40855
+Comunidade Caiçara Pindobal|o|963|-3886|-40874
+Caiçara|o|1683|-9530|-36727
+Caiçaras|o|1693|-9820|-36474
+Caiçara|o|910|-6973|-38974
+Sítio Caiçara|o|910|-6977|-38978
+Sítio Caiçara I|o|910|-6979|-38979
+Sítio Caiçaras de Baixo|o|910|-6979|-38966
+Sítio Caiçaras de Baixo I|o|910|-6978|-38970
+Caiana|o|914|-4293|-38610
+Caiana I|o|914|-4294|-38604
+Caiana II|o|914|-4295|-38595
+Caiçara dos Bragas|o|935|-6558|-39074
+Caiçaras 1|o|1576|-7719|-35631
+Caiçaras 2|o|1576|-7716|-35631
+Sítio Caiçara de Cima 1|o|1576|-7713|-35625
+Sítio Caiçara de Cima 2|o|1576|-7714|-35641
+Fazenda Caiçara|o|2216|-11517|-39015
+Caixa d'Água|o|2622|-20474|-45067
+Caiçara dos Fernandes|o|1527|-7791|-37877
+Caiana|o|1476|-7867|-35053
+Sítio Cai Cai|o|1562|-7890|-35293
+Caianas|o|2222|-13267|-39616
+Caí de Cima|o|4205|-25858|-49426
+Caiçara|o|2136|-10956|-40212
+Caianinha|o|1604|-8367|-36599
+Sítio Caiçara|o|947|-6784|-39518
+Caiçara|o|1330|-7208|-35576
+Caiçara 1|o|1330|-7206|-35562
+Caiçara 2|o|1330|-7211|-35553
+Cairuá|o|2227|-15244|-39279
+Caiçara|o|927|-4013|-40476
+Caiana|o|1069|-3663|-39337
+Caieiras|o|3443|-23328|-49548
+Fazenda Caititu|o|2219|-14844|-41274
+Comunidade Cainagua|o|110|-3474|-60525
+Sítio Caienas|o|1685|-9228|-37757
+Caiai|o|1610|-7815|-35910
+Caititu|o|1442|-7524|-36860
+Caitetu|o|1876|-12695|-41790
+Caititu|o|1813|-11371|-37607
+Caioaba|o|3158|-20031|-40484
+Fazenda Caiçara|o|2202|-11368|-40232
+Caiana do Ximim 1|o|1510|-7762|-35699
+Caiana do Ximim 2|o|1510|-7765|-35700
+Sítio Caiçara|o|1727|-9262|-37272
+Caiana|o|2894|-18307|-42927
+Caiçara|o|1947|-13787|-41826
+Caiçara da Barra|o|1947|-13864|-41723
+Caiana|o|907|-4391|-39021
+Caiçara|o|792|-3745|-42501
+Cainana|o|2157|-13092|-42289
+Sítio Caiçara|o|1318|-6641|-35675
+Cairu|o|4381|-26903|-52840
+Caiçara|o|1995|-11845|-42463
+Caipora|o|3001|-18045|-42517
+Fazenda Caipé 2|o|1660|-9208|-36033
+Caiçara|o|1284|-6896|-38718
+Caixetas|o|2571|-18728|-46782
+Caixeiro|o|1338|-7140|-35538
+Caiçara|o|2733|-19787|-45406
+Caititu|o|2048|-13520|-41678
+Sítio Caiçara|o|1368|-6936|-38251
+Caiçara dos Carlos|o|1595|-7788|-37864
+Alto dos Cai na Água|o|2103|-13733|-39610
+Caiana|o|2325|-19720|-43441
+Caiumbra|o|2470|-20455|-44345
+Sítio Caisara|o|1304|-7830|-36685
+Sítio Caititu|o|1243|-7153|-38276
+Caiçara dos Gabrieis|o|1463|-6613|-38301
+Caiana|o|2985|-19701|-44620
+Caiçara I|o|887|-6507|-42248
+Caiçara|o|811|-7766|-42190
+Caiapó|o|5348|-16321|-51469
+Sítio Caiçara|o|1257|-7126|-36965

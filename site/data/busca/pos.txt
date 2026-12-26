@@ -1,0 +1,89 @@
+da Posse|b|3224|-22735|-43459|10921
+Posto de Monta|b|1539|-7843|-34906|2612
+Poste|b|3560|-23134|-46966|1025
+Morro do Posto|b|4451|-27802|-50333|1423
+Posse|b|3260|-22376|-42998|1240
+Posto Zootécnico|b|3230|-22519|-43988|333
+Posse|d|3229|-22253|-43074
+Posto da Mata|d|2107|-17889|-39858
+Posses de São Sebastião|d|2362|-21708|-46138
+Posse d'Abadia|d|5324|-16098|-48800
+Posses de Maria da Fé|d|2703|-22319|-45325
+Posses|d|2682|-17044|-42793
+Posse dos Linhares|d|4948|-27264|-52882
+Posto Sanca|p|1905|-12606|-38494
+Posto|p|1588|-8508|-36563
+Bairro do Poste|n|3560|-23134|-46976
+Posse|n|1509|-8296|-36064
+Possidônio|p|1907|-15289|-41351
+Posto Águia|p|1967|-12613|-39081
+Posto de Adonias|p|2123|-10254|-37787
+Posto Fiscal|p|440|-12380|-46408
+Posto Alto - Posto da Polícia Rodoviária Federal|p|4409|-28367|-49029
+Posse|n|3177|-22767|-42223
+Posto Fiscal|p|238|-5693|-48197
+Posto Fiscal|p|176|-5691|-48196
+Posselândia|p|5428|-14694|-49373
+Sítio Posses|i|1618|-7980|-38797
+Posto Velho|i|210|-8403|-57681
+Posto de Vigilância|i|210|-7151|-57335
+Posse de Ressaca|n|3803|-22605|-46946
+Posselândia|n|5422|-16913|-49662
+Posto JF|n|2263|-20702|-46366
+Posto Benfica|n|3431|-23076|-47403
+Posse|q|1572|-8163|-38741
+Posse dos Coqueiros|n|3178|-22297|-43158
+Posto Seleção|q|493|-2827|-44732
+Posto Seleção 2|q|493|-2841|-44724
+Posto Seleção 3|q|493|-2853|-44726
+Posto Branco|u|4916|-31620|-52304
+Posse do Meio|o|3191|-21297|-41516
+Nova Posse|a|2197|-13681|-43867
+Posto Agamenon / Taquara 1|o|1509|-8310|-36040
+Posto Agamenon / Taquara 2|o|1509|-8305|-36028
+Posto Calcário|o|3066|-19343|-48094
+Posses|o|2490|-20138|-44987
+Vila dos Posseiros|o|3048|-17875|-41590
+Posse|o|2604|-19526|-43222
+Posto Agropecuário|o|2604|-19714|-43210
+Fazenda Posto Agropecuário|o|1041|-5201|-39334
+Conjunto Posto Agrícola|o|966|-6423|-38939
+Conjunto Posto Agrícola I|o|966|-6423|-38937
+Conjunto Posto Agrícola II|o|966|-6422|-38935
+Posses|o|2950|-21461|-43632
+Posses|o|2352|-19782|-43684
+Sítio Posse|o|1614|-8303|-36081
+Vila do Posto Formoso|o|2197|-13275|-43651
+Posto Pegoraro|o|5130|-18033|-54686
+Posto Recreio|o|5130|-18187|-54654
+Posto Ceará|o|1025|-6503|-40766
+Posse dos Coutinhos|o|3259|-22786|-42715
+Posto Sanca|o|2096|-12638|-39091
+Posto Mutum|o|5166|-20412|-53181
+Posto Colonial|o|2051|-13193|-39323
+Posses|o|2362|-21695|-46187
+Posto Ipiranga|o|3142|-20413|-40703
+Postinho|o|4289|-25994|-49059
+Posse Nova|o|3603|-24081|-47264
+Posto O Fazendeiro|o|3603|-24259|-47379
+Posses|o|2810|-18626|-42602
+Posto Branco|o|4631|-32290|-53097
+Possidônios|o|1069|-3636|-39338
+Vila dos Posseiros|o|2785|-16951|-41497
+Posse|o|3696|-22830|-46586
+Posses|o|1572|-8029|-38865
+Posses|o|2290|-21322|-46222
+Posses da Serra|o|2739|-21393|-46326
+Posses|o|2816|-22209|-45499
+Posto Fiscal|o|1709|-8883|-35630
+Posto do Angico|o|2145|-11253|-40026
+Posses|o|3010|-22791|-45793
+Posto Agrícola|o|1269|-6195|-37558
+Postinho do Adolfo|o|4038|-24171|-51383
+Posto Chapadão|o|2573|-18893|-49978
+Posto Agropecuário|o|2969|-16959|-44458
+Posse Velha|o|2270|-20558|-42812
+Posses|o|2461|-22674|-45980
+Posto Funchal|o|2053|-12441|-40849
+Posto Tupy|o|421|-9419|-48574
+Posses|o|2615|-19439|-43440

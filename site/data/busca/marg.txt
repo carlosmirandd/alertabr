@@ -1,0 +1,48 @@
+Jardim das Margaridas|b|2162|-12896|-38358|20637
+Vila Margarida|b|3836|-23970|-46408|25342
+Margarida|b|5122|-20433|-54586|5982
+Margem Esquerda|b|4406|-26913|-48962|7392
+Santa Margarida|b|2309|-19973|-44022|1936
+Santa Margarida|b|3125|-20678|-40516|2935
+Margarida|b|4969|-29724|-52415|2533
+Margarida Galvan|b|4010|-25730|-53063|2542
+Santa Margarida|b|3115|-19522|-40614|407
+Margem Esquerda|b|4459|-27166|-49558|412
+Margem Esquerda do Rio Braço do Norte|b|4541|-28039|-49125|335
+Margem Direita do Rio Braço do Norte|b|4541|-28036|-49125|209
+Santa Margarida Paulista|d|3447|-23525|-46371
+Margarida|d|4114|-24647|-54126
+Santa Margarida|d|3945|-22971|-51211
+Assentamento Margarida Alves|p|5569|-15712|-47746
+Margarida Alves|p|570|-3570|-45230
+Margem do Rio Paranã I|n|5410|-14768|-47309
+Margem do Rio Paranã II|n|5410|-14725|-47288
+Vila das Margaridas|p|2015|-12413|-38041
+Margem Direita do Rio Solimões|i|129|-4349|-69717
+Santa Margarida|i|1602|-8079|-39121
+Margarida Viana|q|2704|-20392|-43204
+Margem Direita|i|124|-2958|-69410
+Margens do Rio Paranaíba|n|5392|-18321|-48549
+Margarida Alves|q|2038|-11582|-37663
+Margem do Rio Claro|q|5469|-15936|-51377
+Margarida Alves|a|1152|-6008|-35489
+Margem do Rio Caldas|n|5371|-16821|-49065
+Margens do Rio Novo, Rio Preto e Riachão|q|383|-10546|-46415
+Margem Direita|o|1293|-7200|-35966
+Margarida Alves|a|2001|-16693|-39483
+Margarida Alves|a|1726|-9487|-37769
+Sítio Margarida|o|3570|-22593|-47453
+Margarida|l|1916|-9382|-40755
+Margarida Alves|a|1783|-10375|-36782
+Margaridas|o|2304|-21177|-43750
+Santa Margarida|o|1722|-10079|-36447
+Assentamento Margarida II|o|570|-3623|-45195
+Margem do Paranapanema|o|3705|-22618|-51745
+Margarida Alves|o|2030|-13767|-39234
+Margem esquerda do Ribeirão Caruru|o|5324|-16028|-48849
+Margarida Alves|o|1006|-4933|-40053
+Condomínio às Margens da BR 457 / GO 010|o|5357|-16613|-48990
+Margem Esquerda|o|4335|-27311|-49637
+Margaridas|o|2260|-21173|-43749
+Vila Margarida|o|2015|-12409|-38050
+Santa Margarida|o|4972|-30296|-54084

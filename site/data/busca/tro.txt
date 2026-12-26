@@ -1,0 +1,61 @@
+Trobogy|b|2162|-12929|-38398|9487
+Jardim Tropical|b|3224|-22754|-43430|10345
+Jardim Tropical|b|633|-2575|-44179|12927
+Jardim Tropical|b|3166|-20206|-40274|6574
+Recanto Tropical|b|3980|-24933|-53486|7287
+Jardim Tropical|b|138|2795|-60735|5967
+Parque Tropical|b|994|-3874|-38584|4495
+Tropical|b|3221|-22808|-43409|5213
+Jardim Tropical|b|3972|-24001|-52351|5423
+Tropical|b|3519|-24151|-46784|4550
+Jardim Tropical|b|5219|-15616|-56080|1598
+Jardim Tropical|b|1652|-9758|-36644|1918
+Jardim Tropical|b|19|-11733|-61763|2835
+Jardim Tropical|b|5307|-12564|-55728|1863
+Jardim Tropical|b|3335|-20966|-48471|1403
+Parque Tropical|b|3105|-19845|-40272|1162
+Jardim Tropical|b|5183|-14040|-52158|1254
+Jardim Tropical|b|5262|-14658|-52362|919
+Jardim Tropical|b|14|-10718|-62253|775
+Tropical|b|5158|-22255|-53334|659
+Tropical|b|2626|-20073|-44597|329
+Balneário Tropical|b|3677|-22763|-47176|264
+Jardim Tropical|b|5280|-15825|-54410|317
+Jardim Tropical|b|3237|-22463|-44445|136
+Jardim Tropical|b|5184|-9901|-56093|175
+Jardim Tropical|b|3936|-24410|-53541|192
+Tropeiros da Borborema|b|1293|-7237|-35856|57
+Tróia|d|1027|-5562|-39932
+Tropical Flores|d|2623|-22662|-46232
+Tronqueiras|d|4860|-27455|-53699
+Trombas|p|5514|-14135|-46509
+Vila Tropical|p|484|-4309|-46531
+Trombetas|p|266|-1038|-48182
+Tropical Ville|n|1162|-5243|-37389
+Parque Tropical|n|3303|-21755|-48210
+Trocarazinho|i|288|-3599|-49684
+Trocará|i|288|-3588|-49657
+Trocará II / Marawytawa Trocará 2|i|288|-3547|-49660
+do Tronco|q|3981|-24860|-50029
+Vila Tronco|n|3981|-24864|-50041
+Balneário Tropical|n|3338|-23752|-45839
+Tropical Náutico|n|3491|-21801|-48890
+Comunidade Trovão|i|125|91|-67504
+Trovão|i|125|83|-69817
+Trombetas|q|972|-4482|-40766
+Alto Trovoada|q|2726|-17604|-42307
+Tronco|q|563|-3151|-44991
+Tronco|n|925|-4496|-38900
+Tronquera|i|4945|-27447|-53698
+Troncos|q|815|-7158|-41698
+Trocado|o|2201|-11645|-39108
+Residencial Tronqueira|o|2632|-19830|-50213
+Lagoa da Trovoada|o|1681|-9827|-36827
+Tronco|o|4110|-25916|-49273
+Trovao|o|821|-7942|-41039
+Tronqueiras|o|3092|-18724|-42586
+Tronqueiras|o|2840|-22438|-45528
+Assentamento Trombas|o|2104|-12976|-40004
+Troncha|o|2701|-19418|-44661
+Tromomô|o|4047|-25276|-48390
+Tronqueiras|o|2549|-19356|-44015

@@ -1,0 +1,701 @@
+Boa Viagem|b|1596|-8128|-34903|125805
+Boa Vista|b|4005|-25387|-49248|31983
+Boaçu|b|3247|-22808|-43053|22620
+Boa Vista|b|2309|-19893|-43900|15196
+Boa Vista|b|4186|-25055|-50177|28304
+Boa Vista|b|2239|-14886|-40833|27079
+Boa Vista de São Caetano|b|2162|-12925|-38477|13496
+Boa Vista / Castelão|b|949|-3800|-38521|12328
+Boa Vista|b|3066|-19723|-47916|23037
+Alto da Boa Vista|b|3242|-22961|-43261|8079
+Boa Vista|b|1596|-8058|-34895|13147
+Boa Vista|b|4447|-26300|-48822|17502
+Boa Vista|b|3247|-22811|-43064|13921
+Boa Esperança|b|3478|-23961|-46280|17832
+Boa Vista|b|4931|-30024|-51174|9254
+Boa Vista|b|3331|-23501|-46870|11811
+Boa Vista|b|3812|-23641|-46559|14624
+Boa Saúde|b|4892|-29683|-51168|12773
+Boa Vista|b|3836|-23970|-46373|9992
+Boa Vista|b|1509|-8274|-35988|9020
+Boa Viagem|b|2309|-19929|-43935|4129
+Boa Vista|b|1531|-8912|-36494|10394
+Boa Vista|b|653|-5085|-42832|8356
+Boa Esperança|b|3224|-22717|-43432|4775
+Boa Esperança|b|5219|-15614|-56060|4799
+Boa Vista|b|1652|-9792|-36647|6888
+Boa Vista de Brotas|b|2162|-12983|-38500|2600
+Boa Vista II|b|3182|-22550|-44120|6545
+Boa Vista|b|1162|-5195|-37355|5481
+Boa Sorte|b|3113|-20349|-40369|4828
+Boa Esperança|b|1110|-5929|-35262|5377
+Jardim Boa Esperança|b|5306|-11834|-55523|5419
+Boa Esperança|b|1590|-9353|-40462|4152
+Boa Vista do Sul|b|4931|-30230|-51137|2703
+Boa Esperança|b|3066|-19740|-47923|3832
+Alto da Boa Vista|b|1267|-7132|-34940|6313
+Boa Esperança|b|1478|-8442|-37073|6281
+Boa Vista II|b|3173|-20355|-40300|3140
+Boa Vista|b|3314|-23059|-46509|4490
+Boa Sorte|b|3182|-22557|-44158|4350
+Boa Vista I|b|3173|-20353|-40303|3004
+Boa Vista|b|971|-4336|-40711|7023
+Boa Viagem|b|2162|-12933|-38511|1553
+Parque Boa Vista|b|2003|-14773|-39259|3611
+Boa Vista (Carapina)|b|3166|-20237|-40281|2366
+Boa Vista|b|1478|-8417|-37036|4669
+Boa Vista|b|3112|-20836|-41178|3409
+Alto da Boa Vista|b|3113|-20323|-40363|2710
+Boa Esperança|b|19|-11739|-61785|4841
+Boa Morte|b|2304|-21229|-43781|3697
+Boa Vista|b|4892|-29695|-51123|2943
+Boa Esperança|b|158|-3193|-52203|3478
+Boa Vista|b|3252|-22814|-42078|3566
+Boa Vista|b|2287|-19595|-46964|3414
+Boa Vista|b|4528|-27227|-49628|3954
+Boa Esperança|b|653|-5082|-42845|2918
+Boa Esperança|b|817|-2918|-41758|2972
+Alto da Boa Vista|b|1784|-10905|-37691|3479
+Boa Vista|b|994|-3888|-38624|2553
+Boa Viagem|b|3222|-22907|-43130|1944
+Jardim Boa Vista|b|1509|-8263|-35998|2054
+Boa Vista|b|5004|-29707|-51180|2387
+Boa Vista (Nova Almeida)|b|3166|-20062|-40194|1667
+Boa Vista|b|3187|-22475|-42609|3699
+Boa Vista|b|2804|-18600|-46503|2559
+Boa Esperança|b|2967|-19311|-46063|4064
+Boa Vista|b|4347|-26901|-49067|1895
+Boa Esperança|b|204|-1977|-48955|3349
+Boa Vista|b|3077|-21545|-45451|2526
+Boa Vista|b|2663|-21781|-43343|1509
+Boa Vista|b|4950|-29969|-52364|3982
+Boa União|b|4764|-29482|-51946|4060
+Boa Nova|b|5184|-9881|-56069|3166
+Boa Fé|b|992|-5130|-38087|3117
+Vila Boa Esperança|b|2315|-19951|-44103|1554
+Boa Vista|b|4807|-28371|-53924|2684
+Jardim Boa Vista|b|4950|-29990|-52359|3605
+Boa Vista|b|4369|-26191|-50392|3048
+Boa Vista|b|3352|-22882|-48433|2069
+Vila Boa Vista|b|2309|-19895|-43894|759
+Boa Vista|b|1990|-14790|-39037|1825
+Boa Vista|b|4385|-28685|-49409|1645
+Boa Esperança|b|5203|-13666|-57897|2732
+Boa Vista|b|826|-7095|-41477|2294
+Boa Esperança|b|3112|-20849|-41156|1700
+Jardim Boa Vista|b|3182|-22539|-44185|1741
+Boa Vista|b|4377|-27097|-52581|1477
+Boa Vista|b|978|-3505|-39578|1866
+Alto da Boa Vista|b|5180|-20768|-51720|1818
+Boa Vista|b|2304|-21217|-43762|1885
+Boa Vista|b|3174|-20272|-40300|1339
+Boa Vista|b|633|-2493|-44183|1381
+Boa Viagem|b|1798|-10900|-37127|1490
+Boa Sorte|b|3181|-22486|-43830|1915
+Alto da Boa Vista|b|1501|-8015|-34981|1591
+Boa Esperança|b|994|-3853|-38572|1299
+Alto da Boa Vista|b|998|-3522|-40350|2411
+Boa Vista|b|219|-1374|-48342|1622
+Boa Vista I|b|3182|-22561|-44127|1365
+Boa Esperança|b|2805|-18937|-46978|1709
+Boa Esperança|b|2309|-19853|-43903|542
+Boa Sorte|b|1539|-7861|-34904|1520
+Boa Esperança|b|1522|-8365|-35245|1840
+Alto da Boa Vista|b|1013|-4709|-40578|2257
+Alto da Boa Vista|b|4978|-29210|-54859|1891
+Boa Vista|b|1554|-7983|-36496|2799
+Boa Vista|b|4753|-27656|-52295|1421
+Boa Vista II|b|3237|-22488|-44498|1185
+Boa Vista|b|2160|-12289|-40477|2021
+Boa Esperança|b|5184|-9839|-56075|1438
+Boa Sorte|b|826|-7079|-41462|1230
+Boa Vista|b|3202|-22826|-42231|1668
+Boa União II|b|2309|-19859|-43925|345
+Boa Vista|b|3162|-19008|-40539|1530
+Boa Vista|b|3353|-23009|-46500|838
+Boa Fé|b|673|-5033|-42445|1318
+Boa Vista|b|686|-4236|-42299|1311
+Boa Esperança|b|5150|-19012|-57600|1659
+Boa Esperança II|b|1065|-3271|-39261|1148
+Boa Esperança|b|208|-4279|-55990|854
+Boa Esperança|b|5307|-12549|-55701|869
+Boa Vista|b|4440|-27423|-49594|1446
+Morro da Boa Vista|b|3175|-23008|-44520|761
+Chácara Boa Sorte|b|2558|-18838|-41890|662
+Boa Vista|b|4516|-27261|-49929|1645
+Boa Parada|b|4730|-28648|-53620|1035
+Boa Vista|b|947|-6923|-39570|1567
+Boa Vista|b|4114|-24556|-54088|1029
+Boa Vista|b|1556|-7861|-35592|1295
+Boa Vista|b|4367|-27386|-51214|1136
+Boa Vista|b|3237|-22486|-44494|701
+Alto da Boa Vista|b|1039|-4965|-39012|805
+Alto da Boa Vista|b|1006|-4797|-40059|1373
+Boa Vista|b|4611|-29783|-55807|818
+Boa Esperança|b|968|-5390|-40319|1207
+Boa Vista|b|1014|-5545|-40767|1040
+Boa Vista|b|4444|-26503|-49067|517
+Jardim Boa Vista|b|3125|-20642|-40481|576
+Boa Vista|b|3139|-19364|-40054|513
+Boa Viagem|b|633|-2582|-44103|449
+Boa Vida|b|1050|-4324|-40154|852
+Boa Esperança|b|3677|-22759|-47140|588
+Boa Esperança|b|1027|-5449|-39715|807
+Boa Vista|b|924|-4339|-39290|639
+Boa Vista|b|4873|-28463|-52810|1051
+Boa Vista|b|993|-4853|-39568|981
+Boa Vista|b|5208|-9973|-55824|1144
+Boa Esperança I|b|1065|-3266|-39267|569
+Boa Vista|b|821|-8148|-41134|815
+Boa Vista|b|3525|-22441|-46831|524
+Boa Vista|b|3060|-18585|-48705|736
+Boa Vista|b|5053|-29463|-51774|648
+Boa Vista|b|4422|-28327|-48737|502
+Boa Vista|b|5086|-29712|-52524|650
+Boa Vista|b|4378|-28606|-49319|725
+Boa Vista|b|4581|-26616|-50680|959
+Boa Vista|b|5230|-16345|-53755|859
+Boa Vista|b|4575|-27109|-49984|662
+Boa Viagem|b|2606|-20253|-43806|445
+Boa Esperança|b|5260|-14785|-57278|682
+Boa União I|b|2309|-19862|-43927|105
+Boa Esperança|b|2371|-18721|-49197|698
+Boa Vista dos Gomes|b|3314|-23239|-46677|265
+Boa Esperança|b|5|-13108|-60536|493
+Boa Vista|b|4836|-28225|-51541|397
+Boa Vista|b|4568|-26932|-53008|531
+Boa Vista|b|4680|-29680|-52804|372
+Boa Esperança|b|20|-11908|-61783|589
+Vila da Boa Esperança|b|4956|-27789|-52792|418
+Boa Vista|b|2850|-19208|-44998|240
+Boa Esperança|b|2455|-18490|-47198|239
+Boa Vista|b|3234|-22404|-44251|250
+Boa Vista|b|1061|-6681|-39754|226
+Boa Esperança|b|5208|-9976|-55835|185
+Boa Vista|b|4472|-27207|-50067|266
+Boa Esperança|b|3170|-20409|-40503|70
+Boa Vista|b|5262|-14673|-52351|98
+Boa Vista Paulista|d|3851|-23500|-46297
+Boa Vista|d|5295|-16215|-54782
+Boa União|d|1834|-12188|-38506
+Boa Vista|d|4969|-29617|-52424
+Boa Vista de Minas|d|2768|-19824|-44959
+Boa Família|d|2750|-21206|-42509
+Boa Vista de Santa Maria|d|3069|-16158|-46957
+Boa Água|d|1007|-4812|-38507
+Boa Esperança|d|3238|-22784|-42526
+Boa Vista|d|5005|-31255|-52210
+Boa Vista|d|1005|-5650|-39846
+Boa Vista|d|917|-4295|-38856
+Boa Vista|d|1024|-3361|-39204
+Boa Vista da Serra|d|2662|-19936|-44409
+Boa Vista do Pacarana|d|8|-11004|-60849
+Boa Esperança|d|4573|-29113|-49677
+Boa Vista do Lagamar|d|1985|-11831|-43296
+Boa Esperança|d|217|-815|-47514
+Boa Esperança|d|1060|-4640|-40410
+Boa Vista do Caxitoré|d|974|-3925|-39716
+Boa Sorte do Paraíso|d|2978|-15339|-42157
+Boa Esperança|d|4955|-29556|-50505
+Boa Sorte|d|3192|-21850|-42265
+Boa Vista|d|4989|-29352|-55434
+Boa Vista do Pindaré|d|494|-3546|-45036
+Boa Fé|d|898|-5642|-38126
+Boa Vista|d|250|-816|-47028
+Boa União de Itabirinha|d|2605|-18496|-41303
+Boa Morte|d|2311|-20430|-43972
+Boa Espera|d|2172|-11913|-38901
+Boa Esperança|d|1008|-3515|-40567
+Boa Sorte de Claro dos Poções|d|2425|-16951|-44173
+Boa Vista|d|4195|-23282|-52201
+Boa Vista dos Andradas|d|3281|-20201|-49874
+Boa Esperança d'Oeste|d|3367|-21867|-51209
+Boa Vista|p|5569|-15590|-47920
+Boa Vista|p|3191|-21657|-41379
+Alto da Boa Vista|p|4030|-25415|-54510
+Boa Vista|p|2490|-20223|-44886
+Boa Esperança de Cima|p|3223|-22320|-42301
+Parque Boa União X Brejal|p|3260|-22288|-42920
+Boa Esperança|i|111|-2720|-60420
+Boa Vista|p|208|-4354|-56172
+Boa Esperança|p|2120|-9404|-38270
+Boa Vista do Procópio|p|508|-4288|-43562
+Boa Vista (Jubaia)|p|995|-4043|-38730
+Boa Vista Valentin|p|995|-4050|-38738
+Boa Vista dos Vieiras|p|995|-4025|-38721
+Boa Vista I|p|469|-4271|-44943
+Boa Água|p|1039|-5012|-38779
+Boa Vista|p|612|-3991|-45541
+Boa Vista do Cassiano|p|612|-3908|-45491
+Boa Vista|p|902|-3982|-38497
+Boa hora|p|506|-3631|-43580
+Boa Vista|p|1103|-5599|-35320
+Comunidade Boa Vontade|p|131|-3469|-64660
+Boa Vista|p|1900|-10150|-40409
+Comunidade Boa Fé|p|93|-3670|-63580
+Boa Vista|p|1929|-11488|-39284
+Alto da Boa Vista|p|893|-2863|-40062
+Parque Boa Vista|p|3435|-23917|-46851
+Boa Hora|n|882|-4892|-42873
+Boa Esperança|q|882|-5057|-42838
+Vila Boa Esperança|p|153|-2311|-48773
+Boa Esperança|p|3187|-22455|-42755
+Boa Esperança|p|613|-3990|-45578
+Boa Esperança|p|490|-4650|-46356
+Boa Hora|p|659|-3058|-42547
+Boa Vista (Saquinho)|p|1860|-10641|-42700
+Chácara Boa Vista|n|3824|-23087|-45932
+Boa Vista|n|5219|-15631|-55930
+Boa Vista do Jacinto|p|1051|-4021|-40879
+Boa Vista da Cananéia|p|2194|-12456|-41647
+Boa Vista|p|599|-5420|-44467
+Boa Vista do Iririteua|p|195|-782|-47835
+Boa Sorte|p|611|-2424|-45523
+Boa Vista|p|2185|-12463|-38995
+Boa Esperança|p|2168|-11231|-39284
+Vila Boa Esperança|p|608|-2952|-44273
+Boa Vista|p|2040|-10024|-38323
+Boa Vista 1|p|1614|-8325|-36081
+Boa Vista|p|1862|-14782|-40492
+Boa Vista|p|616|-3144|-44291
+Boa Vista|p|972|-4550|-40819
+Boa Vista|p|2197|-13497|-43448
+Boa Cica|p|1233|-5282|-35564
+Comunidade Boa Esperança|p|121|-1912|-60000
+Boa Esperança|p|564|-5550|-43249
+Boa Vista|p|2021|-11227|-38109
+Boa Vista|p|793|-4182|-42865
+Boa Vista Sul|p|1763|-10556|-37060
+Boa Vista|p|664|-3539|-44887
+Boa Vista|p|1888|-12567|-38954
+Boa Vista II|p|723|-3298|-41626
+Boa Sorte|p|1089|-5225|-37725
+Comunidade Boa Esperança|p|218|-850|-47753
+Boa Esperança|p|1807|-10256|-36786
+Boa Vista do Zezé|p|2144|-10723|-39240
+Condomínio Boa Vista|n|3452|-20553|-47498
+Boa Fé|p|224|-2957|-54547
+Boa Vista|p|457|-3794|-46161
+Boa Sorte|i|264|-2796|-55206
+Boa Esperança|n|264|-2720|-54505
+Boa Vista|p|1405|-6844|-35078
+Boa Vista|p|536|-2679|-43848
+Boa Vista|p|1758|-11171|-37660
+Boa Água|p|963|-3961|-40843
+Boa Vista|p|1751|-9422|-36328
+Vila Boa Esperança|p|531|-1937|-45777
+Boa Vista|p|1678|-9905|-36612
+Alto da Boa Vista|n|3851|-23630|-46303
+Boa Vista|p|3251|-22142|-42904
+Boa Fé|p|563|-3091|-44936
+Chácaras Boa Esperança|n|3570|-22645|-47442
+Boa Vista|p|2634|-19571|-43810
+Comunidade Boa Vista|p|115|-2232|-56573
+Boa Esperança|p|2111|-12140|-43031
+Boa Vista|p|586|-4487|-45217
+Boa Vista|p|2306|-21184|-43930
+Boa Vista|p|1430|-7117|-38596
+Boa Vista do Tapera|p|1950|-15570|-40764
+Boa Vista|p|1760|-10771|-37475
+Boa Esperança|p|927|-3813|-40417
+Boa Sorte|p|355|-11902|-46782
+Boa Esperança|p|585|-2992|-42658
+Boa Vista|p|1984|-11539|-41949
+Boa Vista|p|2328|-21011|-44667
+Boa Lembrança|p|648|-6665|-46498
+Boa Vista|p|596|-4737|-44760
+Boa Vista|p|267|-717|-48068
+Boa Vista|p|2919|-20508|-42276
+Boa Vista|p|1000|-3570|-40466
+Vila Boa Esperança|p|34|-9166|-62495
+Boa Vista|q|186|-1359|-47985
+Boa Vista|p|1845|-10363|-38302
+Boa Esperança|n|3223|-22330|-42307
+Boa Vista|p|1942|-12128|-44446
+Boa Hora|p|2152|-10961|-38522
+Boa Esperança|p|228|-4860|-49053
+Boa Vista|p|618|-2479|-43306
+Boa Vista|p|2202|-11404|-40311
+Boa Vista de Baixo|p|1872|-14311|-40334
+Boa Vereda de Cima|p|2327|-22447|-46229
+Boa Vista dos Silva|n|3353|-23006|-46481
+Boa Vista do Araguaia|p|243|-6602|-48697
+Vila Boa Vista|p|243|-6722|-48833
+Boa Esperança|p|3430|-24586|-48271
+Boa Vista|p|173|-1453|-47399
+Boa Esperança|q|151|-1592|-48945
+Boa Vista|p|3064|-16205|-44678
+Boa Vista|p|2351|-19332|-44363
+Boa Vista|p|1125|-5828|-35500
+Boa Vista|n|4290|-24653|-53681
+Boa Hora dos Pachêcos|p|600|-3059|-44086
+Boa Esperança|p|438|-5630|-47655
+Boa Vista|p|1879|-13233|-42518
+Boa Vista|p|3198|-22073|-42485
+Boa Vista|p|2853|-16988|-41347
+Boa Esperança|q|182|-2482|-49705
+Praia Boa Vista|p|524|-1181|-45628
+Boa Esperança II|p|493|-2864|-44768
+Boa Esperança|p|33|-12296|-61048
+Boa Vista|q|168|-1504|-48677
+Boa Esperança|q|508|-4698|-44198
+Boa Vista|p|215|-714|-47629
+Boa Vista|p|1324|-7572|-35764
+Boa Vista|p|707|-3009|-41320
+Boa Vista|p|1155|-6333|-38243
+Boa Vista|p|3752|-24228|-48423
+Boa Esperança|i|3105|-19943|-40157
+Boa Sorte|p|241|-7776|-49904
+Boa Vista|p|557|-1151|-45816
+Jardim Boa Vista|n|3587|-23367|-46599
+Boa Vista|i|3888|-23366|-44972
+Boa Vista|n|2805|-18746|-47056
+Boa Vista|n|2513|-19788|-44365
+Boa Esperança|n|223|-2306|-48775
+Boa Vista|p|1222|-6261|-35512
+Boa Vista|p|800|-3691|-42306
+Boa União 2|q|593|-2377|-45025
+Boa Lembrança|q|593|-2301|-44992
+Boa União|q|593|-2374|-45019
+Boa Vista|q|593|-2583|-45127
+Boa Sorte|i|475|-5695|-45244
+Boa Vista do Mearin|i|475|-5687|-45536
+Boa Vista|p|2592|-15563|-42272
+Boa Vista dos Vicentes|n|1041|-5507|-39313
+Alto Boa Vista|q|961|-4130|-38498
+Alto da Boa Vista|q|961|-4132|-38494
+Boa Vista|i|131|-4219|-65171
+Boa Vista II|p|698|-3292|-41624
+Boa Vista do Itá|q|259|-1409|-48113
+Boa Vista|p|1224|-5755|-37909
+Boa Vista 2|p|1224|-5749|-37909
+Boa Esperança|i|533|-5815|-46122
+Boa Vista|i|533|-6010|-45779
+Boa Vista|i|129|-3802|-69431
+Vila Boa Nova Ourique|i|129|-4221|-69546
+Boa Vista 2|q|234|-1449|-56419
+Boa Vista|q|234|-1459|-56401
+Boa Vista Alto Trombeta|q|234|-1771|-55851
+Boa Vista Cuminá|q|234|-1750|-55850
+Boa Vista do Bananal|p|2467|-16737|-42976
+Boa Esperança|n|171|-1368|-48284
+Boa Vista do Pacuí|p|2969|-16775|-44103
+Boa Vista|q|1874|-12901|-43300
+Boa Vista|q|2642|-15458|-44358
+Boa Vida|i|114|-3897|-57151
+Boa Hora|p|1780|-10088|-37140
+Boa União|p|5243|-15307|-57841
+Boa Vista|q|153|-1514|-48415
+Boa Vista|q|541|-3269|-44331
+Boa Esperança|n|2548|-19948|-49189
+Boa Vista Cosmópolis|n|3409|-22627|-47179
+Boa Vista de Belém|p|411|-11921|-46495
+Boa Vista e Santa Marina|n|3720|-23340|-47558
+Boa Esperança|i|112|-5598|-60811
+Boa União|i|112|-5585|-60811
+Bairro Boa Esperança|i|125|-128|-67085
+Boa Esperança|i|125|-476|-66483
+Boa Vista|i|125|478|-67343
+Comunidade Boa Esperança|i|125|1096|-67228
+Comunidade Boa Vista|i|125|1801|-67386
+Sítio Boa Vista|i|125|-71|-67154
+Boa Vista|q|166|-2885|-49756
+Boa Vista|q|276|-1564|-47631
+Boa Vista|q|232|-1293|-55969
+Boa Vista Cuminá|q|232|-1292|-55970
+Boa Esperança|p|5398|-14464|-46234
+Chácaras Boa Vista|n|3790|-23357|-46236
+Boa Vista|n|3692|-23690|-47468
+Loteamento Boa Vista do Leste|n|3822|-21574|-46867
+Boa Vista|n|3149|-18821|-40760
+Boa Esperança|i|108|-7627|-66048
+Boa Vista|i|108|-7286|-64788
+Lagoa da Boa Vista|n|2194|-12277|-41797
+De Boa Esperança|n|3195|-22470|-42086
+Alto Boa Vista|n|3377|-22731|-45618
+Boa Esperança|n|3384|-23994|-48365
+Condomínio Boa Vista|n|3551|-21020|-47691
+Boa Vista|q|2243|-10512|-42568
+Boa Esperança|i|80|-3903|-59630
+Boa Sorte|i|80|-4375|-60069
+Boa Esperança|p|1346|-6501|-38210
+Boa Vista|n|3775|-23697|-47610
+Boa Vista 2|i|247|-2633|-52115
+Boa Vista II|i|247|-2637|-52117
+Boa Vista dos Conrados|q|661|-3599|-43835
+Sitio Boa Vista|q|872|-9223|-42813
+Sítio Boa Sorte|q|872|-9208|-42775
+Alto da Boa Vista|n|2714|-20100|-44406
+Boa Vista|i|83|-4349|-70025
+Boa Vista|q|608|-2895|-44248
+Boa Vista|i|86|-8556|-67403
+Boa Vista do Cuçari|n|248|-2251|-53942
+Loteamento Boa Esperança|n|1625|-8625|-35071
+Boa Esperança|q|657|-1736|-45418
+Fazenda Boa Vista|n|3507|-23367|-47576
+Boa Sorte|i|59|-8959|-71404
+Boa Vista|i|59|-8978|-71401
+Boa Vista 1|i|59|-9088|-70696
+Boa Esperança|n|2981|-20019|-44270
+Boa Esperança|i|1618|-8087|-38685
+Sítio Boa Sorte|i|1618|-8058|-38668
+Boa Vista|i|95|-6868|-70293
+Boa Esperança|q|165|-2708|-49990
+Boa Esperança|q|486|-3726|-42858
+Boa Vista|q|486|-3792|-42719
+Boa Vista|q|2088|-11518|-41493
+Boa Fé|i|82|-3318|-57005
+Boa Visita|i|82|-3343|-57026
+Boa Vista|i|82|-3335|-57025
+Boa Esperança|q|589|-3211|-45311
+Boa Vontade|q|589|-3232|-45294
+Boa Vista|i|4096|-25240|-52347
+Boa Esperança|p|5289|-14455|-57156
+Boa Vista|i|1743|-9954|-36605
+Boa Esperança|q|513|-1820|-44877
+Boa Vista|q|513|-1843|-44872
+Jardim Boa Vista|n|3971|-25374|-49358
+Boa Esperança|a|2743|-16426|-43894
+Boa Vista|q|1898|-13948|-39250
+Boa Esperança|i|124|-3126|-69196
+Boa Vista do Igarapé Matintin|i|124|-2878|-68446
+Boa Vista da Opalma/Cachoeira 1|q|1888|-12591|-38849
+Boa Vista da Opalma/Cachoeira 2|q|1888|-12603|-38834
+Boa Vida|i|5207|-13590|-51915
+Boa Vista|i|23|-10490|-65290
+Boa Vista|i|107|-2787|-66860
+Vila Boa Esperança|q|570|-3591|-45229
+Boa Vista do Capote|i|97|-2424|-66660
+Boa Vista|n|1537|-8521|-37685
+Boa Esperança|i|466|-5239|-46194
+Boa Vista Pixaim|q|1985|-12180|-43223
+Boa Vista|i|210|-6617|-58410
+Boa Esperança|i|5195|-9802|-59431
+Boa Esperança|q|2056|-11481|-41696
+Boa Sorte|q|2056|-11389|-41850
+Boa Esperança|i|5153|-20256|-56354
+Boa Fé|q|256|-837|-48592
+Boa Vista|q|256|-780|-48584
+Boa Esperança|q|256|-847|-48598
+Boa Vista|i|100|-7032|-71212
+Boa Vista dos Ribeiro|q|536|-2737|-43923
+Boa Esperança|q|179|-1618|-47881
+Boa Fé|q|588|-2895|-45361
+Boa Vista|q|1998|-12279|-41627
+Boa Hora|q|456|-4233|-44335
+Boa Vistinha|q|2971|-15774|-43749
+Boa Esperança|i|445|-6242|-47478
+Boa Sorte|i|84|-3822|-61307
+Boa Vista|q|1171|-6680|-36653
+Boa Vista dos Negros|q|1171|-6619|-36640
+Sítio Boa Sombra|n|1703|-9134|-37737
+Boa Esperança|n|2216|-11458|-38985
+Boa Vista|q|496|-1451|-45724
+Boa União|i|120|-8132|-67252
+Alto Boa Vista|n|4209|-25744|-53536
+Boa Fé|a|1162|-5052|-37340
+Boa Vista|q|480|-2378|-44743
+Boa Vista / Boa Vista 2|i|164|-3710|-56756
+Boa Hora|q|2184|-11062|-41612
+Boa Vista|q|1958|-10624|-40018
+Boa Vista|q|453|-2430|-44524
+Povoado Boa Esperança|q|636|-4387|-44484
+Comunidade Boa Vista|i|81|-630|-63299
+Boa Sorte|q|2207|-12063|-41660
+Boa Vista|i|1006|-4926|-40014
+Boa Razão|q|562|-3611|-43308
+Boa Esperança|i|544|-5634|-45495
+Boa Vista|i|544|-5507|-45553
+Boa Fé 1|q|631|-4838|-43821
+Boa Fé 2|q|631|-4843|-43816
+Boa Vista|q|631|-5120|-43722
+Boa Esperança|q|1977|-11627|-41980
+Boa Esperança|i|376|-11448|-50017
+Boa Vista|q|494|-3402|-45010
+Boa Esperança dos Oliveiras|q|494|-3432|-45033
+Boa Vista|i|79|-6079|-71570
+Boa Vista|i|110|-3710|-60494
+Boa Vida|i|5202|-14518|-53276
+Boa Vista|n|3399|-22516|-47788
+Boa Esperança|o|5569|-15829|-48246
+Condomínio Boa Esperança|o|5569|-15758|-47694
+Vila do Boa|o|5569|-15887|-47792
+Boa Esperança|q|1839|-11498|-41680
+Boa Vista|q|1839|-11403|-41433
+Boa Fé|i|286|-4717|-56387
+Boa Esperança|q|3155|-21148|-40983
+Boa Vista|n|2710|-19513|-45094
+Boa Esperança|i|297|1134|-52640
+Boa Vista|i|123|-334|-65396
+Boa Vista|q|2092|-11974|-41591
+Boa Esperança|i|1507|-8448|-38733
+Boa Vista|i|1507|-8282|-38769
+Boa Vista I|i|1507|-8442|-38752
+Boa Vista II|i|1507|-8410|-38693
+Alto Boa Vista|i|1859|-10667|-38604
+Boa Esperança|q|3178|-22228|-43160
+Boa Esperança|q|1851|-12157|-38207
+Boa Vista|n|2517|-22494|-45997
+Boa Vista dos Pinhos|q|600|-2995|-44099
+Boa Vista dos Pretos|q|600|-2933|-44094
+Boa Vista|n|3497|-23156|-46222
+Boa Vista do Pixaim|q|2095|-12033|-43339
+Boa Hora|q|603|-3363|-44046
+Boa Vista|q|2920|-19411|-43093
+Boa Vista|q|5052|-29603|-50042
+Boa Esperança dos Campos|q|647|-1957|-45125
+Boa Esperança|q|647|-1689|-44901
+Boa Esperança 3|q|647|-1672|-44885
+Boa Esperança|i|5224|-11857|-53594
+Boa Esperança|q|534|-2075|-44672
+Boa Esperança|q|493|-2860|-44758
+Boa Vista|q|1853|-12143|-38528
+Boa Esperança|i|60|-9290|-72054
+Boa Vista|i|60|-9342|-72071
+Boa Esperança|q|2172|-11913|-38900
+Boa Vista|q|2130|-14874|-41748
+Alto da Boa Vista|q|1711|-9507|-37826
+Boa Viagem|n|753|-7120|-41151
+Boa Esperança|i|444|-9491|-48275
+Boa Fé|i|444|-9629|-48388
+Boa Vida|i|444|-9668|-48372
+Boa Vista|i|444|-9631|-48212
+Condomínio Boa Vista - Wadson|n|3104|-21143|-41644
+Alto Boa Vista|q|1827|-13245|-41659
+Alto da Boa Vista|q|1827|-13243|-41659
+Boa Vista|q|1827|-13241|-41659
+Boa União|i|68|-9116|-70091
+Boa Vista|q|503|-2312|-44927
+Boa Vista|q|864|-6853|-41504
+Boa Vista|q|1272|-7220|-36250
+Assentamento Boa Esperança|l|1162|-5159|-37392
+Boa Vista|q|886|-9330|-42866
+Boa Esperança|i|5065|-27654|-52838
+Boa Fé|o|882|-4922|-42795
+Boa Vista|q|2546|-16933|-40745
+Vila Boa Esperança|a|613|-4301|-46240
+Boa Cama|q|2247|-20413|-43113
+Boa Vista|a|1675|-9355|-38052
+Boa Nova|q|5515|-17258|-49246
+Boa Ventura|a|920|-4896|-39679
+Sítio Boa Vista 1|o|1552|-8196|-35000
+Sítio Boa Vista 2|o|1552|-8199|-35000
+Boa Esperança|q|383|-10222|-46647
+Boa Fé|a|1653|-9589|-36081
+Boa Esperança III ou Dona Creuza|a|460|-4927|-46868
+Boa Vista|a|460|-5616|-46500
+Boa Vista|a|1681|-9844|-36888
+Boa Sorte|a|1138|-5469|-35833
+Boa Vista III|a|1952|-11852|-37890
+Boa Vista|a|1952|-11999|-37855
+Boa Esperança|a|664|-3607|-44955
+Boa Vista|n|4927|-29427|-51667
+Boa Vista|q|1127|-6815|-37199
+Boa Esperança|q|432|-10170|-46657
+Boa Sorte|a|2242|-13543|-39722
+Boa União|a|1728|-9052|-35470
+Boa União 2|a|1728|-9052|-35493
+Boa União|o|1897|-12843|-38303
+Sítio Boa Vista|o|3570|-22560|-47327
+Alto Boa Vista|o|4030|-25414|-54495
+Boa Água / Trapiá|a|912|-5274|-39011
+Boa Esperança|o|2490|-20232|-44845
+Chácaras Fazenda Boa Vista|o|2490|-20159|-44982
+Boa Vista|o|5090|-30125|-50779
+Boa Vista|l|1076|-5320|-37082
+Comunidade Boa Esperança|a|113|-2487|-64748
+Boa Vista|o|1057|-4055|-39994
+Boa Vista I|o|1057|-4061|-39987
+Boa Vista II|o|1057|-4015|-39998
+Fazenda Boa Vista|u|3058|-21401|-45521
+Boa Esperança|o|3759|-22308|-47591
+Boa Esperança|a|1335|-6633|-35179
+Boa Esperança 2|o|3223|-22316|-42283
+Fazenda Boa Sentença|o|2003|-14807|-39368
+Fazenda Boa Esperança|o|3139|-19466|-40176
+Vila Boa Esperança I|o|653|-5323|-42968
+Vila Boa Esperança II|o|653|-5297|-42950
+Boa Vista|a|1799|-10471|-36716
+Fazenda Boa Vista|o|2848|-21720|-46489
+Boa Sorte|o|1865|-12074|-44968
+Boa Hora|o|501|-5056|-43295
+Boa Vista|o|501|-5031|-43232
+Boa vista II|o|501|-5054|-43200
+Boa Sorte|a|438|-5596|-47820
+Boa Sorte Una|a|1997|-13310|-41100
+Boa Sorte Una I|a|1997|-13345|-41058
+Boa Sorte|a|338|-5340|-48145
+Condomínio Boa Vista|o|3077|-21584|-45514
+Boa Sorte 1|o|1648|-8152|-35254
+Boa Sorte 2|o|1648|-8148|-35262
+Boa Vista|a|1148|-5445|-36168
+Boa Vista|o|941|-7197|-39456
+Boa Vista 1|o|941|-7196|-39459
+Boa Vista 2|o|941|-7196|-39461
+Boa Sorte|a|2154|-15564|-40646
+Vila Boa Esperança|o|978|-3570|-39515
+Comunidade Boa União|l|95|-6650|-69642
+Boa Vista|a|1729|-9172|-35404
+Boa Vista 2|a|1729|-9179|-35405
+Boa Vista|o|2604|-19532|-43442
+Sítio Boa Sorte|o|1817|-10985|-37183
+Boa Esperança|o|2680|-21237|-45133
+Boa Vista|o|2176|-13029|-39255
+Boa Sorte / Nassif|o|2750|-21039|-42360
+Fazenda Boa Vista|o|995|-4041|-38745
+Boa Vista|o|469|-4255|-45025
+Boa Sorte|o|3063|-21199|-42927
+Boa Vista do Urubu|o|1784|-10912|-37569
+Boa Vista|l|1043|-4164|-38758
+Boa Vista|l|904|-4438|-38643
+Boa Esperança|o|2698|-20268|-42072
+Boa Vista|o|3612|-22451|-47072
+Boa Vista|l|1504|-8856|-36138
+Boa Vista|l|1055|-5541|-39324
+Boa Vista|o|1535|-8155|-35482
+Boa Vista|o|2231|-13386|-39097
+Sítio Boa Fortuna|o|1039|-4957|-38935
+Boa Vista|o|1041|-5210|-39372
+Boa Vista I|o|1041|-5209|-39370
+Boa Vista|o|2201|-11621|-39100
+Boa Vista 2|o|2201|-11630|-39088
+Boa Vista 3|o|2201|-11578|-38986
+Boa Vista|o|506|-4100|-43330
+Assentamento Vila Boa Vista 2|l|594|-3903|-45088
+Sítio Boa Vista|o|913|-7322|-39398
+Sítio Boa Vista I|o|913|-7321|-39395
+Boa Vista|a|840|-7744|-43171
+Boa Vista|o|940|-5418|-40915
+Boa Vista|o|2782|-20406|-43578
+Boa Água|o|931|-4106|-38356
+Boa Água I|o|931|-4108|-38350
+Boa Água II|o|931|-4110|-38346
+Boa Água III|o|931|-4113|-38345
+Boa Água Mourão|o|931|-4117|-38350
+Boa Floresta|o|156|-1575|-54969
+Boa Vista|a|1687|-8926|-35458
+Boa Vista 2|a|1687|-8932|-35437
+Boa Vista|o|1045|-4975|-37907
+Sítio Boa Vista|o|1045|-4959|-37922
+Sítio Boa Água|o|1045|-4796|-38407
+Boa Sorte|o|1883|-14078|-41884
+Boa Vista|o|1883|-14312|-41744
+Boa Sorte|o|1716|-9325|-36677
+Boa Vista|o|1716|-9459|-36577
+Sítio Boa Vista do Tomé|o|1716|-9483|-36675
+Fazenda Boa Vista|o|1929|-11652|-39174
+Boa Esperança|o|2534|-20641|-45703
+Boa Vereda|o|3288|-22739|-46719
+Alto da Boa Vista I|o|893|-2862|-40066
+Fazenda Boa Vista|o|3569|-22559|-48692
+Fazenda Boa Esperança 1|o|1578|-7755|-40178
+Fazenda Boa Esperança 2|o|1578|-7759|-40179
+Sítio Boa Esperança|o|1578|-8129|-39964
+Boa Vista|o|1289|-6837|-38543
+Sítio Boa Vista|o|1602|-8062|-39054
+Boa Fé|a|337|-11232|-48582
+Fazenda Boa Vista|o|1588|-8398|-36726
+Boa Esperança|o|1007|-5202|-38342
+Boa Vista|o|1953|-10648|-38978
+Boa Ventura|o|966|-6218|-38582
+Boa Ventura II|o|966|-6220|-38578

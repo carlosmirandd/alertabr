@@ -1,0 +1,308 @@
+Novo Aleixo|b|111|-3051|-59966|102536
+Aleixo|b|111|-3087|-59992|28638
+Alecrim|b|1163|-5797|-35219|21976
+Santo Aleixo|b|1552|-8098|-35018|18352
+Alto Alegre|b|3980|-24963|-53489|8473
+Alegre|b|882|-5008|-42818|6125
+Cidade da Alegria|b|3237|-22481|-44494|11173
+Alecrim|b|3173|-20346|-40342|6011
+Alto Alegre|b|882|-5040|-42825|4583
+Alto Alegre I|b|994|-3832|-38607|6616
+Alegre|b|174|-1062|-46771|4716
+Alto da Alegria|b|913|-7302|-39294|4675
+Alecrim|b|3209|-22679|-43596|3970
+Vila Alecrim|b|501|-4873|-43353|3281
+Cidade Alegria|b|5079|-29773|-57065|3610
+Alto do Alencar|b|2044|-9434|-40494|2582
+Alegria|b|4793|-30142|-51320|3448
+Alegre|b|3049|-19536|-42613|3372
+Alecrim|b|1770|-11236|-37446|3636
+Alto Alegre II|b|994|-3838|-38610|2233
+Alto Alegre|b|21|-12732|-60118|2982
+Alemoa|b|3809|-23925|-46376|1781
+Alexandre Zachia|b|5079|-29776|-57093|2257
+Nova Alegria|b|3237|-22477|-44497|2126
+Alto Alegre|b|11|-10878|-61897|2079
+Jardim Alegria|b|3237|-22474|-44496|1944
+Alto Alegre|b|978|-3501|-39588|1832
+Alto Alegre|b|923|-7066|-40374|2844
+Alegria|b|3237|-22473|-44489|1539
+Alto Alegre|b|948|-3804|-40262|2609
+Alto Alegre|b|1331|-7321|-35340|2247
+Alegre|b|4530|-26263|-49509|1768
+Alesgut|b|5053|-29466|-51823|1861
+Alto Alegre|b|1453|-7668|-36881|2096
+Alemães|b|996|-3120|-40155|1666
+Alto Alegre|b|994|-3832|-38623|699
+Alecrim|b|3252|-22824|-42049|932
+Morro do Alecrim|b|501|-4867|-43354|729
+Alto Alegre|b|1032|-5800|-39427|1442
+Alto Alegre|b|49|-11125|-62375|1335
+Alto Alegre|b|564|-5513|-43199|794
+Vila Alexandria|b|3393|-21135|-48956|489
+Alto Alegre|b|3236|-22115|-41471|816
+Vila Alemanha|b|4461|-27128|-51473|1063
+Alto da Alegria|b|891|-7375|-39050|689
+Nova Alemanha|b|5016|-29613|-54187|476
+Alecrim|b|1071|-3316|-40564|443
+Nova Alegre|b|3100|-20758|-41531|291
+Alegria II|b|3237|-22485|-44497|139
+Aleixo|b|2762|-19790|-43049|279
+dos Alemães|b|4433|-26252|-50809|128
+Vila da Alegria|b|4654|-28692|-50437|121
+Santo Aleixo|d|3213|-22586|-43025
+Alexandra|d|4164|-25558|-48627
+Alexandrita|d|2632|-19695|-50456
+Alegre|d|2455|-18270|-47010
+Nova Alexandria|d|3381|-22698|-50292
+Alto Alegre|d|4370|-27382|-51669
+Alemoa|d|4277|-23557|-49681
+Sítio Alegre|d|1009|-3316|-40010
+Alto Alegre|d|3991|-22898|-51888
+Alegria|d|3037|-19920|-41924
+Alegre|d|1932|-15049|-42234
+Alto Alegre do Iguaçu|d|3977|-25481|-53482
+Alecrim|d|4006|-24042|-50400
+Vila Alexandre Mascarenhas|d|2557|-18637|-44041
+Alegre|d|1891|-14431|-41078
+Jardim Alegre|d|5001|-27801|-51584
+Alto Alegre|d|4703|-31730|-52828
+Alegria|p|882|-5141|-42732
+Alecrim Miúdo|p|1957|-12114|-38929
+Alecrim|p|1509|-8321|-36065
+Alexandre Gusmão|n|5569|-15743|-48172
+Alexandre Gusmão - Gleba 4|n|5569|-15803|-48207
+Alegre|p|508|-4715|-43766
+Vila Alto Alegre|p|1|-9715|-63515
+Alto Alegre|p|469|-4173|-44962
+Alto Alegre|p|2201|-11585|-38995
+Lagoa do Alegre|p|1916|-9104|-41690
+Alegre I|p|1628|-7898|-35744
+Nova Alegria|p|2012|-16870|-39908
+Alto Alegre|p|512|-4033|-43929
+Alto Alegre|p|1994|-11937|-39699
+Alto Alegre ou Guloso|p|2086|-10508|-39574
+Morro Alegre|p|3245|-21472|-41164
+Fazenda Alemão|p|177|-3760|-49484
+Alto Alegre|p|548|-4526|-45105
+Alegria|p|971|-4353|-40689
+Alto Alegre|p|971|-4327|-40636
+Sítio do Alegre|p|745|-3729|-42182
+Alecrim|p|1614|-8322|-36067
+Aleixo|p|1004|-7434|-39088
+Sítio Aleixo|p|1004|-7427|-39087
+Aleluia|q|3191|-21798|-41604
+Alecrim|p|1681|-9730|-36806
+Alto Alegre|p|1639|-7834|-40324
+Alecrim|p|1888|-12562|-38926
+Alecrim|p|2143|-11053|-39858
+Alto Alegre|i|934|-3702|-38693
+Alegre|p|489|-5869|-43982
+Alecrim|p|1684|-10068|-36517
+Alegre|p|981|-4699|-39510
+Alegre|p|1505|-8681|-36510
+Alto Alegre|p|1623|-7802|-39150
+Alegria|p|1063|-3876|-39540
+Vila Alto Alegre|p|26|-9714|-63514
+Alegria|p|596|-4789|-44905
+Bairro Alegre de Cima|p|3467|-24171|-48472
+Alto Alegre|p|1777|-11428|-37545
+Alto Alegre|p|1867|-11529|-39110
+Alegria|p|604|-2711|-43418
+Alecrim|p|1788|-10616|-37305
+Alto Alegre|p|645|-5278|-43867
+Santo Aleixo|p|1329|-7332|-37397
+Comunidade do Alemão|p|1102|-5261|-36802
+Alto Alegre|q|174|-1283|-46971
+Alecrim|p|1036|-7099|-40089
+Vila Alegria|i|119|-3158|-56846
+Alto Alegre|q|2034|-11378|-40459
+Alto Alegre|q|961|-4138|-38497
+Alto Alegre|p|857|-4001|-41439
+Alegre 2|q|2642|-15365|-44251
+Alegre|q|2642|-15376|-44272
+Alegre I|q|2642|-15368|-44257
+Comunidade Alto Alegre|i|114|-3732|-57224
+Centro Alegre|q|292|-1199|-46303
+Alto Alegria|q|611|-2460|-45487
+Alto Alegria|q|657|-1740|-45517
+Alegria Nova|i|2139|-17000|-39269
+Alegria|i|1496|-8536|-39434
+Alto Alegre|q|2142|-13448|-39509
+Vila Alto Alegre|n|3605|-20927|-51106
+Alegre|n|904|-4523|-38712
+Bairro Aleixo|n|3866|-23494|-49321
+Alto Alegre|q|1009|-3260|-40116
+Aleluia|q|563|-3100|-44973
+Alto Alegre|n|4287|-24297|-54061
+Fazenda Alegre|q|1958|-10661|-40139
+Centro Alegre|q|453|-2526|-44626
+Alegria|i|96|-7654|-70560
+Alegre do Marco|n|4312|-26637|-52367
+Alegre|q|463|-1610|-45094
+Aleixo|q|1977|-11674|-41999
+Alegre|q|494|-3324|-45093
+Alegre 2|q|494|-3329|-45102
+Alegria|i|79|-6807|-72126
+Bairro Alegre|n|3483|-22606|-47077
+Vila Alencar|i|133|-3132|-64812
+Alegre|q|1839|-11242|-41436
+Bairro do Alegre (Bragança)|n|3771|-23539|-45960
+Alecrim|q|2005|-12901|-41104
+Alegre|q|2009|-11156|-42362
+Alecrim|a|501|-4757|-43048
+Nova Alegria|i|75|-3398|-68232
+Alecrim|q|2172|-12008|-38846
+Alto Alegre|q|2172|-11967|-38836
+Alto Alegre|n|50|-9770|-62173
+Alto Alegre|q|503|-2216|-44909
+Alecrim|n|4228|-23615|-49782
+Alegre|q|2969|-16890|-44493
+Alegria|i|5254|-14410|-52206
+Alegre II|a|1469|-8553|-35454
+Fazenda Aleluia|o|3452|-20529|-47492
+Alemar|a|1717|-9712|-37495
+Aleluia|a|146|4224|-60875
+Alegre II|l|1628|-7896|-35744
+Alegre|o|1057|-3645|-40285
+Fazenda Alegre|o|1057|-3639|-40285
+Fazenda Alegre II|o|1057|-3629|-40285
+Alegria|a|514|-5551|-47292
+Nova Alegria|a|1791|-10111|-37659
+Alegre|a|1577|-8626|-39637
+Fazenda Aleixo|o|2848|-21722|-46523
+Fazenda Santo Aleixo|o|2848|-21737|-46536
+Alto Alegre|o|501|-4995|-43110
+Alexandra Embocuí 1|o|4164|-25520|-48659
+Alexandra Embocuí 2|o|4164|-25538|-48600
+Sítio Alegre|o|941|-7149|-39362
+Sítio Alegre 1|o|941|-7149|-39364
+Sítio Alegre 2|o|941|-7146|-39362
+Sítio Alegre 3|o|941|-7145|-39360
+Sítio Alegre 4|o|941|-7152|-39380
+Alexsander Cauchi / Areias 2|a|1729|-9194|-35352
+Alexsander Cauchi/Areias|a|1729|-9193|-35368
+Fazenda Alegre|o|3963|-23083|-51308
+Alto Alegre|a|1336|-6575|-37801
+Alemanha|l|1807|-10249|-36786
+Fazenda Alegre|o|1622|-7933|-38236
+Alegre|o|1039|-4956|-38649
+Alegre I|o|1039|-4956|-38652
+Alegre|o|826|-7142|-41544
+Alegre|o|1041|-5123|-39225
+Alecrim|o|1533|-7662|-34914
+Alecrim 1|o|1533|-7658|-34927
+Alecrim 2|o|1533|-7657|-34923
+Alecrim 3|o|1533|-7673|-34921
+Jardim Alegre|o|3540|-23124|-47014
+Alegre|o|830|-4469|-41664
+Alto Alegre|o|1007|-4515|-38359
+Sítio Alegre|o|1485|-8167|-35841
+Alecrim|o|1953|-10499|-39053
+Assentamento Alegre 1|l|1530|-8549|-35448
+Fazenda Alegria|o|2851|-20393|-42941
+Alexandrino 1|o|2153|-10766|-38403
+Alto Alegre|o|918|-4355|-38082
+Alegre|o|954|-3191|-40936
+Alto Alegre|o|659|-2782|-42325
+Alto Alegre|o|1860|-10671|-42700
+Alecrim|o|673|-5114|-42468
+Alegria dos Anjos|o|3245|-21362|-41150
+Alegre I|o|599|-5306|-44445
+Alegre II|o|599|-5301|-44401
+Alto Alegre I|o|980|-2949|-39803
+Alto Alegre I|l|485|-4172|-44963
+Sítio Alegre|o|894|-6147|-39743
+Alto Alegre|o|774|-4661|-42626
+Santo Aleixo|o|899|-3420|-39876
+Alecrim|o|1795|-10216|-37615
+Alecrim|o|745|-3873|-42206
+Povoado Alto Alegre|o|666|-3240|-45581
+Alegre|o|1050|-4688|-39840
+Alecrim|o|1748|-9928|-36411
+Alto Alegre|o|3936|-24373|-53589
+Alegre|o|2027|-10637|-39916
+Alegre I|o|984|-5888|-38869
+Alegre II|o|984|-5889|-38867
+Alto Alegre|o|943|-2895|-40419
+Alto Alegre I|o|943|-2894|-40418
+Alto Alegre II|o|943|-2891|-40420
+Alto Alegre|o|1899|-9631|-43369
+Alto Alegre|o|582|-5483|-43506
+Alecrim|o|2151|-13686|-42770
+Alto Alegre|o|665|-4331|-45425
+Alexandrina|o|1739|-9479|-37602
+Alegre|o|488|-3868|-42783
+Alecrim|o|2946|-20165|-45159
+Novo Alto Alegre|o|457|-3673|-45869
+Alegre|o|1060|-4736|-40419
+Alto Alegre|o|1031|-4083|-38322
+Alecrim|o|489|-5770|-43686
+Assentamento Alegre|o|606|-7407|-46973
+Alegria|o|2149|-11516|-44977
+Alegre|o|909|-6844|-39734
+Fazenda Alecrim|o|2030|-13745|-39171
+Alecrim|o|2216|-11526|-39034
+Alto Alegre|o|2216|-11485|-38927
+Alegre|o|1038|-5895|-40732
+Comunidade Alemã|o|283|-2072|-56529
+Alegre|o|721|-5335|-41728
+Morro Alegre|o|721|-5240|-41776
+Alegre|o|715|-8058|-43009
+Sítio Alegre|o|915|-7078|-38792
+Sítio Alegre I|o|915|-7065|-38803
+Bairro Aleixo|o|3748|-24188|-48734
+Bairro Aleixo 2|o|3748|-24177|-48739
+Alegre|o|628|-3036|-44864
+Sítio Alexandre|o|1694|-9822|-36702
+Sítio Alexandre 2|o|1694|-9819|-36715
+Sítio Alexandre 3|o|1694|-9809|-36700
+Sítio Alegre|o|1623|-7825|-39174
+Alto do Alecrim|o|1808|-11096|-37797
+Aleixos|o|2810|-18623|-42418
+Alecrim|o|2210|-13533|-42456
+Fazenda Alegre|o|2210|-13675|-42387
+Alto Alegre|o|2876|-19080|-41014
+Alexandrino|o|525|-5079|-44110
+Sítio Alegre|o|1032|-5870|-39455
+Alecrim|o|1887|-12553|-39154
+Alto Alegre|o|2217|-13538|-39567
+Alegre / Nestosa|o|3220|-21015|-41930
+Alegre|o|3771|-23539|-45916
+Alegrete|o|761|-6646|-41774
+Alto Alegre|o|1831|-11928|-38778
+Alecrim dos Arnaldos|o|876|-7669|-40792
+Alegre de Baixo|o|2339|-22537|-45656
+Alegre de Cima|o|2339|-22556|-45668
+Alecrim|o|2148|-11529|-39453
+Alegre|o|2559|-16650|-42701
+Sítio Alegrete|o|1046|-6450|-39833
+Alecrim|o|2823|-19922|-45130
+Chácaras Fazenda Alecrim|o|2823|-19921|-45117
+Alegre|o|896|-3539|-40529
+Alegre I|o|896|-3537|-40528
+Alto Alegre|o|4292|-25436|-53291
+Alto Alegre|o|764|-7362|-41448
+Alecrim de Baixo|o|2816|-22231|-45381
+Alecrim de Cima|o|2816|-22252|-45377
+Alecrim do meio|o|2816|-22243|-45382
+Alegre|o|492|-3133|-43960
+Alto Alegre|o|549|-4445|-44893
+Alemanha|o|4058|-25526|-51250
+Sítio Alecrim|o|1461|-7686|-35775
+Alegre|o|1252|-6705|-38053
+Fazenda Alegria|o|2477|-22521|-45279
+Alecrim|o|2048|-13361|-41675
+Alto Alegre|o|459|-1597|-45946
+Sítio Alexandre|o|1707|-9600|-37335
+Alto Alegre|o|4614|-27163|-53046
+Fazenda Alegre|o|609|-6974|-45321
+Aleixos|o|3374|-23563|-48480
+Alegre|o|679|-6218|-41850
+Alegrete Velho|o|671|-7239|-40827
+Alto Alegre|o|681|-6614|-42471
+Alegre|o|845|-6992|-41460
+Aleluia|o|3734|-23245|-48008
+Alecrim|o|2527|-18053|-43376
+Alegre|o|771|-8471|-42602
+Alecrim|o|3934|-24322|-51637

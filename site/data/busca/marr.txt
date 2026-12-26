@@ -1,0 +1,52 @@
+Marrecas|b|4032|-26079|-53074|1393
+Marrocos|b|3519|-24146|-46717|560
+Marreca|b|3187|-22569|-42696|450
+Marrocos|d|989|-7186|-39230
+Marrecas|d|1062|-6147|-40395
+Marruás|d|1062|-5965|-39900
+Marrecas|p|3191|-21946|-41053
+Marruá|p|2044|-9768|-40604
+Marrecas|p|1065|-3343|-39393
+Marruá|p|1739|-9550|-37345
+Marrecos|p|3037|-19961|-41997
+Marruás dos Rosas|p|1033|-4305|-40546
+Marrecas|p|728|-7286|-42113
+Marreca|q|2642|-15471|-44362
+Marruás|n|1674|-9600|-36770
+Marrecão|i|130|-6811|-66933
+Marruá|i|1006|-4783|-40078
+Marral|i|544|-5470|-45565
+Marrecas Kaikang|i|4296|-25075|-51392
+Marrecas 2|o|3191|-21952|-41067
+Marrecas|a|861|-8198|-42450
+Marreca|a|2070|-14227|-43599
+Marrecas|o|653|-4994|-42994
+Marrua|o|501|-4923|-43493
+Marrecas|o|686|-4321|-42286
+Marruá 2|o|2243|-11083|-42955
+Marruá dos Paivas|o|971|-4313|-40538
+Marruá dos Paivas I|o|971|-4308|-40530
+Marruá dos Paivas II|o|971|-4307|-40533
+Marruá dos Paivas III|o|971|-4310|-40534
+Marruá dos Paivas IV|o|971|-4311|-40535
+Sítio Marreca|o|1520|-8079|-37603
+Marrecas|o|808|-7010|-41972
+Lagoa dos Marruaz|o|2515|-14874|-42782
+Marroquinhos|o|1804|-9863|-37571
+Fazenda Marreca|o|2163|-11913|-38934
+Sítio Marrecos|o|1562|-7898|-35283
+Marrecas|o|979|-4618|-38902
+Marruás|o|2084|-10672|-40955
+Marrecas|o|1942|-12294|-44436
+Sítio Marreca|o|898|-5448|-38341
+Marruás|o|814|-6029|-43016
+Sítio Marrecas 1|o|1499|-8770|-36299
+Sítio Marrecas 2|o|1499|-8762|-36308
+Marrecas|o|956|-3887|-40401
+Marreca|o|1910|-11655|-39808
+Sítio Marreco|o|1242|-7415|-37680
+Marruais|o|2055|-11800|-38871
+Vila Marrocos|o|1036|-7100|-40045
+Marruazinho|o|860|-3771|-42479
+Marrecos|o|2427|-20840|-42862
+Marreca|o|4153|-23789|-51524

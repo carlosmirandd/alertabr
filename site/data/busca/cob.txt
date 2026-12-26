@@ -1,0 +1,34 @@
+Cobilândia|b|3173|-20354|-40354|7044
+Cobi de Baixo|b|3173|-20337|-40352|2168
+Cobi de Cima|b|3173|-20343|-40352|401
+Cobé de Cima|p|1207|-6042|-35371
+Lagoa da Cobra|p|1739|-9604|-37393
+Cobó|p|1931|-11759|-37560
+Cobé|p|2093|-11814|-40441
+Cobra d'Água|p|1799|-10499|-36651
+Cobreiro|p|1997|-13399|-41069
+Sítio Coberda|i|125|-164|-67052
+Lagoa da Cobra|q|1892|-13677|-42417
+Cobras|i|87|-4531|-59170
+Cobras|i|1691|-9033|-35769
+Cobras 2|i|1691|-9035|-35776
+Cobra|i|142|730|-59251
+Cobé de Cima|n|1239|-6040|-35381
+Cobra|a|1650|-9271|-37902
+Fazenda Cobra Verde|o|3115|-19551|-40399
+Cobertura|o|2389|-19758|-42172
+Centro dos Cobrinhas|l|586|-4421|-45288
+Cobrape|u|363|-11490|-49950
+Fazenda Morro Cobre|o|3438|-22095|-46812
+Coberto|o|1059|-5225|-38177
+Coberto|o|947|-6815|-39636
+Cobé|o|1307|-7145|-35141
+Cobras|o|1049|-7080|-39856
+Cobras 1|o|1049|-7078|-39855
+Cobu|o|2838|-20603|-43267
+Sítio Cobras|o|1612|-8831|-35911
+Cobiça|o|2394|-21463|-45321
+Cobras Sul|o|4335|-27329|-49623
+Coberto|o|2925|-18932|-43832
+Sítio Cobiçado|o|1363|-7108|-35963
+Cobra|o|301|559|-50512

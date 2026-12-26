@@ -1,0 +1,195 @@
+Jardim Conceição|b|3654|-23578|-46801|40738
+Conceição|b|1957|-12228|-38925|39832
+Conceição|b|3419|-23696|-46617|45436
+Concórdia|b|2309|-19900|-43938|8606
+Morro da Conceição|b|1596|-8020|-34914|8217
+Conceição|b|16|-8798|-63890|7186
+Conceição|b|2003|-14790|-39268|5988
+Alto da Conceição|b|1162|-5200|-37349|4484
+Jardim Concórdia|b|4290|-24727|-53715|5276
+Conceição|b|1648|-8108|-35271|4680
+Conceiçãozinha|b|3478|-23972|-46273|3549
+Conceição|b|1293|-7211|-35887|2627
+Conceição|b|4648|-29166|-51534|3604
+Concórdia|b|3048|-17858|-41518|2944
+Balneário das Conchas|b|3252|-22827|-42152|3009
+Vila Concórdia|b|5267|-14449|-54057|4546
+Concha D'Ostra|b|3125|-20678|-40523|2314
+Vila Conceição|b|4931|-30121|-51257|969
+Conceição|b|1550|-7773|-34902|2949
+Concórdia|b|96|-7436|-70014|3266
+Conceição|b|3700|-22730|-47570|939
+Concórdia|b|4823|-29604|-51156|1973
+Fazenda Conceição|b|3560|-23111|-46835|627
+Concórdia|b|4010|-25765|-53076|1102
+Conceição (N.Sª Conceição)|b|3100|-20763|-41539|1264
+Conceição|b|958|-4157|-40774|982
+Conceição|b|830|-4260|-41729|598
+Vila Conceição|b|4654|-28676|-50432|1097
+Conceição|b|4730|-28651|-53584|595
+Conceição|b|4604|-27452|-51552|564
+Concórdia|b|4459|-27180|-49513|286
+Praia das Conchas|b|1655|-9845|-35901|132
+Lagoa da Conceição|d|4398|-27604|-48464
+Conceição|d|3522|-23702|-48104
+Concórdia do Oeste|d|4290|-24714|-53850
+Nova Concórdia|d|4032|-25978|-53003
+Conceição das Crioulas|d|1602|-8305|-38939
+Conceição de Jacareí|d|3214|-23025|-44163
+Conceição do Formoso|d|2950|-21427|-43360
+Conceição de Monte Alegre|d|3666|-22473|-50608
+Conceição de Itaguá|d|2340|-20150|-44237
+Conceição do Rio Acima|d|2907|-20074|-43583
+Conceição de Campinas|d|2118|-10743|-37966
+Conceição do Capim|d|2254|-19567|-41227
+Conceição do Muqui|d|3144|-20970|-41509
+Conceição|d|960|-4525|-40591
+Conceição da Ibitipoca|d|2685|-21720|-43925
+Conceição|d|1066|-3508|-39409
+Conceição de Piracicaba|d|2891|-19904|-43094
+Concórdia do Mucuri|d|2667|-17681|-41876
+Conceição da Boa Vista|d|2873|-21544|-42433
+Conceição de Tronqueiras|d|2454|-18705|-42247
+Vila Conceição|d|4557|-29215|-49759
+Conceição de Minas|d|2485|-19785|-42694
+Conciolândia|d|4174|-25885|-53760
+Conceição da Brejaúba|d|2556|-18870|-42476
+Conceição das Laranjeiras|d|2962|-18869|-41402
+Conchas|p|2044|-9266|-40299
+Conceição|p|1834|-11941|-38402
+Vila da Conceição|p|4362|-27111|-48699
+Conceição|p|1994|-12302|-39896
+Vila da Conceição|p|921|-7427|-39002
+Conceição|p|1673|-10071|-36410
+Conceição|p|5354|-16823|-48846
+Conceição de Imbé|q|3191|-21780|-41587
+Conceição I|p|1165|-6457|-35334
+Conceição do Macacoari|q|303|457|-50759
+Vila Nova Conceição|p|2178|-12552|-44872
+Conceição 1|p|1511|-8641|-35761
+Vila Conceição|p|207|-1629|-47523
+Vila Conceição|p|488|-3751|-43101
+Bairro Conceição do Herval|p|3296|-24413|-48951
+Conceição|p|2106|-11417|-38537
+Conceição|p|1684|-10131|-36624
+Conceição|p|567|-6265|-44582
+Conceição|p|1599|-8668|-35323
+Conceição|p|675|-6571|-42879
+Nova Concórdia|p|4003|-26081|-51256
+Conceição|p|590|-2531|-44915
+Conceição|p|2635|-16195|-40466
+Conceição|p|1910|-11650|-39772
+Conceição dos Gatos|p|2115|-12541|-41523
+Conceição da Vargem|p|2584|-16173|-44749
+Sítio Conceição|q|168|-1526|-48687
+Conceição do Maruanum|q|308|187|-51288
+Vila Conceição|n|239|-3451|-47270
+Conceição|p|2878|-16414|-45730
+Conceição|q|593|-2239|-45051
+Conceição dos Vitorinos|p|699|-9161|-42902
+Conceição do Ita|q|259|-1387|-48081
+Vila Conceição|q|153|-1556|-48357
+Conceição do Rosa|q|541|-3428|-44391
+Conceição|p|856|-6638|-41433
+Conceição|q|1860|-11146|-43155
+Conceição 2|q|662|-3160|-45205
+Conceição 2|q|621|-2747|-44889
+Conceição|q|621|-2742|-44880
+Conceição|n|2237|-13023|-38656
+Conceição do Monte Alegre|p|2909|-22019|-43766
+Povoado Conceição|q|616|-3230|-44142
+Conceição do Muriacá|q|302|-863|-51963
+Conceição do Arinoa|q|202|-1414|-51651
+Conceição|q|589|-3173|-45194
+Conceição|q|513|-1817|-44874
+Conceição do Maracá|q|304|-294|-51692
+Conceição|q|480|-2433|-44791
+Vila Conceição|q|480|-2406|-44738
+Conceição 3|q|643|-2933|-45012
+Conceição|q|643|-2935|-45017
+Bairro do Conchal|n|3673|-24628|-47893
+Conceição|i|164|-3838|-56804
+Conceição|q|453|-2357|-44536
+Conceição das Crioulas|q|1482|-8358|-38988
+Fazenda Conceição|q|636|-4374|-44688
+Conceição do Maú|i|145|3571|-59887
+Conceição dos Caetanos|q|1066|-3507|-39408
+Conceição|q|2161|-12895|-38777
+Conceição de Salinas|q|2161|-12880|-38779
+Sítio da Conceição|n|1830|-10646|-38043
+Conceição|q|1876|-12785|-41896
+Conceição|q|578|-2940|-45016
+Conceição|q|1851|-12248|-38262
+Conceição|q|1847|-10619|-40170
+Conceição|q|647|-1669|-44874
+Conceição|q|699|-9160|-42899
+Conceição|a|512|-3921|-44167
+Vila Conceição|a|185|-2460|-47257
+Vila Concórdia|a|490|-4068|-46363
+Alto da Conceição|n|2942|-21825|-42857
+Comunidade Conceição do Galera|o|16|-8219|-63181
+Conceição|a|697|-9244|-44436
+Conceição|a|1728|-8970|-35441
+Conceição 2|a|1728|-8972|-35444
+Conceição|a|1717|-9718|-37576
+Nova Conceição|a|675|-6538|-42797
+Recanto da Concórdia|o|3539|-23240|-47147
+Conceição 2|o|3522|-23701|-48093
+Conceição Nova|o|1543|-8390|-35071
+Conceição dos Vicentes|o|967|-6292|-39120
+Conceição de Cima|o|1622|-8139|-38159
+Sítio Conceição|o|1483|-8206|-36496
+Conceição|o|1452|-6805|-38210
+Sítio Conceição|o|1007|-5107|-38470
+Nova Conceição|a|751|-6540|-42796
+Conceição Rosa|o|541|-3455|-44384
+Fazenda Conceição|o|1741|-9764|-36138
+Concórdia|o|883|-4719|-42822
+Conceição|o|2243|-11272|-43183
+Assentamento Conceição|o|1609|-8831|-39920
+Conceição|o|637|-3962|-44428
+Bairro da Conceição|o|2693|-21688|-45976
+Conceição|o|587|-4551|-44591
+Sítio Conceição|o|1299|-6228|-37657
+Conceição dos Correias|o|3971|-25293|-49469
+Conceição II|o|1048|-3361|-40284
+Conceição III|o|1048|-3371|-40267
+Conceição|o|582|-5636|-43170
+Conceição|o|2388|-20654|-42080
+Fazenda Conceição Nova|o|1740|-9231|-35594
+Fazenda Conceição da Serra|o|1740|-9173|-35634
+Conceição I|o|488|-3718|-43106
+Conceição II|o|488|-3736|-43100
+Conceição|o|1980|-14197|-39467
+Fazenda Conceição|o|1840|-14661|-41038
+Conceição|o|5017|-29591|-51293
+Conceição|o|456|-4227|-44398
+Fazenda Conceição|o|1785|-10767|-37209
+Conceição|o|515|-4976|-44409
+Fazenda Conceição|o|2209|-14143|-41242
+Conceição de Abel|o|580|-2699|-45012
+Bairro Conceicao|o|3437|-22484|-47215
+Conceição|o|3437|-22438|-47220
+Conceição|o|1309|-6555|-35888
+Povoado Conceição|o|1650|-9304|-37895
+Conceição|o|628|-3001|-44876
+Conceição|o|3431|-23142|-47418
+Fazenda Conceição|o|3667|-23470|-45743
+Conceição do Ibitipoca|o|2685|-21722|-43922
+Sítio Conceição|o|1049|-7194|-39714
+Sítio Conceição|o|1286|-6564|-35871
+Sítio Conceição|o|1000|-3581|-40453
+Vila Conceição|o|546|-4939|-44706
+Conceição|o|2333|-21644|-46495
+Conceição de Piracicaba (2)|o|2891|-19900|-43116
+Conceição 2|o|2204|-12936|-43500
+Sítio Conceição|o|1606|-7833|-38168
+Fazenda Conceição do Lucas|o|2167|-13196|-39935
+Fazenda Conceição|o|538|-4499|-44801
+Conceição|o|492|-3062|-43994
+Conceição|o|1794|-10339|-37511
+Conceição do Rio Quinze de Novembro|o|3171|-18519|-40662
+Conceição do Gurupi|o|482|-1726|-46207
+Conceição Velha|o|729|-7893|-41562
+Conceição|o|1323|-6389|-36378
+Conceição do Paraíba (Formiga)|o|2518|-21753|-42387

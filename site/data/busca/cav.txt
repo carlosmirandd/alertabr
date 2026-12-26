@@ -1,0 +1,78 @@
+Cavalhada|b|4931|-30112|-51227|25209
+Cavalcanti|b|3242|-22871|-43317|13799
+Cavaleiro|b|1552|-8091|-34976|27739
+Vila de Cava|b|3224|-22680|-43452|16413
+Cavarucanguera|b|3871|-23016|-45540|20427
+Novo Cavaleiros|b|3211|-22404|-41811|4600
+Cavaco|b|1652|-9738|-36677|4346
+Cavalieri|b|3173|-20340|-40326|1579
+Caverazinho|b|4329|-28964|-49463|2689
+Cavaleiros|b|3211|-22405|-41800|1705
+Cavalhada II|b|5201|-16064|-57675|2265
+Cavalhada I|b|5201|-16060|-57684|2047
+Cavalhada III|b|5201|-16061|-57669|1736
+Balneário Caverá|b|4611|-29816|-55770|200
+Caverá|d|4959|-30389|-55274
+Cavalheiro|d|5433|-17250|-48002
+Cavunge|d|1992|-12247|-39344
+Cavaco|d|3975|-25177|-52104
+Cavajuretã|d|5023|-29603|-54619
+Cava Grande|d|2708|-19635|-42622
+Vila do Cavaco|p|1477|-7462|-40513
+Cavalo Morto|p|1483|-8341|-36466
+Cavalo Ruço de Deus|p|1492|-8174|-36381
+Cavadas|p|1862|-14998|-40591
+Cavalcante|i|16|-8382|-63414
+Cavaco|p|1694|-9776|-36728
+Lagoa Cavada|n|1652|-9729|-36715
+Caveira|q|3186|-22741|-42055
+Morro dos Cavalos|p|877|-7887|-42056
+Morro Cavado|p|2431|-21030|-46282
+Caveira|q|3252|-22748|-42068
+Lagoa dos Cavalos|p|1217|-6070|-35613
+Cavalaria|n|1017|-4184|-38513
+Cavalaria 2|n|1017|-4180|-38519
+Cavalinho|i|1588|-8380|-36876
+Cavay / Kwav / Kawaipe / Kawaip / Flor da Terra|i|5239|-11090|-57267
+Cavalcante|q|5465|-13526|-48211
+Vila Caviana|n|84|-3758|-61157
+Cavernoso 1|q|3974|-25424|-52051
+Cavuco|q|1564|-8683|-35888
+Cavalinho|n|3137|-19689|-40392
+Cavaco|q|1846|-12374|-39153
+Cavianã|q|603|-3374|-43973
+Cavalo|q|712|-3733|-42659
+Cavalos 2|q|712|-3736|-42654
+Cavaco|a|1750|-9096|-36028
+Cavalcante|q|5389|-14152|-48078
+Morro Cavado|o|3314|-23042|-46624
+Cavaleira|o|1784|-10890|-37814
+Sítio Cavaco|o|967|-6288|-39266
+Sítio Cavaco I|o|967|-6289|-39268
+Lagoa dos Cavalos|o|1045|-4939|-38117
+Lagoa dos Cavalos|o|1929|-11396|-39160
+Lagoa Cavada|o|2220|-11114|-38904
+Lagoa dos Cavalos|o|1852|-11121|-38994
+Cavaco|o|2060|-13687|-41762
+Cavaco|o|1837|-13041|-39656
+Cavalo Bravo|o|943|-2838|-40409
+Cavalo Bravo I|o|943|-2837|-40412
+Fazenda Cavalo da Maria|o|2151|-13354|-43060
+Cavaco|o|1014|-5535|-40857
+Cavaco I|o|1014|-5531|-40865
+Cavaco|o|2118|-10672|-37829
+Cavaco de Antonio Barreto|o|2118|-10673|-37843
+Cavaco de Dalmo|o|2118|-10663|-37849
+Cava Escura|o|2369|-21269|-45884
+Cavalo Morto|o|2216|-11501|-39001
+Morro dos Cavalos|o|715|-8136|-42932
+Caveira|o|927|-3987|-40631
+Cavalcante|o|1493|-7747|-35357
+Fazenda Cavaco|o|1846|-12373|-39129
+Lagoa dos Cavalos|o|764|-7485|-41465
+Lagoa dos Cavalos|o|2584|-16192|-44821
+Cavalo d'Água|o|3328|-24797|-48477
+Cavaco|o|2492|-21528|-46307
+Cavalo Morto|o|2931|-19213|-43698
+Caveiras|o|2931|-19196|-43724
+Cavalinho|o|2747|-18641|-44648

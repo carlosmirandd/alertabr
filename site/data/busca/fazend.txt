@@ -1,0 +1,2255 @@
+Fazenda Grande do Retiro|b|2162|-12943|-38480|41056
+Fazendinha|b|4005|-25482|-49325|25380
+Fazenda Coutos|b|2162|-12848|-38462|20328
+Fazenda Grande II|b|2162|-12895|-38398|17158
+Fazenda Grande I|b|2162|-12893|-38404|11167
+Fazenda|b|4436|-26926|-48652|20566
+Fazenda Grande III|b|2162|-12904|-38395|8749
+Fazenda Grande IV|b|2162|-12910|-38393|7921
+Fazenda Grande|b|3560|-23164|-46978|12837
+Fazenda dos Mineiros|b|3247|-22781|-43039|5881
+Fazendinha|b|303|-35|-51118|6709
+Parque Fazenda Grande|b|3191|-21778|-41313|6372
+Fazenda Santo Antônio|b|4559|-27622|-48639|7631
+Fazendinha|b|2309|-19931|-43905|3628
+Fazenda Velha|b|3933|-25574|-49405|7067
+Fazendinha|b|501|-4875|-43381|3091
+Fazenda São Borja|b|5004|-29792|-51110|2758
+Fazendinha|b|978|-3494|-39587|2714
+Fazenda Militar|b|3331|-23519|-46872|1749
+Parque Fazendinha|b|3191|-21771|-41318|1470
+Fazenda Vitali|b|3115|-19551|-40643|1873
+Fazendinha|b|3266|-22486|-44107|1316
+Fazenda Americana|b|3209|-22649|-43634|1602
+Fazenda Leão|b|5024|-29661|-50979|1604
+Fazenda Conceição|b|3560|-23111|-46835|627
+Fazendinha|b|3260|-22424|-42972|819
+Fazenda da Laje|b|3223|-22212|-42539|775
+Fazenda Morro do Engenho|b|2626|-20097|-44569|972
+Residencial Fazendinha|b|2456|-19485|-42635|420
+Fazenda Bela Vista|b|3223|-22300|-42483|310
+Fazenda Velha|b|3353|-22934|-46664|286
+Fazenda Liberatos|b|2315|-19924|-44213|202
+Fazenda Paraíso|b|2315|-19905|-44242|193
+Fazenda Serrinha|b|2315|-20023|-44197|166
+Fazenda Passos|b|4955|-29669|-50660|336
+Fazenda Serra|b|2315|-19886|-44219|106
+Praia da Fazenda|b|3888|-23359|-44854|150
+Fazenda Barros|b|4657|-29603|-51920|168
+Fazenda Potreiro|b|4463|-26151|-49790|92
+Fazenda da Chácara|b|2626|-20066|-44572|35
+Fazenda Souza|d|4701|-29125|-51016
+Fazenda Fialho|d|5047|-29758|-50877
+Fazenda Nova|d|1492|-8172|-36194
+Fazenda Guandu|d|3097|-20214|-41104
+Fazendinha|d|4221|-25982|-49846
+Fazenda Nova|d|986|-7677|-39236
+Fazenda Velha|d|3398|-23194|-47875
+Fazenda Zandavalli|d|4414|-27072|-52761
+Fazenda São José|d|4912|-29526|-51803
+Fazenda Colorado|d|4778|-28906|-53284
+Fazenda Laranjeiras|d|4871|-28418|-51296
+Fazenda Fialho|d|5020|-29021|-51796
+Fazenda Velha (Capão da Erva)|p|5569|-15731|-47703
+Fazenda Soares|p|882|-4918|-42812
+Fazenda Velha|p|1293|-7296|-35865
+Fazenda Cajazeira|p|1897|-12507|-38100
+Fazenda Velha|p|3033|-19562|-44226
+Fazenda Sucupira|n|5569|-15888|-48005
+Loteamento Fazenda do Jacaré|p|3182|-22635|-44150
+Fazenda Velha|p|2039|-13875|-40186
+Fazenda Dois Rios|p|1954|-16340|-39670
+Fazenda Tamboril|p|1478|-8416|-36964
+Fazenda Nova|p|2000|-11348|-41965
+Fazenda Fundão|p|1883|-14294|-41709
+Fazenda Lajinha|p|1929|-11522|-39299
+Fazenda Pradico|p|1578|-7837|-40138
+Fazendinha|p|476|-2940|-42928
+Fazenda Real|n|882|-5053|-42643
+Fazenda Real|p|292|-1192|-46217
+Fazenda Nova|p|1076|-5413|-36885
+Fazenda Capuava|p|3720|-23138|-47507
+Fazenda Força e Fé|p|613|-4656|-46222
+Fazenda Antas|p|2177|-12461|-39213
+Fazenda Imperial|n|3848|-23570|-47496
+Residencial Fazenda Jequitibá|n|3848|-23574|-47519
+Fazenda Velha|p|659|-2764|-42423
+Fazenda São João|p|1440|-7010|-35245
+Chácaras Fazendão|n|3824|-23103|-45940
+Fazenda Velha|p|1492|-8196|-36193
+Fazenda Velha|p|1396|-7300|-35872
+Fazenda Tauá|p|1919|-12413|-38402
+Fazenda Santa Clara 2|p|1352|-6621|-35110
+Fazenda Alemão|p|177|-3760|-49484
+Fazenda Lopo Canaã|p|3141|-21064|-40891
+Fazenda do Povo|p|1993|-14057|-39713
+Fazenda Santa Cecília|p|1023|-3525|-39078
+Condomínio Fazenda Monte Alegre|n|2663|-21779|-43269
+Fazenda Grande Minas - Marabá|p|2639|-15317|-43342
+Fazenda Nova 1|p|1520|-8232|-37726
+Fazenda Matão do Roberto|p|1748|-10024|-36427
+Fazenda Gavião|p|1653|-9504|-36046
+Fazenda Bonsucesso|p|1930|-12343|-38754
+Fazenda São Marco|i|138|3044|-60485
+Fazenda Cuiabá|n|3610|-23413|-46198
+Fazendinha|p|2096|-12634|-39133
+Fazenda Cadeal Moura|p|1999|-12097|-38756
+Fazenda Lagoa dos Patos|q|2239|-14723|-40733
+Fazenda Oiteiro|q|2239|-14840|-40886
+Fazenda Paciência|p|1934|-12286|-38702
+Fazendinha|p|218|-943|-47735
+Fazenda Santa Tereza|p|1469|-8817|-35477
+Bairro Fazenda Santa Rosa|p|3296|-24458|-48926
+Fazenda Oitizeiro|p|1838|-12378|-38785
+Fazenda Lomba de Baixo|p|1728|-9044|-35354
+Fazenda Novo Santo Antônio|p|968|-5311|-40463
+Fazenda Aya|n|3851|-23610|-46338
+Fazenda Nova|p|594|-3752|-45122
+Fazenda Nova|p|1684|-10055|-36643
+Fazenda Torta|p|2209|-14214|-41337
+Fazenda Pedra Limpa|p|1659|-9670|-36201
+Fazenda Cachoeira|p|2111|-12064|-42779
+Condomínio Fazenda Capim Roxo e Condomínio Sítio Pedra Roxa|n|3229|-22362|-43190
+Fazenda Pedra Grande|p|2362|-21653|-46171
+Fazenda Atalaia|n|3411|-23665|-46912
+Fazendinha|p|1764|-10323|-37587
+Fazenda Novo Achado|p|2113|-10897|-41144
+Fazenda Nova|p|715|-8033|-43017
+Fazenda Atalaia|n|3434|-23661|-46911
+Fazendinha|n|3285|-22726|-47270
+Fazenda Volta|p|1063|-3821|-39493
+Fazendinha|p|1810|-10525|-37384
+Fazenda Cassim|p|3763|-22520|-52892
+Fazenda Santa Mônica|p|3763|-22503|-52875
+Fazendinha|p|3467|-24317|-48620
+Fazenda Espírito Santo|q|3186|-22646|-42086
+Fazenda Larga|a|5569|-15548|-47452
+Fazendinha|n|3759|-22367|-47632
+Fazenda Nova|p|550|-3984|-44958
+Fazenda Nova|p|1831|-11725|-38783
+Fazenda São João|p|2050|-14165|-42225
+Fazenda Jundiá|p|1720|-9301|-35497
+Fazenda|p|188|-955|-48215
+Fazenda São Pedro|i|1990|-14979|-39087
+Fazenda Bela Vista|i|1990|-14964|-39111
+Fazenda Monte Cristo|i|1990|-14982|-39106
+Fazenda Nova|p|1799|-10532|-36669
+Fazendinha|p|1947|-13817|-41748
+Fazenda São João|p|485|-4370|-44965
+Fazenda São Paulo|p|4421|-28245|-48780
+Fazenda Velha|p|2517|-22413|-46076
+Fazenda Campos|p|1407|-7416|-35492
+Fazenda Porta do Céu|p|4027|-22926|-51434
+Fazenda Cangula|q|1834|-12174|-38493
+Fazenda Rio Seco|q|1834|-12182|-38529
+Fazenda Buri|q|1834|-12083|-38426
+Fazenda Catuzinho|q|1834|-12054|-38431
+Fazenda Oiteiro|q|1834|-12177|-38511
+Fazenda Campininha|n|3611|-22262|-47221
+Fazenda Variante|p|4188|-22780|-51349
+Lagoa da Fazenda|p|2760|-15303|-41706
+Loteamento Fazenda MAC|n|3352|-23042|-48499
+Fazenda Saudade|q|3048|-17961|-41284
+Fazenda do Meio|p|816|-10379|-44757
+Fazenda Engenho Velho|n|2902|-19841|-43815
+Fazenda Bom Jardim|p|875|-4984|-41746
+Fazenda Sussuarana|p|1635|-8153|-39422
+Fazenda Itapeva|p|3739|-23017|-47581
+Fazenda Coqueiros|q|2203|-12702|-38391
+Fazenda Arado|q|508|-4715|-44176
+Fazendinha|p|215|-782|-47597
+Fazendinha de Cima|p|1822|-10544|-37092
+Fazendinha|n|3063|-21085|-42970
+Fazenda Nova|p|2054|-13345|-40276
+Condomínio Fazenda da Penhora|n|2626|-20181|-44555
+Fazenda de Baixo|p|1109|-6133|-38428
+Fazenda Cachoeira|i|1622|-7932|-38344
+Fazenda São Vicente|n|3587|-23345|-46634
+da Fazenda Picinguaba|q|3888|-23345|-44839
+Nossa Fazenda|n|2513|-19794|-44146
+Fazenda Velha|n|3311|-23374|-46338
+Fazendinha|i|475|-5673|-45369
+Fazenda Princesa|p|2649|-19213|-44024
+Fazenda São José 1|p|1429|-7246|-35337
+Fazenda Angolana|n|3832|-23585|-47178
+Condomínio Fazenda Real|n|259|-1312|-48204
+Fazenda Lagoa|n|5535|-15912|-48287
+Fazenda Serrazul Santa Maria|n|3540|-23122|-47049
+Residencial Fazenda da Grama|n|3540|-23060|-47081
+Fazenda Trinta Oycos|q|1900|-10548|-40865
+Fazenda Canto|i|1716|-9397|-36586
+Fazenda Canto 2|i|1716|-9396|-36594
+Fazenda Nova 1|p|1689|-9715|-36987
+Fazenda da Ilha|n|3435|-23817|-46787
+Fazenda Batalha|q|1874|-13249|-43421
+Fazenda Campos|q|1874|-13284|-43403
+Fazenda Volta|q|1874|-13279|-43405
+Fazenda Picos|q|2642|-15374|-44947
+Fazenda Canaã|i|1588|-8390|-36770
+Fazenda Várzea Alegre|i|1588|-8286|-36883
+Fazenda Nova|p|1154|-6426|-38331
+Fazenda Sape|q|1892|-13634|-42587
+Fazenda Brejo dos Anjicos|q|2956|-15975|-44783
+Fazendinha|n|3310|-22601|-47128
+Fazenda Paineirão|n|3362|-23359|-47098
+Fazenda Sobradinho (Guaxatuba)|n|3362|-23331|-47111
+Fazenda|p|3520|-24655|-48812
+Condomínio Fazenda Alta Vista / Condomínio Reserva São José|n|3775|-23622|-47549
+Fazendinha dos Pretos|n|3775|-23703|-47538
+Fazenda Silvério|q|3532|-23937|-49285
+Fazendinha do Baz|q|661|-3594|-43702
+Fazenda Santa Justina / Santa Isabel|q|3214|-22938|-44037
+Fazenda Tamaquius|q|1609|-8899|-39905
+Fazenda Santa Clara|n|1480|-8820|-35209
+Fazenda Nova|i|666|-3201|-46036
+Fazenda Nova Canaã Itaita|q|1951|-12305|-37904
+Fazenda Porteiras|q|1951|-11943|-38053
+Fazenda Santa Bárbara|q|616|-3269|-44258
+Fazenda Boa Vista|n|3507|-23367|-47576
+Fazenda do Estado|n|3119|-20365|-41064
+Fazendinha|q|302|-747|-51968
+Fazenda Divisão|i|1618|-8141|-38604
+Fazenda Nova|p|1415|-6449|-38484
+Fazenda Fernando|i|1944|-8567|-39437
+Fazenda Porto da Vila|i|1944|-8544|-39411
+Fazenda Salgado|i|1944|-8543|-39403
+Fazenda São Miguel|i|1944|-8534|-39381
+Fazenda Primavera|q|1944|-8906|-39826
+Fazenda Salão Velho|i|1589|-9099|-38257
+Fazenda Volta|q|1911|-11213|-40113
+Fazenda Seis Irmãos|i|87|-4103|-58932
+Fazendinha|i|87|-4015|-58962
+Residencial Fazenda Santa Maria|n|3412|-21275|-47756
+Fazenda d'Oeste II|n|3299|-23572|-47728
+Fazenda d'Oeste III|n|3299|-23565|-47718
+Fazenda Sumidouro|q|2336|-16331|-44314
+Fazenda Indaiá|n|5480|-14238|-48552
+Fazendinha|i|5282|-12678|-52623
+Fazenda Jiboia 1|i|1496|-8502|-39415
+Fazenda Jiboia 2|i|1496|-8500|-39413
+Fazenda Jiboia 3|i|1496|-8503|-39407
+Fazenda Jiboia 4|i|1496|-8517|-39405
+Fazenda Jiboia 5|i|1496|-8507|-39404
+Fazenda Manguinha|i|1496|-8494|-39403
+Fazenda Bela Vista 1|q|1496|-8503|-39347
+Fazenda Bela Vista 2|q|1496|-8500|-39350
+Fazenda Jatobá 5|q|1496|-8266|-39305
+Fazenda Caatinguinha|q|1496|-8550|-39475
+Fazenda Jatobá 1|q|1496|-8274|-39322
+Fazenda Jatobá 2|q|1496|-8274|-39317
+Fazenda Jatobá 3|q|1496|-8274|-39312
+Fazenda Jatobá 4|q|1496|-8268|-39308
+Fazenda Jatobá 6|q|1496|-8279|-39302
+Fazenda Remanso 2|q|1496|-8575|-39477
+Fazenda Santana|q|1496|-8288|-39486
+Fazenda Cágado 1|i|1528|-8455|-38063
+Fazenda Cágado 2|i|1528|-8459|-38059
+Fazenda Tatu|i|1528|-8465|-38089
+Fazenda Curralinho|i|1528|-8554|-38042
+Fazenda Gravata|i|1528|-8805|-38517
+Fazenda Olho da Agua da Caraiba|i|1528|-8677|-38169
+Fazenda Pai João|i|1528|-8537|-38075
+Fazenda Riacho Negro|i|1528|-8668|-38293
+Condomínio Fazenda Real|n|1381|-7217|-35148
+Loteamento Fazenda Palmares|n|3228|-22453|-43398
+Fazendinhas Pai José|p|2278|-19297|-44189
+Fazenda Mangueira|q|1999|-12011|-38777
+Fazenda Pilar|q|3693|-23812|-47728
+Fazenda Grande|q|1985|-12176|-43219
+Fazenda Sai Cinza|i|210|-6219|-57829
+Fazendinha Kabitutu|i|210|-6628|-57623
+Fazendinha Kabitutu / Fazendinha do Rio Kabitutu|i|210|-6634|-57626
+Fazendinha Rio Tapajós|i|210|-6360|-57866
+Fazenda Figueira|i|5153|-20378|-56173
+Fazenda Morrinho|i|5153|-20295|-56544
+Fazenda|q|536|-2663|-43978
+Fazenda Esperança|q|2310|-19163|-42488
+Fazendinha|q|615|-3511|-42570
+Fazenda Espinheiro|q|1931|-11820|-37659
+Fazenda Fundão|q|1931|-12011|-37730
+Fazenda Pimenteira|q|1931|-11806|-37608
+Fazenda Cipó|q|2634|-19354|-43656
+Fazenda Campos Sítio Leão|q|2114|-14252|-43168
+Fazenda Pinhalzinho|n|3437|-22438|-47220
+Fazenda Nova|a|1162|-5126|-37500
+Fazendinha|q|2100|-10827|-39452
+Fazenda Quiba|q|2100|-10865|-39486
+Fazenda Nova Esperança|n|3398|-23218|-47923
+Fazenda Alegre|q|1958|-10661|-40139
+Fazenda Gado Bravo|q|1958|-10738|-40134
+Fazenda Mulungu|i|1482|-8642|-39053
+Fazenda Curral da Pedra|q|1828|-8632|-39248
+Fazenda Conceição|q|636|-4374|-44688
+Fazenda Velha|q|636|-4365|-44655
+Fazenda Galo|q|602|-2649|-45322
+Fazenda da Cachoeira|q|4925|-31588|-53139
+Fazenda|q|463|-1522|-45104
+Fazenda Cana Brava|q|1932|-14952|-42175
+Fazenda São Simão|n|5545|-18922|-50519
+Fazenda Jatobá|q|2084|-10999|-40538
+Fazenda Palmeira|q|2084|-10957|-40573
+Fazenda Araçá Vermelho|o|5569|-15852|-47587
+Fazenda Cereal Citrus- Fazenda Phytus|o|5569|-15688|-47349
+Fazenda Eneri|o|5569|-15847|-47559
+Fazenda Nova Era|o|5569|-15964|-48090
+Fazenda OK|o|5569|-16015|-47462
+Fazenda Poço Claro|o|5569|-15992|-47512
+Fazenda Santo Antônio|o|5569|-16037|-47449
+Fazenda Santo Antônio (Café sem Troco)|o|5569|-15930|-47601
+Fazenda São José/Curral Queimado|o|5569|-15710|-47368
+Fazenda Uburana _Capão das Cobras|o|5569|-15939|-47532
+Fazenda União|o|5569|-15816|-47619
+Fazenda da Barra|n|3404|-22832|-48101
+Fazenda Sertãozinho|q|2380|-18676|-49627
+Fazenda Brejo do Gama|i|1572|-8308|-38629
+Fazenda Carnaubinha|i|1572|-8271|-38613
+Fazenda Lagoa Grande|i|1572|-8246|-38734
+Fazenda Olho d'Água|i|1572|-8292|-38607
+Fazenda Açude Velho|i|1572|-8258|-38652
+Fazenda Barriguda|i|1572|-8016|-38761
+Fazenda Cachoeira|i|1572|-8148|-38826
+Fazenda Caruru|i|1572|-8170|-38691
+Fazenda Croata|i|1572|-8202|-38802
+Fazenda Sambambira|i|1572|-8269|-38574
+Fazenda Serrotinho|i|1572|-8148|-38697
+Fazenda Terra Nova|i|1572|-8138|-38716
+Fazenda Vertente|i|1572|-8274|-38679
+Fazenda Quixabeira Helena Gomes da Silva|q|1572|-8123|-38727
+Fazenda Itu|q|1126|-5530|-36815
+Fazenda São José|u|3754|-21226|-47701
+Fazenda Caatinguinha 1|q|1577|-8547|-39485
+Fazenda Remanso 3|q|1577|-8569|-39488
+Fazenda Caatinguinha 2|q|1577|-8550|-39482
+Fazenda Remanso|q|1577|-8578|-39480
+Fazenda 13 de Maio|q|578|-2986|-45007
+Fazenda Caraiba|q|2202|-11507|-40210
+Fazenda Boqueirão|i|2972|-14924|-44108
+Fazenda Velha|q|1841|-12793|-41329
+Fazenda Caldeirão|i|1507|-8262|-38712
+Fazenda Sedro|i|1507|-8265|-38703
+Fazenda São Domingo|i|1507|-8399|-38753
+Fazenda Zacarias|i|1507|-8363|-38858
+Fazenda Isidoro|i|1507|-8382|-38736
+Fazenda Oiticica|i|1507|-8292|-38654
+Fazenda Olho Dagua|i|1507|-8389|-38824
+Fazenda Quixaba|i|1507|-8296|-38703
+Fazenda Roca Velha|i|1507|-8391|-38827
+Fazenda Serrotinho|i|1507|-8349|-38781
+Fazenda Zulman|i|1507|-8287|-38665
+Condomínio Fazenda das Roseiras|n|3178|-22295|-43149
+Fazenda Belmonte|n|3178|-22303|-43166
+Fazenda Livramento|q|1082|-5617|-36484
+Fazenda Cruzeiro|q|1851|-12201|-38205
+Fazenda Candeias|q|1846|-12313|-39237
+Fazenda Bela Vista|q|458|-9060|-46172
+Fazenda Minerva|q|1856|-14385|-39515
+Fazenda Nova|n|1713|-9469|-37176
+Fazenda São Pedro|n|3497|-23243|-46150
+Fazenda do Tanque|l|2663|-21700|-43517
+Fazenda Santo Antônio da Laguna|q|5353|-14861|-48872
+Fazenda Retiro|q|2218|-12402|-38621
+Fazenda Victória|n|3719|-23229|-48068
+Fazenda Grande|q|2095|-11878|-43328
+Fazenda Picos|q|2331|-15323|-44759
+Fazenda Lagoa dos Patos e Fazenda Kaagados|q|326|-12626|-46848
+Fazenda Cedro|i|5109|-22206|-56047
+Fazenda Bom Jesus|i|2119|-15449|-39686
+Fazenda Milagrosa|i|2119|-15406|-39729
+Fazenda Monte Alegre|i|2119|-15507|-39730
+Fazenda Selva de Pedra|i|2119|-15417|-39713
+Fazenda Itaipava|q|2248|-18961|-42441
+Fazenda Candembar|q|1914|-11942|-37949
+Condomínio Fazenda das Paineiras Gleba D|n|3804|-21035|-50463
+Fazenda São José|u|3700|-22580|-47682
+Fazenda Imperial|a|508|-4636|-43872
+Fazenda Picada|q|2112|-12042|-38611
+Fazenda Bica|q|2112|-12050|-38607
+Fazenda Mata Escura|q|2112|-12044|-38595
+Fazenda Taperinha|q|2112|-12044|-38602
+Fazenda|q|763|-7739|-41549
+Fazenda Nova|q|763|-7719|-41550
+Fazenda Areia|q|5468|-13310|-47344
+Fazenda Carolina|q|5468|-13260|-47293
+Fazenda São Pedro|q|5468|-13242|-47372
+Fazenda Paraíso|n|2649|-19153|-43977
+Fazenda Iracema|o|3375|-22805|-46912
+Fazenda São José|o|3375|-22875|-46869
+Fazenda das Cabras|o|3375|-22881|-46862
+Fazenda do Meio|q|746|-9432|-42775
+Fazenda do Meio 2|q|746|-9438|-42775
+Fazenda do Meio 3|q|746|-9442|-42779
+Fazenda Jenipapo|o|1696|-9462|-35731
+Fazenda Serra|n|790|-7123|-43866
+Fazenda Coelho|a|749|-6961|-42951
+Fazendinha Águas Claras|l|3033|-19381|-44230
+Fazenda Velha|n|2633|-21340|-44651
+Fazenda Cruzeiro|o|3754|-21319|-47848
+Fazenda Santo Antônio da Boa Vista|o|3754|-21133|-47907
+Condomínio Fazenda Vitória|n|3734|-23232|-48066
+Fazenda Capim Grosso|o|1957|-12093|-38947
+Fazenda Gameleira|o|1957|-12190|-39270
+Fazenda Lagoa Salgada|o|1957|-12097|-38998
+Fazenda Lagoa de Pedra|o|1957|-12089|-38981
+Fazenda Malhada Nova|o|1957|-12072|-38928
+Fazenda Água Grande|o|1957|-12140|-39027
+Fazenda Capim Puba/Sítio Varjão|n|5426|-15701|-49809
+Fazenda Fabiana|a|1821|-10843|-37825
+Recanto Fazenda Nata|o|4102|-23356|-51043
+Fazenda Cachoeira Grandes Baianos|o|3191|-21714|-41616
+Fazenda Terra Branca|n|5529|-14630|-49031
+Fazenda Barra Verde|a|1546|-8969|-37294
+Fazenda Jacu|o|1293|-7279|-35816
+Fazenda Vera Cruz|o|1293|-7273|-35870
+Fazenda Amor|a|1740|-9281|-35666
+Fazenda Palmital|o|5338|-16289|-48787
+Fazenda Pedrinhas|o|1590|-9355|-40364
+Fazenda Brejo Lucaia|o|2239|-14746|-40604
+Fazenda de Cima|l|1784|-10868|-37792
+Fazenda Riacho|u|2793|-17475|-46732
+Fazenda Aleluia|o|3452|-20529|-47492
+Fazenda Amapá|o|3452|-20457|-47372
+Fazenda Santa Maria|o|3452|-20652|-47396
+Fazenda São Manuel|o|3452|-20640|-47368
+Fazenda Caraça|o|3066|-19327|-47887
+Fazenda Partezam|o|3066|-19358|-48086
+Fazenda Santo Ângelo|o|3066|-19524|-47935
+Fazenda São Judas|o|3066|-19476|-47890
+Fazenda Urca|o|3066|-19571|-48015
+Loteamento Fazendinha|o|3066|-19116|-47901
+Fazenda Serrador|a|2540|-16500|-43541
+Fazenda São José Lodo|o|1897|-12483|-38095
+Fazenda Dois Irmãos|u|5466|-17773|-52796
+Fazenda Cutia|a|703|-3157|-41888
+Fazenda Santa Bárbara|o|3813|-22092|-47975
+Fazenda Santa Cruz|o|3813|-21966|-47821
+Fazenda Santa Lúcia|o|3813|-22120|-47824
+Fazenda Santo Antônio|o|3813|-22073|-48022
+Fazenda Altaneira|o|2044|-9590|-40383
+Fazenda Baraúna|o|2044|-9328|-40000
+Fazenda Boqueirão|o|2044|-9377|-40292
+Fazenda Maria|o|2044|-9395|-40357
+Fazenda Sobradinho|o|2044|-9721|-40579
+Fazenda Special Fruit|o|2044|-9405|-40354
+Fazenda Tanque Novo|o|2044|-9507|-39960
+Fazenda Fortaleza|o|3303|-21877|-48013
+Fazenda União|u|5393|-16303|-47627
+Assentamento Fazenda São Geraldo|a|2016|-16989|-40477
+Fazenda do Estado|o|3593|-22005|-49922
+Fazenda do Estado I|o|3593|-22002|-49916
+Fazenda Alceu Falchetti|o|5520|-17609|-50867
+Fazenda Grife|o|5520|-17887|-51067
+Fazenda Sete Léguas|o|5520|-18016|-51152
+Fazenda Três Rios|o|5520|-17638|-51051
+Bairro Fazenda Paraná III|o|2490|-19939|-44939
+Chácaras Fazenda Boa Vista|o|2490|-20159|-44982
+Chácaras Fazenda Cachoeirinha|o|2490|-20096|-44951
+Chácaras Fazenda Córrego Sujo e Barra|o|2490|-20096|-44888
+Fazenda da Usina|o|2490|-20079|-45068
+Fazenda do Moinho - Inagro|u|2819|-19735|-44028
+Fazenda Crispim|a|1873|-12967|-40532
+Fazenda Polinésia|a|1873|-12600|-40701
+Fazenda Reunida Cambuí|a|1873|-12736|-40801
+Fazendas Reunidas Santa Fé|a|1873|-12823|-40900
+Fazenda Papagaio|a|2191|-11684|-38558
+Fazendinha|a|1793|-10409|-36616
+Fazenda Gransafra|o|5457|-16530|-47953
+Fazenda Palma|o|5457|-16191|-48097
+Fazenda Pamnplona|o|5457|-16513|-47934
+Fazenda Alegre|o|1057|-3639|-40285
+Fazenda Alegre II|o|1057|-3629|-40285
+Fazenda Bonfim|o|1057|-3759|-40378
+Fazenda Timbaúba|o|1057|-3775|-40038
+Fazenda Timbaúba Dois|o|1057|-3775|-40038
+Fazenda Água Doce I|o|1057|-3789|-40023
+Fazenda Campinhos|l|2175|-12432|-38816
+Fazenda Boa Vista|u|3058|-21401|-45521
+Fazenda Triângulo|u|5275|-15179|-59176
+Fazenda Farol|o|3759|-22464|-47652
+Fazenda Velha|o|3759|-22455|-47626
+Fazenda Jacaju|u|918|-4591|-38187
+Fazenda Pimenteira Sede|u|918|-4559|-38062
+Fazenda Pimenteira Sede II|u|918|-4560|-38075
+Fazenda Serra Grande|a|1936|-13762|-44102
+Fazenda Morro Grande|o|3112|-20778|-41138
+Fazenda Belém|o|2003|-14833|-39400
+Fazenda Boa Sentença|o|2003|-14807|-39368
+Fazenda Luz Divina|o|2003|-14749|-39291
+Fazenda Patricia|o|2003|-14840|-39286
+Fazenda Sobrado|u|3386|-23020|-47456
+Fazenda Rincão Comprido|o|4046|-25364|-51742
+Fazenda Santa Rita|o|4046|-25413|-51654
+Fazenda Cuita|o|1990|-15029|-39112
+Fazenda Santa Fátima|o|1990|-14825|-39185
+Fazenda Terra Nova|o|1990|-14730|-39155
+Fazenda Santa Rosa|o|3353|-23016|-46574
+Fazenda Boa Esperança|o|3139|-19466|-40176
+Fazenda Lagoa das Palminhas|o|3139|-19417|-40188
+Fazenda Luzitânia|o|3139|-19454|-39953
+Fazenda Maria Bonita|o|3139|-19483|-39926
+Fazenda Paraíso|o|3139|-19452|-39902
+Fazenda Santa Fé|o|3139|-19383|-40142
+Fazenda São José|o|3139|-19442|-39922
+Fazenda São Luiz|o|3139|-19459|-39871
+Fazenda São Pedro|o|3139|-19355|-39884
+Fazenda Três Lagoas.|o|3139|-19292|-40169
+Fazenda Mato Grosso|o|2581|-20050|-44077
+Fazenda Almas|a|2009|-10874|-42246
+Fazenda Aleixo|o|2848|-21722|-46523
+Fazenda Aparecida|o|2848|-21688|-46544
+Fazenda Barreiro|o|2848|-21744|-46556
+Fazenda Boa Vista|o|2848|-21720|-46489
+Fazenda Chiqueirão|o|2848|-21798|-46644
+Fazenda Cocal|o|2848|-21869|-46656
+Fazenda Curitiba|o|2848|-21710|-46518
+Fazenda Espírito Santo|o|2848|-21703|-46560
+Fazenda Lambari|o|2848|-21719|-46574
+Fazenda Laranjal|o|2848|-21751|-46618
+Fazenda Osório|o|2848|-21765|-46609
+Fazenda Santa Clara|o|2848|-21691|-46551
+Fazenda Santa Maria|o|2848|-21737|-46567
+Fazenda Santa Marina|o|2848|-21716|-46602
+Fazenda Santo Aleixo|o|2848|-21737|-46536
+Fazenda São Francisco|o|2848|-21716|-46530
+Fazenda da Mata|o|2848|-21667|-46547
+Fazenda Ceal|o|1865|-12069|-45590
+Fazenda Chapadão|o|1865|-11978|-46213
+Fazenda Morena|o|1865|-11767|-45726
+Fazenda Passo Fundo|o|1865|-11861|-46245
+Fazenda Rio de Janeiro|o|1865|-11893|-46016
+Fazenda Santa Paula|o|1865|-12142|-45479
+Fazenda Santo Antônio|o|1865|-11713|-45980
+Fazenda Monte Alegre|o|817|-3064|-41828
+Fazenda Floresta do Alto|o|3522|-23669|-48005
+Fazenda Vista Alegre|o|3522|-23488|-48116
+Fazenda do Rodeio|o|3522|-23644|-48272
+Fazendinha|o|3933|-25663|-49376
+Fazenda Riacho Magro|o|501|-4996|-43043
+Fazenda Rio Largo|o|501|-5194|-43604
+Fazenda Grande|o|2857|-22323|-45944
+Fazenda Jacaraúna|o|1416|-6980|-35017
+Fazenda Planalto 1|o|1416|-7048|-34985
+Fazenda Planalto 2|o|1416|-7066|-34984
+Fazenda Cabeceira|o|1834|-11943|-38414
+Fazenda Camboata|o|1834|-12225|-38489
+Fazenda Espinho|o|1834|-12218|-38476
+Fazenda Espuma|o|1834|-12081|-38347
+Fazenda Oriçanga|o|3611|-22284|-47052
+Fazenda Santa Eliza|o|3611|-22136|-47003
+Fazenda Persico|u|1609|-9040|-40011
+Fazenda Mandaguari|o|5555|-16681|-49686
+Fazenda Feliz|a|2493|-15772|-41089
+Fazenda Serra|a|765|-7418|-42913
+Fazenda Serramar|o|3387|-23650|-45471
+Fazenda Santa Helena|u|3557|-20970|-49765
+Fazenda Carnaubau|o|978|-3197|-39598
+Fazenda Carnaubau I|o|978|-3197|-39595
+Fazendinha|o|3237|-22412|-44551
+Fazenda dos Prazeres|o|5025|-29827|-51079
+Fazenda Bento Moreira|u|1724|-9663|-36083
+Fazenda Colorado|o|3304|-22279|-47423
+Fazenda Morro Azul|o|3304|-22238|-47284
+Fazenda Riachuelo|o|3304|-22263|-47253
+Fazenda Santa Cruz|o|3304|-22277|-47310
+Fazenda São José|o|3304|-22233|-47270
+Fazenda Terra Nova|o|3304|-22231|-47300
+Fazenda Cricaré|o|3164|-18551|-40030
+Condomínio Fazenda Real Residence|l|1781|-11269|-37280
+Fazenda Nova|a|2195|-14520|-43062
+Fazenda Experimental|o|3843|-21162|-48091
+Fazenda Nossa Senhora da Conceição|o|3843|-21176|-47932
+Fazenda Nossa Senhora do Carmo|u|5125|-18731|-52602
+Fazenda Cobra Verde|o|3115|-19551|-40399
+Fazenda da Pedra|o|2304|-21303|-43658
+Fazenda das Flores|o|2304|-21296|-43713
+Fazenda São Vicente - Núcleo|u|3708|-21049|-48158
+Fazenda Ibicatu|o|3329|-20557|-48473
+Fazenda Ouro Branco|o|3329|-20343|-48580
+Fazenda Barreiro|o|5381|-17905|-47648
+Fazenda Ponte São Marcos|o|5381|-17883|-47645
+Fazenda Água Branca|o|3340|-21250|-50376
+Fazenda Sete de Setembro|u|5183|-13880|-52414
+Fazenda Limão da Bahia|o|1954|-16269|-39492
+Fazenda Belo Horizonte|u|1664|-9804|-36340
+Fazenda Santa Clara|u|582|-5353|-43837
+Fazenda Agronol|o|2061|-11960|-45736
+Fazenda Lagoa Vermelha|u|1740|-9342|-35630
+Fazenda Quilombo|o|2604|-19646|-43135
+Fazenda Nova|o|508|-4695|-43797
+Fazenda Rio Formoso|o|5309|-14605|-58005
+Fazenda Alegre|o|3963|-23083|-51308
+Fazenda Senhor Jesus|o|2680|-21196|-45037
+Fazenda Palmares|u|3785|-21785|-47263
+Fazenda Santa Ana|o|1|-9865|-62672
+Fazenda Santa Maria|o|5370|-17513|-48636
+Fazenda Boa Vista|o|995|-4041|-38745
+Chácaras Fazenda Rio Turvo|o|3657|-22935|-49881
+Fazenda Bela Vista|o|3657|-22975|-49820
+Fazenda Bom Jesus|o|3657|-23046|-49854
+Fazenda Lajeadinho|o|3657|-23021|-49826
+Fazenda Grande|o|1784|-10940|-37630
+Fazenda Pitombeira|a|704|-5265|-41313
+Fazenda Oásis|u|1961|-11040|-45517
+Fazenda Cresciumal|o|3568|-22164|-47286
+Fazenda Empyreo|o|3568|-22237|-47397
+Fazenda Retiro|o|3568|-22120|-47221
+Fazenda Jotabasso|o|5164|-22438|-55535
+Fazenda Alegre|o|1622|-7933|-38236
+Fazenda Angico|o|1622|-7998|-38353
+Fazenda Icós|o|1622|-8008|-38235
+Fazenda Juazeiro|o|1622|-7992|-38186
+Fazenda Mandante|o|1622|-7943|-38491
+Fazenda Nova|o|1622|-7917|-38236
+Fazenda Salgadinho|o|1622|-8030|-38397
+Fazenda Tapera|o|1622|-7967|-38181
+Fazenda Veneza|o|1622|-8004|-38445
+Fazenda Primavera|o|5281|-15257|-54142
+Fazenda Brpec|u|5153|-19868|-56984
+Fazenda Cone|o|1732|-9478|-35880
+Fazenda Riachão|o|1732|-9481|-35865
+Fazenda Araucárias|o|3318|-22982|-48826
+Fazenda Nova Sião|o|3318|-22958|-48865
+Fazenda Santa Fé|o|3318|-22920|-48883
+Fazenda Santa Tereza|o|3318|-23138|-48970
+Fazenda São Gonçalo|o|3318|-22905|-48878
+Fazenda Paraisinho|o|3815|-22085|-46745
+Fazenda Picadão|o|3815|-22076|-46838
+Fazenda Santa Mariana|o|3815|-21990|-46851
+Fazenda Esmeralda|o|3612|-22545|-46958
+Povoado Fazenda da Ponte|o|2513|-19871|-44359
+Fazenda Capoeira|o|1969|-14157|-42666
+Fazenda Pau de Colher|o|1969|-14237|-42820
+Fazenda Primavera|u|1744|-9588|-35875
+Fazenda Campos|l|1838|-12418|-38785
+Fazenda Capelinha|o|3523|-23755|-48797
+Fazenda Palmeiras|o|3523|-23959|-48990
+Fazenda São Bento|o|3523|-23647|-48814
+Fazenda São Marcos|o|3523|-23920|-48792
+Fazenda São Sebastião|o|183|-6704|-49741
+Fazenda Santa Helena|o|5201|-16234|-57991
+Fazenda São José|o|5201|-16180|-58587
+Fazenda Buriti|o|3069|-16355|-47219
+Fazenda Capão da Estrada|o|3069|-16615|-47171
+Fazenda Engenho|o|3069|-16519|-47096
+Fazenda Guaribas|o|3069|-16582|-47093
+Fazenda Lagoa Azul|o|3069|-16536|-47299
+Fazenda Canadá|o|1039|-4903|-39009
+Fazenda Papagaio|o|1064|-3755|-41129
+Fazenda Papagaio I|o|1064|-3757|-41126
+Fazenda Carimbamba|o|3573|-22891|-45039
+Fazenda Feijão|a|1180|-5583|-36383
+Fazenda Combucas|o|2034|-11328|-40178
+Fazenda Jose Domingos|o|2034|-11010|-40581
+Fazenda Rancho Alegre|o|2034|-11128|-40569
+Fazenda Cambito|o|1041|-5350|-39589
+Fazenda Canafístula Velha|o|1041|-5005|-39346
+Fazenda Castelo I|o|1041|-5314|-39470
+Fazenda Forquilha|o|1041|-5301|-39544
+Fazenda Forquilha I|o|1041|-5303|-39546
+Fazenda Jardim I|o|1041|-5345|-39581
+Fazenda Jardim II|o|1041|-5350|-39587
+Fazenda Jardim III|o|1041|-5352|-39586
+Fazenda Posto Agropecuário|o|1041|-5201|-39334
+Fazenda São Cristóvão|o|1041|-5098|-39547
+Fazenda Várzea de Cima|o|1041|-5265|-39601
+Fazenda Várzea de Cima I|o|1041|-5274|-39601
+Fazenda Várzea de Cima II|o|1041|-5276|-39601
+Fazenda Várzea de Cima III|o|1041|-5275|-39598
+Fazenda Amparo|o|2201|-11706|-39054
+Fazenda Andre|o|2201|-11694|-39053
+Fazenda Barro|o|2201|-11608|-39005
+Fazenda Campo Limpo|o|2201|-11606|-38997
+Fazenda Capoeira|o|2201|-11727|-39071
+Fazenda Casa Nova|o|2201|-11714|-39074
+Fazenda Contenda|o|2201|-11586|-39008
+Fazenda Ipueira|o|2201|-11567|-39025
+Fazenda Juremeira|o|2201|-11634|-39025
+Fazenda Macario|o|2201|-11561|-38982
+Fazenda Matão|o|2201|-11800|-39012
+Fazenda Retirada|o|2201|-11621|-39039
+Fazenda Saquinho|o|2201|-11610|-39049
+Fazenda Serra|o|2201|-11647|-39146
+Fazenda Veludo|o|2201|-11595|-39005
+Fazenda Belém|u|965|-4761|-37476
+Fazenda Mangueira|o|5418|-16497|-49570
+Fazenda Mateiro|o|5418|-16499|-49583
+Fazenda Brasil|a|1868|-14759|-39491
+Fazenda Cambuhy|o|3596|-21599|-48484
+Fazenda Santa Matilde|o|3596|-21522|-48471
+Fazenda Lagoa|o|940|-4973|-40797
+Fazenda Queimada Macedônia|o|2000|-11273|-41785
+Fazenda Mato Seco|o|5416|-15326|-49354
+Fazenda Monte Blanco|o|3335|-20987|-48593
+Fazenda Barro|o|2196|-10506|-40188
+Fazenda Garrote|o|2196|-10450|-40038
+Fazenda Tapuia|o|2196|-10372|-40081
+Fazenda Teiú|o|2196|-10506|-40105
+Fazenda Bonitinho|o|924|-4447|-39422
+Fazenda Bonitinho II|o|924|-4449|-39427
+Fazenda Cruz|o|924|-4315|-39420
+Fazenda Lajes|o|924|-4647|-39392
+Fazenda Monte Sião|l|2737|-18743|-48886
+Fazenda Agrobras|o|1916|-9322|-40808
+Fazenda Baraúna|o|1916|-9332|-41134
+Fazenda Nova Geração|o|5466|-18288|-53096
+Fazenda São Luís|o|3540|-23106|-47079
+Fazenda Cajazeiras|o|1946|-12609|-38264
+Fazenda da Paz|o|1946|-12541|-38370
+Fazenda Baixa do Umbuzeiro|o|1900|-10484|-40512
+Fazenda Baixão|o|1900|-10492|-40562
+Fazenda Chiqueiro|o|1900|-10535|-40480
+Fazenda Gameleira|o|1900|-10382|-40794
+Fazenda Macambira|o|1900|-10495|-40436
+Fazenda Nova|o|1900|-10383|-40547
+Fazenda Olho d'Água do Almeida 2|o|1900|-10596|-40904
+Fazenda Salitre|o|1900|-10397|-40811
+Fazenda Tanque|o|1900|-10393|-40948
+Fazenda Madeira|o|1905|-12745|-38474
+Fazenda Arecife|o|1883|-14300|-41737
+Fazenda Bernardo Jose|o|1883|-14035|-41679
+Fazenda Burro Morto|o|1883|-14205|-41972
+Fazenda Campo Seco 1|o|1883|-14263|-41711
+Fazenda Curralinho|o|1883|-14059|-41395
+Fazenda Espinheiro|o|1883|-14281|-41757
+Fazenda Estoque|o|1883|-14160|-41851
+Fazenda Jatobá|o|1883|-14260|-41680
+Fazenda Lagoa Preta|o|1883|-14135|-41683
+Fazenda Lagoa do Arroz|o|1883|-14161|-41667
+Fazenda Lagoa do Mourão|o|1883|-14108|-41797
+Fazenda Mulungu|o|1883|-14064|-41732
+Fazenda Nova|o|1883|-14287|-41751
+Fazenda Tibiraba|o|1883|-14354|-41565
+Fazenda Três Lagoas|o|1883|-14133|-41665
+Fazenda da Serra|a|775|-4880|-41621
+Fazenda Pau-Sangue|o|1716|-9363|-36548
+Fazenda Pau-Sangue 2|o|1716|-9368|-36542
+Fazenda Santa Rita|o|3543|-21217|-48210
+Fazenda Amorosa|o|1929|-11546|-39191
+Fazenda Balaio|o|1929|-11520|-39186
+Fazenda Barrocão|o|1929|-11593|-39240
+Fazenda Boa Vista|o|1929|-11652|-39174
+Fazenda Bonfim|o|1929|-11592|-39287
+Fazenda Caldeirão|o|1929|-11521|-39325
+Fazenda Correia 1|o|1929|-11581|-39241
+Fazenda Fundo|o|1929|-11602|-39226
+Fazenda Gangorra 1|o|1929|-11619|-39251
+Fazenda Lagoa Ferrada|o|1929|-11693|-39221
+Fazenda Laranjeira|o|1929|-11608|-39221
+Fazenda Malhadinha|o|1929|-11590|-39212
+Fazenda Mateus|o|1929|-11496|-39306
+Fazenda Olaria|o|1929|-11567|-39209
+Fazenda Olho d'Água|o|1929|-11577|-39217
+Fazenda Pedras|o|1929|-11634|-39263
+Fazenda Quixaba|o|1929|-11582|-39327
+Fazenda Tanque Novo|o|1929|-11603|-39295
+Fazenda Tanque da Laje|o|1929|-11601|-39264
+Fazenda Tiririca|o|1929|-11522|-39312
+Fazenda Velha|o|2534|-20577|-45386
+Fazenda Bocaina|o|3288|-22665|-46835
+Fazenda Nova Cintra|o|3288|-22616|-46859
+Fazenda Santa Maria|o|3288|-22618|-46824
+Fazenda São José|o|3288|-22550|-46809
+Fazenda da Palmeira|o|3288|-22653|-46838
+Fazenda Fortaleza|o|3609|-21445|-46823
+Fazenda Morro Azul|o|3609|-21462|-46841
+Fazenda Serra|o|3609|-21587|-46970
+Fazenda São Bento|o|3609|-21428|-46833
+Fazenda Tokio|o|3435|-23924|-46826
+Fazenda Quincas|o|1874|-13360|-43280
+Fazenda Boa Vista|o|3569|-22559|-48692
+Fazenda Bom Jardim|o|3569|-22542|-48863
+Fazenda Santa Rita|o|3569|-22528|-48836
+Fazenda Atlantica|o|2020|-15261|-40034
+Fazenda Boa Esperança 1|o|1578|-7755|-40178
+Fazenda Boa Esperança 2|o|1578|-7759|-40179
+Fazenda Caraíbas|o|1578|-7977|-40121
+Fazenda Jatobá|o|1578|-7802|-40168
+Fazenda Patos|o|1578|-7956|-40079
+Fazenda Pedra Branca|o|1578|-8122|-39937
+Fazenda Poço da Cruz|o|1578|-8074|-40112
+Fazenda Solta|o|1578|-7911|-40049
+Fazenda Figueiredo|o|5393|-16888|-47567
+Fazenda Larga Grande|o|5393|-16349|-47547
+Fazenda Matão Henrique Cenci|o|5393|-16255|-47502
+Fazenda Promóteres|o|2642|-15008|-45230
+Fazenda Planaltos Boreasa|u|828|-6540|-40801
+Fazenda Quadros|o|4864|-29824|-51472
+Fazenda Benson|o|3607|-20897|-49523
+Fazenda Boa Vista|o|1588|-8398|-36726
+Fazenda Baixa do Curral|o|1953|-10340|-38656
+Fazenda Caboré|o|1953|-10567|-38741
+Fazenda Cambirimba|o|1953|-10436|-38632
+Fazenda General|o|1953|-10575|-38954
+Fazenda Limoeiro|o|1953|-10584|-39111
+Fazenda Santo Antonio|o|1953|-10393|-39051
+Fazenda Tucucuru|o|1953|-10522|-38908
+Fazenda Dois Irmãos|o|1700|-9663|-35945
+Fazenda Horizonte|o|1700|-9657|-36016
+Fazenda Santa Helena|o|1700|-9672|-35981
+Fazenda São Vicente de Paula|o|1700|-9689|-35997
+Fazenda Jurema|o|1065|-3335|-39206
+Fazenda Palmeira|o|3744|-24506|-47685
+Fazenda Laranjeira|o|2012|-17120|-39950
+Fazenda Pedra Grande|o|2012|-16916|-39658
+Fazenda Reunidas São João|o|2012|-16892|-39497
+Fazenda Santa Clara|o|2012|-16897|-39615
+Fazenda Guanabara|o|3290|-20812|-51259
+Fazenda Progresso|o|3290|-21060|-51405
+Fazenda Caboge|o|1750|-9173|-36068
+Fazenda Canaã|o|1750|-9173|-36048
+Fazenda Santo Antônio da Lavagem|o|1750|-9142|-36083
+Fazenda Timbó|o|1750|-9187|-36122
+Fazenda do Matão|o|2523|-22844|-46358
+Fazenda Santa Gabriela|o|3333|-20747|-47523
+Fazenda Alegria|o|2851|-20393|-42941
+Fazenda Esperança|o|2851|-20392|-42861
+Fazenda Estiva|o|2851|-20414|-42868
+Fazenda Nossa Senhora da Conceição|o|2851|-20356|-42800
+Fazenda Cagado de Dentro|o|1994|-12153|-39823
+Fazenda Caroucha|o|1994|-12064|-39510
+Fazenda Jiqui|o|1994|-12236|-39430
+Núcleo da Fazenda Maratá|o|613|-4319|-46231
+Fazenda Esperança 2|l|1705|-9361|-35837
+Fazenda Boa Vista|u|1705|-9291|-35807
+Fazenda Porangaí|o|294|-6607|-49363
+Fazenda Santa Rosa|o|294|-7035|-50092
+Fazenda Aurora 1|o|2175|-12401|-38816
+Fazenda Bangala|o|2175|-12495|-38691
+Fazenda Horizonte|o|2175|-12375|-38823
+Fazenda Jenipapo|o|2175|-12429|-38840
+Fazenda Pedra|o|2175|-12373|-38831
+Fazenda Pitanga|o|2175|-12533|-38807
+Fazenda Serra d'Água|o|2175|-12543|-38819
+Fazenda Subae|o|2175|-12520|-38738
+Fazenda Vargem|o|2175|-12409|-38814
+Fazenda Gameleira|l|1842|-10337|-39824
+Fazenda Experimental de Três Pontas|o|3058|-21340|-45482
+Fazenda Baculere|o|3649|-20574|-48866
+Fazenda Antas|o|2153|-10754|-38395
+Fazenda Aracaju|o|2153|-10782|-38541
+Fazenda Barreira Grande|o|2153|-10702|-38391
+Fazenda Cajarana|o|2153|-10850|-38441
+Fazenda Contendas|o|2153|-10672|-38420
+Fazenda Curralinho|o|2153|-10879|-38483
+Fazenda Logrador 2|o|2153|-10779|-38434
+Fazenda Maravilha|o|2153|-10783|-38460
+Fazenda Mulungu|o|2153|-10781|-38478
+Fazenda Olho d'Água|o|2153|-10900|-38536
+Fazenda Pau Ferro|o|2153|-10658|-38380
+Fazenda Poço das Varas|o|2153|-10718|-38401
+Fazenda Sapé 2|o|2153|-10674|-38382
+Fazenda Tanque Novo|o|2153|-10878|-38460
+Fazenda Umbuzeiro|o|2153|-10702|-38568
+Fazenda Urtiga|o|2153|-10796|-38482
+Fazenda Murici|o|918|-4402|-38211
+Fazenda Caboclo|o|2177|-12488|-39263
+Fazenda Paulista|o|2177|-12484|-39256
+Fazenda Pereira|o|2177|-12497|-39233
+Fazenda Várzea Suja|o|2177|-12480|-39257
+Fazenda Várzea da Casa|o|2177|-12471|-39241
+Fazenda Pantanal II|u|5386|-18647|-52676
+Fazenda Passagem de Areira|o|1892|-13899|-42327
+Fazenda Bebedouro|a|2720|-19234|-46041
+Fazendinha|o|3692|-23669|-47416
+Fazenda Miranda|o|2669|-20122|-45450
+Fazenda Ribeirão|o|2956|-16066|-44518
+Loteamento Fazenda Valentim|o|5432|-16430|-49451
+Loteamento Fazendas Guerreiro|o|5432|-16425|-49459
+Fazenda Nova|o|1860|-10863|-42954
+Fazenda Saco|o|1860|-10587|-42680
+Fazenda Moreno|o|1440|-7067|-35161
+Fazenda Pires|o|4907|-29668|-50818
+Fazenda Bom Jardim|o|3822|-21684|-46875
+Fazenda Santa Maria Torre|o|3822|-21696|-46862
+Fazenda Santa Maria do Rio Pardo|o|3822|-21634|-46982
+Fazenda São José da Barra|o|3822|-21686|-46980
+Fazenda Vila Maria|o|3822|-21627|-46850
+Fazenda dos Carneiros|o|3822|-21590|-46771
+Fazenda Conceição|o|1741|-9764|-36138
+Fazenda Furado|o|1741|-9767|-36158
+Fazenda Marcação|o|1741|-9854|-36158
+Fazenda Santa Isabel|o|1741|-9730|-36196
+Fazenda Santo Antônio|o|1741|-9841|-36164
+Fazenda Vaca Branca|o|5155|-23069|-53815
+Fazenda Munduri|a|1979|-12644|-40855
+Fazenda Adriana|u|5187|-16842|-53837
+Fazenda Monte Alto|o|2569|-21236|-46668
+Fazenda São Joaquim|o|2569|-21360|-46724
+Fazenda Viradouro|o|2569|-21236|-46650
+Fazenda São Vicente|o|1675|-9338|-38040
+Fazenda Periperi|u|1720|-9244|-35568
+Fazenda Nova|o|920|-5007|-39937
+Fazenda Bom Jardim|o|1673|-10138|-36235
+Fazenda Bonfim|o|1673|-10102|-36284
+Fazenda Imaculada Conceição|o|1673|-10144|-36214
+Fazenda Imburi|o|1673|-10085|-36279
+Fazenda Padre Cícero|o|1673|-10143|-36231
+Fazenda São Luiz|o|1673|-10135|-36255
+Fazenda Milhã|o|3386|-23042|-47475
+Fazenda Monte Alegre|o|3386|-22926|-47405
+Fazenda do Ouro|o|1613|-8387|-36404
+Fazenda Boqueirão do Flecha|o|2220|-11034|-38660
+Fazenda Caminho Velho|o|2220|-11126|-38583
+Fazenda Campinhos|o|2220|-10968|-38754
+Fazenda Casa Nova|o|2220|-11041|-38972
+Fazenda Guanabara|o|2220|-10832|-38812
+Fazenda Lavador|o|2220|-11136|-38577
+Fazenda Massape|o|2220|-11081|-38640
+Fazenda Novo Horizonte|o|2220|-10841|-38858
+Fazenda Outeiro|o|2220|-11303|-38812
+Fazenda Pai Miguel|o|2220|-11129|-38780
+Fazenda Pedras|o|2220|-11088|-38875
+Fazenda Pedrosa|o|2220|-11009|-39094
+Fazenda Salgado|o|2220|-10985|-38976
+Fazenda Santa Virgínia|o|2220|-11160|-38856
+Fazenda Boqueirão|o|2134|-14456|-40206
+Fazenda Riacho do Boi|o|1852|-11244|-38901
+Sítio Fazendinha|o|1051|-4056|-40940
+Fazenda Arsuaris|o|1919|-12350|-38453
+Fazenda Aruaris|o|1919|-12350|-38456
+Fazenda Bacalhau|o|1919|-12318|-38442
+Fazenda Baixa Funda|o|1919|-12406|-38514
+Fazenda Baixão|o|1919|-12409|-38412
+Fazenda Brocoto|o|1919|-12412|-38488
+Fazenda Janaina|o|1919|-12256|-38397
+Fazenda Macacos|o|1919|-12291|-38290
+Fazenda Maracangalha|o|1919|-12343|-38330
+Fazenda Panelas|o|1919|-12304|-38456
+Fazenda Uruba|o|1919|-12263|-38447
+Fazenda Varões|o|1919|-12316|-38508
+Fazenda Santa Cecília|o|3819|-20518|-47973
+Fazenda São Francisco|o|686|-4071|-42494
+Fazenda Alagadiço|o|2086|-10331|-39407
+Fazenda Boqueirão|o|2086|-10320|-39291
+Fazenda Calunga|o|2086|-10276|-39493
+Fazenda Coiqui|o|2086|-10411|-39334
+Fazenda Contendas|o|2086|-10461|-39161
+Fazenda Frutuoso|o|2086|-10599|-39345
+Fazenda Ipoeira|o|2086|-10289|-39539
+Fazenda Itapororoca|o|2086|-10486|-39487
+Fazenda Lagoa Formosa|o|2086|-10201|-39507
+Fazenda Lagoa Grande|o|2086|-10447|-39554
+Fazenda Lagoa das Pedras|o|2086|-10627|-39350
+Fazenda Lagoa do Fonseca|o|2086|-10447|-39419
+Fazenda Lagoinha|o|2086|-10468|-39391
+Fazenda Pedra d'Água|o|2086|-10363|-39436
+Fazenda Serra da Bahia|o|2086|-10408|-39267
+Fazenda Terra Rica|o|2086|-10450|-39262
+Fazenda Tigre|o|2086|-10204|-39461
+Fazenda Toca|o|2086|-10448|-39570
+Fazenda Velha|o|2086|-10430|-39359
+Fazenda Taquarinha|u|2739|-21364|-46243
+Fazenda Paraíso|o|977|-3792|-39449
+Fazenda Filadélfia|o|2655|-17306|-46282
+Fazenda Brejinhos|o|2194|-12345|-41754
+Fazenda Malhada|o|2194|-12467|-41743
+Fazenda Santana|o|5111|-19710|-55413
+Fazenda Cocaes|o|3786|-22842|-49502
+Fazenda Jamaica|o|3786|-22851|-49705
+Fazenda São Vicente|o|3786|-22904|-49671
+Fazenda Barriguda|o|1735|-9427|-37247
+Fazenda Santa Clara|o|1352|-6616|-35097
+Fazenda Barreiro|o|2060|-14030|-42037
+Fazenda Campos|o|2060|-13939|-41868
+Fazenda Morrinhos|o|2060|-13726|-41808
+Fazenda Nova|o|2060|-13916|-41863
+Fazenda Figueira|o|3841|-21238|-47640
+Fazenda Frutal|o|4245|-23148|-50221
+Fazenda Izabel|o|3996|-23213|-50606
+Fazenda Juerana|o|2237|-12951|-38659
+Fazenda Brasil|o|3532|-24036|-49243
+Fazenda Zorem|o|3684|-22771|-46858
+Fazenda Santa Maria|l|4027|-22841|-51372
+Fazenda Santa Rosa|o|971|-4414|-40669
+Fazenda Santo André|o|3457|-22113|-49606
+Fazenda Campos|o|2189|-12492|-38522
+Fazenda Espírito Santo do Carmo|o|2189|-12468|-38486
+Fazenda Nossa Senhora do Carmo|o|2189|-12465|-38474
+Fazenda Primavera|o|2189|-12572|-38538
+Fazenda Saco|o|2189|-12571|-38466
+Fazenda Timbó|o|2189|-12432|-38399
+Fazenda Curral Novo|o|1609|-8873|-39925
+Fazenda Jenipapo|o|1609|-9012|-39949
+Fazenda Florada da Serra|o|2271|-21996|-46573
+Fazenda São Benedito|o|2271|-22001|-46536
+Fazenda Santana|o|2938|-22251|-45633
+Fazenda Santo Antônio|o|2938|-22235|-45555
+Fazenda São Benedito|o|2938|-22290|-45725
+Fazenda Boa Esperança|o|2185|-12349|-38987
+Fazenda Abaete|o|1993|-14166|-39688
+Fazenda Sucuriu|o|1993|-14105|-39791
+Fazenda São Carlos|o|1993|-14105|-39674
+Fazenda São José|o|1993|-14160|-39693
+Fazenda Bonfim|o|1779|-11358|-37725
+Fazenda Seis Marias|o|1779|-11318|-37722
+Alto da Fazenda do Campo|l|3198|-22156|-42559
+Fazenda Boa Vista|o|2319|-21135|-45644
+Fazenda Capoeirão|o|1050|-4261|-40430
+Fazenda Juá|o|1050|-3969|-40334
+Fazenda Várzea Alegre|o|1050|-4038|-40346
+Fazenda Horizonte Belo|o|2340|-20172|-44178
+Fazenda Piratinga|o|2340|-20183|-44067
+Fazenda Saint Maarten|o|3899|-21778|-46853
+Fazenda da Saudade|o|3246|-21561|-41816
+Sítio Fazenda|o|1073|-6653|-39204
+Fazenda Diamante|o|2775|-20722|-44806
+Fazenda São Paulo|o|2775|-20847|-44812
+Fazenda Barrinha|o|3438|-22124|-46797
+Fazenda Estância|o|3438|-22235|-46825
+Fazenda Guairacá|o|3438|-22100|-46822
+Fazenda Morro Cobre|o|3438|-22095|-46812
+Fazenda Rancho Grande|o|3438|-22238|-46880
+Fazenda São Benedito|o|3438|-22211|-46825
+Fazenda Rosário|o|3465|-20424|-48235
+Fazenda Várzea Nova|o|2170|-13340|-44276
+Fazenda Colina|o|3552|-23101|-46789
+Fazenda Bebedouro|o|2198|-9863|-41726
+Fazenda Nova Estrela|o|2091|-18049|-39959
+Fazenda Nova|o|2168|-11163|-39557
+Fazenda Castore|o|1029|-3747|-39277
+Fazenda Erva Moura|o|1029|-3873|-39119
+Fazenda Erva Moura I|o|1029|-3874|-39116
+Fazenda Araras|o|998|-3549|-40295
+Fazenda Algodão|o|1951|-12178|-37961
+Fazenda Areal|o|1951|-12218|-37925
+Fazenda Buri|o|1951|-12161|-37969
+Fazenda Catana|o|1951|-12086|-38128
+Fazenda Frade|o|1951|-11991|-38226
+Fazenda Imbé|o|1951|-12059|-38033
+Fazenda Itiuba|o|1951|-12047|-38137
+Fazenda Jenipapo|o|1951|-11984|-38229
+Fazenda Mamão de Baixo|o|1951|-12106|-38120
+Fazenda Rio Negro|o|1951|-11981|-38087
+Fazenda Timbó|o|1951|-11969|-38249
+Fazenda Lagoa da Pedra|o|1908|-10715|-39497
+Fazenda Lajinha|o|1908|-10648|-39466
+Fazenda Mandacaru|o|1908|-10776|-39640
+Fazenda Mary|o|1908|-10639|-39552
+Fazenda Riachinho|o|1908|-10677|-39309
+Fazenda Água Salgada|o|1908|-10907|-39267
+Fazenda Glória|o|1520|-8103|-37558
+Fazenda Nova|o|1520|-8223|-37723
+Fazenda Experimental|o|2352|-19840|-43664
+Fazenda Bananeira|o|2040|-10033|-38556
+Fazenda de Dentro|o|2040|-10193|-38140
+Fazenda Rio Morto|o|3645|-21509|-49283
+Fazenda Frade|o|808|-7012|-42045
+Comunidade Fazenda Paraná|o|86|-9490|-67286
+Fazenda Gravatá 2|o|1748|-9987|-36319
+Fazenda Peri Peri|o|1748|-9964|-36314
+Fazenda Rocheira|o|1748|-9947|-36322
+Fazenda Agudo|o|3653|-20716|-47965
+Fazenda Globo|o|3274|-22676|-49184
+Fazenda Reunidas|o|2693|-21626|-45954
+Fazenda Santa Clara|o|2693|-21639|-45915
+Fazenda Santa Rita|o|2693|-21596|-45879
+Fazenda Santa Amelia|o|3477|-21402|-48214
+Fazenda São Bento|o|3477|-21403|-48170
+Fazenda Cachoeira|u|3834|-21767|-46702
+Fazenda Santa Alina|u|3834|-21760|-46673
+Fazenda Gentil|o|1837|-12993|-39615
+Fazenda Urco|o|1837|-12972|-39623
+Fazenda Ipanema|o|3507|-23426|-47599
+Fazenda Bom Jesus|o|1653|-9588|-36142
+Fazenda Carnaúba|o|1653|-9518|-36152
+Fazenda Corumbá|o|1653|-9477|-36159
+Fazenda Marcação|o|1653|-9494|-36133
+Fazenda Mosquito|o|1653|-9489|-35979
+Fazenda Novo Patrocínio|o|1653|-9529|-36080
+Fazenda Ocidente|o|1653|-9521|-36171
+Fazenda Pirajá|o|1653|-9494|-36113
+Fazenda Varame|o|1653|-9430|-35950
+Fazenda Engenho Central|o|3715|-21076|-48011
+Fazenda Saltinho|o|3827|-22652|-48597
+Fazenda Santa Maria do Paraíso|o|3827|-22685|-48592
+Fazenda Ataliba Leonel|u|3588|-23070|-49348
+Fazenda Camamu|o|1930|-12330|-38701
+Fazenda Nagayama|o|2139|-17156|-39509
+Fazenda Tingui|o|1681|-9735|-36851
+Fazenda Alternativa|o|656|-5593|-44831
+Fazenda Cana Brava|o|656|-5637|-44616
+Fazenda Nova|o|1618|-7906|-38704
+Fazenda Mucambo|o|2158|-11457|-37965
+Fazenda Serraria de Cima|o|2075|-12743|-39008
+Fazenda Boa Vista 3|o|1724|-9617|-36088
+Fazenda Chã da Paula|o|1724|-9599|-36035
+Fazenda Unussu|o|1724|-9602|-36082
+Fazenda Vila Nova|o|1724|-9593|-35888
+Fazenda Busato II|o|2197|-13288|-43712
+Fazenda Jenipapo|o|2197|-13228|-43811
+Fazenda Extrema|o|5514|-14137|-46446
+Fazenda Impueira|o|5514|-14171|-46666
+Fazenda Periquito|o|5514|-14107|-46428
+Fazenda Sítio|o|5514|-14247|-46403
+Fazenda Almeida Prado|o|3788|-20325|-51004
+Fazenda Angico|o|1944|-8731|-39674
+Fazenda Arvore|o|1944|-8663|-39638
+Fazenda Butiá|o|1944|-9083|-39936
+Fazenda Curralinho|o|1944|-8663|-39663
+Fazenda Matinha|o|1944|-8627|-39543
+Fazenda São Francisco|o|1944|-8608|-39514
+Fazenda do Meio|o|1944|-8804|-39723
+Fazenda Botuverá|u|5226|-13575|-53981
+Fazenda Mocambo|o|1911|-11257|-40019
+Fazenda Cassatinga|o|2027|-10540|-39780
+Fazenda Junco|o|2027|-10861|-39810
+Fazenda Sítio do Felix|o|2027|-10744|-39989
+Fazenda Tapera|o|2027|-10725|-39871
+Fazenda Várzea Comprida|o|2027|-10913|-39841
+Fazenda Aldeia|o|1991|-11939|-38351
+Fazenda Boa Vista|o|1991|-11945|-38367
+Fazenda Bonfim|o|1991|-11901|-38307
+Fazenda Cotias|o|1991|-11682|-38401
+Fazenda Gravata|o|1991|-11907|-38386
+Fazenda Santo Antônio|o|1991|-11715|-38407
+Fazenda Jureminha|o|2150|-11947|-39484
+Fazenda Nogueira|o|2150|-11765|-39358
+Fazenda Boa Vista|o|2088|-11540|-40984
+Fazenda Morrão|o|2088|-11573|-41190
+Fazenda Sussuarana|o|2088|-11304|-40957
+Fazenda Carvalho|o|2178|-12874|-45998
+Fazenda Guarani 2|o|2178|-12903|-46194
+Fazenda Iowa|o|2178|-13070|-45933
+Fazenda Kobayashi|o|2178|-12959|-45994
+Fazenda Perdizes|o|2178|-12451|-45312
+Fazenda Querubim|o|2178|-12769|-46030
+Fazenda Sete Povos|o|2178|-12900|-46158
+Fazenda Sukue|o|2178|-12977|-45501
+Fazenda Velha|o|2280|-16774|-41917
+Fazenda Aroeira|o|2036|-10279|-40176
+Fazenda Britos|o|2036|-10124|-40250
+Fazenda Lajedo|o|2036|-10213|-40163
+Fazenda Bonfim|o|3412|-21364|-47757
+Fazenda São José|o|3708|-21014|-48142
+Fazenda Lagoa Salgada|o|1624|-8081|-37317
+Fazenda Corte Grande|o|1952|-12057|-37755
+Fazenda Juerana|o|1952|-12075|-37798
+Fazenda Roda d'Água|o|2662|-19929|-44415
+Fazenda do Retiro|o|2662|-19977|-44332
+Fazenda Sapé|o|2135|-12387|-38349
+Fazenda Caicara|o|1523|-7626|-39693
+Fazenda Mato Limpo|o|5304|-13527|-58802
+Fazenda Lambari|o|5130|-18024|-54999
+Fazenda Bosque|o|1698|-8959|-35249
+Fazenda Cachoeira|o|1698|-8984|-35250
+Fazenda Cachoeira 2|o|1698|-8983|-35248
+Fazenda Meri Pobo|o|985|-4831|-37704
+Fazenda Caraíba|o|793|-4065|-42843
+Fazenda Poções|o|793|-4145|-42795
+Fazenda Dr. Rodrigues Mesquita|o|3828|-23878|-48048
+Fazenda Santa Rosa|o|3828|-23921|-48023
+Fazenda Santana do Moinho|o|3828|-23934|-47986
+Fazenda do Lago Azul|o|3828|-23869|-48093
+Fazenda Dois Estados|o|3107|-19249|-40910
+Fazenda Galileia|o|3107|-19318|-40902
+Fazenda Barreiro|o|3269|-22010|-46892
+Fazenda Taquarantá|o|3269|-22123|-46977
+Fazenda Pão de Açúcar|o|1763|-10452|-36938
+Fazenda Ipiranguinha|o|3418|-21894|-47669
+Fazenda Mont'Alverne|o|3418|-22001|-47685
+Fazenda Santa Elizabeth|o|3418|-22031|-47704
+Fazenda Santa Rita|o|3418|-21974|-47707
+Fazenda Nova|o|1619|-7535|-37402
+Fazenda Alvorada|o|1664|-9757|-36333
+Fazenda Nossa Senhora das Graças|o|1664|-9904|-36238
+Fazenda Vista Alegre|o|1664|-9789|-36354
+Fazenda Pau Santo|o|1923|-10514|-38301
+Fazenda Ze Pereira|o|1923|-10489|-38402
+Fazenda Nova|o|582|-5788|-43258
+Fazendinha dos Pretos|o|582|-5722|-43432
+Fazenda da Mata|o|2426|-20476|-44783
+Fazenda Ipueira Funda|o|1013|-4843|-40582
+Fazenda Itapira|o|1013|-4633|-40427
+Fazenda Boqueirão das Pombas|o|2151|-13413|-43115
+Fazenda Cajazeira|o|2151|-13719|-42816
+Fazenda Cavalo da Maria|o|2151|-13354|-43060
+Fazenda Gado Bravo|o|2151|-13534|-42720
+Fazenda Pau Sangue|o|2151|-13390|-43053
+Fazenda Camorin|o|1740|-9251|-35585
+Fazenda Conceição Nova|o|1740|-9231|-35594
+Fazenda Conceição da Serra|o|1740|-9173|-35634
+Fazenda Coronha|o|1740|-9265|-35630
+Fazenda Garabu|o|1740|-9293|-35568
+Fazenda Pecuária|o|1740|-9266|-35567
+Fazenda Raiz|o|1740|-9310|-35663
+Fazenda Sacramento|o|1740|-9261|-35575
+Fazenda Santa Mônica|o|1740|-9252|-35589
+Fazenda São Francisco da Cachoeira|o|1740|-9281|-35599
+Fazenda Cachoeirinha 1|o|1496|-8368|-39238
+Fazenda Cachoeirinha 2|o|1496|-8380|-39239
+Fazenda Encruzilhada|o|1496|-8191|-39332
+Fazenda Represa|o|1496|-8247|-39339
+Fazenda Campo Grande|o|1528|-8678|-38619
+Fazenda Redenção|o|1381|-7359|-34983
+Fazenda Várzea Cercada|o|1381|-7332|-34995
+Sítio Fazendinha|o|1381|-7324|-35152
+Fazendinha|o|4202|-25406|-53042
+Fazenda Poço|o|2515|-14885|-42835
+Fazenda Nova Esperança|o|2165|-16380|-39415
+Fazenda São Miguel|o|2165|-16279|-39119
+Fazendinha|o|488|-3943|-42900
+Fazenda Pedra Comprida 2|o|2117|-12793|-42968
+Fazenda Garapu|o|1303|-7307|-34896
+Núcleo Fazenda Santa Rosa|o|5144|-22489|-53537
+Fazenda Ceres|o|3701|-23235|-49425
+Fazenda São Marcos|o|3701|-23332|-49435
+Fazenda Vereda|o|3057|-18300|-45113
+Fazenda Platina|o|2860|-19518|-48921
+Fazenda Brotas 1|o|1999|-11968|-38752
+Fazenda Candeal Moura|o|1999|-12103|-38760
+Fazenda Caroba|o|1999|-12044|-38798
+Fazenda Loja|o|1999|-12056|-38811
+Fazenda Saco do Capim|o|1999|-12085|-38818
+Fazenda Serra do Cruzeiro|o|1999|-11979|-38807
+Fazenda Serra do Urubu|o|1999|-11988|-38785
+Fazendinha|o|1999|-12092|-38748
+Fazenda Santa Escolástica|o|3785|-21855|-47230
+Fazenda Santa Iria|o|3785|-21820|-47295
+Fazenda São Joaquim|o|3785|-21884|-47276
+Fazenda Bartira|o|3740|-22162|-50976
+Fazenda Santanna|o|3740|-22197|-50874
+Fazenda Planalto|o|5129|-18211|-53204
+Fazenda Rise|o|3371|-24670|-48168
+Fazenda São Francisco de Assis|o|3371|-24681|-48159
+Fazenda Sequoia|u|2274|-17655|-42259
+Fazendinha|o|3231|-22547|-43876
+Fazenda Esteirinha|o|4036|-24207|-53179
+Fazenda Douradimho|o|3116|-18245|-39864
+Fazenda Progresso|o|3390|-21794|-46994
+Fazenda Alagoinhas|o|1934|-12218|-38727
+Fazenda Bugio|o|1934|-12168|-38802
+Fazenda Canabrava|o|1934|-12173|-38714
+Fazenda Dois Caminhos|o|1934|-12189|-38828
+Fazenda Mangueira|o|1934|-12131|-38780
+Fazenda Mata|o|1934|-12134|-38785
+Fazenda Matambina 1|o|1934|-12145|-38795
+Fazenda Passagem|o|1934|-12174|-38859
+Fazenda Purrão|o|1934|-12215|-38722
+Fazenda Rocado|o|1934|-12207|-38732
+Fazenda Sítio|o|1934|-12103|-38862
+Fazenda Trindade|o|1934|-12112|-38801
+Fazenda Água Branca|o|1934|-12177|-38803
+Fazenda União|o|570|-3669|-45239
+Fazenda Estiva|o|3623|-20858|-48143
+Fazenda de Cima|o|731|-10445|-44836
+Fazenda Tapera|o|2098|-12983|-38937
+Fazenda Tijuca|o|2098|-12978|-38970
+Fazenda Trapiche|o|2098|-13001|-38963
+Fazendinha|o|622|-3413|-42552
+Fazenda Brasil Novo|o|3563|-23892|-47080
+Fazenda Cachoeira|o|1861|-13593|-41261
+Fazenda Farinha Molhada|o|1861|-13587|-41361
+Fazenda Riacho das Pedras|o|1861|-13648|-41280
+Fazenda Bonanza|o|466|-5157|-45925
+Fazenda Santana Horita|o|1961|-11216|-45850
+Fazenda Mari|o|2143|-11110|-39541
+Fazenda de Cima|o|2143|-11121|-39583
+Fazenda Júlia|o|1806|-9835|-37295
+Fazenda Nova Descoberta|o|2206|-9482|-40897
+Fazenda Santo Antônio|o|2769|-17482|-42105
+Fazenda Nossa Senhora dos Prazeres|o|1980|-14027|-39466
+Fazenda Oceania|o|1980|-13991|-39462
+Fazenda Santa Trindade|o|1980|-14034|-39460
+Fazenda Santana|o|1980|-14059|-39443
+Fazenda Conceição|o|1840|-14661|-41038
+Fazenda Lagoa da Torta|o|1840|-14647|-41023
+Fazenda Pau Ferro|o|1840|-14651|-41176
+Fazenda Bodoquena|o|5153|-20100|-56797
+Fazenda Caiman|o|5153|-19965|-56308
+Fazenda San Francisco|o|5153|-20086|-56615
+Fazenda Mandacaru|o|1907|-15478|-41156
+Fazenda Bom Retiro|o|3356|-21055|-47663
+Fazenda Clarice|o|2144|-10769|-38927
+Fazenda Garrote|o|2144|-10737|-39133
+Fazenda Lagoa da Barra|o|2144|-10788|-39205
+Fazenda Poço da Pedra|o|2144|-10807|-39128
+Fazenda Mutuca|o|3930|-24272|-50106
+Fazenda Santa Clara 12|o|5433|-17305|-48004
+Fazendinha|o|457|-3772|-45969
+Fazenda Santa Rosa|o|1674|-9640|-36748
+Fazenda São Paulo|o|3861|-20550|-49690
+Fazenda Jurumirim - Olaria Tijoforte|o|3516|-23429|-48973
+Fazenda Liberdade|o|3516|-23543|-49000
+Fazenda Triunfo|o|3516|-23525|-48912
+Fazenda Recanto El Shaday|o|2043|-11242|-41537
+Fazenda Fortaleza|o|2076|-14249|-39323
+Fazenda Boa Alegria|o|1708|-9371|-35998
+Fazenda Boa Sorte|o|1708|-9204|-35919
+Fazenda Bota Velha|o|1708|-9277|-35939
+Fazenda Gravatá|o|1708|-9320|-35972
+Fazenda Grotão|o|1708|-9256|-35927
+Fazenda Jussara 3|o|1708|-9376|-35967
+Fazenda Santa Rosa|o|1708|-9223|-35845
+Fazenda São Pedro|o|1708|-9362|-35972
+Fazenda Sítio Velho|o|1708|-9321|-36017
+Fazenda Boa Sorte|o|2242|-13531|-39711
+Fazenda Sapucaí|o|1405|-6840|-34995
+Fazenda Terra Nova|o|1405|-6862|-34988
+Fazenda Juazeiro|o|948|-3887|-40179
+Fazenda Cangalha|o|2221|-10175|-39520
+Fazenda Lagoa da Pedra|o|2221|-10136|-39524
+Fazenda Velha|o|3405|-22465|-47381
+Fazenda Ramalhete|o|1060|-4917|-40470
+Fazenda Brasilândia|o|3595|-22037|-50986
+Fazenda Formosa|o|3595|-22409|-51174
+Fazenda Chaparral|o|957|-4154|-38656
+Fazenda Nova América|o|2232|-11321|-39504
+Fazenda Samambaia|o|2232|-11451|-39397
+Fazenda Santa Rita|o|2232|-11376|-39353
+Fazenda Mucuri|o|1504|-8983|-36154
+Fazenda Nova|o|1504|-8856|-36135
+Fazenda Três Marias|o|3230|-22522|-43962
+Assentamento Fazenda Malhada Real 1|o|1565|-9037|-40040
+Assentamento Fazenda Malhada Real 2|o|1565|-9036|-40038
+Assentamento Fazenda Malhada Real 3|o|1565|-9041|-40044
+Fazenda Vinibrasil|o|1565|-9051|-40201
+Fazenda Palmeira|o|3866|-23566|-49150
+Fazenda Serra Azul|o|2797|-19312|-44264
+Fazenda Paraíso|o|2514|-20551|-41816
+Fazenda Baixa Funda|o|2106|-11442|-38541
+Fazenda Modelo|o|2106|-11421|-38543
+Fazenda Porteira|o|2106|-11484|-38515
+Fazenda Abóboras|o|2978|-15273|-42023
+Fazenda Santa Lúcia|u|3383|-23027|-49783
+Chácaras Fazenda Mandongo|o|2397|-20105|-44799
+Chácaras Fazenda Água Sumida|o|2397|-20168|-44744
+Fazenda São José|o|3291|-23515|-48496
+Fazenda Horto Santa Fé|o|3357|-22267|-48042
+Fazenda Malavazi|o|3357|-22350|-48231
+Fazenda Mundo Novo|o|3357|-22176|-48024
+Fazenda Paraíso|o|3357|-22356|-48109
+Fazenda Santa Maria da Fábrica|o|3357|-22163|-47932
+Fazenda Santo Ângelo|o|3357|-22259|-48255
+Fazenda Laranjeiras|o|2650|-16274|-40973
+Fazenda Bom Retiro|o|1728|-9011|-35408
+Fazenda Capiana|o|1728|-8977|-35361
+Fazenda Escurial|o|1728|-9033|-35460
+Fazenda Guaribas|o|1728|-9018|-35475
+Fazenda Oriente|o|1728|-9021|-35446
+Fazenda Peituba|o|1728|-9062|-35465
+Fazenda Cajueiro Rio das Pedras|o|1931|-11902|-37673
+Fazenda Massaranduba|o|1931|-11758|-37577
+Fazenda Pontes|o|1931|-11886|-37654
+Fazenda São Miguel|o|1931|-11774|-37569
+Fazenda Entre Montes|o|1751|-9310|-36161
+Fazenda Marceira|o|1751|-9370|-36323
+Fazenda Queimadinho|o|1751|-9275|-36185
+Fazenda São Luiz|o|1751|-9401|-36262
+Fazenda Sítio Velho|o|1751|-9415|-36237
+Fazenda Juruá|o|968|-5383|-40335
+Fazenda Videl|o|968|-5410|-40356
+Fazenda da Onça|o|3688|-20835|-50970
+Fazenda Boa Esperança|o|1704|-9148|-35585
+Fazenda Carrilho|o|1704|-9117|-35544
+Fazenda Curitiba|o|1704|-9064|-35583
+Fazenda Embira|o|1704|-9101|-35611
+Fazenda Humaitá|o|1704|-9063|-35661
+Fazenda Ilha Grande|o|1704|-9078|-35641
+Fazenda Palmeiral|o|1704|-9088|-35615
+Fazenda Rancho Frio|o|1704|-9038|-35652
+Fazenda Santa Luzia|o|1704|-9089|-35548
+Fazenda Serra d'Água|o|1704|-9109|-35569
+Fazenda Tamanduá|o|1704|-9060|-35634
+Fazenda Vale|o|1704|-9173|-35545
+Fazenda Água Fria|o|1704|-9097|-35673
+Fazenda Modelo II|o|5166|-21152|-53282
+Fazenda Gir Leiteiro FB|o|3373|-21358|-47211
+Fazenda Santa Mônica|o|2971|-16005|-43748
+Fazenda Tigre|o|2971|-15948|-44023
+Fazenda Balança|o|1749|-9740|-36902
+Fazenda Cazuqui|o|1749|-9930|-37105
+Fazenda 4N|o|4180|-24332|-50030
+Fazenda Paiquere|o|4180|-24357|-50104
+Fazenda Conceição|o|1785|-10767|-37209
+Fazenda Vazinhas|o|1785|-10802|-37215
+Fazenda Petrov|o|2345|-17532|-45297
+Fazenda Amargoso|o|1889|-14491|-42167
+Fazenda Gameleira|o|1889|-14491|-42299
+Fazenda Piabanha|o|1889|-14532|-42232
+Fazenda Tapagem|o|1889|-14519|-42180
+Fazenda Linhares|o|885|-6357|-41872
+Fazenda Nova|o|489|-5846|-43813
+Fazenda Boa Vista|o|2595|-19491|-41791
+Fazenda Rosanela|o|3873|-22557|-52412
+Fazenda São Joaquim|o|3297|-23480|-47066
+Fazenda Mangueira|o|2149|-11670|-44956
+Fazenda Quati|o|2149|-11636|-44991
+Fazenda Arara - Piabanha|o|1896|-15492|-39562
+Fazenda Auxiliadora|o|1896|-15429|-39424
+Fazenda Jose de Fidelis|o|1896|-15422|-39516
+Fazenda Santa Maria - Vargito - Estrada de Mascote|o|1896|-15473|-39442
+Fazenda Santo Antônio do Vargito|o|1896|-15454|-39446
+Fazenda Convenção|o|2229|-14534|-39292
+Fazenda Porto Seguro|o|2229|-14558|-39175
+Fazenda Fraternidade|o|1974|-14791|-39595
+Fazenda Nossa Senhora Aparecida - Estrada para o Jacarandá|o|1974|-14812|-39601
+Fazenda Pyranava - Estrada de Floresta Azul a Almadina|o|1974|-14796|-39658
+Fazenda Rota da Luz 2|o|1974|-14870|-39531
+Fazenda Alecrim|o|2030|-13745|-39171
+Fazenda Jacaranda|o|2030|-13817|-39295
+Fazenda Nova Piratininga|o|5542|-12816|-50336
+Fazenda Baixão|o|1975|-13296|-41232
+Fazenda Cerca de Pedra|o|1975|-13458|-41473
+Fazenda Caraíbas|o|2163|-11953|-38945
+Fazenda Marreca|o|2163|-11913|-38934
+Fazenda Vaginha|o|2163|-12003|-39035
+Fazenda Conceição|o|2209|-14143|-41242
+Fazenda Fundãozinho|o|2209|-14215|-41352
+Fazenda Jacare|o|2209|-14130|-41302
+Fazenda Ladeira|o|2209|-14243|-41333
+Fazenda Lajedinho|o|2209|-14180|-41233
+Fazenda Luzia|o|2209|-14079|-41281
+Fazenda Riachão do Sobrado|o|2209|-14313|-41198
+Fazenda São José|o|2209|-14161|-41155
+Fazenda Tampa|o|2209|-14262|-41344
+Fazenda Vazante|o|2209|-14328|-41105
+Fazenda Caiçara|o|2216|-11517|-39015
+Fazenda Flores|o|2216|-11516|-38998
+Fazenda Fronteira|o|2216|-11504|-38971
+Fazenda Januária|o|2216|-11536|-38999
+Fazenda Jurema|o|2216|-11472|-38902
+Fazenda Linda Aurora|o|2216|-11501|-38970
+Fazenda Papagaio|o|2216|-11501|-38961
+Fazenda Vargem Velha|o|2216|-11507|-38933
+Lagoa da Fazenda|o|1394|-7749|-38029
+Fazenda Limoeiro|o|1927|-12534|-38946
+Fazenda Porto Belo|o|2399|-20927|-46107
+Fazenda Porto Carrito (AJP)|o|2399|-20953|-46081
+Fazenda São Gabriel|o|2399|-20965|-46091
+Fazenda do Bosque|o|2399|-20924|-46141
+Fazenda Araçá|o|1659|-9605|-36237
+Fazenda Malhada|o|1659|-9598|-36235
+Fazenda Pianos|o|1659|-9601|-36192
+Fazenda São José|o|1659|-9666|-36170
+Fazenda Agaroba|o|2111|-12247|-42767
+Fazenda Algaroba|o|2111|-12248|-42771
+Fazenda Espraiado|o|2111|-12478|-42821
+Fazenda Várzea da Pedra I|o|2111|-12384|-42580
+Fazenda Limeira|o|2742|-21220|-46917
+Fazenda Oiti|o|981|-4515|-39512
+Fazenda Poço da Pedra|o|981|-4698|-39619
+Fazenda Vitória|o|981|-4656|-39448
+Fazenda Vitória I|o|981|-4644|-39463
+Fazenda Brejo|o|1738|-8961|-36074
+Fazenda Mulungu|o|1738|-8970|-36021
+Fazenda Riachinho|o|1738|-8985|-36081
+Fazenda Transval|o|1738|-8988|-36094
+Fazenda Val Paraíso|o|1738|-8984|-36034
+Fazenda Várzea Bonita|o|1738|-8996|-36054
+Fazenda Baixadão 1|o|2362|-21690|-46159
+Fazenda Baixadão 2|o|2362|-21693|-46154
+Fazenda Ibituruna|o|2362|-21669|-46167
+Fazenda Usina|o|2362|-21650|-46110
+Fazenda do Meio|o|2362|-21611|-46196
+Fazenda dos Cardosos|o|2116|-13501|-42388
+Fazenda da Floresta|o|2676|-21971|-45372
+Fazenda Poções|o|2124|-12935|-41841
+Fazenda Velha|o|2182|-12786|-39081
+Fazenda Dulcinéia|o|938|-4257|-38484
+Fazenda Aliança|o|3358|-23634|-48750
+Fazenda Augusta|o|3358|-23736|-48671
+Fazenda Nossa Senhora Aparecida|o|3358|-23752|-48639
+Fazenda Pedra|o|2097|-13230|-39527
+Fazenda Barra do Tietê|o|3392|-20673|-51524
+Fazenda do Abrigo|o|3392|-20776|-51551
+Fazenda Jamaica|o|3713|-22196|-50273
+Fazenda Humaitá|o|1869|-15929|-39129
+Fazenda Giuberti|o|3156|-19156|-40341
+Sítio Fazenda Camaragibe|o|1616|-8492|-35870
+Fazenda Barrinha|o|2722|-16205|-41474
+Fazenda Poções|o|2722|-16331|-41439
+Fazenda Lagoa de Dentro|o|2113|-10933|-41042
+Fazenda Nova Descoberta|o|2113|-10958|-41034
+Fazenda Gurgueia|o|1885|-10585|-44042
+Fazenda Jatobá|o|1885|-10534|-43998
+Fazenda Mandacaru|o|1885|-10359|-43452
+Fazenda Velha|o|1885|-10744|-43631
+Fazenda Baunilha|o|5143|-23562|-54037
+Fazenda Água Boa|o|5143|-23588|-54125
+Fazenda Lagoinha|o|2146|-12550|-39416
+Fazenda Nova|o|2146|-12558|-39461
+Fazenda Areias|o|3192|-21820|-42283
+Fazenda da Aldeia|o|3192|-21954|-42358
+Fazenda Grande Lago|o|5454|-15424|-51535
+Fazenda Primavera|o|5454|-15603|-51537
+Fazenda Santa Rita do Araguaia|o|5454|-15434|-51605
+Fazenda Poços|o|1926|-14337|-44567
+Fazenda Angico|o|2100|-10786|-39394
+Fazenda Barriguda|o|2100|-10825|-39387
+Fazenda Bastião|o|2100|-10943|-39399
+Fazenda Cururu|o|2100|-10793|-39427
+Fazenda Gato|o|2100|-10759|-39446
+Fazenda Lajinha|o|2100|-10790|-39426
+Fazenda São Pedro|o|2100|-10956|-39362
+Fazenda Figueira|o|3669|-23567|-48664
+Fazenda Fortaleza|o|3669|-23303|-48839
+Fazenda Paracatuba|o|3669|-23534|-48688
+Fazenda Santa Terezinha|o|3669|-23576|-48708
+Fazenda Capuava|o|3398|-23168|-47835
+Fazenda Piedade de Dentro|o|1878|-12713|-42848
+Fazendinha|o|1878|-12644|-42838
+Fazenda Serra da Onça|o|2565|-21262|-46862
+Fazenda São Benedito|o|2565|-21226|-46777
+Assentamento Fazenda Nova II|o|721|-5264|-41636
+Fazenda Bebedouro|o|2127|-10694|-40278
+Fazenda Grota Ferreira|o|2127|-10641|-40353
+Fazenda Itapicuru|o|2127|-10791|-40373
+Fazenda Ouricuri|o|2127|-10699|-40299
+Fazenda Morro Vermelho|o|1650|-9319|-37935
+Fazenda Nova|o|474|-6498|-43381
+Fazenda Babie|o|363|-12055|-49486
+Fazenda Nova|o|915|-7081|-38770
+Fazenda Cachoeira|o|1982|-14021|-39655
+Fazenda Canaa|o|1982|-14033|-39596
+Fazenda São José|o|1982|-14079|-39593
+Fazenda Furado|o|3080|-15688|-44056
+Fazenda Piabanha|o|2620|-16607|-41490
+Fazenda Torre|o|5269|-16805|-54126
+Fazenda São José|o|2011|-14586|-39498
+Fazenda Brejo Limpo|o|3401|-20802|-48633
+Fazenda Carro Queimado|o|3401|-20773|-48630
+Fazenda do Governo|o|3401|-20743|-48572
+Fazenda Bela Vista - Fazenda Campo Alegre|o|1583|-8098|-39551
+Fazenda Fortuna|o|1583|-8099|-39901
+Fazenda Nova|o|1583|-8139|-39930
+Fazenda São Joaquim 1|o|1583|-8131|-39434
+Fazenda São Joaquim 2|o|1583|-8107|-39432
+Fazenda Mandinga|o|2136|-10877|-40115
+Fazenda Licurizau|o|2200|-12098|-39305
+Fazenda Cedro|o|2190|-12712|-39205
+Fazenda Pacheco|o|2190|-12712|-39165
+Fazenda Agrodan|o|1482|-8671|-39161
+Fazenda Brandões|o|1482|-8674|-39159
+Fazenda Cana Brava|o|1482|-8673|-39185
+Fazenda Canto|o|1482|-8687|-39143
+Fazenda Quixaba 1|o|1482|-8691|-39126
+Fazenda Quixaba 2|o|1482|-8694|-39119
+Fazenda Quixaba 3|o|1482|-8692|-39114
+Fazenda Balisa|o|1858|-12048|-40095
+Fazenda Tanque Velho|o|1858|-11892|-40190
+Fazenda do Bosque|l|2549|-19335|-44156
+Fazenda Boca da Mata|o|2029|-13705|-41435
+Fazenda Capim Acu|o|2029|-13750|-41488
+Fazenda Coite|o|2029|-13822|-41454
+Fazenda Ovelhas|o|2029|-13668|-41473
+Fazenda Piaba|o|2029|-13715|-41522
+Fazenda Tamboril|o|2029|-13792|-41337
+Fazenda Taquari|o|2029|-13764|-41502
+Fazenda Velhas|o|2029|-13844|-41230
+Sítio Fazenda|o|947|-6874|-39646
+Fazenda Barra 2|o|2037|-13137|-38823
+Fazenda Cajazeira 2|o|2037|-13124|-38946
+Fazenda Terra Santa|o|2037|-13107|-38945
+Fazenda Poço da Piranha|o|1828|-8601|-39285
+Povoado Fazenda Mearim|o|521|-6596|-46157
+Fazenda Tartaruga|o|960|-4341|-40460
+Fazenda Tereza dos Delmiro|o|960|-4317|-40486
+Fazenda Santa Lúcia|o|2824|-19347|-47086
+Fazenda Santa Rosália|o|2824|-19409|-46860
+Fazenda Santa Rosália 2|o|2824|-19409|-46860
+Fazenda Água Santa|o|2824|-19391|-47332
+Fazenda Conceição|o|3667|-23470|-45743
+Fazendinha|o|602|-2644|-45311
+Fazenda Santa Luzia|o|1307|-7117|-35111
+Fazenda Jurema|o|1924|-11137|-38454
+Fazenda Sítio|o|1924|-11144|-38443
+Fazenda Santa Isabel|o|3800|-22168|-51771
+Fazendinha|o|930|-4061|-40941
+Fazendinha I|o|930|-4063|-40938
+Chácaras Fazenda Anicuns|o|5324|-16164|-48908
+Fazenda Barra Nova|o|1697|-9577|-37116
+Fazenda Jurema|o|1697|-9535|-37049
+Fazenda Pilões|o|1697|-9554|-37065
+Fazenda São Félix|o|1697|-9509|-36991
+Comunidade de Fazenda|o|2210|-13606|-42476
+Fazenda|o|2210|-13609|-42467
+Fazenda Alegre|o|2210|-13675|-42387
+Fazenda Engenho|o|2210|-13522|-42609
+Fazenda Lagoa Nova 2|o|2210|-13647|-42523
+Fazenda Malhada Grande|o|2210|-13483|-42548
+Fazenda Morrinhos|o|2210|-13535|-42625
+Fazenda Progresso|o|2223|-14246|-39378
+Fazenda Açude Velho|o|1069|-3617|-39369
+Fazenda Açude Velho I|o|1069|-3613|-39372
+Fazenda Açude Velho II|o|1069|-3608|-39372
+Fazenda Caraúba de Cima|o|912|-5197|-38760
+Fazenda Pedras|o|912|-5401|-39083
+Fazenda Açude|o|1063|-3895|-39632
+Fazenda Venâncio|o|1063|-3782|-39533
+Fazenda Monte Cristo|o|2695|-17823|-42093
+Assentamento Fazenda Nova|o|982|-5347|-38704
+Fazendinha|o|525|-5157|-44319
+Fazenda Bom Abrigo|o|1932|-14926|-42117
+Fazenda Malhada de Areia|o|1932|-15045|-41984
+Fazenda Mucambo|o|1932|-14715|-42002
+Fazenda Lucas|o|1984|-11478|-41923
+Fazenda Santo Antônio|o|1594|-8797|-35992
+Fazenda Guaná|o|3763|-22313|-52658
+Fazenda Nova Veneza|o|3763|-22485|-52916
+Fazenda Feliz Deserto|o|1691|-9121|-35768
+Fazenda Formosa|o|1691|-9021|-35784
+Fazenda Galho do Meio|o|1691|-9064|-35849
+Fazenda Santa Rita|o|1691|-9021|-35799
+Fazenda Santos Apóstolos|o|1691|-9079|-35765
+Fazenda São Roque|o|1691|-9046|-35805
+Fazenda Nova|o|1255|-6556|-35829
+Fazenda Jatobá|o|3278|-21002|-47458
+Fazenda Águas Virtuosas|o|3278|-21196|-47524
+Fazenda Paraíso|o|993|-4814|-39489
+Fazenda Baixadão|o|3365|-21642|-46582
+Fazenda Paraíso|o|3562|-24372|-47746
+Fazenda Santo Antônio|o|1656|-9646|-37127
+Fazenda Dourado|o|3366|-21738|-49516
+Fazenda Santa Vera|o|3366|-21712|-49510
+Fazendinha|o|1921|-11206|-42193
+Fazenda Santa Rosa|o|1654|-9358|-35565
+Fazenda Raso|o|1909|-10139|-38991
+Fazenda Veneza|o|1909|-10302|-38997
+Fazenda Caititu|o|2219|-14844|-41274
+Fazenda Renovação|o|2230|-12036|-41164
+Fazenda Campo Formoso|o|1662|-9374|-36167
+Fazenda Guardiana|o|1662|-9354|-36145
+Fazenda Pitimiju|o|1662|-9340|-36135
+Fazenda Vitória|o|3825|-23833|-46899
+Fazenda Caraíba|o|2191|-11721|-38503
+Fazenda Lagoa|o|2191|-11600|-38477
+Fazenda Mastruco|o|2191|-11654|-38553
+Fazenda Alivio|o|1877|-11841|-41296
+Fazenda Licuri|o|1877|-11957|-41379
+Fazenda Rural Zebu|o|505|-3348|-46878
+Fazenda Tucano|o|4281|-23759|-52830
+Fazenda da Ponte|l|2269|-18754|-43350
+Fazenda Tamburi|o|1848|-11773|-38256
+Fazenda dos Alves|o|4384|-27591|-50496
+Fazenda Rosali|o|3546|-24648|-48006
+Fazenda Lage da Cruz|o|2084|-10759|-40481
+Fazenda Riacho|o|2084|-10784|-40637
+Fazenda Bebedouro|o|1928|-12827|-39186
+Fazenda Bonsucesso|o|1928|-12780|-39151
+Fazenda Lopes|o|1928|-12877|-39220
+Fazenda São José do Mirante|o|1928|-12830|-39200
+Fazenda Viração|o|1928|-12803|-39131
+Fazenda Nova Maragogipe|o|4079|-23090|-51467
+Fazenda São Manoel|o|4079|-23147|-51461
+Fazenda Santo Antônio I|o|926|-4161|-39062
+Fazenda Pedras|o|1789|-10694|-37068
+Fazenda Areinha|o|1671|-8961|-35798
+Fazenda Campo Novo|o|1671|-8901|-35655
+Fazenda Livramento|o|1671|-8908|-35790
+Fazenda Maravilha|o|1671|-8848|-35795
+Fazenda Mata Verde|o|1671|-8904|-35673
+Fazenda Coalhada|o|1867|-11490|-39099
+Fazenda Malhada Redonda|o|1867|-11504|-39112
+Fazenda Passeio|o|1867|-11559|-39105
+Fazenda Piabas|o|1867|-11586|-39074
+Fazenda Maciel|o|2070|-14433|-43779
+Fazenda Barreirinho|o|2228|-14577|-42651
+Fazenda Baixa Funda|o|1705|-9368|-35848
+Fazenda Baixa Grande|o|1705|-9368|-35838
+Fazenda Bom Jardim|o|1705|-9416|-35876
+Fazenda Canjica|o|1705|-9372|-35811
+Fazenda Esperança|o|1705|-9347|-35826
+Fazenda Prazeres|o|1705|-9318|-35799
+Fazenda Rancho Alegre|o|1705|-9386|-35821
+Fazenda Sericora|o|1705|-9399|-35831
+Fazendo Adelinho|o|2140|-11357|-42005
+Fazenda Oceania|o|2007|-14168|-39768
+Fazenda Isaura|o|1842|-10349|-39794
+Fazenda Lagoa das Pedras|o|1842|-10367|-40041
+Fazenda Laje das Velhas|o|1842|-10336|-39810
+Fazenda Morros|o|1842|-10312|-39805
+Fazenda Marieda|o|3974|-25382|-51801
+Fazenda Modelo|o|3974|-25502|-51807
+Fazenda Velha|o|2333|-21677|-46427
+Fazenda Barreiro|o|2126|-14422|-42591
+Fazenda Cachoeira|o|2126|-14419|-42605
+Fazenda Jacu|o|2126|-14517|-42735
+Fazenda Olho d'Água|o|2126|-14425|-42612
+Fazendinha|o|3155|-21178|-41067
+Fazenda Bandeira|o|1667|-9402|-36097
+Fazenda Búzios|o|1667|-9453|-36115
+Fazenda Camaratuba|o|1667|-9307|-36060
+Fazenda Gravatá|o|1667|-9387|-36066
+Fazenda Queimados|o|1667|-9270|-36163
+Fazenda Santa Helena|o|1667|-9372|-36017
+Fazenda São Sebastião|o|1667|-9243|-36148
+Fazenda Vieira|o|1667|-9385|-36089
+Fazenda Água Branca|o|1667|-9284|-36078
+Fazenda Pernambuco|o|916|-3024|-41186
+Fazenda Pernambuco I|o|916|-3021|-41184
+Fazenda Pernambuco II|o|916|-3020|-41177
+Fazenda Patos|o|2033|-14833|-42303
+Fazenda Peri Peri|o|2033|-14683|-42082
+Fazenda Pinvest|o|5046|-30613|-51368
+Fazenda Gameleira|o|1831|-11908|-38793
+Fazenda Jacaré|o|1831|-11738|-38742
+Fazenda Vigia|o|1831|-11917|-38797
+Fazenda Nova|o|1002|-5734|-39226
+Fazenda Elo I|o|5386|-18679|-52784
+Fazenda Savana|o|5386|-18673|-52751
+Fazenda Santa Ângela|o|3845|-20760|-48796
+Fazenda Curral|o|1572|-8107|-38869
+Fazenda Preces dos Rodrigues|o|1572|-8178|-38649
+Fazenda Campina|o|2042|-14008|-39870
+Fazenda Miracema|o|2042|-14023|-39833
+Fazenda Vazante|o|2050|-14131|-42187
+Fazenda Baixa do Ico|o|2152|-11057|-38354
+Fazenda Boa Vista|o|2152|-11023|-38422
+Fazenda Caatinga|o|2152|-10967|-38405
+Fazenda Cansanção|o|2152|-10934|-38357
+Fazenda Lagoa Doce|o|2152|-10975|-38399
+Fazenda Loredo|o|2152|-11023|-38415
+Fazenda Pau de Rato|o|2152|-10949|-38458
+Fazenda São Bento|o|2152|-10856|-38332
+Fazenda Grande|o|1555|-9289|-38233
+Fazenda Riachão|o|1850|-14327|-41548
+Fazenda Formigas|o|1936|-13843|-44473
+Fazenda São José|o|1936|-13634|-44459
+Fazenda Nova|o|537|-3737|-45124
+Fazenda Esterlina|o|2169|-15372|-39448
+Fazenda Furna 2|o|2169|-15465|-39340
+Fazenda Vereda de Cima|o|1863|-12083|-42142
+Fazenda Manopla|o|1549|-7365|-37110
+Fazenda Caetê|o|3781|-23380|-45805
+Fazenda Agroscema|o|5187|-16848|-53851
+Fazenda Bastião|o|2148|-11577|-39463
+Fazenda Paulista|o|2148|-11456|-39379
+Fazenda Vargem|o|2148|-11452|-39372
+Fazendinha|o|1843|-12060|-44691
+Fazenda Lagoa Nova|o|953|-4011|-40803
+Fazenda Casa Nova 1|o|1577|-8453|-39667
+Fazenda Casa Nova 2|o|1577|-8441|-39667
+Fazenda Nova 1|o|1577|-8595|-39575
+Fazenda Nova 2|o|1577|-8588|-39581
+Fazenda Poço do Canto|o|1577|-8418|-39660
+Fazenda Tapera 1|o|1577|-8499|-39629
+Fazenda Tapera 2|o|1577|-8507|-39624
+Fazenda Várzea Grande|o|1577|-8510|-39524
+Fazenda Monte Verde|o|2396|-21983|-45171
+Fazenda Nossa Senhora Aparecida|o|2396|-22072|-45119
+Fazenda Nossa Senhora de Fátima|o|2396|-22031|-45186
+Fazenda São Geraldo|o|2396|-21995|-45153
+Fazenda Montani|o|684|-8022|-44904
+Fazenda São João|o|684|-8374|-45130
+Fazenda Riachão|o|2728|-16384|-44260
+Fazenda Santa Cruz|o|2728|-16376|-44220
+Fazenda Barreirão|o|3894|-21229|-49351
+Fazenda Velhinhas|o|2041|-13424|-39630
+Fazenda Casado|o|1720|-9300|-35476
+Fazenda Faria|o|1720|-9304|-35469
+Fazenda Ilha da Onça|o|1720|-9298|-35479
+Fazenda Lage|o|1720|-9147|-35604
+Fazenda Levada|o|1720|-9189|-35585
+Fazenda Água Comprida|o|1720|-9248|-35458
+Fazenda Santa Rosa|o|2204|-13141|-43592
+Fazenda Nova|o|895|-6517|-40381
+Fazenda São José|o|2736|-14484|-44488
+Fazenda Castelo|o|1682|-9032|-35923
+Fazenda Coimbras|o|1682|-8991|-35844
+Fazenda Horizonte|o|1682|-8954|-35902
+Fazenda Cacimba|o|1992|-12340|-39287
+Fazenda Exu|o|1992|-12382|-39318
+Fazenda Limeira|o|1992|-12345|-39301
+Fazenda Passagem|o|1992|-12395|-39356
+Fazenda Serrinha|o|1992|-12374|-39247
+Fazenda Pedra Linda|o|2624|-20241|-44428
+Fazenda Nossa Senhora Aparecida - Pesqueiro|o|5121|-19346|-54182
+Fazenda Guaíba|o|5140|-23239|-54537
+Fazenda Maragogipe|o|5140|-23462|-54303
+Fazenda Retimar|o|5140|-23504|-54816
+Fazenda Três Irmãos|o|5140|-23382|-54585
+Fazenda Águas Claras|o|5140|-23331|-54508
+Fazenda Altamira|o|2078|-15656|-39320
+Fazenda Boa Esperança|o|2078|-15500|-39386
+Fazenda Floresta|o|2078|-15547|-39378
+Fazenda Palestina|o|2078|-15497|-39434
+Fazenda Pindorama|o|2078|-15530|-39425
+Fazenda Santana|o|2078|-15509|-39372
+Fazenda Caiçara|o|2202|-11368|-40232
+Fazenda Remanso|o|2202|-11395|-40204
+Fazenda Várzea dos Cavalos|o|2202|-11410|-40244
+Fazenda Modelo|o|309|1226|-50896
+Fazenda Boa Esperança|o|2226|-10674|-41386
+Fazenda Algodão|o|2121|-11881|-39617
+Fazenda Gameleira|o|2121|-11819|-39675
+Fazenda Canabrava|o|2155|-13668|-41606
+Fazenda Lagoa|o|2155|-13616|-41682
+Fazendola|o|2155|-13441|-41869
+Fazenda Castelo|o|1895|-11026|-40321
+Fazenda Tanque Novo|o|1895|-11034|-40294
+Fazenda Pedra Corrida|o|1872|-14348|-40341
+Fazenda Lagoa Encantada|o|1841|-12610|-41312
+Fazenda Passagem|o|1841|-12844|-41318
+Fazenda São José|o|3835|-21480|-47636
+Fazenda Decolores|o|4107|-24431|-52607
+Fazenda Agrisa|o|1988|-13849|-39283
+Fazenda Caldeirãozinho|o|2156|-14172|-42050
+Fazenda Junco|o|2156|-14236|-42140
+Fazenda Lagoa da Pedra|o|2156|-14298|-42164
+Fazenda Lagoa do Gabriel|o|2156|-14336|-42151
+Fazenda Largo Danta|o|2156|-14269|-42179
+Fazenda Mandacaru|o|2156|-14356|-41978
+Fazenda Santa Clara|o|2156|-14312|-42142
+Fazenda Santa Rita|o|2156|-14196|-42021
+Fazenda Tabua de Cima|o|2156|-14266|-42137
+Fazenda Tigre|o|2156|-14294|-42123
+Fazenda Oliveira|o|1612|-8791|-35883
+Fazenda Dourado|o|1906|-14429|-42773
+Fazenda Lagoa da Pedra|o|1906|-14342|-42911
+Fazenda Taquarinha / Cerâmica|o|2739|-21365|-46248
+Chácaras Fazenda Alecrim|o|2823|-19921|-45117
+Fazenda Perdigão|o|2823|-19996|-45074
+Fazenda Vitor Thaler|o|5470|-17435|-51090
+Fazenda Serra Teco|o|1880|-13075|-39771
+Fazenda Cachoeirinha|o|3342|-22029|-48426
+Fazenda Florida|o|3342|-21959|-48533
+Fazenda Caraitá|o|3430|-24531|-48124
+Fazenda Tamarindo|o|1971|-10740|-38305
+Fazenda Trapalha|o|1971|-10717|-38292
+Fazenda Lagoa Feia|o|522|-7037|-46000
+Fazenda Lindoia|o|2883|-20178|-42614
+Fazenda Bom Prazer|o|2090|-13051|-41442
+Fazenda Horacinópolis|o|2090|-13051|-41433
+Fazenda Ibicoara|o|2090|-13224|-41344
+Fazenda Paraguaçu|o|2090|-13041|-41427
+Fazenda Velha|o|2437|-21903|-45160
+Fazenda Bom Fim|o|2647|-20392|-42696
+Fazenda Jacaré|o|2647|-20360|-42672
+Fazenda Água Limpa|o|2647|-20384|-42676
+Fazenda Sol Nascente|o|1479|-8479|-35657
+Fazenda Baguaçu|o|5165|-21456|-57079
+Fazenda Santa Ana|o|5165|-21216|-57682
+Fazenda Santa Otília|o|5165|-21193|-57040
+Fazenda Harmonia|o|3910|-23083|-49736
+Fazenda Marcondinha|o|3910|-23054|-49769
+Fazenda Santa Francisca|o|3910|-23092|-49709
+Fazenda Santa Rosa|o|3910|-23019|-49715
+Fazenda Santo Antônio|o|3910|-23033|-49699
+Fazenda São Bento|o|3910|-23034|-49769
+Fazenda São José do Lago|o|3910|-23060|-49709
+Chácaras Fazenda Ibirisu|o|2964|-19956|-44879
+Fazenda São Raimundo|o|485|-4385|-44980
+Fazenda Palestina III|o|937|-4864|-39146
+Fazenda Pedra Furada|o|1859|-10564|-38630
+Fazenda Louro|o|2059|-14629|-42491
+Fazenda Santa Efigênia|o|2059|-14770|-42536
+Fazenda Mourão|o|1882|-11779|-42837
+Fazenda Pé do Morro|o|1882|-12017|-42735
+Fazenda Aliança|o|3136|-20865|-41377
+Fazenda Santa Rosa|o|962|-4751|-38534
+Fazenda Cajazeiras|o|1851|-12225|-38321
+Fazenda Faveira|o|1851|-12147|-38198
+Fazenda Onça|o|1851|-12185|-38254
+Fazenda Pati|o|1851|-12124|-38275
+Fazenda Pé de Serra|o|1851|-12173|-38296
+Fazenda Quirico|o|1851|-12177|-38319
+Fazenda Malhada da Areia|o|1484|-8224|-38067
+Fazenda Santa Cecilia|o|3337|-23129|-49520
+Fazenda Jequitibá|o|3863|-21417|-46648
+Fazenda Palmeiras|o|3863|-21371|-46662
+Fazenda Vargedo|o|3863|-21388|-46662
+Fazenda Córrego Azul|o|5119|-21446|-52162
+Fazenda São José dos Jesuítas|o|5119|-21477|-52179
+Fazenda Nossa Senhora|o|2665|-21249|-46538
+Fazenda Santa Terezinha|o|2366|-21113|-45911
+Fazenda Junqueira|o|5135|-23662|-54104
+Fazenda Santa Luzia|o|2031|-14488|-43632
+Fazenda Lageado|o|5132|-20292|-55443
+Fazenda Mussuca|o|1844|-12203|-39230
+Fazenda Tapera|o|1844|-12226|-39123
+Fazenda Umbuzeiro|o|1844|-12216|-39124
+Fazenda Cavaco|o|1846|-12373|-39129
+Fazenda Porteira|o|1846|-12466|-39133
+Fazenda Queimadas|o|1846|-12486|-39124
+Fazenda Bananal|o|3343|-22181|-48532
+Fazenda Bela Vista|o|1960|-14777|-39723
+Fazenda São João|o|1960|-14741|-39739
+Fazenda Temerosa|o|1960|-14797|-39685
+Fazenda Velha|o|3163|-21069|-41668
+Fazenda Anajá|o|956|-3940|-40318
+Fazenda Córrego|o|956|-3900|-40336
+Fazenda Gangorra|o|956|-3940|-40345
+Fazenda Juá|o|956|-3963|-40340
+Fazenda Cerejo|o|5108|-22115|-53663
+Fazenda Piraveve|o|5108|-22161|-53651
+Fazenda Pequena Holanda|o|458|-9010|-46147
+Fazenda Tiberina|o|458|-9014|-46215
+Fazenda Serrinha|o|907|-4479|-39003
+Fazenda Marotas|o|1891|-14366|-40888
+Fazenda Fortaleza|o|3198|-22105|-42379
+Fazenda do Campo|o|3198|-22135|-42550
+Fazenda Andarai|o|1945|-14369|-39906
+Fazenda Livramento|o|1731|-9256|-36468
+Fazenda Vassourão|o|2395|-20569|-44966
+Fazenda Pedra Negra|o|5247|-10820|-54733
+Fazenda São José|o|5247|-10887|-54040
+Fazenda São Francisco|o|3602|-22505|-48448
+Fazenda Fortaleza|o|3421|-21579|-46750
+Fazenda Arauri|o|1816|-10740|-36986
+Fazenda Cascata|o|1856|-14408|-39328
+Fazenda ABS Pecplan|o|2479|-19903|-47837
+Fazenda Brejo do Coelho|o|1847|-10552|-40258
+Fazenda Caraíba|o|1847|-10522|-40262
+Fazenda Chapada|o|2438|-22435|-45750
+Fazendinha|o|2438|-22431|-45791
+Fazenda Demuner|o|3165|-19713|-40704
+Fazenda Santo Antônio|o|2347|-21477|-46359
+Fazenda Mata Azul|o|5361|-18251|-48901
+Fazenda Lajedão|o|1997|-13578|-40713
+Fazenda Muritiba|o|1997|-13530|-40960
+Fazenda Bom Jardim|o|3747|-22093|-48243
+Fazenda Santa Ilidia|o|5115|-22326|-53090
+Fazenda Barra|o|1832|-13485|-42089
+Fazendola|o|1832|-13355|-41973
+Fazenda Bengue|o|2218|-12361|-38617
+Fazenda Merces|o|2218|-12375|-38616
+Fazenda Ponte Queimada|o|3072|-20278|-42652
+Fazenda Prata|o|2584|-16220|-44821
+Fazenda Peixoto|o|2174|-12626|-39596
+Fazenda da Barra|o|4240|-22963|-50569
+Fazenda Comunitária|o|1054|-3633|-39240
+Fazenda Caldeirão dos Cachorros|o|1718|-9253|-38048
+Fazenda Pinhal|o|2431|-21096|-46126
+Fazenda d'Água|o|1973|-14226|-42251
+Fazenda Oriente|o|3837|-23583|-47845
+Fazenda Veloso|o|3658|-19994|-50422
+Fazenda Pontas Brancas|o|1661|-9486|-36944
+Fazenda São Francisco|o|1661|-9393|-36830
+Fazenda da Extrema|o|1353|-7797|-38297
+Fazenda da Serra|o|983|-5696|-38473
+Fazenda Jatobá|o|3485|-21790|-48987
+Fazenda Mirabela|o|2018|-14982|-39568
+Fazenda Nova Esperança|o|2018|-14942|-39630
+Fazenda Conceição do Lucas|o|2167|-13196|-39935
+Fazenda Canabrava|o|2193|-10862|-40373
+Fazenda Lagoa Grande|o|2193|-11036|-40394
+Fazenda Misteriosa|o|2193|-10965|-40441
+Fazenda Porteiras|o|2193|-10882|-40280
+Fazenda Sobradinho|o|2187|-11348|-39856
+Fazenda Boqueirão|o|2080|-13810|-42830
+Fazenda Pau de Cangalhas|o|2080|-13943|-42853
+Fazenda Cantagalo|o|2817|-15416|-44125
+Fazenda Retiro|o|3092|-18816|-42675
+Fazenda Vale da Pecuária|o|326|-12622|-46832
+Fazenda Conceição|o|538|-4499|-44801
+Fazenda São Geraldo|o|3762|-20007|-49776
+Fazenda Betania|o|1854|-15284|-39384
+Fazenda Biofabrica|o|1854|-15254|-39379
+Fazenda Bom Futuro|o|1854|-15292|-39445
+Fazenda Cascata|o|1854|-15318|-39469
+Fazenda Ines|o|1854|-15314|-39383
+Fazenda Itaconcau|o|1854|-15171|-39428
+Fazenda Itaquara|o|1854|-15155|-39450
+Fazenda Judas Tadeu|o|1854|-15256|-39322
+Fazenda Jussara|o|1854|-15198|-39455
+Fazenda Oliveira|o|1854|-15256|-39404
+Fazenda Os Mouras|o|1854|-15248|-39532
+Fazenda Rialta|o|1854|-15330|-39473
+Fazenda Santa Luzia|o|1854|-15259|-39500
+Fazenda Santa Rita|o|1854|-15233|-39351
+Fazenda Serra Boa|o|1854|-15294|-39488
+Fazenda Terra Boa|o|1854|-15304|-39447
+Fazenda Boa Vista|o|3834|-21778|-46768
+Fazenda Capitinga|o|3834|-21774|-46712
+Fazenda Córrego das Pedras|o|3834|-21784|-46699
+Fazenda Diamante / Fazenda Mariana|o|3834|-21760|-46737
+Fazenda Rainha|o|3834|-21803|-46676
+Fazenda Gavião|o|1995|-11822|-42463
+Fazenda Pratinha|o|1995|-11817|-42679
+Fazenda Umbauba|o|1995|-11845|-42604
+Fazenda Areia Grossa|o|2236|-13041|-39334
+Fazenda Braga|o|2236|-12959|-39409
+Fazenda São Roque|o|2236|-13028|-39347
+Fazenda Nova|o|493|-2881|-44731
+Fazenda Amapá|o|1709|-8874|-35614
+Fazenda Apito|o|1709|-8932|-35637
+Fazenda Colina Sul|o|1709|-9026|-35569
+Fazenda Costa|o|1709|-8950|-35585
+Fazenda Jaqueira|o|1709|-8996|-35640
+Fazenda Jericó|o|1709|-8902|-35639
+Fazenda Limeira|o|1709|-8906|-35591
+Fazenda Manguaba|o|1709|-9004|-35644
+Fazenda Riacho do Meio|o|1709|-9035|-35566
+Fazenda São Luís|o|1709|-8978|-35579
+Fazenda Viração|o|1709|-9006|-35561
+Fazenda Lagoa Seca|o|1912|-14631|-41223
+Fazenda Papagaio|o|1912|-14636|-41210
+Fazenda Santa Clara|o|1912|-14636|-41199
+Fazenda Juliana|o|33|-12677|-61101
+Fazenda São Judas Tadeu|o|33|-12653|-60886
+Fazenda Bela Vista|o|4301|-23233|-50801
+Fazenda São Domingos|o|3001|-18136|-42610
+Fazenda Santa Cruz|o|5429|-14218|-46820
+Fazenda São Bernardes|o|5429|-13836|-46801
+Fazenda Marajoara|o|3588|-22997|-49287
+Fazenda Bonsucesso|o|1853|-12094|-38526
+Fazenda Jenipapo|o|1853|-12154|-38579
+Fazenda São Marcelo|o|5241|-10197|-58494
+Sítio Fazenda de Baixo|o|1676|-9322|-37070
+Fazenda Independência|o|2563|-20595|-43105
+Fazenda Várzea Danta|o|2145|-11432|-40180
+Fazenda Santa Maria|o|3428|-21243|-48024
+Fazenda Caipé 2|o|1660|-9208|-36033
+Fazenda Feliz Deserto|o|1660|-9228|-36125
+Fazenda Jitirana|o|1660|-9221|-36140
+Fazenda Piripiri|o|1660|-9237|-36148
+Fazenda Sapucaia|o|1660|-9218|-36034
+Fazenda Soares|o|1660|-9210|-36118
+Fazenda Novorá|o|4303|-24382|-50239
+Fazenda Vó Anna|o|4303|-24294|-50234
+Fazenda São José Dois|o|3440|-20392|-50429
+Fazenda Marcação|o|1690|-9857|-36160
+Fazenda Santa Luzia|o|1690|-9882|-36172
+Fazenda Santa Maria|o|1690|-9861|-36217
+Fazenda Brejão|o|2032|-14121|-45651
+Fazenda Ribeirão Vermelho|o|2840|-22341|-45573
+Núcleo da Fazenda Santa Cruz|o|2840|-22310|-45634
+Fazenda Mandiroba|o|2195|-14576|-43198
+Fazenda Mandu|o|2195|-14455|-43198
+Fazenda Mangabeira|o|2195|-14650|-42881
+Fazenda Bateria|o|1729|-9149|-35472
+Fazenda Imaculada Conceição|o|1729|-9129|-35374
+Fazenda Ourives|o|1729|-9116|-35418
+Fazenda Vitória|o|1729|-9154|-35408
+Fazenda Boa Esperança|o|2119|-15434|-39641
+Fazenda Estrela do Sul - Taquari|o|2119|-15390|-39636
+Fazenda Nova Vida|o|1688|-9064|-35331
+Fazenda Pedra Negra|o|1688|-9081|-35296
+Fazenda Boa Sorte|o|2019|-15889|-39532
+Fazenda Guarany|o|2019|-15906|-39557
+Comunidade Fazenda Santana|o|2276|-19597|-42848
+Fazenda Mangueira|o|2272|-15906|-41406
+Fazenda Pau Alto|o|2272|-15890|-41441
+Fazenda Quilombo|o|2272|-15883|-41417
+Fazenda Estrela|o|2055|-11787|-38927
+Fazenda Destino 1|o|1635|-8179|-39319
+Fazenda Destino 2|o|1635|-8181|-39324
+Fazenda Destino 3|o|1635|-8182|-39328
+Fazenda Morais|o|1635|-8170|-39395
+Fazenda Passagem de Pedra|o|1635|-8206|-39390
+Fazenda Riacho Seco|o|1635|-8210|-39408
+Fazenda Parnaiba|o|651|-8516|-46079
+Fazenda Murici|o|2172|-12007|-38821
+Fazenda Rio dos Poços|o|2172|-11981|-38863
+Fazenda Lagoa do Meio|o|2130|-14940|-41738
+Fazenda América|o|2367|-19792|-48785
+Fazenda Santa Albertina|o|2367|-19800|-48697
+Fazenda Cabo Verde|o|2071|-14324|-41751
+Fazenda Lagoa Verde|o|2716|-15087|-43688
+Fazenda Profaz|o|2716|-14736|-43700
+Fazenda Sisan|o|2716|-14731|-43718
+Fazenda Santa Rita|o|2248|-19013|-42286
+Fazenda Vaqueta|o|2248|-19133|-42563
+Fazenda Velha|o|2879|-15959|-43083
+Fazenda Camaçari|o|1358|-6542|-35092
+Fazenda Manjerona|o|1742|-9232|-35401
+Fazenda Azevedo|o|1914|-12016|-37988
+Fazenda Rio dos Buritis|o|5459|-14353|-46193
+Fazenda Arariba|o|2023|-13421|-39954
+Fazenda Boqueirão de Valdo|o|2023|-13534|-39808
+Fazenda Novo Horizonte|o|2023|-13532|-39794
+Fazendinha|o|779|-4477|-42547
+Fazenda Monte Carlo|o|48|-10093|-62096
+Fazenda Santa Luzia|o|48|-10132|-62096
+Fazenda Rio Pardo|o|3487|-22873|-49051
+Fazenda Takaoka|o|3487|-22899|-49085
+Fazenda Cabaça|o|2102|-11559|-39681
+Fazenda Salto da Pedra|o|2102|-11661|-39678
+Fazenda da Mata|l|2278|-19292|-44174
+Fazenda São Sebastião|o|3538|-21789|-46934
+Fazenda Baixinha|o|2132|-13203|-40446
+Fazenda Palmeira|o|2132|-13201|-40180
+Fazenda Alegria|o|2477|-22521|-45279
+Fazenda Cancela|o|1968|-14636|-42048
+Fazenda Boca do Rio|o|1655|-9817|-35990
+Fazenda São Sebastião|o|1655|-9819|-35926
+Fazenda Quirino|o|1338|-7172|-35555
+Fazenda Bom Futuro|o|5199|-12446|-51766
+Fazenda Gaibu|o|3493|-20410|-49213
+Fazenda Flor da Índia|o|1822|-10488|-37128
+Fazendinha|o|1822|-10555|-37096
+Fazendinha de Baixo|o|1822|-10557|-37097
+Fazenda Perobal|o|6|-12908|-61370
+Fazenda Santa Ana|o|6|-13000|-61239
+Faz Tanque|o|1904|-11821|-39220
+Fazenda Rua de Augusto|o|1904|-11897|-39221
+Fazenda Boa Vista|o|2112|-12035|-38650
+Fazenda Calolé|o|2112|-11985|-38692
+Fazenda Estacada|o|2112|-12041|-38656
+Fazenda Gameleira|o|2112|-12046|-38665
+Fazenda Olaria 2|o|2112|-11984|-38681
+Fazenda Olho d'Água|o|2112|-12005|-38680
+Fazenda Patioba|o|2112|-12037|-38674
+Fazenda Estirão|o|2733|-19812|-45429
+Fazenda Restinga|o|2733|-19845|-45466
+Condomínio Fazenda Jacuba|o|2329|-20230|-44182
+Fazenda Formosa|o|1935|-14952|-41812
+Fazenda Malhadinha|o|1935|-15094|-41964
+Fazenda Peixe|o|1935|-15066|-41957
+Fazenda Peri Peri|o|1935|-15000|-41943
+Fazenda Lagoinha|o|3082|-15536|-43735
+Fazenda União|o|3082|-15628|-43646
+Fazenda Verde Minas|o|3082|-15547|-43513
+Fazenda|o|3054|-22708|-46361
+Fazenda Gentil|o|2474|-15822|-41791
+Fazenda Sapucaí|o|3820|-20672|-47590
+Fazenda Roca de Cima|o|2048|-13507|-41567
+Fazenda Alpina|o|3272|-22934|-49252
+Fazenda Aparecida|o|3480|-21373|-47985
+Fazenda Barreiro|o|3480|-21463|-48004
+Fazenda Murumbi|o|3469|-21043|-51238
+Fazenda Santana|o|3469|-21246|-51333
+Fazenda Minador|o|2065|-9078|-39097
+Fazenda Poço do Carro|o|2065|-9121|-39065
+Fazenda Santa Cruz|o|2065|-8995|-38926
+Fazenda Lage|o|1827|-13332|-41612
+Fazenda Tapera|o|1827|-13284|-41607
+Fazenda Barra da Canoa|o|1707|-9629|-37308
+Fazenda Mochinha|o|1707|-9598|-37268
+Sítio Fazenda Velha|o|1707|-9643|-37350
+Vila Fazenda Velha|o|5188|-14510|-56465
+Fazenda Brasília|o|3831|-22631|-49655
+Fazenda Ibiporã|o|3831|-22844|-49819
+Fazenda do Brejo|o|3250|-21433|-41964
+Fazenda Três Pinheiros 1|o|3867|-23988|-48635
+Fazenda Três Pinheiros 2|o|3867|-23992|-48645
+Fazenda Chão de Estrelas - Campo da Paz|o|5406|-15512|-50335
+Fazenda Santa Virgínia|o|5171|-21488|-52395
+Fazenda São Luiz|o|5149|-22651|-54316
+Fazenda Santa Maria|o|3301|-23141|-49008
+Fazenda Santa Maria do Bairro São Francisco|o|3301|-23152|-48998
+Fazenda Santo Antônio|o|3301|-23148|-48989
+Fazenda São José do Letreiro|o|3301|-23117|-49076
+Fazenda São João do Letreiro|o|3301|-23106|-49064
+Fazenda Bela Vista|o|3394|-21094|-49082
+Fazenda Cid Moreira|o|2391|-22154|-45665
+Fazenda Santa Cruz|o|4145|-23458|-50548
+Fazenda Brejinho|o|2745|-15078|-42543
+Fazenda Estiva|o|2745|-15216|-42543
+Fazenda Cajueiro|o|3513|-21265|-49343
+Fazenda Boa Fé (Ma Shou Tao)|o|2444|-19882|-47689
+Fazenda Santa Helena|o|3953|-23666|-51797
+Fazenda Dalmazio|o|3154|-18382|-40488
+Fazenda Peru de Cima|o|1733|-9866|-35966
+Fazenda São Pedro|o|1733|-9853|-35987
+Fazenda da Tumba|o|2596|-19579|-44379
+Fazenda Jenipapo|o|2430|-16267|-41745
+Fazenda Quatis|o|2430|-16212|-41745
+Fazenda Tanque|o|2430|-16217|-41683
+Fazenda Morro Redondo|o|1986|-11746|-39106
+Fazenda Poço Dantas|o|1986|-11678|-39146
+Fazenda Floresta|o|3456|-22385|-49701
+Fazenda Igurê|o|3456|-22248|-49599
+Fazenda Sítio Sapucaia|o|2122|-12174|-38649
+Fazenda Água Branca|o|2122|-12159|-38638
+Fazenda Monte Alto|o|2047|-15226|-39496
+Fazenda Santa Isabel|o|2047|-15153|-39484
+Fazenda Vitória 2|o|2047|-15084|-39567
+Loteamento Fazenda Amburana - Rodovia GO-441|o|5523|-16555|-49685
+Loteamento Fazenda Queixada|o|5523|-16561|-49615
+Fazenda Boa Esperança|o|451|-4082|-43269
+Fazenda Salto Matão|o|3429|-22486|-50129
+Fazenda da Glória|o|3805|-22158|-46715
+Fazenda Alegre|o|609|-6974|-45321
+Fazenda Comum|o|1996|-13264|-40007
+Fazenda São José|o|1429|-7225|-35344
+Fazenda Ribeirão Sede|o|839|-7982|-45240
+Fazenda Lageado|o|2666|-14433|-44314
+Fazenda São João|o|5160|-19251|-52903
+Fazenda Lua Nova|o|1864|-14045|-39558
+Fazenda Nova Coroa Verde|o|1864|-14204|-39640
+Fazenda Santa Rosa|o|1864|-14105|-39571
+Fazenda Santa Tereza|o|1864|-14062|-39553
+Fazenda São Cristóvão|o|2837|-19964|-48576
+Fazenda 2B|o|5360|-15462|-51227
+Fazenda Mata da Chuva|o|5360|-15458|-51226
+Fazenda São Paulo|o|5360|-15141|-51256
+Povoado Fazendinha|o|655|-3892|-45576
+Fazenda Olho d'Água|o|479|-7035|-44282
+Fazenda Mundo Novo|o|857|-3942|-41376
+Fazenda Santa Clara|o|2788|-15209|-43309
+Fazenda Barro Branco|o|1687|-8851|-35498
+Fazenda Dois Irmãos|o|1687|-8842|-35441
+Fazenda Santo Antônio|o|1687|-8859|-35380
+Fazenda Esquina|o|1966|-14338|-39512
+Fazenda Paraíso|o|1966|-14268|-39635
+Fazenda Mato Grosso|o|1836|-14750|-39630
+Fazenda Cachoeira dos Pássaros|o|2832|-20404|-44208
+Fazenda Santa Maria|o|1686|-9676|-37208
+Fazenda Galho da Manga|o|574|-7088|-46241
+Fazenda Maretas|o|2995|-18381|-42654
+Fazenda dos Bragas|o|2995|-18416|-42670
+Fazenda Caraça|o|2501|-19042|-42897
+Fazenda Vereda das Palmeiras|o|2579|-15771|-44177
+Fazenda Nova|o|1689|-9717|-36990
+Fazenda Serra da Pintura|o|5525|-15570|-51208
+Fazenda Bacaba|o|344|-9516|-49885
+Fazenda Nossa Senhora Aparecida|o|344|-9412|-49858
+Fazenda Chimarrão|o|5327|-14831|-47698
+Fazenda Nossa Senhora|o|5327|-14823|-47725
+Fazenda Sete Irmãos|o|5327|-14814|-47700
+Fazenda São João do Monge|o|5327|-14863|-47669
+Fazenda União|o|2303|-21210|-42319
+Fazenda Aymoré|o|3772|-21558|-50904
+Fazenda Campinho|o|3459|-21824|-48561
+Fazenda Citrícola|o|3459|-21709|-48372
+Fazenda Jorge|o|736|-5642|-42790
+Fazendinha|o|736|-5588|-42824
+Fazenda São Gerônimo|o|4049|-26152|-52255
+Fazenda da Mata|o|2985|-19669|-44504
+Fazenda Laranjeira|o|2913|-20324|-42877
+Fazenda Arizona|o|3289|-22112|-47756
+Fazenda Barro Branco|o|1833|-14140|-39914
+Fazenda Progresso|o|874|-7505|-44209
+Fazenda Várzea dos Algodões|o|3030|-15842|-43004
+Fazenda Maravilha|o|1545|-8708|-38816
+Fazenda Funil|o|2338|-19085|-42667
+Fazenda Passa Mal|o|2269|-18785|-43460
+Fazenda do Meio|o|411|-11997|-46468
+Fazenda Caldeirão|o|2314|-15612|-41788
+Fazenda Nova Vida|o|29|-10182|-62823
+Fazenda Nova|o|1692|-8922|-35553
+Fazenda Nova|o|825|-7984|-42011
+Fazenda Boa Sorte|o|4198|-24283|-53163
+Fazendinha|o|5424|-13847|-46349
+Fazenda Cuba|o|1815|-10642|-37219
+Fazenda Santa Rita|o|403|-7526|-49215
+Fazenda Santa Teresa|o|3766|-20361|-51027
+Fazenda Esperança|o|2374|-18506|-42652
+Fazenda Santeiro|o|2374|-18562|-42625
+Fazenda São Bento|o|2374|-18542|-42666
+Fazenda Santa Bárbara|o|5396|-17309|-49355
+Fazenda Cágado|o|1428|-6897|-37247
+Fazenda|o|2522|-21528|-43523
+Fazenda Santana|o|3367|-22046|-51260
+Fazenda Marco Polo|o|5394|-17176|-48727
+Fazenda Araponga|o|3505|-21713|-50943
+Fazenda Califórnia|o|3505|-21747|-50952
+Fazenda Oroite|o|3505|-21678|-50946
+Fazenda Assentamento|o|1918|-12238|-44668
+Fazenda Constância|o|3277|-20500|-49174
+Fazenda Ponte Alta|o|3277|-20540|-49106
+Fazenda Santa Rosa|o|3277|-20468|-49068
+Fazenda Yamamoto|o|3736|-21854|-50255
+Fazenda Roseira|o|4674|-28725|-51180
+Fazenda dos Moinhos|o|2681|-19775|-45100
+Fazendinha|o|2681|-19648|-44980
+Fazenda Nova 2|o|1411|-7703|-38540
+Fazenda CSM|o|3585|-20559|-50223
+Fazenda Aberta|o|2638|-19660|-42663
+Fazenda Gravia|o|5550|-14850|-46604
+Fazenda das Laranjeira|o|4871|-28401|-51341
+Fazenda Santa Isabel|o|3391|-21343|-47188
+Fazenda Pimentas|o|1725|-9501|-36239
+Fazenda Invernada Grande|o|4592|-28039|-49849
+Fazenda Corguinho|o|2350|-18585|-49486
+Fazenda Quebra Coco|o|2350|-18650|-49379
+Fazenda Guanabara|o|4165|-22662|-52134
+Fazenda Brasil Fronteira|o|42|-13408|-61351
+Fazenda Conquista|o|2278|-19322|-44258
+Fazenda Quati|o|2250|-20018|-48139
+Fazenda Sabará|o|2250|-20092|-48110
+Fazenda Água Comprida|o|2250|-19954|-48047
+Fazenda Palmeiras|o|3784|-21234|-47409
+Fazenda Mato Verde|o|345|-9258|-47626
+Condomínio Fazenda São Pedro Rio Piracanjuba|o|5328|-17992|-48862
+Fazenda Boa Vista|o|3044|-19860|-46155

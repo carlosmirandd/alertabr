@@ -1,0 +1,96 @@
+Cidade Alta|b|3700|-22729|-47641|12590
+Cidade Alta|b|5219|-15606|-56122|8276
+Cidade Alta|b|1509|-8312|-35982|8541
+Cidade Alta|b|1163|-5786|-35209|5345
+Nova Altamira|b|158|-3175|-52190|6467
+Jardim Altamira|b|158|-3198|-52225|6415
+Vila Alta|b|941|-7226|-39409|5073
+Alta Tensão I|b|2309|-19972|-43994|1710
+Cidade Alta|b|19|-11719|-61800|5872
+Cidade Alta|b|5240|-11420|-58787|5830
+Cidade Alta|b|4648|-29172|-51519|3670
+Altamira|b|940|-5172|-40679|4029
+Cidade Alta|b|4130|-25304|-54092|4451
+Cidade Alta|b|5184|-9854|-56068|4308
+Jardim Cidade Alta|b|5309|-14634|-57501|2768
+Cidade Alta|b|4329|-28938|-49502|3137
+Cidade Alta|b|5085|-29623|-52193|2402
+Cidade Alta|b|4598|-26987|-51176|2342
+Cidade Alta|b|1051|-4039|-40862|2250
+Cidade Alta|b|4981|-29821|-50518|2229
+Cidade Alta|b|4819|-29128|-56550|2154
+Cidade Alta|b|4400|-28745|-49416|1991
+Cidade Alta|b|3048|-17863|-41512|1052
+Cidade Alta|b|4992|-29967|-51730|1666
+Cidade Alta|b|4589|-28922|-49689|1838
+Cidade Alta|b|633|-2563|-44143|612
+Cidade Alta|b|4663|-30111|-51963|1397
+Jardim Cidade Alta|b|4446|-27185|-51513|1150
+Altamira|b|826|-7069|-41509|809
+Cidade Alta|b|0|-11932|-61985|1288
+Alta Tensão|b|2309|-19966|-44001|218
+Cidade Alta|b|5201|-16072|-57677|665
+Cidade Alta|b|3187|-22459|-42661|744
+Cidade Alta|b|8|-11517|-61011|748
+Cidade Alta|b|4386|-26898|-53169|1064
+Cidade Alta|b|46|-11767|-63043|1006
+Cidade Alta|b|5234|-11009|-55239|1251
+Vila Alta|b|3100|-20753|-41531|673
+Cidade Alta|b|4451|-27830|-50394|254
+Altamira|b|2371|-18730|-49202|572
+Cidade Alta|b|4536|-26600|-53060|808
+Cidade Alta|b|4586|-27304|-49798|468
+Cidade Alta|b|4846|-29583|-55481|462
+Cidade Alta|b|4537|-26902|-51411|528
+Jardim Cidade Alta|b|4870|-29155|-51864|409
+Vila Alta|b|5289|-14499|-57007|388
+Cidade Alta|b|4622|-28866|-51279|148
+Nova Altamira|d|4019|-23892|-51358
+Altamira|p|599|-5117|-44497
+Cidade Alta|n|16|-8703|-63994
+Altamira|p|457|-3858|-46189
+Vila Alta|p|1633|-7982|-36102
+Altamira dos Borbas|p|456|-4249|-44482
+Cidade Alta|p|580|-2701|-44902
+Altamira|p|1989|-14540|-40065
+Altamira|p|2114|-14250|-43132
+Altamira|p|1885|-10470|-43492
+Residencial Alta Vista|n|3731|-22070|-51373
+Altamira do Tocantins|p|440|-12154|-46452
+Altamira|p|634|-5119|-44495
+Altamira|q|593|-2700|-45272
+Altamira|p|2661|-19569|-43562
+Altamira I|i|940|-5170|-40675
+Condomínio Fazenda Alta Vista / Condomínio Reserva São José|n|3775|-23622|-47549
+Altamira Aticum|i|1944|-8955|-39880
+Altamira|n|1931|-11773|-37810
+Vila Altamira|n|2385|-17298|-41518
+Alta Floresta|i|5215|-13624|-59650
+Altamira I / São Matheus|i|544|-5712|-45555
+Altamira II|i|544|-5715|-45555
+Alta Floresta do Povoado Caiçara|q|523|-5772|-44043
+Alta Glória|i|5303|-11068|-53274
+Altamira|i|60|-9281|-71920
+Altamira|q|886|-9360|-42796
+Altamira|n|863|-7506|-42558
+Altamira|a|518|-6812|-47058
+Alta Floresta|a|484|-4829|-46790
+Altamira|o|539|-5282|-47707
+Fazenda Altaneira|o|2044|-9590|-40383
+Altamira|o|1062|-5745|-40133
+Altamira I|o|1062|-5752|-40130
+Altamira|o|2177|-12532|-39260
+Altamira de Jesus|o|1852|-11208|-39043
+Altamira|o|1025|-6043|-40680
+Vila Alta Floresta|o|141|1864|-60690
+Alta Floresta|o|164|-3741|-55987
+Altamira|o|2028|-15004|-39962
+Fazenda Altamira|o|2078|-15656|-39320
+Sítio Alta da Boa Esperança|o|1407|-7337|-35406
+Altamira|o|803|-5537|-42909
+Altamira|o|105|-1782|-66544
+Alta Vista|o|667|-8220|-40951
+Altamira de Cima|o|2661|-19524|-43562
+Altão|o|1689|-9688|-37038
+Alta Floresta|o|299|889|-50858
+Altamira|o|411|-12305|-46838

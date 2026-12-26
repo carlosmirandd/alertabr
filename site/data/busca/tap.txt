@@ -1,0 +1,259 @@
+Tapanã|b|169|-1340|-48472|69294
+Tapera da Base|b|4398|-27689|-48560|12454
+Tapajós|b|4424|-26906|-49246|8078
+Tapera|b|1990|-14788|-39043|3883
+Jardim Tapajós|b|208|-4280|-56018|3121
+Tapiraípe|b|2160|-12287|-40508|3272
+Tapera|b|4398|-27787|-48562|754
+Sitio Tapera|b|3056|-21688|-45238|996
+Tapirapuã|b|5251|-14446|-56796|202
+Tapera|b|2315|-19893|-44262|25
+Tapuirama|d|3067|-19141|-47937
+Taperuaba|d|1057|-4081|-39948
+Tapuiará|d|1039|-5077|-38912
+Tapera|d|902|-3947|-38350
+Tapinas|d|3527|-21447|-48787
+Tapiraim|d|1614|-8416|-36147
+Tapuia|d|1898|-14150|-39331
+Tapirapuã|d|5197|-14891|-58003
+Tapiranga|d|2082|-11441|-40424
+Tapuio|d|927|-4006|-40446
+Tapirama|d|1966|-14215|-39667
+Tapera|d|5050|-31233|-51041
+Tapuia|p|882|-4931|-42717
+Tapirapé|p|216|-5403|-50703
+Taparica|p|2044|-9109|-40270
+Taperão|p|5520|-17700|-50852
+Taperaçu Porto|p|174|-968|-46749
+Tapuio|p|476|-2731|-42805
+Tapuiu|p|922|-2942|-41057
+Taperebateua|p|292|-1051|-46157
+Tapera|p|4553|-26290|-48591
+Tapera|p|2153|-10924|-38535
+Taperinha|p|920|-5027|-39718
+Tapará|p|247|-1644|-52167
+Tapera|p|2185|-12340|-38954
+Tapera Alta|p|998|-3551|-40280
+Tapera de Baixo|p|972|-4537|-40910
+Tapera|n|3191|-21782|-41383
+Tapera|p|1781|-10957|-37370
+Tapera de Baixo|p|1781|-10954|-37382
+Tapera do Lima|p|2021|-11101|-38097
+Tapera|p|1763|-10380|-37015
+Tapagem|p|1899|-9642|-42844
+Tapera de Baixo|p|513|-1871|-44702
+Tapuio|p|1059|-5351|-38164
+Tapuia|p|1740|-9181|-35633
+Tapera de Santa Maria|p|1532|-8010|-35459
+Tapera|n|1590|-9427|-40737
+Tapeba 10|i|934|-3744|-38673
+Tapeba 11|i|934|-3731|-38687
+Tapeba 12|i|934|-3726|-38690
+Tapeba 14|i|934|-3744|-38628
+Tapeba 15|i|934|-3730|-38679
+Tapeba 16|i|934|-3740|-38713
+Tapeba 17|i|934|-3737|-38711
+Tapeba 18|i|934|-3729|-38682
+Tapeba 19|i|934|-3726|-38677
+Tapeba 2|i|934|-3772|-38677
+Tapeba 20|i|934|-3751|-38713
+Tapeba 21|i|934|-3745|-38708
+Tapeba 22|i|934|-3743|-38705
+Tapeba 23|i|934|-3737|-38698
+Tapeba 24|i|934|-3741|-38675
+Tapeba 25|i|934|-3737|-38677
+Tapeba 26|i|934|-3741|-38631
+Tapeba 27|i|934|-3737|-38704
+Tapeba 28|i|934|-3741|-38637
+Tapeba 29|i|934|-3741|-38632
+Tapeba 3|i|934|-3773|-38680
+Tapeba 5|i|934|-3763|-38700
+Tapeba 6|i|934|-3737|-38671
+Tapeba 7|i|934|-3736|-38671
+Tapeba 9|i|934|-3744|-38674
+Tapeba Capoeira|i|934|-3741|-38673
+Tapera|p|1684|-10209|-36627
+Tapera|q|3229|-22401|-43048
+Tapera da Barra|p|1730|-10222|-36748
+Taperinha|p|1730|-10150|-36807
+Tapera Grande|p|643|-2824|-44796
+Tapera da Serra|p|1760|-10808|-37491
+Tapuias|p|1894|-13568|-38996
+Tapuiu|p|950|-4435|-37920
+Tapiragi|p|2007|-14247|-39943
+Tapera|p|1651|-9631|-36324
+Tapuiu|p|1727|-9321|-37367
+Tapera|p|627|-6303|-42857
+Taperi|p|2174|-12757|-39519
+Tapara|i|1152|-5851|-35407
+Tapuio|n|902|-3876|-38408
+Tapagem|q|234|-1423|-56856
+Comunidade Tapira Ponta|i|125|1455|-68355
+Comunidade Tapuruquara Mirim|i|125|-422|-66409
+Tapajós|i|125|-181|-67009
+Tapira Ponta|i|125|1338|-67238
+Taperucu|q|166|-2714|-49725
+Tapuio|n|918|-4387|-37876
+Tapery|i|232|-327|-55836
+Tapuio|n|1852|-11227|-39177
+Tapuya Riacho das Palmeiras|i|2194|-12348|-41865
+Tapera|q|2079|-12569|-38038
+Alto da Tapera|q|2040|-10036|-38379
+Tapado|p|1800|-10596|-37700
+Taperyva'wyry|i|302|1001|-53140
+Tapuya Payaku|i|1084|-5668|-37806
+Tapauku|i|157|1039|-54643
+Tapagem|i|87|-4506|-60415
+Tapii|i|121|-1274|-60525
+Tapypyna|i|121|-1276|-60613
+Tapera|i|1743|-9995|-36603
+Taperinha|q|269|-2000|-47763
+Tapera Melão|q|1999|-12071|-38798
+Tapera|i|1541|-8748|-37697
+Morro do Tapajós|i|210|-6899|-58420
+Nova Tapajós|i|210|-6897|-58424
+Nova Tapajós do Jacareacanga|i|210|-6191|-57671
+Tapajós VI|i|210|-5837|-57508
+Taperebá|i|210|-6733|-57633
+Tape Jere Guarani|i|4234|-24849|-54324
+Tapuia|q|2076|-13901|-38959
+Tapera|q|536|-2722|-43908
+Tapera|i|1631|-9145|-38170
+Taperera|q|304|-885|-51902
+Tapagem|q|2209|-14014|-41243
+Tapuia, Buritina e Aricá|i|5521|-15116|-50040
+Tapuio I|q|643|-2894|-44901
+Tapuio Ii|q|643|-2904|-44897
+Tapera do Caurés|i|81|-1319|-62184
+Tapiriri Syna|i|117|-1647|-61192
+Tapioconga|q|2219|-15123|-41741
+Comunidade Tapira|i|113|-3050|-64775
+Nova Tapes|n|5046|-30638|-51548
+Tapereba|i|297|1217|-52580
+Tapi'ikãgwarãry|i|297|1195|-52902
+Tapereira|i|123|-408|-64561
+Tapy'i|i|3379|-24922|-48030
+Tapyi / Rio Branquinho|i|3379|-24911|-48021
+Tapixi|i|4146|-25341|-52667
+Tapixi / Lebre|i|4146|-25344|-52670
+Taperera|q|310|-885|-51902
+Tapuia|q|1318|-6601|-35622
+Tapera|q|2172|-11989|-38837
+Taperinha|q|2172|-11996|-38840
+Tapuio|q|834|-8524|-41362
+Taperinha|q|2112|-12044|-38601
+Fazenda Taperinha|q|2112|-12044|-38602
+Tapiparanytãwa (Córrego da Onça)|i|5300|-10707|-51314
+Tapiraka|i|5300|-10583|-50810
+Taperinha|q|2788|-15319|-43305
+Tapera|q|2944|-18448|-43239
+Tapuia|i|5481|-15105|-50044
+Tapuia Gleba 2|i|5481|-15056|-50020
+Vila Tapuio|a|793|-4078|-42829
+do Taperuçu|a|269|-1942|-47814
+Tapera 1|o|1590|-9434|-40752
+Tapera 2|o|1590|-9432|-40743
+Tapera 3|o|1590|-9448|-40696
+Tapuió|o|1590|-9387|-40636
+Taperinha|l|1778|-10677|-37471
+Tapera|o|2044|-9605|-40645
+Tapera|o|1652|-9817|-36650
+Tapera|a|1793|-10402|-36593
+Tapera|o|653|-5330|-43163
+Tapera Grande|o|501|-4768|-43615
+Tapera|o|4164|-25460|-48612
+Tapurah / Itanhangá|a|5233|-12251|-56860
+Tapera do Nico|o|1784|-10891|-37651
+Tapera do Saco|o|1784|-10958|-37648
+Tapera dos Modestos|o|1784|-10812|-37693
+Fazenda Tapera|o|1622|-7967|-38181
+Tapuio Velho|o|1039|-5057|-38635
+Tapajós|o|1041|-5322|-39195
+Tapajós I|o|1041|-5331|-39203
+Fazenda Tapuia|o|2196|-10372|-40081
+Tapuio|o|893|-3258|-39975
+Sítio Tapuio|o|1578|-8146|-40081
+Tapui|o|1578|-8169|-40050
+Alto da Tapera|o|830|-4204|-41832
+Tapera|o|1007|-5147|-38516
+Tapera|o|1062|-5938|-40410
+Tapera I|o|1062|-5931|-40407
+Tapuio|o|1052|-3551|-38946
+Tapuio I|o|1052|-3551|-38943
+Tapuio I|o|918|-4516|-38324
+Tapuio II|o|918|-4519|-38322
+Tapera do Dique|o|2177|-12478|-39278
+Tapera|o|1860|-10746|-42873
+Tapicuru|o|2220|-11019|-38760
+Tapera|o|2134|-14474|-40222
+Tapera de Baixo|o|2086|-10482|-39345
+Sítio Tapadão|o|1636|-7525|-35363
+Tapera|o|2060|-13746|-41940
+Tapuia|o|899|-3239|-39791
+Tapera|o|2064|-13204|-42687
+Taperinha|o|2185|-12464|-38960
+Tapinha|o|2168|-11191|-39304
+Tapera Baixa|o|998|-3550|-40269
+Tapera Baixa I|o|998|-3558|-40278
+Tapera Baixa II|o|998|-3557|-40271
+Tapera 2|o|2040|-10032|-38366
+Tapera|o|1004|-7291|-39174
+Tapera|o|1748|-9931|-36389
+Tapera do Meio|o|972|-4532|-40890
+Tapera do Meio I|o|972|-4532|-40892
+Fazenda Tapera|o|2027|-10725|-39871
+Sítio Tapuio|o|1523|-7548|-39725
+Tapuio|o|1763|-10436|-37088
+Sítio Tapera|o|1059|-5238|-38208
+Sítio Tapera II|o|1059|-5241|-38209
+Taperinha|o|1059|-5233|-38157
+Taparabu|o|305|4014|-51697
+Tapera|o|723|-3388|-41581
+Fazenda Tapera|o|2098|-12983|-38937
+Taperinha|o|218|-873|-47790
+Tapera Velha|o|996|-3149|-40147
+Tapera|o|2450|-16613|-44664
+Sítio Tapera|o|1749|-9884|-37002
+Fazenda Tapagem|o|1889|-14519|-42180
+Tapera Rio Vermelho|o|2634|-19486|-43768
+Taperinha|o|1927|-12509|-38947
+Tapadinho|o|939|-3693|-40675
+Tapera|o|939|-3567|-40752
+Tapera|o|2111|-12469|-42904
+Comunidade Tapauazinho|o|130|-5704|-64357
+Tapuio|o|1527|-7990|-37958
+Tapiá|o|1038|-5808|-40752
+Tapuio|o|1753|-10287|-37096
+Tapera de Leo|o|2190|-12706|-39241
+Tapuio|o|1040|-6202|-39204
+Sítio Tapera|o|1559|-8725|-36386
+Tapororoca|o|1867|-11508|-39131
+Tapera|o|3696|-22724|-46576
+Tapera|o|1871|-11615|-38789
+Tapera|o|2050|-14098|-42139
+Tapera|o|1071|-3331|-40845
+Fazenda Tapera 1|o|1577|-8499|-39629
+Fazenda Tapera 2|o|1577|-8507|-39624
+Tapera|o|1813|-11350|-37539
+Tapera|o|1783|-10508|-36777
+Tapera|o|2823|-19909|-45080
+Tapaiúna|o|310|-878|-51984
+Tapera|o|2108|-12955|-42155
+Fazenda Tapera|o|1844|-12226|-39123
+Tapera|o|827|-6408|-41362
+Tapera|o|1832|-13331|-42143
+Tapuio|o|1318|-6588|-35610
+Tapera|o|1818|-10769|-37569
+Taperas|o|644|-3943|-45299
+Tapera|o|2048|-13480|-41546
+Fazenda Tapera|o|1827|-13284|-41607
+Lagoa Tapada|o|1426|-6941|-38188
+Tapera|o|1786|-10677|-37540
+Tapera|o|725|-3610|-41404
+Tapera|o|1372|-7254|-37785
+Tapera|o|1658|-9823|-37193
+Tapanhu|o|2694|-21512|-44366
+Tapera|o|747|-7584|-42780
+Taperinha|o|2314|-15741|-41674
+Tapera da Cláudia|o|2348|-19514|-44485
+Tapagem|o|849|-7468|-41873

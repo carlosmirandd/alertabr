@@ -1,0 +1,283 @@
+Turiaçu|b|3242|-22862|-43342|11613
+Tupi B|b|2309|-19835|-43917|13397
+Tupi|b|3726|-24020|-46462|19577
+Chácaras Tubalina e Quartel|b|3067|-18927|-48319|13756
+Tupi A|b|2309|-19836|-43925|9133
+Tulipas|b|3560|-23154|-46966|14167
+Tubalina|b|3067|-18936|-48299|9564
+Tupiry|b|3726|-24012|-46470|12185
+Alto Turu|b|633|-2510|-44195|13354
+Tucanos|b|4102|-23346|-51165|6743
+Turiúba|b|633|-2563|-44099|8798
+Turmalina|b|2558|-18857|-41980|7953
+Novo Tupi|b|2309|-19836|-43908|3170
+Parque Turf Club|b|3191|-21768|-41310|4798
+Parque Residencial Tubarão|b|3166|-20151|-40238|4420
+Tucum|b|3113|-20314|-40379|4113
+Parque Residencial Tuiuti|b|4120|-23402|-51894|3784
+Túnel de Ibirité|b|2309|-19986|-44047|1664
+Tucumanzal|b|16|-8780|-63896|1600
+Parque Vila Tucuruí|b|231|-4251|-49941|2677
+Tupy|b|3519|-24212|-46850|1953
+Tucumanaúba|b|280|-699|-48517|3305
+Tupi|b|16|-8782|-63900|822
+Tuim|b|3187|-22453|-42654|1100
+Tucanos|b|5047|-29651|-50760|995
+Tuiuti|b|4164|-25519|-48511|661
+Turu|b|225|-2009|-54081|818
+Alto da Tubiba|b|1377|-7071|-37284|641
+Tupã|b|2630|-19001|-49454|624
+Tucanos|b|0|-11934|-62010|325
+Tupinambá|b|913|-7312|-39310|191
+Tucuruvi|d|3829|-23482|-46604
+Tupi|d|3700|-22744|-47526
+Tucunduba|d|934|-3870|-38755
+Tupy|d|3522|-23545|-48237
+Tuiuty|d|4648|-29080|-51558
+Tucuns|d|940|-5241|-40919
+Turvínia|d|3335|-21015|-48646
+Tupantuba|d|4978|-28932|-54827
+Tuína|d|998|-3580|-40295
+Tupaoca|d|1472|-7573|-35168
+Tupuraí|d|4819|-29261|-56185
+Tupiraçaba|d|5480|-14470|-48551
+Tujuguaba|d|3403|-22379|-47164
+Tupinambá|d|4836|-28476|-51524
+Tupinambá|d|3937|-23285|-51770
+Tupanci|d|5018|-30145|-53842
+Tuparecê|d|2722|-16425|-41624
+Turiba do Sul|d|3515|-23762|-49273
+Túnel Verde|d|4636|-30194|-50362
+Tupanaci|d|1572|-8271|-38556
+Tuiutinga|d|2572|-21094|-42713
+Turvinho|d|4723|-27800|-53700
+Vila Turvo|d|4678|-27710|-53782
+Tucumanduba|p|151|-1767|-49036
+Tupe|i|111|-3057|-60268
+Turui|p|168|-1646|-48601
+Tupe Pen do Morro do Osso|i|4931|-30119|-51249
+Tucuns|p|1064|-3751|-41167
+Tucuru|p|1953|-10520|-38901
+Tucuns dos Pedros|p|823|-4551|-41429
+Tuapaoca 1|p|1472|-7583|-35152
+Tubibas|p|1233|-5335|-35826
+Tucum|p|3498|-24567|-47525
+Turiaçu|p|1647|-7666|-35366
+Tucumã|p|457|-3957|-46246
+Vila Tucumã|i|264|-2463|-55175
+Tupi 1|p|1504|-8964|-36165
+Turara|p|1160|-6127|-35366
+Tupinambá de Abrantes|i|1897|-12849|-38265
+Tutoya do Vale|n|3813|-21931|-47895
+Tupinamba|p|235|-1584|-47255
+Turirana|p|463|-1551|-45061
+Tupiaçu|p|1887|-12553|-39293
+Tucuns|p|546|-5014|-44713
+Tucano II|p|297|1096|-52458
+Tupinambá Olivença|i|1990|-14943|-39018
+Tupinambá do Maruim|i|1990|-15040|-39119
+Tupã|i|1990|-15045|-38999
+Tuchelândia|p|5532|-14345|-49695
+Tucumã|i|11|-10747|-61568
+Tukamã|i|158|-5359|-54470
+Tukayá|i|158|-5392|-54454
+Tururukari-uka|i|109|-3165|-60436
+Tubarão|i|21|-11419|-60439
+Tubibau|p|1131|-5257|-36158
+Tunicos|q|1477|-7583|-40646
+Tucuma Mearim|i|475|-5627|-45442
+Tukurai / Elizete|i|475|-5659|-45487
+Turywete Haw|i|475|-5687|-45501
+Tuiutiba|n|1900|-10409|-40280
+Tukumay|i|533|-5880|-45594
+Vila Turi-Açu|n|281|-2434|-48737
+Turé Mariquita|i|284|-2284|-48338
+Tukan|i|284|-2297|-48353
+Ture|i|284|-2338|-48342
+Ture I|i|284|-2302|-48335
+Tucumandeua|q|284|-2272|-48191
+Turuni|i|234|41|-56961
+Tucuns|p|751|-6682|-42702
+Comunidade Tunu Rio Xie|i|125|1445|-67201
+Sítio Tukandira|i|125|-24|-67174
+Tucumã (Taperera)|i|125|-420|-66373
+Tucumã Rupita|i|125|1489|-68645
+Tucunaré|i|125|648|-67240
+Tucunaré Cachoeira|i|125|705|-69526
+Tucunaré Laho|i|125|1313|-68624
+Tucunaré de Baixo|i|125|682|-69533
+Tucunaré de Cima|i|125|580|-69905
+Tumbira|i|125|-343|-67531
+Tunui Cachoeira|i|125|1390|-68153
+Turungane|i|232|2051|-55872
+Tuwajwit|i|232|-128|-56009
+Tutóia Velha|n|659|-2793|-42355
+Turama|i|662|-3126|-45140
+Tucumã Xucuru|i|108|-7287|-64784
+Tumia|i|108|-7746|-66439
+Turvo dos Almeidas|n|3384|-23858|-48205
+Tucuxi|i|80|-3827|-59174
+Turizinho|i|666|-3181|-46241
+Tupimondé|i|15|-11517|-60443
+Tumbalalá|i|1944|-8726|-39445
+Turedjam|i|236|-6893|-51073
+Turimirim|q|658|-2149|-45288
+Turma Vinte e Seis|n|3364|-22645|-44997
+Tuiarare / Tuyarare|i|5282|-11438|-53395
+Tupeku|i|5282|-12552|-52602
+Tukay|i|305|3218|-51555
+Tukuyui|i|305|3246|-51338
+Tuluhí|i|305|3675|-51769
+Turima|i|124|-3013|-68270
+Tucuns 1|q|488|-3823|-42855
+Tucuns 2|q|488|-3826|-42860
+Tupiratã|p|336|-8287|-48471
+Tuxá|i|1985|-12085|-43255
+Tucunaré|i|210|-6697|-57432
+Tukumã|i|210|-8914|-57202
+Tucuns|n|884|-7118|-44325
+Tukapehy|i|272|-6005|-48718
+Turipuku|i|5248|-9716|-53967
+Tucum|q|2209|-13959|-41202
+Tupã|i|260|-1767|-46948
+Recanto dos Tucunarés|n|3601|-20193|-48075
+Tupã Nhe / Deuses da Montanha|i|4136|-25616|-48937
+Tubarão|q|453|-2555|-44682
+Tubarão 2|q|453|-2542|-44684
+Tucuma|i|5215|-13328|-60084
+Tuxi Aldeia Mãe|i|1828|-8745|-39289
+Tucuman|i|145|3868|-59899
+Tucum|q|494|-3323|-45080
+Tucum Alegre I|q|494|-3324|-45092
+Tupã Supé|i|133|-3080|-64979
+Tupete|q|1666|-9129|-37648
+Tungo|q|569|-2061|-44773
+Tupã.|i|540|-5424|-45862
+Turiwyry|i|297|847|-52594
+Tupã|i|1507|-8349|-38856
+Tuxá|i|1859|-10612|-38721
+Tucum|q|1851|-12244|-38272
+Tubatuba|i|5247|-10948|-53316
+Tucunzal|q|590|-2554|-44834
+Tucumã|i|106|-3029|-66206
+Turahipiu|i|143|2517|-63672
+Tuxá|i|2159|-8841|-38768
+Tuxa Kionaha|i|2095|-12342|-43291
+Tupinambá|i|2154|-15280|-40638
+Tupara|i|5261|-12204|-53964
+Tucunarezal|i|5218|-9466|-58432
+Tuiuê|a|109|-3695|-61065
+Tucandeira|i|68|-9147|-70180
+Tucandeira Nova|i|68|-9333|-70406
+Tupinambá|i|2186|-15063|-39293
+Tucum|q|472|-2733|-44705
+Tuxá|i|1545|-8777|-38768
+Tuxá Pajeú|i|1545|-8743|-38675
+Tupinambá|n|3504|-20022|-50241
+Bairro do Turvo|o|3824|-23056|-45969
+Loteamento Tucunaré|n|3518|-21919|-48887
+Tupã|a|72|-10534|-68720
+Tuturuba|l|713|-4790|-42124
+Turvo|o|3522|-23842|-48204
+Turvo dos Rodrigues|o|3522|-23836|-48256
+Tucum|o|1834|-12252|-38515
+Turvo|o|2604|-19651|-43358
+Tucunare|o|508|-4538|-44045
+Tuturuba|o|508|-4374|-43947
+Tucum Mirim|o|2231|-13357|-39194
+Tubajara|o|593|-2492|-45170
+Loteamento Tunel|l|542|-4551|-47492
+Tutanguira|o|506|-3437|-43438
+Comunidade Tuiuca|o|131|-3441|-64502
+Tucunzeiros|o|893|-2946|-40078
+Tucunzeiros I|o|893|-2944|-40077
+Tucunzeiros II|o|893|-2937|-40075
+Tucunzeiros III|o|893|-2943|-40064
+Tucuns|o|922|-2947|-40598
+Tucuns I|o|922|-2952|-40589
+Tucuns II|o|922|-2957|-40589
+Fazenda Tucucuru|o|1953|-10522|-38908
+Sítio Tuncas|o|966|-6406|-39110
+Sítio Tuncas I|o|966|-6407|-39111
+Tua|o|1943|-12730|-39071
+Tucuns|o|1074|-3401|-41123
+Tururim|o|2012|-16974|-39612
+Alto Tucanos|o|5047|-29602|-50733
+Tucuns|o|1440|-7032|-35225
+Tucano de Fora|o|2220|-10956|-38740
+Turvo dos Almeidas 2|o|3384|-23865|-48191
+do Tubarão|a|1432|-7111|-37293
+Tucuns|o|958|-4224|-40962
+Tucuns I|o|958|-4238|-40826
+Tucuns|o|899|-3205|-39795
+Turvo de Baixo|o|4263|-25838|-50517
+Tucuns|o|745|-3921|-42287
+Tucunzeiro|o|465|-2987|-42118
+Tucuns|o|972|-4471|-40879
+Tucuns I|o|972|-4472|-40887
+Tupaoca 2|o|1472|-7593|-35159
+Tupaoca 3|o|1472|-7595|-35157
+Tupaoca 4|o|1472|-7600|-35154
+Tupaoca 5|o|1472|-7589|-35166
+Tucuns|o|1067|-3849|-41028
+Comunidade Vila Tucumanduba|o|82|-2886|-57048
+Turi dos Costa|o|483|-3533|-45986
+Turvo|o|2781|-22240|-46277
+Recanto Tucunaré|o|5480|-14409|-48948
+Turvinho|o|3828|-24012|-47964
+Tuari|o|582|-5530|-43458
+Sítio Tungão|o|1532|-8040|-35284
+Tupim|o|1888|-12538|-38925
+Vila do Túnel|o|484|-4210|-46492
+Tucuns|o|723|-3439|-41337
+Turvinho|o|3693|-23817|-47631
+Turvo|o|3693|-23789|-47728
+Turvo dos Antunes|o|3693|-23785|-47704
+Comunidade Tupe|o|97|-2514|-65928
+Comunidade Tumbira Um|o|116|-4010|-58792
+Tucanguira|o|535|-2722|-43694
+Turiaçu 2|o|1647|-7669|-35367
+Tucuman|o|457|-3954|-46241
+Comunidade Tucunaré|o|118|-5871|-60238
+Turma do Alto|o|2797|-19258|-44249
+Sítio Tucum|o|1693|-9817|-36493
+Centro do Tunico|o|515|-5050|-44414
+Tupanceretan|o|5116|-21676|-56530
+Turvão|o|2512|-20804|-42655
+Comunidade Turiacu|o|130|-5014|-62998
+Turvo|o|3398|-23265|-47972
+Turcos|o|1650|-9352|-37942
+Tumbira|o|164|-3548|-55366
+Bairro Turma Nove|o|4302|-23782|-49803
+Tucum|o|572|-3052|-43867
+Turvo|o|4205|-25819|-49432
+Tumbalala|o|1828|-8727|-39444
+Tuncas|o|942|-4409|-40875
+Tuncas I|o|942|-4428|-40868
+Tuncas II|o|942|-4429|-40863
+Tuncas III|o|942|-4407|-40872
+Tuncas IV|o|942|-4426|-40873
+Fazenda Tucano|o|4281|-23759|-52830
+Turvo de Alvinópolis|o|2268|-20061|-43233
+Turvo|o|2903|-18459|-42994
+Sítio Tubiba|o|1279|-6353|-37531
+Tucano|o|297|1098|-52391
+Tucuns|o|936|-3076|-41203
+Tucunzeiro|o|452|-2987|-42133
+Tucum|o|2349|-22337|-45784
+Tum Tum|o|3090|-16860|-42207
+Lagoa do Tubí|o|1773|-10148|-37295
+Tuxa Dzorobabe|o|2159|-8887|-38703
+Turvo|o|2563|-20582|-42972
+Tucum|o|405|-12316|-48452
+Povoado Tucuns|o|566|-3594|-42681
+Bairro dos Tuncuns|o|3681|-22722|-46481
+Turvo|o|2485|-19858|-42722
+Fazenda da Tumba|o|2596|-19579|-44379
+Tucuns|o|781|-4371|-41552
+Tucunduvas|o|3275|-23523|-47793
+Tucuns|o|857|-4130|-41197
+Tuiuiú|o|777|-9253|-43153
+Turvo|o|2713|-18389|-42928
+Turvo|o|3021|-19012|-43092
+Turvo|o|2432|-22132|-45430

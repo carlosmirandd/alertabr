@@ -1,0 +1,15 @@
+Jardim Alcântara|b|3247|-22830|-43005|4735
+Alcantilado|d|5230|-16416|-53522
+Alcântara|q|635|-2527|-44287
+Alcântara|i|108|-7485|-65308
+Bairro Alcides|q|2117|-12697|-43182
+Alcântara|q|453|-2404|-44416
+Fazenda Alceu Falchetti|o|5520|-17609|-50867
+Alcobrás|a|56|-10366|-67795
+Alcast do Brasil|o|4032|-26038|-52937
+Sítio Alça de Peia 1|o|1466|-7725|-37641
+Sítio Alça de Peia 2|o|1466|-7724|-37636
+Sítio Alça de Peia 3|o|1466|-7721|-37628
+Sítio Alça de Peia 4|o|1466|-7716|-37634
+Alcântara|o|1832|-13398|-42133
+Alcobaça|o|2692|-17098|-40748

@@ -1,0 +1,82 @@
+Tatuquara|b|4005|-25563|-49322|56054
+Tatetos|b|3811|-23816|-46577|2274
+Nova Tatuí|b|3870|-23344|-47859|2452
+Tatsch|b|5018|-30174|-53561|1613
+Morro do Tatu|b|3175|-23004|-44308|319
+Tatus|b|760|-2833|-41827|747
+Jardim Tatuí|b|3870|-23358|-47877|288
+Tatuapé|d|3829|-23549|-46568
+Tatuamunha|d|1729|-9214|-35337
+Tatu|p|1865|-12289|-45000
+Tatus|p|1628|-7930|-35789
+Tatajuba|p|922|-2859|-40694
+Tatu|p|3371|-24802|-48213
+Tatajuba|p|1014|-5613|-40862
+Vila Tatuteua|p|217|-708|-47421
+Tatu|p|2144|-10635|-39038
+Tatus|p|1633|-7976|-36104
+Tataíra|p|5542|-13079|-49975
+Bairro do Tatu / Vila Pecin|n|3570|-22697|-47390
+Tatu Bola|i|5309|-14415|-58490
+Tataíra|p|1315|-7262|-37040
+Tatapuí|p|4023|-23878|-50420
+Tataúba|n|3363|-23044|-45705
+Tatuzinho|q|593|-2671|-45270
+Povoado Tatuzinho|q|593|-2670|-45270
+Tatu|q|2642|-15396|-44364
+Tatuaia|q|276|-1550|-47818
+Tatui|i|5239|-10921|-57535
+Tatituquara|q|165|-2702|-49982
+Taturi|i|4039|-24129|-54293
+Tatarezão|i|8|-11075|-60700
+Fazenda Tatu|i|1528|-8465|-38089
+Tateto|i|4435|-26781|-49747
+Tatuzinho|q|602|-2672|-45273
+Tatuape|i|5224|-11568|-53549
+Tatetu|n|3275|-23568|-47887
+Tatetos|n|4025|-26239|-53254
+Tatu|a|713|-4785|-42300
+Vila Tatus|a|180|-2140|-46388
+Tatu|a|1783|-10360|-36756
+Sítio Tatus 1|o|1628|-7928|-35797
+Sítio Tatus 2|o|1628|-7904|-35790
+Sítio Tatus 3|o|1628|-7921|-35790
+Sítio Tatus 4|o|1628|-7931|-35794
+Sítio Tatus 5|o|1628|-7963|-35784
+Sítio Tatajuba|o|966|-6413|-39077
+Sítio Tatajuba II|o|966|-6414|-39079
+Sítio Tatajuba de Baixo|o|966|-6391|-39056
+Tatajuba de Baixo|o|966|-6391|-39056
+Povoado Tatajuba|o|512|-4283|-44210
+Sítio Tatu 1|o|1613|-8612|-36417
+Sítio Tatu 2|o|1613|-8617|-36412
+Tatu|o|2035|-13481|-40042
+Tatajuba|o|1050|-4701|-39850
+Tatujaba|o|1050|-4701|-39850
+Povoado Tatajubinha|o|657|-1799|-45592
+Tatu|o|2854|-15724|-42994
+Tatu|o|2027|-10703|-39938
+Tatu|o|2336|-16161|-44449
+Assentamento Nova Tatiana|o|1381|-7233|-35135
+Tatu|o|2890|-15651|-42671
+Tataíra|o|928|-6963|-39205
+Tatu|l|2836|-20554|-44444
+Tatupeba|o|1405|-6863|-34939
+Tatupeba 1|o|1405|-6866|-34933
+Tatu|o|1683|-9506|-36731
+Tataíra|o|909|-6837|-39729
+Alto do Tatu|o|1616|-8473|-35851
+Tatajuba|o|1049|-7119|-39827
+Sítio Tataíra|o|1032|-5819|-39373
+Tatigue|o|3476|-23378|-48242
+Tatajuba|o|550|-3925|-44864
+Tataíra|o|1857|-12364|-44377
+Tatajuba|o|485|-4454|-45057
+Tatu|o|2108|-12773|-42198
+Tatu Jupi|o|3985|-25047|-53779
+Tataíra|o|551|-6049|-43339
+Tatu|o|2920|-19442|-42976
+Tatajuba|o|524|-1542|-45817
+Sítio Tatajuba|o|891|-7334|-39095
+Sítio Tatu|o|1266|-7559|-36233
+Tatu|o|2556|-18860|-42498

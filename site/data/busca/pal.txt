@@ -1,0 +1,519 @@
+Conjunto Palmeiras|b|949|-3850|-38531|28223
+Palhano|b|4102|-23332|-51188|27106
+Jardim Palmares|b|3224|-22762|-43515|17945
+da Palhada|b|3224|-22759|-43531|14200
+Vila Palmares|b|3801|-23650|-46560|12968
+Palmeiras|b|2309|-19974|-43982|8465
+Jardim das Palmeiras|b|3067|-18947|-48313|11987
+Palmares|b|2309|-19873|-43934|6431
+Paloma|b|3990|-25355|-49156|13237
+Palestina|b|2162|-12865|-38420|5201
+Palmital|b|3990|-25374|-49163|11181
+Jardim das Palmeiras|b|5203|-13647|-57916|16115
+Palmeiras|b|3247|-22759|-43018|5204
+Palmares|b|2044|-9422|-40526|7145
+Jardim das Palmeiras|b|3759|-22429|-47586|7557
+Nova Palestina|b|3174|-20270|-40326|6118
+Palmeira Imperial|b|1293|-7263|-35910|5151
+Palmeira|b|1293|-7209|-35894|4646
+Parque das Palmeiras|b|4377|-27103|-52644|5256
+Palestina|b|1754|-10896|-37065|3648
+Palmital|b|4377|-27120|-52616|4352
+Palmeiras|b|2558|-18869|-41983|4457
+Palmares|b|119|-2633|-56726|5381
+Palestina|b|924|-4369|-39308|5879
+Jardim das Palmeiras|b|5306|-11842|-55509|3918
+Recanto das Palmeiras|b|882|-5084|-42759|2337
+Palmeira de Fora|b|1716|-9411|-36660|5495
+Vila Palestina|b|3113|-20343|-40395|3072
+Jardim das Palmeiras|b|5219|-15625|-56048|2293
+Jardim Palmeiras|b|5244|-13082|-55909|4193
+Palmeiras|b|3166|-20114|-40305|2082
+Palmeiras|b|2851|-20411|-42892|4186
+Parque das Palmeiras|b|4120|-23383|-51940|1931
+Palestina|b|1607|-7953|-36192|3050
+Palmeiras|b|3048|-17865|-41528|2440
+Jardim das Palmeiras|b|1|-9929|-63028|2470
+Palmital|b|4164|-25526|-48519|2165
+Palmital|b|3139|-19370|-40060|1931
+Alto das Palmeiras|b|4369|-26188|-50407|2897
+Palace Hotel|b|4683|-29364|-50799|2859
+Parque das Palmeiras|b|3175|-22997|-44303|1810
+Parque Das Palmeiras|b|633|-2474|-44196|1541
+Palhinhas|b|1590|-9393|-40520|1286
+Palmiteira|b|5240|-11435|-58753|2619
+Palmeiras|b|3230|-22517|-44008|3143
+Alto Da Palmeira|b|1543|-8519|-35120|1863
+Jardim das Palmeiras|b|5275|-15245|-59308|2246
+Jardim Palmira|b|3870|-23348|-47825|1442
+Vila Palmeira|b|894|-6092|-39448|1902
+Jardim das Palmeiras|b|3346|-23135|-46471|2192
+Paloma|b|2737|-18861|-48880|2247
+Palmeiras|b|3353|-22872|-46529|943
+Palmeiral|b|941|-7220|-39400|998
+Palestina de Fora|b|1798|-10907|-37158|860
+Jardim das Palmeiras|b|3345|-23286|-47666|1136
+Palmeiras|b|5259|-13795|-56071|853
+Palmeirense|b|2851|-20415|-42895|873
+Palheiral|b|31|-8780|-63699|1163
+Chácara das Palmeiras|b|5080|-28518|-50969|765
+Palestina|b|928|-7034|-39279|860
+Das Palmeiras|b|298|2500|-50953|1108
+Jardim das Palmeiras|b|5229|-9938|-54913|779
+Palugana|b|5087|-28931|-51551|762
+Palmeiras|b|2917|-19307|-47529|842
+Jardim Palmas|b|3346|-23128|-46473|502
+Jardim das Palmeiras|b|4378|-28622|-49340|421
+Jardim das Palmeiras|b|5135|-23787|-54292|482
+Palma|b|4611|-29808|-55750|250
+Palmitos|b|4599|-26887|-49843|617
+Palmares|b|4823|-29596|-51154|315
+Palmeiras|b|4473|-26772|-53050|563
+Palame|b|1824|-11184|-38011|223
+Palmas|b|4747|-29289|-51905|165
+Palmital|b|4405|-26042|-48824|155
+Palmeiras|b|4568|-26936|-53013|177
+Vila das Palmeiras|b|3314|-23226|-46621|57
+Palladini|b|4477|-28662|-49193|106
+Jardim Palmeiras|b|3230|-22523|-44012|91
+Palestina de Dentro|b|1798|-10908|-37169|40
+Vila das Palmeiras|b|4594|-26865|-52160|145
+Palmeiras de São Paulo|d|3851|-23641|-46318
+Palma|d|4970|-29724|-53578
+Palestina|d|1798|-10907|-37148
+Palmeirinha|d|4046|-25246|-51551
+Palmas|d|4635|-30933|-53673
+Palmeiras do Manhuaçu|d|2698|-20134|-42090
+Palmeirinha|d|3069|-16039|-46838
+Palmares|d|281|-2490|-48747
+Palanque|d|5085|-29580|-52103
+Palestina do Cariri|d|999|-7473|-38772
+Palame|d|1952|-12067|-37723
+Palestina|d|1014|-5631|-40834
+Palmeiras|d|23|-10380|-64971
+Palmitalzinho|d|3296|-24372|-49047
+Palmeirinha|b|3236|-22098|-41474
+Palmas|d|4626|-29325|-51920
+Palestina|d|1016|-6330|-39031
+Palmares|d|1808|-10929|-37930
+Palmatória|d|979|-4525|-39006
+Palestina do Norte|d|1000|-3613|-40447
+Palmeiral|d|2333|-21639|-46517
+Palmitópolis|d|4141|-24575|-53381
+Palmeira|d|3131|-19694|-40834
+Palmira|d|4255|-25683|-50154
+Palmeira de Resplendor|d|2249|-17805|-42411
+Palmital do Cervo|d|2394|-21456|-45059
+Palmeiras|d|5132|-20447|-55429
+Palmital dos Carvalhos|d|3022|-20987|-43676
+Palmeira|d|1329|-7380|-37623
+Palmeiras do Vale|d|3013|-17609|-42081
+Palmerino|d|3102|-18958|-40972
+Palmital de Minas|d|2346|-16128|-47297
+Palmira|d|2010|-15180|-39572
+Palmeiras de Capela Nova|d|2376|-20873|-43601
+Palhoça (INCRA7)|p|5569|-15734|-48125
+Jardim das Palmeiras|n|3829|-23754|-46755
+Palmares|p|3191|-21402|-41510
+Vila de Palha|p|3191|-21547|-41331
+Palmatoria II|p|1509|-8083|-35974
+Palmatória|p|1509|-8099|-35977
+Palmas|p|3139|-19407|-40370
+Palmares Ii|q|2162|-12854|-38358
+Palma|p|5509|-15282|-47555
+Comunidade da Palestina|p|109|-3284|-60582
+Palmeiral|p|469|-4281|-44783
+Palomas|p|4974|-30812|-55377
+Palmeirinha|p|2034|-11214|-40369
+Nova Palestina|p|281|-2990|-48753
+Palmares|p|2020|-15416|-39848
+Palmeira dos Bentos|p|476|-3049|-42876
+Palmeira dos Eduardos|p|476|-2943|-42982
+Palmeira dos Ferreiras|p|476|-2908|-42906
+Palmeira dos Reis|p|476|-3033|-42838
+Jardim das Palmeiras|n|882|-5090|-42677
+Palma|p|1097|-6653|-37046
+Palma|p|4991|-30688|-54192
+Palmital|p|3238|-22808|-42460
+Vila Palestina|p|253|-4682|-47945
+Palmeira|p|918|-4358|-38029
+Palmeira do Mendes|p|2194|-12407|-42002
+Palestina|p|5449|-15929|-49508
+Palma|p|599|-5181|-44470
+Palmeiras|p|2189|-12559|-38528
+Palmeiras|p|465|-3088|-42061
+Palmeira dos Soares|p|823|-4311|-41516
+Palacete|p|3248|-21790|-41148
+Cidade de Palha|q|3191|-21724|-41315
+Palmeiras|p|2158|-11642|-37910
+Vila Nova Palestina|p|165|-1903|-50300
+Palestina|p|486|-3691|-42994
+Palmeira|p|1952|-11741|-37983
+Palmital|p|2426|-20457|-44686
+Vila Palmeirinha|p|206|-2942|-47820
+Palmirim|i|934|-3731|-38677
+Chácaras Palestina|n|3452|-20528|-47339
+Palmares|p|461|-3148|-44540
+Palmitalzinho|p|4200|-25309|-48998
+Palmeiras|p|2082|-11424|-40760
+Palmeirinha|p|1693|-9824|-36400
+Palmital|p|2726|-17372|-42354
+Palmeirinha|p|885|-6456|-41799
+Palmares I|n|240|-5992|-49839
+Palmares II|n|240|-5946|-49842
+Palmeirinhas|p|1989|-14629|-39946
+Palmeira|p|2675|-20118|-41732
+Palestina|p|227|-2480|-46999
+Palmeirinha|p|721|-5138|-41765
+Palmeiral|p|517|-4928|-44822
+Palmeiral|p|565|-3799|-44512
+Palmeiral II|p|565|-3618|-44470
+Palmeira|p|1049|-7214|-39688
+Palmeiras|p|1921|-11143|-42031
+Palmeiral|p|2213|-11959|-40787
+Morro da Palha|p|4455|-28401|-49364
+Palmeiras do cedro|p|1876|-12752|-41954
+Palmeirândia|p|507|-5168|-47859
+Palmeira da Serra|p|3200|-22575|-43674
+Palmares|p|1859|-10657|-38571
+Palmeira|p|1788|-10699|-37310
+Palmeiras|p|2108|-12988|-42147
+Palestina|p|1773|-10029|-37202
+Palmital dos Pretos|q|3970|-25218|-49767
+Nova Palmira|p|3460|-20715|-50398
+Condomínio Palmeiras Imperiais|n|3774|-23226|-47323
+Palmácia (Serra Verde)|p|1022|-4098|-38815
+Palmeirinha dos Britos|n|941|-7121|-39421
+Palmeirinha dos Vilar|n|941|-7106|-39425
+Palmitinho|q|3164|-18957|-39902
+Palmital|p|2312|-16855|-42445
+Palestina|p|487|-4200|-45646
+Palitozinho|p|5566|-17701|-49776
+Palmares Ii|q|2203|-12702|-38391
+Palestina|p|835|-9545|-44657
+Assentamento Palmeira Boa|q|508|-4875|-44073
+Palatéia|p|1655|-9834|-35950
+Palminha|p|444|-9834|-48109
+Lagoa da Palha|p|1144|-6211|-35489
+Palmito|p|2451|-19060|-44142
+Jardim Palmeiras/Condomínio Terras de Santa Mariana|n|3363|-23104|-45664
+Palmital|n|3255|-22848|-42448
+Novo Palmares do Juquiri|q|223|-1830|-48650
+Palestina|p|1414|-7327|-38005
+Palmeúna|p|5448|-16952|-50256
+Palmas|q|4666|-30298|-53239
+Nova Palma|p|1966|-14297|-39563
+Palmares|i|129|-4012|-69466
+Palhal|q|234|-1453|-56509
+Palmeirinha|q|2642|-15463|-44372
+Palmeirinha|p|1833|-14040|-39831
+Palmeiras|p|1933|-13832|-41148
+Palmeira III|i|112|-6218|-61750
+Palmeiras|i|112|-6071|-62000
+Recanto das Palmeiras / Califórnia|n|3310|-22528|-47158
+Palmeiralzinho|q|662|-2947|-45153
+Palestina|q|662|-2969|-45120
+Palmeiral|q|621|-2908|-45191
+Palmeiras|i|80|-3472|-59173
+Palmeiras|q|611|-2443|-45532
+Palmeiras de Água Boa|q|2189|-12468|-38543
+Palhano|n|2340|-20195|-44001
+Palmeiras|q|616|-3107|-44436
+Condomínio das Palmeiras|n|5354|-16896|-48982
+Palmares|i|2139|-16936|-39369
+Palmas|q|2197|-13547|-43587
+Condomínio Palmeiras e Pouso Alegre|n|5480|-14267|-48308
+Palacete|q|513|-1820|-44854
+Palmitinho|n|3135|-18959|-39903
+Palmito|n|3135|-18904|-39959
+Loteamento Fazenda Palmares|n|3228|-22453|-43398
+Palmeiras|q|1888|-12629|-38879
+Palames|q|2096|-12595|-39115
+Palmeira|i|1641|-8655|-37317
+Jardim das Palmeiras|n|3563|-23930|-47008
+Palmeiras|n|3563|-23924|-46992
+Palmeiras II|n|3563|-23897|-46987
+Palmeiras|q|536|-2589|-43844
+Palmeirinha|q|2082|-11603|-40474
+Palmeirinha|q|588|-3032|-45309
+Bairro Palmital|n|3296|-24538|-48833
+Palmeirinha|n|1826|-11364|-37636
+Palimiu Mawas|i|137|3334|-62973
+Palmeira dos Negros|q|1684|-10142|-36720
+Palmeirinha|i|3986|-25814|-52289
+Bairro das Palmeiras|i|140|2612|-60588
+Palmeiras|q|2124|-13154|-41908
+Palmeiras de Inubia|q|2124|-13146|-41782
+Palmeira dos Negros|q|1730|-10139|-36721
+Palha|q|2100|-10848|-39443
+Palmeiral|q|628|-2964|-44777
+Palmeiras|q|453|-2398|-44649
+Povoado Palmares|q|1808|-10927|-37931
+Vila Nova (Palmas)|i|4312|-26540|-52072
+Palhal|i|45|-12409|-63022
+Palmeiras|q|2838|-20725|-43267
+Palmeira|q|2084|-10983|-40540
+Fazenda Palmeira|q|2084|-10957|-40573
+Comunidade Palmari|i|79|-4296|-70288
+Palmari|i|79|-4290|-70287
+Palmeiras do Javari|i|79|-5138|-72813
+Palhal 1|i|110|-3831|-60894
+Palhal 2|i|110|-3823|-60886
+Palmeiras|i|5202|-14460|-53105
+Assentamento Palmares|o|5569|-15661|-47741
+Palmeira|o|5569|-15530|-47743
+Jardim das Palmeiras|n|3695|-21176|-48926
+Palmital|n|4141|-24439|-53218
+Palmeira|n|1765|-10638|-36974
+Palmela|n|2396|-22126|-45074
+Palmital|n|4073|-25048|-50767
+Palmares do Bom Jesus|q|3064|-16383|-44907
+Palmeira do Norte|i|75|-3262|-68332
+Parque Palmeiras / Jardim Panorama|n|3497|-23185|-46194
+Palmeiras|q|2115|-12516|-41587
+Palmeirinha|q|2817|-15581|-44358
+Palacete|q|647|-1648|-44893
+Palmeiras|q|1853|-12136|-38529
+Palushayu|i|5226|-12289|-53345
+Palmital|q|2758|-21233|-44554
+Palmeiras do Oeste|n|48|-10029|-62349
+Residencial Palmas Del Rey|n|3306|-22166|-49025
+Palmitolândia|n|4295|-24653|-53556
+Palmeira|i|4448|-26883|-49686
+Palmares|a|940|-5034|-40655
+Palmeirinha|i|4599|-26859|-49708
+Nova Palmares|a|1929|-11463|-39302
+Recanto das Palmeiras|l|5520|-17729|-50941
+Palmeira|o|882|-4912|-42752
+Bairro do Palmital|n|3741|-23236|-45540
+Palmital|n|3947|-24215|-52710
+Palestina|q|1715|-9670|-37330
+Palmeira de Fora|n|2247|-20417|-43046
+Recanto das Palmeiras|n|3613|-22947|-47535
+Palmeira II|a|686|-4239|-42008
+Palmital|q|2408|-21234|-44552
+Condomínio das Palmeiras|n|3604|-19943|-50141
+Palmeiras|i|384|-6155|-47704
+Palma-Passos|a|2197|-13541|-43461
+Palestina|o|303|876|-50469
+Palmares|a|324|-5440|-48117
+Recanto Palmeiras I|o|3700|-22729|-47866
+Fazenda Palmital|o|5338|-16289|-48787
+Vila Palmeira|n|4647|-27497|-52616
+Palmatória 3|o|1509|-8100|-35982
+Palmares|a|786|-3461|-42352
+Comunidade Palestina|o|3066|-19469|-47911
+Palestina|a|968|-5198|-40335
+Vila Palmares|a|527|-5728|-47165
+Palmeira|a|870|-5564|-41006
+Fazenda Palma|o|5457|-16191|-48097
+Palmares|a|573|-3350|-43819
+Palma|o|4949|-32035|-52325
+Palheiros III|a|1236|-5535|-37170
+Palestina|a|1198|-5944|-36760
+Palmital|o|3933|-25621|-49413
+Palma 1|l|1625|-8578|-35109
+Vila da Palha|o|3048|-17921|-41501
+Palmeirinha 1|o|941|-7176|-39482
+Palmeirinha 2|o|941|-7174|-39476
+Palmeiras|o|3177|-22788|-42417
+Palmeiras|o|978|-3536|-39613
+Palmital|o|3237|-22423|-44738
+Conjunto Palestina|a|2240|-12275|-41208
+Palmital|o|2604|-19697|-43251
+Palmeira/Mosquito|a|787|-3517|-42497
+Fazenda Palmares|u|3785|-21785|-47263
+Palestina I|o|1784|-10733|-37638
+Palestina II|o|1784|-10749|-37651
+Palhinha|o|3587|-23389|-46607
+Palmeirinha|o|2698|-20093|-42102
+Palmital|o|2698|-20284|-42114
+Vila Palmira|o|3888|-23370|-44827
+Palmital 2|o|3255|-22839|-42461
+Fazenda Palmeiras|o|3523|-23959|-48990
+Palmeirinha I|o|3069|-16027|-46923
+Palmares|a|40|-10958|-62554
+Sítio Palestina|o|2201|-11649|-38959
+Palmeira|o|506|-3837|-43396
+Palmares Dois|o|940|-5046|-40692
+Palmital|o|3087|-20820|-42860
+Palanque / Travessa São Francisco|o|5085|-29572|-52131
+Bairro Palhares|o|3288|-22764|-46802
+Fazenda da Palmeira|o|3288|-22653|-46838
+Palmeirinha|o|476|-3052|-42881
+Palmeirinha II|o|476|-3058|-42891
+Palmeira dos Urquizas|o|830|-4434|-41755
+Palmeira 1|l|1502|-8323|-35750
+Palmeira Grande|o|2642|-15457|-44790
+Sítio Palha – Pedra Solta|o|1485|-8167|-35766
+Palmares|o|966|-6404|-38918
+Palmares II|o|966|-6407|-38922
+Palmeira|o|966|-6388|-38626
+Palmeira II|o|966|-6389|-38622
+Palmeirinha de Cima|l|4273|-24294|-49321
+Fazenda Palmeira|o|3744|-24506|-47685
+Palestina|a|1940|-13392|-39819
+Palmeira alta|o|1722|-10109|-36404
+Palmital 2|o|3238|-22815|-42454
+Palmeiras|o|954|-3272|-41202
+Palmeiras|o|3310|-22548|-47178
+Sítio Palmeiras 1|o|3310|-22561|-47201
+Sítio Palmeiras 2|o|3310|-22564|-47188
+Sítio Palmeirinha|o|1494|-8563|-37141
+Palhas|o|1673|-10037|-36364
+Palmeira|o|1852|-11184|-39084
+Palmeiras|o|977|-3630|-39576
+Palmeirinha|o|2194|-12441|-41861
+Comunidade Palestina Nova Galileia|l|4364|-26168|-49345
+Palmeiras|o|3426|-21442|-51527
+Centro das Palmeiras|o|548|-4930|-45169
+Vila Palmares|o|3108|-18739|-40796
+Palmeira|o|774|-4850|-42610
+Palmeira|o|958|-4216|-40801
+Palmeira I|o|958|-4217|-40799
+Palmeira II|o|958|-4223|-40798
+Palmeira III|o|958|-4228|-40800
+Palmeira|o|745|-3849|-42145
+Palestina|o|1050|-4675|-39769
+Palmital|o|3246|-21688|-41798
+Palestina|o|808|-6993|-42228
+Palha|o|1748|-10022|-36382
+Palma|o|1625|-8578|-35110
+Parque das Palmeiras|o|460|-5549|-46773
+Palmeiras Juntas|o|486|-3656|-42841
+Palmeira|o|2178|-12383|-44965
+Palmeiral|o|2178|-12514|-45081
+Palmeira Comprada|o|483|-3616|-45890
+Vila da Palha|o|483|-4113|-46417
+Palmeiras|o|2135|-12405|-38223
+Palmeira de Baixo|o|582|-5605|-43347
+Recanto das Palmeiras|o|2426|-20413|-44722
+Palerma|o|664|-3537|-44923
+Palmeira Torta|o|488|-3953|-42911
+Sítio Palmeiras|o|1532|-8049|-35303
+Palma|o|1999|-12046|-38723
+Palmeira do Ricardo|o|723|-3480|-41325
+Palestina I|o|1014|-5669|-40831
+Palestina II|o|1014|-5679|-40743
+Palestina III|o|1014|-5659|-40739
+Palestina IV|o|1014|-5668|-40828
+Recanto das Palmeiras|o|2946|-20078|-45354
+Palmital|o|3623|-20699|-48302
+Palmeira|o|622|-3212|-42418
+Loteamento Palomar|o|3563|-23927|-46960
+Palestina|o|3563|-23993|-47089
+Palmeirinha|o|3563|-23872|-47001
+Palanqueta|o|1674|-9600|-36689
+Palanqueta 2|o|1674|-9585|-36701
+Palestina|o|2242|-13705|-39479
+Palmeira|o|2242|-13696|-39565
+Fazenda Palmeira|o|3866|-23566|-49150
+Vila Palmeira|o|2344|-15610|-46783
+Palmital de Cima|o|4212|-24573|-50955
+Palmeira|o|2978|-15204|-41868
+Palmas|o|1568|-7513|-35454
+Palmital|o|3291|-23575|-48336
+Palanqueta|o|1683|-9587|-36681
+Palanqueta 2|o|1683|-9597|-36691
+Palmeirinha 2|o|1693|-9829|-36398
+Fazenda Palmeiral|o|1704|-9088|-35615
+Palmeirinha|o|3998|-26027|-52606
+Palmital|o|3251|-22135|-42927
+Bairro Palmital|o|3702|-21835|-49215
+Palmeia|o|2752|-21352|-46458
+Palioca|o|3196|-22157|-41882
+Palmeirinha|o|1659|-9684|-36214
+Palestina|o|2622|-20463|-45102
+Sítio Palmeiras|o|1514|-8227|-35439
+Lagoa da Palha|o|2116|-13591|-42168
+Palmeirinha|o|2124|-12842|-41814
+Palmeira|o|2114|-14425|-43247
+Sítio Palmeira|o|1333|-6829|-35187
+Palmeira|o|640|-7008|-45484
+Palmeira|o|2222|-13250|-39631
+Palmeira|o|1044|-4083|-40680
+Palmeira I|o|1044|-4082|-40689
+Alto Palmital|o|4575|-27049|-49959
+Bairro Palmeirinha|o|3748|-24125|-48799
+Palmeira Cortada|o|517|-4895|-44858
+Palmeira|o|4339|-29076|-49548
+Palmeira|o|577|-4188|-45196
+Sítio Palha|o|1330|-7241|-35629
+Povoado Palestina|o|636|-4384|-44568
+Palmeira de Baixo|o|870|-5576|-41474
+Palmital|o|2685|-21789|-43978
+Palmeira|o|1767|-11437|-37733
+Palmeiras|o|2876|-19130|-41015
+Palmeira dos Rodrigues|o|585|-2804|-42681
+Palestina|o|583|-6170|-43896
+Palmeira|o|583|-6112|-43765
+Vila Palmeira|o|494|-3535|-45082
+Palmela|o|2361|-21785|-45438
+Palmeiras|o|3884|-21335|-51504
+Palmeira de Légua|o|2213|-11857|-40845
+Sítio Palmeiras|o|1000|-3565|-40449
+Sítio Palmeiras II|o|1000|-3570|-40450
+Bairro Palmeiras|o|3483|-22581|-47053
+Palmital|o|2979|-18475|-42713
+Povoado de Palmeiras|o|2889|-19180|-46435
+Alto das Palmeiras|o|646|-5475|-47382
+Comunidade Palestina|o|88|-3431|-61357
+Palmeira do Goes|o|2006|-14096|-39981
+Palmeiras|o|2326|-19847|-42262
+Vila Palmeirinha|o|772|-3509|-42107
+Palmeira|o|1857|-12388|-44504
+Palmital|o|2396|-22143|-45192
+Assentamento Palha|o|1813|-11407|-37516
+Palmital|o|2559|-16384|-42929
+Fazenda Palestina|o|2078|-15497|-39434
+Sítio Palheta|o|1513|-7988|-35195
+Condomínio Residencial Palmas do Paiol|o|3555|-22962|-46371
+Palmeirinha|o|4070|-25931|-52828
+Palmital|o|3200|-22469|-43649
+Lagoa da Palha|o|2009|-10933|-42305
+Lagoa de Palha|o|2009|-10932|-42304
+Palestina|o|2359|-21869|-45189
+Centro das Palmeiras|o|485|-4347|-45005
+Fazenda Palestina III|o|937|-4864|-39146
+Palestina|o|937|-4860|-39150
+Palestina I|o|937|-4865|-39144
+Palestina II|o|937|-4860|-39155
+Lagoa da Palha|o|1882|-12136|-42202
+Fazenda Palmeiras|o|3863|-21371|-46662
+Palmeira|o|600|-2933|-44076
+Palmar|o|1816|-10723|-36944
+Alto Palmares|o|4292|-25456|-53347
+Palmital|o|3914|-26017|-49310
+Palmeira|o|617|-3100|-42324
+Palestina|o|2724|-21093|-43265
+Palmeirinha|o|1755|-11290|-37526
+Palmácia I|o|1022|-4143|-38887
+Palmácia II|o|1022|-4153|-38868
+Palhano I|o|1021|-4674|-38008
+Palmas|o|2840|-22299|-45632
+Palmital|o|2311|-20398|-44145
+Palmital|o|2687|-15874|-44212
+Palheiros|o|644|-3849|-45260
+Recanto da Palmeira|o|701|-4184|-41831
+Fazenda Palmeira|o|2132|-13201|-40180
+Palmeira|o|1949|-12925|-39491
+Palmeiras|o|412|-10813|-47644
+Bairro Palmital|o|3831|-22720|-49652
+Bairro das Palmeiras|o|3629|-23421|-45292
+Palmeira|o|1310|-6882|-35538
+Palmira|o|2047|-15267|-39590
+Palestina|o|847|-7062|-41242
+Palmazeiro|o|1802|-10575|-37755
+Palmeiral|o|4307|-24717|-49497
+Palmital|o|2476|-18526|-43647
+Palmeras|o|2353|-20761|-41922
+Lagoa das Palmeiras (Araújo)|o|2988|-19904|-42591
+Palmital|o|2375|-20555|-41903
+Palmeiras|o|3038|-19217|-42111
+Palheta|o|859|-6902|-41966
+Palmital|o|2682|-17095|-42778
+Palmeiras|o|2986|-22324|-45517
+Palmeira|o|825|-8011|-42080
+Assentamento Palmares|o|3728|-22084|-49353
+Palácio|o|381|-6244|-47806
+Fazenda Palmeiras|o|3784|-21234|-47409

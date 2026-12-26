@@ -1,0 +1,53 @@
+Cardoso|b|2309|-20003|-44008|9828
+Cardeal|b|1478|-8411|-37059|6151
+Cardoso|b|2606|-20270|-43797|4829
+Cardo|b|2558|-18832|-41905|1186
+Cardeal|b|4977|-33527|-53358|1135
+Cardosos|b|3353|-22883|-46566|504
+Cardoso|d|1301|-7434|-38544
+Cardeal|d|3431|-23061|-47304
+Nova Cardoso|d|3517|-21333|-49163
+Vila Cardoso|d|5278|-15735|-58925
+Cardoso|p|1817|-10893|-37203
+Cardosa|p|1991|-11891|-38376
+Chácaras Cardoso/Panorama Parque|n|3334|-22382|-49077
+Cardoso|p|786|-3729|-42387
+Centro dos Cardosos|p|586|-4479|-45178
+Cardoso Capão|i|5309|-14755|-58665
+Cardoso 3|q|166|-2923|-49656
+Cardoso|q|166|-2929|-49653
+Cardoso 2|q|166|-2939|-49650
+Sítio Cardoso|q|1520|-8031|-37720
+Cardoso|q|616|-3134|-44421
+Cardoso|i|59|-8156|-70419
+Cardeais|n|985|-4851|-37805
+Vila Cardoso|q|563|-3095|-45043
+Cardina|q|471|-1705|-45145
+Cardoso|n|1825|-11356|-37834
+Cardosos|q|3090|-16826|-42335
+Cardoso|q|2312|-16802|-42475
+Cardoso.|i|5294|-10906|-60666
+Cardeiro|o|3191|-21925|-41006
+Cardoso|l|967|-6431|-39337
+Cardoso I|l|967|-6432|-39328
+Cardinot|o|3223|-22304|-42586
+Cardinot 2|o|3223|-22297|-42590
+Cardoso II|o|967|-6427|-39318
+Cardoso III|o|967|-6428|-39325
+Cardoso IV|o|967|-6421|-39313
+Cardoso IX|o|967|-6428|-39320
+Cardoso V|o|967|-6421|-39312
+Cardoso VI|o|967|-6438|-39346
+Cardoso VII|o|967|-6437|-39343
+Cardoso VIII|o|967|-6433|-39341
+Cardoso X|o|967|-6433|-39341
+Cardial|o|611|-2058|-45185
+Cardosas|o|1779|-11246|-37843
+Bairro dos Cardosos|o|3847|-22515|-46536
+Cardosos|o|968|-5676|-40601
+Cardoso|o|2634|-19353|-43676
+Fazenda dos Cardosos|o|2116|-13501|-42388
+Sítio Cardoso|o|1357|-7225|-35822
+Cardosos|o|2903|-18704|-43048
+Comunidade Cardoso|o|105|-1690|-66097
+Povoado os Cardosos|o|815|-7075|-41616

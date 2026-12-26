@@ -1,31 +1,28 @@
-/data/municipios.json
-  Cache-Control: public, max-age=86400
-/data/estados.json
-  Cache-Control: public, max-age=86400
-/data/mun.json
-  Cache-Control: public, max-age=86400
-/tiles/*
-  Cache-Control: public, max-age=604800
-  Content-Type: application/x-protobuf
-/data/estado.json
-  Cache-Control: public, max-age=60
-/sw.js
-  Cache-Control: no-cache
-/manifest.webmanifest
-  Cache-Control: public, max-age=3600
-/fonts/*
-  Cache-Control: public, max-age=31536000, immutable
-/vendor/*
-  Cache-Control: public, max-age=31536000, immutable
-/icons/*
-  Cache-Control: public, max-age=604800
-/*.js
-  Cache-Control: public, max-age=300, must-revalidate
-/*.css
-  Cache-Control: public, max-age=300, must-revalidate
+# Cloudflare Pages: cada endereço cai em uma só regra de Cache-Control (duas na mesma resposta viram uma lista e o navegador fica com a mais curta).
+# Página, estilo e módulos ficam sem regra de propósito: o padrão do Pages é conferir a cada visita, e isso impede misturar arquivos de duas versões.
+# Quem já visitou o site nem chega aqui: abre pela cópia do service worker.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+/sw.js
+  Cache-Control: no-cache
+/malha/*
+  Cache-Control: public, max-age=86400
+  Content-Type: application/x-protobuf
+/data/*
+  Cache-Control: public, max-age=3600
+/fonts/*
+  Cache-Control: public, max-age=2592000
+/vendor/*
+  Cache-Control: public, max-age=2592000
+/icons/*
+  Cache-Control: public, max-age=604800
+/previas/*
+  Cache-Control: public, max-age=604800
+/manifest.webmanifest
+  Cache-Control: public, max-age=3600
+/sitemap.xml
+  Cache-Control: public, max-age=3600
 /ads.txt
   Cache-Control: public, max-age=3600
   Content-Type: text/plain; charset=utf-8

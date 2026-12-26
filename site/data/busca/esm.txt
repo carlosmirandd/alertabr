@@ -1,0 +1,27 @@
+Esmeralda|b|3726|-24028|-46522|15184
+Esmeralda|b|3980|-24971|-53510|12734
+Jardim Esmeralda|b|5309|-14637|-57523|6663
+Santa Esmeralda|b|1652|-9740|-36650|4936
+Esmeralda|b|4969|-29761|-52407|5367
+Jardim das Esmeraldas|b|9|-10759|-65301|3681
+Esmeralda|b|5086|-29704|-52506|1317
+Esmeralda Moura|b|76|-3571|-61407|1494
+Esmeralda|b|4680|-29668|-52782|825
+Esmeraldas de Ferros|d|2531|-19331|-42878
+Santa Esmeralda|d|4232|-23160|-53369
+Esmeralda|d|3766|-20302|-51049
+Condomínio Balneário Esmeralda|n|5090|-30325|-50922
+Jardim das Esmeraldas|n|3521|-23695|-46812
+Residencial Esmeralda Park|n|3313|-22644|-50467
+Parque das Esmeraldas|n|3368|-23405|-46680
+Chácaras Esmeralda|n|2259|-21346|-45972
+Vila Esmeralda|n|4126|-25143|-53976
+Condomínio Esmeralda do Lago|o|5370|-17916|-48535
+Fazenda Esmeralda|o|3612|-22545|-46958
+Sítio Esmeras|o|1485|-8127|-35838
+Esmeril|o|2442|-20506|-43963
+Sítio Esmeralda|o|3310|-22604|-47129
+Esmeril|o|2349|-22308|-45666
+Esmeril|o|2840|-22329|-45651
+Esmeraldas|o|2531|-19337|-42899
+Esmeril|o|2735|-21692|-45500

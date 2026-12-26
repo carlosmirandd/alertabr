@@ -1,0 +1,403 @@
+Praça Seca|b|3242|-22900|-43352|63158
+Praia da Costa|b|3173|-20333|-40280|38352
+Prazeres|b|1552|-8197|-34975|32177
+Pratinha|b|169|-1365|-48477|22916
+Praia de Itaparica|b|3173|-20371|-40304|28676
+Prado|b|2309|-19925|-43963|12922
+Praia do Futuro II|b|949|-3762|-38445|12389
+Prado|b|1696|-9670|-35750|14884
+Vila da Prata|b|111|-3108|-60047|10635
+Praça da Bandeira|b|3242|-22911|-43213|7215
+Prado|b|1596|-8060|-34917|11412
+Praça 14 de Janeiro|b|111|-3122|-60013|8481
+Prados Verdes|b|3224|-22837|-43620|12063
+Praia do Canto|b|3174|-20299|-40293|15109
+Praia da Bandeira|b|3242|-22810|-43179|5153
+Praia Grande|b|2162|-12873|-38476|5780
+Vila Praiana|b|2057|-12901|-38314|12586
+Praia do Morro|b|3125|-20651|-40480|13083
+da Prata|b|3224|-22759|-43418|6933
+Praia das Gaivotas|b|3173|-20376|-40313|8219
+Prado Velho|b|4005|-25454|-49253|4907
+Praia do Futuro I|b|949|-3740|-38456|4329
+Parque Prazeres|b|3191|-21745|-41300|6527
+Praia Brava|b|4436|-26946|-48638|6790
+Praia de Iracema|b|949|-3721|-38516|3033
+Praia da Baleia|b|3166|-20174|-40191|4660
+Praia de Carapebus|b|3166|-20233|-40218|4640
+Praia do Meio|b|1163|-5779|-35195|3671
+Praia Comprida|b|4559|-27605|-48626|5043
+Prado|b|1588|-8361|-36684|8092
+Prainha|b|264|-2424|-54703|4342
+Praia da Armação do Itapocorói|b|4501|-26795|-48612|9018
+Prado|b|4974|-30872|-55539|6427
+Prado|b|3223|-22238|-42516|4727
+Praia do Gado|b|86|-8736|-67385|8031
+Praia|b|71|-8167|-70766|7023
+Jardim Praia Grande|b|3615|-24101|-46674|6079
+Praiamar|b|3166|-20047|-40201|2755
+Parque do Prado|b|3191|-21792|-41297|2790
+Prado|b|830|-4299|-41772|4926
+Praia Campista|b|3211|-22394|-41784|3004
+Praia do Suá|b|3174|-20313|-40299|2720
+Prata|b|1293|-7220|-35894|2442
+Praia Linda|b|3252|-22840|-42170|3829
+Praia de Belas|b|4931|-30051|-51231|1522
+Praeirinho|b|5219|-15633|-56078|1916
+Praia do Pecado|b|3211|-22410|-41818|2624
+Praia de Capuba|b|3166|-20108|-40182|1573
+Praia do Ervino|b|4553|-26415|-48604|3521
+Jardim do Prado|b|5047|-29649|-50790|3200
+Praia Brava|b|3175|-23004|-44482|2018
+Praia da Ribeira|b|3175|-22963|-44302|1799
+Praia dos Sonhos|b|3519|-24193|-46801|2036
+Lagoa da Prata|b|817|-2966|-41786|1763
+Praeiro|b|5219|-15629|-56077|1034
+Praia do Riacho|b|3125|-20691|-40513|1803
+Pratas|b|1784|-10919|-37680|1947
+da Praia dos Amores|b|4337|-26961|-48633|1568
+Praia Grande|b|169|-1148|-48466|712
+Prata|b|3260|-22387|-42955|1356
+Prado|b|4611|-29800|-55819|1759
+Praia dos Recifes|b|3173|-20440|-40330|891
+Prado|b|5048|-29791|-51852|2486
+Praia do Jardim|b|3175|-23008|-44295|1235
+Praia Redonda|b|4587|-28498|-48989|1422
+Praia do Itamambuca|b|3888|-23398|-45002|1495
+Prainha|b|102|-3127|-58441|1263
+Prado|b|967|-6368|-39295|1265
+Praia do Sapê|b|3888|-23528|-45227|1214
+Prado|b|4684|-31390|-52672|1448
+Praia Formosa|b|3105|-19994|-40152|1121
+da Praia Grande|b|4553|-26310|-48559|1306
+Pracinha|b|1018|-3980|-38616|991
+Praia|b|2606|-20249|-43805|1072
+Praia Grande|b|3888|-23469|-45069|774
+Prados|b|3525|-22446|-46815|782
+Pradense|b|5080|-28522|-50939|779
+Praia do Machado|b|3175|-23000|-44255|529
+Prado|b|935|-6601|-39056|1092
+Praia da Chácara|b|3175|-23003|-44300|496
+Praia Brava|b|4398|-27400|-48415|296
+Praia do Sudoeste|b|3252|-22871|-42115|522
+Praia|b|5048|-29806|-51875|790
+Praça Santo Antônio|b|1073|-6785|-39297|562
+Praia Deserta|b|3833|-23786|-45402|415
+Prado|b|1006|-4801|-40063|692
+Praia Mole|b|4398|-27602|-48437|178
+Balneário Pratas|b|4550|-27078|-53053|737
+Praia da Fortaleza|b|3888|-23527|-45168|300
+Praia do Anil|b|3175|-23005|-44310|240
+Praia Grande|b|3499|-23859|-45412|375
+Praça Onze|b|4459|-27178|-49544|459
+Prado Rangel|b|3434|-23636|-46849|162
+Balneário da Praia de João Francisco de Paula|b|3236|-22206|-41478|371
+Praia Vermelha|b|3175|-23021|-44500|174
+Prainha|b|3100|-20779|-41540|321
+Praia Vermelha da Ilha Grande|b|3175|-23169|-44372|166
+Praia da Longa|b|3175|-23134|-44310|145
+Praia dos Padres|b|3105|-19931|-40122|174
+Praia da Caçandoca (Pulso e Raposa)|b|3888|-23565|-45222|176
+Prata|b|458|-9097|-45934|345
+Loteamento Prandes|b|4209|-25762|-53538|273
+Praia da Fazenda|b|3888|-23359|-44854|150
+Pracatú|b|3560|-23224|-46894|85
+Praia Grande|b|3175|-23017|-44341|118
+Vila Prates|b|4959|-30243|-54929|187
+Nova Prata|b|5307|-12576|-55714|91
+Pradel|b|4648|-29130|-51514|91
+Praia do Puruba|b|3888|-23360|-44950|86
+Praia do Félix (Praia do Lúcio)|b|3888|-23386|-44973|79
+Praia Grande|b|2762|-19777|-43065|142
+Praia Dura|b|3888|-23496|-45160|70
+Praia das Conchas|b|1655|-9845|-35901|132
+Praia do Recife|b|3175|-22947|-44425|33
+Praia Grande do Bonete (Praia Deserto)|b|3888|-23538|-45177|35
+Praia das Goiabas|b|3175|-23026|-44509|28
+Praia do Dendê|b|2176|-12954|-39260|33
+Praia Mansa|b|3499|-23865|-45291|44
+Praia Vermelha|b|3888|-23511|-45175|24
+Praia Vermelha|b|3499|-23874|-45289|21
+Praia do Gi|b|4452|-28419|-48761|15
+Praia da Porta (Lag, Fig, Galheta)|b|3888|-23582|-45259|8
+Pradoso|d|2239|-14840|-40965
+Praia Seca|d|3177|-22922|-42312
+Prata|d|3963|-23065|-51261
+Praia do Frade (Saco das Bananas)|b|3888|-23583|-45237
+Prado Novo|d|5005|-31238|-52003
+Prata|d|919|-2942|-40279
+Praia de Marudá|d|218|-631|-47644
+Pratiús|d|1031|-4035|-38274
+Pradínia|d|3702|-21777|-49251
+Prata dos Baianos|d|3121|-18337|-41005
+Prata de Lajinha|d|2675|-20072|-41515
+Praia Grande|d|3122|-20038|-40191
+Praia de Fagundes|d|1349|-6945|-34866
+Pranchada|d|4744|-27490|-54259
+Pratos|d|4893|-27512|-54492
+Praia Grande|p|5316|-15751|-56142
+Prainha dos Pastos|p|4164|-25413|-48422
+Pracinha|p|593|-2565|-45145
+Praia de Fátima|p|129|-4305|-69889
+Fazenda Pradico|p|1578|-7837|-40138
+Praia do Apeú|p|292|-943|-46190
+Praia do Canto Verde|p|918|-4320|-37932
+Praia do Sono|p|3227|-23332|-44634
+Praia Sababa|p|657|-1352|-45355
+Prata|n|3191|-21842|-41432
+Condomínio Praças Golfe|n|3823|-20842|-49418
+Praia|p|1938|-13522|-44728
+Prainha|p|513|-1748|-44650
+Praia de Mangue Seco|p|605|-2451|-44159
+Praia do Mocoóca|p|217|-632|-47539
+Pratinha|p|884|-7834|-44474
+Praia do Surubim Açu|q|264|-2138|-54817
+Chácaras Praia do Rio Claro|n|3066|-19554|-47716
+Lagoa de Praia|p|1405|-6799|-34919
+Praia de Campina|p|1405|-6815|-34917
+Praia Velha|p|500|-1100|-45892
+Praia de Quitéria|p|965|-4727|-37301
+Prazeres|p|2149|-11386|-44919
+Pratigi|p|2030|-13711|-38993
+Praia do Góes|n|3478|-23999|-46314
+Prainha Branca|n|3478|-23867|-46137
+Praia Bonita|i|4377|-27228|-52565
+Praia Grande|p|496|-1311|-45430
+Prazeres|p|915|-7102|-38684
+Prazeres II|p|915|-7098|-38697
+Praião|i|5295|-16506|-54508
+Condomínio Nova Praia|n|3285|-22748|-47246
+Praia Azul|n|3285|-22741|-47239
+Praia dos Namorados|n|3285|-22734|-47238
+Do Prata|p|271|-1302|-47649
+Lagoa dos Prates|p|1906|-14435|-42892
+Prata|q|151|-1718|-48888
+Prata de Baixo|p|2964|-20046|-44841
+Praia Vermelha|p|4421|-28276|-48751
+Prata|p|600|-3080|-44087
+Pratinha|p|2521|-21127|-42260
+Praia Boa Vista|p|524|-1181|-45628
+Praia do Japo|p|524|-1163|-45730
+Prata|p|534|-2084|-44680
+Prainha|i|11|-10637|-61802
+Praia do Mangue|i|208|-4259|-55972
+Praia do Índio|i|208|-4283|-56025
+Prainha|p|215|-703|-47615
+Praia Grande do Bonete|n|3888|-23537|-45178
+Praia de Itamambuca|n|3888|-23401|-45008
+Praia do Lázaro|n|3888|-23502|-45132
+Praia do Pulso|n|3888|-23557|-45222
+Prata|p|5468|-13332|-46786
+Praianos|q|2201|-11719|-39091
+Praia do Farol|p|5050|-31245|-50906
+Pratinha|p|3727|-22813|-48628
+Prainha|p|2895|-21022|-44294
+Praia Barra do Una|n|3690|-24440|-47070
+Pradolândia|n|2548|-20099|-49087
+Bairro da Praia|i|125|-134|-67080
+Prainha|q|166|-2793|-49666
+Lagoa da Prata|q|2956|-15978|-45034
+Praia do Gado - A|i|108|-7292|-64833
+Praia do Gado - B|i|108|-7310|-64839
+Praia do Gado - C|i|108|-7310|-64848
+Prata de Baixo|q|2194|-12402|-41740
+Prata de Cima|q|2194|-12383|-41744
+Prata do Meio|q|2194|-12389|-41746
+Prainha|n|4048|-25852|-48559
+Praia do Forte|n|2079|-12565|-38003
+Vila Prainha|q|247|-1846|-52195
+Loteamento Praia Branca|n|3830|-22643|-47999
+Prata|n|608|-2948|-44224
+Praias da Mata|n|3645|-21586|-49236
+Praias de Novo Horizonte|n|3645|-21579|-49245
+Praia Nova|i|86|-8709|-67392
+Pratinhopupu|i|161|-3940|-51335
+Praia Dourada|i|82|-3243|-57095
+Centro do Praque|q|564|-5286|-43502
+Pratigi|q|1898|-14029|-39032
+Loteamento da Praia|n|5110|-20040|-51030
+Praia do Leste|n|3498|-24667|-47420
+Prainha|n|3498|-24660|-47412
+Prainha|i|210|-6196|-57674
+Prainha do Jacaré|i|210|-6842|-58445
+Pratati|i|210|-7614|-57638
+Praia|n|3501|-20388|-51343
+Praia das Graças|n|3516|-23308|-49016
+Prainha|q|536|-2568|-43929
+Prata|q|536|-2743|-43978
+Prata|q|568|-3461|-44387
+Prata|i|445|-6381|-47525
+Praia de João Francisco|n|3236|-22206|-41477
+Pracateira|q|591|-4529|-44270
+Prainha Beira de Campo|q|496|-1449|-45621
+Condomínio Cidade Praiana|n|3601|-20156|-48032
+Praia de Baixo|q|453|-2296|-44632
+Prainha|q|453|-2306|-44642
+Residencial Praia Bella|n|3359|-21101|-50168
+Praias do Lageado II|n|2407|-20487|-46880
+Praias do Toco d'Óleo|n|2407|-20511|-46858
+Nova Pradópolis|n|3725|-21345|-48072
+Pratinhopyri|i|155|-6594|-51009
+Prainha|i|145|3646|-59882
+Praia|i|79|-6813|-72153
+Jardim dos Prados|n|3696|-22797|-46558
+Praia das Neves I|n|3155|-21277|-40966
+Praia das Neves II|n|3155|-21232|-40968
+Praia de Carapebus|n|3189|-22249|-41588
+Praia Ilha Comprida|n|3500|-24845|-47693
+Praia das Flores|n|3500|-24834|-47677
+Prata|i|2972|-14885|-44162
+Prata|q|2421|-15573|-45209
+Prata|i|1507|-8266|-38819
+Prata de Cima|n|2964|-20063|-44838
+Praia da Solidão|n|4869|-30702|-50483
+Prado|a|817|-3070|-41806
+Praia Seca|l|4398|-27548|-48461
+Praça do Oriente|n|3106|-20974|-41175
+Prainhas do Monte Verde|l|2663|-21868|-43444
+Praça Oito|n|3133|-19909|-40837
+Prata|q|402|-13112|-47764
+Balneário da Prainha do Rio Ivaí|n|4254|-23932|-51833
+Prata|q|647|-1706|-45046
+Pracinha|q|647|-1856|-45124
+Prainha|n|3920|-22703|-51254
+Pratinha do Jorcelino|n|3128|-20653|-41642
+Prata|q|5383|-13790|-47458
+Praça Rica|n|3171|-18522|-40612
+Condomínio Praia Bela|n|5469|-15940|-51327
+Praia|q|2716|-14852|-43915
+Praia|n|3306|-22024|-48886
+Praia de Mariana|n|3493|-20330|-49170
+Prainha|i|68|-9342|-70417
+Prachata|q|359|-5296|-48550
+Loteamento Praia Morena|n|3301|-23210|-49139
+Praia do Surubiu-Açu|l|264|-2138|-54814
+Praia do Torres e Jardim Areira|n|3769|-21409|-49528
+Praias Richelieu|n|3769|-21377|-49558
+Praianos e Flor Roxa|q|1986|-11718|-39094
+Praianos|q|1986|-11718|-39094
+Praia do Peixe|q|3913|-24693|-48698
+Condomínio Praia Grande|n|5407|-16029|-51213
+Povoado Prazeres|q|472|-2726|-44735
+Prazeres|q|472|-2732|-44735
+Praia de Pedra Grande|n|1186|-4978|-36855
+Lagoa dos Prazeres|q|886|-9303|-42790
+Pradim|q|2313|-16824|-40533
+Pradinho|q|2313|-16825|-40542
+Prainha|n|3268|-21285|-49673
+Praia da Varzinha|l|5090|-30318|-50908
+Praia Grande|q|3510|-24668|-48654
+Praia Ilha do Sol|n|3766|-20184|-50996
+Prainha|n|3766|-20179|-51012
+Prainha|l|3223|-22233|-42639
+Prata|n|4340|-26787|-53688
+Prata|q|383|-10545|-46418
+Povoado do Prata|q|432|-10140|-46498
+Praia do Estaleiro 1|l|3888|-23341|-44885
+Praia do Estaleiro 2|l|3888|-23347|-44880
+Comunidade Praia Grande|o|5316|-15745|-56140
+Prata|l|2322|-19774|-45206
+Praia Grande|l|3214|-22946|-43907
+Prazeres|l|745|-3827|-42281
+Vila Praia Grande|o|4164|-25552|-48300
+Fazenda dos Prazeres|o|5025|-29827|-51079
+Prazeres|a|1680|-9303|-35771
+Prata|o|3329|-20462|-48847
+Praia do Crispim|l|218|-586|-47653
+Praia da Ponta Aguda|o|3888|-23587|-45267
+Condomínio Lagoa Prateada|o|2259|-21456|-45995
+Praia Carara|l|496|-1322|-45468
+Loteamento Prata|o|414|-10449|-48182
+Pradico 1|o|1578|-7855|-40119
+Pradico 2|o|1578|-7874|-40163
+Prainha|o|2548|-19979|-49242
+Praião|o|2548|-20180|-48954
+Prainha|o|3238|-22776|-42553
+Pratos Fino|o|1860|-10936|-43489
+Lagoa da Prata|o|2930|-19436|-42434
+Praça|o|2086|-10094|-39730
+Praia do Guerra|o|3227|-23188|-44649
+Praça Imaculada|o|3245|-21414|-41187
+Praça da Fé|o|3245|-21339|-41031
+Prata|o|2060|-13754|-42013
+Praia São Simão|l|4869|-30976|-50682
+Praia do Pai João|l|4869|-31097|-50762
+Praia do Josue|o|2091|-18199|-39620
+Praia dos Lençóis|o|2091|-18285|-39653
+Prata|o|1951|-11999|-38248
+Sítio Prata|o|1489|-8509|-35767
+Sítio Pratinha 1|o|1489|-8533|-35751
+Sítio Pratinha 2|o|1489|-8532|-35749
+Sítio Pratinha 3|o|1489|-8530|-35746
+Praia de São Jorge|l|524|-1173|-45638
+Praia Passo do Silvestre|o|4819|-29229|-56280
+Praia da Fome|o|3499|-23742|-45269
+Praia da Serraria|o|3499|-23812|-45242
+Prata|o|2561|-18760|-42878
+Prata|o|1743|-9869|-36502
+Prata 2|o|1743|-9872|-36509
+Prata|o|3228|-22408|-43344
+Praúna|l|1759|-10473|-36484
+Pracuúba|o|277|-1483|-49543
+Praia do Lombo|o|500|-1086|-45968
+Praia do Sardinha|o|500|-1074|-46014
+Bairro da Prata|o|3291|-23577|-48296
+Bairro da Prata 2|o|3291|-23588|-48311
+Prata I|o|568|-3468|-44387
+Praia das Melancias|o|965|-4761|-37279
+Prazeres|o|591|-4430|-44273
+Sítio Prateado|o|1527|-7904|-37791
+Praia Talmamar ou Nova|l|5050|-31277|-50942
+Praia do Lagamarzinho|l|5050|-31312|-50982
+Prata / Guarita|o|3601|-20084|-48226
+Sítio Prazeres|o|915|-7098|-38692
+Povoado da Prata|o|2263|-20817|-46409
+Prata da Ovelha|o|2029|-13662|-41478
+Praia dos Lençóis|o|2227|-15110|-38997
+Prata|o|1035|-7525|-39176
+Prata|o|675|-6485|-42707
+Praias do Lageado I|o|2407|-20462|-46880
+Fazenda Prazeres|o|1705|-9318|-35799
+Sítio Prazeres|o|1640|-7833|-38079
+Praia Nova|o|916|-2895|-41133
+Condomínio Praia Nova|o|2529|-18808|-44973
+Praia de Pedrinhas|o|3500|-24913|-47775
+Praia de Ubatuba|o|3500|-24890|-47747
+Prazeres|o|1010|-3870|-40741
+Prazeres I|o|1010|-3865|-40748
+Condomínio Praia Rica|o|5561|-15482|-49683
+Praião|o|1841|-12785|-41289
+Assentamento Prata de Cima|o|814|-5626|-42973
+Prata de Baixo|o|814|-5619|-42979
+Lagoa do Prado|o|1906|-14436|-42899
+Prata|o|1799|-10433|-36675
+Prata do Meio|o|2964|-20053|-44841
+Praia|o|4869|-30659|-50452
+Prata|o|1851|-12039|-38269
+Praça|o|1846|-12331|-39174
+Sítio Prata 1|o|1499|-8706|-36326
+Sítio Prata 2|o|1499|-8702|-36335
+Praça Boa Vista|o|2180|-12710|-39042
+Praça São Bento|o|2180|-12685|-39039
+Fazenda Prata|o|2584|-16220|-44821
+Fazenda Pratinha|o|1995|-11817|-42679
+Prata|o|2154|-15569|-40681
+Praia|o|2563|-20539|-42946
+Sítio Praia|o|1729|-9225|-35336
+Pratas|o|2119|-15471|-39614
+Prainha|o|2276|-19638|-42960
+Prainha Dalas|o|3663|-20549|-50767
+Prainha|o|4847|-29695|-50155
+Prata|o|2048|-13652|-41481
+Prata|o|2528|-16804|-40654
+Praiano|o|1986|-11720|-39098
+Assentamento Prazeres|o|1658|-9894|-37226
+Prata|o|1386|-6860|-35544
+Vila da Prata|o|382|-9918|-49545
+Pracuúba do Araguari|o|299|1049|-50510
+Prata|o|874|-7541|-44055
+Prainha|o|3462|-21282|-50144
+Condomínio Prainha|o|5352|-16129|-52468
+Prainha do Aguão|o|3682|-20105|-50043
+Prateado|o|2256|-22192|-44653
+Prainha de Mesópolis|o|3600|-19925|-50674

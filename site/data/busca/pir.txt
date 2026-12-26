@@ -1,0 +1,266 @@
+Pirajá|b|2162|-12888|-38457|27873
+Piracangaguá|b|3871|-23064|-45610|42475
+Piratininga|b|2309|-19811|-43989|20179
+Piraporinha|b|3419|-23683|-46586|29814
+Pirambu|b|949|-3710|-38553|14176
+Piratininga|b|3222|-22944|-43075|18492
+Vila Pires|b|3801|-23677|-46511|15049
+Piratininga|b|3654|-23517|-46798|14063
+Piratininga|b|5122|-20498|-54629|11610
+Parque Residencial Piracicaba|b|3700|-22676|-47706|11136
+Pirajá|b|989|-7225|-39313|10985
+Nova Piracicaba|b|3700|-22717|-47667|7712
+Pirapama|b|1495|-8287|-35062|9442
+Parque Pirajussara|b|3434|-23650|-46814|8338
+Piracicamirim|b|3700|-22743|-47625|6532
+Pirabeiraba|b|4447|-26215|-48908|5019
+Pirajá|b|2309|-19866|-43917|3155
+Piranga|b|2044|-9432|-40508|5648
+Parque Piratininga|b|994|-3870|-38629|4287
+Pirajá|b|882|-5075|-42827|2202
+Piracanã|b|208|-4246|-55984|4197
+Vila Piratininga|b|2309|-19990|-44053|1464
+Piranema|b|3113|-20327|-40420|2381
+Nova Pirapora|b|2842|-17332|-44918|4329
+Piratini|b|4788|-29378|-50886|4817
+Pires Façanha|b|946|-3880|-38441|3225
+Pirapitinga|b|2630|-18988|-49480|2941
+Pirineus|b|2309|-19924|-43888|795
+Pirajá|b|501|-4871|-43389|1981
+Piravevê|b|5144|-22307|-53818|3077
+Pirahy|b|4987|-28661|-55993|2197
+Piratini|b|4902|-28311|-53499|2057
+Pires|b|3525|-22426|-46840|1728
+Piratini|b|4709|-29958|-51614|2027
+Piratininga|b|3809|-23926|-46390|785
+Pirauira|b|1567|-7884|-35460|1343
+Vila Piratininga A|b|2309|-19811|-43993|265
+dos Pires|b|3314|-23064|-46601|342
+Pirapora|b|995|-3892|-38693|384
+Piraquara|b|3175|-23005|-44444|172
+Pirago|b|4593|-28531|-49339|262
+Jardim Nova Pirambóia|b|3292|-22937|-48165|192
+Centro (Pirambóia)|b|3292|-22933|-48161|190
+Pirituba|d|3829|-23489|-46727
+Piriquitos|d|4186|-25041|-50246
+Pirangi do Norte|d|1110|-5977|-35125
+Pirituba|d|1648|-8067|-35359
+Pirapó|d|3928|-23561|-51538
+Pires Belo|d|5381|-17930|-47786
+Piracaíba|d|2281|-18483|-48437
+Piraí|d|4635|-31477|-54497
+Pirativa|d|308|60|-51300
+Pirapanema|d|2750|-21074|-42502
+Piraputanga|d|5111|-20477|-55536
+Piri|d|2198|-9775|-41420
+Pirapetinga de Bom Jesus|d|3185|-21078|-41803
+Piriá|d|193|-1581|-50082
+Piracema|d|3097|-20185|-41193
+Piraporã|d|5142|-21977|-54677
+Lagoa dos Pires|d|2221
+Pirajuia|d|2037|-12969|-38782
+Piraúna|d|2223|-14291|-39418
+Piranji|d|962|-4694|-38697
+Pirizal|d|5252|-16237|-56374
+Pirauá|d|1367|-7497|-35500
+Pirajú|d|4846|-29492|-55562
+Pirambóia|d|3292|-22934|-48160
+Piranguita|d|2886|-20825|-43591
+Piraquara|p|264|-2270|-55668
+Pirocaba|p|151|-1692|-48870
+Condomínio Pirapitinga|p|2281|-18513|-47999
+Piraji|p|2012|-17139|-39878
+Pirajá|p|2012|-17031|-39833
+Pirí|p|185|-1909|-47154
+Pirpiri|p|1325|-6858|-35444
+Piraporinha|p|3692|-23736|-47353
+Pirateua|p|162|-1064|-46580
+Lagoa do Piripiri|p|774|-4842|-42675
+Piriquara|p|1023|-3475|-38949
+Piranji|p|465|-3089|-41911
+Pirunga|p|1763|-10480|-36957
+Pirunga - Rua do Ponto|p|1763|-10479|-36949
+Piripiri|p|697|-9171|-44400
+Piroas de cima|p|1043|-4153|-38796
+Pirapora|i|934|-3627|-38780
+Pirangi 3|p|1469|-8780|-35440
+Piracanga|p|2076|-14214|-38994
+Vila Pirabas|p|179|-1521|-48270
+Piranhas|p|1749|-9809|-37038
+Piriquito|n|1897|-12798|-38279
+Piraí|p|563|-3084|-45087
+Pirpiri|p|1355|-6975|-35284
+Pires|n|3570|-22662|-47416
+Bairro dos Pires|n|3411|-23693|-47008
+Pirilândia|p|144|2418|-61382
+Piranhas Velhas|p|1430|-7043|-38489
+Pirá Rupá (Massiambu)|i|4491|-27824|-48651
+Piranhas|p|1656|-9807|-37039
+Sítio Pirituba|p|953|-4017|-40814
+Pirapitingui|n|3539|-23380|-47341
+Piranhas I|p|452|-3068|-42212
+Piranhas II|p|452|-3066|-42204
+Piracuama|n|3694|-22852|-45601
+Pires|n|3314|-23071|-46603
+Pirajiba|p|2095|-12200|-43831
+Sítio Pirituba|q|1648|-8111|-35340
+Piranhas|p|2195|-14664|-43130
+Pires|i|5381|-17990|-47782
+Piratininga|q|469|-4214|-44620
+Pirapetinga|p|2566|-21333|-43041
+Piraquêaçu|i|3105|-19950|-40167
+Piriquito|p|2451|-19011|-44163
+Pirakua|i|5164|-22015|-56024
+Pirucaia|n|3587|-23304|-46494
+Piratuba|q|223|-2007|-48785
+Piranga|p|2839|-22551|-45537
+Pirinã|q|593|-2303|-45024
+Pirapó|p|5036|-30504|-51637
+Piranhas|p|1658|-9808|-37042
+Piratuba|n|3492|-23656|-47336
+Pirazu|i|533|-5782|-45844
+Piranha|i|129|-4046|-69628
+Piraquara|n|3690|-24223|-46981
+Lagoa das Piranhas|q|1874|-13182|-43471
+Piranhas|q|1874|-13248|-43412
+Pirina|q|541|-3270|-44328
+Comunidade Piracema|i|125|378|-69294
+Piraiauara|i|125|811|-67546
+Piraiawara Poã|i|125|1195|-69045
+Piranha Planta|i|125|756|-69170
+Pirapucu|i|125|503|-67304
+Pirara Poco|i|125|144|-69214
+Piraporão|n|3692|-23662|-47481
+Parque de Pirapora|n|3775|-23618|-47565
+Piraporinha|n|3775|-23640|-47518
+Pires|n|2340|-20154|-44172
+Pirangi|q|608|-3037|-44221
+Pirajá|n|3645|-21590|-49285
+Piranha|i|87|-4518|-60238
+Vila Pirai|i|82|-3073|-57165
+Distrito do Pirai|q|82|-3077|-57167
+Pirangi|q|1763|-10482|-37037
+Piranha|i|91|-3640|-59909
+Pirinam|q|488|-3862|-42771
+Piraporinha|n|3403|-22453|-47161
+Lagoa do Pires|n|2221|-10014|-39496
+Pirauá|n|1568|-7497|-35498
+Pirakua|i|5116|-22009|-56058
+Pirá|i|260|-1813|-46966
+Pirinã|q|602|-2487|-45354
+Pirarucu|i|145|3466|-60170
+Pirapitinga|i|79|-4139|-70394
+Pirarara|i|110|-3780|-60616
+Condomínio Piracema / Praia Pio XI|n|3350|-21621|-49183
+Piraqueaçu|n|3137|-19745|-40366
+Pirakyju|i|297|1132|-52573
+Pirandir|q|578|-3024|-44923
+Piracema|i|123|-419|-65068
+Pirajuí|i|5162|-23952|-55289
+Nova Piraju|n|3872|-23303|-49231
+Piririca|q|3510|-24549|-48464
+Comunidade Pirapora|o|5219|-15529|-55972
+Pirapitinga|o|2663|-21869|-43621
+Pires|o|2663|-21955|-43548
+Vila Piritina ou Forquilha|a|500|-1270|-46032
+Piratini|a|1877|-12074|-41339
+Bairro Pirai Acima|o|3539|-23305|-47217
+Sítio Pirpiri|o|1416|-7081|-34966
+Sítio Pirituba 2|o|1648|-8106|-35369
+Sítio Pirituba 3|o|1648|-8103|-35340
+Sítio Pirituba 4|o|1648|-8106|-35340
+Pirapitinga|o|2281|-18507|-48000
+Pirunga - Posto|l|1763|-10474|-36953
+Pirunga Cafubá|l|1763|-10470|-36958
+Pirunga Cerâmica|l|1763|-10473|-36951
+Pirapetinga|o|2287|-19570|-46865
+Pirambeba|o|508|-4789|-43839
+Piroás|o|995|-4059|-38732
+Sítio Piripiri|o|967|-6440|-39299
+Sítio Piripiri I|o|967|-6438|-39297
+Piranhas|a|676|-6184|-42705
+Piracema|o|4166|-22984|-52568
+Vila Pirateua|o|223|-2050|-48821
+Recanto Piraretã e Agua Azul|l|5114|-21736|-52260
+Pirco dos Nogueiras|o|826|-6917|-41604
+Bairro dos Pires|o|3492|-23786|-47139
+Lagoa dos Pires|o|1452|-6702|-38312
+Piracema|a|382|-9573|-49649
+Pirauira|o|1522|-8323|-35212
+Piragi|o|2012|-17067|-39876
+Pirapó|o|4064|-25527|-50838
+Pirangi|o|918|-4389|-37982
+Pirangi I|o|918|-4388|-37978
+Piriqui|o|918|-4274|-38018
+Piriqui I|o|918|-4278|-38005
+Pirajá|o|1892|-14086|-42580
+Bairro dos Pires|o|3692|-23785|-47338
+Piraporinha 2|o|3692|-23730|-47322
+Piratuba|o|3692|-23672|-47377
+Piratuba II|o|3692|-23658|-47380
+Fazenda Pires|o|4907|-29668|-50818
+Pirapemas|o|662|-3178|-44996
+Morro dos Pires|o|883|-4529|-42829
+Pirineus|o|899|-3114|-39714
+Piraji|o|1821|-10734|-37902
+Piraji de Baixo|o|1821|-10721|-37746
+Piriquara I|o|1023|-3476|-38945
+Fazenda Piratinga|o|2340|-20183|-44067
+Sítio Piranhas|o|1073|-6858|-39202
+Piranji|o|608|-3035|-44221
+Piranji 2|o|608|-3117|-44176
+Piripiri|o|823|-4565|-41729
+Fazenda Pirajá|o|1653|-9494|-36113
+Pirineus|o|3185|-21218|-41499
+Pirauí|o|3265|-22372|-43518
+Comunidade Piraicu|o|87|-4401|-59892
+Piratininga|o|3103|-20787|-40738
+Pirão Frio|o|4573|-29058|-49598
+Pirangi|a|1120|-5208|-36148
+Pires de Baixo|o|2844|-19553|-44843
+Pirangi 1|o|1469|-8786|-35470
+Pirangi 2|o|1469|-8750|-35488
+Sítio Pirapora|o|1070|-3652|-39552
+Assentamento Pirã de Rã|o|69|-10131|-67685
+Pirauá de Baixo|o|1576|-7736|-35655
+Sítio Pirauá 1|o|1576|-7722|-35659
+Sítio Pirauá 2|o|1576|-7727|-35660
+Sítio Pirauá 3|o|1576|-7737|-35661
+Sítio Pirpiri|o|1355|-6982|-35278
+Pirineus|o|3257|-22518|-42489
+Fazenda Nova Piratininga|o|5542|-12816|-50336
+Piranhinha|o|591|-4328|-44313
+Piranema|o|3122|-19972|-40367
+Pirenema|o|3122|-19972|-40367
+Pirim|o|1505|-8703|-36487
+Piracicaba|o|2297|-22048|-44764
+Piruna|o|2227|-15240|-39121
+Sítio Pirangi|o|1594|-8837|-36031
+Pirapetinga|o|2333|-21653|-46515
+Alto dos Pires|o|1942|-12211|-44064
+Pires|o|2373|-20731|-45408
+Pirituba I|o|953|-4014|-40820
+Pirituba II|o|953|-4023|-40810
+Pirituba III|o|953|-4020|-40816
+Pirituba IV|o|953|-4008|-40814
+Sítio Pirituba de Baixo|o|953|-4005|-40807
+Piranhas|o|1783|-10571|-36800
+Bairro dos Pires|o|3555|-22907|-46286
+Piranhas|o|1799|-10553|-36618
+Pires|o|2349|-22300|-45712
+Fazenda Piraveve|o|5108|-22161|-53651
+Piripiri|o|798|-9738|-45226
+Pirapora|o|1512|-7782|-39200
+Piracicaba|o|1022|-4113|-38793
+Pirajá|o|3631|-20932|-49640
+Fazenda Piripiri|o|1660|-9237|-36148
+Pires|o|3002|-20244|-45023
+Piricos|o|2055|-11787|-38886
+Piranhas|o|860|-3831|-42486
+Piranhas|o|1822|-10620|-37089
+Vila de Piramor|o|2568|-17637|-47043
+Pires|o|3010|-22744|-45786
+Piripiri|o|776|-10483|-44163
+Pires|o|3062|-21896|-45855
+Piripiri|o|813|-8754|-44191
+Piripiri|o|702|-8116|-42769

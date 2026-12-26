@@ -1,0 +1,29 @@
+Shopping Park|b|3067|-18979|-48274|30240
+Shangri-lá|b|3183|-22715|-43416|23638
+Shangri-lá|b|4102|-23297|-51182|5353
+Shell|b|3139|-19389|-40064|4682
+Jardim Shangri-lá|b|5309|-14632|-57486|3330
+Jardim Shangri-lá|b|5219|-15625|-56066|1134
+Jardim Sheila / Itaipu|b|3936|-24415|-53507|581
+Shangrila|b|12|-9431|-62010|167
+Jardim Shangri-lá|b|5260|-14780|-57289|181
+Jardim Shangri-lá|b|3393|-21136|-49003|82
+Shamballa 1|n|3314|-23077|-46645
+Shamballa 2|n|3314|-23071|-46655
+Shamballa 3|n|3314|-23076|-46660
+Loteamento Shangrilá|n|3352|-22856|-48553
+Shava Vena|i|57|-7767|-72245
+Shangrilá|n|3875|-23080|-47741
+Loteamento Shangrilá|n|3827|-22855|-48553
+Shane Ibu Novo Paraíso / Xina Bena / Paroa Central|i|59|-8084|-70321
+Shane Kaya|i|59|-8150|-70411
+Shane Tatxa Kaya|i|59|-8151|-70421
+Shanenawa|i|59|-8154|-70398
+Shekinah|q|193|-1761|-50220
+Shidiicha Antadoinha|i|137|3558|-63172
+Nova Shaquinti|i|63|-9435|-72694
+Loteamento Vila Shubinho|n|3239|-22710|-44021
+Shangrylá|n|2982|-20709|-46161
+Shangrylá II|n|2982|-20724|-46159
+Shangri-Lá|n|2554|-21528|-43170
+Shubert|o|1998|-12257|-41473

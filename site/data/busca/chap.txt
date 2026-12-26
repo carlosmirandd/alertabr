@@ -1,0 +1,241 @@
+Chapada do Rio Vermelho|b|2162|-13005|-38480|20106
+Chapada|b|4186|-25076|-50219|21341
+Chapada|b|111|-3094|-60031|9668
+Chapéu do Sol|b|4931|-30177|-51160|5547
+Chapadinha|b|882|-4973|-42836|6351
+Chapéu Virado|b|169|-1137|-48453|1309
+Chaparral|b|1957|-12280|-38885|887
+Chapadinha|b|967|-6369|-39263|956
+da Chapada|b|4451|-27793|-50269|669
+Chapada|b|3933|-25561|-49376|476
+Chapada|b|2737|-18862|-48871|689
+Chapada|b|2757|-22116|-45509|939
+Chapada Grande|b|3166|-20070|-40383|18
+Chapadinha do Ipê|d|2377|-17747|-42343
+Chapada|d|2150|-11669|-39379
+Chapada de Minas|d|2520|-18598|-47638
+Chapada|d|4829|-28830|-50498
+Chapada|p|501|-4950|-43506
+Chapada do Forno|p|826|-6905|-41565
+Chapada|p|2201|-11658|-39099
+Chapada|p|2782|-20476|-43550
+Chapada Grande|p|1874|-13336|-43135
+Chapadinha do Sul|n|882|-5301|-42713
+Chapada|p|977|-3692|-39646
+Chapéu de Palha|p|189|-7988|-49280
+Chapada|p|1067|-3846|-40849
+Chapada do Vigário|p|1952|-11746|-38053
+Chapada do Barrocão|p|786|-3683|-42516
+Chapada de Cima|p|2111|-12417|-42919
+Chapada do Arroz|p|2111|-12409|-42867
+Chapada do Bueno|p|2446|-19391|-41523
+Chapadinha|p|525|-5107|-44141
+Chapada|p|1848|-11669|-38256
+Chapada|p|916|-2958|-41197
+Chapadinha|p|5303|-11582|-50931
+Chapadão|p|5176|-17803|-54741
+Chapada do Broder|p|772|-3487|-42113
+Chapadinha|p|2225|-11459|-42017
+Chapada do Gato|p|814|-5608|-43013
+Chapadão das Palminhas|n|3139|-19416|-40223
+Chapada|p|1034|-4774|-40955
+Chapadinha|p|478|-3782|-45268
+Chapada Grande|n|3522|-23591|-47975
+Chapada|p|449|-6419|-48453
+Chapada do Monte Alegre|p|796|-5531|-42685
+Chapada dos Tanoeiros|n|2604|-19711|-43320
+Chapeme|i|21|-11448|-60438
+Chapada|p|1904|-11830|-39237
+Chapadão de Ferro|n|2805|-18916|-46814
+Chapadinha|q|5201|-15667|-57611
+Chapada do Pinto|p|773|-3591|-42474
+Chapadinha|i|533|-5989|-45767
+Chapadinha 2 / Monte Altos|i|533|-5981|-45758
+Chapadinha da MA-006|i|533|-5829|-46104
+Chapéu|i|234|-948|-57163
+Chapada dos Marcos|p|575|-6580|-43853
+Chapéu|q|1494|-8501|-37169
+Chapada Azul|i|5203|-13773|-58245
+Sítio Chapada|q|1051|-4074|-40919
+Chaparral|i|108|-9084|-67245
+Chapadinha 2|q|611|-2373|-45497
+Chapadinha|q|611|-2139|-45218
+Chapadinha 3|q|611|-2400|-45508
+Chapada|q|1951|-12114|-38162
+Chaparral Seringal Aripuanã|i|86|-9090|-67251
+Chapada|p|680|-7214|-41518
+Chapadinha|i|460|-5366|-46602
+Chapadinha II|i|460|-4889|-46066
+Chapada do A (AIO)|i|3103|-20769|-40632
+Chapada do Á|i|3103|-20784|-40630
+Chapada do Genésio|p|848|-6039|-42704
+Chapada dos Cosmos|p|848|-6034|-42713
+Vila Chaparral|n|1576|-7729|-35608
+Chapada Grande|q|643|-2915|-44831
+Chapada Grande 2|q|628|-2924|-44824
+Chapada Grande|q|628|-2918|-44826
+Chapada Azul|i|5215|-13519|-59731
+Chapadinha Sul|n|738|-5303|-42710
+Chapadinha 1|q|494|-3368|-45223
+Chapadinha|q|494|-3367|-45223
+Sítio Chapada|q|1456|-7638|-37912
+Chapada|i|1507|-8272|-38763
+Chapada|q|1851|-12117|-38177
+Chapada do Mundé|a|501|-4687|-42966
+Chapéu de Palha (2)|q|1475|-8932|-36292
+Chapéu de Palha-Sítio Lança|q|1475|-8934|-36287
+Chapada|n|2733|-19913|-45334
+Chapada|q|841|-7183|-41764
+Chapada|q|766|-8059|-41409
+Chapada do Boqueirão|q|472|-2725|-44744
+Chapada dos Barros|q|472|-2771|-44691
+Chaparral|n|3650|-20650|-49344
+Chapada da Natividade|q|428|-11449|-48111
+Chapada da Areia Branca|a|808|-6994|-42363
+Morro do Chapéu|q|5064|-29499|-50053
+Chapada|a|917|-4292|-38806
+Povoado Chapada Alegre|o|1590|-8633|-40765
+Chapada dos Perdizes|n|2505|-18485|-47567
+Chapadinha|l|3069|-16050|-46738
+Chapada|o|2490|-20235|-44860
+Chapada|l|1051|-4081|-40918
+Chapadão do Quinze|o|3139|-19355|-40114
+Lagoa da Chapada|o|653|-5102|-43056
+Fazenda Chapadão|o|1865|-11978|-46213
+Chapada da Limpeza|l|745|-3837|-42323
+Chapada|a|551|-5811|-43611
+Chapadinha|o|3048|-17757|-41268
+Chapada|o|5381|-17603|-47523
+Chapada da Sinda|a|860|-3874|-42432
+Chapada de Ipoema|o|2604|-19615|-43393
+Morro do Chapéu|o|2768|-19803|-45053
+Chapadinha|l|988|-2855|-40467
+Chapada|l|904|-4347|-38788
+Chácaras da Chapada|l|2397|-20088|-44817
+Chapada Catingueiro|o|3069|-16423|-47308
+Chapada da Volta|o|826|-6911|-41610
+Chapada do Fio|o|826|-7033|-41584
+Chapada Limpa I|o|506|-3940|-43520
+Chapadão|o|506|-3679|-43362
+Sítio Chapada|o|913|-7355|-39356
+Chapada das Flores|a|840|-7801|-43075
+Chapéu de Sol|o|2782|-20349|-43573
+Chapadão|a|4095|-24794|-52461
+Chapada de Dentro|o|533|-6224|-46140
+Chapada|l|584|-6573|-43853
+Chapada|o|1007|-4798|-38459
+Sítio Chapada|o|966|-6384|-38603
+Chapadão|o|1065|-3221|-39314
+Chapada da Lia|o|613|-4474|-45982
+Chapada I|o|1051|-4064|-40933
+Chapada II|o|1051|-4067|-40914
+Chapada III|o|1051|-4075|-40915
+Chapada IV|o|1051|-4079|-40917
+Chapadinha|o|1051|-4132|-40864
+Chapéu do Sol|o|3227|-22996|-44577
+Chapada Centro Novo|o|548|-4861|-45205
+Chapada dos Felicios|o|548|-4833|-45255
+Sítio Chapada|o|894|-6111|-39656
+Chapadinha|o|745|-3617|-42134
+Chapor|o|666|-3228|-46233
+Chapada|o|2775|-20854|-44683
+Chapadinha|o|1951|-11843|-38180
+Chapadinha|o|823|-4424|-41574
+Chapadinha|o|1837|-13105|-39526
+Chapada|o|972|-4603|-40819
+Chapada|o|1005|-5881|-39582
+Chapadão|o|4819|-29348|-56561
+Chapadinha|o|2150|-11822|-39324
+Chapada I|o|1067|-3846|-40849
+Chapada do Vaz|o|1067|-3835|-40855
+Chapada do Vaz I|o|1067|-3833|-40853
+Chapada|o|483|-3657|-45884
+Sítio Chapada da União 1|o|1523|-7539|-39665
+Sítio Chapada da União 2|o|1523|-7541|-39661
+Sítio Chapada da União 3|o|1523|-7555|-39668
+Sítio Chapada|l|932|-6191|-39842
+Chapadão do Pau Terra|o|2455|-18189|-47083
+Vila do Chapéu|o|484|-4413|-46533
+Chapadinha I|o|988|-2847|-40472
+Chapada|o|2946|-19940|-45347
+Chapadão|o|3693|-23908|-47852
+Chapadinha|o|1861|-13546|-41315
+Chapada do Dino|o|466|-4743|-45943
+Chapada do Moliano|o|652|-4093|-43786
+Chapada da Carolina|o|689|-3785|-42043
+Chapada do Urubu|o|689|-4049|-42229
+Chapada da Cacique|o|457|-4101|-46213
+Sítio Chapada|o|923|-6961|-40111
+Fazenda Chaparral|o|957|-4154|-38656
+Bairro Chapeuzinho|o|3296|-24417|-49011
+Chapéu do Sol|o|1693|-9779|-36410
+Chapadão|o|4886|-29381|-50980
+Chapadinha|o|445|-6244|-47404
+Vila Chapadão|o|542|-4111|-47224
+Chapéu de Palha|o|5542|-12996|-50548
+Chapada|o|2163|-12021|-38959
+Chapadinha 1|o|567|-6397|-44559
+Chapada|o|939|-3555|-40871
+Chapada I|o|939|-3562|-40875
+Chapeuzinho|o|3358|-23796|-48492
+Chapadão|o|3156|-19230|-40199
+Chapada do Carmo|o|906|-7332|-40142
+Chapada|o|2127|-10628|-40290
+Chaparral|o|1982|-13867|-39619
+Chapadinha|o|584|-6435|-44027
+Chapada do Sergipe|o|1521|-8533|-40804
+Chapada de Paulo|o|2207|-12075|-41539
+Assentamento Chapada do Bacuri|o|675|-6486|-42788
+Chapada da Filomena|o|675|-6306|-42685
+Chapada dos Marcos|o|675|-6258|-42751
+Chapada|o|583|-6185|-43739
+Sítio Chapada da Aba da Serra|o|1032|-5925|-39530
+Chapada do Sono|o|738|-5324|-42669
+Chapadinha|o|631|-4891|-43567
+Chapéu de Palha|o|155|-6832|-50356
+Chapada|o|1040|-6217|-39166
+Chapada I|o|1040|-6218|-39158
+Chapada II|o|1040|-6219|-39166
+Chapada III|o|1040|-6222|-39169
+Sítio Chapada|o|1030|-6158|-38511
+Sítio Chapada – Ico de Cima|o|1640|-7874|-38128
+Chapada|o|2233|-11644|-40041
+Chapada Verde|o|772|-3481|-42126
+Chapada do Lajeiro|o|772|-3567|-42109
+Chapadão|o|2373|-20689|-45469
+Chapada das Melancias|o|895|-6649|-40410
+Chapada|o|1010|-3909|-40778
+Chapada|o|1992|-12236|-39345
+Chapadinha|o|743|-6403|-42112
+Chapada|o|814|-5699|-43018
+Chapadão|o|2589|-20945|-45713
+Chapadinha|o|491|-5594|-47060
+Fazenda Chapada|o|2438|-22435|-45750
+Chapadinha|o|551|-6059|-43378
+Sítio Chapéu|o|1275|-7251|-38519
+Chapada do Agreste|o|762|-6878|-41701
+Chapada do Brejo|o|762|-6820|-41761
+Chapada Grande|o|701|-4112|-41888
+Chapadinha|o|701|-4059|-41811
+Chapadão dos Cocais|o|2603|-18976|-47352
+Chapada Grande|o|560|-4609|-45584
+Chapada do Cantinho|o|560|-4611|-45576
+Chapada do Olimpio|o|560|-4693|-45781
+Chapada do Chico Lira|o|676|-6148|-42796
+Chapada do Juá|o|864|-6690|-41451
+Chaparral|o|2103|-13864|-39627
+Chapada da Aroeira|o|711|-7157|-41114
+Chapada|o|719|-3620|-41845
+Chapadinha|o|773|-3586|-42455
+Assentamento Chapada do Papagaio|o|710|-8123|-41786
+Chapada|o|887|-6590|-42233
+Chapadinha|o|777|-9385|-43182
+Chapada da Barra|o|575|-6596|-43890
+Chapada do Buritizinho|o|890|-7262|-41934
+Chapadinha dos Gudes|o|685|-6505|-42084
+Assentamento Chapada das Flores|o|717|-8407|-41921
+Chapéu de Couro|o|2544|-18150|-42817
+Chapada dos Valim|o|5064|-29534|-50037
+Chapada de Aroeiras|o|680|-7263|-41544
+Chapada da Descoberta|o|824|-8043|-42344
+Chapada da Mutuca|o|824|-8050|-42327

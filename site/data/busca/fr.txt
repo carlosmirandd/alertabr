@@ -1,0 +1,692 @@
+Freguesia (Jacarepaguá)|b|3242|-22932|-43339|75912
+Freguesia (Ilha do Governador)|b|3242|-22786|-43170|15900
+São Francisco|b|111|-3111|-60004|17197
+Fragoso|b|1575|-7986|-34852|21713
+São Francisco de Assis|b|3183|-22731|-43410|19104
+Fragoso|b|1586|-7961|-34862|18761
+São Francisco Xavier|b|3242|-22904|-43243|6340
+Francisco Bernardino|b|2663|-21743|-43401|14145
+São Francisco|b|5122|-20444|-54617|11607
+Francisco Simão dos Santos Figueira|b|1531|-8908|-36478|17382
+São Francisco|b|1495|-8303|-35036|14163
+Frei Damião|b|989|-7251|-39336|10918
+São Francisco|b|3222|-22917|-43088|8974
+Frei Higino|b|817|-2914|-41742|12278
+Franciscanos|b|989|-7215|-39313|9427
+São Francisco|b|4005|-25423|-49276|5008
+São Francisco II|b|653|-5094|-42837|10903
+São Francisco|b|1509|-8290|-35980|7857
+Francilândia|b|151|-1713|-48875|10469
+São Francisco|b|2309|-19876|-43957|4028
+São Francisco|b|4290|-24764|-53746|10074
+Frade|b|3175|-22962|-44446|8664
+Jardim São Francisco|b|3700|-22767|-47588|5985
+Vila São Francisco|b|882|-5032|-42822|4542
+Frei Leopoldo|b|2309|-19808|-43938|3197
+São Francisco|b|3113|-20348|-40405|5641
+Vila Francisco Matarazzo|b|3801|-23633|-46517|4255
+São Francisco de Assis|b|4362|-27022|-48634|7335
+Fronteira|b|3211|-22354|-41766|5072
+Fraternidade|b|4102|-23309|-51144|3834
+São Francisco|b|3166|-20118|-40183|3702
+Frederico Ernesto Buchholz|b|4949|-32051|-52132|5245
+São Francisco|b|169|-1108|-48417|2640
+Fraron|b|4168|-26203|-52690|6586
+São Francisco|b|2802|-20730|-46631|6086
+São Francisco|b|138|2832|-60676|3538
+Alto São Francisco|b|1039|-4965|-38994|6349
+São Francisco II|b|5058|-30013|-50152|7134
+Jardim São Francisco|b|3434|-23667|-46824|3952
+São Francisco|b|501|-4850|-43348|4575
+Frei Serafim|b|882|-5087|-42797|2214
+São Francisco|b|219|-1343|-48336|4440
+São Francisco|b|102|-3123|-58434|4333
+São Francisco|b|921|-7496|-38975|5624
+São Francisco|b|1990|-14828|-39028|3465
+São Francisco|b|5219|-15641|-56014|2122
+São Francisco|b|109|-3291|-60614|3932
+São Francisco|b|4648|-29164|-51509|3697
+São Francisco de Assis|b|3112|-20851|-41141|3168
+São Francisco|b|4096|-25391|-52410|5617
+Frei Dimas|b|3048|-17863|-41522|3148
+Frigorífico|b|3221|-22800|-43418|3001
+São Francisco da Guarita|b|817|-2918|-41767|2898
+Fraternidade|b|2558|-18878|-41974|2482
+São Francisco|b|11|-10876|-61925|2922
+São Francisco|b|3393|-21134|-48963|3086
+São Francisco|b|232|-1896|-55513|3980
+São Francisco|b|4780|-29265|-51521|4594
+Parque São Francisco|b|653|-5086|-42841|2585
+São Francisco|b|264|-2463|-54718|1999
+São Francisco|b|99|-7521|-63024|3560
+São Francisco|b|3833|-23755|-45412|3231
+São Francisco|b|1466|-7751|-37645|4051
+São Francisco|b|129|-4225|-69939|3210
+São Francisco|b|4168|-26199|-52668|2886
+São Francisco|b|4158|-26498|-51997|3640
+São Francisco|b|4385|-28689|-49413|2127
+São Francisco|b|4975|-27882|-54470|2916
+Francisco de Góes|b|957|-4047|-38635|4183
+Francesa|b|119|-2625|-56729|2455
+Fradinhos|b|3174|-20306|-40327|1596
+Jardim São Francisco|b|3416|-23883|-46415|2252
+São Francisco|b|978|-3498|-39593|2102
+Parque Fragata|b|4690|-31754|-52466|3690
+São Francisco de Assis|b|3182|-22528|-44162|1893
+São Francisco|b|3475|-22799|-45220|2163
+Vila França|b|686|-4223|-42288|2959
+São Francisco|b|2804|-18583|-46511|1755
+São Francisco|b|723|-3465|-41545|3232
+São Francisco|b|1716|-9416|-36624|2262
+Franciosi|b|5080|-28494|-50925|2304
+São Francisco de Assis|b|4010|-25743|-53068|2563
+São Francisco|b|1013|-4701|-40576|2944
+São Francisco|b|1007|-5100|-38369|2282
+Frei Galvão|b|1064|-3717|-41002|2042
+Francisca do Socorro|b|1001|-7305|-38946|3093
+São Francisco|b|917|-4337|-38887|2739
+São Francisco das Chagas|b|2309|-19914|-43962|620
+São Francisco Xavier|b|4010|-25758|-53048|2413
+França Alencar|b|941|-7243|-39444|1628
+São Francisco|b|4598|-27011|-51131|2189
+São Francisco I|b|5058|-30006|-50152|2223
+Frei Rogério|b|4451|-27800|-50316|1472
+São Francisco|b|2805|-18936|-46997|1788
+São Francisco de Assis|b|3187|-22472|-42654|2094
+São Francisco de Paula|b|4779|-27351|-53383|2534
+Francisco Doncatto|b|5007|-28975|-51079|2892
+Francisca Tarragô|b|5079|-29765|-57110|1570
+São Francisco|b|3048|-17859|-41504|1478
+Vila Francesa|b|4385|-28674|-49415|1250
+Francisco Duarte|b|2287|-19575|-46942|1547
+Morro do Frei|b|697|-9079|-44370|2483
+São Francisco|b|5111|-20472|-55757|2057
+São Francisco de Assis|b|4355|-28273|-49156|2209
+São Francisco|b|4451|-27800|-50342|1250
+Francisco Martins Viana|b|948|-3800|-40261|2419
+São Francisco|b|4768|-29227|-51364|1662
+Vila Franca|b|4400|-28746|-49448|2090
+Francisco J. Moreira|b|54|-10993|-68754|2217
+São Francisco|b|894|-6087|-39456|1782
+São Francisco|b|81|-978|-62927|2423
+São Francisco|b|3263|-22335|-43782|1476
+São Francisco de Assis|b|5215|-13650|-59786|2262
+São Francisco|b|2287|-19571|-46948|1163
+São Francisco|b|283|-2105|-56486|2140
+Parque Nova Friburgo|b|3203|-22669|-42769|868
+São Francisco|b|5080|-28520|-50930|1339
+Frei Bruno|b|4603|-26957|-52539|1635
+Conjunto São Francisco de Assis|b|2309|-19831|-44011|364
+Fripisa|b|713|-4857|-42152|1444
+São Francisco|b|4515|-26259|-51093|1589
+São Francisco|b|1065|-3284|-39266|1277
+Francisco Custodio de Azevedo|b|963|-3925|-40884|1760
+São Francisco|b|4562|-26354|-52841|1712
+São Francisco|b|2160|-12276|-40498|1636
+São Francisco|b|830|-4259|-41791|1178
+São Francisco|b|131|-3348|-64712|1106
+Jardim Fronteira|b|3532|-24101|-49325|1285
+Francisco Simonassi|b|3115|-19514|-40642|885
+São Francisco|b|124|-3100|-67953|1448
+São Francisco|b|1522|-8376|-35235|1113
+Frei Vito|b|3986|-25863|-52523|1603
+São Francisco|b|4388|-27239|-50664|1269
+São Francisco|b|3922|-25924|-53472|1625
+Residencial São Francisco|b|686|-4233|-42270|1187
+São Francisco|b|208|-4264|-56012|831
+Frei Damião|b|1412|-6871|-36907|1693
+São Francisco|b|107|-2749|-66766|1359
+São Francisco|b|4730|-28652|-53593|1036
+São Francisco|b|821|-8135|-41125|1461
+São Francisco Xavier|b|5085|-29599|-52205|938
+Jardim São Francisco de Assis|b|2433|-19927|-48369|1241
+Frei Damião|b|4467|-26786|-53191|1229
+São Francisco|b|975|-4676|-37825|1991
+Francisco Soares de Carvalho|b|1062|-6002|-40284|947
+Francisco Alves|b|5158|-22256|-53365|1030
+São Francisco|b|4992|-29956|-51704|1376
+Vila São Francisco|b|2456|-19510|-42605|778
+São Francisco|b|883|-4604|-42859|1008
+Frederico Ozanan|b|2456|-19480|-42638|756
+São Francisco|b|96|-7445|-70019|1373
+Frei Damião|b|1556|-7842|-35603|1165
+São Francisco|b|4114|-24565|-54032|895
+Frei Bruno|b|4446|-27158|-51491|1101
+De São Francisco|b|127|-2570|-57863|1510
+Fritsch|b|4902|-28267|-53498|950
+Vila Franco|b|1051|-4044|-40870|909
+São Francisco|b|75|-3373|-68204|1483
+São Francisco|b|877|-7860|-41914|1367
+São Francisco|b|106|-3474|-66069|1494
+São Francisco|b|2304|-21198|-43774|630
+Jardim São Francisco|b|3609|-21458|-46995|776
+São Francisco|b|1059|-5251|-38131|1000
+São Francisco|b|67|-7734|-72656|1283
+Frinape|b|4753|-27665|-52294|619
+São Francisco|b|4657|-29596|-51941|1321
+São Francisco|b|915|-7186|-38782|1105
+São Francisco|b|2765|-19166|-47677|1179
+Vila Francisco de Assis Soares|b|4452|-28450|-48806|794
+Frederico Ferronato|b|4601|-26876|-52388|692
+São Francisco|b|5018|-30158|-53563|933
+do Frigorífico|b|5072|-29086|-53815|902
+São Francisco|b|237|-3829|-50638|656
+Franciosi|b|4760|-28726|-52839|930
+São Francisco|b|5087|-28930|-51545|780
+Residencial Franciscano|b|3335|-20964|-48475|509
+Frei Olímpio|b|5066|-27450|-53926|744
+São Francisco|b|4366|-26394|-53090|1024
+São Francisco|b|4461|-27127|-51466|1205
+São Francisco|b|3105|-19964|-40155|440
+Frimesa|b|4130|-25286|-54106|522
+Frei Damião|b|986|-7578|-39286|648
+Frei Damião|b|1028|-7822|-39075|880
+São Francisco|b|4573|-29091|-49621|561
+Frei Damião|b|1001|-7310|-38943|546
+São Francisco|b|4984|-27848|-53782|676
+Fraternidade|b|5307|-12548|-55700|307
+São Francisco|b|4032|-26066|-53074|327
+São Francisco|b|5001|-27773|-51586|838
+São Francisco|b|4333|-26947|-49384|744
+Fragoso|b|4379|-27205|-52068|331
+São Francisco de Assis|b|5185|-17306|-53223|570
+Fries|b|5051|-27378|-53756|593
+São Francisco|b|3968|-25027|-52995|904
+Francisco Rauh|b|4459|-27195|-49523|575
+Francisco Anatalino Ferreira|b|35|-10617|-62731|650
+São Francisco|b|2850|-19216|-44997|397
+Frei Anastácio|b|951|-3745|-40818|449
+São Francisco|b|4630|-29343|-53081|494
+São Francisco|b|4229|-25777|-53310|449
+São Francisco|b|1036|-7096|-40028|550
+Fronteira Oeste|b|4611|-29808|-55808|251
+Fruteira|b|4454|-27223|-49743|507
+São Francisco|b|70|-9056|-68652|248
+Residencial São Francisco|b|3335|-20962|-48474|189
+São Francisco|b|1022|-4152|-38846|377
+Vila São Francisco|b|2309|-19881|-43963|54
+São Francisco|b|4433|-26248|-50796|351
+Frei Damião|b|1453|-7661|-36895|279
+São Francisco|b|2842|-17325|-44941|172
+Francisco Nogueira de Queiroz|b|945|-6030|-38350|362
+Frecheiras|b|701|-4136|-41800|313
+Francisco Chagas de Andrade|b|1423|-6620|-38097|399
+Franco|b|124|-3109|-67947|142
+São Francisco|b|3066|-19813|-47885|56
+Francisco Wesz Filho|b|4659|-28731|-54902|216
+Fronteira Sul|b|4377|-27108|-52702|36
+São Francisco|b|5192|-16860|-53033|219
+Freguesia de Santana|b|3175|-23088|-44236|28
+São Francisco|b|4938|-29245|-52326|86
+Comunidade São Francisco de Assis|b|3972|-24053|-52419|24
+Frimusa|b|3048|-17870|-41476|18
+Freguesia do Ó|d|3829|-23501|-46699
+São Francisco Xavier|d|3824|-22913|-45960
+Frade|d|3211|-22241|-42106
+Parque Francisco Rizzo|b|3434|-23659|-46855
+Praia do Frade (Saco das Bananas)|b|3888|-23583|-45237
+São Francisco da Praia|d|3833|-23760|-45409
+Frexeiras|d|1522|-8385|-35323
+Francisco Frederico Teixeira Guimarães|d|4158|-26590|-51571
+São Francisco da Jararaca|d|226|-1671|-49385
+Freguesia do Andirá|d|82|-2859|-57000
+Francelinos|d|2662|-19978|-44279
+São Francisco Xavier do Guandu|d|3097|-19999|-41134
+Frutal do Campo|d|3381|-22842|-50515
+São Francisco do Humaitá|d|2751|-20039|-41355
+Fronteiro|d|1001|-7298|-38887
+Frederico Wastner|d|4562|-26406|-52787
+São Francisco|d|3986|-25819|-52641
+Frei Serafim|d|2614|-18131|-41860
+São Francisco|d|1038|-5722|-40746
+São Francisco|d|3156|-19309|-40272
+Francisco Sá de Carlos Chagas|d|2392
+França|d|2131|-11558|-40592
+São Francisco|d|1000|-3597|-40426
+São Francisco de Sales|d|3989|-26371|-52473
+São Francisco|d|4707|-28067|-54787
+Frei Sebastião|d|4899|-30409|-50504
+Fragosos|d|4364|-26164|-49384
+Frei Timóteo|d|4087|-23205|-50944
+São Francisco do Jataí|d|2619|-19226|-41777
+Frei Orlando|d|2746|-18838|-45228
+Frei Eustáquio|d|2449|-21177|-45368
+São Francisco de Imbaú|d|3992|-23565|-50412
+Freire Cardoso|d|2457|-16524|-42109
+Francesa Alta|d|4637|-29394|-51431
+Francesa Baixa|d|4637|-29412|-51440
+Vila Freire|d|4703|-31654|-52797
+Franceses|d|2404|-22079|-44477
+Francisco Borges|d|4642|-30080|-57218
+São Francisco|d|4862|-28799|-50809
+Comunidade São Francisco do Igarapé|p|111|-2897|-60454
+São Francisco|p|882|-4992|-42694
+Vila Franciscana|p|16|-8768|-64076
+Franco Grande|p|303|936|-50041
+Freguesia|p|303|970|-49995
+São Francisco do Piririm|p|303|767|-50629
+Vila São Francisco|p|2044|-9370|-40300
+São Francisco|p|1057|-3683|-40508
+Condomínio São Francisco|n|5569|-15941|-48225
+São Francisco do Paraguaçú|q|2162|-12919|-38444
+Vila Frisuba|p|2039|-13927|-40024
+Vila São Francisco|p|941|-7157|-39408
+São Francisco dos Gonzagas|p|174|-1360|-46750
+Comunidade São Francisco do Bujaru|p|109|-3143|-60500
+Comunidade São Francisco|p|131|-3437|-64707
+São Francisco|p|903|-4643|-37593
+São Francisco dos Arouchas|q|635|-2516|-44246
+Frexeira|p|1588|-8404|-36910
+São Francisco|p|541|-3260|-44390
+Frecheira|p|1052|-3544|-38951
+Vila São Francisco|p|490|-4268|-46442
+Frecheiras|p|659|-2840|-42177
+Freitas|n|3824|-23108|-45939
+São Francisco|p|599|-5373|-44376
+Frexeiras|p|1023|-3449|-38987
+Nova França|p|2170|-13357|-44515
+Frente Três|p|2639|-15127|-44012
+Freitas|p|1488|-7811|-35560
+São Francisco|p|657|-1565|-45472
+São Francisco do Iratapurú|p|302|-564|-52581
+São Francisco de Assis|p|2139|-17269|-39435
+São Francisco|i|16|-9441|-64197
+Francisco Piassi|n|3560|-23172|-46829
+São Francisco|p|1299|-6235|-37702
+Frejo|p|266|-1155|-48058
+Nova Fronteira|p|220|-3429|-52805
+Francisco Brás|p|2946|-20068|-45200
+São Francisco Xavier|p|4558|-28441|-50049
+Comunidade São Francisco da Barreira|p|85|-3130|-57709
+São Francisco da Cavada|i|264|-2596|-54545
+Vila Franca Arapiuns|i|264|-2345|-55026
+São Francisco|p|1587|-8695|-36926
+Frutuoso|p|1753|-10187|-37095
+Comunidade São Francisco|p|92|-3109|-59836
+Comunidade São Francisco do Cambixe|p|92|-3206|-59679
+Frederico|p|480|-2504|-44739
+São Francisco|p|172|-5265|-48770
+São Francisco da Volta Grande|p|170|-2654|-54832
+São Francisco do Brígida|p|1623|-7860|-39565
+Francalina do Norte|p|947|-6897|-39607
+São Francisco|p|942|-4464|-40869
+São Francisco|p|585|-2815|-42690
+São Francisco|n|1652|-9735|-36730
+Vila Frederico Mendes ou Prego|p|261|-8845|-49733
+São Francisco da Mombaça|p|1928|-12796|-39135
+Vila São Francisco|p|139|2814|-60138
+Frei Apolônio|p|1845|-10412|-38260
+São Francisco|p|1605|-8361|-40359
+São Francisco|p|433|-5584|-47561
+Francisnópolis|p|5561|-15633|-49633
+São Francisco|p|507|-5204|-47744
+São Francisco|q|151|-1823|-48966
+São Francisco de Assis|q|151|-1623|-48975
+São Francisco|p|831|-3929|-42729
+São Francisco|p|962|-4691|-38605
+Vila São Francisco|p|1731|-9365|-36418
+Frade|q|182|-2511|-49706
+Franca|q|182|-2246|-49514
+São Francisco|q|182|-2256|-49511
+Vila São Francisco|p|1215|-5978|-36027
+São Francisco|q|168|-1521|-48653
+São Francisco 2|q|168|-1528|-48664
+Parque Frei Galvão|n|3553|-22389|-48683
+França|p|1690|-9963|-36065
+São Francisco|p|552|-4554|-44921
+São Francisco|p|2248|-19060|-42480
+Francelina|p|644|-3918|-45312
+São Francisco|p|2102|-11632|-39707
+São Francisco do Guiribé|i|109|-3300|-60608
+São Francisco do Patauá|i|109|-3184|-60742
+Vila São Francisco|n|3711|-23568|-46352
+São Francisco|p|2065|-9456|-38863
+São Francisco de Assis|i|119|-3151|-56864
+São Francisco|p|359|-5395|-48479
+Vila França|p|2013|-13838|-39699
+Frankfurt|n|3587|-23364|-46580
+Chácaras São Francisco|n|3612|-22495|-46977
+Vila São Francisco|p|1721|-9365|-36418
+São Francisco|q|593|-2533|-45104
+São Francisco|p|451|-4312|-43230
+São Francisco Piraruaia|i|131|-3622|-64929
+São Francisco do Itauba|i|131|-4219|-65171
+São Francisco|q|259|-1371|-48079
+São Francisco dos Cardoso|p|804|-4640|-42066
+São Francisco / Jundiaí|i|5198|-15422|-52929
+São Francisco|p|1627|-7554|-37708
+São Francisco do Aporã|i|93|-3909|-63404
+São Francisco|p|791|-7616|-41104
+São Francisco das Chagas|p|813|-8499|-44571
+Chácaras São Francisco|n|3622|-22990|-47209
+São Francisco|p|5168|-19491|-55009
+São Francisco|q|2642|-15485|-44390
+São Francisco|i|1588|-8346|-36773
+Jardim São Francisco|n|3644|-22766|-47248
+Freguesia / Água Grande|i|4671|-30694|-51883
+Francisco Alvino|p|642|-4998|-45099
+São Francisco|p|273|-794|-47989
+São Francisco Dom Reinaldo Punder|q|512|-4159|-44004
+São Francisco|n|3720|-23340|-47484
+São Francisco I|i|112|-6380|-62497
+São Francisco II|i|112|-6348|-62437
+São Francisco|n|294|-7091|-49684
+Comunidade São Francisco|i|125|880|-67248
+São Francisco|i|125|354|-68784
+Fraternidade da Estrela|l|5569|-15733|-47686
+São Francisco|q|276|-1570|-47840
+São Francisco do Maracaxeta|q|276|-1616|-47442
+São Francisco|i|108|-7262|-65362
+São Francisco|q|621|-2789|-45053
+São Francisco|i|80|-3578|-59451
+São Francisco 2|i|80|-3385|-59117
+Comunidade São Francisco|i|80|-3408|-59140
+Vila São Francisco|p|2308|-21909|-43388
+São Francisco Médio do Ipixuna|q|247|-1693|-51985
+São Francisco Malaquias|q|661|-3580|-44018
+São Francisco|q|611|-2082|-45185
+Loteamento Frei Damião|n|1566|-8651|-36308
+São Francisco|i|83|-4377|-69737
+Frangalho|q|608|-3081|-44155
+São Francisco|i|59|-8093|-70352
+Franca|q|233|-2641|-49780
+Frecheira|i|95|-7052|-69695
+Sítio São Francisco do Castanhal|i|126|-3415|-68714
+São Francisco|n|126|-3470|-68991
+Fronteiras|i|87|-4264|-59217
+São Francisco|i|87|-4413|-59966
+Sítio São Francisco Chavier|i|87|-4128|-58960
+São Francisco|q|202|-1621|-51881
+São Francisco do Ipiranga|i|82|-3137|-57107
+Freguesia da Escada|n|3474|-23397|-46097
+São Francisco do Maracaxeta|q|207|-1623|-47353
+São Francisco do Bacaba|q|207|-1818|-47223
+Frechal dos Campos|q|513|-1828|-44877
+São Francisco|i|91|-3589|-60020
+São Francisco 2|i|124|-3045|-68244
+São Francisco do Paraguaçu|q|1888|-12744|-38870
+São Francisco 1|a|1590|-9018|-40245
+São Francisco 2|a|1590|-9026|-40257
+São Francisco Ressaca Grande|i|107|-2758|-66857
+São Francisco do Ressecadinho|i|107|-2756|-66852
+São Francisco do Servelho / Feijoal|i|107|-2687|-66878
+São Francisco do Sevalho|i|107|-2689|-66884
+São Francisco do Xibeco|i|107|-2766|-66995
+São Francisco do Buiucu Grande|i|97|-2473|-66872
+São Francisco do Mamupina|i|97|-2622|-65970
+São Francisco|n|4234|-24793|-54299
+Frades|q|461|-3252|-44498
+Frades 2|q|461|-3259|-44495
+São Francisco|i|279|-3559|-51956
+São Francisco Mura|i|84|-4917|-62535
+São Francisco do Chaviana I|i|84|-4276|-61791
+São Francisco do Chaviana II|i|84|-4279|-61792
+São Francisco do Joari|i|84|-4716|-62553
+São Francisco|p|369|-11048|-48428
+São Francisco|q|563|-3141|-45006
+São Francisco das Chagas|q|580|-2642|-44963
+Frasqueira|i|260|-1860|-47002
+São Francisco|i|130|-5507|-63009
+São Francisco Tawamirim|i|130|-5503|-63012
+São Francisco|i|132|-2870|-67816
+Sítio São Francisco|i|132|-2794|-67447
+São Francisco|i|120|-7633|-67077
+Conjunto Francisco Sampaio da Silva|n|1730|-10172|-36827
+São Francisco de Onório|q|643|-2892|-45133
+São Francisco dos Arouchas|q|643|-2908|-45131
+São Francisco do Matapi|q|306|315|-51169
+São Francisco|a|2044|-9485|-40730
+São Francisco|i|63|-9449|-72616
+São Francisco da Colônia|i|77|-4425|-62183
+São Francisco|q|636|-4359|-44652
+Comunidade São Francisco|i|81|-524|-64822
+São Francisco - A|i|81|-975|-62929
+São Francisco - B|i|81|-978|-62925
+São Francisco - C|i|81|-976|-62927
+São Francisco - D|i|81|-979|-62927
+Francisco Arthu|i|544|-5402|-45675
+São Francisco do Bauana|q|74|-3476|-64990
+São Francisco|i|145|3960|-60440
+São Francisco|i|150|4591|-60159
+Frechal|q|494|-3400|-45001
+Freguesia|i|117|-2697|-61001
+Fruta Pão|i|79|-4694|-71469
+São Francisco|i|5202|-14381|-53037
+São Francisco do Aiuca|i|133|-2801|-65136
+São Francisco|i|113|-1806|-65626
+São Francisco II|i|113|-1818|-65625
+Frei Orestes|n|2339|-22487|-45616
+Frechal|q|569|-2033|-44768
+São Francisco|n|4483|-28717|-49647
+Fronteira - Tamiti|i|297|1059|-52506
+São Francisco|q|578|-2926|-45063
+São Francisco|q|1866|-11766|-41901
+São Francisco|i|123|-621|-65253
+Fruto da Terra|a|2137|-16572|-39432
+São Francisco|q|2099|-13633|-38990
+São Francisco do Canimari|i|75|-3386|-68353
+do São Francisco de Canimari|i|75|-3387|-68344
+São Francisco|q|555|-4586|-44467
+Loteamento Residencial Francisco de Assis Vieira Filho|n|3764|-22893|-45304
+Residencial Francisca Trindade|n|764|-7433|-41473
+Vila Francisco Leandro|n|1512|-7723|-39219
+Frei Gonzaga|n|2770|-17410|-41180
+Frechal dos Campos|q|647|-1849|-45110
+São Francisco|n|3128|-20511|-41607
+São Francisco|i|1261|-6652|-34986
+São Francisquinho|n|3161|-19130|-40532
+Vila São Francisco|n|1711|-9491|-37824
+Chácaras São Francisco|n|3306|-22033|-49008
+Frutuoso|q|2428|-18263|-42781
+Francisco Romão|a|450|-4586|-47176
+Vila São Francisco|q|712|-3769|-42648
+Nova Fronteira|i|68|-9087|-69994
+São Francisco|i|68|-9143|-70157
+São Francisco|n|431|-6023|-47902
+São Francisco|n|4265|-24973|-53762
+Fruticultura|a|1874|-13618|-43429
+Frei Damião|a|1084|-5543|-37742
+Franquinho|o|303|943|-50074
+São Francisco do Alto|o|303|746|-50673
+São Francisco|a|1952|-11885|-37924
+Frutuoso|a|1740|-9133|-35620
+Vila São Francisco|a|484|-4703|-46875
+Franco|l|1543|-8418|-35008
+Frecheira|a|689|-4070|-42066
+São Francisco I|o|264|-2606|-55907
+São Francisco|a|965|-4702|-37476
+Chácara Frutal|o|3570|-22609|-47447
+Frades|o|3570|-22604|-47275
+Frade 2|o|3211|-22265|-42123
+São Francisco dos Marianos|a|870|-5452|-41106
+São Francisco|a|1767|-11484|-37717
+Sítio Frutuoso|l|1485|-8131|-35754
+São Francisco I|o|1057|-3673|-40510
+São Francisco II|o|1057|-3681|-40515
+São Francisco III|o|1057|-3677|-40507
+São Francisco IV|o|1057|-3676|-40505
+São Francisco V|o|1057|-3683|-40508
+São Francisco de Assis|a|1939|-11952|-44367
+Fruteiras|a|814|-5560|-43000
+São Francisco|o|653|-5026|-42987
+São Francisco Xavier|o|151|-1841|-48975
+Fazenda São Francisco|o|2848|-21716|-46530
+Frexeiras|l|899|-3063|-39659
+Fradiques|l|2775|-20728|-44777
+Nova Fronteira|a|5308|-11307|-56269
+Chácaras Franzin|o|3304|-22403|-47406
+Fragas|o|3870|-23288|-47951
+São Francisco|o|508|-4998|-43878
+Vila Francisco Sergio|o|2750|-21024|-42363
+Vila São Francisco|o|469|-3939|-44728
+Comunidade São Francisco do Cazuza|l|107|-3298|-67377
+São Francisco|a|704|-5371|-41274
+Freire|o|2611|-22528|-45421
+Assentamento São Francisco|o|1039|-4958|-38947
+São Francisco|o|1039|-4959|-38954
+Freitas|o|1041|-5255|-39110
+Sítio Frutuoso|o|913|-7363|-39355
+Comunidade São Francisco do Abiu|o|131|-4342|-65306
+Frade|o|1045|-4857|-37989
+Fradinho|o|1045|-4855|-37989
+Alto do Frutuoso|o|1716|-9307|-36683
+São Francisco|l|1561|-7840|-35338
+Comunidade São Francisco de Assis|o|114|-3495|-57761
+Frecheiras|o|922|-2922|-40690
+Vila São Francisco|o|922|-2857|-40679
+Lagoa da Franca|o|1953|-10628|-39039
+Franca|o|966|-6228|-38745
+Parque da Fronteira|l|738|-5310|-42717
+Povoado Franca|o|512|-4014|-44053
+Residencial Francisco Vieira|o|1750|-9179|-36033
+Morro Frio|o|3187|-22471|-42787
+Alto São Francisco|o|613|-3885|-45683
+Frade|o|2365|-20877|-45311
+São Francisco|o|1860|-11191|-43710
+São Francisco|o|662|-3207|-45043
+São Francisco|o|1051|-4000|-40876
+Fazenda São Francisco|o|686|-4071|-42494
+Vila São Francisco|o|686|-4257|-42381
+Fazenda Frutuoso|o|2086|-10599|-39345
+Fazenda Frutal|o|4245|-23148|-50221
+Assentamento São Francisco|o|774|-4803|-42503
+São Francisco|o|774|-4820|-42503
+Vila São Francisco|o|2147|-9914|-42304
+São Francisco|o|509|-4434|-43066
+Frexeiras II|o|1023|-3446|-38981
+Frexeiras III|o|1023|-3447|-38975
+Sítio São Francisco|o|1027|-5486|-39832
+Sítio São Francisco I|o|1027|-5482|-39829
+Sítio São Francisco II|o|1027|-5484|-39837
+Sítio São Francisco III|o|1027|-5488|-39835
+Freitas|o|2714|-20104|-44455
+São Francisco de Cima|o|3094|-20990|-42915
+São Francisco|o|2170|-13347|-44532
+Alto dos Freires|o|465|-3088|-41903
+Fazenda Frade|o|1951|-11991|-38226
+Lagoa do Frade|o|1908|-10713|-39489
+Sítio Freitas - Lagoa do Sapo|o|1488|-7811|-35556
+Fazenda Frade|o|808|-7012|-42045
+Frei Caneca|u|1553|-8744|-35811
+Fazenda São Francisco|o|1944|-8608|-39514
+São Francisco|o|2150|-11969|-39321
+Lagoa do Frio|o|1762|-9702|-37935
+França|o|2561|-18844|-42961
+Vila Frigorífico|o|4664|-30447|-53495
+São Francisco|o|658|-2261|-45353
+Francisco Sá (Ou Serra)|o|2781|-22256|-46264
+Frutuoso|o|985|-4911|-37851
+São Francisco|o|1025|-6228|-40773
+Franco|o|592|-3807|-45481
+São Francisco 2|o|1299|-6234|-37696
+Freguesia|o|3971|-25194|-49524
+Frazão|o|2426|-20537|-44756
+Fazenda São Francisco da Cachoeira|o|1740|-9281|-35599
+Comunidade São Francisco|o|90|-5697|-67753
+São Francisco|o|488|-3996|-42927
+São Francisco|o|2117|-12601|-43029
+São Francisco|o|4264|-25283|-54273
+São Francisco|o|467|-3570|-44816
+Assentamento Frei Anastácio|o|1303|-7334|-34847
+Franco|o|723|-3497|-41439
+Frecheiro de São Pedro|o|723|-3368|-41596
+Fazenda São Francisco de Assis|o|3371|-24681|-48159
+Vila Frutuoso|o|3371|-24729|-48156
+Francesa|o|570|-3404|-45231
+Comunidade Sao Francisco do Lago do Centro|o|116|-3718|-59034
+São Francisco da Barragem|o|1055|-5570|-39404
+Sítio Francisco da Barragem I|o|1055|-5571|-39401
+São Francisco|o|963|-3872|-40892
+Frexeira|o|1931|-11838|-37616
+Sítio Frutuoso|o|910|-6919|-38863
+São Francisco|o|654|-4487|-44731
+Lagoa do Frio|o|489|-5716|-43955
+Fazenda Fraternidade|o|1974|-14791|-39595
+Fazenda Fronteira|o|2216|-11504|-38971
+Fronteira|o|2216|-11504|-38974
+Sítio Frexeira|o|1514|-8202|-35448
+Loteamento São Francisco|o|3561|-21511|-51415
+Frei Solano|o|591|-4473|-44253
+Frade|o|3168|-20855|-40993
+Assentamento Francisca Trindade|o|721|-5276|-41517
+Lagoa do Frio|o|721|-5560|-41546
+Comunidade São Francisco das Chagas|o|164|-3773|-55374
+Nova Fronteira|o|164|-4042|-56248
+São Francisco 2|o|1561|-7841|-35343
+Francisco Sá|o|2392|-17736|-41120
+Frecheiras|o|947|-6794|-39600
+Francilina|o|577|-4084|-45187
+São Francisco|o|565|-3810|-44361
+São Francisco II|o|565|-3814|-44361
+Frios|o|1069|-3682|-39281
+Sítio São Francisco|o|1516|-9146|-36349
+São Francisco|o|982|-5444|-38622
+São Francisco dos Vieiras|o|596|-4816|-44675
+Assentamento Frei Godin|o|1530|-8687|-35379
+Bairro dos Franciscos|o|3467|-24202|-48581
+Franciscos|o|3467|-24214|-48574
+Sítio Frecheira|o|951|-3714|-40874
+Sítio Frecheira I|o|951|-3709|-40867
+Frade|o|1848|-11829|-38241
+Frango|o|1554|-8083|-36629
+Freitas|o|1965|-9290|-38274
+Frexeira|o|1000|-3568|-40478
+Frexeira I|o|1000|-3571|-40472
+Bairro dos Freitas|o|3696|-22774|-46602
+São Francisco do Boia|o|113|-2384|-65232
+Freguesia|o|3984|-24825|-49363
+São Francisco|o|1457|-7230|-37221
+Vila Franco|o|88|-3332|-61213
+Frangueiros|o|2609|-20364|-44605
+São Francisco|o|1830|-10690|-38043
+Fragoso 1|o|1564|-8682|-35888
+Fragoso 2|o|1564|-8683|-35893
+São Francisco|o|2903|-18661|-43051
+Freitas|o|2396|-22007|-45135
+Povoado São Francisco|o|578|-2925|-45056
+São Francisco|o|1939|-11699|-44206
+Vila São Francisco|o|901|-3978|-39285
+Frades|o|507|-5245|-47900
+Fazenda Santa Francisca|o|3910|-23092|-49709
+Francoesa|o|438|-5566|-47592
+São Francisco|o|3157|-20884|-40839
+Cidade da Fraternidade|o|5333|-14346|-47603
+São Francisco|o|716|-4496|-41974
+Fazenda São Francisco|o|3602|-22505|-48448
+São Francisco|o|1964|-11532|-42572
+Frete|o|1832|-13572|-42024
+Bairro dos Frias|o|3898|-22875|-46481
+Frios|o|1054|-3679|-39278
+Fazenda São Francisco|o|1661|-9393|-36830
+São Francisco|o|3261|-22090|-42154
+Freire|o|1611|-7426|-37428
+Condomínio São Francisco|o|3002|-20188|-45020
+Vila São Francisco|o|549|-4491|-45030
+Vila São Francisco|o|415|-5539|-47753
+Povoado São Francisco|o|1242|-7554|-37709
+Condomínio Frente da Ilha|o|4552|-26565|-52468
+Vila do Frio|o|2673|-17908|-46551
+Frexeira|o|566|-3524|-42721
+Francos|o|2711|-20234|-41834
+Povoado São Francisco|o|477|-3179|-43497
+São Francisco|o|932|-6186|-39873
+São Francisco I|o|932|-6194|-39872
+Fragata|o|3051|-19154|-45817
+São Francisco|o|2477|-22596|-45301
+São Francisco|o|3008|-21709|-45009
+São Francisco|o|3301|-23158|-49001
+Bairro dos Francos|o|3549|-23234|-45683
+São Francisco|o|455|-4195|-45552
+Freire|o|2839|-22541|-45433
+Frutal|o|3805|-22151|-46713
+Bairro São Francisco|o|3652|-20164|-49330
+Sítio São Francisco|o|959|-4296|-38919
+Freitas|o|3039|-22013|-45124
+Fragoso|o|2305|-20327|-43134
+Bairro dos Fróes|o|3755|-23889|-49508
+Sítio São Francisco|o|1393|-7702|-37115
+São Francisco I|o|820|-5286|-42590
+São Francisco|o|851|-5913|-42067
+Vila Frantz|o|4954|-28183|-54738
+São Francisco|o|2772|-21927|-43960
+Vila São Francisco|o|2772|-21927|-43960

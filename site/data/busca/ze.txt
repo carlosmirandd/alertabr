@@ -1,0 +1,102 @@
+Zerão|b|303|-2|-51097|12978
+Zélia Barbosa Rocha|b|1652|-9755|-36688|6023
+Zé Garoto II|b|3247|-22830|-43060|2636
+Zé Amândio|b|4349|-27158|-48505|4989
+Zezinho Costa|b|1073|-6796|-39297|2471
+Nova Zelândia|b|3166|-20183|-40223|961
+Zenaide Paiva|b|59|-8180|-70350|2357
+Zé Garoto|b|3247|-22832|-43057|684
+Zé Humberto|b|1064|-3735|-41011|1000
+Zé Rael|b|897|-6993|-39737|989
+Zé Viola|b|5202|-14535|-52797|675
+Zeca Silva|b|4984|-27852|-53772|394
+Zé Povão|b|3393|-21168|-48975|166
+Zé Marcolino|b|1453|-7679|-36886|30
+Condomínio Zeus Closed Village|b|5155|-23051|-54189|15
+Zé Gomes|d|1523|-7525|-39573
+Santa Zélia|d|3937|-23177|-51680
+Zelândia|d|2917|-19536|-47450
+Zé do Gonçalo|p|2034|-11225|-40184
+Zé Maria|p|902|-4065|-38427
+Nova Zelândia|p|231|-4939|-50591
+Zé Velho|p|1396|-7342|-35900
+Zé Castor|p|162|-1119|-46507
+Centro do Zé Machado|p|548|-4479|-45050
+Zé Boeiro|p|483|-3571|-45575
+Centro do Zezinho|p|545|-5294|-47044
+Zé Carlos|p|489|-5807|-43894
+Nova Zelândia|p|2081|-17311|-40062
+Zé Maria|p|494|-3482|-45054
+Vila Zeina|n|5457|-16318|-47838
+Centro do Zenel|p|491|-5422|-46944
+Zé Branco|n|3611|-22334|-46832
+Vila Zé de Adão|q|593|-2622|-45154
+Lagoa do Zeca|q|2000|-11302|-41845
+Zé Branco|n|3525|-22328|-46818
+Zebina|q|3179|-22799|-41969
+Zé Gomes|n|486|-3667|-42790
+Zé João|q|2117|-12698|-43170
+Zé Leal I|i|466|-5056|-46139
+Zé Leal II|i|466|-5056|-46155
+Zé Bernardo|q|461|-3233|-44593
+Lagoa do Zeca|q|1902|-11656|-41657
+Zé de Campos|q|588|-3102|-45356
+Zé Domingos|q|631|-5123|-43813
+Zé Gurupi|i|464|-3176|-45916
+Zé Brito|i|444|-9473|-48218
+Zé Rainha|a|1804|-9696|-37724
+Zé Lourenço / Chorozinho|a|938|-4334|-38470
+Zé Bento|l|1613|-8488|-36454
+Centro do Zé Antônio|o|475|-5253|-45281
+Zé Maria I|o|902|-4057|-38426
+Zé Maria II|o|902|-4067|-38429
+Vila do Zé Mineiro|o|3833|-23757|-45776
+Vila Zezinho|o|2782|-20556|-43506
+Nova Zelândia|o|2534|-20686|-45523
+Sítio Alto Zé de Tica - Sítio Duas Estradas|o|1628|-7962|-35730
+Zé Aires|o|1065|-3364|-39387
+Zé Aires I|o|1065|-3363|-39381
+Zé Aires II|o|1065|-3360|-39377
+Zé Aires III|o|1065|-3360|-39381
+Zé Aires IV|o|1065|-3358|-39383
+Zé Correia|o|659|-2942|-42566
+Sítio Zé Paulo|o|1494|-8585|-37178
+Zé Gomes|o|1494|-8607|-37135
+Sítio Zé Velho|o|1396|-7331|-35908
+Povoado Zé Rita|o|548|-4589|-45087
+Centro do Zé Gonçalves|o|666|-3298|-46119
+Zé Banana|o|608|-2932|-44258
+Zé de Netina|o|1614|-8464|-36214
+Fazenda Ze Pereira|o|1923|-10489|-38402
+Zé Grosso|o|665|-4406|-45269
+Sítio Zé Bento|o|990|-6519|-39501
+Zé de Barro|o|990|-6420|-39473
+Zé Augusto|o|456|-4253|-44344
+Sítio Zé Raimundo|o|935|-6509|-39034
+Zé Leão|o|594|-3759|-45157
+Ze Valerio|o|2216|-11422|-39065
+Centro do Zé Grosso|o|586|-4408|-45268
+Zé Leal|o|586|-4449|-45374
+Zé Felipe|o|480|-2521|-44754
+Zé Chicão|o|577|-4070|-45068
+Zé Bento|o|583|-6226|-43922
+Lagoa de Ze Mendes|o|1984|-11568|-42032
+Ze Rufino|o|1977|-11746|-41957
+Zé Felipe|o|1460|-6533|-38335
+Ze Xiquinho|o|1863|-11743|-42001
+Zé Paz|o|1318|-6613|-35673
+Zé Paz 1|o|1318|-6609|-35657
+Alto do Zé Chico|o|718|-9320|-43338
+Assentamento Nova Zelandia|o|705|-4371|-42318
+Vila do Zé Rosa|o|2602|-22083|-46234
+Vila do Zé Sapo|o|2516|-21979|-46045
+Vila do Zé To|o|2516|-21942|-46026
+Zeca Macário|o|1672|-9663|-35807
+Zé Preto|o|325|-7805|-48931
+Zé Paulino|o|859|-6942|-41932
+Zé Pinto|o|887|-6551|-42187
+Zé Cabrinha|o|777|-9188|-43126
+Sítio do Zé Novo|o|850|-9063|-42892
+Zé Bento|o|758|-9348|-43747
+Zé Ferreira|o|768|-6161|-42671
+Zé Paulinho|o|2052|-17425|-40295

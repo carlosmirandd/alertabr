@@ -1,0 +1,14 @@
+Jardim dos Lagos|b|4793|-30114|-51359|5752
+Cidade dos Lagos|b|4046|-25345|-51470|705
+Parque dos Lagos|b|3|-11416|-61489|770
+dos Lagos|b|4533|-26826|-49334|1023
+Lagos do Bosque|b|4788|-29365|-50887|661
+Jardim dos Lagos|b|4229|-25782|-53304|318
+Parque dos Lagos|b|5184|-9899|-56081|97
+Lagos do Iguaçu|d|4256|-25586|-52974
+Jardim dos Lagos|n|3534|-22964|-46891
+Lagos de Jarinu|n|3552|-23062|-46688
+Parque dos Lagos|n|3267|-21693|-51046
+Sítio Lagos do Costa|o|1535|-8138|-35469
+Lagos da Serra|l|2339|-22496|-45613
+Lagos|o|3804|-20946|-50491

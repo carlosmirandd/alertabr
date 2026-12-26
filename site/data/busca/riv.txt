@@ -1,0 +1,23 @@
+Riviera da Barra|b|3173|-20430|-40337|4179
+Riviera Fluminense|b|3211|-22395|-41793|3318
+Riviera|b|3338|-23796|-46026|1477
+Riviera|b|4005|-25436|-49381|442
+Jardim Riviera|b|3352|-22916|-48467|888
+Riveira|b|5016|-29632|-54187|828
+Rivera|b|4828|-29501|-54680|448
+Riviera|b|4809|-29940|-50110|244
+Riverlândia|d|5520|-18072|-50504
+Rive|d|3100|-20758|-41459
+Riviera Paulista|n|3829|-23705|-46745
+Riviera de São Lourenço|n|3338|-23799|-46018
+Residencial Riviera Ibitinguense|n|3491|-21875|-48896
+Condomínio Residencial Riviera Garden|n|4108|-23369|-52080
+Parque Riviera|n|3669|-23327|-48898
+Riviera Santa Bárbara I e II|n|3359|-21104|-50125
+Riviera de Toscana|n|3470|-20467|-48903
+Riviera|n|3920|-22682|-51315
+Condomínio Riviera da Barra|n|3804|-21009|-50436
+Loteamento Riviera Norte|n|3301|-23216|-49057
+Riviera Náutica|n|3769|-21389|-49513
+Rivaliza|o|95|-6813|-70641
+Riviera|o|2758|-21322|-44585

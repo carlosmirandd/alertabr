@@ -1,0 +1,628 @@
+Capão Raso|b|4005|-25505|-49296|37852
+Capivari|b|4398|-27451|-48404|31412
+Capão da Imbuia|b|4005|-25437|-49215|18147
+Capim Macio|b|1163|-5857|-35200|22358
+Capela Velha|b|3933|-25548|-49392|37621
+Capoeiras|b|4398|-27598|-48592|18823
+Capelinha|b|2162|-12929|-38484|11238
+Parque Capuava|b|3801|-23644|-46491|13414
+Capela|b|3903|-23046|-47008|21561
+Parque Capibaribe|b|1620|-8009|-35038|15343
+Capitão Eduardo|b|2309|-19828|-43880|4891
+Capelinha|b|2315|-19936|-44092|7277
+Capão do Pequi|b|5316|-15724|-56147|6815
+Conjunto Capitão Eduardo|b|2309|-19830|-43868|2668
+Vila Capixaba|b|3113|-20338|-40399|4853
+Capuan|b|934|-3747|-38693|4648
+Capim Marinho|b|154|-159|-50384|6252
+Capivari|b|3811|-23857|-46569|2073
+Capibaribe|b|1620|-8000|-35018|3982
+Capuchinhos|b|1957|-12260|-38947|2150
+Capivari|b|3199|-22646|-43343|1678
+Capitão Cordeiro Falcão|b|1492|-8144|-36368|4101
+Capiatã|b|1652|-9742|-36663|2297
+Capitão Pedro Sampaio|b|924|-4357|-39322|3420
+Praia de Capuba|b|3166|-20108|-40182|1573
+Capão do Angico|b|4611|-29796|-55754|2574
+Capelinha|b|4819|-29136|-56551|2777
+Capucho|b|1754|-10914|-37096|1003
+Capitão Dionísio Matos de Fontes|b|1007|-5102|-38333|2108
+Capivari|b|3990|-25254|-49162|1280
+Capelasso|b|11|-10905|-61883|1470
+Capilé|b|5158|-22251|-53340|1804
+Jardim Capricórnio|b|3972|-24054|-52379|1149
+Capilé|b|921|-7487|-38994|1354
+Capim|b|2558|-18831|-41888|713
+Capelinha|b|189|-8270|-49262|1164
+Capivara|b|3202|-22835|-42194|1343
+Caputera I|b|3175|-22972|-44217|709
+Capuava|b|3434|-23630|-46883|607
+Capitão José Linhares|b|956|-3913|-40387|1498
+Jardim Caparroz|b|3393|-21120|-48961|646
+Capelão|b|2057|-12865|-38354|477
+Capão Bonito|b|4385|-28766|-49399|433
+Capitão Mundoco|b|743|-6209|-42144|967
+Capanema|b|2606|-20235|-43805|583
+Capelinha|b|4477|-28670|-49206|726
+Capitão Abelardo Calumby|b|1492|-8144|-36379|516
+Capivara|b|4474|-27096|-53412|706
+Caputera II|b|3175|-22982|-44213|188
+Capelinha|b|2762|-19753|-43024|302
+Capelinha|b|3479|-23356|-46427|43
+Capoeiras|b|891|-7360|-39053|86
+Capão Redondo|d|3829|-23663|-46773
+Capuava|d|3801|-23633|-46501
+Capim Fino|b|3700|-22669|-47610
+Capão Grande|d|5316|-15710|-56162
+Capão da Porteira|d|5090|-30107|-50685
+Capo-Erê|d|4753|-27757|-52238
+Caponga da Bernarda|d|902|-4046|-38366
+Capané|d|4666|-30229|-52955
+Caponga|d|931|-4041|-38198
+Capão Novo|d|4688|-29680|-49985
+Capão da Herança|d|5080|-28335|-50991
+Capela Santo Antônio|d|4671|-30870|-51964
+Capela Velha|d|4671|-30835|-51919
+Capão Seco|d|5175|-21046|-54684
+Caporanga|d|3786|-22716|-49572
+Capitão Mor|d|1027|-5622|-39997
+Capivari da Mata|d|3541|-20361|-47682
+Capela São Paulo|d|5006|-28378|-54816
+Capão do Cedro|d|4836|-28106|-51563
+Alto do Capim|d|2254|-19866|-41236
+Capim de Roça|d|1031|-4091|-38304
+Caponguinha|d|1031|-4064|-38336
+Capitão Felizardo|d|2435|-18645|-43766
+Capitão Noronha|d|4748|-30568|-52762
+Capão|d|2051|-13082|-39276
+Capelinha|d|5340|-16347|-49840
+Capitania|d|2736|-14426|-44484
+Capela São Francisco|d|4654|-28750|-50586
+Capão do Tigre|d|4654|-28709|-50177
+Capinzal|d|4719|-27673|-52930
+Capão Bonito|d|4962|-29068|-53338
+Capão Alto|d|4966|-28270|-53354
+Capão Grande|d|4787|-29954|-50804
+Capão Verde|d|5188|-14936|-56845
+Capivara|d|4757|-27474|-53474
+Capão Comprido|d|5050|-31405|-51166
+Capela da Luz|d|4862|-28619|-50846
+Capoeira Grande|d|2777|-19763|-44738
+Capão Grande|d|4871|-28442|-51182
+Capingui|d|4855|-28337|-52238
+Capela|d|4651|-28726|-53794
+Capim Grande|p|1293|-7217|-35998
+Capim|p|1590|-9188|-40455
+Capinal|p|2239|-15012|-40780
+Capixauã|p|264|-2623|-55174
+Capinzal|p|3933|-25692|-49409
+Capela das Neves|p|4648|-29178|-51547
+Capetinga|p|2750|-21033|-42409
+Capetinga|p|2611|-22383|-45453
+Bairro Caputera|p|3523|-23700|-48910
+Capela|p|1103|-5608|-35450
+Capim Grosso|p|1045|-4873|-38229
+Capim|p|1114|-5625|-35274
+Capitão Pocinho|p|185|-1829|-47201
+Capela|p|1722|-10324|-36486
+Capela 2|p|1722|-10322|-36471
+Fazenda Capuava|p|3720|-23138|-47507
+Capitoa|p|1824|-11046|-38039
+Capuava|n|3824|-23277|-45832
+Capoeira 1|p|1396|-7424|-35908
+Capão do Martins|p|2243|-11031|-42955
+Capim Rasteiro|n|2448|-19846|-44129
+Capelinha|p|5511|-13034|-48968
+Capão Redondo|p|3775|-23640|-47634
+Capoeira do Garcia|p|1470|-8976|-36964
+Capão|p|2064|-13356|-42679
+Sítio Capoeiras|p|1566|-8645|-36302
+Capitão Machado|p|3094|-21069|-42857
+Capoeiras|p|465|-2962|-41896
+Capoeira|p|1908|-10676|-39460
+Capoeira Grande|p|657|-1745|-45396
+Capão Verde|p|1862|-15048|-40635
+Capixinga|n|3610|-23591|-46119
+Capixinga 2|n|3610|-23585|-46110
+Vila Caputera|n|3610|-23576|-46182
+Capital Ville|n|3560|-23286|-46878
+Capim Branco|p|1743|-10014|-36578
+Capivara de Cima|p|2515|-14779|-42994
+Capinão|p|1915|-13957|-43822
+Capivara|p|2074|-13361|-40659
+Capelinha|p|3371|-24842|-48218
+Capela|p|5507|-15651|-48997
+Bairro Capuan|i|934|-3733|-38709
+Capinal|p|1840|-14445|-41001
+Capim Grosso|p|2144|-10668|-39028
+Capim Grosso|p|786|-3694|-42359
+Capelinha do Barreiro|n|3066|-19795|-48163
+Capemba d'Água|p|545|-5235|-47203
+Capivara|p|1902|-11743|-41640
+Capivara|p|1468|-8481|-35910
+Lagoa do Capim|p|1683|-9516|-36565
+Capão do Negro Cristo Rei|q|5316|-15648|-56105
+Capim Açu|p|1200|-6347|-35520
+Capivari|p|3032|-18436|-43418
+Capim Grosso|p|1684|-10073|-36669
+Capão da Volta|p|1975|-13498|-41460
+Capão Grosso|p|2634|-19443|-43699
+Condomínio Fazenda Capim Roxo e Condomínio Sítio Pedra Roxa|n|3229|-22362|-43190
+Capelinha|n|3411|-23734|-47026
+Caputera|n|3411|-23694|-46926
+Capivara|p|3168|-20590|-41054
+Capim Grosso|p|1730|-10072|-36670
+Capoeiras|q|1110|-5930|-35257
+Capim|p|1694|-9794|-36746
+Capim Duro|p|1955|-10673|-38233
+Capelinha|p|1697|-9568|-37129
+Capim|n|1652|-9717|-36718
+Bairro Capinzal|p|3467|-24266|-48611
+Bairro do Capuavada|p|3467|-24171|-48622
+Capela do Alto|p|3467|-24212|-48454
+Capivara|p|1656|-9768|-37013
+Sítio Capim Açu|p|1253|-6913|-35303
+Capim|p|2219|-14963|-41354
+Capiá da Igrejinha|p|1666|-9161|-37425
+Capão Seco|a|5569|-15962|-47557
+Capim Duro|p|1863|-12088|-42107
+Capim Grosso|p|1181|-6477|-35267
+Capoeirinha|p|2562|-20759|-45831
+Nova Capivara|p|1529|-7981|-35845
+Capim Pubo|p|743|-6012|-42247
+Capãozinho|p|2090|-12841|-41524
+Capão da Onça|p|3064|-16432|-44797
+Capão da Pescaria|n|3522|-23738|-48351
+Capunga|p|1790|-10593|-37300
+Lagoa do Capunga|p|1790|-10580|-37315
+Capelinha|p|1910|-11748|-39754
+Sítio Capoeiras|q|1531|-8966|-36446
+Capão Bonito|n|3352|-22895|-48523
+Capim|p|1718|-9263|-38031
+Capricórnio|n|3387|-23602|-45356
+Capelinha|n|3237|-22360|-44501
+Capivari dos Eleutérios|p|2286|-19842|-45198
+Capoavinha|n|3907|-23604|-47490
+Caputera|n|3907|-23534|-47395
+Capixaba|p|1981|-17717|-40184
+Capelinha|p|5456|-16616|-48863
+Capemba d'Água|p|626|-5232|-47204
+Capoeirao|q|2604|-19728|-43266
+Capim da Raiz|p|2087|-11915|-43080
+Capitão Kina|i|21|-12521|-60089
+Capoeira Alta|p|3752|-24131|-48399
+Vila da Capelinha|p|3250|-21377|-41939
+Condomínio Capital Ville|n|3370|-23289|-46875
+Capoavinha|n|3587|-23258|-46565
+Capivarinha|p|4841|-29592|-51230
+Capim / Ywate|i|475|-5699|-45325
+Capelinha|p|3913|-24675|-48942
+Capoeira|p|451|-4160|-43230
+Capoeira|q|1152|-5983|-35407
+Capim|q|2196|-10410|-40161
+Capitão de Campos|p|674|-8336|-43851
+Capinzal|i|533|-5938|-45617
+Capinzal II|i|533|-5941|-45618
+Capim Roxo|p|2375|-20555|-41983
+Capim de Planta|i|1588|-8286|-36650
+Capela do Bom Jesus|p|3526|-24477|-49160
+Capana Grande|i|112|-5985|-61809
+Capana Grande 1|i|112|-6018|-61924
+Capana Grande 2|i|112|-6071|-62003
+Sitio Capela|i|125|-371|-66272
+Capela do Saco|p|2402|-21341|-44543
+Capão da Prata|q|2956|-15956|-44958
+Capoeira|q|662|-3098|-45122
+Capivari|q|3386|-22985|-47401
+Capivari Grande|n|3967|-25137|-48856
+Capurana|i|108|-7531|-64859
+Vila Capoeira|p|1350|-7198|-37399
+Capivari|q|2483|-18239|-43607
+Capão das Gamelas|q|2194|-12579|-41844
+do Capivara do Rio Mamori|i|80|-3629|-59412
+Capim-Açú|i|980|-3118|-39946
+Capim-Açú (1)|i|980|-3118|-39934
+Capim-Açú (2)|i|980|-3110|-39954
+Capim-Açú (3)|i|980|-3111|-39971
+Capim-Açú (4)|i|980|-3119|-39981
+Capuavinha|n|3775|-23610|-47491
+Capoeira Grande|p|4641|-27247|-53757
+Capoeirinha|i|9|-11020|-65205
+Capacete|i|83|-4385|-69778
+Capianga|q|1951|-12010|-38220
+Lagoa do Capim 1|q|1520|-7999|-37619
+Lagoa do Capim 2|q|1520|-7987|-37615
+Lagoa do Capim 3|q|1520|-7979|-37611
+Lagoa do Capim|q|1520|-7984|-37616
+Capana|i|86|-8918|-67921
+Capoeira do Gado|q|657|-1806|-45315
+Alto Capim|q|1911|-11379|-40015
+Capoeira Grande|q|2612|-17941|-43001
+Capim Grosso|n|1762|-9776|-37887
+Capim Fino|q|589|-3188|-45303
+Capivari|q|589|-3222|-45268
+Capoeira 2|q|589|-3161|-45269
+Capoeiro|q|589|-3321|-45304
+Capoeira|q|589|-3161|-45269
+Capinzal|q|658|-2107|-45373
+Capoeira|n|985|-4856|-37801
+Capadócia|q|207|-2020|-47347
+Capim Doce|q|513|-1847|-44877
+Vila Nova Capitação|q|1496|-8520|-39461
+Capoeira do Barro|i|1528|-8596|-37944
+Capoeira do Barro 2|i|1528|-8586|-37943
+Capoeira do Barro 3|i|1528|-8603|-37945
+Capão Verde|q|5272|-15834|-56762
+Capão de Angico|q|5272|-16302|-56610
+Capelinha|q|2117|-12694|-43153
+Capoeiruçu|n|1888|-12566|-38974
+Capão Alto|n|4890|-29797|-51282
+Capitão Brás|n|3371|-24706|-48163
+Capitão Brás II|n|3371|-24711|-48168
+Capim Queimado|i|466|-5041|-46105
+Capim|i|5195|-10002|-59859
+Capivara|n|904|-4458|-38653
+Capim 2|q|461|-3233|-44553
+Capim|q|461|-3235|-44560
+Capitânia I|n|3516|-23285|-49074
+Capoeira|q|200|-1867|-47053
+Caponga Funda|i|1031|-4021|-38297
+Capim|q|588|-2925|-45306
+Capivara|n|1749|-9772|-37012
+Capitão Martins|n|2872|-20050|-42428
+Capoeirinha|q|2726|-17234|-42438
+Capivari|q|2726|-17217|-42589
+Capoeirinha 2|q|2726|-17223|-42448
+Capela Nova|n|1646|-7879|-35915
+Capão do Berto|q|2634|-19290|-43683
+Capão Dantas|q|2124|-13163|-41958
+Capana 1|i|130|-5873|-64683
+Capana 2|i|130|-5838|-64546
+Bairro Capoavinha|n|3669|-23471|-48771
+Capim Açu|q|628|-2913|-44804
+Capão do Negro|q|5246|-14973|-60149
+Capim Duro|i|544|-5458|-45719
+Capinzal|i|544|-5491|-45543
+Capoeira da Serra|q|1921|-11061|-42070
+Capoeira|q|494|-3395|-45083
+Capela|i|5202|-14374|-53288
+Capão da Onça|o|5569|-15796|-47662
+Capela Nova|n|3771|-23529|-45897
+Capão|q|1983|-12604|-41996
+Capivara|i|5303|-11095|-53258
+Bairro Capelinha|n|3511|-20489|-47992
+Capão do Zezinho|i|2710|-19341|-45072
+Capitão Miráb|i|576|-2830|-45923
+Capinzal|q|569|-1965|-44767
+Capão|q|1876|-12688|-41904
+Capão das Gamelas|q|1876|-12712|-41836
+Capinzal / Cascata|i|4875|-27331|-52880
+Alto Capim|q|2202|-11509|-40207
+Capitão do Campo|i|366|-8101|-47211
+Capim Puba|q|3090|-16800|-42339
+Capoeira Grande|q|590|-2545|-44986
+Capoeiras|q|1093|-5982|-35583
+Alto Capim|q|2145|-11483|-40178
+Capela|q|5383|-13797|-47443
+Capão|q|2312|-16838|-42503
+Capoeirão|n|2787|-20297|-45781
+Capela do Jacu|n|3567|-22511|-44898
+Comunidade do Capivari - Rosário Novo|n|2631|-21202|-44866
+Capivari|n|3549|-23334|-45765
+Capivari|n|5448|-17325|-50144
+Capão|q|2646|-17189|-42182
+Capuava|n|3292|-22973|-48196
+Capororocas|q|5050|-31284|-51098
+Capivara|a|414|-10162|-48519
+Capoeirão|n|2643|-20125|-45559
+Capão dos Lopes|q|4778|-28834|-53266
+Capela|q|5389|-14158|-48078
+Balneário da Capela|n|2402|-21343|-44531
+Capão Bonito I|a|5175|-21199|-54894
+Capão|q|2864|-18524|-44171
+Fazenda Capim Grosso|o|1957|-12093|-38947
+Fazenda Capim Puba/Sítio Varjão|n|5426|-15701|-49809
+Caputira|n|3432|-21153|-49061
+Capinzal|i|4948|-27320|-52869
+Capim Grosso|a|808|-7157|-42079
+Capela de São Pedro|o|3191|-21934|-40991
+Capoeira dos Dinos|l|4181|-25478|-49047
+Capela|o|3610|-23615|-46159
+Capim Grande 1|o|1293|-7213|-35991
+Capoeira Velha|o|2743|-16907|-43871
+Capim 1|o|1590|-9181|-40467
+Capim 2|o|1590|-9185|-40461
+Capivara|o|1509|-8295|-35922
+Capoeirão|o|1509|-8370|-36044
+Capim Grosso|o|934|-3760|-38847
+Capa Bode|o|1897|-12527|-38188
+Capim Grosso|a|861|-8244|-42443
+Capivara|o|4970|-29774|-53756
+Capão da Boa Vista|o|2490|-20136|-44961
+Capão da Cana|o|2490|-20155|-44848
+Capão da Lagoa|o|2490|-20183|-44846
+Capão dos Anus|o|2490|-20088|-44959
+Capitão Antero|o|3213|-22533|-43071
+Capelinha|o|5457|-16411|-48089
+Capivari dos Macedos|l|2322|-19855|-45253
+Capiranga|l|212|-2449|-56220
+Capão Alto|o|3522|-23466|-48091
+Capão de São Bento|o|3522|-23699|-48079
+Capoeira|o|1834|-12129|-38363
+Capim d'Angola|l|3265|-22394|-43561
+Capivara dos Manfron|o|3915|-25264|-49358
+Capão Danta|o|2281|-18763|-48143
+Capituba|o|3475|-22743|-45287
+Capoeira|o|469|-4305|-44824
+Capemba|l|175|-2986|-52349
+Capão das Órfãs|o|2793|-17240|-46999
+Condomínio Capitanias|o|3888|-23508|-45197
+Capão Grosso|o|3612|-22491|-47021
+Capoeira Queimada|o|1969|-14226|-42926
+Fazenda Capoeira|o|1969|-14157|-42666
+Bairro Capuavinha|o|3523|-23725|-48840
+Bairro Caputera 2|o|3523|-23784|-48893
+Fazenda Capelinha|o|3523|-23755|-48797
+Fazenda Capão da Estrada|o|3069|-16615|-47171
+Sítio Capim|o|1477|-7704|-40493
+Capim Pubo|o|1039|-5027|-38836
+Capitão de Campos|o|826|-7135|-41490
+Fazenda Capoeira|o|2201|-11727|-39071
+Capão da Cruz|o|4666|-29970|-52936
+Capela São José - Linha Sertorina|o|4768|-29210|-51484
+Capoeira Grande|o|2534|-20498|-45546
+Capão|o|893|-3020|-40052
+Capim de Cima|o|1628|-7885|-35732
+Capoeira do Milho 1|o|1628|-7919|-35748
+Capoeira do Milho 2|o|1628|-7920|-35739
+Lagoa do Capim|o|1628|-7856|-35714
+Sítio Capim 1|o|1628|-7854|-35726
+Sítio Capim 2|o|1628|-7855|-35717
+Sítio Capim 3|o|1628|-7874|-35732
+Sítio Capim 4|o|1628|-7870|-35722
+Sítio Capim 5|o|1628|-7871|-35723
+Capitão de Campos|o|830|-4496|-41810
+Comunidade Capivara|o|1770|-11333|-37376
+Núcleo Capisa|u|828|-6644|-40762
+Capim Pubo|o|1007|-5055|-38440
+Capoeira 1|o|1953|-10531|-38802
+Capoeira 2|o|1953|-10539|-38801
+Capuxu|o|966|-6277|-38609
+Sítio Capitão Mor|o|966|-6336|-38745
+Sítio Capuxo|o|966|-6283|-38608
+Capitão Jango|o|4671|-30813|-51771
+Capão do Café|o|4671|-30905|-51884
+Capinzal|o|3744|-24572|-47937
+Capinzal da BR|o|3744|-24573|-47886
+Capinzal de Cima|o|3744|-24566|-47952
+Capinzal do Vitório|o|3744|-24579|-47948
+Capão Alto|o|4730|-28651|-53512
+Capela 3|o|1722|-10329|-36496
+Povoado Capim Canela|o|1573|-8165|-35198
+Caprichinho - Arruado Mocotó|o|1579|-8737|-35611
+Capim Grosso|o|2177|-12478|-39366
+Capivari dos Marçal|o|2322|-19542|-45156
+Comunidade Capitão|o|212|-2390|-56340
+Capote|o|2365|-20863|-45144
+Capão|o|2365|-20858|-45341
+Capricho|o|1860|-10783|-42749
+Sítio Capão do Frutal|o|3310|-22610|-47086
+Capoeira 2|o|1396|-7416|-35896
+Capoeiras|o|1396|-7429|-35906
+Capoeirão|o|2483|-17659|-43401
+Capão de Seabra|o|2194|-12442|-41722
+Nova Capivari|o|3377|-22736|-45536
+Capuava|o|3384|-24066|-48214
+Capinzal|o|3141|-21081|-40860
+Capeba|o|899|-3143|-39842
+Capeba I|o|899|-3141|-39843
+Capim Grosso|o|745|-3840|-42136
+Capão do Mel|o|2271|-22030|-46536
+Capituva|o|2938|-22281|-45607
+Capetinga|o|2319|-21225|-45588
+Fazenda Capoeirão|o|1050|-4261|-40430
+Sítio Capão|o|1073|-6728|-39289
+Capão da Serra|o|3012|-20070|-44083
+Capeado|o|2198|-9864|-41801
+Capoeira Grande|o|2168|-11276|-39281
+Capivara|o|1029|-3900|-39230
+Capivara I|o|1029|-3903|-39229
+Capivara II|o|1029|-3913|-39230
+Capivara III|o|1029|-3915|-39228
+Capivara|o|1951|-12160|-38020
+Capivara|o|1005|-5688|-39766
+Capim|o|2125|-9916|-42547
+Capim|o|656|-5188|-44571
+Capão do Pino|o|2088|-11609|-41017
+Capão de Pedra|o|2178|-12740|-44820
+Capim-Açu|o|1024|-3396|-39098
+Capim-Açu I|o|1024|-3396|-39096
+Capãozinho|o|660|-3363|-43286
+Capoeira|o|2021|-11301|-38177
+Capitão de Campos|o|793|-4324|-42776
+Capela de São Roque|o|3828|-23879|-47898
+Capão Rico|o|3828|-23899|-48055
+Capoeirinha|o|3474|-23433|-46029
+Capoeira|o|1743|-10029|-36583
+Capivara|o|3971|-25259|-49448
+Capoeira|o|785|-3024|-41707
+Capoeira|o|665|-4242|-45344
+Capim Grosso|o|1739|-9610|-37480
+Capivara de Baixo|o|2515|-14704|-42979
+Capoeira Grande|o|467|-3538|-44805
+Sítio Capim Açu|o|1303|-7298|-34868
+Assentamento Capela|o|4890|-29773|-51328
+Capão do Valo|o|4680|-29903|-52744
+Capoema|o|484|-4714|-46511
+Capiberibe|o|723|-3444|-41558
+Capistiano|o|1804|-9849|-37787
+Capuava|o|3371|-24747|-48174
+Sítio Capoeira|o|986|-7592|-39186
+Sítio Capoeira I|o|986|-7588|-39187
+Capela dos Nicos|o|2946|-19965|-45347
+Capoeira de Cima|o|2946|-19906|-45419
+Capão|o|2946|-19893|-45453
+Capim|o|1043|-4324|-38703
+Capão do Curral|o|1861|-13593|-41318
+Capivara|o|2118|-10654|-37883
+Capa Bode|o|652|-4057|-43922
+Capoeira Grande|o|2769|-17486|-42143
+Capão|o|2769|-17184|-42061
+Capoeirinha|o|2369|-21236|-45728
+Lagoa do Capim|o|2144|-10857|-39147
+Capão da Areia|o|5000|-31546|-51317
+Comunidade Capintuba|o|118|-5659|-60322
+Capoeira|o|2232|-11331|-39550
+Capoeira de Boi|o|588|-2819|-45305
+Capim de Azeite|o|1998|-12377|-41673
+Comunidade Capitão|o|3152|-18352|-40010
+Capim Grosso|o|1332|-7351|-38248
+Sítio Capoeira|o|1332|-7364|-38102
+Bairro Capivara|o|3296|-24537|-48959
+Capão Escuro|o|2397|-20218|-44581
+Capela|o|963|-3925|-40870
+Capela Nossa Senhora das Dores|o|5087|-28984|-51536
+Fazenda Capiana|o|1728|-8977|-35361
+Capivara|o|563|-3119|-44918
+Capivari de Cima|o|3257|-22613|-42494
+Capelinha 2|o|3196|-22140|-41750
+Capelinha 3|o|3196|-22166|-41776
+Capão Grosso de Baixo|o|2634|-19460|-43719
+Capão José Dias|o|2634|-19382|-43671
+Capão Tabatinga|o|2634|-19430|-43921
+Capão do Clemente|o|2634|-19482|-43774
+Capão do Croá|o|2634|-19360|-43734
+Capãozinho|o|2634|-19407|-43737
+Capivara|o|2622|-20405|-45289
+Capão dos Porcos|o|2622|-20420|-44909
+Bairro Capituvas|o|2362|-21771|-46368
+Capão da Noruega|o|2116|-13617|-42351
+Capelinha do Embirizal (Parte)|o|2676|-22036|-45437
+Sítio Capoeira|o|938|-4320|-38499
+Capim do Boi|o|1753|-10308|-37137
+Capelinha de São José|o|2097|-13268|-39455
+Capim|o|2097|-13216|-39482
+Fazenda Capuava|o|3398|-23168|-47835
+Capivara|o|2127|-10776|-40415
+Bairro Capelinha|o|3748|-24214|-48700
+Capote|o|3748|-24181|-48697
+Capim de Baixo|o|1694|-9793|-36736
+Comunidade Capoeiras|o|2392|-17411|-40823
+Fazenda Capim Acu|o|2029|-13750|-41488
+Capim de Cheiro|o|1398|-6960|-35777
+Capão 1|o|2037|-13148|-39288
+Capão do Meio|o|2824|-19187|-47307
+Capim Duro|o|636|-4375|-44842
+Bairro Capim D'Angola|o|3667|-23564|-45589
+Caprisa|o|870|-5995|-41317
+Capoeira|o|1924|-11155|-38443
+Capitães|o|2685|-21763|-44074
+Capoeira Grande|o|2685|-21842|-44089
+Capoeirão|o|2685|-21827|-43967
+Capoeirana de Cima|o|2762|-19695|-43074
+Capoeira Grande|o|2210|-13515|-42708
+Capim|o|767|-7319|-41222
+Capoava da Limeira|o|3467|-24232|-48535
+Capela do Porto|o|3562|-24174|-47652
+Sítio Capim-açu 2|o|1253|-6908|-35301
+Capão|o|2706|-20094|-44185
+Capão|o|1987|-13869|-42622
+Capianga|o|1928|-12784|-39206
+Bairro do Capinzeiro|o|3696|-22813|-46612
+Sítio Capiá dos Dores|o|1666|-9225|-37491
+Capivara|o|1460|-6531|-38481
+Capelinha de São João|o|2889|-19281|-46393
+Capela Velha|o|3476|-23362|-48275
+Capelinha|o|2617|-22319|-44853
+Capoeira|o|1983|-12460|-42247
+Capivari|o|2355|-21886|-46269
+Capoeiras|o|1610|-7770|-35876
+Capoeirinha|o|2703|-22301|-45390
+Sítio Captação|o|1555|-9168|-38287
+Capoeira|o|537|-3638|-45061
+Capelinha do Amparo|o|3189|-22147|-41726
+Capim de Raiz|o|1857|-12427|-44596
+Capinzal|o|2396|-22150|-45097
+Capoeira de Dentro|o|2624|-20192|-44382
+Capa Bode|o|2101|-14694|-40257
+Capetinga|o|2623|-22719|-46224
+Capão Grande|o|2589|-20917|-45802
+Capoeira de Cima|o|2823|-19881|-45087
+Capivari|o|4740|-30381|-52281
+Capeba|o|1947|-13694|-41745
+Capoeirão|o|3006|-21070|-44577
+Capão das Flores|o|3006|-21020|-44571
+Capoeira|o|2031|-14533|-43566
+Capim Angola|o|3157|-20816|-40842
+Capim Dois|o|956|-3961|-40350
+Capoeira da Velha|o|5333|-14313|-47686
+Capim Grosso|o|1964|-11306|-42425
+Capoeira Grande|o|2438|-22427|-45808
+Capitães|o|2347|-21552|-46366
+Capinan|o|2174|-12735|-39584
+Capoeirão|o|2920|-19491|-43175
+Capanema|o|2532|-20644|-42334
+Capão das Cinzas|o|2996|-16254|-45532
+Recanto das Capivaras|o|3920|-22799|-51283
+Capão da Fonte|o|4903|-30177|-52331
+Capela Branca|o|2307|-19804|-43115
+Fazenda Capitinga|o|3834|-21774|-46712
+Capim Açu|o|492|-3173|-43830
+Capão Alto|o|4956|-27773|-52717
+Capivara|o|2563|-20501|-43066
+Capivari|o|2286|-19833|-45205
+Capivari do Couto|o|2286|-19863|-45232
+Capivari dos Alves|o|2286|-19832|-45229
+Capivari dos Macedos|o|2286|-19877|-45247
+Chácaras Capim de Cheiro|o|2286|-19841|-45165
+Capiá|o|1699|-9219|-37477
+Capote|o|2840|-22377|-45539
+Capim|o|1881|-12664|-43975
+Capinzal|o|3091|-22404|-45136
+Capim|o|651|-8233|-45779
+Capinal Salvador|o|2071|-14351|-41900
+Capelinha|o|3635|-24240|-49109
+Capão|o|2087|-11756|-43178
+Sítio Capoeira|o|1645|-7767|-35878
+Capoeira 1|o|1454|-6491|-35573
+Capoeira 2|o|1454|-6495|-35576
+Capoeira|o|2048|-13497|-41578
+Capivara|o|2701|-19440|-44692
+Capim do Zé Macário|o|739|-9331|-42610
+Capelinha|o|2103|-13830|-39637
+Capão Grande|o|2596|-19576|-44335
+Capivara dos Pingos|o|2992|-20731|-42676
+Capão da Cruz|o|2244|-18309|-47515
+Capão II|o|806|-6543|-42030
+Sítio Capucho|o|1037|-5690|-38165
+Capela Velha|o|2305|-20296|-43076
+Capão Comprido 02|o|5050|-31417|-51206
+Capetinga|o|2995|-18329|-42599
+Capistana|o|735|-8873|-44394
+Capão Alto|o|2549|-19386|-44035
+Capela do Rosário|o|4998|-29512|-51213
+Capão das Jabuticabas|o|2296|-18225|-44256
+Capa|o|681|-6703|-42557
+Capivara|o|681|-6682|-42616
+Sítio Capeza 1|o|1417|-7141|-37446
+Sítio Capeza 2|o|1417|-7138|-37443
+Capão da Embira|o|2633|-21318|-44656
+Capim|o|758|-9205|-43535
+Capivara|o|2814|-20207|-45175
+Capela dos Mangues|o|2607|-16739|-43255
+Assentamento Capelinha do Gado Bravo|o|717|-8598|-41840
+Capão Redondo|o|5398|-14572|-46175
+Capão Queimado|o|2348|-19542|-44486
+Sítio Capoeiras|o|1270|-6520|-38593
+Capuerão|o|2484|-20522|-43224
+Capivara|o|1918|-12302|-44589
+Capela Santo Inácio - Morro das Batatas|o|4616|-29417|-51314
+Capim de Burro|o|1774|-10700|-36985
+Capão|o|5550|-14657|-46400
+Capinzal|o|2432|-22175|-45485
+Capim Branco|o|2406|-18562|-47768
+Capim Fino|o|3876|-23223|-49584
+Sítio Capoeira|o|1464|-8071|-37113
+Capela|o|3031|-21808|-44463
+Capela Velha|o|2948|-19227|-43232
+Capela Pompéia|o|5098|-28830|-51807

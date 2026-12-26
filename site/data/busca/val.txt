@@ -1,0 +1,400 @@
+Vila Valqueire|b|3242|-22888|-43367|34024
+Valéria|b|2162|-12865|-38434|30817
+Valentina|b|1337|-7198|-34847|20890
+Vale Quem Tem|b|882|-5050|-42740|16292
+Vale do Ipê|b|3183|-22704|-43341|19694
+Vale dos Lagos|b|2162|-12933|-38418|10204
+Vila Valparaíso|b|3801|-23668|-46547|12490
+Valverde|b|3224|-22805|-43542|12007
+Vale dos Bandeirantes|b|2663|-21717|-43350|12990
+Vale do Jatobá|b|2309|-20008|-44038|7202
+Vallim|b|3066|-19781|-47912|13201
+Vale das Pedrinhas|b|2162|-13008|-38481|6129
+Vale Encantado|b|3173|-20376|-40344|10053
+Val-de-Cães|b|169|-1387|-48476|7068
+Vale do Gavião|b|882|-5029|-42741|8184
+Valter Cardozo Costa|b|1770|-11241|-37428|15165
+Vale do Sol|b|3700|-22688|-47711|7172
+Jardim Valo Verde|b|3434|-23655|-46808|8111
+Valparaíso|b|3166|-20198|-40262|5707
+Vale Verde|b|303|-48|-51101|5302
+Vila Valença|b|3836|-23965|-46376|5672
+Vale do Sol|b|1110|-5932|-35275|5842
+Valparaíso|b|4347|-26953|-49079|5041
+Vale dos Reis|b|3113|-20325|-40431|4129
+Vale do Jacuípe|b|1957|-12259|-39026|3240
+Nova Valverde|b|3113|-20319|-40391|3916
+Jardim do Vale|b|3475|-22779|-45182|5785
+Valparaíso|b|11|-10871|-61920|4629
+Vale do Sol|b|2558|-18911|-41956|3584
+Vale do Piracanã|b|208|-4245|-55973|4386
+Vale Verde|b|2558|-18831|-41951|3125
+Vale do Sol|b|2003|-14815|-39265|3194
+Parque Vale do Sol|b|231|-4256|-49958|4614
+Vale de Santa Rita|b|1416|-7166|-34967|3294
+Vale das Pedreiras|b|1501|-8007|-34966|2823
+Vale Pastoril|b|2558|-18891|-41966|2307
+Vale do Tapajós|b|208|-4239|-55973|2818
+Vale do Ipê|b|2663|-21753|-43366|1604
+Jardim do Vale|b|2309|-20005|-44032|964
+Jardim do Vale|b|3173|-20371|-40345|1648
+Vale do Paraíso|b|3260|-22400|-42964|2314
+Vale Verde|b|3416|-23913|-46465|2601
+Vale do Sol|b|5204|-15555|-55179|3370
+Valparaíso|b|3113|-20366|-40366|1469
+Vale Esperança|b|3113|-20345|-40368|1379
+Vale Azul|b|3560|-23160|-46860|1183
+Vale do Paraíba|b|3182|-22528|-44147|1606
+Vale do Sol|b|116|-3905|-59084|2959
+Vale do Ipiranga|b|3181|-22444|-43784|1902
+Jardim Valença|b|3263|-22236|-43700|1828
+Residencial Vale do Sol|b|3335|-20915|-48496|1631
+Vale dos Pinheiros|b|3223|-22292|-42553|1138
+Valparaíso|b|2804|-18585|-46502|1173
+Valentim Prenassi|b|2304|-21220|-43796|1273
+Jardim Valéria|b|3185|-21145|-41680|1611
+São Valentin|b|4648|-29109|-51540|922
+Vale Do Sol / Jardim Tropical / Terras Altas|b|3352|-22901|-48469|784
+Vale Verde|b|3049|-19550|-42669|938
+Valverde|b|5087|-28928|-51534|1436
+Valfredo Galvão|b|1108|-6251|-36550|1167
+Vale Verde|b|4737|-29571|-51093|1292
+Vale Encantado|b|3211|-22381|-41828|567
+Valada Itoupava|b|4528|-27180|-49628|848
+Valada São Paulo|b|4528|-27164|-49602|846
+Vale da Lua|b|3870|-23363|-47837|703
+Jardim do Vale|b|1|-9918|-63067|744
+Vale do Sol|b|3230|-22503|-44016|1244
+Vale do Sol|b|3434|-23643|-46866|509
+Vale do Amanhecer|b|5514|-14082|-46376|902
+Valério|b|3187|-22444|-42637|626
+Vale dos Lagos|b|3870|-23363|-47907|443
+Vale Do Sol li/ Chác.Rec.Vista Alegre/ Chác. Rec. Boa Vista|b|3352|-22877|-48494|393
+Vale Verde|b|4780|-29239|-51521|648
+Vale dos Ipês|b|3077|-21577|-45435|365
+Vale do Selke Pequeno|b|4510|-26751|-49141|550
+Vale Verde|b|2851|-20411|-42881|428
+Vale Verde|b|2315|-19953|-44288|201
+Vale Verde|b|3263|-22285|-43756|375
+Vale do Cruzeiro|b|3230|-22516|-44004|534
+Vale dos Pinheiros|b|4780|-29264|-51542|447
+Vale do Bosque|b|4788|-29385|-50869|402
+Vale Dourado|b|4753|-27622|-52287|284
+Vale do Ipê|b|2851|-20401|-42895|299
+Valdemar Campielo Maresco|b|1102|-5335|-36832|478
+Vale do Selke Grande|b|4510|-26799|-49134|287
+Vale Verde|b|3134|-20341|-41537|280
+Chácaras do Vale|b|3609|-21486|-46984|209
+Jardim Vale Encantado|b|5155|-23062|-54215|229
+Vale Suíço|b|2851|-20412|-42927|210
+Valões|b|4433|-26234|-50799|243
+São Valentim|b|4640|-27672|-51462|294
+Valongo|b|3809|-23931|-46336|54
+Vale Verde|b|3230|-22521|-43983|142
+Vale das Águas|b|1416|-7155|-35001|73
+Vale dos Pinheiros|b|3230|-22510|-44019|133
+Vale do Itararé|b|3532|-24123|-49349|98
+Jardim Valparaíso|b|3345|-23283|-47701|73
+Vale da Gameleira|b|2883|-20230|-42642|90
+Vale do Sol|b|3989|-26415|-52371|28
+Vale dos Lagos|b|4158|-26471|-51992|15
+Valadares|d|2663|-21758|-43601
+São Valentim|d|4970|-29750|-53894
+Vale Verde|d|2137|-16426|-39217
+Vale de Bonsucesso|d|3260|-22345|-42860
+Vale do Paquequer|d|3260|-22317|-42937
+Vale dos Vinhedos|d|4648|-29175|-51561
+Vale dos Sonhos|d|5198|-15386|-52204
+Vale do Sampaio|d|5085|-29477|-52175
+Vale Formoso|d|3645|-21462|-49398
+Valência|d|928|-7103|-39160
+Valilândia|d|2232|-11396|-39349
+Vale do Rio Caí|d|4886|-29367|-51200
+Valdástico|d|4747|-29191|-51913
+Vale do Arroio Grande|d|4626|-29330|-51981
+Valdelândia|d|5521|-15217|-50003
+Vale Verde de Minas|d|2598|-19449|-42357
+Valério|d|4185|-25771|-53661
+Vale das Cancelas|d|2559|-16302|-42709
+Valão|d|2856|-17819|-41650
+Valão Quente|d|2841|-21732|-42414
+Vale Rico|d|5230|-16392|-54153
+Valão do Barro|d|3253|-21824|-42088
+São Valentin da Gruta|d|4619|-27392|-53153
+São Valentim|d|4811|-27846|-54315
+Vale Vêneto|d|4994|-29654|-53528
+Valo Fundo|d|2949|-18482|-44048
+Vila Valentino Serra|p|216|-5882|-50024
+Condomínio Vale da Benção|n|5569|-15880|-47982
+Vale do Paquerer|p|3260|-22316|-42989
+Valentim|p|941|-7155|-39551
+Vale do Mearim|p|469|-3980|-44761
+Valparaíso|p|826|-7090|-41347
+Loteamento Vale das Graças|n|3375|-22741|-47066
+Vale da Cachoeira|p|3262|-22187|-43047
+Vale do Capim|p|185|-2150|-47370
+Chácaras Val Paraíso|n|3067|-18840|-48319
+Chácaras Vale do Sol|n|3067|-18833|-48305
+Condomínio Vale do Piripau|n|3754|-21305|-47808
+Valha-me Deus|p|1675|-9349|-38199
+Vale do Paraíso|p|2194|-12287|-41854
+Valentim|p|195|-700|-47770
+Valdemar Siqueira|p|1624|-8139|-37473
+Valha-me Deus|p|513|-1429|-44855
+Valença Carranca|p|488|-3918|-43032
+Vale do Quilombo|n|3809|-23855|-46341
+Chácaras Vale São Luiz e Outras|n|3334|-22241|-49052
+Vale do Igapó|n|3334|-22339|-48957
+Vale das Princesas|p|3218|-22481|-43314
+Comunidade Vila Vale da Salvação|p|5214|-9386|-59534
+Vale Novo|n|3836|-23916|-46457
+Valverde|p|3251|-22142|-42913
+Condomínio Vale do Sol|n|3570|-22665|-47376
+Condomínio Vale dos Ipês|n|3570|-22596|-47321
+Jardim Vale Verde|n|3570|-22656|-47407
+Vale do Sol|n|3502|-23026|-47245
+Valparaíso|n|3813|-21930|-47924
+Vale Verde|p|640|-7151|-45713
+Condomínio Vale da Ternura|p|3254|-21920|-42695
+Vale Encantado|n|3544|-23377|-46040
+Vale dos Lagos|n|3544|-23332|-46007
+Valle do Canaã|n|3593|-22269|-49979
+Valério|p|544|-5260|-45689
+Vale do Tamanduá|n|2918|-19806|-43841
+Valdemar Lima ou Topada|p|1529|-7989|-35956
+Vale das Cigarras|n|3780|-22748|-47471
+Vale das Palmeiras|i|2137|-16764|-39392
+Vale das Brisas|n|3539|-23399|-47274
+Vale Quem Tem|p|468|-2897|-44071
+Residencial Valville|n|3795|-23443|-46885
+Valença|p|1123|-4926|-37206
+Condomínio Vale Verde e Residencial Primavera|n|3304|-22318|-47347
+Vale do Sol|n|3907|-23549|-47421
+Parque Valinhos|n|3896|-22992|-46953
+Val de Flores|p|2746|-18857|-45316
+Vale Azul|n|4271|-23488|-51903
+Loteamento Vale das Águas|n|3534|-23056|-46905
+Condomínio Vale dos Pinhais|n|2763|-20203|-43899
+Vale do Sol|n|2763|-20089|-43970
+Vale das Serras|n|3475|-22780|-45208
+Residencial Valle do Açaí|n|450|-4933|-47440
+Vale dos Pequis|n|2626|-20124|-44540
+Vale das Flores|n|3587|-23383|-46650
+Vale das Trutas|n|3587|-23286|-46585
+Valério|p|897|-6983|-39717
+Vale das Garças|n|2513|-19708|-44411
+Vale do Bom Jesus|n|2513|-19610|-44246
+Valinho|p|4103|-24317|-52243
+Valença|q|2231|-13348|-39055
+Vale das Flores|n|3832|-23625|-47183
+Condomínio Vale da Santa Fé|n|3903|-23033|-46920
+Condomínio Vales das Emas|n|5466|-17593|-52617
+Vale das Pedras|n|3540|-23150|-47086
+Vale do Sol|n|2534|-20542|-45628
+Val Flor|n|3435|-23808|-46823
+Vale Florido|n|3435|-23882|-46849
+Vale Florido II|n|3435|-23861|-46846
+Vale Peruaçu|q|2642|-15476|-44367
+Vale do Quinha|i|114|-3743|-57275
+Vale da Esperança|a|882|-5133|-42623
+Vale dos Lírios|n|3644|-22806|-47343
+Condomínio Vale dos Pêssegos|n|3586|-23592|-47191
+Vale da Mantiqueira|n|3377|-22712|-45576
+Valência|p|3925|-23165|-51929
+Chácaras Vale São Luiz e Outras|n|3680|-22240|-49044
+Vale do Igapó|n|3680|-22332|-48963
+Vale do Guaporé|q|9|-10784|-65321
+Residencial Vale das Rosas|n|287|-6768|-51190
+Valão dos Milagres|n|3246|-21720|-41886
+Vale Esmeralda|n|3552|-23174|-46734
+Vale do Igapó|n|3274|-22353|-48941
+Vale da Estação|n|3119|-20399|-40622
+Vale das Macieiras|n|5494|-15389|-48208
+Vale do Sol|n|3788|-20269|-50948
+Vale Verde|i|5239|-11118|-57267
+Vale Verde 2 / Estrada da Usina|i|5239|-11114|-57263
+Residencial Vale dos Vinhedos|n|4780|-29210|-51556
+Chácara Vale do Moji|n|3708|-21037|-48187
+Valadão|q|2561|-18927|-42951
+Vale do Buriti|i|5304|-13360|-58577
+Vale do Papagaio|i|5304|-13566|-58404
+Vale do Sol|n|5480|-14443|-48973
+Valongo|q|4514|-27189|-48684
+Residencial Vale do Sol|n|3364|-22635|-45028
+Jardim Balneário Vale do Tietê|n|3325|-22097|-48768
+Parque Vale do Tietê|n|3325|-22156|-48743
+Vale Verde|n|3341|-23601|-46036
+Valença|q|1888|-12662|-38909
+Condomínio Vale das Águas|n|3381|-22903|-50402
+Vale da Benção|i|5267|-14154|-54031
+Vale do Rio Bugres|i|5197|-15041|-57126
+Vale do Cipó|n|2904|-19961|-47479
+Vale do Atibaia|n|3699|-23097|-46433
+Vale do Rio Cachoeira|n|3699|-23057|-46386
+Valentim|q|256|-710|-48570
+Valparaíso|i|100|-7007|-70721
+Vale do Paraíso (Rochedo)|n|5505|-17389|-49213
+Recanto do Vale Verde|n|3803|-22641|-46914
+Condomínio Vale do Sol|n|3346|-23130|-46452
+Vale do Luar|n|2634|-19505|-43895
+Val de Serra|n|4832|-29486|-53687
+Vale Verde|q|636|-4298|-44656
+Vale do Alegre|q|5246|-15014|-59967
+Vale do Sol|i|5200|-11338|-58333
+Vale Grande|n|3280|-23489|-47279
+Vale dos Eucaliptos|n|1810|-10530|-37456
+Vale Florido|n|3707|-22377|-49129
+Condomínio Vale do Sol|o|5569|-15738|-47700
+Vale Verde - Entrada 10|o|5569|-15527|-47676
+Vale do Peixe|n|2545|-20263|-49253
+Valentim|n|1872|-14446|-40058
+Vale do Paraíso|q|555|-4569|-44453
+Vale Verde|n|3602|-22528|-48442
+Vale das Montanhas|n|3497|-23194|-46180
+Vale do Rio Corumbá|q|5391|-15918|-48813
+Vale das Águas|n|3485|-21886|-48999
+Vila Vale Piauiense|a|158|-3265|-52391
+Vale da Castelo|n|3672|-23151|-48403
+Valparaíso|a|1064|-3819|-41108
+Vales dos Sonhos|n|2301|-21746|-46406
+Condomínio Vale do Sol|n|3767|-21406|-49600
+Vale do Progresso|a|2002|-12433|-40389
+Valdeci Santiago|a|1289|-6965|-38480
+Vale do Aroeira|o|882|-4986|-42686
+Valquíria Kwazá|i|41|-12370|-61359
+Vale do Formoso|n|3504|-19890|-50302
+Condomínio Vale do Miranda|o|3067|-18903|-48047
+Vale do Lírio|a|1207|-6020|-35356
+Vale do Itapicuru|a|1852|-11071|-39128
+Vale Alpino|l|3260|-22218|-42847
+Vale Alpino 2|l|3260|-22269|-42849
+Vale Alpino 3|l|3260|-22253|-42837
+Condomínio Vale dos Pássaros|n|3604|-19931|-50182
+Vale Verde|n|3604|-19923|-50178
+Vale dos Manacás|o|2663|-21761|-43516
+Valentina|o|2743|-16689|-43785
+Parque Residencial Vale das Águas|n|4541|-28026|-49122
+Valdicio Barbosa|a|3116|-18303|-39879
+Vale do Moxotó ou Poço Verde|a|1541|-8775|-37713
+Condomínio Vale do Sol|o|3452|-20579|-47442
+Recanto Vale do Paraíso|o|3452|-20461|-47335
+Vale Verde|o|3452|-20485|-47356
+Vale das Samambaias|o|3452|-20538|-47339
+Valo novo|l|2973|-21393|-44508
+Vale do Surubim|a|1703|-9075|-37853
+Vale das Videiras|o|3229|-22426|-43329
+Vale do Tropeiro|l|2782|-20273|-43687
+Chácaras Valparaíso|o|3813|-21927|-47914
+Chácaras Valparaíso 2|o|3813|-21939|-47929
+Parque Vale do Uirapuru|o|3813|-22100|-47836
+Vale das Palmeiras II|o|3033|-19338|-44184
+Vale da Canção|o|5457|-16235|-47848
+vale dos Chalés|o|5457|-16270|-47806
+Vale do Iuiú|a|2070|-14539|-43811
+Vale Verde - Turbilhão I e II|a|2204|-12606|-43353
+Vale Verde - Turbilhão III|a|2204|-12575|-43417
+Vale Verde IV|a|2204|-12654|-43443
+Vale Alpino 4|o|3260|-22222|-42798
+Vale da Boa Esperança|o|1865|-12171|-45150
+Valda Aragão|a|1773|-10067|-37383
+Bairro dos Valos|o|3454|-23298|-46667
+Vale Verde|a|1157|-5458|-35445
+Assentamento Vale Vitória|o|3164|-18749|-40198
+Vale das Flores|o|2902|-19805|-43756
+Vale do Jordão|a|571|-5828|-47092
+Vila Vale Encantado|a|48|-10108|-62505
+Condomínio Vale do Lago|o|5370|-17767|-48527
+Vale do Seringal|a|5209|-10843|-58474
+Sítio Valentim|o|1535|-8123|-35600
+Valença|o|1039|-5039|-38891
+Valentim|o|1041|-5495|-39135
+Valão das Louças|o|3256|-22746|-43759
+Vale da Serra da Conceição|a|431|-5880|-47725
+Condomínio Vale do Sol|o|3049|-19536|-42614
+Condomínio Vale do Luar|o|2259|-21400|-45839
+Vila Valdeci|l|4443|-28695|-49087
+Comunidade Vila Valente|o|131|-3364|-64670
+Vale do Gurgueia|a|674|-8486|-43907
+Assentamento Vale do Mearim|o|533|-5748|-45782
+Loteamento Vale do Sol|o|3263|-22272|-43900
+Valdair Roque|a|4204|-23921|-52165
+Vale Tranquilo|o|3435|-23900|-46875
+Vale da Benção|o|153|-1903|-48268
+Valério|o|512|-4124|-43956
+Vale Azul|o|2851|-20336|-42825
+Valência|o|2153|-10755|-38568
+Vale do Sol|o|2322|-19746|-45199
+Loteamento Fazenda Valentim|o|5432|-16430|-49451
+Vale do Buqueirão|o|1860|-11266|-43779
+Assentamento Vale Ouro|o|3149|-18411|-40583
+São Valentim|o|4010|-25801|-53105
+Vale Verde|o|883|-4587|-42746
+Valão Seco|o|3245|-21379|-41141
+Vale Verde|o|1027|-5436|-39791
+Vale do Ingá|o|2340|-20128|-44313
+Vale do Paraíba|o|3246|-21614|-41559
+Condomínio Vale do Rio Grande|o|2632|-19843|-50367
+Valentim|o|1004|-7393|-39167
+Vale Quem Tem|o|616|-3069|-44289
+Vale do Sol 2|o|2981|-20054|-44208
+Condomínio Vale do Sol|o|3733|-21519|-49749
+Povoado Vale Boa Vista|o|624|-5710|-44353
+Vale Negro|o|2004|-14449|-39172
+Valpanema|o|3740|-22461|-51049
+Vala do Sapo|o|2751|-19806|-41370
+Valdivino|o|1001|-7216|-38940
+Valor|o|1840|-14643|-41027
+Assentamento Vale Verde|o|1565|-9044|-40213
+Fazenda Vale|o|1704|-9173|-35545
+Vale Tabocas|o|3160|-19912|-40694
+Vale Me Deus|o|1913|-17656|-39617
+Fazenda Val Paraíso|o|1738|-8984|-36034
+Vale Verde|o|2614|-17952|-41735
+Valmir Assunção|o|1970|-16738|-39761
+Assentamento Valeriano Dias 1|o|1583|-8146|-39932
+Assentamento Valeriano Dias 2|o|1583|-8170|-39886
+Vale de sol|l|2549|-19304|-44132
+Valdique|o|2212|-13629|-39257
+Vale das Maritacas|o|3696|-22737|-46616
+Valão dos Gomes/Cachoeira|o|3188|-21546|-41920
+Vale das Caraíbas|o|5414|-16435|-49005
+Sítio Valentim|o|1002|-5636|-39190
+Vale do Sol|o|2715|-21840|-43298
+Valentins|o|2339|-22589|-45626
+Vale Verde|o|2204|-12697|-43375
+Vale do Lobo|o|4772|-29486|-51273
+Valão dos Pires|o|3193|-21478|-41527
+Val dos Machados|o|2894|-18152|-43058
+Valadões|o|2466|-20765|-45615
+Valada Maffei|o|3127|-19801|-40357
+Valim|o|4869|-31031|-50863
+Valdimiro|o|629|-3496|-46144
+Vale dos Sonhos|o|964|-4983|-38537
+Vale dos Sonhos II|o|964|-4981|-38540
+Comunidade Valo Verde|o|5252|-15804|-56126
+Valão Seco|o|2619|-19187|-41864
+Vila Vale Verde|o|2635|-16104|-40358
+Valentim|o|1832|-13422|-42072
+Condomínio Vale da Mata|o|2882|-20097|-43827
+Vale Verde|o|3344|-23108|-48215
+Fazenda Vale da Pecuária|o|326|-12622|-46832
+Vale da Grama|o|3834|-21751|-46767
+Condomínio Vale do Itapecerica|o|3002|-20222|-44919
+Vale do Juruena Agroflorestal|o|5218|-9906|-58592
+São Valentim|o|4389|-26922|-53504
+Valentim|o|2533|-19836|-44401
+Condomínio Vale do Luar|o|2329|-20319|-44218
+Valada Mosquito|o|4586|-27300|-49762
+Valinhos|o|3015|-22570|-46236
+Vale do Alcantilado|o|2320|-22301|-44548
+Valério|o|746|-9534|-42792
+Vale do Pancadinha|o|1836|-14717|-39642
+Vale Verde|o|2893|-22082|-43801
+Vale dos Ipês|o|2633|-21332|-44643
+Vale dos Ipês|o|3504|-19917|-50254
+Valérios|o|2713|-18391|-42913
+São Valentim|o|4331|-26888|-51286
+Vale de Lágrimas|o|2544|-18178|-42787
+Vale do Mel|o|4616|-29335|-51303
+Conjunto Valdson Félix|o|1752|-10139|-36931
+Vale da Esperança|o|3784|-21277|-47480

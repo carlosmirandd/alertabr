@@ -1,0 +1,505 @@
+Federação|b|2162|-12999|-38505|30732
+Ferrazópolis|b|3811|-23731|-46540|43090
+Santa Felicidade|b|4005|-25398|-49328|32414
+Feitosa|b|1696|-9633|-35727|26786
+Feitoria|b|5004|-29754|-51098|33063
+Jardim Felicidade|b|2309|-19828|-43928|14208
+Feu Rosa|b|3166|-20174|-40204|17897
+Santa Fé|b|4701|-29121|-51181|18657
+Santa Felicidade|b|3980|-24992|-53464|16843
+Felícia|b|2239|-14889|-40852|16070
+Parque dos Ferreiras|b|3183|-22722|-43331|12575
+Jardim Felicidade I|b|303|85|-51061|11138
+Fernão Dias|b|2309|-19872|-43918|6350
+Fernando Collor|b|1798|-10859|-37094|14987
+Parque Santa Fé|b|4931|-30009|-51105|6673
+Fernão Velho|b|1696|-9590|-35785|5392
+Santa Fé|b|5122|-20453|-54587|4653
+Jardim Felicidade II|b|303|95|-51059|3684
+Ferradas|b|2003|-14850|-39343|5007
+Parque Santa Fé|b|995|-3901|-38688|3102
+Fênix|b|5172|-19373|-54588|4652
+Santa Fé|b|3654|-23471|-46784|1501
+Fernandes|b|3560|-23123|-46945|1689
+Fertiza|b|2287|-19609|-46944|2359
+Ferrabraz|b|5024|-29615|-51004|2465
+Fé em Deus|b|308|-21|-51167|2009
+Ferroviário|b|4864|-29686|-51453|2463
+Fenavinho|b|4648|-29169|-51492|1907
+Vila Ferroviária|b|3352|-22872|-48462|1773
+Recanto Feliz|b|4412|-26464|-49020|2560
+Jardim Ferma|b|3203|-22722|-42868|1421
+Alto Feliz|b|4329|-28946|-49486|1874
+Fé e Raça|b|3112|-20831|-41118|1243
+Parque Santa Fé|b|4709|-29956|-51645|2171
+Ferrovia|b|4451|-27821|-50299|1234
+Ferroviários|b|3112|-20844|-41113|1175
+Parque Santa Fé|b|3166|-20050|-40198|798
+Vila Ferroviária|b|4463|-26122|-49800|1705
+Santa Fé|b|2315|-19955|-44206|821
+Santa Fe|b|5024|-29647|-51013|1456
+da Fé|b|1004|-7249|-39138|1788
+Santa Felicidade|b|0|-11924|-61988|2142
+Ferreira Silva|b|54|-10999|-68747|1918
+São Fernando|b|3519|-24186|-46894|1133
+Vila Santa Fé|b|2044|-9467|-40494|758
+Fernão Dias|b|3353|-23021|-46548|765
+Felicidade|b|177|-3769|-49560|1061
+Feira de Gado|b|3056|-21699|-45244|882
+Femaçã|b|5087|-28930|-51562|1285
+Vila Feliz|b|1014|-5541|-40782|1148
+Feirinha|b|2754|-17844|-40340|953
+Vila Fernão Dias|b|3056|-21711|-45267|711
+Recanto Feliz|b|3105|-19684|-40264|631
+Feldmann|b|4841|-29602|-51202|1670
+Santa Fé|b|4786|-28034|-54361|1181
+Fensterseifer|b|4902|-28280|-53497|797
+Ferroviários|b|2600|-19484|-42563|442
+Ferroviário|b|4780|-29253|-51518|844
+Jardim São Fernando|b|3335|-20917|-48502|626
+Ferroviário|b|4807|-28373|-53930|594
+Vila Feliz|b|4366|-26403|-53078|1007
+Santa Fé|b|4984|-27861|-53783|865
+Ferreirão|b|905|-4753|-40824|845
+São Felipe|b|70|-9078|-68662|527
+Fênix|b|4611|-29805|-55809|416
+Ferreira Valle|b|3134|-20344|-41533|565
+Feira do Gado|b|917|-4341|-38870|470
+Vila Fernando Ferrari|b|5006|-28415|-54931|419
+Jardim Ferreira|b|3434|-23631|-46836|206
+Santa Fé|b|4700|-28253|-54027|667
+Felicidade|b|4630|-29343|-53094|555
+Santa Fé|b|3525|-22435|-46843|222
+Santa Fé|b|4630|-29339|-53095|376
+Ferroviário|b|4794|-28843|-51906|274
+Feiticeira|b|3499|-23850|-45408|213
+Santa Fé|b|3056|-21662|-45221|153
+Feitoria Nova|b|4823|-29589|-51157|222
+Vila Feltrin|b|4400|-28716|-49430|138
+Vila Ferraz|b|4629|-30087|-51749|167
+Santa Fé|b|4795|-28152|-54560|207
+Praia do Félix (Praia do Lúcio)|b|3888|-23386|-44973|79
+Fercal|r|5569|-15600|-47806
+Santa Fé|b|458|-9089|-45962|3
+Ferraria|d|3970|-25460|-49422
+Santa Fé|d|941|-7165|-39530
+Ferreira|d|4666|-29999|-52985
+Fernandes Belo|d|292|-1116|-46309
+São Felipe|d|125|161|-67341
+Felipe Schmidt|d|4369|-26186|-50686
+São Félix|d|999|-7254|-38763
+Santa Felícia|d|894|-6084|-39219
+Santa Fé do Pirapó|d|4116|-23374|-51801
+Ferreirópolis|d|2905|-15988|-42230
+Morro do Ferro|d|2775|-20772|-44577
+Feitoria|d|1486|-7521|-40111
+Feiticeiro|d|984|-5950|-38827
+Fernão Dias|d|2336|-16378|-44440
+Feitosa|d|928|-6965|-39185
+Ferreiras|d|2966|-21942|-45487
+Ferruginha|d|2446|-18892|-41248
+Santa Fé|d|5283|-15484|-58157
+Feira Nova|d|1984|-11706|-41872
+Felipe|d|1046|-6549|-39755
+Felizardo|d|970|-6848|-38740
+Feira Nova|d|1407|-7461|-35480
+Vila Fernando Ferrari|d|5061|-29493|-49976
+Felicina|d|2248|-19076|-42381
+Alto Santa Fé|d|4150|-24391|-53932
+Fechados|d|2925|-18801|-43907
+São Félix de Estrela|d|2520|-18634|-47580
+Fernando Machado|d|4380|-26948|-52672
+Fernão Dias|d|4137|-23125|-51710
+Condomínio São Fernando|n|3829|-23873|-46759
+Ferreira Diniz|q|3242|-22920|-43180
+Feijão|p|934|-3890|-38806
+Santa Fé|p|3066|-19570|-47763
+São Félix|p|539|-5300|-47648
+Sítio Fernandes|p|1652|-9739|-36715
+Fercal - ARIS Queima Lençol|n|5569|-15596|-47869
+São Felipe|p|168|-1599|-48548
+São Fernando|p|2750|-21210|-42452
+Félix|p|3888|-23389|-44985
+Lagoa do Fernando 1|p|1535|-8158|-35589
+Vila Feitosa|p|183|-6528|-50008
+Feira Nova|p|1477|-7522|-40565
+Fé em Deus|p|593|-2616|-45177
+Lagoa dos Félix|p|826|-7011|-41550
+Fé em Deus|q|635|-2528|-44280
+Vila Fernandes|p|93|-3715|-63470
+Ferro de Engomar|p|1953|-10485|-38925
+Santa Fé|p|1750|-9141|-35996
+Feira de Serra|p|2153|-10795|-38392
+Vila Feliz|p|921|-7534|-39013
+Lagoa do Félix|p|1440|-6954|-35250
+Chácara dos Ferreiras|n|3824|-22916|-45968
+Jardim Santa Fé|n|3824|-23247|-45835
+Feira de Santana|q|1957|-12256|-38985
+São Félix|p|1735|-9326|-37169
+Bairro dos Ferreiras|p|3384|-24065|-48387
+Ferreira das Almas 1|p|3384|-23934|-48232
+Ferreira das Almas 2|p|3384|-23947|-48249
+São Félix|p|971|-4230|-40753
+São Félix II|p|971|-4235|-40763
+Fechadão|p|872|-9061|-42771
+Ferreiros|p|2168|-11214|-39295
+Sítio do Félix|p|1908|-10690|-39436
+Feira Nova|p|2040|-10181|-38234
+Santa Fé|p|657|-1531|-45522
+Felipe|p|823|-4505|-41396
+Lagoa Feia|q|3191|-21969|-41475
+Jardim Felicidade|n|3823|-20757|-49357
+Fernando|p|1165|-6460|-35574
+Feitoria|p|582|-5720|-43460
+Nova Fernandópolis|p|5197|-14952|-57615
+Santa Fé|p|1449|-6819|-35755
+Vila Ferraz|p|5086|-29643|-52591
+Feijão Bravo|p|996|-3187|-40420
+Felipa|p|535|-3004|-43566
+Lagoa do Fechado|p|2144|-10818|-39165
+Vila Fernandes|p|3152|-18442|-40140
+Lagoa do Félix|p|1683|-9580|-36673
+Santa Fé|p|1009|-3282|-39960
+Feira Nova|p|1576|-7675|-35609
+Lagoa do Félix|p|1355|-6962|-35264
+Vila Felix Pinto|p|140|2111|-60618
+Feituria|p|939|-3584|-40887
+Santa Fé ou Vilinha|n|216|-5432|-49666
+Felizardo|p|2124|-12878|-41816
+Ferreira Fialho|q|4791|-29949|-50948
+Santa Fé|p|584|-6696|-44381
+Comunidade Fé em Deus|p|170|-2933|-54927
+Alto Feliz|p|927|-3919|-40556
+Feital|q|3213|-22676|-43068
+Feirinha|p|1932|-15022|-42080
+Fervida|n|3990|-25279|-49212
+Fecho|q|2918|-19736|-43828
+Vila Fenali|n|4385|-28666|-49457
+Ferraz|n|3759|-22260|-47588
+Condomínio Santa Fé|n|3298|-21061|-50369
+Fervente de Cima|p|2152|-10995|-38416
+Feirinha|p|2072|-14094|-40412
+Feirinha|p|1813|-11337|-37577
+Feira Nova|p|1882|-12136|-42502
+Chácara Fernão Dias|n|3314|-23034|-46536
+Jardim São Felipe|n|3314|-23104|-46576
+Fernando|p|1173|-6458|-35579
+Fernando Pereira|p|1173|-6448|-35574
+São Felipe|p|1964|-11499|-42521
+Feijão Bravo|p|1512|-7742|-39253
+Centro dos Ferreiras|p|338|-5357|-48105
+Condomínio Felicidade 1|n|3235|-22745|-43553
+Condomínio Felicidade 2|n|3235|-22746|-43552
+Felipequara|q|182|-2125|-49230
+Vila Fernandes|n|2445|-20599|-43804
+Lagoa do Feijão Manso|p|1021|-4676|-37977
+São Félix|p|415|-5449|-47789
+Felicianópolis|p|2032|-13669|-44558
+Vila Ferreira|p|1490|-8982|-36527
+Feira Nova|p|1920|-13235|-42287
+Fervedouro|p|1367|-7602|-35550
+Alto São Fernando|n|3677|-22742|-47205
+Recanto Feliz|n|3677|-22756|-47191
+Alto Ferrão|p|975|-4729|-37807
+Ferreira dos Matos|p|3752|-24071|-48393
+São Félix|p|529|-5488|-44133
+Lagoa do Félix|p|1311|-6952|-35260
+Residencial Santa Fé|n|4548|-26250|-49332
+Fênix|i|475|-5903|-45380
+Alto Fechado|n|1018|-3896|-38561
+Santa Fé|p|843|-8607|-45425
+Santa Felicidade|p|4282|-23413|-53200
+Feital|n|3492|-23732|-47198
+Feijão|i|924|-4465|-39110
+Feijão Bravo|q|2641|-15784|-43362
+Santa Fé|i|114|-3735|-57207
+Santa Fé|p|874|-7398|-43787
+Jardim Fernanda|n|3744|-24526|-47819
+Santa Fé|p|1364|-7199|-38471
+Chácaras Recanto Feliz|n|3409|-22642|-47127
+Ferreiras|p|3045|-19706|-43703
+São Fernando|i|125|569|-69857
+Santa Fé|q|166|-2891|-49666
+Santa Fé|p|1142|-6241|-35346
+Recanto Feliz|n|3880|-22976|-45508
+São Felipe 2|q|662|-3007|-45145
+São Felipe 3|q|662|-3018|-45146
+Ferreira|q|662|-2963|-45197
+São Felipe|q|662|-3012|-45148
+São Felipe|q|621|-2708|-44836
+Ferro Quente|i|80|-3734|-59120
+São Felix|i|80|-3551|-59201
+Vila Ferreira|q|4094|-25696|-49632
+Feixo|q|4094|-25687|-49636
+Feijoal|i|83|-4298|-69539
+Vila Fé em Deus|q|616|-3156|-44333
+Vila Feliz|i|460|-5306|-46562
+Fechadinha|q|2197|-13272|-43466
+Fazenda Fernando|i|1944|-8567|-39437
+Ferrete|q|1944|-8803|-39754
+Fedegosos|n|2088|-11464|-40878
+Fé em Deus|i|87|-4501|-60206
+Vila Feliz|n|3041|-15798|-42237
+Fé em Deus/Sapucaia|i|82|-3351|-56927
+Santa Fé|i|82|-3459|-56920
+Feliz Momento|q|513|-1913|-44891
+São Félix|q|664|-3650|-44851
+Fernando Lobo|n|2258|-21841|-42612
+Félix|q|467|-3489|-44648
+Félix 2|q|467|-3479|-44655
+Feirinha|n|1915|-13932|-43708
+Santa Fé|i|107|-2909|-67057
+Santa Fé|i|97|-2585|-65519
+Feliz Nazaré|i|116|-3851|-58698
+São Félix|q|5465|-13513|-48220
+Feitosa|q|2043|-11346|-41666
+Bairro da Fé|q|588|-3022|-45250
+São Felipe|q|563|-3018|-45144
+São Felipe|q|580|-2754|-45021
+Felipinho|n|591|-4449|-44374
+Santa Fé|i|132|-2754|-67600
+São Felipe|q|602|-2554|-45316
+Felipe Boner / Felipe Bone|i|544|-5339|-45695
+Félix|q|1777|-11520|-37510
+São Félix|q|471|-1627|-45234
+Feliz Encontro|i|145|4039|-60102
+São Felipe|i|150|4311|-60444
+Ferreira|q|494|-3322|-45086
+Santa Fé|i|5202|-14250|-53387
+São Felipe|i|5202|-14427|-52895
+Fetra F1|o|5569|-15554|-48040
+Félix|q|1839|-11363|-41423
+Feijão|q|1572|-8120|-38734
+Ferreirão|q|2295|-18437|-41322
+Ferreiras|q|2295|-18468|-41317
+Bairro Felisberto|n|4006|-24038|-50630
+Santa Fé|q|7|-12459|-64180
+São Félix|q|2421|-15852|-45385
+Fernandes|q|2965|-19785|-43251
+Fedegoso|q|555|-4555|-44419
+Fernandes|i|907|-4410|-39071
+Ferrugem|q|603|-3433|-44058
+Felicíssimo Coelho|n|2610|-17393|-41646
+São Félix|q|5383|-13557|-48058
+Santa Felicidade|n|3878|-22409|-48135
+Santa Fé|i|444|-9662|-48153
+Santa Fé de Cima|q|1287|-7200|-37132
+Loteamento Fechado Altos da Figueira|n|3429|-22481|-50236
+Félix|n|879|-6989|-41366
+Felipe|q|2325|-19761|-43517
+Felipe dos Santos|n|2305|-20351|-43078
+São Félix|o|882|-5110|-42612
+Feliz Natal|i|5254|-14466|-52152
+Santa Fé|i|5254|-14565|-52311
+Ferro Velho|a|613|-4197|-46136
+São Félix|q|2374|-18494|-42668
+São Félix|q|5462|-15436|-50747
+Fernandes|n|3053|-22371|-46073
+dos Ferreiras|q|2827|-18316|-41510
+Lagoa Ferrada|a|2198|-10215|-42057
+Felix Amaro|o|1293|-7221|-35974
+Feirinha-Marrequeiro|a|1915|-13824|-43690
+Federação|o|1590|-8934|-40353
+Feijão|l|1817|-10950|-37183
+Fé em Deus|a|588|-3051|-45510
+Recanto Feliz|o|3570|-22571|-47282
+Feijoal|u|259|-1421|-48146
+Feliz Lembrança|a|591|-4328|-44294
+Santa Fé|a|2146|-12471|-39804
+Santa Fé|l|893|-3280|-39959
+Chácaras Ferrador|o|2490|-20202|-44787
+Ferrador|o|2490|-20196|-44799
+Sítio Fernandes 2|o|1652|-9738|-36723
+Santa Fé|a|1666|-9187|-37537
+Condomínio Santa Fé I|o|3298|-21064|-50370
+São Felipe|a|2204|-12951|-43587
+Fazenda Santa Fé|o|3139|-19383|-40142
+Alto da Felicidade|a|1182|-5366|-36613
+Ferreiras|o|2857|-22363|-45898
+Feliz União|a|464|-3209|-45779
+Alto da Felicidade|a|1077|-5447|-36652
+Fazenda Feliz|a|2493|-15772|-41089
+Ferrugem|o|3164|-18877|-39801
+Santa Fé|a|2077|-13170|-40791
+Comunidade Fé em Deus|l|121|-1955|-59485
+Felicidade|o|508|-4338|-43758
+Ferreira|o|473|-8725|-46851
+Feirinha|o|1622|-7812|-38598
+Fazenda Santa Fé|o|3318|-22920|-48883
+Fé|o|2973|-21101|-44290
+Lagoa do Fernando 2|o|1535|-8156|-35595
+Feira Nova 2|o|1477|-7525|-40566
+Lagoa do Feijão|o|1039|-4972|-38709
+Santa Fé I|o|1039|-4958|-38971
+Fazenda Feijão|a|1180|-5583|-36383
+Sítio Ferreira|o|902|-4044|-38379
+Sítio Ferreira I|o|902|-4043|-38381
+Santa Fé|a|1669|-9191|-36298
+Condomínio Recanto Feliz|o|2259|-21435|-46020
+Comunidade Feliciana|o|131|-3592|-64478
+Ferreira|o|903|-4564|-37935
+Ferreira I|o|903|-4565|-37941
+Vila dos Felipes|o|931|-4181|-38364
+Lagoa Fechada|o|1916|-9560|-41544
+São Félix|o|533|-6144|-46163
+Fazenda Lagoa Ferrada|o|1929|-11693|-39221
+Lagoa do Felix|o|1588|-8295|-36611
+Lagoa do Félix 1|o|1588|-8236|-36614
+Lagoa do Félix 2|o|1588|-8238|-36592
+Feiticeiro|o|1007|-4875|-38327
+Felipa|o|1007|-5125|-38422
+Felipa I|o|1007|-5129|-38417
+Felipa II|o|1007|-5132|-38417
+Felipa III|o|1007|-5136|-38417
+Felipa IV|o|1007|-5134|-38414
+Felipa V|o|1007|-5135|-38411
+Felipa VI|o|1007|-5135|-38408
+Felipa VII|o|1007|-5134|-38404
+Felipa VIII|o|1007|-5133|-38403
+Felipa de Baixo|o|1007|-5151|-38379
+Felipa de Baixo II|o|1007|-5153|-38386
+Felipa de Cima|o|1007|-5141|-38417
+Felipa de Cima II|o|1007|-5146|-38413
+São Felipe|o|1062|-5987|-40550
+Lagoa Fechada|o|1953|-10407|-39007
+São Félix|l|1873|-12684|-40764
+Lagoa do Feijão|o|1065|-3404|-39425
+Lagoa do Feijão I|o|1065|-3407|-39431
+Lagoa do Feijão II|o|1065|-3405|-39429
+Santa Fé|o|512|-4045|-44391
+Santa Fé|o|613|-4066|-45733
+Comunidade Ferrugem I|o|212|-2284|-55840
+Comunidade Ferrugem II|o|212|-2285|-55846
+Lagoa Feia|o|2669|-19967|-45576
+Fervente de Baixo|l|2152|-11000|-38407
+Ferradura|o|1860|-11167|-43589
+Feixo Botiatuva|o|4094|-25687|-49674
+Sítio Santa Felícia|o|894|-6141|-39193
+Felicidade|o|774|-4874|-42573
+Condomínio Ferreira|o|5560|-14256|-48966
+São Félix I|o|958|-4224|-40752
+São Félix de Dentro|o|971|-4230|-40753
+Sítio Feiticeiro|o|1027|-5416|-39986
+Centro do Feliciano|o|510|-5912|-44418
+Félix dos Santos|o|2775|-20707|-44683
+Feijão 1|o|1488|-7756|-35572
+Feijão 2|o|1488|-7748|-35568
+Fecho do Funil|o|2981|-20093|-44212
+Feijão de Corda|o|1991|-11705|-38278
+Feiticeiro II|o|984|-6023|-38835
+Feiticeiro III|o|984|-6014|-38832
+Sítio Fechado|o|984|-6011|-38872
+Sítio Fechado II|o|984|-6010|-38869
+Sítio Santa Fé|o|984|-5996|-38851
+Ferbasa|o|2135|-12391|-38338
+Fé em Deus|o|658|-2262|-45585
+Ferreirada|o|3828|-23976|-47911
+Feijão Gordo|o|1025|-6252|-40693
+Santa Fé|o|3474|-23492|-45974
+Santa Fé|o|488|-3971|-42841
+Lagoa dos Ferreiras|o|4110|-25929|-49353
+Ferreiras|o|2946|-20103|-45147
+São Félix|o|1806|-9938|-37346
+Febru|o|652|-4226|-43942
+Santa Fé|o|996|-3154|-40086
+Residencial Santa Fé|o|3699|-23017|-46384
+Feijão|o|1001|-7384|-38880
+Feira do Pau|o|2232|-11358|-39454
+Ferros|o|2232|-11365|-39539
+Feijão|o|1055|-5559|-39550
+Lagoa de Felix|o|1902|-11864|-41658
+Ferrerinha|o|588|-3128|-45557
+Fechado|o|963|-3902|-40809
+Ferrão|o|1728|-8971|-35377
+Ferros|o|1683|-9515|-36576
+Santa Fé I|o|1009|-3282|-39968
+Santa Fé II|o|1009|-3271|-39969
+Santa Fé III|o|1009|-3280|-39960
+Comunidade São Félix|o|2872|-19967|-42234
+Feijão|o|914|-4318|-38612
+Lagoa Feia|o|1889|-14481|-42344
+Lagoa Feia|o|3236|-22062|-41402
+Lagoa Feia 2|o|3236|-22091|-41372
+Santa Fé|o|489|-5900|-43975
+Feitoria|o|861|-8325|-42260
+São Félix|o|909|-6901|-39825
+Santa Felicidade|o|2634|-19465|-43853
+Ferreiras|o|2399|-20847|-46133
+Ferreiras|o|2487|-20602|-42166
+Ferreira|o|2182|-12812|-39076
+Feijão Insosso|o|61|-7603|-72977
+Feiticeira|o|1941|-11557|-38157
+Fe em Deus|o|2113|-10896|-40888
+Feto|o|1982|-13974|-39648
+Ferreiras|o|3630|-23120|-46245
+Assentamento Santa Fé|o|828|-6727|-40839
+Feliciano|o|602|-2696|-45334
+Fervura|o|930|-4171|-40924
+Fazenda São Félix|o|1697|-9509|-36991
+Fecho de Pasto Pocinho|o|2207|-12049|-41759
+Fecho de Pasto Pé de Serra|o|2207|-12064|-41780
+Vila Feliz|o|675|-6247|-42794
+Fazenda Feliz Deserto|o|1691|-9121|-35768
+Lagoa Feia|o|631|-4907|-43718
+Povoado São Félix|o|631|-5114|-43607
+Ferrão|o|1382|-7220|-37998
+Sítio Fechado|o|1040|-6248|-39157
+Felix|o|2093|-12024|-40835
+Lagoa do Félix|o|1253|-6956|-35266
+Felipe Velho|o|2025|-12776|-39676
+Lagoa do Felix 1|o|1554|-8210|-36604
+Lagoa do Felix 2|o|1554|-8206|-36600
+Felicia|o|1871|-11666|-38863
+Felicidade|o|550|-4069|-44939
+Ferreira|o|1863|-12017|-42032
+Ferreiras|o|2623|-22664|-46155
+Lagoa de Feliciano|o|2155|-13507|-41730
+Feira do Rato|o|1988|-13839|-39328
+Fazenda Lagoa Feia|o|522|-7037|-46000
+Fernandes|o|2466|-20794|-45653
+Felizardo II|o|970|-6852|-38700
+Felizardo III|o|970|-6885|-38726
+Feijão|o|937|-4685|-39225
+Ferrugem|o|556|-6963|-45171
+Fereguetti|o|3123|-19193|-40493
+Felix|o|2395|-20620|-44846
+São Felipe de Dentro|o|1964|-11618|-42808
+Feijoal|o|590|-2616|-44859
+São Felipe|o|3092|-18777|-42724
+Feitoria|o|516|-4058|-42997
+Ferrugem|o|492|-3061|-43872
+Ferrugem|o|2563|-20567|-42900
+Fazenda Feliz Deserto|o|1660|-9228|-36125
+Feijão Bravo|o|1021|-4666|-38068
+Fernandes|o|2531|-19318|-42751
+Ferreira|o|2420|-16966|-42600
+Felix|o|3689|-23120|-47978
+Lagoa de Ferreira|o|2130|-15008|-41649
+Ferreiras|o|2908|-19992|-42120
+Sítio São Félix|o|932|-6179|-39857
+Sítio Feijões|o|1344|-6666|-35332
+Fervedor|o|704|-5402|-41244
+Lagoa do Felipe|o|739|-9447|-42555
+Sítio Fernandes|o|1721|-9412|-36448
+Fernandes|o|3035|-22108|-45876
+Feitoria|o|451|-4208|-43249
+Comunidade da Ferrugem|o|2953|-19503|-42053
+Feital|o|4307|-24572|-49326
+Feijão Bravo|o|719|-3562|-41886
+Ferrãozinho|o|1687|-8934|-35390
+Ferreiras|o|2995|-18330|-42600
+Ferreiras 1|o|2995|-18286|-42611
+Fé em Deus|o|1689|-9675|-36969
+Lagoa do Félix|o|1780|-10075|-37092
+Fernandópolis|o|5557|-16567|-50059
+São Felipe|o|4511|-27354|-50313
+Feijão Cru|o|2814|-20306|-45153
+Santa Fé|o|818|-5669|-42490
+Felix Preto|o|1918|-12281|-44901
+Comunidade dos Fernandes|o|2987|-18456|-41374
+Feira do Letreiro|o|678|-7264|-44178
+Sítio Ferreiro|o|1702|-9476|-36409
+Felipe|o|771|-8528|-42418
+Assentamento Feitoria|o|812|-7863|-42699
+Bairro Ferradura|o|4035|-24205|-51964
+Federação|o|5031|-27980|-54553

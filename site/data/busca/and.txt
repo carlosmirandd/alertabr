@@ -1,0 +1,146 @@
+Andaraí|b|3242|-22929|-43253|34576
+Jardim Santo André CDHU|b|3801|-23706|-46495|27028
+Andrade Araújo|b|3183|-22743|-43423|15229
+ANDORINHA|b|1509|-8256|-36016|14093
+Jardim Santo André|b|3801|-23706|-46500|9235
+Santo André|b|2309|-19903|-43955|6144
+Santo André|b|264|-2463|-54707|7024
+André Carlone|b|3166|-20228|-40281|4911
+Santo André|b|5004|-29772|-51118|6723
+Andaiá|b|2176|-12981|-39272|8229
+Santo André|b|3113|-20352|-40402|4355
+Santo André|b|3174|-20279|-40333|3133
+Andorinhas|b|3174|-20288|-40306|1981
+Santo André|b|5180|-20767|-51697|2626
+Andiroba|b|2309|-19866|-43926|976
+Santo André|b|913|-7328|-39293|2607
+Jardim Andere|b|3077|-21570|-45435|2098
+Jardim dos Andrades|b|2804|-18611|-46512|1234
+Santo André|b|4837|-29443|-51974|1474
+Andreatta|b|4566|-26730|-53506|1716
+Andaraguá|b|3726|-24006|-46507|752
+Jardim Andrade|b|4120|-23386|-51898|650
+Santo André|b|4371|-28458|-48969|1746
+Santo André|b|4794|-28863|-51887|1528
+Andrea|b|2287|-19607|-46922|850
+Andaraí|b|112|-5819|-61294|1056
+Andaraí|b|2304|-21217|-43767|790
+Andrade|b|4991|-30317|-54315|915
+Santo André|b|4785|-27899|-52223|1296
+das Andorinhas|b|3060|-18600|-48706|1065
+Andrea Ville|b|3870|-23360|-47879|412
+Andréa Ville II|b|3870|-23362|-47881|289
+Vila Andrade|b|1036|-7097|-40035|632
+Andorinhas|b|4604|-27458|-51554|490
+Andorinhas|b|3202|-22858|-42235|231
+Vila Andrade|d|3829|-23620|-46734
+Andiroba|d|2513|-19654|-44233
+Andrade Pinto|d|3265|-22239|-43422
+Andrequicé|d|3057|-18277|-44983
+Santo André|d|1028|-7827|-38991
+Santo André|p|940|-5488|-40861
+Andirobal|q|635|-2632|-44347
+Andes|p|3335|-21052|-48477
+Andiroba|p|476|-2834|-42898
+Lagoa Andada|p|1953|-10634|-38982
+Parque Andreense|n|3801|-23763|-46467
+Andresa|p|918|-4344|-38163
+Chácaras Andorinhas|n|3067|-18889|-48185
+Parque das Andorinhas|p|2655|-17710|-46288
+Comunidade do Andira|p|195|-757|-47839
+Santo André|p|2189|-12504|-38591
+Andirobal|p|637|-3986|-44445
+Andrade Costa|p|3265|-22266|-43367
+Santo André|p|2165|-16249|-39016
+Vila Andréia|p|3371|-24680|-48143
+Santo André|p|2540|-16182|-43338
+Vila Andrelândia|p|164|-4028|-55471
+Andrequicés|p|2866|-18173|-46137
+Andiroba|p|1870|-15170|-41232
+Andirobal|p|511|-3762|-44977
+Andirobal|p|550|-3908|-44768
+Andiroba|p|309|1403|-50722
+Recanto das andorinhas|n|3780|-22800|-47428
+Loteamento Santo André|n|3353|-22903|-46596
+Santo André|p|1882|-12270|-42097
+André|p|1378|-6554|-37543
+Andu|p|2644|-15966|-44371
+Santo André|p|2132|-13064|-40288
+Andirobal|q|593|-2507|-45210
+Santo André|n|5535|-16118|-48291
+Andirobal|q|225|-1933|-54023
+Andirobal|q|232|-1843|-55184
+Santo André|i|9|-11163|-65018
+Santo André II|i|9|-11174|-65037
+Santo André III|i|9|-11168|-65019
+Andorinha|q|2198|-9742|-41991
+Andirá 1|i|82|-3306|-57046
+Andirá 13|i|82|-3302|-57039
+Andirá 14|i|82|-3258|-57080
+Andirá 15|i|82|-3247|-57083
+Andirá 5|i|82|-3315|-57054
+Andirá 9|i|82|-3353|-57021
+Andira Ituquara|q|82|-2936|-57099
+Anduraluá|n|5110|-20100|-51035
+Vila Andradina|n|4154|-24227|-50909
+Andere|i|22|-11965|-62475
+Andorinha|i|150|4728|-60249
+Andorinha II|i|110|-3462|-60338
+Santo André|i|5202|-14516|-53160
+Recanto das Andorinhas|n|3696|-22750|-46610
+André Lopes|q|3430|-24601|-48407
+Andirobal|q|600|-2987|-44119
+Andirobal|q|603|-3478|-44075
+Parque das Andorinhas|o|3067|-18796|-48141
+Andrada|l|3260|-22275|-42967
+Andrequicé|q|2865|-18638|-43663
+Andaraí|a|2131|-11715|-40625
+Andorinha|l|1486|-7645|-40103
+Andrade|o|2604|-19532|-43375
+Santo André|l|1014|-5494|-40865
+Fazenda Andre|o|2201|-11694|-39053
+Sítio Andrequice|l|1747|-9646|-36412
+Andreza|o|476|-3111|-42863
+Andreza|o|918|-4345|-38158
+Andreza I|o|918|-4344|-38155
+Andreza II|o|918|-4340|-38156
+Assentamento André Luiz|o|1492|-7968|-36348
+Sítio Santo André|o|3386|-23052|-47499
+Fazenda Santo André|o|3457|-22113|-49606
+Andorinha 1|o|1486|-7641|-40103
+Andorinha 2|o|1486|-7645|-40108
+Andorinha 3|o|1486|-7643|-40105
+Condomínio Santo André|o|3733|-21504|-49743
+André do Mato Dentro|o|2907|-19994|-43636
+Santo André|o|1804|-9998|-37764
+Andrequicé|o|1695|-9662|-36405
+Andre Alves|o|1998|-12306|-41724
+Santo André|o|3978|-24784|-50207
+Andassol|o|489|-5977|-43829
+Sítio Andresa|o|1710|-9522|-37249
+Chácara Santo André|o|3669|-23396|-48757
+Andrequice|o|1747|-9651|-36415
+Andrelândia|o|2363|-19451|-49735
+Andrade I|o|942|-4349|-40841
+Andrade II|o|942|-4346|-40839
+André|o|2954|-19891|-43041
+Santo André|o|929|-6507|-39455
+Santo André I|o|929|-6513|-39464
+Assentamento Andreza 1|o|1388|-7356|-34840
+Assentamento Andreza 2|o|1388|-7359|-34859
+Sítio Andreza|o|1388|-7376|-34853
+André Franco Montoro|o|3895|-20316|-50073
+André Dias|o|898|-5412|-38266
+André Dias I|o|898|-5410|-38264
+André Dias II|o|898|-5415|-38270
+Andaraí de Baixo|o|2041|-13315|-39593
+Andaraí de Cima|o|2041|-13294|-39583
+Sítio André|o|1378|-6556|-37535
+Andaraí|o|2129|-13880|-39420
+Fazenda Andarai|o|1945|-14369|-39906
+Nova Andradina|o|33|-12267|-61121
+Andorinha|o|3001|-18156|-42470
+Vila de Andu|o|2644|-15971|-44368
+Andradas|o|2506|-20162|-41757
+Comunidade Andorinha|o|2975|-18783|-41101
+Andaraí|o|2546|-16921|-40803

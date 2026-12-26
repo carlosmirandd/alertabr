@@ -1,0 +1,31 @@
+Vila Laura|b|2162|-12970|-38488|14831
+Santa Laura|b|5219|-15619|-55990|4965
+Laurão|b|1064|-3730|-40987|5233
+Lauritzen|b|1293|-7212|-35880|2701
+Laudelino Freire|b|1784|-10912|-37677|3664
+Laura Moreira|b|138|2804|-60789|1965
+Laura Vicuña|b|112|-5813|-61286|978
+Laurentino Antônio de Faria|b|3130|-20337|-41643|214
+Lauro Pamplona|b|4314|-27280|-49715|252
+Lauro Sodré|d|195|-847|-47883
+Lauro Penteado|d|3400|-21514|-50456
+Comunidade Lauro Sodré|p|93|-3857|-62591
+Lau Mello|p|4401|-27120|-50737
+Laura Velha|p|1964|-11459|-42457
+Jardim Laura|n|3376|-23178|-46769
+Residencial Laura Bandeira de Melo|n|1585|-7923|-35155
+Lauro Sodré|i|83|-4401|-69934
+Nova Laudicéia|q|207|-1655|-47336
+Laura Vicunha|i|5280|-15403|-53866
+Lau Rau|i|145|3642|-59830
+Santa Laura|i|5300|-10606|-51180
+Santa Laura|o|3544|-23339|-46006
+Laurinda|l|1529|-7990|-35859
+Laureano 1|o|1488|-7768|-35602
+Laureano 2|o|1488|-7763|-35599
+Santa Laura|o|4050|-23845|-50307
+Laura Muquém|o|1063|-3829|-39590
+Sítio Laus|o|1510|-7799|-35724
+Laurindo|o|560|-4614|-45445
+Laurentino|o|2528|-16777|-40604
+Vila Laudiceia|o|2953|-19550|-42025

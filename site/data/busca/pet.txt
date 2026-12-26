@@ -1,0 +1,57 @@
+Petrópolis|b|111|-3108|-59993|42928
+Petrópolis|b|4931|-30042|-51184|37613
+Petrópolis|b|1696|-9605|-35757|26273
+Nova Petrópolis|b|3811|-23708|-46540|25585
+Petrópolis|b|4447|-26348|-48831|14752
+Petrópolis|b|5316|-15597|-56164|11903
+Petrópolis|b|1509|-8297|-35975|7863
+Jardim Petrópolis|b|1696|-9596|-35742|5011
+Petrópolis|b|1163|-5785|-35198|5401
+Petrovale|b|2315|-19994|-44122|6415
+Petrópolis|b|2315|-19971|-44179|5721
+Petrópolis|b|2309|-20013|-44030|2820
+Petrópolis|b|4102|-23336|-51157|4575
+Petrópolis|b|4701|-29165|-51151|3774
+Petrópolis|b|4451|-27808|-50345|4633
+Petrópolis|b|4892|-29673|-51155|3592
+Petecas e Residenciais Petecas 1, 2, 3 e 4|b|830|-4255|-41756|5225
+Jardim Petrópolis|b|5219|-15618|-56073|1998
+Petrópolis|b|4379|-27223|-52049|2476
+Petrópolis|b|5047|-29652|-50772|2850
+Petrópolis|b|5080|-28512|-50946|2397
+Petit Vilage|b|4753|-27656|-52257|1872
+Nova Petrópolis|b|4032|-26090|-53067|1070
+Vila Petrópolis|b|2309|-20014|-44029|297
+Jardim Petrópolis|b|5250|-14719|-56313|1688
+Petrópolis|b|3049|-19564|-42686|896
+Petrópolis II|b|4730|-28636|-53580|898
+Vila da Petrobrás|b|3175|-23004|-44231|598
+Peterlongo|b|4780|-29263|-51533|1028
+Petrópolis|b|1075|-6446|-36640|1330
+Petrópolis|b|4984|-27844|-53782|1200
+Petrolino Malaco de Souza (Seu Teté)|b|1554|-7991|-36501|877
+Petrópolis|b|2737|-18864|-48870|557
+Jardim Petrópolis|b|189|-8263|-49280|276
+Petrópolis I|b|4730|-28647|-53581|209
+Nova Petrópolis|d|4446|-27113|-51603
+Petim|d|1917|-12683|-39250
+Petúnia|d|2767|-21010|-46399
+Vila Petrópolis|p|16|-9884|-64650
+Petrolina|p|539|-5265|-47734
+Vila Petrolina do Norte|p|141|1562|-60989
+Jardim Petrópolis|n|3411|-23651|-46955
+Condomínio Petrópolis|n|3521|-23755|-46859
+Parque Petrópolis|n|3587|-23374|-46614
+Parque Petrópolis Paulista|n|3587|-23386|-46628
+Parque Petrópolis Paulista 1º Seção|n|3587|-23400|-46636
+Parque Petrópolis Paulista 8º Seção|n|3587|-23378|-46605
+Petytawa|i|231|-4568|-49815
+Petronilha|n|3310|-22578|-47113
+Loteamento Petrópolis|n|1597|-8129|-35866
+Petrônio|a|324|-5689|-48028
+Petin|o|4793|-30194|-51397
+Bairro Petronilo|o|665|-4307|-45260
+Fazenda Petrov|o|2345|-17532|-45297
+Petrolândia|o|1869|-16047|-39146
+Sítio Petrópolis|o|1682|-9005|-35882
+Centro dos Petes|o|645|-5206|-43986

@@ -1,0 +1,60 @@
+Cidade Industrial de Curitiba|b|4005|-25499|-49337|172510
+Independência|b|3811|-23703|-46582|22784
+Distrito Industrial II|b|111|-3036|-59888|12591
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Industrial|b|1754|-10895|-37052|16256
+Industrial Autonomistas|b|3654|-23537|-46766|14571
+Indústrias|b|1337|-7188|-34920|12585
+Independência|b|3871|-23038|-45585|16011
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Independência|b|2309|-20020|-44030|7325
+Jardim Industriário|b|5219|-15653|-55977|10860
+Independência|b|4931|-30028|-51213|6885
+Distrito Industrial do Jatobá|b|2309|-20006|-44026|4905
+Indianópolis|b|1509|-8292|-35956|8928
+Industrial Anhanguera|b|3654|-23483|-46776|6807
+Núcleo Industrial|b|5122|-20494|-54728|5785
+Industrial|b|4046|-25354|-51493|9930
+Cidade Industrial II|b|4102|-23301|-51109|6601
+Vila Industrial|b|3700|-22683|-47673|6822
+Vila Independência|b|3700|-22721|-47629|6299
+Parque Industrial|b|3560|-23158|-47005|5941
+Vila Industrial|b|3191|-21717|-41293|5507
+Distrito Industrial|b|882|-5148|-42800|4307
+Distrito Industrial I|b|111|-3122|-59963|3088
+Vila Industrial|b|4290|-24707|-53745|7788
+Distrito Industrial do Ceará|b|994|-3858|-38601|6499
+Indaiá|b|2309|-19866|-43953|2891
+Vila Independência|b|3113|-20336|-40407|5452
+Jardim Independente I|b|158|-3217|-52229|7263
+Distrito Industrial|b|2239|-14811|-40814|4685
+Vila Independência I|b|2309|-20017|-44026|2457
+Parque das Indústrias|b|2315|-19956|-44176|4183
+Distrito Industrial|b|1337|-7187|-34908|3147
+Industrial Remédios|b|3654|-23521|-46758|3081
+Distrito Industrial Diper|b|1495|-8269|-35030|4071
+Jardim Independente II|b|158|-3250|-52240|4659
+Industrial Tamandaré|b|4949|-32112|-52128|4109
+Jardim Independência|b|3836|-23963|-46371|3367
+Distrito Industrial|b|2044|-9464|-40490|3685
+Indaiá|b|3338|-23808|-46052|5707
+Distrito Industrial|b|1293|-7263|-35890|2857
+Industrial Mazzei|b|3654|-23498|-46779|2370
+Industrial|b|2663|-21732|-43393|2578
+Industrial|b|4892|-29718|-51133|3441
+Independência|b|4991|-30322|-54323|5479
+Distrito Industrial|b|1590|-9399|-40531|2708
+Independência|b|3112|-20851|-41106|3288
+Industrial I|b|4369|-26170|-50413|4844
+Independência|b|4130|-25302|-54115|4686
+Industrial Miguel de Luca|b|3077|-21590|-45454|3363
+Industrial|b|16|-8738|-63885|2132
+Independente|b|171|-1353|-48251|4296
+Industrial|b|4768|-29226|-51325|4140
+Indústrias Leves|b|4102|-23285|-51135|1873
+Bairro das Indústrias II|b|2309|-19959|-44000|1119
+Indianópolis|b|5058|-30011|-50174|4169
+Industrial|b|4032|-26088|-53040|3336
+Independência|b|1636|-7509|-35310|4068
+Vila Independência|b|3182|-22560|-44180|2511
+Independência|b|4969|-29696|-52445|2605

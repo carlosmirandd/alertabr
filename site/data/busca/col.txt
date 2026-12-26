@@ -1,0 +1,411 @@
+Colônia Terra Nova|b|111|-3010|-60017|71513
+Colégio|b|3242|-22840|-43336|26358
+Colônia Santo Antônio|b|111|-3037|-60013|21387
+Colubandê|b|3247|-22839|-43018|27997
+Colônia Antônio Aleixo|b|111|-3102|-59904|20178
+Parque Colúmbia|b|3242|-22814|-43342|8222
+Colina de Laranjeiras|b|3166|-20188|-40261|18487
+Colônia Dona Luíza|b|4186|-25137|-50177|18518
+Colônia Oliveira Machado|b|111|-3151|-60000|9330
+Colégio Batista|b|2309|-19909|-43936|9087
+Colônia|b|3560|-23178|-46848|11930
+Cidade dos Colibris|b|1337|-7162|-34848|8103
+Coliseu|b|4102|-23287|-51181|9167
+Colorado|b|882|-5096|-42735|7088
+Colônia do Marçal|b|2973|-21101|-44226|13101
+Colônia Santo Antônio|b|3182|-22538|-44223|8535
+Colina|b|4793|-30124|-51340|10662
+Jardim do Colégio|b|3434|-23656|-46819|7095
+Colônia|b|3753|-23701|-46406|8627
+Coloninha|b|4398|-27590|-48593|4517
+Colinas de Periperi|b|2162|-12871|-38462|2485
+Colônia Rio Grande|b|4261|-25561|-49222|4474
+Jardim Colorado|b|3173|-20362|-40317|3845
+Novo Colorado|b|5219|-15568|-56117|3126
+Coloninha|b|4329|-28936|-49470|6745
+Jardim Colégio de Passos|b|2802|-20722|-46583|5609
+Colonial|b|4548|-26235|-49416|5955
+Columbia|b|3115|-19526|-40699|4855
+Colônia Santana|b|4559|-27585|-48714|3505
+Coloninha|b|4406|-26928|-48970|5162
+Columbia City|b|4793|-30124|-51368|4211
+Colatina Velha|b|3115|-19524|-40616|3373
+Colina|b|3252|-22838|-42061|3010
+Colônia|b|3203|-22738|-42827|2160
+Colônia|b|102|-3143|-58453|2426
+Colina da Serra|b|3166|-20119|-40319|1305
+Colinos|b|5180|-20794|-51695|2103
+Colônia|b|83|-4387|-70032|3038
+Colônia Vinte de Setembro|b|5048|-29784|-51866|3494
+Colônia Penal|b|4709|-29947|-51598|3077
+Colegial/Vila Grambery/Fime/Eurípedes Lázaro|b|5508|-17304|-48288|2946
+Colina II|b|5259|-13830|-56095|2292
+Colina|b|3108|-18763|-40894|2595
+Colônia da Ribeira|b|112|-5819|-61300|2185
+Nova Colatina|b|3105|-19571|-40185|1770
+Colonial|b|4385|-28646|-49445|1321
+Alto da Colina|b|2804|-18574|-46490|1408
+Dos Colibris|b|1062|-6005|-40300|1911
+Jardim da Colina|b|4010|-25729|-53067|2108
+Alto da Colina|b|5259|-13832|-56089|1845
+Colonial|b|1|-9901|-63021|1541
+Colatto|b|4601|-26875|-52394|1756
+Colina Nossa Senhora das Graças|b|4064|-25457|-50655|1620
+Colônia Faria|b|3990|-25358|-49135|975
+Colégio Agrícola|b|4328|-26395|-48735|1600
+Colônia São Sebastião|b|126|-3465|-68925|1768
+Colina|b|3139|-19393|-40072|958
+Parque Residencial Colina das Estrelas|b|3870|-23369|-47796|1048
+Residencial Colina do Sol|b|3393|-21115|-48959|1010
+Colinas|b|158|-3188|-52194|888
+Colônia Ventura|b|131|-3356|-64715|1047
+Colina Verde|b|3870|-23341|-47826|822
+Colina Verde|b|3|-11415|-61406|890
+Parque das Colinas|b|3056|-21715|-45270|888
+Colinas Do Paraíso|b|3352|-22855|-48436|667
+Colina Park II|b|11|-10853|-61953|673
+Colibri|b|4379|-27278|-52084|735
+Colina Park|b|11|-10858|-61954|595
+Jardim Colibri|b|3434|-23618|-46860|458
+Coloninha|b|4485|-28357|-49305|964
+Colina|b|2762|-19758|-43032|1082
+Colonia Antonio Prado|b|3990|-25312|-49247|412
+Colinas|b|237|-3838|-50638|723
+Colinas|b|1014|-5545|-40778|826
+Colibri|b|829|-3935|-41716|770
+Colonial|b|4807|-28370|-53911|473
+Colina Nova Boituva|b|3345|-23268|-47663|477
+Colina da Lagoa|b|4836|-28214|-51531|622
+Alto da Colina|b|4237|-25826|-53477|783
+Colina|b|3230|-22520|-43999|636
+Coletivo|b|3187|-22575|-42729|468
+Coloninha|b|4355|-28278|-49159|549
+Colina de Flores|b|4773|-29035|-51173|501
+Colinas|b|1038|-5842|-40708|565
+Alto da Colina|b|4010|-25746|-53061|399
+Colina do Prado|b|4622|-28862|-51295|615
+Colinas|b|4379|-27210|-52000|312
+Colônia|b|127|-2556|-57877|620
+Colina Verde|b|4823|-29615|-51154|485
+Colina Verde|b|4386|-26887|-53163|581
+Colina Verde|b|4229|-25781|-53313|456
+Colina|b|3100|-20757|-41537|350
+Coletora|b|4455|-28413|-49404|389
+Coloninha Zilli|b|4385|-28649|-49402|141
+Colina|b|3607|-20837|-49497|209
+Colina do Sol|b|4401|-27039|-50936|264
+Colina Verde|b|5294|-10845|-61456|541
+Colinas Verdes|b|4762|-29639|-51180|191
+Colina|b|4944|-28748|-53094|315
+Collovini|b|4629|-30107|-51733|196
+Colégio Naval|b|3175|-23012|-44330|75
+Colina Verde|b|3922|-25930|-53489|155
+Alto da Colina|b|4351|-26737|-52398|180
+Colina|b|4594|-26859|-52155|165
+Colônia Murici|d|4261|-25595|-49127
+Nova Colina|d|11|-10791|-61693
+Colônia Rodrigo Silva|d|2304|-21257|-43807
+Colônia Municipal|d|4979|-28273|-54487
+Colônia São João|d|4730|-28690|-53288
+Colônia|d|3246|-21677|-41888
+Colombo|d|4794|-28910|-51870
+Núcleo Colonial Pio XII (São Gerônimo)|d|957|-4080|-38700
+Colônia dos Mineiros|d|5215|-13918|-60068
+Colônia|d|2227|-15264|-39146
+Colinaçu|d|5374|-14078|-48971
+Coloninha|d|4630|-29190|-52948
+Colorado do Norte|d|5258|-10444|-56098
+Colina|d|1019|-4155|-38940
+Colônia Padre Paulo|d|3914|-26100|-49309
+Colônia das Almas|d|4700|-28170|-54086
+Colina Verde|d|35|-10542|-63018
+Colônia Medeiros|d|4811|-27954|-54179
+Fazenda Colorado|d|4778|-28906|-53284
+Colônia Nova|d|4606|-31589|-54054
+Colônia Agrícola Jardins|p|5569|-16008|-47375
+Colônia|n|3829|-23850|-46697
+Colônia Marcelino|p|4261|-25785|-49239
+Colônia Z3|p|4916|-31698|-52156
+Colônia Velha|p|151|-1774|-48790
+Colônia Pereira|p|4164|-25688|-48573
+Colônia Rio das Pedras|p|4164|-25524|-48653
+Colônia Balbino Cunha|p|3970|-25524|-49553
+Colônia Oriente|p|239|-3047|-47771
+Colônia G3|p|612|-3744|-45370
+Colina do Atibaia|n|3375|-22822|-46932
+Coletivo Santa Alice|p|3256|-22710|-43654
+Colônia Ferreira Pena|p|259|-1256|-48060
+Colônia Landulfo Alves|p|1905|-12654|-38477
+Colônia Estancinha|p|1770|-11115|-37435
+Colônia Vertente|p|1770|-11188|-37469
+Colatina|p|153|-1985|-48072
+Colônia Progresso|p|196|-4350|-47696
+Colônia Santa Rosa|p|292|-1200|-46259
+Residencial Colinas|n|3824|-23224|-45792
+Residencial Colinas do Parahyba|n|3824|-23096|-45826
+Colônia 2|p|1613|-8648|-36423
+Columbi|p|599|-5166|-44455
+Colônia Nova|p|2107|-17987|-39740
+Colônia Rio Bonito|p|1489|-8478|-35678
+Coloninha|p|657|-1619|-45427
+Colônia Santa Amélia|p|657|-1693|-45596
+Colônia do Prata|p|203|-1307|-47605
+Residencial Colina Azul / Núcleo da Esperança / Santa Inês|n|3823|-20867|-49397
+Colônia Sapé|p|1781|-10968|-37422
+Colônia Tejupeba|p|1781|-11080|-37289
+Colônia|p|4555|-27338|-48906
+Colônia Roberto Santos|p|1991|-11625|-38349
+Vila Colegin|p|5480|-14705|-47922
+Condomínio Colinas de Piracicaba|n|3700|-22664|-47787
+Colônia Lima|p|4110|-25737|-49301
+Colônia Santa Cruz|q|4186|-25276|-50134
+Sítio Colônia Agrícola|p|1683|-9559|-36640
+Núcleo Colonial do Incra|p|2030|-13776|-39185
+Residencial Colinas do Engenho|n|3570|-22567|-47473
+Colônia do Castanheira|p|227|-2250|-46915
+Colinas de Cotia|n|3411|-23630|-46910
+Colônia Guajará|p|180|-2270|-46569
+Colônia São Paulo|p|1756|-10766|-37288
+Jardim Colônia|n|3544|-23317|-45923
+Colônia Cristinápolis|p|1767|-11503|-37713
+Colônia Boa Vista|p|1777|-11441|-37531
+Colônia Retiro|p|1777|-11520|-37586
+Colônia Sergipe|p|1777|-11473|-37608
+Colônia 1|p|1559|-8650|-36422
+Colônia|p|2164|-9753|-38260
+Colônia Cachoeira|n|4046|-25581|-51514
+Colônia Jordãozinho|n|4046|-25534|-51505
+Colônia Samambaia|n|4046|-25523|-51540
+Colônia Socorro|n|4046|-25564|-51558
+Colônia Conceição|p|5156|-20822|-55801
+Colônia Nova|n|151|-1747|-48742
+Colônia Agrícola de Punaú|p|1172|-5352|-35422
+Colônia Rebouças|n|3970|-25461|-49432
+Colônia São João|n|3970|-25369|-49475
+Colônia Sucupira|p|1755|-11318|-37599
+Colonia do CDI|q|168|-1571|-48604
+Colinas de São Pedro|n|3843|-21158|-47949
+Condomínio Colina das Estrelas|n|3870|-23372|-47798
+Colônia|n|1954|-16372|-39651
+Colônia Miranda|n|1817|-11010|-37240
+Colônia Militar|p|482|-1800|-46227
+Colônia Treze|n|1784|-10985|-37553
+Colônia|i|475|-5661|-45483
+Núcleo Colonial Aliança do Gurguéia|p|727|-8090|-43778
+Colina|n|3832|-23639|-47111
+Colônia Santa Fé|n|3056|-21661|-45219
+Colina de Ibiúna|n|3492|-23646|-47185
+Chácara Colinas da Mantiqueira|n|3415|-22545|-45011
+Colinas de Inhandjara|n|3540|-23133|-47061
+Jardim Colina I|n|3622|-22920|-47274
+Jardim Colina II|n|3622|-22915|-47277
+Jardim Colorado|n|3622|-22942|-47250
+Colônia Entre Rios|n|1770|-11131|-37401
+Colina do Castelo|n|3547|-22721|-46972
+Colombo|q|541|-3389|-44497
+Nova Colônia|n|185|-1699|-47108
+Colina da Castelo - Fazenda Alvorada|n|3720|-23320|-47576
+Colônia Nova|i|5111|-20224|-56026
+Colônia São Miguel|q|5152|-21249|-55645
+Colônia|n|1821|-10754|-37802
+Nova Colônia|i|9|-10963|-65106
+Colegio|q|2340|-20267|-44058
+Colombo|i|59|-8813|-71072
+Conjunto Residencial Colinas do Arizona|n|1681|-9896|-36822
+Colônia|q|1911|-11237|-40108
+Colônia|i|87|-4040|-58969
+Colégio Velho|n|3299|-23545|-47581
+Condomínio Colinas de Santa Izabel|n|3760|-22780|-47538
+Colônia de Pescadores Tabatinga 2|i|124|-3232|-69350
+Colorau|i|1641|-8587|-37290
+Colônia dos Pescadores|n|3423|-22574|-48314
+Residencial Colinas|n|3297|-23504|-47006
+Colina|n|2676|-21976|-45334
+Colônia|i|130|-5897|-64641
+Colônia Volta da Franca|i|120|-8091|-67266
+Colinas|n|3667|-23364|-45703
+Colibris 1, 2 e 3 - Sítio Sonia|n|3280|-23502|-47306
+Colorado|i|45|-12237|-62650
+Colina|i|5202|-14472|-53401
+Coloudo Ramos|q|2140|-11265|-41973
+Colônia Agrícola Buriti Vermelho|o|5569|-15902|-47409
+Colônia Agrícola Ponte Alta|o|5569|-15994|-48107
+Colônia Espiritual Esperança|o|5569|-15741|-47676
+Colônia do Formoso|n|1936|-13562|-44306
+Colonia|q|569|-2052|-44781
+Nova Colina|q|1876|-12817|-41719
+Assentamento Colonia Conceicao|i|5156|-20917|-55816
+Colodianos|q|4869|-30995|-50823
+Colonia|i|75|-3358|-68052
+Parque das Colinas|l|2663|-21818|-43294
+Recanto Colina de Porangaba|n|3719|-23138|-48100
+Núcleo Colonial Mombuca|n|3480|-21546|-47957
+Colônia Ailton|i|68|-9598|-70756
+Colônia Gildo|i|68|-9454|-70599
+Colônia União|i|68|-9371|-70483
+Colônia|q|503|-2208|-44830
+Colonização II|n|2766|-15779|-43280
+Colônia dos Pescadores|n|3292|-22941|-48140
+Colônia São José|a|1770|-11153|-37440
+Colônia Itapuã|u|5090|-30353|-51003
+Jardim Colina|o|3811|-23802|-46443
+Colônia de São Firmino|n|2522|-21573|-43524
+Colônia do Paiol|q|2316|-21591|-43723
+Colônia|q|2316|-21606|-43760
+Colorado|n|2418|-21653|-43252
+Colônia Coroados|o|4102|-23447|-51177
+Colônia de Pescadores Boa Vitória|o|16|-8174|-63342
+Colônia Mineira|n|4076|-23550|-52110
+Colônia Potiritá|l|239|-2983|-47787
+Colônia do Lago - Usina São Luiz|u|3657|-22945|-49766
+Colônia Trindade|o|4186|-25067|-50356
+Colônia Pires|o|3980|-25329|-53469
+Colônia Pena|o|4970|-29871|-53804
+Nova Colina|a|306|529|-51341
+Colônia Nova|o|3759|-22339|-47493
+Colonial 61|o|3223|-22299|-42423
+Colônia do INCRA|a|2005|-13064|-41110
+Colônia Nova I|o|151|-1774|-48721
+Colônia da Usina Santa Maria|u|3397|-23168|-47785
+Colmeia|o|3694|-22861|-45461
+Colônia Johannesdorf|l|4094|-25739|-49767
+Colônia Agrícola|o|2804|-18592|-46307
+Colônia Santo Isidoro|a|1788|-10670|-37305
+Colônia Maria Luiza|o|4164|-25653|-48581
+Colônia Campina|o|3970|-25513|-49524
+Colônia|o|941|-7186|-39581
+Fazenda Colorado|o|3304|-22279|-47423
+Colônia Santa Maria|o|4181|-25531|-49045
+Columinjuba|o|995|-3970|-38719
+Colônia Granja Kuwana|o|3657|-23041|-49863
+Colônia Boa Vista|o|57|-7727|-72645
+Colinas de Avaré|o|3318|-23031|-48866
+Colônia do José Teodoro|o|2973|-21072|-44269
+Alto da Colonia|o|3523|-23721|-48910
+Bairro do Colégio|o|3523|-24005|-48734
+Colégio|o|3492|-23714|-47311
+Colônia Estancinha|l|1812|-11109|-37437
+Colônia Bela Vista|o|1770|-11171|-37371
+Colônia da Usina Santa Helena|o|2851|-20466|-42879
+Colina Primavera|o|3238|-22696|-42560
+Colorado|a|419|-6504|-48129
+Colônia da Fazenda Palmeiras|u|3506|-23030|-49569
+Colônia Fazenda Guacho|o|3786|-22813|-49373
+Colônia Joannesdorf|o|4094|-25701|-49782
+Colônia São Marcos 1|o|4094|-25721|-49706
+Colônia São Marcos 2|o|4094|-25727|-49712
+Colônia Fabiana|o|1821|-10843|-37824
+Colônia Valadares|o|1821|-10771|-37793
+Colônia Fortalezinha|u|3863|-21491|-46817
+Colônia Cachoeira|o|4263|-25901|-50454
+Colônia Iguaçu|o|4263|-25895|-50432
+Colônia Nova 2|o|2107|-17992|-39714
+Colônia (RJ-192)|o|3246|-21669|-41843
+Fazenda Colina|o|3552|-23101|-46789
+Colônia da Estrada do Rio Morto|o|3645|-21506|-49263
+Colônia da Fazenda Antinha|o|3645|-21440|-49451
+Sítio Colina|o|1489|-8433|-35578
+Colônia São José|o|657|-1888|-45651
+Povoado Colonia da Paz|o|657|-1838|-45454
+Colônia Riachinho|o|1781|-11027|-37397
+Colonos|o|2027|-10687|-39705
+Colônia Nova|o|1991|-11609|-38339
+Colônia Velha|o|1991|-11618|-38347
+Colônia Maciel|o|4159|-25432|-50142
+Colônia Papagaios Novos|o|4159|-25392|-50106
+Colônia Witmarsum I|o|4159|-25428|-49821
+Colônia Witmarsum II|o|4159|-25425|-49827
+Colônia da Antiga Usina São Vicente|o|3708|-21049|-48158
+Colônia da Fazenda Pau D'Alho|o|3708|-20964|-48327
+Colônia da Fazenda Três Barras|o|3708|-20985|-48200
+Colônia da Usina Guarani|o|3708|-21006|-48285
+Colônia da Usina Pitangueiras|o|3708|-21053|-48267
+Colônia dos Coqueiros|o|1952|-11908|-37753
+Colônia Pereira|o|4187|-25688|-48572
+Colônia|o|1523|-7576|-39749
+Sítio Colônia 1|o|1523|-7556|-39739
+Sítio Colônia 2|o|1523|-7546|-39743
+Colônia Tanque|o|2021|-11317|-38163
+Colina|o|1299|-6264|-37685
+Sítio Colheira|o|1532|-8032|-35290
+Colônia Fazenda Prudente do Morro|o|3390|-21827|-47180
+Colônia de Pescadores|o|2844|-19562|-45005
+Colônia da Usina Londra|o|3516|-23530|-48940
+Colônia Augusta Vitória|o|4154|-24264|-50851
+Sítio Colônia|o|1683|-9556|-36650
+Colônia|o|1581|-8698|-36097
+Coluna|o|489|-5624|-43760
+Colônia Nova|o|2110|-11573|-38373
+Colônia Iracema|o|3512|-22550|-47504
+Colônia Monge|o|4955|-29681|-50514
+Colônia|o|2116|-13583|-42104
+Colônia de Pescadores Beira Rio Foz do Rio Amambaí|o|5143|-23320|-53844
+Colônia de Pescadores Beira Rio Foz do Rio Amambaí II|o|5143|-23318|-53844
+Colônia Steltempool 1|o|3669|-23471|-48898
+Colônia Steltempool 2|o|3669|-23472|-48901
+Colônia Passa Ruim I|o|4495|-26361|-50115
+Colônia Passa Ruim II|o|4495|-26357|-50112
+Colônia Passa Ruim III|o|4495|-26368|-50124
+Colônia Passa Ruim IV|o|4495|-26359|-50113
+Colônia da Floresta I|o|4495|-26419|-50248
+Colônia da Floresta II|o|4495|-26391|-50227
+Sítio Colônia|o|1058|-5827|-39062
+Colono|o|4289|-25905|-49145
+Colônia Boqueirão|o|1808|-10965|-37891
+Colônia Boa Vista|o|2191|-11518|-38636
+Colônia Maria|o|1793|-10324|-36623
+Colônia 2|o|1559|-8646|-36405
+Colônia 3|o|1559|-8651|-36410
+Coletoria Velha|o|4539|-26874|-50416
+Colônia da Fazenda Buriti|o|3683|-20216|-47586
+Colina|o|2617|-22301|-44789
+Colônia João de Abreu|o|2333|-21685|-46437
+Colina|o|1863|-11774|-42035
+Colônia Adelaide|o|4061|-25097|-50490
+Colônia Scheifer|o|4061|-25071|-50399
+Colheres|o|684|-8586|-45089
+Colina Verde|o|3158|-20117|-40468
+Colônia da Fazenda Bela Vista|o|3506|-23094|-49649
+Colônia da Fazenda Santa Helena|o|3506|-23065|-49563
+Colônia da Fazenda Triunfo|o|3506|-23063|-49666
+Colônia|o|2155|-13714|-41593
+Colônia Farias Borges|o|3951|-25226|-49052
+Colônia Café Velho|o|3835|-21404|-47697
+Coletivo|o|1939|-11790|-44367
+Colodino|o|2894|-18173|-43165
+Colônia Bocaiuval|o|5165|-21683|-57870
+Colônia|o|2059|-14631|-42489
+Colônia|o|1882|-12063|-42571
+Colônia Fazenda Santa Maria|o|3863|-21421|-46731
+Colônia Fazenda São José|o|3863|-21428|-46751
+Colônia da Usina Itaiquara|o|3863|-21476|-46807
+Coloninha|o|2366|-21101|-45876
+Bairro Colorado|o|2479|-19980|-47818
+Colônia Bateia|o|2026|-13516|-40102
+Colinas Verdes|o|3497|-23186|-46163
+Colônia de Pescadores Torres|o|603|-3296|-44000
+Colina dos Crentes|o|2157|-13112|-42276
+Colônia da Fazenda Imbé|o|2431|-21051|-46227
+Colônia Escada|o|4433|-26291|-50789
+Colônia|o|1854|-15267|-39354
+Fazenda Colina Sul|o|1709|-9026|-35569
+Colônia Nove|o|4283|-25245|-50553
+Colônia Santa Inês|o|2859|-21197|-44109
+Colônia Mousquer|o|4750|-28389|-54342
+Colônia do Gil|o|2384|-20215|-42247
+Colônia Nova|o|5067|-27511|-52988
+Colônia Santana|o|3969|-25911|-49661
+Colônia de Pescadores Z22|o|4815|-27220|-53308
+Colônia Ruthes|o|4465|-26452|-50314
+Colosso|o|3250|-21395|-42009
+Colina|o|1534|-7896|-39693
+Colônia Fazenda Brasília|o|2994|-19938|-42572
+Colônia Fazenda Lajão|o|2994|-19993|-42536
+Colonização Banavit|o|2766|-15695|-43301
+Colonização Ceará|o|2766|-15734|-43265
+Colônia Capela da Buena|o|4867|-31710|-52647
+Colônia Santo Antônio|o|4618|-30879|-52159
+Colônia|o|2777|-19712|-44698
+Colônia de Pescadores|o|4781|-28311|-55688
+Recanto dos Colibris|o|2250|-20109|-48127
+Colônia|o|2948|-19203|-43263

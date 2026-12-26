@@ -1,0 +1,6 @@
+Corveta|b|4328|-26485|-48828|270
+Corvoada|p|1381|-7247|-35124
+Vila dos Corvos|q|4839|-30643|-53987
+Corvo Branco|o|3291|-23541|-48403
+Corvo Branco 1|o|3974|-25549|-52077
+Corvo Branco 2|o|3974|-25551|-52069

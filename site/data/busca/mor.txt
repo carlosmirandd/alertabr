@@ -1,0 +1,60 @@
+Morros|b|3479|-23424|-46523|40888
+Morada da Serra|b|5219|-15563|-56043|44649
+Morro Santana|b|4931|-30044|-51124|21640
+Moreninha|b|5122|-20555|-54574|24494
+Morumbi|b|3067|-18915|-48186|25898
+Morrinhos|b|3478|-23965|-46251|34633
+Morumbi|b|4030|-25523|-54535|33701
+Moradas da Lagoa|b|2162|-12850|-38450|11849
+Morro da Liberdade|b|111|-3139|-60001|11761
+Morumbi|b|3066|-19758|-47988|17900
+Morada de Laranjeiras|b|3166|-20195|-40222|14438
+Morro do Meio|b|4447|-26325|-48911|12023
+Morro da Conceição|b|1596|-8020|-34914|8217
+Morretes|b|4437|-27125|-48621|22167
+Morro Branco|b|3531|-23495|-46348|11618
+Morada do Ouro|b|5219|-15572|-56059|9175
+Morumbi|b|3700|-22735|-47619|9526
+Morumbi|b|3980|-24937|-53400|10071
+Praia do Morro|b|3125|-20651|-40480|13083
+Morro Alto|b|4046|-25376|-51446|11116
+Morada da Barra|b|3173|-20435|-40376|7276
+Morro São Bento|b|3809|-23937|-46339|7552
+Morro Nova Cintra|b|3809|-23946|-46353|7405
+Morros|b|882|-5029|-42756|5470
+Morro do Castro|b|3247|-22863|-43065|4956
+Morada do Sol|b|882|-5070|-42766|4402
+Morada Nova|b|882|-5124|-42790|4215
+Morada de Santa Fé|b|3113|-20350|-40387|5237
+Morada da Colina|b|3067|-18942|-48280|3547
+Morada Nova|b|2626|-20096|-44588|6403
+Morro José Menino|b|3809|-23963|-46356|3731
+Morato|b|3700|-22735|-47681|3655
+Morada Nova|b|2805|-18962|-46992|6237
+Morro das Pedras|b|4398|-27712|-48506|3222
+Morro da Esperança|b|882|-5071|-42807|2767
+Morro do Bom Jesus|b|1509|-8285|-35977|3596
+Morro da Glória|b|2663|-21750|-43354|3040
+Morro do Estado|b|3222|-22899|-43120|3111
+Morada das Palmeiras|b|303|83|-51088|2946
+Morada do vale|b|2456|-19515|-42605|4965
+Morro do Espelho|b|5004|-29777|-51139|3657
+Moreira|b|3607|-20809|-49517|5522
+Morada do Vale|b|2558|-18839|-41962|3336
+Jardim Morada do Sol|b|5309|-14623|-57518|4331
+Morro Grande|b|3368|-23378|-46695|4578
+Morro do Carmo|b|3175|-23003|-44315|3487
+Morro Santa Maria|b|3809|-23938|-46358|2501
+Morro Penha|b|3809|-23932|-46343|2342
+Morada do Sol|b|109|-3281|-60640|3706
+Morumbi|b|3677|-22772|-47143|3389
+Morro da Caixa D'água|b|3175|-23003|-44320|2820
+Moropóia|b|633|-2550|-44063|2460
+Jardim dos Moraes|b|3434|-23659|-46821|2405
+Morro do Milagre|b|3252|-22826|-42081|3226
+Morro Estevão|b|4385|-28736|-49359|2362
+Morro do Imperador|b|2663|-21762|-43364|1630
+Morrotes|b|4587|-28481|-49028|2811
+Morro Pacheco|b|3809|-23933|-46339|1776
+Morro|b|1377|-7028|-37295|2803
+Morro Dourado|b|921|-7475|-38978|3559

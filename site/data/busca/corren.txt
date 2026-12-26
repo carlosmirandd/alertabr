@@ -1,0 +1,39 @@
+Correnteza|b|109|-3306|-60610|4241
+Corrente|b|1051|-4037|-40866|1455
+Nova Corrente|b|731|-10432|-45181|1548
+Correnteza|b|821|-8144|-41151|462
+Correntinho|d|2561|-18670|-42775
+Corrente|d|986|-7668|-39154
+Correntezas|d|3257|-22474|-42391
+Corrente|p|608|-2942|-44258
+Corrente|p|207|-1851|-47207
+Correnteza|i|102|-3139|-58856
+Vila Corrente|p|330|-7211|-47902
+Corrente dos Matões / Tamboril|i|697|-9150|-44730
+Corrente|q|497|-3548|-44120
+Corrente|i|1507|-8425|-38742
+Correnteza|o|3191|-21298|-41319
+Correnteza (Parte Norte)|o|3191|-21964|-41200
+Correnteza (Parte Sul)|o|3191|-21980|-41193
+Correntinho|o|913|-7342|-39368
+Correntinho I|o|913|-7337|-39365
+Sítio Correntinho|o|913|-7344|-39364
+Sítio Correntinho I|o|913|-7345|-39365
+Sítio Correntinho II|o|913|-7345|-39368
+Corrente|o|830|-4410|-41663
+Corrente|o|510|-5988|-44220
+Sítio Correntes 1|o|1488|-7796|-35555
+Sítio Correntes 2|o|1488|-7797|-35554
+Sítio Correntes 3|o|1488|-7799|-35556
+Corrente|o|808|-7007|-42298
+Corrente|o|486|-3586|-42884
+Corrente Canoa|o|2561|-18690|-42819
+Correnteza|o|2206|-9451|-40735
+Correntão|o|3884|-21415|-51495
+Correntinho|o|2903|-18626|-43149
+Correntinho Floresta|o|2903|-18549|-43095
+Correntinho Vila Esperança|o|2903|-18609|-43146
+Corrente|o|814|-6004|-43043
+Corrente|o|5132|-20522|-55383
+Corrente|o|2920|-19501|-43090
+Corrente das Flores|o|788|-8262|-43881

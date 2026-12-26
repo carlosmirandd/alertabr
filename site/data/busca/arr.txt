@@ -1,0 +1,169 @@
+Arruda|b|1596|-8025|-34890|12797
+Arroio da Manteiga|b|5004|-29727|-51185|22229
+Arraial do Retiro|b|2162|-12943|-38467|6758
+Arrastão|b|3247|-22880|-43003|5118
+Arruda|b|3990|-25314|-49230|7720
+Arroio Grande|b|4969|-29739|-52413|7008
+Arronches|b|994|-3864|-38579|2444
+Alto Arroio|b|4422|-28157|-48690|2984
+Arroio|b|4422|-28181|-48683|1333
+Arrudas|b|1026|-4101|-39230|1476
+Parque Arruda|b|3252|-22812|-42031|607
+Arroio do Rosa|b|4422|-28172|-48688|726
+Arrastão|b|3833|-23772|-45405|347
+Arrastão das Pedras|b|3202|-22793|-42221|371
+Arroio Grande|b|4516|-27256|-49948|300
+Arrozal|b|3314|-23103|-46664|131
+dos Arrozais|b|4704|-29657|-52937|231
+Arraial D'Ouro|b|4406|-26894|-48919|49
+Arroio Grande|d|4970|-29669|-53663
+Arroio do Só|d|4970|-29793|-53565
+Arraial D'Ajuda|d|2137|-16486|-39085
+Arroio Teixeira|d|4688|-29642|-49957
+Arrojado|d|991|-6666|-39014
+Arrozal|d|3231|-22600|-44037
+Arruda|d|5296|-14912|-56152
+Arroio Canoas|d|4637|-29388|-51566
+Arroio do Ouro|d|5083|-29362|-51216
+Arroio Grande|d|5030|-28641|-53014
+Arroio Bonito|d|4856|-29515|-52156
+Arroio dos Mengues|d|4741|-29349|-49849
+Arroio Mau|d|4913|-31873|-53730
+Arroio da Laje|d|4720|-29181|-52151
+Arraial|p|635|-2726|-44250
+Arraial dos Afonsos|p|2804|-18557|-46413
+Arrastapé|p|2120|-9530|-38301
+Lagoa do Arroz|p|918|-4546|-38114
+Arraial dos Montes|p|2683|-21567|-42590
+Sítio Arraial Velame|p|1004|-7210|-39205
+Arraial|p|972|-4566|-40788
+Arroz|p|656|-5199|-44629
+Arrojolândia|p|1938|-13731|-45398
+Lagoa do Arroz|p|1899|-9487|-43141
+Lagoa do Arroz|q|2239|-14771|-40916
+Arroz de Cima|p|1961|-10992|-45282
+Arraial do Castanheiro|p|179|-1684|-48008
+Arraial|p|2111|-12486|-42845
+Arraial|p|2116|-13419|-42241
+Sítio Arrombados|p|1562|-7932|-35308
+Arraial|p|1034|-4713|-41188
+Comunidade Arraial|p|1102|-5323|-36826
+Arroz|p|1242|-7506|-37626
+Arraial São Bento|p|3773|-22919|-47730
+Arrodiador|p|1792|-10317|-37008
+Arraias|p|607|-6028|-47381
+Arroz|p|1311|-6902|-35280
+Arroz|i|475|-5688|-45543
+Arroio-Guaçu|p|4131|-24394|-54247
+Arruda Câmara|p|1420|-6826|-37671
+Lagoa do Arroz|p|799|-9730|-43928
+Arrecifes|p|2053|-12285|-41058
+Arraial dos Crioulos|q|2280|-16864|-42060
+Arroz|q|664|-3637|-44850
+Arraial dos Burros|i|54|-10860|-69382
+Arraial|n|904|-4384|-38804
+Povoado Arraial|q|536|-2677|-44001
+Arrodiador|n|1753|-10311|-37014
+Arruda|q|906|-7196|-40260
+Arraial do Caeté|n|235|-1398|-47185
+Arrebenta|q|628|-2948|-44798
+Arruda|q|1047|-7196|-40264
+Arroz Cru|i|293|-3529|-51883
+Alto Arraia|i|139|2855|-60209
+Arroio Cora|i|5162|-23690|-55253
+Sítio dos Arrudas|i|520|-6190|-45356
+Arraias|q|326|-12925|-46951
+Arraial do Baú|q|2276|-19612|-42976
+Arraias|i|571|-6016|-47096
+Arrojado|q|1185|-6025|-37985
+Sítio Arrojado|q|1185|-5987|-38004
+Arraiá l Monte Alegre|i|554|-6031|-47109
+Bairro do Arraial|n|3882|-22836|-46647
+Arraial II|o|635|-2705|-44254
+Arrastão do Juca|a|613|-4663|-46220
+Arraial|o|303|1007|-50114
+Arraial dos Cunhas|o|4436|-26978|-48796
+Arroio do Meio|o|4970|-29697|-53659
+Arraial de Dentro|o|4949|-31980|-52247
+Arraial da Penha|o|1865|-12209|-44942
+Arraial Velho|o|2902|-19924|-43818
+Arroio do Itapitocai|o|5079|-29893|-57235
+Arredores do Assentamento Santa Clara|o|450|-5037|-46982
+Arraial do Lago|o|2626|-20133|-44517
+Lagoa do Arroz|o|1883|-14145|-41661
+Arraial Canoas|o|3609|-21427|-46976
+Arraial de Baixo|o|992|-5079|-38071
+Arroios|o|4369|-26279|-50351
+Arrodeio|o|1860|-10812|-43277
+Arrasta Couro|o|2683|-21496|-42534
+Sitio Arrancação|o|1613|-8427|-36495
+Arraial dos Perdizes|o|2740|-18722|-47420
+Arrecife|o|2060|-14014|-42028
+Povoado Arroz|o|548|-4524|-45163
+Arroio da Madeira|o|4981|-29809|-50578
+Arroio da Cruz|o|4263|-25917|-50220
+Arroz de Baixo|o|971|-4473|-40723
+Arraial Santo Antônio dos Paivas|o|2950|-21399|-43591
+Arrodeador|o|745|-3743|-42175
+Arruda|o|1779|-11320|-37727
+Arrojada|o|666|-3319|-45775
+Arraial|o|998|-3521|-40265
+Vila Arrozal|o|2639|-15157|-43671
+Lagoa do Arroz|o|808|-7007|-42066
+Arraial do Meio|o|1004|-7221|-39185
+Arraial do Meio I|o|1004|-7221|-39182
+Arraial do Meio II|o|1004|-7222|-39188
+Arraial do Meio III|o|1004|-7222|-39179
+Sítio Arraial de Cima|o|1004|-7220|-39209
+Lagoa do Arroz I|o|972|-4706|-40781
+Arraial|o|486|-3625|-42710
+Arraial|o|1013|-4863|-40547
+Lagoa do Arroz|o|2151|-13742|-42805
+Arroio Grande|o|4057|-25278|-50651
+Arraial|o|467|-3561|-44832
+Arroio Bonito|o|4179|-25963|-51704
+Arroz|o|1541|-8942|-37967
+Povoado Arrendamento|o|652|-4273|-43979
+Arranca|o|1469|-8724|-35438
+Arroio do Inhame|o|5000|-31845|-51958
+Arraial|o|2221|-10107|-39363
+Arroz|o|2971|-15818|-43888
+Arraias|o|304|-579|-51579
+Arroio da Cruz|o|4443|-28769|-49169
+Arroio Bonito|o|3986|-25873|-52349
+Arrepiada|o|1812|-11040|-37490
+Arranhento|o|1753|-10294|-37106
+Arroio da Bica|o|4883|-29595|-50928
+Arroio Fundo|o|4495|-26295|-50150
+Lagoa do Arroz|o|1430|-7055|-38545
+Sítio Arraial|o|1301|-7405|-38467
+Lagoa do Arroz|o|1977|-11757|-41955
+Arrozal|o|2339|-22427|-45611
+Arrecife|o|1850|-14285|-41432
+Arrudas|o|2373|-20805|-45233
+Sítio Arroz|o|1326|-7120|-35365
+Arrependido|o|297|849|-51992
+Arrozal|o|1971|-10729|-38359
+Sítio Arruda|o|1384|-7245|-35284
+Arruda|o|1378|-6720|-37645
+Arroxo|o|2843|-21237|-43070
+Arraial Velho|o|2108|-12834|-42187
+Arroio Augusta|o|4952|-29250|-51794
+Arroio Bonito|o|5052|-29555|-50084
+Sítio Arroz|o|1242|-7461|-37577
+Arroz|o|2087|-11611|-42919
+Arrepio|o|1792|-10390|-36970
+Sítio Arruda|o|1302|-6729|-37633
+Arroz|o|776|-10548|-44185
+Arruda|o|2886|-20824|-43461
+Arroeira|o|679|-6196|-42012
+Arranco|o|853|-7330|-42425
+Arroio Bonito|o|4704|-29686|-52947
+Arranhento|o|1787|-10301|-36950
+Arroio Feliz|o|4616|-29408|-51305
+Arroio Jaguar|o|4616|-29367|-51328
+Arroio Carvalho|o|4820|-29427|-50181
+Arroio do Padre|o|4820|-29493|-50149
+Arroio Alegre|o|5034|-29411|-52174
+Arroio Bertolina|o|4874|-28546|-52430
+Arraial da Ponte|o|5328|-18146|-48853

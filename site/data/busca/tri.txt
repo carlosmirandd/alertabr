@@ -1,0 +1,163 @@
+Trindade|b|3247|-22806|-43015|29420
+Tristeza|b|4931|-30110|-51252|17201
+Trindade|b|4398|-27593|-48524|22250
+Tribobó III|b|3247|-22860|-43034|11268
+Triângulo|b|989|-7230|-39327|11382
+Tribess|b|4347|-26874|-49052|9494
+Trincheiras|b|1337|-7129|-34886|5589
+Tribobó II|b|3247|-22857|-43018|3745
+Trianon|b|4046|-25401|-51459|4359
+Tribobó|b|3247|-22850|-43026|1863
+Trinta e Um de Março|b|2309|-19921|-44001|1242
+Triângulo|b|2851|-20398|-42907|4428
+Triângulo|b|2388|-20739|-42029|5291
+Triângulo|b|4684|-31387|-52685|4130
+Trizidela Da Maioba|b|633|-2539|-44193|2229
+do Tributo|b|4451|-27751|-50296|2353
+Trinta e um de Março|b|138|2839|-60671|1619
+Triângulo|b|71|-8154|-70758|3462
+Triunfo|b|882|-5128|-42796|1104
+Triângulo|b|16|-8777|-63910|1286
+Trindade|b|5111|-20459|-55799|2389
+Triângulo|b|4696|-29283|-51494|2768
+Triunfo|b|1539|-7873|-34903|1517
+do Triângulo|b|4451|-27827|-50340|1213
+Vila Trindade|b|4991|-30334|-54336|1668
+Triaguenã|b|5144|-22292|-53832|1965
+Triângulo|b|1039|-4950|-39015|1281
+Triângulo Novo|b|2851|-20406|-42905|1454
+Trizidela|b|826|-7088|-41468|1021
+Trindade|b|127|-2566|-57875|1685
+Tricolin|b|4369|-26179|-50403|954
+Triângulo|b|996|-3124|-40087|1178
+Vila Trinta|b|5006|-28401|-54981|876
+Triângulo|b|3056|-21696|-45262|582
+Triângulo|b|9|-10796|-65342|714
+Trilha|b|4991|-30365|-54339|576
+Triângulo|b|4753|-27634|-52290|465
+Triângulo|b|70|-9082|-68663|600
+Triângulo|b|821|-8140|-41138|597
+Trizidela|b|1006|-4786|-40058|623
+Triângulo|b|785|-2882|-41668|470
+Triângulo|b|3100|-20767|-41532|374
+das Trincheiras Republicanas|b|4925|-31452|-53098|211
+Triângulo Verde|b|2851|-20392|-42906|94
+Trizidela|b|514|-5518|-47385|68
+Trindade|b|3809|-23904|-46262|6
+Triunfo|d|4916|-31369|-52506
+Trici|d|1062|-5912|-40453
+Triunfo do Sincorá|d|1861|-13623|-41097
+Triângulo|d|938|-4337|-38478
+Triunfo|d|1012|-7095|-39731
+Triolândia|d|4215|-23541|-50379
+Triângulo|d|4014|-23661|-52231
+Triunfo|d|3243|-22046|-41942
+Triângulo|d|891|-7399|-38966
+Trimonte|d|3095|-21714|-42591
+Núcleo Tritícola|d|4402|-27143|-50749
+Vila Trindade|p|216|-5445|-50009
+Comunidade Trindade|p|114|-3604|-58218
+Nova Trindade|p|1953|-10508|-38931
+Trilha 410|p|490|-4453|-46327
+Triunfo|p|2321|-17441|-44039
+Trinta e Um de Março|p|2091|-18174|-39919
+Trizidela de Pindaré-Mirim|p|570|-3602|-45343
+Trizidela|p|497|-3624|-44380
+Triângulo|p|515|-4910|-44360
+Nova Tribuna|p|1913|-17616|-39866
+Trincheira|p|2084|-10692|-40888
+Triunfo|p|962|-4749|-38740
+Trindade|n|2794|-19751|-44522
+Trincheira|p|1131|-5317|-36214
+Trindade|q|259|-1417|-48025
+Trinta e Três|i|5198|-14879|-52639
+Fazenda Trinta Oycos|q|1900|-10548|-40865
+Trindade|q|153|-1535|-48323
+Trindade 3|q|153|-1544|-48319
+Trindade Ii|q|153|-1538|-48321
+Trindade|i|125|1581|-68768
+Triângulo|q|621|-2719|-44849
+Trincheira|i|80|-3711|-59232
+Trincheira|q|661|-3597|-43708
+Trimedal|q|616|-3107|-44282
+Trindade|q|82|-3026|-57134
+Trindade (Lagoinha do Andirá)|q|82|-3007|-57174
+Tripá|i|5183|-14294|-52165
+Trindade|n|1923|-10530|-38384
+Trizidela|q|467|-3455|-44785
+do Triunfo|i|97|-2391|-66508
+Vila Trindade|p|5268|-12222|-51215
+Trindade|q|190|-1741|-47967
+Trigueiros|q|1647|-7610|-35281
+Trindade|i|22|-12093|-62615
+Trindade|q|580|-2668|-44938
+Triunfo|q|643|-2884|-44846
+Sítio Triunfo|q|1467|-8505|-41085
+Triângulo|q|453|-2524|-44615
+Triunfo|i|150|4231|-60469
+Trindade|q|1871|-11604|-38822
+Trigolândia|n|4175|-26114|-49383
+Nova Trindade|i|123|-456|-64956
+Trincheira Amondawa|i|38|-11067|-62951
+Triângulo|a|5309|-14781|-57921
+Vila Triângulo|n|5146|-20128|-54416
+Tritopa|i|5254|-14157|-51763
+Triunfo/São Luiz 2|a|1653|-9521|-36186
+Triângulo de Ipanema|l|1588|-8401|-36803
+Comunidade Tribuna|o|2600|-19402|-42606
+Fazenda Triângulo|u|5275|-15179|-59176
+Triângulo|o|2902|-19925|-43849
+Trincheiras|o|1377|-6951|-37270
+Vila Triângulo|l|5086|-29737|-52526
+Trindade|o|2973|-21147|-44323
+Triângulo da Varjota|o|1039|-4861|-39053
+Tripui|o|2782|-20385|-43543
+Novo Triunfo|o|1953|-10670|-39205
+Triângulo|o|1065|-3452|-39296
+Triângulo I|o|1065|-3444|-39296
+Triângulo II|o|1065|-3444|-39296
+Triângulo de Prata|o|490|-4429|-46490
+Triângulo|l|619|-4910|-44368
+Trindades|o|2365|-21000|-45328
+Triângulo|o|1051|-4091|-40869
+Triunfo|o|774|-4884|-42619
+Trinta e Nove|o|899|-3299|-39714
+Triunfo|o|1821|-10776|-37907
+Povoado Trizidela do Bom Principio|o|637|-4084|-44687
+Trindade|o|587|-4613|-44594
+Trincheiras|o|1991|-11663|-38330
+Trizidela do Jacaré|o|589|-3321|-45287
+Trindade|o|3134|-20436|-41592
+Fazenda Trindade|o|1934|-12112|-38801
+Fazenda Santa Trindade|o|1980|-14034|-39460
+Novo Triunfo|o|2144|-10671|-39204
+Fazenda Triunfo|o|3516|-23525|-48912
+Sítio Trinta e Sete|o|1015|-4484|-38424
+Povoado Trisidela|o|456|-4208|-44424
+Triângulo|o|580|-2661|-44939
+Triângulo I|o|938|-4354|-38484
+Nova Trindade|o|5454|-15892|-51071
+Triângulo Santa Rosa|o|1623|-7810|-39148
+Alto da Trindade|o|595|-3703|-44137
+Loteamento Triângulo|o|293|-3142|-52163
+Triunfo I|o|1012|-7088|-39736
+Sítio Trigueiro|o|1030|-6090|-38480
+Sítio Trindade|o|1030|-6087|-38526
+Sítio Trindade II|o|1030|-6083|-38527
+Sítio Trindade III|o|1030|-6089|-38528
+Triângulo|o|4056|-24387|-50686
+Triunfo|o|1002|-5663|-39205
+Trigal|o|2703|-22334|-45368
+Trindades|o|2373|-20825|-45354
+Trilhos|o|4899|-30245|-50486
+Trincheira II|o|827|-6277|-41082
+Triangulo|o|1890|-11066|-40437
+Triunfo|o|795|-4633|-41745
+Trigolândia|o|4799|-31439|-53866
+Sítio Trigueiro|o|1312|-6755|-35302
+Trindade de Baixo|o|2778|-20382|-42796
+Trindade de Cima|o|2778|-20402|-42759
+Trindade|o|3085|-20045|-42241
+Trizidela|o|625|-7076|-44815
+Trinta Reis|o|2865|-18576|-43588
+Triqueda|o|2458|-21642|-43290

@@ -1,0 +1,594 @@
+Novo Aleixo|b|111|-3051|-59966|102536
+Novo Mundo|b|4005|-25489|-49296|42073
+Novo Mondubim|b|949|-3808|-38585|18537
+Novo Israel|b|111|-3027|-60012|17145
+Novo Horizonte|b|2162|-12941|-38438|14985
+Novo Buritizal|b|303|19|-51084|23750
+Novo Horizonte|b|3560|-23143|-47000|23004
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Novo Horizonte|b|303|95|-51047|19697
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Novo Horizonte|b|882|-5112|-42746|15252
+Novos Estados|b|5122|-20409|-54557|13165
+Novo Horizonte|b|3166|-20217|-40246|13840
+Novo Aarão Reis|b|2309|-19841|-43908|7517
+Novo Horizonte|b|3700|-22757|-47680|13072
+Novo Horizonte|b|219|-1353|-48323|19579
+Novo Glória|b|2309|-19905|-44014|6814
+Novo Mundo|b|5316|-15623|-56198|13212
+Novo Horizonte|b|16|-8810|-63894|9976
+Novo Paraíso|b|1754|-10911|-37084|9002
+Bairro Novo do Carmelo|b|1501|-8021|-34981|12142
+Jardim Novo/Terra Nova|b|3759|-22450|-47578|10904
+Bairro Novo das Indústrias|b|2309|-19975|-43997|4560
+Novo Maracanaú|b|994|-3857|-38620|9815
+Novo Cohatrac|b|633|-2533|-44190|9418
+Bairro Novo|b|1575|-8002|-34843|7810
+Novo Marotinho|b|2162|-12916|-38425|3715
+Novo Oriente|b|994|-3843|-38613|8260
+Vila Novo São Lucas|b|2309|-19932|-43909|3657
+Novo Horizonte|b|3203|-22782|-42923|8125
+Novo São Lucas|b|2309|-19930|-43914|3568
+Novo Horizonte|b|3221|-22800|-43408|8767
+Novo Horizonte|b|2663|-21795|-43394|5499
+Novo Horizonte|b|3211|-22389|-41794|7110
+Novo Maranguape II|b|995|-3877|-38667|9598
+Novo Porto Canoa|b|3166|-20144|-40253|5219
+Novo Tupi|b|2309|-19836|-43908|3170
+Parque Novo Mundo|b|3191|-21726|-41312|5360
+Novo Homero Thon|b|3801|-23662|-46504|4356
+Novo|b|182|-2239|-49507|7713
+Novo Amarante|b|1205|-5776|-35279|8112
+Novo Horizonte|b|2315|-19945|-44204|4956
+Jardim Novo Campo Limpo|b|3434|-23662|-46802|5669
+Novo Crato|b|941|-7239|-39433|6831
+Novo Horizonte|b|1798|-10838|-37076|5557
+Jardim Novo Wenzel|b|3759|-22408|-47603|5282
+Novo Uruguai|b|882|-5053|-42726|3158
+Novo México|b|3173|-20370|-40319|3818
+Novo Horizonte|b|3139|-19382|-40061|5438
+Sítio Novo|b|1575|-8025|-34873|4228
+Novo Cavaleiros|b|3211|-22404|-41811|4600
+Novo Horizonte|b|1957|-12193|-38971|3321
+Novo México|b|3247|-22867|-43050|2895
+Novo Santa Cecília|b|2309|-20005|-44017|2061
+Novo Colorado|b|5219|-15568|-56117|3126
+Novo Horizonte|b|1784|-10918|-37660|5944
+Novo Maranguape I|b|995|-3872|-38672|5829
+Novo Brasil|b|3113|-20318|-40443|3567
+Jardim Novo Encontro|b|2044|-9424|-40493|4052
+Novo Esteio|b|4763|-29848|-51183|6085
+Jardim Novo Oásis|b|4120|-23406|-51895|3294
+Novo Terceiro|b|5219|-15614|-56133|2684
+Novo Horizonte|b|1377|-7012|-37295|5103
+Parque Novo Mundo|b|3345|-23263|-47672|5941
+Bairro Novo|b|219|-1361|-48337|4666
+Novo Pabussu|b|934|-3729|-38664|3099
+Novo Juazeiro|b|989|-7228|-39290|3331
+Novo Horizonte|b|5219|-15577|-56032|2478
+Novo Horizonte|b|177|-3785|-49573|6275
+Novo Parque Iracema|b|995|-3916|-38693|4656
+Novo Horizonte|b|3113|-20335|-40423|3009
+Novo Parque|b|3112|-20836|-41117|3673
+Centro Novo|b|4746|-29998|-51324|6197
+Novo São Caetano|b|2003|-14816|-39274|3495
+Novo Recanto|b|1057|-3661|-40335|3336
+Novo Bodocongó|b|1293|-7202|-35923|2535
+Novo Horizonte|b|2804|-18583|-46494|3382
+Novo|b|281|-2934|-48951|4257
+Novo Tempo II|b|2630|-19005|-49481|3665
+Novo Cacoal|b|3|-11425|-61459|3699
+Novo Tempo|b|3049|-19558|-42667|3787
+Novo Horizonte|b|308|-58|-51164|3314
+Novo Heliópolis|b|1531|-8866|-36459|3001
+Novo Mato Grosso|b|5219|-15579|-56046|1731
+Novo|b|280|-717|-48529|5504
+Novo Mundo|b|3067|-18919|-48216|1614
+Novo Bairro|b|171|-1344|-48243|3736
+Novo Bairro|b|114|-3405|-57694|3620
+Novo Mundo|b|4032|-26064|-53078|3045
+Jardim Novo Horizonte II|b|4120|-23444|-51936|1630
+Novo Horizonte|b|1652|-9744|-36645|1954
+Novo Horizonte|b|3|-11433|-61459|2648
+Novo Horizonte|b|4168|-26253|-52668|2632
+Novo Horizonte|b|264|-2450|-54748|1668
+Novo Horizonte|b|3048|-17849|-41503|2270
+Novo Horizonte|b|3115|-19525|-40669|2308
+Novo Itabirito|b|2606|-20262|-43776|3018
+Jardim Novo Alvorada|b|4120|-23385|-51906|1441
+Jardim Novo Horizonte I|b|4120|-23444|-51931|1393
+Novo Cruzeiro|b|2600|-19474|-42537|1700
+Novo São Geraldo|b|2287|-19575|-46950|2106
+Jardim Novo Embu|b|3434|-23651|-46861|1569
+Novo Horizonte|b|941|-7255|-39431|1758
+Novo Horizonte|b|2558|-18882|-41988|1387
+Conjunto Novo Dom Bosco|b|2309|-19917|-44008|633
+Bairro Novo|b|1607|-7953|-36203|1872
+Novo Surubi|b|3237|-22472|-44439|1684
+Novo Horizonte|b|3049|-19553|-42628|1956
+Novo Santo Antônio|b|2287|-19611|-46922|1699
+Novo Horizonte|b|2304|-21209|-43769|1580
+Novo Tempo I|b|2630|-18997|-49475|1688
+Jardim Novo Horizonte|b|14|-10714|-62271|2399
+Novo Araguaia|b|189|-8251|-49270|2195
+Novo Araçás|b|913|-7276|-39336|1799
+Novo Ouro Preto|b|2309|-19884|-43984|523
+Novo Horizonte|b|5267|-14426|-54042|2177
+Novo Bairro|b|4467|-26770|-53198|2112
+Vila Novo Horizonte|b|3532|-24117|-49355|1856
+Jardim Novo Estado|b|14|-10710|-62262|1892
+Novo Iguatu|b|967|-6367|-39315|1273
+Novo Jequitibá|b|3105|-19830|-40280|1182
+Novo Atlântico|b|4753|-27634|-52230|1129
+Novo Horizonte|b|1584|-7979|-35588|1775
+Novo São Lourenço|b|2003|-14783|-39294|906
+Bairro Novo|b|3185|-21138|-41672|1565
+Novo Progresso|b|129|-4234|-69912|1205
+Alto Novo Parque|b|3112|-20835|-41114|850
+Jardim Novo Paulista|b|4120|-23409|-51864|645
+Novo Horizonte|b|2630|-18976|-49444|971
+Jardim Novo Eldorado|b|5135|-23777|-54280|2026
+Novos Tempos|b|2388|-20738|-42015|1402
+Novo Centenário|b|99|-7504|-63023|1068
+Novo Mundo|b|2630|-18968|-49474|862
+Residencial Novo Horizonte|b|2626|-20085|-44588|845
+Novo Horizonte|b|2851|-20416|-42883|1000
+Novo Lar|b|4611|-29810|-55808|897
+Novo Leste|b|4807|-28375|-53887|842
+Novo Horizonte|b|11|-10848|-61973|702
+Novo Jardim|b|1136|-6384|-37342|1519
+Novo Portugal|b|946|-3881|-38428|790
+Novo Horizonte|b|49|-11128|-62370|1532
+Novo Paraíso|b|177|-3775|-49563|848
+Bairro Novo|b|3166|-20059|-40189|349
+Novo|b|110|-3437|-60455|1169
+Jardim Novo Horizonte|b|5291|-13449|-56727|1198
+Novo Milênio|b|1004|-7242|-39167|822
+Novo Oriente|b|22|-11699|-62712|987
+Jardim Novo Horizonte|b|3870|-23396|-47849|509
+Novo Horizonte|b|4991|-30325|-54347|638
+Novo Horizonte|b|2996|-16374|-45077|1159
+Novo Horizonte|b|8|-11527|-61026|733
+Novo Horizonte|b|23|-10410|-65343|757
+Conjunto Novo|b|110|-3434|-60456|855
+Novo Horizonte|b|117|-2637|-60946|821
+Novo Horizonte|b|4252|-25845|-52729|865
+Novo Horizonte|b|237|-3845|-50643|555
+Novo Paraíso|b|134|-2525|-57758|730
+Novo México|b|3181|-22467|-43814|406
+Novo Horizonte|b|2917|-19317|-47531|734
+Novo Horizonte|b|12|-9426|-61990|546
+Vila Novo Lar|b|3335|-20959|-48486|404
+Novo Horizonte|b|5262|-14661|-52360|585
+Novo Centro|b|923|-7078|-40366|548
+Novo Horizonte|b|31|-8795|-63697|548
+Novo Horizonte|b|1795|-10217|-37423|419
+Novo Horizonte|b|4316|-27072|-52979|823
+Novo Horizonte|b|3263|-22237|-43708|334
+Novo Horizonte|b|1107|-6414|-36788|696
+Novo Horizonte|b|5194|-14456|-56839|623
+Novo|b|1051|-4021|-40857|351
+Novo Horizonte|b|4626|-29376|-51923|452
+Jardim Novo Granito|b|1534|-7715|-39617|587
+Novo Mundo|b|4486|-27482|-50121|397
+Bairro Novo|b|108|-7276|-64781|265
+Jardim Novo Horizonte|b|5280|-15821|-54406|317
+Novo Araguaia|b|5185|-17292|-53246|338
+Jardim Novo Horizonte|b|5260|-14781|-57284|348
+Jardim Novo Horizonte|b|5229|-9948|-54902|274
+Novo Horizonte|b|5251|-14450|-56802|472
+Novo Horizonte|b|5230|-16354|-53760|282
+Novo Horizonte|b|1192|-6264|-38310|341
+Novo Horizonte|b|2720|-19222|-45965|225
+Novo Mondubim|b|994|-3853|-38555
+Novo Sarandi|d|4290|-24565|-53907
+Novo Sobradinho|d|4290|-24627|-53760
+Novo Horizonte|d|4114|-24516|-54120
+Novo Três Passos|d|4114|-24476|-54014
+Sítio Novo|d|1919|-12248|-38374
+Novo Paraíso|d|4764|-29495|-51922
+Novo Paraíso|d|8|-11800|-61474
+Novo Assis|d|1025|-6027|-40583
+Novo Horizonte|d|1015|-4463|-38547
+Novo Sarandi|d|5026|-27947|-52775
+Novo Horizonte de Inhapim|d|2595|-19370|-41928
+Novo Cravinhos|d|3713|-21987|-50110
+Novo Riachinho|d|2738
+Novo Riachuelo|d|17|-11084|-61660
+Novo Eldorado|d|5310|-12755|-56380
+Centro Novo|d|4185|-25780|-53795
+Novo Horizonte|d|2295|-18296|-41144
+Novo Bonfim|d|2249|-17866|-42312
+Novo Brasil|d|3123|-19223|-40594
+Novo Acre|d|1997|-13434|-41108
+Novo Mato Grosso|d|5261|-12908|-54856
+Novo Barro Preto|d|4303|-24166|-50301
+Novo Horizonte|d|908|-6117|-39945
+Novo Planalto|d|5055|-27358|-54125
+Novo Jardim|d|4083|-23661|-50199
+Jardim Novo Parelheiros|n|3829|-23855|-46694
+Centro Novo|p|539|-5437|-47461
+Jardim Novo|p|2214|-17370|-39799
+Novo Paraná|p|2061|-12325|-45857
+Novo Bacabal|p|450|-4689|-46984
+Novo Irajá|p|3105|-19904|-40230
+Novo Horizonte|p|1929|-11675|-39180
+Novo Cajueiro|p|1588|-8398|-36846
+Novo Horizonte|p|231|-4369|-50518
+Novo Planalto ou Quatro Bocas|p|231|-4458|-50477
+Jardim Novo Horizonte II|n|3811|-23750|-46622
+Novos Pingos|p|1076|-5600|-37065
+Novo Segredo|p|2153|-10659|-38571
+Jardim Novo Eldorado|n|3848|-23486|-47388
+Jardim Novo Mundo / Terras de São Lucas|n|3848|-23551|-47532
+Novo Marimbondo|p|1824|-10913|-38087
+Novo Destino|n|3824|-23142|-45942
+Novo Nilo|p|883|-4396|-42888
+Novo Horizonte|p|3227|-23310|-44717
+Novo Paraíso|p|713|-4851|-42088
+Novo Horizonte|p|611|-2246|-45181
+Sítio Novo|p|1027|-5375|-39733
+Novo Horizonte|p|872|-9016|-42871
+Novo Horizonte|p|465|-3024|-42064
+Novo Acordo|p|1908|-10720|-39343
+Sítio Novo|p|587|-4529|-44575
+Sítio Novo|p|2178|-12520|-44928
+Novo Horizonte|p|1962|-13814|-39519
+Novo Caru|p|483|-3665|-45996
+Vila Novo Jardim|p|483|-4032|-46323
+Comunidade Novo Rumo|p|121|-1589|-60152
+Novo Sítio|p|324|-5870|-47960
+Sítio Novo|p|1013|-4727|-40586
+Novo Horizonte|p|1980|-14077|-39393
+Novo Lugar|i|264|-2799|-55710
+Novo Destino|p|1835|-17422|-39484
+Comunidade Novo Horizonte|p|122|-2625|-59748
+Novo Rio|p|1683|-9636|-36628
+Fazenda Novo Santo Antônio|p|968|-5311|-40463
+Novo Estado|p|454|-4475|-43601
+Sítio Novo|p|1678|-9876|-36721
+Vila Novo Paraíso|p|141|1225|-60385
+Vila Novo Paraíso 2|p|141|1478|-60332
+Sítio Novo|p|1524|-7943|-35405
+Novo Itamaraty|p|1896|-15326|-39540
+Novo Cajueiro|p|1974|-14875|-39485
+Fazenda Novo Achado|p|2113|-10897|-41144
+Novo Pernambuco|p|1506|-7662|-37765
+Novo Sítio|p|1858|-11854|-40184
+Novo Paraíso|p|244|-3725|-54819
+Novo Estado|p|675|-6445|-42692
+Centro Novo|p|525|-5098|-44285
+Novo Horizonte ou Cacete|p|261|-8566|-49859
+Novo Horizonte|p|1793|-10306|-36677
+Vila Novo Horizonte|n|5457|-16230|-47954
+Novo Paraíso|p|1928|-12793|-39182
+Novolândia|p|2217|-13541|-39450
+Novo Jardim Wenzel|n|3759|-22408|-47603
+Vila Jardim Novo|p|898|-5488|-38262
+Novo Horizonte|p|2736|-14523|-44634
+Novo Horizonte|p|2078|-15568|-39409
+Novolândia|p|2202|-11388|-40286
+Novo Horizonte|n|322|-7187|-48340
+Novos Guerreiros|i|2137|-16359|-39013
+Centro Novo|p|491|-5507|-46959
+Jardim Novo Mundo|n|3539|-23394|-47339
+Novo Horizonte|p|1882|-11870|-42723
+Jardim Novo Aeroporto|n|3522|-23588|-47974
+Novo Porto João André|p|5119|-21182|-51986
+Sítio Novo|p|530|-3391|-46068
+Novo Planalto|p|5408|-16678|-50301
+Novo Porto|p|60|-9231|-71650
+Novo Unido|i|208|-3723|-56938
+Novo Nilo|p|405|-12106|-48418
+Novo Planeta|p|5190|-9388|-57226
+Sítio Novo|p|2179|-11548|-39536
+Novo Horizonte|p|1008|-3519|-40608
+Novo Sacre|i|5309|-14310|-58533
+Comunidade Novo Remanso|n|102|-3209|-59024
+Novo Horizonte|p|519|-7035|-46776
+Novo Brasil|i|3105|-19859|-40123
+Novo Mundo|p|560|-4785|-45657
+Novo Horizonte|p|1849|-13749|-39786
+Novo Retiro|n|2513|-19831|-44166
+Novo Palmares do Juquiri|q|223|-1830|-48650
+Novo Horizonte|q|2231|-13466|-39164
+Novo Horizonte I|q|2231|-13449|-39164
+Novo Horizonte Ii|q|2231|-13481|-39173
+Jardim Novo Horizonte|n|3573|-22752|-45090
+Novo Horizonte|q|2201|-11674|-39013
+Novo Destino|i|131|-3524|-64754
+Novo Paraná|p|5277|-11619|-57234
+Sítio Novo|i|533|-5962|-45649
+Novo Cruzador|i|129|-4166|-69599
+Novo Eware|i|129|-3748|-69465
+Novo Jutaí|i|129|-3996|-69737
+Novo Maranhão|i|129|-4082|-69558
+Bairro Novo Progresso|i|129|-4233|-69907
+Comunidade Novo Horizonte|i|129|-4173|-69905
+Vila Novo Horizonte|p|4033|-25674|-52125
+Novo Espaço|q|2642|-15481|-44353
+Sítio Novo|q|2642|-15424|-44406
+Novo Remanso|i|114|-3739|-57022
+Novo Horizonte|p|422|-9959|-47673
+Novo Paraíso|p|769|-4853|-42085
+Sítio Novo I|i|125|395|-67301
+Novo Horizonte|i|125|-112|-67087
+Jardim Novo Éden|n|3790|-23338|-46229
+Novo Mundo 1|q|1494|-8616|-37064
+Novo Mundo 2|q|1494|-8618|-37055
+Novo|i|1675|-9382|-38009
+Novo Paraíso|i|108|-7294|-64782
+Novo Goiás|p|5488|-16160|-50595
+Novo Horizonte|p|374|-12838|-48578
+Novo Universo / Carapanã|i|71|-8443|-71357
+Novo|i|9|-10613|-65007
+Sítio Novo|n|2714|-19931|-44492
+Novo Oriente|i|83|-4395|-69962
+Novo Paraíso|i|83|-4326|-69987
+Novo Porto Lima|i|83|-4372|-69728
+Sítio Novo Horácio|n|3552|-23151|-46720
+Novo Aripuana 1|i|86|-9118|-67272
+Novo Aripuana 10|i|86|-9075|-67247
+Novo Aripuana 11|i|86|-9060|-67241
+Novo Aripuana 12|i|86|-9345|-67277
+Novo Aripuana 13|i|86|-9039|-67223
+Novo Aripuana 2|i|86|-9046|-67314
+Novo Aripuana 3|i|86|-9113|-67261
+Novo Aripuana 4|i|86|-9111|-67256
+Novo Aripuana 5|i|86|-9102|-67250
+Novo Aripuana 6|i|86|-9091|-67251
+Novo Aripuana 8|i|86|-9083|-67249
+Novo Aripuana 9|i|86|-9073|-67245
+Novo Oriente|i|86|-8102|-68193
+Novo Angico|i|460|-5134|-46221
+Novo Buriti|i|460|-4963|-46052
+Novo Funil|i|460|-5372|-46602
+Novo Zutiwa|i|460|-4957|-46045
+Novo Futuro|i|59|-9069|-71454
+Novo Lugar|i|59|-8095|-70331
+Novo Natal|i|59|-8079|-70344
+Novo Riozinho|i|59|-9584|-71389
+Novo Segredo|i|59|-9079|-70695
+Novo Canaã|i|126|-4270|-69465
+Novo Paranapara|i|126|-3560|-69188
+Sítio Novo|i|87|-3953|-58917
+Novo Encantado|i|5304|-13290|-58466
+Novo Horizonte|i|5304|-13254|-58423
+Bairro Novo|q|589|-3286|-45180
+Novo Dia|i|124|-2872|-68478
+Novo Girassol|i|124|-2948|-69055
+Novo Israel|i|124|-3083|-69178
+Novo Progresso|i|124|-3237|-69409
+Novo Mundo|i|5267|-14142|-53967
+Novo Progresso|i|5267|-13839|-53938
+Novo Paraíso|i|5207|-13558|-51919
+Novo Paraíso|i|107|-3089|-67041
+Novo Progresso|i|107|-2713|-67077
+Novo Horizonte|p|4825|-29106|-53020
+Sítio Novo|q|570|-3460|-45349
+Novo Paraíso|i|97|-2614|-65542
+Novo Horizonte|n|3699|-23006|-46412
+Novo Mundo|i|5280|-15294|-53913
+Novo Horizonte|q|1902|-11728|-41625
+Novo Paraíso|n|272|-6206|-49091
+Novo Horizonte|n|4370|-27399|-51569
+Novo Paraíso|i|146|4518|-61089
+Novo Tigrão|n|3297|-23433|-47100
+Novo Horizonte|n|227|-2361|-47066
+Novo Recreio|i|61|-7502|-73472
+Novo Recreio I|i|61|-7453|-73437
+Novo Recreio II|i|61|-7493|-73459
+Novo Recreio III|i|61|-7528|-73483
+Novo Cumã|i|132|-2580|-67525
+Novo Horizonte|i|132|-2768|-67494
+Novo Espinheirinho|a|1162|-5467|-37177
+Bairro Novo Horizonte|n|3192|-21931|-42368
+Novo Airão|i|164|-3748|-56801
+Novo Horizonte|i|164|-3825|-56807
+Novo Caldeirão|q|1467|-8579|-41057
+Novo Paraíso|i|5215|-13656|-59714
+Novo Destino|i|63|-9026|-72866
+Novo Canaã|i|81|1370|-63047
+Novo Demini|i|81|1615|-63654
+Novo Horizonte|q|2207|-12036|-41666
+Loteamento Jardim Novo|n|26|-9757|-63313
+Centro Novo|q|631|-5117|-43722
+Sítio Novo|q|2046|-11112|-41968
+Novo Paraíso|i|145|3875|-59858
+Sítio Novo|i|505|-2665|-46617
+Novo Barreiro|i|5202|-14314|-53170
+Novo Paraíso|i|5202|-14431|-53447
+Novo Porto Alegre|i|5202|-14571|-53189
+Novo Teihidzatse|i|5202|-14467|-52957
+Sítio Novo - Hotel Fazenda e Agropecuária Águas Emendadas Ltda - Nuc. Rural Sarandy|o|5569|-15519|-47564
+Novos Olhares|q|1577|-8624|-39598
+Novo Planalto|n|46|-11900|-63095
+Novo Horizonte|n|1851|-12240|-38112
+Novo Paraíso|i|75|-3390|-68444
+Novo Paraíso 2|i|75|-3361|-68001
+Novo Acordo|i|65|-8281|-72479
+Novo Xingu|i|4719|-27758|-53008
+Novo Curumim|n|5052|-29621|-49941
+Novo Progresso|i|5224|-11573|-53993
+Novo Plano|n|33|-12448|-61103
+Novo Coração|i|60|-9330|-72066
+Novo Lugar|i|60|-9227|-71975
+Novo Natal|i|60|-9395|-72099
+Novo Segredo|i|60|-9582|-72154
+Novo Passarão|l|138|3206|-60558
+Loteamento Novo Éden|n|1690|-10008|-36032
+Jardim Novo Horizonte|n|4053|-23379|-53622
+Novo Oriente|a|450|-4557|-47116
+Novo Horizonte|i|444|-9363|-47900
+Sítio Novo|i|444|-9478|-48141
+Novo Gericó|i|68|-9103|-69901
+Novo Lugar|i|68|-9113|-70047
+Novo Marinho 1|i|68|-9173|-70220
+Novo Recreio|i|68|-9086|-69943
+Novo Repouso|i|68|-9114|-69854
+Novo Progresso|a|5281|-15528|-54218
+Novo Encanto|n|1111|-6113|-38313
+Novo Horizonte|n|2015|-12247|-38118
+Novo Paraíso|n|44|-11800|-61474
+Novo Mundo|a|1045|-4700|-38221
+Novo Horizonte|n|5382|-16424|-49467
+Novo Panorama|n|5220|-15592|-57822
+Novo Tempo|i|5254|-14570|-52293
+Vila Novo Brasil|a|231|-4426|-50655
+Novo Horizonte|a|1722|-10221|-36386
+Novo Horizonte 2|a|1722|-10204|-36409
+Condomínio Novo Paredão|n|3462|-21204|-50149
+Novo Brioso|n|3458|-20803|-50182
+Vila Novo Horizonte|n|5513|-17399|-52675
+Sítio Novo|q|4628|-31441|-52445
+Novo Horizonte|a|1952|-11861|-37795
+Novo Itapicuru|a|2021|-11148|-38295
+Novo Mulungu|a|1804|-9757|-37720
+Novo Paraíso|a|1804|-9899|-37783
+Novo Horizonte|a|2242|-13538|-39786
+Novo Horizonte II|a|588|-3110|-45586
+Novo Gosto|a|1717|-9636|-37622
+Sítio Novo|a|1749|-9937|-36939
+Sítio Novo|o|989|-7144|-39346
+Novo México|o|3570|-22689|-47318
+Novo Horizonte|a|1970|-16460|-39919
+Novo Mundo|a|385|-9525|-48517
+Novo Plano|a|355|-11763|-46973
+Chácaras Novo Horizonte|o|2490|-20186|-44814
+Novo Horizonte|a|1691|-9057|-35787
+Novo Salvador|a|1335|-6662|-35234
+Novo Horizonte|a|491|-5530|-47196
+Novo Riacho da Cruz|a|1265|-6740|-36005
+Novo Horizonte|a|2058|-12395|-41148
+Comunidade Novo São Francisco|l|83|-4398|-69832
+Novo Paraíso|a|5285|-12458|-51458
+Novo Horizonte II|a|1157|-5482|-35330
+Novo Horizonte|a|571|-5803|-47158
+Novo Mundo|o|3929|-23463|-51386
+Novo Pindaré|l|592|-3585|-45393
+Alto Novo|o|508|-4702|-43780
+Alto Novo II|o|508|-4701|-43786
+Comunidade Novo Oriente|o|109|-3635|-61228
+Loteamento Novo Horizonte|o|1817|-10972|-37212
+Condomínio Novo Horizonte|o|3963|-23221|-51209
+Sítio Novo|l|1674|-9718|-36772
+Sítio Novo|o|1039|-5076|-39063
+Sítio Novo II|o|1039|-5076|-39065
+Sítio Novo III|o|1039|-5075|-39067
+Novo Mundo|a|1292|-7908|-36850
+Novo Brejo|o|475|-5759|-45322
+Novo Horizonte|a|1180|-5306|-36344
+Sítio Novo / Vertente|o|2201|-11582|-38915
+Comunidade Novo Paraíso|l|130|-5078|-63045
+Novo Progresso|o|156|-1603|-54906
+Assentamento Novo Horizonte|l|5154|-24001|-54326
+Centro Novo|o|476|-2822|-42731
+Novo Alvorecer|o|114|-3506|-57766
+Sítio Novo Horizonte|o|1289|-6808|-38571
+Novo Triunfo|o|1953|-10670|-39205
+Assentamento Novo Papa Pombo|o|749|-6894|-43139
+Povoado Centro Novo II|o|512|-4260|-44174
+Novo Horizonte|l|2007|-14360|-39900
+Novo Horizonte|o|232|-1626|-55621
+Núcleo Novo|o|232|-2051|-55254
+Sítio Novo|o|1860|-10912|-43138
+Sítio Novo|o|3310|-22573|-47179
+Sítio Novo|o|3822|-21637|-46951
+Fazenda Novo Horizonte|o|2220|-10841|-38858
+Sítio Novo|o|2060|-13864|-41996
+Centro Novo|o|548|-4885|-45192
+Sítio Novo|o|894|-6056|-39699
+Sítio Novo|o|872|-8817|-42785
+Sítio Novo Jordão|o|1073|-6622|-39229
+Sítio Novo Jordão I|o|1073|-6624|-39229
+Sítio Novo Jordão II|o|1073|-6618|-39229
+Sítio Novo Jordão III|o|1073|-6617|-39227
+Sítio Novo I|o|2168|-11262|-39609
+Comunidade Novo Amparo|o|86|-9076|-68452
+Novo Horizonte|o|616|-3202|-44198
+Fazenda Novo Patrocínio|o|1653|-9529|-36080
+Sítio Novo|o|1005|-5726|-39557
+Novo Horizonte|o|1944|-8872|-39879
+Novo Paraíso|o|2027|-10664|-39716
+Alto Novo|o|2150|-11849|-39300
+Sítio Novo|o|2150|-11724|-39303
+Novo Assis I|o|1025|-6030|-40679
+Novo Assis II|o|1025|-6028|-40631
+Novo Oriente|o|785|-3137|-41380
+Novo Divisor|o|3498|-24376|-47482
+Novo Horizonte 2|o|2142|-13432|-39442
+Novo Horizonte|o|986|-7492|-39361
+Novo Horizonte I|o|986|-7498|-39361
+Comunidade Novo Horizonte|o|116|-3621|-58302
+Novo Horizonte|o|2206|-9492|-40991
+Novo São Gonçalo|o|2206|-9455|-40888
+Novo Triunfo|o|2144|-10671|-39204
+Novo Alto Alegre|o|457|-3673|-45869
+Sítio Novo|o|1055|-5709|-39388
+Sítio Novo I|o|1055|-5714|-39390
+Sítio Novo|o|588|-2942|-45276
+Loteamento Novo Coite|o|1683|-9535|-36679
+Novo Destino|o|146|4175|-60799
+Sítio Novo 2|o|1678|-9881|-36728
+Centro Novo|o|594|-3778|-45140
+Sítio Novo|o|1684|-10086|-36669
+Novo Planalto|o|140|2287|-60759
+Sítio Novo|o|591|-4505|-44286
+Novo Paraíso|o|1812|-10995|-37529
+Novo Horizonte|o|938|-4296|-38439
+Comunidade Novo Santana|o|130|-5124|-62981
+Comunidade Novo Supia|o|130|-4939|-62743
+Novo Horizonte|o|2113|-10878|-41159
+Sítio Novo|o|1885|-10457|-43489
+Assentamento Novo Jatobar|o|703|-3131|-41912
+Sítio Novo|o|1747|-9636|-36420
+Novo Mundo|o|4136|-25542|-48717
+Comunidade Novo Horizonte|o|63|-8941|-72577
+Novo Futuro|o|912|-5132|-38622
+Sítio Novo|o|982|-5523|-38796
+Novo Acordo|o|648|-5808|-46748
+Sítio Novo Cajueiro|o|1049|-7240|-39648
+Novo Horizonte|o|2046|-10794|-41836
+Sítio Novo|o|1777|-11451|-37585
+Novo Esplendor|o|1921|-11110|-42164
+Sítio Novo Oriente|o|951|-3679|-40843
+Sítio Novo|o|1965|-9098|-38394
+Novo Destino|o|1002|-5687|-39236
+Sítio Novos|o|953|-4067|-40809
+Novo Calembe|o|2241|-12228|-43916
+Sítio Novo|o|970|-6776|-38734
+Novo Estado|o|627|-6475|-42871
+Vila Novo Caroebe|o|142|1053|-59582
+Sítio Novo|o|2718|-15474|-42842
+Sítio Novo|o|2108|-12830|-42052
+Povoado Centro Novo|o|555|-4635|-44414
+Novo Horizonte|o|2855|-20675|-43099
+Assentamento Novo Angical|o|733|-8902|-44161
+Sítio Novo|o|1661|-9395|-36937
+Novo Horizonte|o|2817|-15836|-44292
+Novo Oriente|o|538|-4480|-44802
+Centro Novo|o|645|-5267|-43963
+Sítio Novo|o|516|-4073|-42970
+Novo Horizonte|o|801|-3390|-42036
+Fazenda Novorá|o|4303|-24382|-50239
+Centro Novo|o|549|-4415|-44918
+Sítio Novo|o|549|-4513|-44951
+Novo Milagres|o|566|-3536|-42642
+Novo Horizonte|o|2687|-15840|-44294
+Assentamento Novo Horizonte|o|644|-3856|-45295
+Sítio Novo|o|2533|-19924|-44493
+Fazenda Novo Horizonte|o|2023|-13532|-39794
+Novo Horizonte|o|2023|-13532|-39794
+Conjunto Novo|o|1759|-10471|-36424
+Sítio Novo|o|2112|-12007|-38710
+Novo Progresso|o|2054|-13341|-40173
+Novo Mundo Conquista|o|560|-4822|-45690
+Novo Horizonte|o|676|-6155|-42713
+Novo Oriente|o|688|-5772|-42453
+Novo Horizonte|o|2646|-17076|-42264
+Sítio Novo|o|724|-4658|-41936
+Sítio Novo|o|799|-9773|-43875
+Sítio Novo|o|758|-9332|-43647
+Novo Oriente|o|5389|-14048|-48162
+Novo Oriente|o|820|-5276|-42401
+Assentamento Novo Mundo|o|702|-8150|-42794

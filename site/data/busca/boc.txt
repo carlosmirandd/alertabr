@@ -1,0 +1,143 @@
+Boca do Rio|b|2162|-12976|-38429|38804
+Boca da Mata|b|2162|-12899|-38387|8761
+Bocaina|b|3753|-23709|-46431|5058
+Boca de Barro|b|673|-5053|-42462|3976
+Bockmann|b|4164|-25519|-48522|2173
+Bocaininha|b|3182|-22533|-44192|880
+Bocaina|b|3478|-23937|-46307|705
+Boca do Mato|b|3181|-22533|-43801|676
+Boca do Mato|b|3187|-22418|-42620|626
+Bocaina|b|3353|-23002|-46589|343
+Boca do Monte|d|4970|-29641|-53931
+Boca do Córrego|d|1869|-15872|-39132
+Boca da Picada|d|4786
+Boca da Picada|d|4783|-29822|-51927
+Bocajá|d|5133|-21995|-54588
+Boca do Forno|p|903|-4668|-37818
+Bocaina|p|2782|-20379|-43617
+Boca da Mata|p|1905|-12675|-38474
+Boca da Ilha|p|1114|-5670|-35290
+Boca Nova|p|185|-1857|-47053
+Boca da Mata|p|2153|-10855|-38465
+Boca da Mata|p|1653|-9547|-35985
+Bocaina|p|2426|-20341|-44843
+Boca do Campo|p|664|-3625|-44919
+Vila Boca do Cardoso|p|197|-6093|-49317
+Boca da Mata|p|1693|-9954|-36455
+Boca da Mata|p|1581|-8630|-36059
+Vila Bocaina de São Roque|p|3417|-22865|-44780
+Boca do Campo|p|2210|-13488|-42444
+Sítio Bocas|p|1181|-6420|-35286
+Boca d'Água|p|2225|-11375|-42094
+Boca da Mata|i|2137|-16840|-39355
+Boca da Mata|q|501|-4924|-43398
+Bocaiuval|p|5278|-15727|-58623
+Bocajá|p|5151|-22735|-55242
+Boca da Mata - Rio do Peixe|n|5418|-16484|-49496
+Boca do Rio|q|1905|-12783|-38491
+Boca do Marapi II|i|234|610|-55976
+Sítio Boca Velha|i|1602|-8198|-38927
+Boca da Cibraza|q|292|-1175|-46358
+Boca do Jauari|i|112|-6244|-61905
+Boca do Jauari II|i|112|-6244|-61909
+Boca do Traíra|i|125|443|-69305
+Sítio Boca do Juí|i|125|569|-69190
+Boca do Mandii|i|80|-3852|-59562
+Boca do Tapagem|i|80|-3883|-59601
+Boca do Canamari|i|70|-9182|-69165
+Boca do Riozinho|i|70|-10348|-69586
+Boca da Mata|n|2289|-20306|-45570
+Boca do Braço|q|302|-609|-52060
+Comunidade Boca do Piranha|i|95|-7007|-70089
+Boca da Mata 2|q|486|-3702|-42744
+Boca da Mata|q|486|-3779|-42779
+Boca do Arari|i|87|-4845|-59974
+Boca do Biá|i|107|-3607|-67506
+Boca do Mucura|i|97|-2495|-66126
+Boca Rio das Tropas|i|210|-6297|-57479
+Boca da Estrada|i|210|-7300|-57959
+Boca da Traíra|i|210|-6483|-58263
+Boca das Piranhas|i|210|-6448|-58065
+Boca das Tropas II|i|210|-6133|-57632
+Boca do Caroçal / Boca do Coroçal / Boca do Caroçal Rio das Tropas|i|210|-6812|-57440
+Boca do Igarapé Preto|i|210|-7019|-57325
+Boca do Mutum|i|210|-5999|-57774
+Boca do Rio das Tropas|i|210|-6138|-57642
+Boca da Mata|q|256|-877|-48597
+Boca da Mata|q|536|-2725|-43997
+Boca da Mata|q|2124|-13127|-41753
+Bocaina|q|2124|-13149|-41772
+Boca da Mata|q|1747|-9663|-36459
+Boca do Franco|i|77|-4416|-62207
+Boca do Pardo|i|79|-5268|-72841
+Boca do Furo|i|113|-2253|-65787
+Boca do Guedes|i|113|-2385|-65478
+Boca do Prata|i|113|-2369|-65430
+Boca do Pau Apixuna|i|106|-2849|-65836
+Boca do Paupixuna|i|106|-2737|-65771
+Boca do Mamoadate|i|53|-10548|-69854
+Boca da Mata|q|835|-9356|-44498
+Boca da Picada|i|4776|-30057|-53661
+Boca do Rio|o|1696|-9552|-35658
+Bocaina|q|2501|-19101|-42914
+Bocaina|q|5279|-15431|-57191
+Boca do Moa|l|57|-7659|-72679
+Bocaina dos Blaudts|o|3223|-22324|-42358
+Bocaina da Serra|o|2304|-21271|-43637
+Boca da Mata|o|2287|-19696|-46934
+Boca da Mata|o|508|-4654|-44124
+Bocoló|o|826|-7024|-41471
+Boca da Mata|o|506|-3842|-43418
+Boca Nova|o|156|-1726|-54694
+Fazenda Bocaina|o|3288|-22665|-46835
+Sítio Boca da Mata|o|966|-6344|-38598
+Boca da Mata|o|1943|-12680|-39169
+Boca do Campo|o|541|-3422|-44418
+Boca da Picada|o|1052|-3575|-39012
+Boca do Rio|o|2956|-16114|-45075
+Boca do Saco|o|1860|-10678|-42903
+Boca do Campo|a|1178|-5118|-35847
+Boca da Barra|l|1799|-10558|-36570
+Boca da Mata|o|1821|-10740|-37921
+Boca do Cercado|o|637|-3919|-44479
+Sítio Boca de Dois Rios 1|o|1488|-7826|-35704
+Sítio Boca de Dois Rios 2|o|1488|-7832|-35703
+Bocaina|o|808|-7126|-42370
+Boca da Mata|o|1625|-8550|-35107
+Boca da Mata|o|582|-5813|-43385
+Sítio Boca da Mata|o|1740|-9165|-35613
+Boca do Rio|o|1898|-13997|-39002
+Boca de Mel|o|467|-3549|-44664
+Boca de Várzea|o|1999|-12037|-38728
+Boca da Mata|o|570|-3424|-45215
+Boca da Enseada|o|461|-3189|-44564
+Boca da Mata|o|1998|-12320|-41683
+Boca do Campo|o|2116|-13484|-42440
+Boca do Saco|o|1885|-10620|-43504
+Boca da Mata|o|2029|-13720|-41441
+Fazenda Boca da Mata|o|2029|-13705|-41435
+Povoado Boca do Mato|o|631|-4969|-43588
+Boca do Mato|o|2084|-10859|-40516
+Bocós|o|3476|-23439|-48127
+Bocaina|o|2355|-22024|-46437
+Boca das Palmeiras|o|1863|-12241|-42063
+Bocaina|o|2559|-16220|-42866
+Boca da Mata|o|1992|-12252|-39319
+Boca da Mata|o|2092|-12114|-41452
+Bocaina|o|3047|-20632|-42834
+Boca do Campo|o|590|-2524|-44906
+Povoado Bocão|o|1670|-9690|-36576
+Boca da Serra|o|677|-9331|-43078
+Boca da Onça|o|5117|-20756|-56713
+Bocó Verde de Baixo|o|1404|-6533|-37663
+Fazenda Boca do Rio|o|1655|-9817|-35990
+Boca da Mata|o|2588|-21206|-44970
+Boca da Picada|o|4633|-28468|-53992
+Boca do Pique|o|4471|-28850|-49578
+Boca da Mata|o|3681|-22737|-46455
+Boca da Caatinga|o|858|-5497|-41776
+Boca da Lapa|o|1956|-13974|-44189
+Morro Bock|o|4917|-29496|-51137
+Boca do Mato|o|782|-5432|-42613
+Bocaina|o|2461|-22611|-45967
+Bocaina|o|2786|-18850|-45557

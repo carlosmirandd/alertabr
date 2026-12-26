@@ -1,0 +1,85 @@
+Papicu|b|949|-3740|-38475|20728
+Papagaio|b|1957|-12198|-38948|21505
+Centro-Papucaia|b|3187|-22603|-42742|2031
+Papagaio|b|225|-2008|-54068|287
+Papuã|b|4401|-27000|-51006|83
+Papara|d|995|-4019|-38753
+Papagaio|d|1588|-8551|-36647
+Papagaios Novos|d|4159|-25406|-50139
+Papagaio|p|1152|-6001|-35425
+Papagaio|p|1900|-10554|-40464
+Papagaio 1|p|1588|-8564|-36678
+Papagaio|p|1934|-12123|-38823
+Papel de Santa Luzia|p|1753|-10262|-36955
+Papel de Santo Antônio|p|1753|-10282|-36961
+Papa Terra|p|1650|-9290|-37956
+Sítio Papagaio|p|1259|-7556|-35756
+Papoco|p|470|-3059|-44322
+Papagaio|p|2191|-11621|-38620
+Recanto dos Papagaios|p|1816|-10791|-36979
+Papagaio I|i|5309|-14528|-58851
+Papoco|n|995|-4025|-38747
+Papagaio|i|533|-5977|-45752
+Papagaio|q|616|-3124|-44385
+Papauma|i|124|-3064|-67953
+Papa Mel|i|466|-5275|-46323
+Papa Mel II|i|466|-5270|-46321
+Papamel - Zutia|i|466|-5266|-46317
+Papagaio|i|210|-8264|-57655
+Papagaio|q|536|-2561|-43927
+Alto do Papagaio|q|1958|-10628|-40268
+Papagaio|q|1958|-10650|-40273
+Papayá|i|2230|-12007|-41056
+Papa Paulo VI|i|5202|-14491|-53023
+Papagaios|n|4368|-27288|-48760
+Papussu|q|1851|-12223|-38215
+Papagaio|q|1847|-10572|-40274
+Papagaio|n|3374|-23591|-48492
+Papagaio|q|472|-2768|-44701
+Morro do Papagaio|o|882|-5007|-42625
+Papuã|q|5504|-14765|-49580
+Papagaio 1|o|1509|-8026|-35980
+Papagaio 2|o|1509|-8021|-35981
+Fazenda Papagaio|a|2191|-11684|-38558
+Papagaio|a|772|-3427|-42182
+Papa Terra|o|1531|-8816|-36485
+Papa Milho|o|2763|-20077|-43835
+Papouco|o|995|-4022|-38741
+Papagaio|o|1784|-10904|-37844
+Fazenda Papagaio|o|1064|-3755|-41129
+Fazenda Papagaio I|o|1064|-3757|-41126
+Vila Papelão|o|940|-5305|-40823
+Papagaios|o|2534|-20510|-45448
+Sítio Papa de Baixo|o|966|-6433|-38892
+Sítio Papa de Baixo II|o|966|-6436|-38891
+Assentamento Novo Papa Pombo|o|749|-6894|-43139
+Papaquara I|o|153|-1853|-48379
+Papaquara II|o|153|-1859|-48376
+Papaquara III|o|153|-1847|-48378
+Papucaia|o|3187|-22622|-42704
+Papa Leite|o|920|-5127|-39566
+Papa Leite I|o|920|-5125|-39566
+Papagaio|o|2060|-13794|-41860
+Papacacinha|o|1487|-9146|-36637
+Papossu|o|2189|-12516|-38545
+Sítio Papagaio|o|1566|-8743|-36271
+Papagaio|o|1614|-8367|-36171
+Papagaio|o|1528|-8641|-38236
+Sítio Papa Farinha|o|1695|-9745|-36464
+Sítio Papa Farinha 2|o|1695|-9752|-36451
+Papa Pinto|o|2163|-12005|-38981
+Fazenda Papagaio|o|2216|-11501|-38961
+Papel de São José|o|1753|-10276|-36950
+Papel dos Dias|o|1753|-10286|-36971
+Papagaio|o|2113|-10805|-41097
+Papagaio|o|1259|-7555|-35752
+Papanduva|o|4289|-26006|-49134
+Papagaio|o|2210|-13471|-42569
+Papagaio|o|1047|-7148|-40341
+Papamel|o|1830|-10658|-38061
+Papagaio|o|2647|-20596|-42616
+Papanduva|o|3914|-26021|-49278
+Sítio Papa Mel|o|1512|-7696|-39207
+Fazenda Papagaio|o|1912|-14636|-41210
+Papagaio|o|1912|-14639|-41207
+Papagaio|o|1771|-10294|-37369

@@ -1,0 +1,10 @@
+Vilar dos Teles|b|3249|-22772|-43361|86186
+Vilarinho do Monte|d|247|-1616|-52068
+Vilarejo Urubuquara|p|174|-1055|-46824
+Condomínio Vilarejo das Cachoeiras e Concomínio Ventura|n|3229|-22352|-43191
+Vilarejo|n|893|-2826|-40250
+Vilarins|i|466|-5215|-46209
+Vilarejo Ponta Oeste|o|4164|-25506|-48381
+Vilarejo Córrego Novo|o|893|-3023|-39991
+Vilarejo Córrego Novo I|o|893|-3022|-40002
+Vilarejo Alto do Padre Cícero|o|1691|-9119|-35765

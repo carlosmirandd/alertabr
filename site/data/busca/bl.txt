@@ -1,0 +1,4 @@
+Jardim Blumenau|b|4347|-26929|-49064|4038
+Vila Block|d|5018|-29997|-53683
+Condomínio Blue Clube de Morar|n|3744|-24516|-47868
+Blang|o|4990|-29297|-50569

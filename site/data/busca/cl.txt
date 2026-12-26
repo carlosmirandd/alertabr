@@ -1,0 +1,196 @@
+Clima Bom|b|1696|-9575|-35787|50386
+São Clemente|b|169|-1365|-48463|8697
+Vila Clóris|b|2309|-19824|-43948|6395
+Jardim Cláudia|b|4176|-25400|-49178|10141
+Santa Clara|b|3066|-19786|-47899|5244
+Santa Clara|b|3475|-22796|-45229|6978
+Santa Clara|b|264|-2425|-54714|4077
+Clube dos 500|b|3475|-22793|-45154|4443
+Santa Clara|b|204|-1968|-48958|5323
+Jardim Clodoaldo|b|3|-11427|-61449|4606
+Santa Claudina|b|3903|-23010|-46993|4254
+São Clemente|b|4587|-28492|-48983|3329
+Santa Clara|b|3182|-22577|-44170|2626
+Santa Clara|b|219|-1393|-48320|2784
+Jardim Santa Clara|b|3434|-23681|-46863|1934
+Santa Clara|b|151|-1723|-48857|1996
+Santa Clara|b|3048|-17874|-41473|2089
+Parque São Clemente|b|3191|-21743|-41347|1292
+Jardim Clube de Campo|b|3801|-23763|-46470|1083
+Santa Clara|b|3174|-20318|-40345|1436
+Jardim São Clemente|b|4120|-23464|-51957|1310
+São Clemente|b|4991|-30328|-54318|2022
+Jardim Santa Clara|b|4120|-23384|-51910|1011
+Jardim Cláudia II|b|3335|-20924|-48495|1788
+Santa Clara|b|4451|-27844|-50355|1316
+Santa Clara|b|3173|-20370|-40349|871
+Santa Clara|b|119|-2622|-56723|1501
+Santa Clara|b|924|-4354|-39315|1556
+São Clemente|b|3105|-19836|-40264|1215
+Santa Clara|b|283|-2100|-56488|2059
+Parque Santa Clara|b|2003|-14821|-39295|806
+Jardim Cláudia I|b|3335|-20930|-48493|889
+Clube de Campo|b|3700|-22710|-47649|453
+Clarissa|b|4400|-28740|-49471|940
+Clério Moulin|b|3100|-20768|-41546|927
+Jardim Claudina|b|3532|-24115|-49327|798
+Parque São Clemente|b|3223|-22299|-42549|449
+Santa Clara|b|4747|-29252|-51872|944
+Santa Clara|b|946|-3868|-38484|595
+Clodoaldo Xavier Sampaio|b|986|-7589|-39279|638
+Classe A Residence|b|5155|-23057|-54185|503
+Santa Clara|b|4400|-28739|-49480|572
+Clementino Coelho|b|876|-7595|-40822|757
+Clavinote|b|1146|-6094|-36485|585
+Santa Clara|b|743|-6193|-42138|621
+Clara Adélia|b|4446|-27184|-51529|329
+Santa Clara|b|684|-7883|-45214|328
+Claret|b|3989|-26387|-52332|319
+Santa Clara|b|5108|-22152|-53765|276
+Santa Clara|b|4696|-29317|-51482|101
+Jardim Clélia|b|3393|-21151|-48988|54
+Clube do Vaqueiro|b|851|-5928|-42113|35
+Cláudio Manuel|d|2704|-20210|-43202
+Clarínia|d|3786|-22762|-49442
+Lagoa Clara|d|2064|-13408|-42682
+Claranã|d|1486|-7686|-40001
+Clevelândia do Norte|d|305|3815|-51865
+Clemente Argolo|d|4836|-28005|-51457
+São Clemente|d|4234|-24780|-54235
+Claro de Minas|d|3081|-17935|-46991
+Santa Clara|d|3232|-20822|-41911
+Claraíba|d|4482|-27217|-48899
+Clara|d|4854|-29557|-54356
+Santa Clara do Ingaí|d|4944|-28729|-53185
+Claraval|p|2743|-16992|-44130
+Clarinópolis|p|5201|-16144|-58089
+Fazenda Santa Clara 2|p|1352|-6621|-35110
+Santa Clara|p|661|-3533|-43985
+São Clemente|p|1795|-10119|-37549
+Santa Clara|n|3560|-23253|-46891
+Santa Clara|p|3134|-20397|-41700
+Santa Clara|p|2160|-12233|-40273
+Santa Clara|p|535|-2490|-43502
+Clube dos Oficiais|n|3851|-23689|-46303
+Santa Clara|p|5246|-16100|-59963
+Claudinho|p|525|-5303|-44273
+Lagoa Clara|p|1857|-12659|-44396
+Condomínio Clube da Montanha|n|3314|-23229|-46543
+Claretiana|p|5429|-14015|-46504
+Clube de Campo Valinhos|n|3896|-22956|-46923
+Clube de Campo Fazenda|n|3534|-22951|-46765
+Claudinápolis|p|5478|-16564|-49771
+Condomínio Santa Clara|n|3587|-23335|-46451
+Clube Santa Clara do Lago|n|3622|-22939|-47208
+Parque São Clemente|n|3622|-22930|-47243
+Claras|i|662|-3133|-45112
+Santa Clara|q|4684|-31336|-52895
+Cleusa|i|108|-7699|-64559
+São Clemente|i|108|-7441|-65282
+Santa Clara|n|3245|-21521|-41080
+Clube de Campo Pró-Vida|n|3775|-23577|-47617
+Fazenda Santa Clara|n|1480|-8820|-35209
+Santa Clara|n|3527|-21572|-48802
+Clube Náutico Vale Formoso|n|3645|-21486|-49449
+Santa Clara|i|460|-4864|-46639
+Clube de Campo e Náutica Água Nova|n|3827|-22600|-48438
+Santa Clara|i|126|-3445|-69155
+Claro de Cima|n|3693|-23842|-47738
+Santa Clara|n|3126|-20235|-41584
+Clube Bosque do Jacaré|n|3357|-22213|-48302
+Loteamento Clube Náutico|n|3601|-20183|-48069
+Santa Clara|i|5202|-14362|-52864
+Clube Campestre Bambuy|o|5569|-15915|-48240
+Clube de Campo|n|3529|-22315|-48717
+Climat Sain Village|n|3489|-21091|-49209
+Claro|q|402|-13118|-47764
+Claro, Prata e Ouro Fino|q|402|-13115|-47766
+Clube Náutico Santa Amélia|n|3485|-21854|-48981
+Condomínio Claito Bistafra|n|3804|-20943|-50552
+Santa Clara|a|450|-4968|-46962
+Clemente|a|475|-5451|-45032
+Sítio Claro|q|886|-9370|-42779
+O Clone|n|3766|-20148|-51000
+Clube Náutico Beco do Sol|n|4944|-28803|-53107
+Clube Náutico Refúgio|n|4944|-28820|-53107
+Santa Clara Alta|n|4944|-28730|-53206
+Clube Náutico Jacaré-Pepira|n|3518|-21896|-48818
+Santa Clara|a|883|-4764|-42796
+São Clemente|o|3191|-21725|-41525
+Santa Clara|a|1952|-11831|-37915
+Chácaras Santa Clara|o|3570|-22613|-47339
+Condomínio Cleonice Sanches|o|3570|-22559|-47311
+São Cláudio|o|1057|-3880|-40112
+Clube Náutico Ponta do Veleiro|o|3298|-21058|-50367
+Santa Clara|a|2005|-12961|-41042
+Santa Clara|a|1841|-12565|-40982
+Clara|o|653|-5230|-42964
+Fazenda Santa Clara|o|2848|-21691|-46551
+Claros|o|3522|-23811|-48304
+Chácara Santa Clara|o|3611|-22290|-46899
+Clube de Campo (UVA)|l|2271|-21963|-46587
+Clínica Mantiqueira|o|2304|-21279|-43645
+Fazenda Santa Clara|u|582|-5353|-43837
+Santa Clara|o|967|-6325|-39363
+Santa Clara I|o|967|-6325|-39364
+Santa Clara II|o|967|-6327|-39368
+Comunidade Clarinópolis|o|5201|-16113|-58328
+Santa Clara|a|320|-9172|-49632
+Comunidade Santa Clara|o|131|-3291|-64689
+Bairro dos Cláudios|o|3492|-23836|-47138
+Sítio Clareão|o|1452|-6754|-38143
+Comunidade Santa Clara|o|114|-3712|-57413
+Assentamento Clemente|o|1065|-3260|-39380
+Assentamento Clemente I|o|1065|-3253|-39379
+Fazenda Santa Clara|o|2012|-16897|-39615
+Bairro dos Cláudios|o|3692|-23836|-47264
+Santa Clara|a|1979|-12577|-40956
+Loteamento Santa Clara|o|5516|-18503|-50479
+Fazenda Santa Clara|o|1352|-6616|-35097
+Clube dos Trinta|o|3680|-22236|-49022
+Santa Clara|a|5297|-9876|-52264
+Clube dos Vinte|o|2352|-19797|-43635
+Fazenda Santa Clara|o|2693|-21639|-45915
+Santa Clara|o|972|-4612|-40599
+Assentamento Santa Clara|o|1763|-10524|-37001
+Clube de Pesca Mãe Natureza|o|3325|-22103|-48855
+Santa Clara|o|582|-5429|-43820
+Santa Clara Baixa|o|4696|-29307|-51465
+Vila Santa Clara|o|484|-4517|-46568
+Santa Clara|o|2946|-20017|-45186
+Bairro Claro|o|3693|-23835|-47770
+Claro|o|3693|-23847|-47744
+Santa Clara|o|4234|-25005|-54187
+Clarice|o|2144|-10767|-39167
+Fazenda Clarice|o|2144|-10769|-38927
+Fazenda Santa Clara 12|o|5433|-17305|-48004
+Lagoa Clara|o|1902|-11773|-41625
+Santa Clara|o|1998|-12188|-41632
+Santa Clara do Cajari|o|304|-473|-52065
+Comunidade Santa Clara|o|2595|-19526|-42148
+Clube do Sindicato dos Motoristas|o|3466|-20712|-49261
+Assentamento Santa Clara|o|594|-3914|-45113
+Vila Santa Clara|o|3976|-25592|-53936
+Santa Clara|l|2320|-22307|-44593
+Santa Clara|o|2029|-13853|-41410
+Lagoa Clara 2|o|1893|-11776|-41601
+Bairro dos Claudinos|o|3467|-24132|-48544
+Assentamento Santa Clara|o|3606|-22516|-52037
+Claúdios|o|876|-7554|-40718
+Clemente|o|2101|-14767|-40250
+Fazenda Santa Clara|o|2156|-14312|-42142
+Condomínio Clube Náutico Sucuri|l|3714|-21691|-49318
+Clube Campo Natureza|o|3698|-22655|-45166
+Sítio Santa Clara 1|o|1606|-7841|-38158
+Sítio Santa Clara 2|o|1606|-7836|-38160
+Santa Clara|o|2383|-20666|-46183
+Fazenda Santa Clara|o|1912|-14636|-41199
+Vila Clotilde|o|1366|-6949|-35421
+Clever Teixeira|o|4624|-29634|-50946
+Lagoa Clara|o|2087|-11877|-43134
+Vila Santa Clara|o|3425|-22073|-48290
+Centro do Clemente|o|455|-4236|-45585
+Condomínio Clube Náutico Porto Britânia|o|4167|-24677|-54237
+Fazenda Santa Clara|o|2788|-15209|-43309
+Santa Clara do Ingaí|o|4778|-28770|-53146
+Clavinote|o|3316|-22049|-49250

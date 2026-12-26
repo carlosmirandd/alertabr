@@ -1,0 +1,92 @@
+Alagoas|b|1770|-11257|-37436|8110
+Alagadiço|b|2044|-9417|-40504|3638
+Jardim de Alah|b|3113|-20378|-40373|2201
+Alazão|b|1652|-9801|-36637|388
+Alambari|b|3237|-22461|-44445|290
+Alagados|b|1162|-5215|-37351|195
+Alaíta|b|2626|-20083|-44602|61
+Alagoas|d|2804|-18623|-46665
+Alazans|d|972|-4583|-40895
+Alazão|d|2113|-10882|-41039
+Alagadiço|d|2113|-10681|-41287
+Alagoinha|d|906|-7083|-40174
+Alagadiço|p|2120|-9513|-38361
+Alagadiço Grande|p|506|-4184|-43468
+Alagadicinho|p|931|-4128|-38315
+Alagadiço|p|1900|-10468|-40851
+Alagoas|p|2002|-12429|-40336
+Alagoinhas|p|1824|-10987|-38136
+Alagoinha|p|808|-6893|-42494
+Alazão|p|1496|-8272|-39380
+Alagoinhas|p|2143|-10832|-39654
+Alagadiço da Onça|p|1902|-11877|-41648
+Alagoinha|p|1684|-10163|-36554
+Alagoinhas|p|2181|-13768|-43994
+Comunidade do Alacrino|p|3046|-19214|-41990
+Alagadiço Grande|p|877|-7936|-42097
+Vila Alagoas|p|1220|-5164|-37108
+Alagoinha|p|1670|-9600|-36607
+Alagoinhas|p|2157|-13038|-42250
+Alagoinha|p|1690|-9956|-36077
+Alagoinha|p|1242|-7431|-37626
+Alagadiço de Lage dos Negros|q|1900|-10180|-40944
+Alagadiço|q|1874|-12926|-43304
+Alagado do Iguaçu|p|4033|-25734|-52224
+Alacilândia|n|189|-8216|-49612
+Alagoinhas|q|2040|-10065|-38382
+Bairro das Alagoas|n|2433|-19908|-48348
+Alacuai|i|5267|-14334|-54577
+Alamo|i|5267|-12597|-53990
+Alagoinha / João Avelino|i|466|-5126|-46212
+Alagadicinho|q|2726|-17513|-42342
+Alapusi|i|81|937|-64558
+Alalau|i|117|-501|-61143
+Alagadiço|n|1772|-10480|-37567
+Jardim de Alá|l|3067|-18838|-48143
+Alagadiço|q|2092|-11923|-41567
+Alagadiço II|q|2092|-11911|-41582
+Alagoinhas|q|1964|-11654|-42683
+Alagamar|q|1803|-10605|-36754
+Alantesu-Sorano Waikisu|i|5255|-14054|-59789
+Alagado|n|4395|-27322|-51464
+Alancarina II|a|484|-4311|-46537
+Alagadiço Pequeno|a|877|-7862|-42099
+Alagamar|o|1416|-6944|-35092
+Alagadiço|o|2034|-11279|-40143
+Alagoinha|o|2034|-11073|-40743
+Alazão|o|1602|-8148|-39176
+Sítio Alagoinha|o|966|-6396|-38610
+Fazenda Alagadiço|o|2086|-10331|-39407
+Alagadiço|o|2194|-12493|-41890
+Alagadiço|o|883|-4598|-42702
+Alagoas|o|2060|-13898|-41826
+Alagoas|o|1779|-11257|-37831
+Alagoinhas|o|2168|-11271|-39516
+Alameda dos Caetés|o|2352|-19781|-43664
+Sítio Alazão|o|1488|-7820|-35562
+Alagadiço|o|1899|-9487|-43435
+Alagadiço|o|2117|-12716|-43169
+Fazenda Alagoinhas|o|1934|-12218|-38727
+Alagadiço Seco I|o|1031|-4051|-38283
+Alagadiço Seco II|o|1031|-4049|-38285
+Sítio Alagamar|o|1262|-6622|-35526
+Alambarizinho|o|3962|-22954|-50164
+Alagoinhas|o|2116|-13653|-42084
+Alambique do Barnabé|o|3535|-23142|-48602
+Alagadiço das Panelas|o|2136|-10922|-40081
+Alagoas|o|1955|-10591|-38173
+Alagadiço|o|2207|-12079|-41623
+Alagoas 1|o|1937|-10300|-37973
+Alambique|o|1867|-11529|-39109
+Alagadiço 1|o|1863|-12007|-42021
+Alagadiço 2|o|1863|-12010|-42002
+Alazão|o|2562|-20810|-45897
+Alagadiço Fundo|o|1866|-11906|-41768
+Sítio Alagadiço|o|1608|-8313|-40602
+Alagoinha 2|o|1670|-9594|-36604
+Alagoinha|o|1832|-13406|-42136
+Alagadico|o|792|-3758|-42536
+Alagoinha dos Duro|o|2157|-13052|-42256
+Alazão|o|2102|-11601|-39607
+Alazão|o|781|-4350|-41651
+Alagoado|o|844|-9037|-44030

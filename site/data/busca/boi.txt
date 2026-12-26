@@ -1,0 +1,108 @@
+Boiçucanga|b|3833|-23778|-45613|8894
+Boi Morto|b|4970|-29716|-53869|2890
+Boicininga|b|3990|-25291|-49247|917
+Boiadeiro|b|5185|-17311|-53222|1393
+Boiúna|b|85|-2975|-57589|1011
+Boituville|b|3345|-23350|-47654|219
+Boi Morto|b|1021|-4738|-37963|373
+Boim|d|264|-3127|-55248
+Lagoa do Boi|d|1866|-11910|-41746
+Boi Preto|d|4708|-27979|-53158
+Boiteuxburgo|d|4464|-27423|-49187
+Lagoa do Boi|p|2239|-14945|-40926
+Boi|p|476|-3026|-43034
+Boiadeiro|p|1824|-11102|-38036
+Lagoa do Boi|p|1852|-11098|-38994
+Boi Morto|p|1523|-7592|-39756
+Boíba|p|723|-3419|-41458
+Boi Selado|p|1141|-6023|-36907
+Lagoa dos Bois|p|905|-4713|-40757
+Morro do Boi|q|4337|-27044|-48600
+Boi Seco de Baixo|p|1408|-7689|-35871
+Boitaraca|q|2231|-13356|-39051
+Boi Morto|p|668|-5789|-42700
+Lagoa dos Bois|q|2642|-15667|-44527
+Boi Laranja|p|751|-6813|-42710
+Boi Manso 2|q|661|-3636|-43803
+Boi Manso|q|661|-3608|-43797
+Boi de Carro|q|611|-2153|-45217
+Alto dos Bois|q|2377|-17659|-42351
+Boi Morto|q|872|-9217|-42724
+Lagoa dos Bois|q|872|-9221|-42685
+Boia|n|3246|-21597|-41927
+Boi de Carro|q|5272|-16252|-56594
+Boi Cavalo|q|536|-2641|-43920
+Boi Morto|i|445|-6317|-47581
+Boitaraca|q|2030|-13732|-39153
+Lagoa dos Bois|q|2100|-10865|-39443
+Boipeba|q|1894|-13586|-38928
+Boitaraca|q|2212|-13537|-39096
+Boi|q|2126|-14572|-42654
+Boitacara|q|2099|-13590|-39022
+Boiador|i|103|-6408|-67940
+Alto dos Bois|q|2274|-17663|-42355
+Morro do Boi|i|370|-8520|-47378
+Lagoa do Boi|q|746|-9394|-42823
+Boi Morto|o|653|-4999|-42934
+Sítio Boi Morto 2|l|1067|-3868|-41022
+Alto do Boi|o|995|-4002|-38838
+Alto do Boi I|o|995|-4003|-38823
+Boi Morto|o|1900|-10386|-40305
+Boi Morto|o|1883|-14107|-41981
+Boi Manso|l|1604|-8364|-36499
+Sítio Boi Morto|o|1289|-6893|-38601
+Lagoa dos Bois|o|1007|-5171|-38474
+Lagoa dos Bois I|o|1007|-5170|-38476
+Lagoa dos Bois II|o|1007|-5174|-38440
+Lagoa dos Bois III|o|1007|-5172|-38466
+Lagoa dos Bois IV|o|1007|-5173|-38477
+Lagoa dos Bois V|o|1007|-5169|-38478
+Lagoa dos Bois VI|o|1007|-5174|-38478
+Lagoa dos Bois VII|o|1007|-5182|-38438
+Lagoa do Boi|o|992|-5086|-37997
+Sítio Boi Seco 1|o|1567|-7858|-35416
+Sítio Boi Seco 2|o|1567|-7870|-35417
+Boi Velho|o|999|-7303|-38820
+Lagoa dos Bois|o|2060|-13809|-41984
+Lagoa dos Bois|o|899|-3111|-39590
+Boi Branco|o|1470|-8916|-36893
+Lagoa dos Bois|o|1470|-9099|-36971
+Boi Velho|o|745|-3913|-42355
+Boi Velho|o|2168|-11305|-39439
+Lagoa do Boi|o|1681|-9747|-36787
+Boião|o|660|-3268|-43497
+Lagoa dos Bois|o|1899|-9507|-43063
+Lagoa dos Bois|o|1915|-14059|-44023
+Lagoa do Boi|o|1804|-9998|-37672
+Comunidade Boiador|o|97|-2501|-65438
+Boi Manso|o|731|-10509|-45273
+Boi Bravo|o|1907|-15498|-41107
+Boi Novo|o|2232|-11311|-39443
+Assentamento Boiadeiro|o|1749|-9714|-36938
+Assentamento Boiadeiro 2|o|1749|-9715|-36938
+Boi Morto|o|2116|-13431|-42288
+Lagoa do Boi|o|1926|-14147|-44460
+Boi do Carvalho|o|1583|-8068|-39614
+Boião|o|620|-3269|-43511
+Boiada|o|2210|-13495|-42493
+Sítio Bois|o|1049|-7262|-39774
+Lagoa de Boi 2|o|1253|-6942|-35343
+Assentamento do Bóia|o|79|-4430|-70166
+Boi Preto|o|1867|-11533|-39048
+Boi Perdido|o|3984|-24894|-49181
+Boi Pintado|o|2792|-19398|-44693
+Lagoa do Boi|o|1529|-7899|-35926
+Lagoa dos Bois|o|1010|-3874|-40747
+Lagoa do Boi|o|1992|-12246|-39300
+Lagoa dos Bois|o|1713|-9533|-37188
+Lagoa do Boi|o|1661|-9470|-36888
+Alto do Boi|o|538|-4567|-44840
+Boiada|o|816|-10323|-44727
+Lagoa de Boi|o|1366|-6943|-35343
+Sítio Boi Morto|o|1252|-6744|-38086
+Sítio Boi Seco|o|1408|-7691|-35886
+Sítio Boi Seco 1|o|1408|-7691|-35901
+Boiadas|o|719|-3612|-41932
+Lagoa do Boi|o|1780|-10036|-37184
+Lagoa do Boi|o|811|-7842|-42244
+Sítio Boi|o|1422|-6791|-38004

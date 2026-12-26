@@ -1,0 +1,42 @@
+Vila Izabel|b|4005|-25457|-49295|12859
+Santa Izabel|b|5316|-15653|-56181|14466
+Santa Izabel|b|2315|-20042|-44211|3357
+Santa Izabel|b|1722|-10265|-36557|3134
+Vila Izabel|b|4684|-31395|-52668|2536
+Vila Izabel|b|4168|-26215|-52665|1786
+Santa Izabel|b|3182|-22522|-44165|1206
+Santa Izabel|b|5201|-16084|-57679|1072
+Izabel|b|4611|-29785|-55803|1118
+Izabel|b|4383|-26441|-49281|681
+Vila Izabel|b|4333|-26950|-49401|480
+Santa Izabel|b|31|-8798|-63699|201
+Santa Izabel|b|713|-4811|-42145|3
+Santa Izabel|d|4558|-28110|-49989
+Izidolândia|d|0|-12602|-62176
+Santa Izabel do Sul|d|4631|-32117|-52598
+Santo Izidro|d|1033|-4271|-40565
+Santo Izidro|d|4828|-29533|-54787
+Comunidade Santa Izabel|p|111|-2555|-60762
+Santo Izídio|p|1064|-3473|-40869
+Izabelense|p|793|-4306|-42911
+Santa Izabel|q|662|-2950|-45140
+Santa Izabel|i|305|3761|-51595
+Centro do Izidório|q|461|-3352|-44549
+Bairro dos Izidoros|n|3549|-23292|-45789
+Izacolândia|o|1590|-9008|-40291
+Recanto Santa Izabel|o|3334|-22156|-49117
+Santa Izabel|a|542|-4033|-47194
+Santa Izabel|o|2558|-18766|-41993
+Santa Izabel|a|573|-3359|-43823
+Santa Izabel|a|2945|-16491|-40306
+Comunidade Santa Izabel|o|109|-3379|-60688
+Izabelinha|o|686|-4289|-42374
+Fazenda Izabel|o|3996|-23213|-50606
+Santa Izabel|o|2781|-22264|-46292
+Assentamento Santo Izídio|o|829|-3781|-41409
+Santa Izabel|o|596|-4857|-44771
+Santo Izidro|o|1011|-4271|-38983
+Izidoro|o|2286|-19836|-45128
+Santa Izabel / Vanglória|o|3306|-22099|-48947
+Izidoro|o|1445|-7177|-35657
+Condomínio Santa Izabel|o|3784|-21294|-47478

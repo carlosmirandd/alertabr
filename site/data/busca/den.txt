@@ -1,0 +1,60 @@
+Dendê|b|949|-3798|-38557|13438
+Lagoa de Dentro|b|1293|-7200|-35956|725
+Praia do Dendê|b|2176|-12954|-39260|33
+Morro de Dentro|d|4866|-29395|-49985
+Lagoa de Dentro 1|p|1477|-7660|-40507
+Lagoa de Dentro|p|918|-4295|-37995
+Dendê|p|637|-3958|-44401
+Sítio de Dentro|p|4546|-27660|-48776
+Lagoa de Dentro|p|2082|-11270|-40852
+Dendê|p|1086|-6188|-35229
+Lagoa de Dentro|p|1882|-11956|-42574
+Morro de Dentro|q|1969|-14296|-42828
+Dente de Onca|i|284|-2286|-48337
+Denislópolis|n|5516|-18349|-50316
+Lagoa de Dentro|q|872|-9325|-42754
+Lagoa de Dentro|i|460|-5376|-46493
+Sítio Dendê|q|2075|-12835|-38929
+Dendê|q|2075|-12779|-38912
+Dendê|q|1888|-12658|-38852
+Lagoa de Dentro|q|1014|-5701|-40802
+Lagoa de Dentro 1|q|1014|-5703|-40801
+Lagoa de Dentro 2|q|1014|-5703|-40805
+Lagoa de Dentro 3|q|1014|-5706|-40800
+Lagoa de Dentro|q|1125|-5812|-35502
+Lagoa de Dentro|o|882|-4972|-42660
+Dendezeiro-Taboca|l|1778|-10753|-37426
+Lagoa de Dentro|a|2113|-10920|-40988
+Lagoa de Dentro|o|1652|-9791|-36686
+Dendezeiro|o|1778|-10761|-37421
+Lagoa de Dentro 2|o|1477|-7659|-40513
+Lagoa de Dentro 3|o|1477|-7668|-40513
+Lagoa de Dentro 4|o|1477|-7668|-40505
+Lagoa de Dentro 5|o|1477|-7652|-40510
+Dendê|o|2231|-13277|-39395
+Dengoso|o|826|-7166|-41477
+Denpasa|l|257|-1277|-48253
+Lagoa de Dentro|o|903|-4792|-37589
+Lagoa de Dentro|o|830|-4393|-41776
+Lagoa de Dentro|o|1065|-3252|-39268
+Lagoa de Dentro|o|2220|-10947|-38977
+Jardim de Dentro|o|1779|-11322|-37773
+Fazenda de Dentro|o|2040|-10193|-38140
+Dengoso|o|2854|-15649|-43265
+Lagoa de Dentro|o|1681|-9798|-36877
+Lagoa de Dentro|o|1899|-9494|-43030
+Lagoa de Dentro do Pombo|o|1899|-9536|-43067
+Lagoa de Dentro|o|723|-3542|-41496
+Lagoa de Dentro|o|1804|-9927|-37651
+Lagoa de Dentro|o|1861|-13702|-40873
+Lagoa de Dentro|o|1902|-11733|-41703
+Dendezeiro|o|2051|-13153|-39444
+Lagoa de Dentro|o|981|-4609|-39551
+Lagoa de Dentro I|o|981|-4602|-39556
+Lagoa de Dentro|o|1430|-7127|-38465
+Lagoa de Dentro|o|947|-6935|-39585
+Dendê|o|1518|-7982|-35667
+Lagoa de Dentro|o|905|-4810|-40818
+Lagoa de Dentro|o|1324|-7573|-35824
+Assentamento Denis Gonçalves|o|2554|-21576|-43209
+Lagoa de Dentro|o|1431|-7821|-38116

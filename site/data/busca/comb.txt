@@ -1,0 +1,9 @@
+Combate|b|1039|-4975|-39033|2694
+Vila Comboni|b|3162|-19027|-40530|1356
+Vila Comboni|b|4451|-27804|-50330|500
+Comboios|i|3105|-19745|-40010
+Combucão|q|233|-2735|-49871
+Combute|q|589|-3170|-45186
+Fazenda Combucas|o|2034|-11328|-40178
+Comboeiro|o|885|-6482|-41800
+Comboio|o|2025|-12652|-39673

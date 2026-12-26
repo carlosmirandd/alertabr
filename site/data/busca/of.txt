@@ -1,0 +1,8 @@
+Oficinas|b|4186|-25123|-50150|22279
+Oficinas|b|4587|-28494|-49022|10921
+Oficinas Velhas|b|3181|-22475|-43836|3789
+Oficina|b|4598|-27019|-51139|1296
+Setor Oficinas Placa das Mercedes - Riacho Fundo|n|5569|-15881|-47996
+Ofayé Xavante|i|5119|-21249|-52133
+Ofayé-Xavante 2|i|5119|-21272|-52156
+Oficina|o|948|-3843|-40232

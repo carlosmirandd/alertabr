@@ -1,0 +1,55 @@
+Ganchinho|b|4005|-25576|-49257|19045
+Ganguri|b|3187|-22465|-42662|1570
+Gangorra|b|915|-7182|-38774|1316
+Gangorra II|p|2044|-9831|-40623
+Gandu II|p|1778|-10756|-37396
+Gangorra|p|1675|-9268|-38126
+Gangorrinha|p|1059|-5307|-38103
+Gangu|p|1941|-11592|-38082
+Condomínio Residencial Gan Éden Maricá|n|3215|-22862|-42779
+Sítio Gangorrinha|p|1122|-5475|-37539
+Gangorra|p|1195|-4943|-37308
+Ganga Zumba|q|2851|-20415|-42884
+Gangorra|q|2612|-17883|-43038
+Gandra|n|2954|-19855|-42926
+Gandu|o|882|-4930|-42669
+Gangorra|o|978|-3438|-39639
+Gangorras|o|978|-3421|-39644
+Gandu I|o|1778|-10739|-37406
+Gandu Ribeira|o|1778|-10793|-37394
+Gandu Ribeira II|o|1778|-10803|-37404
+Gangorra|o|1041|-5042|-39346
+Gangoras|o|2782|-20384|-43689
+Fazenda Gangorra 1|o|1929|-11619|-39251
+Gangorra 2|o|1929|-11634|-39252
+Gangorra|o|992|-5097|-38105
+Gangorra I|o|992|-5105|-38117
+Gangorra|o|1892|-14240|-42583
+Sítio Gangorra|o|1396|-7491|-35844
+Sítio Gangorra 1|o|1466|-7768|-37609
+Sítio Gangorra 2|o|1466|-7766|-37606
+Gangorra|o|1073|-6869|-39459
+Gangorra I|o|1073|-6875|-39459
+Gangorra|o|2198|-10250|-41419
+Gangorra|o|1024|-3477|-39215
+Gangorra I|o|1024|-3477|-39220
+Gangorra II|o|1024|-3486|-39223
+Assentamento Gangorrinha|o|1496|-8267|-39195
+Sítio Gancho|o|1544|-7603|-40205
+Gancho|o|467|-3561|-44710
+Ganchinho|o|4110|-25700|-49352
+Gangorra|o|723|-3401|-41617
+Gangorra|o|689|-4157|-41974
+Gangorra|o|2106|-11247|-38403
+Gangorra 1|o|2106|-11388|-38470
+Gangorra Nova|o|2106|-11383|-38470
+Fazenda Gangorra|o|956|-3940|-40345
+Gandiba|o|2188|-13046|-39505
+Gancho do Galo 1|o|1645|-7764|-35872
+Gancho do Galo 2|o|1645|-7760|-35873
+Sítio Gangorra|o|1336|-6518|-37831
+Sítio Gangorra 2|o|1336|-6513|-37832
+Ganduzinho|o|2103|-13824|-39550
+Gangorra|o|1314|-6722|-35929
+Ganges de Cima|o|2338|-19046|-42773
+Ganges do Meio|o|2338|-19072|-42777

@@ -1,0 +1,413 @@
+Acari|b|3242|-22822|-43341|29673
+Acupe|b|2162|-12993|-38493|13074
+Aclimação|b|3067|-18874|-48230|11918
+Açude|b|3266|-22499|-44139|8346
+Jardim Acácia|b|1957|-12271|-38966|6023
+Acaiaca|b|2309|-19845|-43895|2921
+Açude|b|1416|-7130|-34977|7043
+Jardim Aclimação|b|5219|-15582|-56074|4222
+Açaí|b|303|79|-51080|4748
+Acácio Figueiredo|b|1293|-7268|-35919|4585
+Açafrão|b|3531|-23509|-46364|3653
+Recanto das Acácias|b|3247|-22790|-43020|2643
+Parque das Acácias|b|2315|-19937|-44127|3449
+Acaracuzinho I|b|994|-3847|-38615|4135
+Acarapé|b|882|-5071|-42830|2499
+Aclimação|b|2802|-20750|-46602|5017
+Acaracuzinho II|b|994|-3849|-38615|3745
+Acquaville|b|308|-24|-51189|4373
+Acaba Mundo|b|2309|-19961|-43929|1520
+Academia|b|4261|-25513|-49141|2895
+Açude|b|934|-3741|-38656|2752
+Acácias|b|5180|-20775|-51679|3428
+Jardim das Acácias|b|303|99|-51102|1910
+Açores|b|4398|-27779|-48530|1562
+Jardim das Acácias|b|3048|-17870|-41527|2036
+Jardim Acácia|b|5309|-14627|-57501|2073
+Jardim Aclimação|b|4120|-23446|-51917|1151
+Açaizal|b|239|-3008|-47372|1801
+Jardim das Acácias|b|3252|-22811|-42111|1643
+Açaí|b|130|-5631|-63191|2429
+Acaraú|b|3888|-23460|-45060|972
+Recanto dos Açores|b|4398|-27498|-48506|458
+Açude|b|2315|-19947|-44235|511
+Jardim Acapulco|b|2433|-19923|-48388|1220
+Accioly|b|957|-4037|-38631|1153
+Acapulco|b|3478|-23955|-46195|436
+Açaí|b|11|-10847|-61969|536
+Açude Oriente II|b|1014|-5554|-40784|920
+Acácias|b|5259|-13828|-56098|641
+Açudinho|b|926|-4093|-39059|996
+Parque das Acácias|b|4563|-28325|-49166|995
+Nova Acopiara|b|894|-6084|-39451|639
+Acelino Flores|b|4730|-28658|-53643|477
+Açude Novo|b|935|-6607|-39056|633
+Açude Velho|b|935|-6612|-39055|580
+Jardim das Acácias|b|3335|-20942|-48462|337
+Parque das Acácias Sul|b|4746|-30103|-51629|367
+Açude|b|933|-4645|-40193|517
+Açude das Pedras|b|1331|-7343|-35335|326
+Alto do Açude|b|669|-5885|-42632|340
+Açude Oriente I|b|1014|-5547|-40788|260
+Acampamento Anchieta|b|3801|-23777|-46448|66
+AC|b|3345|-23273|-47667|142
+Parque das Acácias Norte|b|4746|-30085|-51640|155
+Acampamento|b|929|-6538|-39500|208
+Açude Novo|b|926|-4238|-39198|67
+Acupe|d|2175|-12661|-38745
+Acuruí|d|2606|-20208|-43723
+Açu da Torre|d|2079|-12525|-38011
+Açungui|d|4220|-24988|-49481
+Açudina|d|2170|-13198|-44153
+Açudinho dos Costas|d|1005|-5697|-39508
+Açudinho|d|1060|-4846|-40157
+Açuanópolis|d|89|-8198|-63870
+Acioli|d|3137|-19656|-40464
+Açude dos Pinheiros|d|964|-4942|-38620
+Novo Acre|d|1997|-13434|-41108
+Vila Acari|d|2835|-15864|-45190
+Acauã de Minas|d|2682|-17133|-42771
+Açoita Cavalo|d|4759|-27344|-53953
+Acampamento 8 de Março|p|5569|-15592|-47574
+Acampamento Che Guevara|p|5569|-15917|-48166
+Acampamento FN Rajadinha II|p|5569|-15731|-47663
+Acampamento Nelson Mandela|p|5569|-15705|-47749
+Acampamento 1º de Agosto|p|3980|-25041|-53304
+Acampamento Casa Nova|p|3980|-25089|-53199
+Acampamento Dorcelina Folador|p|3980|-25101|-53265
+Aciteua|p|174|-999|-46682
+Açude|p|2120|-9389|-38318
+Acampamento Nova Jerusalém Fazenda Canta Galo|p|2768|-19787|-44901
+Açuzinho|p|1784|-10946|-37556
+Acarape|p|1064|-3675|-40969
+Achado|p|2000|-11330|-41778
+Açude|p|1929|-11686|-39207
+Centro de Acolhimento Warao - Emater|i|882|-5061|-42705
+Centro de Acolhimento Warao - Memorare|i|882|-5047|-42817
+Centro de Acolhimento Warao - Poty Velho|i|882|-5035|-42828
+Centro de Acolhimento Warao - Vila Concórdia|i|882|-5130|-42778
+Acampamento Novo Oeste|p|270|-5492|-51036
+Acimim|p|1074|-3610|-41251
+Acapu|p|185|-2282|-47236
+Açaiteua|p|185|-1903|-47199
+Acampamento dos Engenheiros|n|3811|-23741|-46635
+Açudinho 1|p|1492|-8096|-36419
+Sítio Açude Novo|p|1613|-8512|-36517
+Comunidade Acuraua|p|71|-8072|-71178
+Comunidade Açu Puranga|p|80|-3643|-59638
+Acapusinho Km 52|p|195|-850|-47856
+Açude|p|2064|-13017|-42538
+Novo Acordo|p|1908|-10720|-39343
+Açu|p|248|-2167|-53720
+Açudinho|p|917|-4420|-38894
+Açudinho dos Vianas|p|917|-4413|-38879
+Acampoeste|p|2178|-12461|-45290
+Acampamento|p|658|-2294|-45516
+Açude dos Alexandrinos|p|1025|-6077|-40514
+Sítio Açude da Porta|p|1619|-7526|-37363
+Acará Mirim|p|570|-3543|-45296
+Açaizal|i|264|-2635|-54509
+Açudinho|p|1633|-7894|-36084
+Açude Saco II|p|1565|-8550|-40168
+Acutíua|p|500|-1344|-46076
+Açude dos Vianas|p|1070|-3624|-39482
+Acampamento Frei Henri de Roisiers|p|192|-6088|-49728
+Fazenda Novo Achado|p|2113|-10897|-41144
+Açude|p|721|-5367|-41718
+Acuípe|p|2227|-15092|-38998
+Açude São Vicente|p|870|-5506|-41344
+Açude Frios|p|1069|-3695|-39294
+Vila Acampamento|p|1040|-6258|-39222
+Acaraci|p|2007|-14363|-39923
+Acampamento Noelton Angélico|a|5569|-15729|-48098
+Acampamento da Rodoviária|i|4910|-28255|-52394
+Açaizal Grande|p|646|-5447|-47165
+Acampamento Nova Esperança|n|3298|-21052|-50469
+Sítio Acará|p|1362|-7325|-35551
+Açudinho|p|1638|-7818|-35203
+Vila Acre|p|1220|-5066|-37028
+Acuípe|i|1990|-15068|-39010
+Acuípe do Meio|i|1990|-15006|-39022
+Acuípe do Meio 2|i|1990|-15074|-39030
+Acuípe de Baixo e Tetama|i|1990|-15081|-39000
+Açaizal Grande|p|491|-5449|-47165
+Acaraqui|q|151|-1778|-48906
+Acaraci|p|1945|-14364|-39921
+Acampamento Nova Semente|p|3982|-25224|-53189
+Acuá|q|182|-2421|-49556
+Alto do Acará|q|168|-1506|-48618
+Comunidade Acanauí|p|105|-1823|-66609
+Vila do Açude|n|5079|-29527|-56771
+Acampamento São Roque|i|4753|-27602|-52235
+Acochadinho|q|469|-4251|-44673
+Acauã|p|1128|-5616|-36880
+Acará|q|223|-1982|-48599
+Acará Mirim|i|284|-2690|-48276
+Acahé|i|234|2248|-56007
+Acapu|q|234|-1262|-56146
+Açaiteua|n|292|-1154|-46355
+Açu|p|273|-872|-47946
+Academia da Polícia Militar|n|1585|-7925|-35155
+Acará Poço|i|125|140|-69203
+Açaituba|i|125|888|-66861
+Açaí-Paraná|i|125|204|-68054
+Comunidade Acubuco|i|125|901|-66854
+do Açaí|i|125|1104|-69778
+Sitio Acará|i|125|750|-67236
+Acampamento 3 de Maio|l|5569|-15708|-47740
+Acampamento José Wilker|l|5569|-15609|-47801
+Acampamento Sobradinho MATR|l|5569|-15671|-47743
+Açaizal|q|166|-2804|-49668
+Acampamento da ACM / Condomínio Le Portier|n|3692|-23627|-47401
+Acampamento|i|662|-3127|-45102
+Acari|p|1316|-6786|-37582
+Acauã|p|1178|-5099|-35801
+Açaizal|i|108|-7309|-64782
+Achado de Cima|q|2930|-19367|-42643
+Acaru|q|2086|-10264|-39372
+Acudinho 1|q|1520|-8017|-37619
+Acudinho 2|q|1520|-8023|-37620
+Acudinho 3|q|1520|-8015|-37616
+Acorizal|i|5239|-10597|-58395
+Açaí|i|95|-6890|-70241
+Achui 1|q|589|-3193|-45262
+Achui 2|q|589|-3186|-45257
+Achuí I|q|589|-3190|-45269
+Acre|q|513|-1821|-44873
+Açude|q|513|-1820|-44873
+Acajui|q|213|-1927|-49383
+Acoque|n|664|-3575|-44962
+Acaraí|q|1898|-13973|-39135
+Açaizal|i|305|3895|-51516
+Acutinga|q|1888|-12615|-38826
+Açougue Velho|q|1999|-12018|-38779
+Acorizal|i|5197|-14991|-57098
+Açude dos Carvalhos|i|1014|-5668|-40805
+Acapuri de Cima|i|97|-2671|-66816
+Acapuri do Meio|i|97|-2682|-66806
+Acqua Minas|n|2904|-20281|-47107
+Açude Sítios Novos|a|934|-3755|-38938
+Açaizal|i|210|-6883|-57579
+Acaraí|q|2076|-13903|-38957
+Acenso|n|1796|-10459|-37214
+Aconã|i|1749|-10071|-36943
+Aconã - Ouricuri|i|1749|-10037|-36913
+Acury|i|84|-4782|-62544
+Açude|q|2634|-19350|-43655
+Açaí 2|i|130|-6094|-64861
+Acuaçu|i|81|-108|-64028
+Vila Açaí|n|3517|-21389|-48985
+Acampamento Galdino Pimentel|i|5302|-16489|-55051
+Açacar|i|79|-4767|-70197
+Acampamento Mariele Franco|o|5569|-15904|-47707
+Fazenda Açude Velho|i|1572|-8258|-38652
+Achuí|q|569|-2063|-44796
+Acampamento Sem Denominação|i|5140|-23655|-54571
+Acarabixí|i|123|-344|-64492
+Acariquara|i|123|-593|-64826
+Açaituba|i|123|-455|-64884
+Acairenda|i|504|-2590|-46109
+Acauã|q|1184|-5618|-35683
+Acaraú|q|3379|-25015|-47937
+Novo Acordo|i|65|-8281|-72479
+Açaisal|i|106|-2827|-65780
+Acre|q|647|-1753|-44916
+Açude 1|q|647|-1736|-44972
+Açude|q|647|-1736|-44972
+Acorizal|i|5278|-16232|-59416
+Morro do Acutiwaia|i|105|-3|-70040
+Acampamento Santa Maria|n|644|-4019|-45243
+Acampamento José Arnaldo|l|1590|-9335|-40687
+Açaí / Agrovila Sudelândia|a|450|-4836|-47695
+Açaí / Nova Conquista|a|450|-4956|-47746
+Açaí / Nova Vitória|a|450|-4835|-47592
+Açaí / Vila Conquista da Lagoa|a|450|-4899|-47620
+Açaí / Vila Macaúba|a|450|-4878|-47768
+Acuri|i|5196|-16997|-56551
+Acampamento|n|2262|-18999|-42001
+Nova Acuí|i|5254|-14280|-52069
+Acampamento Capivari do Sul - RS-040 (Mbyá-Guarani)|i|4691|-30143|-50555
+Acácio Flores|q|4743|-29620|-53355
+Acampamento Passo do Índio / Linha Lauter|i|4838|-27686|-53174
+Açude de Dentro|o|1293|-7344|-36087
+Acoci (Arizona)|a|923|-6957|-40214
+Acoci (Santa Maria)|a|923|-6993|-40196
+Acoci (São José)|a|923|-6974|-40177
+Acampamento Maila Sabrina|a|4154|-24169|-51279
+Acarau|o|3836|-23933|-46491
+Açaizal|a|542|-3931|-47081
+Acesso Aeroporto|o|4377|-27131|-52678
+Acampamento El Dourado|o|539|-5245|-47627
+Acampamento Núcleo Enge-Rio|u|234|-1053|-57042
+Acampamento Palmares|o|3298|-21091|-50565
+Acampamento Santa Clara|o|322|-7313|-48099
+Acauf|o|2137|-16387|-39103
+Acesso Itabela a Itaporanga|o|2137|-16610|-39360
+Acampamento Campo e Cidade Paulo Botelho|l|3551|-20973|-47863
+Acauã|a|1198|-6107|-36662
+Acesso a BR 316|o|501|-4878|-43253
+Acarahy|o|4290|-24866|-53832
+Acaba Vida - Córrego Machadinha|l|5480|-14857|-48455
+Acesso Candidópolis|o|2604|-19699|-43224
+Condomínio das Acácias|o|2802|-20713|-46655
+Acauã|a|1252|-6817|-38083
+Condomínio das Acácias|o|3657|-23056|-49878
+Açu|o|1784|-10913|-37569
+Açu Velho II|o|1784|-10917|-37577
+Comunidade Acapuri de Baixo|l|97|-2676|-66664
+Aceno|o|967|-6435|-39233
+Açude do Governo|o|967|-6428|-39196
+Açude do Governo I|o|967|-6430|-39197
+Açude do Governo II|o|967|-6431|-39198
+Açude das Negras|o|475|-5197|-44934
+Comunidade Acapu|o|131|-3605|-64494
+Acampamento Coração de Pedra|o|5416|-15259|-49156
+Comunidade Açaí Curumum|o|156|-1936|-54682
+Comunidade Acajatuba|o|101|-3093|-60504
+Acampamento Vida Melhor|o|2002|-12526|-40343
+Açude da Baixa|o|830|-4288|-41915
+Açude Novo|o|1007|-5067|-38419
+Açude Novo II|o|1007|-5067|-38425
+Açude Novo III|o|1007|-5063|-38433
+Açude Novo IV|o|1007|-5067|-38422
+Açude Favelas|o|1062|-5980|-40123
+Açudinho|o|1062|-5908|-40039
+Açudinho I|o|1062|-5907|-40044
+Sítio Açude|o|966|-6504|-38679
+Acampamento Goiana|o|2012|-16806|-39715
+Acampamento Macaé|o|3290|-20773|-51194
+Acampamento Rio Grande|o|2548|-20021|-49295
+Acampamento Acucena 2|o|1750|-9195|-36082
+Acende Candeia de Baixo|o|1052|-3606|-38916
+Acende Candeia de Baixo I|o|1052|-3604|-38917
+Acende Candeia de Cima|o|1052|-3617|-38900
+Acende Candeia de Cima I|o|1052|-3612|-38899
+Acende Candeia de Cima II|o|1052|-3607|-38900
+Acende Candeia de Cima III|o|1052|-3598|-38899
+Acende Candeia de Cima IV|o|1052|-3610|-38901
+Açude Novo|a|818|-5930|-42452
+Açude Novo|o|918|-4526|-38314
+Açude Novo|o|954|-3111|-40897
+Comunidade Açaí|o|212|-2424|-56279
+Povoado Acampamento|o|662|-3125|-45098
+Acampamento Maria Eleonora|o|1675|-9352|-38153
+Açudinho 2|o|1492|-8103|-36425
+Açudinho 3|o|1492|-8100|-36418
+Açudinho 4|o|1492|-8105|-36425
+Açudinho 5|o|1492|-8098|-36423
+Sitio Açude das Capoeiras|o|1613|-8563|-36466
+Acampamento Nova Canaã|l|4171|-23904|-52249
+Achado|o|2930|-19356|-42606
+Achado do Meio|o|2930|-19373|-42608
+Sítio Ação|o|977|-3762|-39474
+Açude Novo|o|894|-6142|-39627
+Açudinho|o|894|-6177|-39484
+Açudinho I|o|894|-6175|-39483
+Acampamento Maracujina - Santa Dica|o|5511|-13271|-48921
+Açuzinho|o|2079|-12550|-38035
+Acampamento Sem Terra|o|2189|-12492|-38539
+Açude|o|1027|-5452|-39901
+Acampamento 16 de Abril|o|2261|-16018|-40515
+Sitio Açude dos Costa|o|1520|-8216|-37800
+Acampamento Canaã|l|3982|-25242|-53257
+Açude Velho|o|587|-4650|-44685
+Açaizal|o|302|-558|-52237
+Açude do Arrodeio|o|1618|-7858|-38789
+Acampamento|o|486|-3648|-42961
+Açude|o|2150|-11651|-39530
+ACAFAM|o|2088|-11572|-41191
+Açungui do Meio|o|4071|-25046|-49538
+Acampamento Forquilha|o|5480|-14255|-48332
+Acampamento Pão de Açúcar|o|1763|-10452|-36938
+Acu|o|1899|-9309|-43410
+Acampamento Serraria|o|197|-6022|-49199
+Acampamento|o|1014|-5623|-40720
+Acampamento I|o|1014|-5621|-40718
+Acampamento|o|689|-4043|-42012
+Acaras|o|1980|-14079|-39353
+Acoci|o|923|-6986|-40151
+Açude Seco|o|1570|-8938|-37654
+Acampamento Amora|o|1708|-9275|-35912
+Acampamento Luís Gustavo Henrique|l|3402|-20190|-48709
+Açaizal dos Pernambucanos|o|545|-5373|-47420
+Açudinho|o|1015|-4560|-38498
+Açudinho I|o|1015|-4555|-38508
+Açude Carão|o|1060|-4823|-40362
+Açude Carão I|o|1060|-4825|-40363
+Açudinho|o|990|-6578|-39752
+Açudinho I|o|990|-6571|-39741
+Acais|o|1249|-7408|-34938
+Acampamento Garapu|o|1249|-7342|-34916
+Açude dos Viana|o|1070|-3621|-39471
+Sítio Açudinho 1|o|1524|-7977|-35423
+Sítio Açudinho 2|o|1524|-7969|-35431
+Acesso Chorazoi|o|1896|-15392|-39469
+Achuí|o|580|-2665|-44930
+Açudinho|o|2634|-19602|-43784
+Açude Orós|o|1016|-6279|-39006
+Açude Orós I|o|1016|-6281|-39003
+Açude Orós II|o|1016|-6278|-39000
+Sítio Açude de Pedras|o|1562|-7921|-35308
+Açaizal do Prata|o|170|-2917|-54872
+Açudinho|o|1250|-6591|-38363
+Comunidade Açuã|o|89|-7476|-64068
+Açude Velho I|o|1069|-3613|-39372
+Açude Velho II|o|1069|-3608|-39372
+Fazenda Açude Velho|o|1069|-3617|-39369
+Fazenda Açude Velho I|o|1069|-3613|-39372
+Fazenda Açude Velho II|o|1069|-3608|-39372
+Fazenda Açude|o|1063|-3895|-39632
+Acampamento Rosa Luxemburgo / Meia Pataca|o|5395|-14530|-49910
+Açude do Pereira|o|982|-5463|-38732
+Acampamento Trapiá 1|o|1536|-9137|-36873
+Acampamento Trapiá 2|o|1536|-9145|-36872
+Acampamento Trapiá 3|o|1536|-9134|-36865
+Acampamento Trapiá 4|o|1536|-9132|-36864
+Acampamento Trapiá 5|o|1536|-9136|-36904
+Novo Acordo|o|648|-5808|-46748
+Acampamento Santa Ana|o|3763|-22544|-52869
+Sítio Açude Velho|o|1032|-5778|-39415
+Sítio Açude Velho I|o|1032|-5778|-39418
+Sítio Açude Velho II|o|1032|-5775|-39415
+Açungui|o|3562|-24179|-47642
+Comunidade AC-40|o|64|-10331|-67526
+Vila Acampamento I|o|1040|-6259|-39222
+Açudinho|o|1066|-3589|-39381
+Acara|o|2007|-14380|-39856
+Sítio Açude novo|o|1002|-5542|-39099
+Sítio Acauã|o|1455|-7169|-36889
+Acantilado 1|o|1529|-7998|-35925
+Acantilado 2|o|1529|-7999|-35922
+Acara d'Água|o|2101|-14985|-40163
+Acapu|o|188|-930|-48235
+Açude|o|2092|-12108|-41375
+Acaçulândia|o|5374|-13719|-48730
+Alto Açude|o|485|-4226|-45063
+Açude Novo|o|969|-4862|-40846
+Acampamento Dois Irmãos|o|5357|-16615|-49031
+Sítio Açaí|o|1591|-8219|-36708
+Morro Acima|o|3826|-23110|-45338
+Açude|o|2840|-22388|-45541
+Açudinho|o|2840|-22377|-45566
+Açude|o|2342|-17926|-44032
+Açudinho|o|1366|-7005|-35372
+Centro do Acácio|o|644|-3935|-45286
+Sítio Açude Novo|o|932|-6163|-39860
+Sítio Açude do Carneiro|o|1336|-6525|-37846
+Açude|o|2597|-18710|-44213
+Açude|o|795|-4591|-41451
+Acampamento Rio Pardo|o|2122|-12096|-38580
+Açoita Cavalo|o|4867|-31682|-52645
+Acampamento Terra Prometida|o|431|-5830|-47784
+Acampamento Boa Esperança|o|3059|-19002|-41590
+Açude Novo|o|1247|-7677|-36105
+Açude do Mato|o|1312|-6771|-35344
+Acampamento da Eva|o|3327|-24454|-48978
+Acampamento|o|349|-12794|-46540
+Açudinho|o|1343|-6537|-37950
+Acabono|o|1761|-10141|-37024
+Sítio Acari|o|1316|-6778|-37568
+Acampamento Miriam Farias|o|3777|-22528|-52019
+Açude Velho|o|778|-5835|-42616
+Acampamento GO-326 / Córrego Baunilha|o|5451|-16077|-51192
+Acampamento Porta da Esperança/Córrego do Arrancado|o|3886|-20129|-50476

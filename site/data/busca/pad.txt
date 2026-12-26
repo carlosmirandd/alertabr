@@ -1,0 +1,260 @@
+Padre Miguel|b|3242|-22880|-43450|60410
+Padre Eustáquio|b|2309|-19916|-43981|24674
+Padroeira|b|3654|-23554|-46809|24420
+Padre Andrade|b|949|-3736|-38580|10860
+Padre Zé|b|1337|-7105|-34870|5988
+Padre Palhano|b|1057|-3699|-40372|8399
+Padre Júlio Maria|b|934|-3745|-38671|5982
+Padre Ulrico|b|4032|-26050|-53038|8664
+Padre Gabriel|b|3113|-20373|-40395|4918
+Padre Vicente|b|2044|-9441|-40509|5145
+Jardim Padre Jósimo Tavares|b|3266|-22514|-44145|4819
+Padre Luís|b|174|-1048|-46765|6023
+Pé Pequeno|b|3222|-22895|-43105|3335
+Padre Romualdo|b|934|-3725|-38656|2860
+Pe. Pedro Pereira|b|1466|-7740|-37653|4933
+Pé de Platano|b|4970|-29689|-53743|2532
+Padre Eustáquio|b|2626|-20070|-44564|3134
+Padre Ibiapina|b|1057|-3689|-40367|2373
+Padre Assis Monteiro|b|1007|-5114|-38371|3495
+Padre Eustáquio|b|2804|-18571|-46532|2363
+Jardim Padre Paulo|b|5201|-16051|-57653|2521
+Padre Vitor|b|3077|-21575|-45408|1999
+Padre Antonio Lima Neto|b|1652|-9763|-36669|1530
+Padre Sebastião Marleno|b|982|-5601|-38759|3716
+Padre Eduardo|b|4575|-27138|-49992|3589
+Padre Duílio|b|5240|-11448|-58765|2539
+Padre Reus|b|5004|-29784|-51144|1474
+Padre Geraldo|b|1027|-5449|-39723|2428
+Padre José Gumercindo|b|1758|-11152|-37618|2784
+Padre José de Anchieta|b|3115|-19518|-40633|1523
+Padre Alaor|b|2287|-19608|-46930|987
+Padre Antônio|b|4467|-26761|-53184|1525
+Padre Lázaro Menezes|b|2455|-18469|-47193|1490
+Padre Jackson|b|4164|-25519|-48544|818
+Pé do Serrote|b|926|-4237|-39189|1642
+Padre Matheus Mandarino|b|4989|-29553|-55117|1513
+Alto do Padeiro|b|935|-6609|-39057|1397
+Padre Mathias|b|3113|-20247|-40375|482
+Padre Cunha|b|2304|-21218|-43777|617
+Padre Cícero|b|1028|-7830|-39084|1526
+Padre Manoel Lemos Braga|b|990|-6522|-39534|1031
+Padre Josimo|b|4209|-25779|-53530|1020
+Padre Nobre|b|923|-7065|-40367|847
+Padre José Maria Aguiar|b|939|-3574|-40643|857
+Padre Reinaldo Wist|b|4925|-31460|-53096|854
+Vila Padre Cícero|b|1036|-7088|-40033|897
+Padre Cícero|b|897|-6996|-39738|909
+Padre Pontes|b|963|-3913|-40893|440
+Padre Bastos|b|4742|-30966|-54653|363
+Padre José Dantas Cortez|b|1075|-6426|-36641|458
+Padre Cícero|b|928|-7042|-39302|292
+Padre Lídio Martinelli|b|4570|-27166|-52319|326
+Praia dos Padres|b|3105|-19931|-40122|174
+Padroeira|b|4966|-28379|-53251|243
+Padre Reus|b|4992|-29962|-51696|154
+Padre Mororó|b|956|-3906|-40373|24
+Padre Edson|b|948|-3796|-40264|3
+Padre Cícero|d|989|-7139|-39312
+Padre Nóbrega|d|3593|-22156|-50011
+Padre Brito|d|2304|-21291|-43982
+Padre Viegas|d|2704|-20397|-43356
+Padre Vieira|d|1074|-3568|-41324
+Padilha|d|5047|-29557|-50676
+Padre Ponciano|d|4158|-26420|-51779
+Padre Linhares|d|998|-3495|-40509
+Padre João Afonso|d|2612|-17980|-42651
+Padre Cícero|d|1001|-7334|-38937
+Padre Gonzales|d|5066|-27433|-53960
+Padre Fialho|d|2717|-20377|-42377
+Padronal|d|5215|-13179|-59874
+Pé do Morro|d|2799|-22331|-44938
+Padre Pinto|d|2891|-20005|-43092
+Padre Reus|d|4560|-26487|-53673
+Padre Júlio Maria|d|2867|-20474|-41996
+Padre Felisberto|d|2270|-20593|-42823
+Pé de Serra|p|1957|-12134|-39028
+Pé de Morro|p|1064|-3688|-41016
+Pé do Morro|p|830|-4444|-41691
+Padre José Anchieta|p|1065|-3426|-39295
+Pé de Serra|p|2220|-10914|-38876
+Pé do Morro|p|872|-9031|-42782
+Padaria|p|302|-710|-52496
+Lagoa do Padre|p|2125|-9934|-42900
+Pé de Serra|p|785|-3290|-41425
+Pé da Serra|p|3498|-24381|-47517
+Pé de Serra|p|2074|-13533|-40613
+Pé de Erva|p|4110|-25814|-49324
+Pé Leve Velho|p|1695|-9802|-36554
+Pé Leve Velho 3|p|1695|-9809|-36541
+Sítio Pé de Serra|p|1683|-9514|-36670
+Pé do Morro|p|2209|-13934|-41278
+Comunidade Pé da Serra|p|61|-7454|-73650
+Pé de Serra|p|2200|-12041|-39374
+Pé da Serra Angelim|p|517|-4907|-44882
+Pé de Serra|p|1848|-11710|-38198
+Pé de Umbu|p|2072|-14177|-40259
+Pé de Limão|p|1866|-11874|-41886
+Lagoa Pé do Morro|p|2121|-11917|-39608
+Pé do Monte|i|2137|-16889|-39422
+Pé de Serra|p|1995|-11758|-42646
+Pé de Serra de Belinho|p|1786|-10649|-37541
+Padre João|n|2513|-19903|-44338
+Pé de Galinha|i|475|-5644|-45463
+Bairro Padilhas|p|3755|-23858|-49500
+Pé da Serra|q|2642|-15431|-44416
+Vila Padre Hebert|q|2642|-15353|-44223
+Pé de Serra de Cana Brava|i|1588|-8286|-36676
+Pé de Serra do Nogueira|i|1588|-8278|-36691
+Pé de Serra do Oiti|i|1588|-8289|-36695
+Pé de Serra do Oiti/Pé de Serra de São Sebastião|i|1588|-8288|-36686
+Pé da Ladeira|p|625|-6846|-44841
+Pé do Morro|p|856|-6821|-41341
+Padre Cicero|i|125|-13|-66928
+Padre Eterno|n|3880|-22937|-45529
+Padre|i|80|-3745|-59196
+Padre Josino|q|616|-3153|-44417
+Pé de Mutum|i|5239|-10889|-58340
+Pé de Galinha|q|513|-1827|-44881
+Pé de Morro|q|2151|-13427|-42983
+Residencial PE Everaldo|n|723|-3465|-41577
+Pé de Serra|q|1804|-9979|-37818
+Pe da Serra|i|466|-5271|-46324
+Lagoa do Pé Leve|n|1695|-9762|-36557
+Pé-de-Serra dos Mendes|q|1468|-8381|-35924
+Pé da Serra dos Mendes|q|1468|-8398|-35947
+Pé da Serra|q|1749|-9959|-36887
+Pé de Serra|i|0|-12036|-62519
+Pé de Areia|i|1828|-8565|-39314
+Padauari / Nova Jerusalém|i|81|676|-64175
+Padauiri Rio Jurupari|i|81|1344|-64248
+PAD-DF|o|5569|-15997|-47562
+Pé de Côco|i|366|-8317|-47502
+Pé de Serra|q|1851|-12181|-38301
+Pé de Serra|q|1711|-9498|-37828
+Pé da Serra|i|444|-9672|-48356
+Pé da Serra|q|5468|-13261|-46882
+Padre Cícero|a|1103|-5702|-35492
+Pé do Morro|q|319|-7168|-48528
+Padre Gino|a|1440|-7086|-35267
+Padre Josino|a|189|-8467|-49583
+Vila Padre Osmari|q|4717|-28537|-52989
+Condomínio Pádua Diniz|n|3604|-19973|-50186
+Pádua Diniz|n|3604|-19967|-50188
+Pé de Caju|a|5216|-10379|-52134
+Padre Josino Tavares|a|1781|-11126|-37233
+Assentamento Padre Josimo|o|303|266|-50921
+Pé de Pedra 1|o|1509|-8123|-36057
+Pé de Pedra 2|o|1509|-8127|-36056
+Pé de Serra de Melancia 1|o|1509|-8180|-36142
+Pé de Serra de Melancia 2|o|1509|-8171|-36144
+Pé de Serra de São Francisco|o|1509|-8296|-35894
+Padre Cícero|a|1807|-10229|-36820
+Padre Cícero|a|1693|-9881|-36334
+Padre Cícero|a|1749|-9726|-36931
+Pé Leve|o|1652|-9769|-36558
+Pé de Serra do Cícero|o|1057|-3716|-40483
+Padre Josino|a|491|-5551|-47015
+Padre Nestor|a|1799|-10509|-36576
+Pé do Morro|a|733|-8783|-43957
+Padres|o|2604|-19559|-43198
+Pé do Veado|o|1778|-10631|-37413
+Pé Só|o|469|-4243|-44553
+Pé de Galinha|o|473|-7990|-45861
+PAD Santa Luzia|o|57|-7770|-72251
+Assentamento Padre Alfredinho|o|940|-5103|-40868
+Pé de Morro|o|940|-5321|-40707
+Comunidade Padre Roque Zimmermann|o|3981|-24707|-49925
+Sítio Pé de Serra|o|1289|-6840|-38493
+Pé de Serra|o|1602|-8094|-39143
+Padre Anchieta|o|1065|-3425|-39285
+Padre Anchieta I|o|1065|-3423|-39291
+Padre Tomé|o|5047|-29671|-50739
+Pé de Serra|o|1824|-11136|-37988
+Fazenda Padre Cícero|o|1673|-10143|-36231
+Pé da Serra|o|673|-4996|-42391
+Pé do Morro|o|686|-4317|-42304
+Padre Assis|a|1451|-6686|-36248
+Assentamento Padre Trindade|o|661|-3614|-44020
+Pé de Galinha|o|510|-6085|-44270
+Padre Antônio|o|2340|-20239|-44019
+Sítio Pé de Serra|o|1488|-7799|-35533
+Sítio Pé de Serra|o|1489|-8545|-35780
+Pé de Jaca|o|460|-5002|-46844
+Pé da Serra|o|2036|-10199|-40123
+Pé da Ladeira|o|793|-4298|-42655
+Pé do Morro|o|2151|-13416|-42985
+Pé da Ladeira|o|488|-3891|-42885
+Lagoa do Pé do Morro|o|829|-3847|-41440
+Pé de Serra|o|2004|-14458|-39179
+PE Colônia Agrícola 9 de Junho|o|1804|-9841|-37808
+Sítio Pé de Serra 1|o|1592|-8149|-35424
+Sítio Pé de Serra 2|o|1592|-8149|-35413
+Sítio Pé de Serra 3|o|1592|-8150|-35425
+Sítio Pé de Serra 4|o|1592|-8150|-35429
+Sítio Pé de Serra 5|o|1592|-8151|-35432
+Bairro dos Padeiros|o|3563|-23881|-47068
+Pé do Morro|o|1861|-13655|-41307
+Pé da Ladeira|o|689|-4060|-41944
+Pé de Serra de Bilau|l|1786|-10654|-37535
+Pé de Serra|o|1633|-7837|-36185
+Pé de Serra|o|2221|-10014|-39543
+Pé de Galinha|o|545|-5433|-47379
+Pé de Serra|o|2082|-11482|-40784
+Pé Leve Velho 2|o|1695|-9817|-36544
+Condomínio Pé da Serra|o|2397|-20102|-44775
+Pé de Morro|o|2971|-15813|-44067
+Pé de Abóbora|o|454|-4611|-43401
+Pé da Ladeira|o|567|-6179|-44231
+Pé do Morro|o|939|-3769|-40699
+Pé de Serra|o|2097|-13212|-39468
+Pé de Serra 2|o|2097|-13211|-39457
+Pé de Serra do Juá|o|1259|-7498|-35774
+Pé de Serra do Juá 2|o|1259|-7509|-35771
+Sítio Pé de Serra|o|1301|-7470|-38538
+Pé de Serra de Cima|o|1250|-6795|-38532
+Pé de Serra de Cima 1|o|1250|-6794|-38546
+Sítio Pé de Serra de Baixo|o|1250|-6797|-38523
+Vila do Padre Cícero|o|947|-6915|-39600
+Sítio Pé de Serra|o|1697|-9435|-37032
+Pé do Morro|o|2210|-13559|-42424
+Assentamento Pé da Serra|o|583|-6141|-43762
+Lagoa do Pé da Serra|o|1040|-6106|-38978
+Lagoa do Pé da Serra I|o|1040|-6104|-38978
+Lagoa do Pé da Serra II|o|1040|-6112|-38976
+Pé da Serra|o|2219|-14991|-41287
+Pé de Galinha|o|1782|-10623|-36976
+Padre André I|o|3546|-24621|-48033
+Padre André II|o|3546|-24622|-48046
+Sítio Padre Loyola|o|1789|-10737|-37091
+Sítio Pé da Serra|o|1677|-9443|-36794
+Padre José|o|3771|-23509|-45775
+Pé de Serra|o|619|-4768|-44438
+Assentamento Pé do Morro|o|772|-3665|-42087
+Pé do Serrote|o|901|-3840|-39404
+Pé do Serrote I|o|901|-3842|-39404
+Pé do Serrote II|o|901|-3844|-39402
+Assentamento Padre Josino|o|491|-5544|-47036
+Pé de Ladeira|o|627|-5954|-43243
+Fazenda Pé do Morro|o|1882|-12017|-42735
+Fazenda Pé de Serra|o|1851|-12173|-38296
+Pé de Serra|o|556|-7170|-45081
+Padre Cicero|o|2058|-12492|-41201
+Sítio Pé do Morro|o|1713|-9517|-37141
+Pé de Serra|o|2174|-12667|-39578
+Pé da Ladeira|o|792|-3684|-42521
+Pé da Serra|o|2342|-17806|-43922
+Lagoa do Padre|o|1448|-7180|-35261
+Pé de Serra de Cima|o|2087|-11972|-42997
+Pé de Serra de Viturinho|o|1786|-10656|-37551
+Pé da Serra da Carneira|o|1340|-6961|-36674
+Sítio Pé de Serra|o|1414|-7383|-38062
+Padre Eterno Alto|o|4971|-29472|-50915
+Pé do Morro|o|810|-7417|-40827
+Pé de Serra|o|806|-6492|-41940
+Sítio Pé de Serra|o|1280|-6409|-37897
+Pé do Morro|o|2788|-15450|-43031
+Padilha|o|2886|-20849|-43439
+Lagoa do Padre|o|1402|-7182|-35277
+Pé do Morro|o|710|-8324|-41704
+Padre Nosso|o|2713|-18498|-43104

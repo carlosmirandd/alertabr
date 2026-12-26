@@ -1,0 +1,338 @@
+Ilha Joana Bezerra|b|1596|-8071|-34899|12257
+Ilha Amarela|b|2162|-12892|-38471|5473
+Ilha do Bispo|b|1337|-7136|-34898|7045
+Ilha da Figueira|b|4444|-26493|-49043|10679
+Ilhotas|b|882|-5092|-42789|5951
+Ilha de Maré|b|2162|-12770|-38528|4036
+Vila Ildemira|b|4186|-25046|-50240|7022
+Ilha do Retiro|b|1596|-8064|-34905|3946
+Ilha da Conceição|b|3222|-22871|-43117|5719
+Ilha das Flores|b|3173|-20330|-40330|5599
+Ilha dos Araújos|b|2558|-18869|-41944|6332
+Ilha dos Ayres|b|3173|-20339|-40300|3637
+Ilha dos Bentos|b|3173|-20370|-40315|3466
+Ilhéus II|b|1990|-14836|-39039|4443
+Ilha Caraguatá|b|3416|-23934|-46430|5155
+Ilha Bom Jesus dos Passos|b|2162|-12761|-38640|1635
+Ilha da Conceição|b|3173|-20341|-40330|2661
+Ilha Mirim|b|303|62|-51101|2028
+Ilha de Santa Maria|b|3174|-20315|-40319|2240
+Ilha do Príncipe|b|3174|-20322|-40350|2199
+Ilha das Caieiras|b|3174|-20278|-40335|2017
+Ilha de Santa Luzia|b|1162|-5200|-37338|2037
+Ilha dos Frades / Ilha de Santo Antônio|b|2162|-12785|-38636|894
+Ilha do Leite|b|1596|-8065|-34894|990
+Ilhota|b|4437|-27070|-48599|2690
+Ilhéu Alto|b|3809|-23935|-46377|1367
+Ilha do Boi|b|3174|-20311|-40281|1099
+Ilha da Figueira|b|4412|-26491|-49012|2032
+Jardim Ilha Bela|b|3972|-24033|-52364|1481
+Vila Ilze|b|3525|-22429|-46814|1573
+Ildo Meneghetti|b|5066|-27442|-53947|1455
+Ilha|b|992|-5136|-38108|858
+Ilha da Luz|b|3112|-20838|-41122|558
+Ilha do Frade|b|3174|-20302|-40282|404
+Ilha|b|1065|-3277|-39283|664
+Ilha do Jorge|b|3175|-22945|-44407|277
+Ilse|b|4333|-26988|-49333|724
+Condomínio Ilha das Orquídeas|b|3077|-21589|-45485|193
+Ilha da Gipóia|b|3175|-23046|-44355|122
+Ilhote|b|3499|-23836|-45391|205
+Ilha Comprida|b|3175|-22954|-44367|52
+Ilha do Tatu|b|3416|-23928|-46423|17
+Ilha da Barra|b|3175|-22930|-44326|10
+Ilha Barnabé|b|3809|-23917|-46323
+Ilha das Graças|b|4685|-29956|-51218
+Ilha dos Marinheiros|d|4949|-32014|-52133
+Ilha Comprida|d|5180|-20934|-51643
+Ilha de Santana|d|308|-66|-51173
+Ilha Pompeva|b|3416|-23931|-46394
+Ilha Nhapium|b|3416|-23929|-46443
+Ilhéus do Prata|d|2954|-19999|-42818
+Ilha Diana|p|3809|-23916|-46308
+Ilha da Torotama|p|4949|-31916|-52156
+Ilê Axé Opô Afonjá|q|2162|-12951|-38465
+Ilha Tabatinga I|p|151|-1734|-48912
+Ilha do Teixeira|p|4164|-25492|-48647
+Ilha Trambioca|p|168|-1443|-48690
+Ilha Trambioca II|p|168|-1397|-48635
+Ilha do Castelo|p|174|-948|-46752
+Ilha dos Martins|p|3204|-22951|-43860
+Ilha Grande|q|169|-1508|-48413
+Ilha do Combu 2|q|169|-1497|-48418
+Ilha de Cotijuba|n|169|-1250|-48555
+Ilha Murutucu|q|169|-1501|-48435
+Ilha do Combu|q|169|-1500|-48443
+Ilha dos Papagaios|q|169|-1520|-48506
+Ilhéus|p|2611|-22466|-45481
+Ilha do Rato|p|893|-2870|-40025
+Ilha dos Coqueiros|p|893|-2845|-40045
+Ilha das Canas|p|1722|-10414|-36527
+Ilha das Pedras|p|162|-1006|-46625
+Ilha de Jaguanum|p|3214|-23000|-43927
+Ilha Mém de Sá|p|1781|-11102|-37218
+Ilha Redonda|q|303|142|-51146
+Ilha|p|2178|-12656|-45070
+Ilha Grande|p|1898|-13919|-39008
+Ilha Bela|p|305|3249|-52261
+Ilha do Massangano|q|1590|-9457|-40567
+Ilha de São Pedro|p|1806|-9791|-37366
+Ilha do Ouro|p|1806|-9893|-37251
+Ilha do Gato|p|535|-2530|-43641
+Ilha da Cangapara|p|461|-3176|-44541
+Ilha da Fazenda|p|279|-3566|-51924
+Ilha de Fora|p|500|-1236|-45951
+Ilha do Ferro|p|1717|-9737|-37528
+Ilha Verde|p|563|-3093|-44983
+Ilha das Antas|p|1684|-10171|-36650
+Ilha d'Ajuda|p|2037|-13202|-38930
+Ilha do Esaú|p|960|-4266|-40440
+Ilha de São José|p|1937|-10216|-38079
+Ilha de Dentro|p|2219|-15118|-41701
+Ilha das Flores|p|1965|-9284|-38275
+Ilha de Zezé|p|2070|-14153|-43597
+Ilha|p|2703|-22362|-45407
+Ilhota|p|4409|-28401|-48986
+Comunidade Ilha São João|p|128|-2832|-58195
+Ilha Grande|p|1997|-13833|-40683
+Ilha Jorocazinho de Cima|q|182|-2081|-49411
+Ilha Grande de Cupijó|q|182|-2235|-49659
+Ilha Rasa|p|4047|-25335|-48412
+Loteamento Ilha Verde Residencial|n|3318|-23222|-48948
+Ilha do Rio Doce|n|2389|-19471|-42457
+Ilhas|n|4329|-28910|-49334
+Ilha de Maré|q|1905|-12719|-38522
+Ilha do Surubim|i|93|-3881|-63352
+Ilha das Pedras|n|2534|-20587|-45607
+Fazenda da Ilha|n|3435|-23817|-46787
+Ilha da Cana Brava|q|1874|-13239|-43395
+Ilha da Mariquinha|q|1874|-13249|-43389
+Ilha de Pedro Preto|q|2642|-15537|-44373
+Ilha do Lambedouro 2|q|2642|-15184|-44443
+Ilha Miquiles|i|114|-3756|-57237
+Ilha|i|1953|-10425|-38807
+Ilha da Juçara|q|153|-1522|-48485
+Ilha do Maracujá|q|153|-1528|-48434
+Ilha Chafariz|p|4744|-27407|-54338
+Ilha Formosa|p|1940|-13512|-39699
+Ilha Buiaquara|i|125|-120|-67124
+Ilha Burita|i|125|735|-67237
+Ilha Santíssima Trindade|i|125|-311|-65937
+Ilha São João|i|125|571|-69181
+Ilha São Pedro|i|125|477|-67316
+Ilha Tamanduá|i|125|-190|-66981
+Ilha Taracua (Ilha das Flores)|i|125|37|-67287
+Ilha das Flores|i|125|30|-67272
+Ilha de Aparecida|i|125|341|-67323
+Ilha de Camanaus|i|125|-158|-66931
+Ilha de Camarão|i|125|-193|-67000
+Ilha de Cumati|i|125|22|-67252
+Ilha de São João I|i|125|3|-67244
+Ilha de Tamanduá (Ilha das Flores)|i|125|43|-67291
+Ilha de Tawa|i|125|156|-67330
+Ilha do Caju|i|125|-376|-66273
+Ilha do Guariba|i|125|-160|-66872
+Ilha do Iria|i|125|-206|-66767
+Ilha do Matupi|i|125|-92|-67130
+Ilha do Pinto|i|125|-372|-66253
+Ilha do Sarapo|i|125|306|-67322
+Ilha do Tedi|i|125|204|-67329
+Sítio Ilha Grande|i|125|424|-67319
+Sítio Ilha de Cururu|i|125|166|-67333
+Sítio Ilha de Waiuru|i|125|-173|-66960
+Sítio Ilha do Forno|i|125|113|-67317
+Ilha Grande|q|232|-1903|-55502
+Ilha da União|q|2956|-15938|-44842
+Ilha das Porteiras|q|2956|-15956|-44854
+Ilha Verde|i|108|-7326|-64931
+Ilha da Onça|i|108|-7676|-65062
+Ilha da Onça II|i|108|-7677|-65064
+Ilha do Miradouro|q|2243|-10806|-42719
+Ilha de Champrona|q|2243|-10820|-42852
+Ilha Amarra Couro|q|2243|-10728|-42705
+Ilha do Mendonça|q|2243|-10709|-42696
+Ilha de Cima|n|2289|-20170|-45582
+Ilha de Marambaia|q|3214|-23071|-43998
+Ilha do Bom Sucesso|i|1609|-8957|-39893
+Ilha|n|1779|-11246|-37885
+Ilha das Capivaras|q|2905|-15877|-42301
+Ilha do Paty|q|2183|-12708|-38626
+Ilha das Pedras|q|616|-3101|-44363
+Ilha do Mel|q|616|-3113|-44456
+Ilha Nova|i|87|-4062|-58921
+Ilha de São Vicente|q|324|-5644|-48128
+Ilha Grande|i|5282|-11499|-53459
+Ilha da Assunção 1|i|1496|-8537|-39441
+Ilha da Assunção 2|i|1496|-8525|-39441
+Ilha Andara|q|1898|-14096|-39056
+Ilhas Carol|n|2433|-20124|-48229
+Povoado Ilhota|q|467|-3370|-44771
+Ilha Grande|n|3498|-24752|-47627
+Da Ilha|n|3693|-23710|-47635
+Ilha Coroca|i|277|-1682|-49555
+Ilhas do Teso|q|461|-3257|-44707
+Ilhotinha|q|4371|-28429|-48961
+Ilha 2|i|137|2746|-62081
+Ilihimakoko|i|137|2758|-62228
+Ilha do Meio|q|563|-3147|-44950
+Ilha Nova|n|4955|-29557|-50577
+Ilha São José|q|643|-2867|-44868
+Ilha do Meio|q|643|-2879|-44857
+Ilha do Tatu|q|643|-2857|-44816
+Ilha d'Água|q|643|-2863|-44822
+Ilha dos Melônios|q|643|-2876|-44878
+Ilha da Ingazeira|q|2697|-14433|-43835
+Ilha de Curimatá|q|2697|-14753|-43941
+Ilha Doce|q|628|-2911|-44816
+Ilha dos Morenos|q|628|-2910|-44769
+Ilha dos Poços|q|628|-2965|-44769
+Ilha dos Urubus|q|628|-2910|-44763
+Ilha do Cajual|q|453|-2489|-44492
+Loteamento Ilha Bela|n|3979|-23390|-49641
+Ilha de Nazaré|i|81|-457|-64684
+Ilha do Maita|i|81|-431|-64618
+Condomínio Ilha do Sol|n|3443|-23302|-49590
+Ilaina|i|150|4692|-60428
+Ilha do Machado|i|133|-2796|-65176
+Balneário Ilha Redonda|n|4494|-27158|-53080
+Ilha|q|573|-3455|-43815
+Ilha do Mangabal|n|2529|-18633|-45231
+Praia Ilha Comprida|n|3500|-24845|-47693
+Ilha da Tapera 1|i|1577|-8609|-39580
+Ilha da Tapera 2|i|1577|-8607|-39582
+Ilha de São Felix 2|i|1577|-8610|-39567
+Ilha Verde|q|578|-3040|-44941
+Comunidade de Ilhinha|i|123|-420|-65023
+Sítio Ilha de Nazaré 1|i|123|-406|-65034
+ilha do Chile|i|123|-421|-65125
+Ilha do Contrato|n|1988|-13859|-39011
+Ilha da Liberdade|a|1865|-11955|-45018
+Ilha do Dique|n|2383|-20678|-46094
+Ilhotinha|q|4503|-28415|-48932
+Ilha Cangas|n|5349|-14578|-50993
+Ilha do Rodeadouro 3|l|1590|-9466|-40582
+Ilha Brasil|n|2588|-21163|-44872
+Ilha de São Vicente|q|176|-5622|-48143
+Ilhas|q|3328|-24774|-48516
+Ilha Grande|n|4408|-28180|-49213
+Condomínio Ilha Bela|n|5407|-16064|-51136
+Ilha Número 7 da Usina de Capivara|n|4275|-22845|-50976
+Ilha do Carmo|q|472|-2693|-44755
+Praia Ilha do Sol|n|3766|-20184|-50996
+Ilheta Grande|a|1480|-8777|-35167
+Condomínio Ilha Bella|n|4267|-22745|-53189
+Ilha do Rodeadouro 2|o|1590|-9453|-40582
+Sítio Ilhota|o|1590|-9306|-40342
+Ilhetas|a|1632|-8774|-35169
+Ilha de Itapessoca|u|1533|-7637|-34860
+Ilha Brava|o|2558|-18929|-42038
+Ilha do Mel|l|4328|-26313|-48730
+Ilha Coroa Comprida|l|162|-920|-46555
+Ilha do Brandão|o|3175|-23030|-44400
+Ilha Tapera|o|4164|-25454|-48602
+Ilha dos Amores|o|593|-2521|-45196
+Morro da Ilha|o|2201|-11637|-38880
+Ilha do Meio|o|903|-4794|-37375
+Ilhote|o|1900|-10579|-40466
+Ilhota|o|1045|-4929|-37886
+Ilha Pantanal|o|2641|-15858|-43230
+Ilha Bella|o|414|-10599|-48390
+Ilha do Rato I|o|893|-2875|-40027
+Ilha do Rato II|o|893|-2867|-40024
+Ilha da Roca|o|1578|-8063|-40287
+Ilha da Capivara|o|2642|-15652|-44503
+Ilha dos Pombos|u|3194|-21841|-42577
+Ilha Santo Antônio|o|4671|-31251|-51751
+Ilha dos Leões|o|1567|-7861|-35381
+Ilhetas 1|o|1567|-7889|-35380
+Ilhetas 2|o|1567|-7900|-35389
+Ilhetas 3|o|1567|-7889|-35367
+Ilhetas 4|o|1567|-7893|-35391
+Ilha do Coqueiro|o|2842|-17388|-44937
+Sítio Ilha|o|1892|-14066|-42604
+Comunidade Ilha Valha-me Deus|o|212|-2285|-56356
+Comunidade Ilha da Porteira|o|2956|-15974|-44903
+Ilha da Lama|o|1860|-10662|-42696
+Ilha Grande|o|1494|-8863|-37076
+Ilha Peres|o|1051|-4157|-40898
+Ilha do Coco|o|621|-2741|-44831
+Ilha do Cedro|o|3227|-23070|-44643
+Ilha do Mucambo|o|2243|-10854|-42892
+Ilhota|o|2243|-11292|-43121
+Ilhota|o|1821|-10748|-37774
+Ilhotas|o|1821|-10751|-37776
+Ilha de Itacuruçá|o|3214|-22958|-43905
+Ilha Bom Sucesso|o|1609|-8956|-39891
+Ilha Grande|o|1609|-8654|-39651
+Ilha das Fontes|o|2183|-12687|-38643
+Ilha do Cará|o|154|40|-50804
+Ilha do Cará II|o|154|20|-50870
+Ilha Minguá|o|1029|-3856|-39184
+Assentamento Ilheias Verdes II|o|808|-7062|-42217
+Ilha Vitória|o|3499|-23741|-45021
+Ilha|o|1781|-11109|-37260
+Ilha da Jiboia|o|1781|-11062|-37238
+Ilha Redonda 1|o|1944|-8626|-39552
+Ilha Grande do Ferreira|o|984|-6001|-38950
+Sítio Ilha Grande|o|984|-6101|-38703
+Ilha Grande|o|2178|-13072|-44706
+Ilha do Vitor 2|o|2178|-12667|-45066
+Ilha Porto Alegre|o|513|-1421|-44881
+Ilha das Mocas|o|513|-1457|-44911
+Ilha do Marinheiro|o|513|-1477|-44957
+Ilha Grande|o|1013|-4745|-40585
+Ilha da Pindoba|o|664|-3351|-44868
+Ilhota|o|467|-3439|-44764
+Sítio Ilha Grande|o|1641|-8865|-37083
+Ilha da Merenda|o|3057|-18025|-45179
+Ilha da Silga|o|3057|-17955|-45166
+Ilha do Colo|o|3057|-17959|-45180
+Ilha do Seu Tico|o|3057|-18441|-45228
+Ilha Grande do Outeiro|o|1985|-12140|-43274
+Ilha do Salto|o|2507|-21576|-45538
+Ilha do Sol|o|2507|-21613|-45474
+Ilha Grande|o|1469|-8815|-35398
+Ilha de Santana|o|535|-2271|-43620
+Ilha das Pacas|o|461|-3272|-44526
+Ilha da Ostra|o|1931|-11773|-37599
+Fazenda Ilha Grande|o|1704|-9078|-35641
+Ilha do Cajari|o|304|-736|-51668
+Ilha Terra Vermelha / Porto do Messias|o|5542|-13271|-50594
+Ilha João Donato|o|580|-2693|-44883
+Povoado Ilha Terceira|o|580|-2768|-45133
+Ilha 1 e 2|o|2184|-10993|-41501
+Ilha Grande|o|572|-2930|-43888
+Ilha Grande|o|1482|-8702|-39100
+Ilha do Cajueiro|o|1482|-8687|-39186
+Ilha do Nel|o|960|-4310|-40466
+Ilha da Onça|o|565|-3868|-44496
+Ilhéus|o|3667|-23409|-45670
+Ilha Grande|o|1339|-7038|-36533
+Ilha Grande 1|o|1339|-7052|-36547
+Ilha Grande|o|1040|-6234|-39035
+Ilha Grande I|o|1040|-6239|-39037
+Ilha Grande II|o|1040|-6245|-39048
+Ilha|o|2191|-11638|-38583
+Ilha de Malhada|o|2070|-14315|-43749
+Morro da Ilha|o|1871|-11638|-38863
+Ilha Grande|o|2617|-22313|-44816
+Ilha do Xavier|o|916|-2969|-41096
+Ilha dos Fernandes|o|916|-3005|-41112
+Ilha I|o|2703|-22374|-45392
+Ilha|o|2264|-21299|-46061
+Ilha da Vila|o|1577|-8653|-39608
+Fazenda Ilha da Onça|o|1720|-9298|-35479
+Assentamento Ilhotas|o|814|-5632|-43070
+Ilha|o|627|-6484|-42874
+Ilha|o|1846|-12446|-39082
+Fazenda Santa Ilidia|o|5115|-22326|-53090
+Da Ilha|o|3837|-23708|-47637
+Ilha|o|3002|-20229|-44919
+Ilha|o|2439|-15434|-44388
+Comunidade de Ilhéus Água Amarela de Baixo|o|3927|-25890|-50185
+Ilha|o|2520|-18579|-47745
+Ilha São Brás|o|1737|-10116|-36920
+Ilha Grande II|o|2413|-15333|-43039
+Ilha das Flores|o|4668|-27854|-51743
+Ilha do Antero|o|1432|-7091|-37271
+Ilha|o|873|-10572|-44873

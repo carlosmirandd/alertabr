@@ -1,0 +1,16 @@
+Vila Becker|b|4290|-24737|-53764|1643
+Vila Beca|b|3532|-24114|-49322|1584
+Becker|b|4902|-28277|-53493|626
+Beck|b|5072|-29082|-53832|827
+Becker|b|4737|-29596|-51067|256
+Beco do Caminho Curto|q|4447|-26207|-48875
+Beco de Dola Cruzeiro|q|2239|-14842|-40833
+Beco de Dula|q|2239|-14842|-40829
+Beca|p|1893|-11708|-41473
+Beco dos Colodianos|q|4869|-31010|-50817
+Beco da Raposa|o|882|-4996|-42673
+Beco|o|2194|-12487|-41727
+Vila Becker|o|4096|-25368|-52465
+Beco Barreiros|o|4136|-25485|-48783
+Sitio Beco Tapado|o|1560|-8748|-36163
+Beco|o|2644|-15953|-44374

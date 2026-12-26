@@ -1,0 +1,719 @@
+Serraria|b|1696|-9601|-35718|26590
+Serra|b|2309|-19940|-43920|19239
+Serraria|b|3419|-23704|-46610|29633
+Serraria|b|4559|-27544|-48633|30170
+Serra Verde|b|2309|-19790|-43956|12268
+Serrano|b|2309|-19882|-44011|10382
+Serra Grande|b|3222|-22927|-43018|10152
+Serrano|b|4701|-29110|-51146|9915
+Serra Alta|b|4548|-26280|-49393|12167
+Alto da Serra I|b|5219|-15580|-56025|5770
+Serraria|b|4931|-30168|-51217|4385
+Serraria Brasil|b|1957|-12266|-38959|5604
+Serra Dourada II|b|3166|-20140|-40245|5288
+Serra Dourada III|b|3166|-20136|-40255|4897
+Serra Negra|b|2805|-18920|-46955|8318
+Serramar|b|3166|-20052|-40204|3845
+Serra Dourada I|b|3166|-20133|-40241|3723
+Serrano|b|1778|-10695|-37431|5543
+Serra Centro|b|3166|-20124|-40310|2743
+Serra Verde|b|3048|-17845|-41481|2604
+Parque Residencial Serra Negra|b|3352|-22865|-48431|1992
+Serraria|b|5111|-20472|-55775|2883
+Jardim da Serra|b|3166|-20117|-40321|1075
+SERRAS DO VALE|b|1509|-8258|-35942|1082
+Serra Ocidental|b|225|-2007|-54076|1801
+Serraria do Rocha|b|4164|-25517|-48527|1300
+Serra do Curral|b|2309|-20025|-44001|437
+Serraria|b|9|-10782|-65331|1607
+Serrano|b|4683|-29356|-50816|1454
+Serra D'Água|b|3175|-22894|-44265|867
+Serra de Mato Grosso|b|3255|-22883|-42628|1039
+Serradinho|b|5116|-22128|-56546|1531
+Conjunto Serra Verde|b|2309|-19793|-43954|261
+Serraville|b|1051|-4048|-40860|852
+Lagoa da Serra|b|4329|-28950|-49432|685
+Vila da Serra|b|4897|-29886|-50247|793
+Serrano|b|4902|-28306|-53495|787
+Serra Oriental|b|225|-2006|-54068|671
+Serra do Mar|b|3726|-24007|-46559|277
+Serra|b|2762|-19763|-43036|613
+Serragem|b|5250|-14713|-56327|623
+Serra da Ema|b|909|-6856|-39882|547
+Serragem|b|909|-6868|-39881|410
+Serra do Anil|b|3113|-20315|-40401|139
+Serra da Glória|b|3263|-22240|-43683|246
+Serra Negra|b|3346|-23168|-46458|309
+Fazenda Serra|b|2315|-19886|-44219|106
+Parque da Serra|b|5309|-14623|-57529|157
+Serraria|b|5052|-29567|-50056|361
+Alto da Serra|b|3199|-22592|-43261|68
+Serrano ( Cohab Velha )|b|5230|-16353|-53764|328
+Chácara Da Serra|b|3100|-20754|-41533|214
+Jardim Cidade Serrana|b|3535|-23099|-48612|246
+Jardim da Serra|b|4606|-31864|-54165|288
+Recanto da Serra|b|4252|-25825|-52734|158
+Serraria|b|2787|-20376|-45666|177
+Recanto da Serra|b|2315|-19841|-44203|33
+Serra das Flores|b|2315|-19881|-44182|27
+Serraria|b|3499|-23814|-45244|55
+Serra Pilões-Zanzalá|b|3416|-23887|-46472|19
+Alto da Serra|b|3811|-23841|-46462
+Alto da Serra|d|4377|-27031|-52788
+Serra dos Dourados|d|4298|-23616|-53384
+Serra do Poço do Meio|b|3416|-23819|-46392
+Serra do Mogi|b|3416|-23793|-46345
+Serra do Morrão|b|3416|-23820|-46345
+Serra Grande|d|2231|-13306|-39450
+Serra do Vento|d|1483|-8227|-36364
+Serra do Félix|d|918|-4511|-38181
+Serra Azul|d|2714|-20090|-44431
+Serra Branca de Minas|d|2854|-15639|-42954
+Serra Pelada|d|3097|-20003|-41031
+Serra Branca|d|1544|-7567|-40234
+Serra Nova|d|2890|-15641|-42730
+Serra da Canabrava|d|2221|-9736|-39629
+Serra Bonita|d|2344|-15212|-46817
+Serra Grande|d|2229|-14502|-39035
+Serra do Camapuã|d|2511|-20770|-44005
+Serra das Araras|d|2421|-15508|-45394
+Serra dos Lemes|d|2347|-21424|-46308
+Serra Negra|d|4047|-25180|-48421
+Serra da Canastra|d|2997|-20146|-46663
+Serra Dourada|d|5407|-16353|-50712
+Serra do Cipó|d|2931|-19338|-43625
+Serra da Tapuia|d|1225|-6090|-35958
+Serra do Anastácio|d|2314|-15711|-41795
+Serra do Pontão|d|4721|-28055|-52747
+Condomínio Serra Verde|p|5569|-15704|-47756
+Serra dos Pretos Forros|q|3242|-22900|-43319
+Serra de Joaquim Vieira|p|1293|-7198|-35984
+Serra Velha|p|1509|-8237|-35897
+Serra Velha II|p|1509|-8232|-35904
+Serra dos Pintos|p|1509|-8247|-35906
+Serra da Piaba|p|1057|-3732|-40392
+Serra dos Alves|p|2604|-19509|-43458
+Serra dos Espinheiros|p|826|-6996|-41621
+Serra Grande|p|2201|-11623|-39016
+Serra de Serqueira|p|2782|-20360|-43619
+Serra da Mandioca|p|1716|-9406|-36535
+Serra Negra 1|p|1485|-8167|-35770
+Serra Vermelha|p|1953|-10582|-38844
+Serra Vermelha do Junco|p|1953|-10551|-38712
+Serra Branca|p|1953|-10309|-38925
+Serra da Mãe Inácia|p|1953|-10577|-39069
+Serra|p|541|-3449|-44408
+Serra Negra|p|673|-5101|-42468
+Serra Branca|p|2168|-11162|-39313
+Serra dos Paes|p|657|-1649|-45529
+Serra dos Matões|p|823|-4378|-41439
+Serra Grande|p|656|-5260|-44783
+Serra Verde|p|917|-4263|-38858
+Serra do Truaru|i|138|3270|-60673
+Lagoa da Serra|p|624|-5830|-44459
+Serra dos Morgados|p|2036|-10238|-40242
+Serra do Meio|p|1025|-6287|-40785
+Serra Grande|p|1923|-10531|-38310
+Serra Bonita|p|665|-4304|-45416
+Serra Negra|p|1528|-8554|-38039
+Serra Verde|q|1509|-8198|-35913
+Serra Dourada|p|5207|-13705|-52027
+Serra Vermelha|p|1043|-4260|-38798
+Serra do Juá|q|934|-3771|-38779
+Serra da Conceição|q|934|-3753|-38807
+Serra da Rajada|q|934|-3888|-38736
+Serra Brava|p|1001|-7255|-38806
+Serra Branca|p|2144|-10693|-39159
+Serra do Exu|p|1570|-8960|-37529
+Serra da Boa Vista|p|515|-5077|-44456
+Serra Seca|p|1646|-7939|-36006
+Serra de Capoeira|p|1576|-7718|-35604
+Serra Vermelha|p|821|-7963|-41005
+Vila Serra Grande I|p|140|2566|-60744
+Serra Verde I|p|1597|-8187|-35915
+Serra|p|1927|-12536|-38985
+Serra do Monte|p|586|-4475|-45586
+Serra Branca|p|1506|-7844|-37702
+Serra do Cavalo|p|1650|-9231|-37971
+Serra do Estreito|p|1650|-9249|-37894
+Serra do Meio|p|1650|-9237|-37967
+Serra do Sítio|p|1650|-9242|-37899
+Serra dos Brandões|p|1383|-6304|-36290
+Serra de Minas|p|1760|-10772|-37462
+Jardim Serra Azul|p|3603|-24017|-47184
+Serra Velha|p|1955|-10642|-38160
+Residencial Serra Dourada|n|3593|-22257|-49985
+Serra do Vicente|p|925|-4393|-38964
+Serra do Machado|p|1810|-10557|-37376
+Serra dos Mamões|p|1662|-9415|-36193
+Serra de Umari|p|1518|-8040|-35783
+Serra de João Alves|p|2070|-14439|-43752
+Lagoa da Serra 2|p|1677|-9466|-36765
+Serra Bernardino|p|1677|-9413|-36798
+Serra Redonda|p|1772|-10530|-37503
+Serra do Cabral|p|1362|-7272|-35546
+Serra Torre|p|2123|-9991|-37884
+Serra Negra|i|1990|-14947|-39076
+Serra dos Correia|p|1971|-10673|-38337
+Serra Escura|p|2141|-14609|-41838
+Condomínio Serra da Estrela|n|3314|-23107|-46486
+Serra Pelada|p|1227|-5672|-35602
+Serra Grande|p|2174|-12731|-39615
+Serra dos Vitórios|p|1718|-9247|-37971
+Serra das Almas 3|p|3261|-22191|-42208
+Serra do Sítio|p|1318|-6574|-35580
+Serra do Cadeado|p|4129|-23933|-51169
+Serra Verde|p|3091|-22422|-45089
+Condomínio Serra dos Manacás|n|2763|-20084|-43986
+Serra Azul|n|3677|-22763|-47192
+Serra Dourada|i|5309|-14237|-58178
+Serra Azul|p|797|-6791|-41013
+Lagoa da Serra|p|543|-5830|-44457
+Serra dos Cristais|n|3370|-23297|-46872
+Serra do Capim|p|634|-4901|-44603
+Serra do Inácio|p|694|-8041|-40618
+Serra do Simões|q|1477|-7587|-40645
+Serra do Orobó|q|2231|-13348|-39055
+Serra do Campo Grande|p|711|-7158|-41051
+Alto da Serra|n|3832|-23583|-47069
+Serra|p|655|-3710|-45568
+Serra do Apon|q|3981|-24683|-49596
+Jardim Serra Dourada|n|5535|-16056|-48139
+Serra da Raquel|p|679|-6043|-41791
+Serra Rajada|p|1401|-7222|-35653
+Serra do Maracujá|p|856|-6705|-41331
+Serra Cabari|i|125|356|-69850
+Serra de Santa Cruz|p|878|-7966|-42421
+Bairro da Serra|p|3510|-24554|-48679
+Serra Verde|q|1613|-8594|-36590
+Bairro Serra dos Paes|p|3323|-23564|-49578
+Serra Dourada|i|5240|-11306|-59223
+Serra Morena|i|5240|-11234|-59301
+Serra do Queimadão|q|2194|-12596|-41862
+Serra dos Meninos|q|1735|-9276|-37126
+Serra Azul|q|2243|-10599|-42603
+Condomínio Serra da Mesa Park|n|5560|-14100|-48781
+Sítio Serra Preta|q|1470|-9233|-37097
+Condomínio Serra Verde|n|3830|-22571|-48004
+Serra da Torre 1|q|1520|-8015|-37710
+Serra da Torre 2|q|1520|-8023|-37711
+Sítio Serra da Torre 1|q|1520|-8018|-37712
+Sítio Serra da Torre 2|q|1520|-8019|-37709
+Serra Sítio São Caetano|q|1520|-8037|-37567
+Sítio Serra da Torre|q|1520|-8084|-37661
+Serra Caída|i|460|-5799|-46799
+Serra do Evaristo|q|917|-4376|-38918
+Serra Vermelha|i|1589|-9129|-38288
+Serra Azul|i|5304|-13301|-58602
+Serra Negra|n|5480|-14049|-48425
+Serra da Mesa|n|5480|-14227|-48619
+Serra da Mesa/GO-239|n|5480|-14093|-48449
+Serra de Uruburetama|q|1025|-6237|-40805
+Serra dos Batista|q|1025|-6288|-40786
+Serra dos Farias|q|1025|-6244|-40832
+Serra dos Lopes|q|1025|-6277|-40792
+Serra dos Rodrigues|q|1025|-6252|-40822
+Serra|n|1743|-9931|-36522
+Serra dos Gregórios|p|4919|-27790|-51290
+Serra Negra - Pipipan|i|1528|-8606|-38127
+Bairro da Serra|n|3842|-22596|-46631
+Serra da Onça|q|1641|-8813|-37208
+Serra da Água|q|2004|-14408|-39177
+Serra da Guia|q|1804|-9967|-37842
+Serra do Bueiro|q|1592|-8184|-35429
+Serra do Boeiro|q|1592|-8181|-35419
+Serra Boa Vista|i|986|-7556|-39283
+Serra Boca da Mata|q|986|-7551|-39260
+Serra Boca da Mata I|q|986|-7550|-39260
+Serra da Mata|q|986|-7521|-39191
+Serra do Ouro|n|5330|-16133|-48426
+Serra do Periquito|i|1537|-8620|-37863
+Serra do Periquito 2|i|1537|-8613|-37885
+Sítio Serra do Periquito|i|1537|-8650|-37832
+Lagoa da Serra|a|934|-3831|-38964
+Lagoa da Serra|q|689|-3959|-42165
+Serra Azul|q|2043|-11157|-41404
+Serra Nova|q|1060|-4816|-40155
+Serra Verde|q|588|-2876|-45322
+Sítio Serra Verde|q|1683|-9542|-36573
+Serra da Cachoeira|n|1646|-7797|-35955
+Serra Dourada|i|445|-6163|-47503
+Serra do Ouro|q|1070|-3592|-39527
+Alto da Serra|i|22|-11904|-62518
+Serra Branca|q|821|-8204|-41254
+Lagoa da Serra|n|2634|-19400|-43807
+Recanto da Serra|n|2634|-19400|-43740
+Serra Verde|q|1597|-8184|-35912
+Serra São Miguel|n|4418|-27112|-49526
+Serra Pelada|n|192|-5947|-49662
+Serra Dourada|n|3713|-22101|-50143
+Serra Vermelha|a|1162|-5063|-37163
+Bairro Serra Velha|n|3669|-23395|-48912
+Serra do Bacaba|i|134|-1555|-58513
+Serra da Carnaíba|n|2127|-10711|-40450
+Serra das Viúvas|q|1650|-9258|-37947
+Serra D'água|q|3080|-15720|-43863
+Serra do Abreu|q|1383|-6620|-36424
+Serra Negra/Mascate|n|3630|-23169|-46447
+Serra Comprida|n|1756|-10799|-37381
+Serra Azul|i|5215|-13666|-59584
+Serra das Trempés|i|2227|-15060|-39176
+Serra do Padeiro|i|2227|-15065|-39223
+Serra da Mata|q|1035|-7519|-39188
+Serra do Massapê|q|1035|-7479|-39142
+Alto da Serra do Mar|q|3239|-22877|-44222
+Serra de Cima|q|2954|-19855|-42926
+Serra|q|2954|-19834|-42952
+Serra da Mandioca|q|1536|-9356|-36989
+Serra dos Chagas|q|1047|-7273|-40367
+Serra dos Nogueiras|q|1047|-7274|-40343
+Serra|q|631|-5052|-43725
+Serra Grande|q|1977|-11549|-42175
+Serra Grande|i|145|3949|-59579
+Serra Azul|n|3399|-22509|-47799
+Serra do Talhado Urbano|q|1412|-6876|-36911
+Serra do Grude|i|1685|-9198|-37769
+Serra do Ronca|q|1884|-15025|-39285
+Serra de Simões|q|876|-7598|-40665
+Serra dos Rafaeis|q|876|-7594|-40675
+Serra Redonda|i|1572|-8219|-38820
+Serra do Talhado|q|1572|-8215|-38678
+Serra Verde|q|1572|-8122|-38724
+Serra dos Bastiões|q|973|-5870|-38398
+Serra Negra|q|1850|-14287|-41421
+Serra do Queimadão|q|1876|-12700|-41841
+Serra do Arapuã|i|1507|-8408|-38730
+Serra do Umã|i|1507|-8302|-38777
+Serra Uma|i|1507|-8302|-38755
+Serra da Penha|i|1507|-8309|-38734
+Serra dos Cachorros|q|1736|-9074|-36163
+Serra do Orobó|q|1846|-12357|-39198
+Serra dos Paulos|q|827|-6254|-40880
+Serra Negra|q|2115|-12579|-41605
+Serra Branca|i|933|-4774|-40132
+Serra do Engenho|i|1718|-9237|-37992
+Serra Graciosa|i|5278|-16189|-59333
+Serra da Mandioca|q|1676|-9361|-36983
+Serra Negra|n|3002|-20183|-45046
+Serra do Meio|i|105|-745|-69614
+Serra do Abreu|q|1101|-6615|-36439
+Serra Praia|n|3950|-25506|-53373
+Serra Verde 3|l|1509|-8204|-35925
+Serra Verde|i|444|-9496|-48300
+Serra Feia|q|1287|-7195|-37139
+Serra Italiana|n|3672|-23159|-48379
+Serra dos Gonçalves|n|2516|-22037|-45964
+Serra Grande|i|370|-8650|-47423
+Serra Pelada|q|3328|-24964|-48480
+Serra Velha|n|670|-7088|-40968
+Serra Nova|q|711|-7161|-41019
+Sítio Serra Rajada|q|1401|-7217|-35663
+Fazenda Serra|n|790|-7123|-43866
+Serra dos Bangas|q|1657|-9543|-36493
+Serra Dourada|o|882|-4991|-42631
+Serra do Gavião|o|882|-4979|-42681
+Serra Verde|i|5254|-14540|-52275
+Serra Azul|l|3033|-19323|-44244
+Serra Morena|n|3045|-19565|-43753
+Serra Preta|a|1750|-9066|-35991
+Serra do Abreu|q|1371|-6676|-36417
+Serra do Coroatá|a|673|-4954|-42587
+Serra do Campo|n|5531|-13576|-49042
+Serra d'Água do Una|a|1480|-8825|-35159
+Serra Negra III|a|510|-6151|-44028
+Serra Pelada|a|460|-4970|-46854
+Serra Verde|a|1138|-5408|-35828
+Serra dos Cavalos|a|1546|-9004|-37237
+Serra das Moças e dos Caboclos|a|1025|-6208|-40823
+Serra da Santa 1|o|1590|-9201|-40391
+Serra da Santa 2|o|1590|-9201|-40394
+Serra Velha 3|o|1509|-8234|-35904
+Serra Velha 4|o|1509|-8228|-35901
+Serra Verde 1|o|1509|-8205|-35913
+Serra Verde 2|o|1509|-8196|-35917
+Serra Grande|a|1592|-8194|-35346
+Serra do Juá I|o|934|-3751|-38771
+Serra|a|689|-3970|-42044
+Serra Vermelha|a|1085|-5038|-37134
+Vila Serra Grande II|a|140|2417|-60729
+Serra da Batateira|o|2044|-9508|-40517
+Serra do São Francisco|a|870|-5455|-41102
+Serra Manoel Dias|o|1057|-3760|-40015
+Serra Azul|a|191|-8190|-50692
+Fazenda Serra Grande|a|1936|-13762|-44102
+Serra do Rio Real|a|1825|-11394|-37927
+Serra do Bode|o|1834|-12085|-38293
+Serra de Santana|a|1104|-6058|-36370
+Serra do Meio / Serra Nova|a|1117|-6061|-36738
+Fazenda Serra|a|765|-7418|-42913
+Serra do Honório|o|3048|-17510|-41486
+Serra do Brejo|l|1486|-7451|-40131
+Serra do Linhares|o|2604|-19490|-43415
+Serra|o|1778|-10725|-37382
+Serra do Retiro|o|995|-3915|-38713
+Serra do Carvão/São José do Patrimônio|o|3207|-21296|-41649
+Sítio Serra Grande 1|o|1622|-8075|-38111
+Sítio Serra Grande 2|o|1622|-8085|-38116
+Serra|l|1796|-10371|-37248
+Recanto da Serra|l|2797|-19358|-44316
+Serra das Caibras|o|1535|-8164|-35619
+Sítio Serra das Caibras|o|1535|-8157|-35621
+Serra Dourada|o|183|-6418|-49930
+Serra da Torre 1|o|1477|-7589|-40575
+Serra da Torre 2|o|1477|-7593|-40561
+Serra da Torre 3|o|1477|-7619|-40585
+Serra do Azulão|o|1477|-7770|-40662
+Serra do Jardim 1|o|1477|-7501|-40455
+Serra do Jardim 2|o|1477|-7524|-40473
+Serra do Jardim 3|o|1477|-7525|-40480
+Serra do Simões 1|o|1477|-7587|-40580
+Serra do Simões 2|o|1477|-7498|-40663
+Serra do Espinhaço|o|3311|-23391|-46295
+Serra do Abia|o|2231|-13345|-39329
+Serra do Padre|o|1039|-5009|-39105
+Serra do Padre I|o|1039|-5011|-39105
+Serra da Água|o|1041|-5469|-39466
+Fazenda Serra|o|2201|-11647|-39146
+Serra Verde|o|1483|-8245|-36297
+Serra do Vento 1|o|1483|-8232|-36350
+Serra do Vento 2|o|1483|-8263|-36304
+Serra do Vento 3|o|1483|-8175|-36287
+Serra do Vento 4|o|1483|-8182|-36293
+Serra do Egito|o|2654|-19858|-43105
+Serra Verde II|l|1597|-8181|-35921
+Serra do Cardoso|o|2782|-20551|-43426
+Serra da Pimenta|o|1916|-9211|-40909
+Serra dos Morgados|o|1900|-10255|-40248
+Fazenda da Serra|a|775|-4880|-41621
+Serra da Boa Vista|o|1716|-9378|-36618
+Serra das Pias|o|1716|-9351|-36687
+Serra de São José|o|1716|-9416|-36525
+Serra do Muro|o|1716|-9415|-36569
+Serra Vermelha|o|1929|-11409|-39160
+Fazenda Serra|o|3609|-21587|-46970
+Serra Preta|o|1578|-7834|-40271
+Serra da Arara 02|o|1289|-6819|-38515
+Serra da Arara 03|o|1289|-6810|-38513
+Sítio Serra Vermelha|o|1289|-6940|-38578
+Serra Negra 2|o|1485|-8180|-35772
+Serra Negra 3|o|1485|-8174|-35779
+Serra Negra 4|o|1485|-8177|-35780
+Serra Negra 5|o|1485|-8185|-35767
+Sítio Serra Nova|o|1485|-8159|-35760
+Serra Branca|o|1062|-5865|-40025
+Serra do Carmo|o|2704|-20543|-43390
+Serra da Imbira|o|1750|-9094|-36007
+Lagoa de Serra|o|1325|-6839|-35450
+Assentamento Serra Queimada|o|3187|-22510|-42825
+Serra dos Pinheiros|o|2851|-20326|-42946
+Fazenda Serra d'Água|o|2175|-12543|-38819
+Residencial Serra Verde|o|3058|-21491|-45545
+Serra|o|921|-7485|-39085
+Serra I|o|921|-7485|-39088
+Serra II|o|921|-7466|-39062
+Serra III|o|921|-7456|-39074
+Serra IV|o|921|-7451|-39070
+Bairro da Serra|o|3692|-23791|-47575
+Lagoa da Serra|o|1860|-10898|-43552
+Serra do Catimbau|o|1494|-8579|-37213
+Serra do Mota|o|1494|-8713|-37247
+Serra do Mota 1|o|1494|-8716|-37236
+Serra Negra|o|1675|-9389|-37911
+Serra Rasa|o|1492|-8122|-36344
+Serra do Meio|o|673|-5109|-42492
+Serra Branca|o|1852|-11346|-38877
+Serra dos Bois|o|1852|-11095|-39164
+Fazenda Serra da Bahia|o|2086|-10408|-39267
+Serra Grande|o|2086|-10268|-39262
+Serra do Itagua|o|3362|-23280|-47185
+Serra Brava|o|999|-7253|-38793
+Serra Brava I|o|999|-7250|-38792
+Serra Verde|o|999|-7247|-38595
+Alto da Serra|o|2035|-13619|-39982
+Serra Aguda|o|1735|-9377|-37276
+Serra da Lagoa|o|1735|-9407|-37163
+Sítio Serra do Jardim|o|1735|-9310|-37126
+Sítio Serra do Macaco|o|1735|-9385|-37209
+Serra do Bode|o|1636|-7513|-35242
+Serra|o|2060|-13604|-42018
+Sítio Serra Nova|o|894|-5983|-39638
+Lagoa da Serra|a|863|-7530|-42601
+Alto da Serra|o|4048|-25856|-48960
+Assentamento Serra Azul|o|774|-4822|-42492
+Residencial Serra da Mesa|o|5560|-14511|-49058
+Senhora da Serra|o|2967|-19454|-46029
+Serra de Gino|o|1795|-10229|-37616
+Serra do Piloto|o|3214|-22894|-43997
+Serra do Meio|l|827|-6293|-40818
+Serra do Ronca|o|2271|-22065|-46489
+Serra da Manuela|o|2938|-22196|-45575
+Serra da Sapucaia|o|1993|-13975|-39747
+Serra das Canas|o|510|-6104|-44082
+Serra Nova|o|872|-8971|-42877
+Serra da Madaria|o|1073|-6706|-39321
+Serra da Boa Esperança|o|3012|-20069|-44102
+Serra do Meio|o|1908|-10679|-39362
+Serra dos Ventos|o|1489|-8552|-35774
+Serra dos Paz|o|657|-1654|-45520
+Serra da Conguta|o|1837|-13032|-39655
+Sítio Serra do Coité|o|1005|-5883|-39870
+Lagoa da Serra|o|1681|-9861|-36781
+Serra Preta|o|917|-4341|-38906
+Serra Preta I|o|917|-4342|-38905
+Serra da Guanabara|o|1486|-7422|-39908
+Serra do Brejo 2|o|1486|-7453|-40142
+Serra de Itiuba|o|2027|-10747|-39829
+Recanto Serra Azul|o|2662|-19995|-44329
+Serra Mangueira 1|o|1523|-7466|-39662
+Serra Mangueira 2|o|1523|-7453|-39666
+Serra|o|2781|-22257|-46263
+Serra Velha|o|2021|-11303|-38244
+Assentamento Serra das Moças|o|1025|-6243|-40827
+Serra Fechada|o|1025|-6195|-40775
+Serra dos Lima|o|1025|-6488|-40760
+Serra do Gerônimo|o|665|-4388|-45395
+Bairro da Serra de Cima|o|3842|-22622|-46630
+Fazenda Serra do Cruzeiro|o|1999|-11979|-38807
+Fazenda Serra do Urubu|o|1999|-11988|-38785
+Serra do Sal|o|2142|-13505|-39341
+Serra Dois|o|2160|-12350|-40547
+Serra Grande|o|2074|-13502|-40463
+Serra do Boi|o|1804|-9938|-37597
+Serra do Matoso|o|3231|-22786|-43844
+Serra Areia|o|986|-7577|-39313
+Serra Areia I|o|986|-7574|-39314
+Serra Areia II|o|986|-7569|-39319
+Serra Baixa Funda|o|986|-7621|-39310
+Serra Gravata|o|986|-7548|-39316
+Serra Gravata I|o|986|-7542|-39316
+Serra Gravata II|o|986|-7539|-39319
+Serra Laranjeira|o|986|-7556|-39291
+Serra Verde|o|1556|-7844|-35567
+Sítio Serra Verde|o|1556|-7854|-35571
+Serra Verde|o|1043|-4175|-38732
+Serra|o|1961|-10887|-46238
+Serra da Onça|o|928|-7082|-39204
+Serra da Marreca|o|1806|-9953|-37546
+Serra do Moreira|o|1806|-9901|-37297
+Serra do Tabaco|o|1806|-9883|-37465
+Serra dos Homens|o|1806|-9961|-37305
+Serra dos Homens de Baixo|o|1806|-9981|-37287
+Serra dos Homens de Cima|o|1806|-9948|-37337
+Serra de Dentro|o|689|-3968|-42188
+Serra Morena|o|2637|-22337|-46518
+Serra de Areia|o|1980|-14125|-39387
+Sítio Serra Brava|o|1001|-7263|-38808
+Sítio Serra Brava I|o|1001|-7261|-38808
+Sítio Serra Vermelha|o|1570|-8794|-37480
+Serra dos Bois|o|1633|-7788|-36173
+Serra Branca|o|2082|-11515|-40523
+Serra Verde|o|1744|-9586|-35856
+Sítio Serra dos Bois|o|1615|-8861|-36338
+Fazenda Serra Azul|o|2797|-19312|-44264
+Serra Thomaz|o|2435|-19154|-43500
+Serra dos Mulatos|o|4154|-24006|-51088
+Sítio Serra do Jardim|o|1468|-8388|-36004
+Serra do Urucu|o|1568|-7519|-35453
+Alto da Serra|o|3291|-23532|-48382
+Serra do Palmital|o|3291|-23476|-48385
+Serra Verde de Aprigio 1|o|1519|-8574|-35918
+Serra Verde de Aprigio 2|o|1519|-8575|-35915
+Serra Verde de Aprigio 3|o|1519|-8566|-35920
+Fazenda Serra d'Água|o|1704|-9109|-35569
+Serra dos Nascentes|o|4748|-30777|-52739
+Serra Negra|o|2971|-15921|-44118
+Serra dos Pregos|o|3160|-19952|-40692
+Serra das Varas|o|1587|-8445|-36995
+Serra Dave 1|o|1581|-8638|-36076
+Serra Dave 2|o|1581|-8641|-36073
+Serra Dave 3|o|1581|-8639|-36072
+Serra do Imbiriçu|o|1678|-9927|-36684
+Serra Dourada|o|141|1207|-60039
+Vila Serra Dourada|o|141|1207|-60039
+Serra do Capim|o|3251|-22174|-42842
+Serra Verde|o|1576|-7660|-35588
+Sítio Serra de Capoeira|o|1576|-7714|-35595
+Serra Alta|o|4415|-27182|-51440
+Serra do Peão|o|2825|-21044|-45055
+Serra da Onça|o|1703|-9103|-37739
+Serra da Caatinga|o|3257|-22690|-42446
+Serra Preta|o|1245|-7060|-35715
+Serra Branca|o|2216|-11396|-38857
+Serra do Vieira|o|1042|-4991|-37818
+Serra do Vieira II|o|1042|-4987|-37818
+Serra do Frio|o|2051|-13230|-39363
+Serra Verde 3|o|1597|-8185|-35924
+Serra Verde 4|o|1597|-8190|-35928
+Serra Verde 5|o|1597|-8190|-35924
+Serra Verde 6|o|1597|-8173|-35924
+Serra dos Gomes|o|2622|-20402|-45083
+Serra dos Lopes|o|2622|-20412|-45104
+Serra dos Pereiras|o|2796|-22549|-45697
+Chácaras Serra do Futuro|o|3713|-22120|-50173
+Serra da Prata|o|144|2281|-61119
+Vila Serra Dourada|o|144|2646|-61116
+Serra do Bom Bocadinho|o|1309|-6629|-36048
+Serra Branca 1|o|2100|-10822|-39559
+Fazenda Serra da Onça|o|2565|-21262|-46862
+Serra Branca 2|o|1506|-7837|-37709
+Serra do Cavalo 2|o|1650|-9234|-37976
+Serra do Luca|o|1650|-9226|-37951
+Serra do Sítio 2|o|1650|-9244|-37907
+Serra Linda|o|3535|-23104|-48573
+Serra do Inácio|l|737|-7977|-40563
+Sítio Serra do Juá|o|1259|-7527|-35770
+Serra Velha|o|3748|-24253|-48730
+Serra Dourada|o|1583|-8064|-39614
+Serra Baixa|o|1383|-6385|-36316
+Sítio Serra da Antonica|o|1694|-9879|-36732
+Serra das Minas|o|1760|-10770|-37457
+Serra do Bambu|o|1604|-8318|-36532
+Serra Grande|o|2212|-13534|-39157
+Serra do Padre Cícero|o|947|-6909|-39602
+Serra do Padre Cícero I|o|947|-6909|-39604
+Serra da Imburana|o|521|-6424|-45895
+Serra|o|565|-3793|-44350
+Serra de Aires 1|o|1502|-8300|-35767
+Serra de Aires 2|o|1502|-8308|-35772
+Serra da Baliza|o|828|-6855|-40808
+Serra de Baixo|o|2954|-19834|-42952
+Lagoa da Serra|o|912|-5217|-38891
+Serra|o|2695|-17791|-42167
+Serra|o|2328|-21036|-44644
+Serra do Limão|o|1594|-8778|-35980
+Serra de São Gonçalo|o|1049|-7141|-39882
+Serra de Salitre|o|1047|-7313|-40455
+Serra do Baixio|o|1047|-7239|-40283
+Serra Redonda|o|1810|-10529|-37500
+Serra do Aristóteles|o|596|-4814|-44840
+Serra da Brígida|o|929|-6710|-39591
+Bairro da Serra|o|3365|-21587|-46534
+Serra da Mão|o|1656|-9731|-37001
+Serra do Cobe|o|2093|-11832|-40462
+Serra Grande|o|1921|-11191|-42013
+Sítio Serra da Cachoeira|o|1518|-8011|-35663
+Serra Pintada|o|2181|-13512|-44001
+Serra de Justino|o|2070|-14544|-43725
+Serra Verde|o|2007|-14196|-39816
+Serra do Geraldo|o|2007|-14250|-39992
+Lagoa da Serra|o|1677|-9470|-36765
+Serra do Bernardino|o|1677|-9419|-36802
+Serra|o|3984|-24877|-49269
+Serra Branca|o|1871|-11705|-38803
+Serra Preta|o|1772|-10505|-37619
+Serra Verde|o|1002|-5685|-39223
+Serra Verde I|o|1002|-5682|-39216
+Serra Seca 1|o|1610|-7867|-35887
+Serra Seca 2|o|1610|-7861|-35885
+Serra Seca 3|o|1610|-7864|-35878
+Serra Limpa|o|573|-3435|-43919
+Recanto da Serra|o|2609|-20316|-44447
+Serra dos Mendonça|o|2339|-22501|-45607
+Serra|o|1830|-10576|-38124
+Lagoa da Serra|o|898|-5568|-38312
+Recanto da Serra Negra|o|2264|-21309|-46130
+Serra do Cafundó|o|1564|-8701|-35950
+Serra da Morena|o|1651|-9678|-36268
+Sítio Serra do Catolé|o|1326|-7222|-35435
+Serra de Onça|o|1529|-7950|-35880
+Sítio Serra Seca|o|1529|-7865|-35876
+Sítio Serra da Onça 1|o|1529|-7950|-35890
+Sítio Serra de Onça 2|o|1529|-7956|-35908
+Serra|o|895|-6812|-40425
+Serra José Correia|o|1701|-9556|-36324
+Serra|o|2101|-14684|-40259
+Serra Grande|o|2101|-14743|-40308
+Assentamento Serra Azul|l|5257|-14719|-54941
+Serra Verde 1|o|1510|-7753|-35688
+Serra Verde 2|o|1510|-7757|-35698
+Serra Verde 3|o|1510|-7753|-35700
+Serra Verde 4|o|1510|-7750|-35685
+Serra Verde 5|o|1510|-7739|-35684
+Serra Verde 6|o|1510|-7734|-35682
+Serra Verde 7|o|1510|-7740|-35675
+Serra Verde – Gruta Funda|o|1510|-7736|-35688
+Assentamento Serra do Burro|o|814|-5850|-42864
+Fazenda Serra Teco|o|1880|-13075|-39771
+Serra dos Correias|o|1971|-10673|-38344
+Serra dos Bois|o|1727|-9287|-37226
+Sítio Serra das Vacas|o|1582|-8909|-36736
+Serra|o|2099|-13707|-39402
+Serra dos Carneiros|o|1563|-9218|-36502
+Serra Grande|o|2349|-22413|-45850
+Serra da Poderosa|o|827|-6250|-40860
+Serra do Cipó|o|827|-6277|-40835
+Serra Verde|o|1019|-4202|-38849
+Serra Verde|o|907|-4381|-39054
+Serra Verde I|o|907|-4381|-39059
+Serra Verde II|o|907|-4381|-39054
+Serra Verde III|o|907|-4376|-39052
+Serra Verde|o|1891|-14306|-40834
+Serra do Veredão|o|756|-9376|-45216
+Sítio Serra do Sapato|o|1600|-8269|-35702
+Serra da Pedra|o|4442|-29003|-49848
+Serra Baixa Verde|o|1718|-9256|-37980
+Fazenda da Serra|o|983|-5696|-38473
+Serra das Almas 1|o|3261|-22199|-42210
+Serra das Almas 2|o|3261|-22185|-42202
+Serra do Sítio 2|o|1318|-6584|-35561
+Serra Branca|o|2193|-11003|-40372
+Fazenda Serra Boa|o|1854|-15294|-39488
+Serra Verde|o|1022|-4125|-38850
+Serra da Mandioca 2|o|1676|-9360|-36994
+Serra de Baixo|o|4750|-28397|-54329
+Serra Seca|o|487|-4383|-45706
+Serra da Onça|o|487|-4380|-45652
+Serra Dois Irmãos|o|2449|-21157|-45330
+Serra do Cruzeiro|o|2172|-11980|-38808
+Assentamento Serra Branca|o|753|-7119|-41183
+Serra da Santa Helena|o|753|-7084|-41171
+Serra do Moinho|o|3051|-18799|-45815
+Serra de Inácio Pereira|o|1264|-7577|-36078
+Serra de Inácio Pereira 1|o|1264|-7580|-36059
+Sítio Serra de Inácio Pereira|o|1264|-7581|-36070
+Serra Dourada|o|2087|-11953|-43140
+Serra Linda|o|1968|-14512|-41885
+Serra Lisa|o|1904|-11855|-39190
+Serra Azul dos Lino|o|797|-6812|-40992
+Serra Verde|o|908|-6153|-40184
+Serra do Tona|o|2065|-9190|-38798
+Serra de Jose Francisco|o|2067|-14748|-41400
+Serra dos Caetano|o|1849|-13804|-39782
+Serra do Estevão|o|864|-6725|-41455
+Serra da Sussuarana|o|688|-5763|-42488
+Sítio Serra Branca|o|1414|-7377|-38075
+Serra da Baliza|o|740|-6925|-41646
+Serra do Mocambo|o|740|-6962|-41687
+Serra da Carnaíba|o|711|-7273|-41088
+Serra do Jatobá|o|711|-7148|-41059
+Serra dos Camilos|o|711|-7096|-41018
+Serra Pelada|o|1886|-15030|-40409
+Serra do Comissário|o|1409|-6608|-37966
+Serra do Herval|o|4639|-30464|-51826
+Assentamento Serra Vermelha|o|847|-7051|-41260
+Serra da Coan|o|847|-6820|-41197
+Serra da Fazenda|o|1746|-9529|-36463
+Sítio Serra Verde|o|1247|-7746|-36106
+Recanto da Serra|o|2887|-20315|-44444
+Serra dos Pereiros|o|708|-7355|-40707
+Serra do Facão|o|1282|-7505|-36234
+Serra Verde|o|4917|-29408|-51129
+Serra Bonita|o|3085|-20045|-42203
+Fazenda Serra da Pintura|o|5525|-15570|-51208
+Serra Nova|o|955|-6904|-39294
+Serra Rajada 1|o|1401|-7225|-35651
+Serra do Raimundo|o|1706|-9287|-36902
+Serra do Batista 1|o|783|-6420|-41598
+Serra da Saudade|o|2251|-20958|-45416
+Serra|o|850|-9060|-43016
+Serra Queixo|o|850|-8854|-43008
+Serra do Mel|o|856|-6708|-41349
+Alto da Serra (Tragédia)|o|3043|-19803|-46788
+Serra Dourada|o|820|-5171|-42489
+Serra Negra|o|842|-5968|-41790
+Sítio Serra das Almas|o|1078|-6190|-38336
+Serra dos Ferreiras|o|2777|-19712|-44747
+Alto da Serra|o|2460|-19745|-45964
+Serra Grande|o|317|-6454|-47926
+Serra da Prata|o|2291|-21652|-42863
+Serra do Pombal|o|2405|-20769|-43934

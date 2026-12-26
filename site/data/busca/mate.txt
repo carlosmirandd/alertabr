@@ -1,0 +1,49 @@
+São Mateus|b|2663|-21775|-43356|19255
+Alto do Mateus|b|1337|-7138|-34911|15348
+São Mateus|b|5316|-15686|-56184|7598
+Maternidade|b|1377|-7038|-37288|7586
+Mateuzinho|b|653|-5114|-42821|2382
+Parque São Mateus|b|3191|-21717|-41314|1605
+São Mateus|b|924|-4372|-39318|1427
+São Mateus|b|990|-6519|-39527|1851
+Mate Doce|b|4643|-30310|-51312|1925
+São Mateus|b|5194|-14472|-56845|1382
+São Mateus|d|3829|-23600|-46469
+São Mateus|d|3249|-22803|-43389
+Mateiro|d|2455|-18399|-47016
+São Mateus de Minas|d|2357|-22705|-46035
+São Mateus da Palestina|d|1773|-10069|-37305
+São Mateus|p|4346|-27448|-48783
+Mateus Vieira|p|1633|-7945|-36072
+São Mateus|p|721|-5225|-41814
+Matera Linha 08|i|3|-11104|-61409
+São Mateus|n|2585|-20040|-44291
+Mate Leão|n|4312|-26463|-52470
+São Mateus do Willimon|i|150|4657|-60207
+Alto São Mateus|n|4123|-26382|-53080
+Mate Kenewai|i|79|-6645|-72691
+São Mateus|i|5202|-14328|-52996
+São Mateus|a|1851|-12225|-38089
+Mateus|o|978|-3122|-39523
+Fazenda Mateiro|o|5418|-16499|-49583
+Fazenda Mateus|o|1929|-11496|-39306
+São Mateus|o|922|-2906|-40786
+Condomínio São Mateus|o|3883|-21935|-50447
+Comunidade São Mateus|o|212|-2409|-56265
+São Mateus|a|714|-7812|-43545
+São Mateus|o|774|-4842|-42461
+Mater|o|510|-6223|-44038
+Sítio Mateus|o|1681|-9893|-36910
+Lagoa do Mateus|o|2036|-10313|-40098
+São Mateus|o|3103|-20764|-40726
+São Mateus|o|588|-3180|-45515
+São Mateus|o|2310|-19278|-42441
+Sítio Mateus|o|1646|-7941|-36019
+Mateus|o|2116|-13323|-42205
+São Mateus|o|572|-3000|-43631
+São Mateus|o|2810|-18713|-42423
+Sítio Mateus|o|1275|-7298|-38425
+São Mateus|o|2563|-20535|-43137
+Mateus|o|487|-4406|-45699
+Mateiro|o|843|-9214|-45645
+Bairro São Mateus|o|3755|-23812|-49384

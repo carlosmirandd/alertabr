@@ -1,0 +1,17 @@
+Jardim Ypê|b|3677|-22781|-47162|2656
+Ypu|b|3223|-22295|-42525|1991
+Jardim Ypê|b|5180|-20812|-51685|1876
+Residencial Jardim Ypê|b|3352|-22855|-48460|1747
+Ypiranga|b|1045|-4947|-37983|832
+Parque dos Ypês|n|3452|-20478|-47327
+Ypeville|n|3587|-23282|-46524
+Bairro do Ypê|n|3501|-20455|-51315
+Ypydjon / Ypydhon / Ypydhô / Ypidhon / Ypidho|i|260|-1769|-46955
+Ypiranga|i|164|-3535|-56873
+Ypahurenda|i|576|-2702|-46007
+Ypijona|i|297|966|-52474
+Ypira|i|297|918|-52473
+Ypysi|i|297|1072|-52494
+Ypoy Triunfo|i|5162|-23754|-55395
+Nova Ypiranga|a|1896|-15458|-39542
+Ypioca|o|995|-3941|-38665

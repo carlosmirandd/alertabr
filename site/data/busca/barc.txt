@@ -1,0 +1,17 @@
+Barcelona|b|3166|-20172|-40251|11723
+Barcelona|b|3812|-23623|-46551|12484
+Barcelona|b|3077|-21548|-45429|7378
+Barcellos|b|5080|-28516|-50910|2058
+Barcelona|b|830|-4296|-41781|803
+Barcelos|d|3248|-21731|-41184
+Barcelos do Sul|d|1898|-14044|-39009
+Residencial Barcelona|n|3298|-21170|-50427
+Loteamento Barcelona|n|4114|-24522|-54054
+Barcelos / Deekaipi|i|125|1645|-69374
+Barcelos|n|3119|-20276|-41063
+Barcelona|n|5354|-16788|-49098
+Barcelos|q|1898|-14048|-39009
+Barcelos|i|81|1465|-64062
+Povoado Barcelona|o|501|-4875|-43077
+Barcelona|o|2585|-20029|-44303
+Barco|o|4110|-25931|-49418

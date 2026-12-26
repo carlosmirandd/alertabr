@@ -1,0 +1,22 @@
+Jardim Santarém|b|264|-2438|-54720|9656
+Santarenzinho|b|264|-2449|-54739|8545
+Santarém|d|1016|-6135|-38946
+Santarém Mirim|p|264|-2473|-54234
+Santarém|p|978|-3605|-39620
+Santarém|q|264|-2593|-54506
+Santarém Novo|p|629|-3488|-46326
+Santarém Velho|p|629|-3485|-46322
+Santarém|p|1832|-13273|-42182
+Santarém|i|59|-9459|-71309
+Santarém|q|636|-4386|-44467
+Santarém 2|q|636|-4386|-44467
+Santarém|o|899|-3050|-39624
+Santaria|o|4220|-25220|-49322
+Santarém do Cajari|o|302|-584|-52123
+Povoado Santarém|o|535|-2765|-43566
+Santarém|o|454|-4423|-43522
+Sítio Santarém de Cima|o|1245|-7054|-35845
+Santaria|o|4061|-25057|-50563
+Santarém|o|4732|-29625|-51959
+Santarém|o|1011|-4329|-38968
+Santarém|o|805|-4100|-42612

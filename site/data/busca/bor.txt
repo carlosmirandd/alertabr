@@ -1,0 +1,116 @@
+Borda do Campo|b|4261|-25532|-49100|18052
+Borboleta|b|2663|-21757|-43377|6491
+Borgo|b|4648|-29155|-51509|6200
+Boraceia|b|3338|-23744|-45848|5974
+Fazenda São Borja|b|5004|-29792|-51110|2758
+Boracéia|b|3833|-23754|-45816|2075
+Borralho|b|1501|-7987|-34998|1666
+Bortolon|b|4601|-26868|-52407|1703
+Borrowsky|b|5128|-18997|-57644|1198
+Borges|b|1466|-7752|-37629|1540
+Bortot|b|4168|-26211|-52677|994
+Borges|b|5080|-28524|-50931|953
+Bortolotto|b|4483|-28646|-49504|1633
+São Borja|b|749|-6782|-43026|789
+Bortolatto|b|4477|-28655|-49222|693
+Bortoluzzi|b|4483|-28633|-49506|455
+Borghetto|b|4780|-29228|-51524|224
+Bortolanza|b|4494|-27069|-53167|241
+Borrifos|b|3499|-23929|-45444|146
+Borussia|d|4897|-29880|-50284
+Borges|d|985|-4898|-37875
+Borda do Campo|d|4200|-25391|-49053
+Borman|d|4045|-25194|-52766
+Borba Gato|d|2531|-19130|-43003
+Bororé|d|4844|-29022|-55891
+Vila Borba|d|5389|-13910|-48075
+Jardim Borba Gato - Ilha do Bororé|n|3829|-23767|-46662
+Dos Borges|p|1834|-11942|-38419
+Borges|p|476|-3038|-43052
+Borda da Mata|p|1824|-11132|-37882
+Borges|p|564|-5342|-43306
+Borborema|p|1629|-7489|-37530
+Borracha 1|p|1647|-7708|-35425
+Borda da Mata|p|1796|-10564|-37259
+Borges|p|1730|-10109|-36761
+Borracha|p|452|-3081|-42289
+Borges|p|2839|-22565|-45457
+Bórgea|p|655|-3681|-45555
+Borges|q|1900|-10108|-40930
+Borges|n|3435|-23861|-46824
+Borajuba|q|153|-1576|-48463
+Centro dos Borges|p|419|-6505|-48054
+Borá|q|2321|-17076|-43934
+Boracéia|n|3507|-23401|-47657
+Bora|i|460|-5358|-46477
+Borges|i|460|-5424|-46654
+Borda do Lago|q|1589|-8989|-38245
+Borá|q|2336|-16346|-44329
+Boropo|i|5197|-15094|-57127
+Vila Borges|i|116|-3653|-58230
+Boro Bimuybu|i|210|-6575|-57436
+Bororó|i|5142|-22167|-54852
+Bornel|q|588|-2968|-45241
+Bornel 2|q|588|-2988|-45252
+Borda dos Lagos do PA 4 - Antônio Conselheiro|q|1631|-8923|-38174
+Bororo|q|602|-2512|-45323
+Borum Errere|i|2876|-19198|-41299
+Lagoa dos Borges|q|1839|-11397|-41535
+Borges|q|2965|-19896|-43295
+Borges|a|5204|-15576|-55063
+Borges|o|2558|-18838|-42012
+Bora|a|2009|-11093|-42244
+Sítio Borges|o|1531|-8930|-36511
+Borzeguim|o|978|-3442|-39582
+Borzeguim I|o|978|-3444|-39585
+Borzeguim II|o|978|-3443|-39587
+Borges|l|1015|-4417|-38568
+Vila Borges|o|506|-4006|-43370
+Borges de Russas|o|1045|-4913|-37890
+Dos Borges|o|3435|-23918|-46823
+Bordão de Velho Alto|o|1567|-7779|-35437
+Borda da Mata|a|1761|-10085|-36950
+Borda da Mata I|o|1824|-11125|-37887
+Borda da Mata II|o|1824|-11118|-37865
+Borba Gato|o|2585|-20009|-44292
+Borges|o|2938|-22171|-45618
+Borda da Mata|o|1779|-11293|-37735
+Borboleta|o|4182|-24704|-51789
+Borboleta|o|2388|-20714|-42090
+Borba de Cima|o|1584|-7986|-35609
+Borges|o|988|-2920|-40469
+Borges I|o|988|-2918|-40473
+Borges II|o|988|-2918|-40464
+Comunidade Vila Borges|o|116|-3653|-58231
+Borracha 2|o|1647|-7703|-35436
+Borracha 3|o|1647|-7709|-35420
+Borrocões|o|1805|-10815|-38166
+Borda da Mata|o|2163|-11911|-38988
+Borda da Mata do Milagre|o|2163|-11901|-38981
+Bordão|o|2163|-12029|-38976
+Borel|o|2699|-20351|-41921
+Sítio Borrachinha|o|1497|-8429|-36288
+Borrachudo|o|2810|-18727|-42451
+Borá|o|1936|-13736|-44514
+Borrachudo|o|1939|-12117|-44265
+Borges|o|2327|-22399|-46124
+Borges|o|2349|-22428|-45915
+Bairro do Borá|o|3317|-21561|-50004
+Sítio Borracha|o|1553|-8735|-35796
+Borbinha|o|2531|-19221|-43048
+Borges|o|2311|-20401|-44050
+Borges|o|2571|-18770|-46802
+Borboleta|o|2013|-13777|-39632
+Borges I|o|2631|-21198|-44847
+Borges II|o|2631|-21205|-44839
+Condomínio dos Borges|o|2631|-21204|-44839
+Borboleta|o|2103|-13785|-39626
+Borghetto|o|4621|-28986|-51993
+Borges|o|3062|-21913|-45735
+Borrachudo|o|2808|-18521|-42855
+Bordon|o|5490|-13315|-49766
+Borghetto|o|4880|-29216|-51995
+Borges|o|2356|-20621|-45090
+Borginhos|o|3096|-22555|-45430
+Borrachas I|o|867|-6781|-41297
+Borrachas II|o|867|-6770|-41286

@@ -1,0 +1,9 @@
+Santuário|b|4969|-29739|-52452|2247
+Santuário|b|4158|-26465|-51979|2141
+Santuário|b|633|-2562|-44055|376
+Santuário|b|4761|-27909|-52272|443
+Santuário|b|1051|-4068|-40860|196
+Santuário Sagrado dos Pajes Santxie Itapuya|i|5569|-15750|-47915
+Santuário da Jiboia|o|5569|-15846|-48192
+Santuário|o|4947|-29732|-53531
+Santuário Santo Expedito|o|2432|-22144|-45415

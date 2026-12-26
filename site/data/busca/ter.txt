@@ -1,0 +1,579 @@
+Santa Teresa|b|3242|-22933|-43200|35873
+Santa Tereza|b|4931|-30073|-51226|31358
+Santa Terezinha|b|3811|-23718|-46536|25641
+Santa Terezinha|b|2309|-19872|-44006|14073
+Santa Tereza|b|2309|-19915|-43917|13247
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Santa Tereza|b|3183|-22745|-43343|19126
+Teresópolis|b|4931|-30088|-51204|13072
+Jardim Terezópolis|b|2315|-19952|-44119|19566
+Santa Terezinha|b|4020|-25661|-49331|21215
+Santa Terezinha|b|3700|-22671|-47680|13780
+Santa Terezinha|b|2663|-21737|-43360|11395
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Santa Terezinha|b|4358|-27061|-48874|13835
+Santa Tereza|b|138|2828|-60731|9055
+Santa Terezinha|b|3801|-23638|-46532|7547
+Jardim Novo/Terra Nova|b|3759|-22450|-47578|10904
+Santa Terezinha|b|3217|-22796|-43488|10614
+Jardim Santa Tereza|b|3434|-23651|-46806|7568
+Santa Teresa|b|5004|-29788|-51135|5869
+Santa Tereza|b|1110|-5930|-35284|5447
+Santa Terezinha|b|2176|-12969|-39229|7127
+Santa Terezinha|b|4406|-26943|-48932|7737
+Santa Terezinha|b|1205|-5773|-35330|6266
+Santa Teresa|b|989|-7220|-39320|4577
+Santa Terezinha|b|3525|-22451|-46803|6962
+Terra Nova|b|5219|-15581|-56070|3047
+Terra Preta|b|109|-3291|-60637|5675
+Santa Tereza|b|3174|-20311|-40348|3490
+Novo Terceiro|b|5219|-15614|-56133|2684
+Santa Teresa|b|1575|-8023|-34858|3357
+Santa Terezinha|b|3990|-25355|-49176|3862
+Nova Terra|b|633|-2575|-44153|3723
+Santa Terezinha|b|5180|-20794|-51724|4491
+Santa Terezinha|b|5111|-20464|-55766|6490
+Santa Terezinha|b|2456|-19523|-42615|4552
+Santa Terezinha|b|232|-1905|-55522|5585
+Santa Tereza|b|131|-3352|-64718|4358
+Terra Vermelha|b|3173|-20445|-40349|2286
+Santa Terezinha|b|2804|-18602|-46526|2983
+Santa Terezinha|b|2558|-18867|-41951|2434
+Terceiro|b|5219|-15619|-56096|1712
+Santa Terezinha|b|5047|-29660|-50774|4151
+Santa Terezinha|b|2805|-18932|-47003|3373
+Tereza Cristina|b|4419|-28704|-49284|3845
+Terras de Santa Cruz|b|3345|-23284|-47690|3789
+Santa Teresinha|b|1567|-7890|-35457|3759
+Teresópolis|b|1990|-14794|-39036|2405
+Santa Tereza|b|4446|-27160|-51502|4296
+Santa Teresinha|b|817|-2934|-41767|2242
+Santa Tereza|b|1501|-8008|-34998|2212
+Santa Terezinha|b|126|-3462|-68941|3656
+Santa Tereza|b|4949|-32047|-52082|1943
+Santa Terezinha|b|4742|-30986|-54664|3234
+Santa Terezinha|b|2967|-19326|-46054|3003
+Santa Terezinha|b|4168|-26239|-52679|2261
+Santa Terezinha|b|3185|-21149|-41683|2866
+Santa Terezinha|b|3677|-22785|-47134|1882
+Santa Teresinha|b|4981|-29808|-50518|2618
+Santa Terezinha|b|1636|-7506|-35317|2342
+Santa Terezinha|b|2287|-19604|-46935|1681
+Santa Tereza|b|4598|-27003|-51141|2115
+Santa Tereza|b|2304|-21227|-43786|1522
+Jardim Santa Terezinha|b|3532|-24121|-49337|2192
+Santa Terezinha|b|3049|-19536|-42604|1697
+Santa Terezinha|b|5080|-28507|-50930|1800
+Santa Terezinha / São Sebastião / Vila Sinhô Nogueira|b|5508|-17290|-48280|2258
+Jardim Santa Teresa|b|3056|-21702|-45250|1608
+Santa Terezinha|b|4161|-24284|-53853|2083
+Santa Terezinha|b|4603|-26971|-52542|2128
+Vila Santa Teresinha|b|633|-2560|-44195|949
+Tereza Cristina|b|4385|-28692|-49405|943
+Santa Terezinha|b|5158|-22248|-53338|1452
+Santa Terezinha|b|3115|-19551|-40629|1026
+Santa Terezinha|b|1293|-7242|-35851|665
+Santa Terezinha|b|4780|-29240|-51534|1436
+Santa Terezinha I|b|4730|-28624|-53624|1119
+Santa Teresinha|b|723|-3462|-41565|1436
+Santa Terezinha|b|4683|-29374|-50817|1112
+Santa Teresinha|b|4809|-29899|-50092|1296
+Santa Terezinha II|b|4730|-28622|-53632|950
+Terra Nova|b|11|-10862|-61907|670
+Santa Terezinha|b|3162|-19032|-40541|1009
+Santa Tereza|b|4795|-28144|-54552|1613
+Teresa Verzeri|b|5051|-27365|-53765|1204
+Santa Tereza|b|2606|-20260|-43797|685
+Vila Santa Terezinha|b|3335|-20932|-48491|610
+Jardim Ternura|b|3870|-23336|-47850|500
+Santa Tereza|b|3499|-23774|-45350|774
+Santa Tereza|b|2317|-21726|-43075|1069
+Santa Terezinha|b|4494|-27058|-53159|979
+Tereza Cristina|b|4572|-28595|-49420|954
+Tertúlia|b|5215|-13653|-59780|812
+Santa Tereza|b|114|-3406|-57702|511
+Nova Terra|b|940|-5189|-40674|469
+Santa Tereza|b|2851|-20422|-42899|516
+Terra Nova|b|3560|-23241|-46876|239
+Santa Terezinha|b|2317|-21711|-43063|778
+Santa Terezinha|b|993|-4852|-39578|702
+Santa Terezinha|b|5208|-9962|-55820|819
+Morro Santa Terezinha|b|3809|-23961|-46353|220
+Santa Terezinha|b|3263|-22305|-43769|385
+Terminal|b|59|-8166|-70359|405
+Vila Santa Terezinha|b|5280|-15844|-54389|344
+Santa Terezinha|b|3989|-26400|-52349|414
+Santa Terezinha|b|194|-1890|-55119|377
+Santa Terezinha|b|2245|-19150|-45446|300
+Santa Terezinha|b|986|-7579|-39298|261
+Nova Santa Teresinha Norte|b|4809|-29893|-50092|258
+Santa Tereza|b|897|-7000|-39735|367
+Santa Terezinha|b|4379|-27242|-52003|113
+Terceira Turma|b|3263|-22302|-43731|119
+Santa Teresinha|b|851|-5934|-42108|206
+Santa Teresinha Norte|b|4809|-29895|-50084|32
+Terras de São Francisco|b|3345|-23285|-47764|21
+Terminal Intermodal da Serra|b|3166|-20214|-40294|5
+Terminal da Petrobrás|b|3175|-23053|-44239|2
+Santa Teresinha de Piracicaba|d|3700|-22678|-47679
+Santa Teresinha do Salto|d|4451|-27815|-50478
+Terra Preta|d|3587|-23265|-46589
+Santa Tereza|d|903|-4605|-37882
+Santa Tereza|d|1062|-5867|-40571
+Terceiro Distrito|d|4684|-31290|-52785
+Terra Branca|d|2321|-17314|-43217
+Terra Roxa|d|5240|-11456|-59142
+Santa Teresinha|d|4900|-27842|-53151
+Santa Terezinha|d|5042|-28701|-52505
+Santa Terezinha|d|1469|-8831|-35565
+Santa Terezinha|d|5142|-21913|-54707
+Santa Terezinha|d|3121|-18493|-40808
+Santa Tereza|d|942|-4383|-41064
+Santa Teresa do Bonito|d|2810|-18386|-42478
+Terceiro Distrito|d|4925|-31070|-53039
+Terra Boa|d|1873|-12829|-40810
+Tereza Cristina|d|3973|-24831|-51140
+Santa Terezinha de Minas|d|2624|-20227|-44400
+Terra Boa|d|24|-11512|-62460
+Santa Teresa|d|1198|-5808|-36702
+Termas de Ibirá|d|3489|-21104|-49187
+Santa Teresinha|d|4591|-28025|-49499
+Terra Nova|d|4251|-23784|-50813
+Tereza Breda|d|3941|-24135|-51992
+Santa Terezinha do Rio Ferro|d|5261|-12627|-54734
+Santa Tereza|d|4700|-28315|-54099
+Santa Terezinha|d|3580|-22382|-49760
+Terra Nova d'Oeste|d|3793|-21305|-51687
+Santa Terezinha|d|4980|-28460|-51975
+Assentamento Terra Prometida|p|5569|-15721|-47701
+Santa Teresa|p|882|-4983|-42646
+Jardim Santa Terezinha|n|3829|-23852|-46696
+Terra Dura|p|1957|-12326|-38920
+Terra Prometida|p|16|-8724|-63976
+Terra Vermelha|p|1509|-8373|-35986
+Santa Teresa|p|501|-4840|-43477
+Santa Teresinha|p|3611|-22272|-46849
+Comunidade Terra Santa|p|109|-3188|-60493
+Terra Dura|p|1778|-10600|-37466
+Território Ilhota|q|4931|-30048|-51220
+Residencial Terras do Barão|n|3375|-22778|-47090
+Terceira Aguada/Cajueiro Grande|p|2201|-11622|-38975
+Terra Alta|q|635|-2527|-44282
+Terreirinho|p|2196|-10494|-40146
+Comunidade do Terra Preta 2|p|101|-2846|-60729
+Terena Água Funda|i|5122|-20448|-54521
+Terras do Golfe|n|5122|-20475|-54487
+Loteamento Santa Teresa|n|882|-5083|-42688
+Santa Teresa|p|613|-3778|-45627
+Terras de Bonfim|n|3754|-21274|-47823
+Terras de Santa Martha|n|3754|-21286|-47818
+Santa Terezinha do Tauiri|p|209|-5001|-49337
+Santa Teresa|p|548|-4486|-45075
+Sítio Santa Teresa|p|1004|-7264|-39233
+Sítio Terra Dura|p|1004|-7419|-39085
+Vila da Terra|p|3248|-21772|-41160
+Santa Tereza II|p|486|-3738|-42880
+Terra Branca|p|2150|-11623|-39489
+Terra Livre|p|483|-4210|-46804
+Santa Teresa|p|564|-5352|-43213
+Santa Terezinha|p|1381|-7270|-35149
+Terminal Portuário|n|3809|-23858|-46361
+Assentamento Terra Solta|p|1089|-4908|-37530
+Comunidade Terapêutica Fazenda Bom Jesus|p|5068|-29869|-51472
+Parque Santa Terezinha|n|3334|-22327|-48978
+Terra Grande Pracauúba|p|277|-1295|-49756
+Fazenda Santa Tereza|p|1469|-8817|-35477
+Terra Branca|p|2144|-10691|-39026
+Comunidade Terra Preta do Limão|p|135|-2911|-58038
+Terra Nova|p|1695|-9706|-36512
+Santa Tereza|p|614|-2374|-45655
+Santa Teresa|p|1468|-8497|-35949
+Terra Preta II|p|1160|-6127|-35361
+Lagoa do Terto|p|2133|-14678|-40574
+Terra Preta|q|1897|-12706|-38157
+Terra Preta|p|141|-873|-61934
+Terra Nova|p|1703|-9157|-37849
+Santa Teresinha|p|2512|-20970|-42622
+Santa Tereza|p|643|-2844|-44903
+Terra Vermelha|p|1760|-10720|-37569
+Santa Teresa|p|960|-4307|-40483
+Terras do Imperador|n|3285|-22760|-47263
+Santa Teresa|p|525|-5138|-44220
+Santa Terezinha|p|525|-5072|-44160
+Terra Caída|p|1777|-11431|-37412
+Terras de Imoplan|n|3731|-22158|-51348
+Terra Vermelha|p|2191|-11726|-38557
+Santa Teresinha|p|271|-1318|-47724
+Terra de Areia|p|511|-3765|-44706
+Terra Firme|p|309|1266|-50659
+Terra Nova|q|1990|-14731|-39156
+Residencial Terras de Santa Cruz|n|3353|-22958|-46609
+Terravista|n|2137|-16552|-39090
+Terra Vermelha|p|2141|-14499|-41761
+Santa Tereza|p|1198|-5808|-36702
+Terras São José 2|n|3539|-23342|-47285
+Terras de Santa Carolina|n|3539|-23350|-47301
+Santa Teresinha|q|151|-1709|-48685
+Santa Terezinha|q|151|-1702|-48891
+Condomínio Terras de Atibaia I|n|3314|-23078|-46617
+Terras de Atibaia 2|n|3314|-23069|-46620
+Terra Dura|q|501|-4980|-43391
+Terra Santa Condomínio de Chácaras|n|5555|-16661|-49616
+Terras Frias|p|3243|-21945|-41966
+Terra da Liberdade|q|182|-2443|-49598
+Condomínio Terras de Savion/Condomínio Village das Palmeiras|n|3534|-22999|-46866
+Terras de San Marco|n|3534|-22971|-46725
+Terras de São Sebastião|n|3534|-22951|-46773
+Santa Tereza|n|4635|-31355|-54039
+Terras de Santa Rosa|n|3519|-23948|-46813
+Terra Preta|i|102|-2972|-59352
+Terra Nova|p|707|-3038|-41303
+Santa Teresa|p|623|-6822|-44767
+Santa Teresinha|p|2132|-13198|-40473
+Terras de São Marcos I|n|3318|-23191|-48968
+Terras de São Marcos II|n|3318|-23197|-48958
+Santa Tereza|q|593|-2524|-45100
+Terra Boa|i|475|-5669|-45496
+Terra Livre|i|940|-5189|-40668
+Terra Prometida|i|940|-5183|-40676
+Condomínio Terras de Santa Tereza|n|3540|-23064|-47043
+Termópolis|n|3003|-20954|-46835
+Terra de Maria|i|5198|-15416|-52930
+Terra Boa|i|533|-5958|-45644
+Terra Nossa|i|533|-5871|-45879
+Terra Nova|i|533|-5976|-45753
+Santa Terezinha|q|1045|-4902|-38077
+Terra da Paz|i|129|-4186|-69861
+Terezina Um|i|129|-4349|-69817
+Santa Terezinha|n|2641|-15766|-43317
+Terra Preta 1|q|234|-1465|-56746
+Terra Preta 2|q|234|-1468|-56006
+Terra Nova|i|114|-3736|-57201
+Terras da Capela de Santo Antônio|n|3547|-22703|-46956
+Terra Preta|q|541|-3416|-44381
+Terra Seca|q|541|-3399|-44344
+Terra Preta|i|112|-5689|-60814
+Terra Preta do Jauari|i|112|-6167|-61939
+Terra Preta do Ramal|i|112|-5774|-61451
+Terra Indígena Tenharim Marmelos (Gleba B)|i|112|-7188|-61887
+Santa Teresinha|i|125|262|-70020
+Santa Terezinha|i|125|565|-68530
+Terra Preta|i|125|-138|-67105
+Santa Terezinha|q|276|-1616|-47473
+Loteamento Terras Altas (Ibirapitanga)|n|3790|-23297|-46286
+Santa Tereza 2|q|662|-3310|-44983
+Santa Tereza|q|662|-3318|-45009
+Santa Teresinha|n|1673|-10185|-36312
+Nova Tereré|i|5175|-20940|-54980
+Tereré|i|5175|-20938|-54976
+Terra Alta|i|108|-7562|-64838
+Terra Prometida|i|108|-7448|-64729
+Terra Sagrada|i|108|-7400|-64760
+Terra Sagrada / Castanheira|i|108|-7458|-64729
+Terra Alta|i|71|-8353|-71738
+Terra Indígena Itaitinga|i|80|-3564|-59197
+Terra Preta|q|1487|-9162|-36676
+Tererê|q|2237|-12965|-38623
+Vila Terra Preta|q|247|-1676|-51966
+Santa Teresinha|n|2064|-13014|-42418
+Condomínio Terra Fértil|n|2714|-19934|-44451
+Nova Terra|i|83|-4409|-69893
+Terras de Jarinu|n|3552|-23203|-46698
+Terras de Santa Maria|n|3875|-23129|-47701
+Terra Nova do Piquiri|n|3936|-24269|-53499
+Terra Nova|i|59|-9402|-71212
+Terra Vermelha|q|302|-826|-51949
+Conjunto Santa Terezinha|n|1781|-10993|-37320
+Terra Nova|i|95|-6973|-70551
+Santa Terezinha|n|4400|-28810|-49506
+Santa Terezinha|i|87|-4326|-58648
+Terra Nova|i|87|-4680|-59180
+Terra Preta|i|87|-4686|-59437
+Terra Vermelha|i|87|-3965|-58833
+Terreiro Santo Antônio|i|87|-4553|-59572
+Terra Nova|i|82|-3406|-56978
+Terra Preta do Limão|n|82|-2799|-57170
+Santa Tereza do Matupiri|q|82|-2979|-57098
+Tereza do Matupiri (Cabeceira das Campinas)|q|82|-2918|-57209
+Residencial Terras do Sol Poente|n|3299|-23572|-47602
+Terras de Camapuã|n|3299|-23559|-47717
+Sítio Terra Nova|q|1419|-6411|-37462
+Terra Nova|q|1419|-6410|-37468
+Teri Xavante Awue Utabi|i|5480|-14458|-48431
+Terra Nova|i|5183|-14229|-52133
+Terra Dura e Coqueiral|q|1763|-10585|-36999
+Santa Terezinha|q|207|-1833|-47515
+Terra Nova|i|1743|-9977|-36584
+Terra Nova Local de Oração|i|1743|-9970|-36602
+Terra Indígena Jumina|i|305|4133|-51584
+Terra Nova|i|124|-3086|-67928
+Terra Vermelha|q|1888|-12623|-38924
+Terra da Liberdade|a|1590|-9271|-40602
+Terra Indígena Kaaguy Poty|i|3498|-24686|-47477
+Santa Tereza do Mulato 1|i|97|-2455|-66088
+Santa Tereza do Mulato 2|i|97|-2446|-66089
+Santa Tereza do Mulato 4|i|97|-2467|-66087
+Santa Terezinha|q|190|-1810|-48026
+Terra Preta Maraguá Dois|i|116|-4444|-58630
+Terra Preta Maraguá Um|i|116|-4375|-58647
+Terra Preta|i|210|-6231|-57537
+Terra Preta Rio Tapajós|i|210|-6310|-57800
+Terra Santa|i|210|-7665|-57453
+Terra Indígena Lalima|i|5153|-20561|-56274
+Terras de Santa Cristina - Gleba II|n|3516|-23362|-49013
+Terras de Santa Cristina - Gleba III|n|3516|-23403|-49118
+Terra Verde de Minério|q|2076|-14183|-39155
+Santa Tereza|i|5280|-15514|-53928
+Terra Wangã|i|279|-3515|-51729
+Santa Tereza|q|588|-2816|-45316
+Terra Dura|q|2971|-15769|-43624
+Terra Nova Itaboca|i|84|-4767|-62826
+Terra Vermelha|i|84|-4711|-62295
+Terra Nova|i|0|-12096|-62590
+Santa Teresa|q|563|-3067|-45117
+Teresópolis|q|580|-2835|-45159
+Terra Alta|i|130|-6365|-65416
+Terra Nova|i|130|-5954|-64781
+Terra Preta|i|130|-6818|-66820
+Santa Terezinha|q|1753|-10218|-36994
+Santa Terezinha|i|132|-2792|-67683
+Santa Tereza|q|480|-2444|-44915
+Terras de Jurumirim|n|3669|-23393|-48960
+Terras de Santa Catarina - Gleba V|n|3669|-23334|-48737
+Terras de Santa Cristina - Glebas VI e VII|n|3669|-23353|-48963
+Terra Preta|i|164|-3738|-56740
+Terra Prometida|i|164|-3548|-56859
+Terra Prometida II|i|164|-3556|-56858
+Terra Indígena Taego Ãwa|i|363|-11945|-49799
+Terra Mole|q|453|-2326|-44635
+Terra Preta|q|1894|-13488|-39044
+Terra Indígena Lagoa dos Brincos|i|5215|-13262|-60183
+Terra Firme|i|96|-7402|-69973
+Terra da Lontra|i|96|-7408|-69975
+Comunidade Terra Nova|i|81|-1683|-61824
+Terra Alta|i|81|1420|-63432
+Terra Preta|i|81|-269|-63102
+Terra Indígena Manoki|i|5200|-12662|-57728
+Terras de Santa Bárbara|n|3359|-21077|-50114
+Terceira Gleba|n|3904|-20813|-48243
+Terra Prometida|i|544|-5540|-45604
+Santa Tereza|i|150|4355|-59980
+Santa Terezinha|q|1877|-12107|-41329
+Terra Nova Rio das Pedras|i|79|-6051|-70632
+Terrinha Mamedi|i|79|-5421|-72156
+Terra Nova 2|i|5202|-14426|-53222
+Terra Santa|i|5202|-14461|-53226
+Santa Tereza|q|1305|-7023|-37925
+Terra Indígena Cacique Fontoura|i|5303|-11358|-50804
+Terra Indígena do Guarita|i|5051|-27435|-53699
+Terra Santo Antônio|n|2355|-21825|-46471
+Fazenda Terra Nova|i|1572|-8138|-38716
+Santa Teresinha|n|2042|-13995|-39772
+Santa Teresa|q|569|-1929|-44748
+Terras de Santa Maria|n|3529|-22230|-48762
+Terra Amarela|q|188|-873|-48174
+Terra Preta|i|2972|-14817|-44212
+Terra da Lua|q|1859|-10609|-38682
+Terra Nova - Morada Nova|i|103|-6211|-67864
+Santa Terezinha|n|1960|-14835|-39725
+Terreno do Governo|q|2180|-12667|-38978
+Terra Indígena Guarani de Araçaí|i|4568|-26868|-53109
+Santa Terezinha|q|2174|-12771|-39525
+Terra Santa|q|647|-1894|-45049
+Santa Teresa|i|5139|-21660|-56022
+Jardim Terezinha Rizzi / Guglielmo Rizzi|n|3428|-21233|-47983
+Terra Dura|l|1590|-9455|-40676
+Termas de Santa Bárbara|n|3272|-22814|-49277
+Terra Indígena Pequizal|i|5255|-14259|-59858
+Terra Indígena Taihantesu|i|5255|-14110|-59549
+Terras de Santa Cristina - Gleba I|n|3301|-23214|-49008
+Terras de Santa Cristina - Gleba IV|n|3301|-23225|-49097
+Terra Seca|q|3328|-24887|-48484
+Terra Indígena Karajá de Aruanã II|i|5212|-14910|-51103
+Loteamento Terras da Barra|n|3598|-21226|-49537
+Territorio Indígena Maxakali|i|2916|-16877|-40612
+Terra Bella|n|4054|-23241|-51855
+Terra Indígena Rio da Varzea Kaikang|i|4840|-27486|-53097
+Santa Terezinha|i|5254|-14427|-52243
+Terra Maxacali|i|2313|-16882|-40560
+Teregua|i|3316|-22307|-49381
+Terra Indígena Guarani de Águas Brancas|i|4623|-30761|-51623
+Terra Branca|o|3067|-18842|-48229
+Santa Tereza|q|5137|-18987|-53732
+Terras de Santa Maria|l|3539|-23399|-47149
+Santa Terezinha|n|2316|-21616|-43749
+Terra Santa|o|16|-8679|-63833
+Terminal Pesqueiro|o|3191|-22070|-41148
+Terra Livre|a|1618|-7886|-38887
+Terra Nova|a|1618|-7872|-38875
+Teribré|i|5245|-11302|-50700
+Fazenda Terra Branca|n|5529|-14630|-49031
+Terceira Légua|o|4701|-29261|-51195
+Chácaras Santa Terezinha|o|2743|-16645|-43830
+Santa Tereza|o|1590|-9257|-40547
+Santa Teresinha|a|266|-1198|-48028
+Terreiro Camará|o|934|-3697|-38749
+Santa Tereza|a|1469|-8840|-35579
+Terra Maior|o|1897|-12827|-38306
+Santa Teresinha|a|1650|-9179|-37939
+Comunidade Santa Terezinha|l|212|-2211|-56114
+Fazenda Terra Nova|o|1990|-14730|-39155
+Terra Nova|o|2137|-16833|-39447
+Terra de Esperança|a|1122|-5503|-37457
+Sítio Santa Teresa I|l|1004|-7273|-39235
+Terra Vista|a|1854|-15251|-39442
+Fazenda Terra Nova|o|3304|-22231|-47300
+Vila Terra Prometida|o|3928|-23488|-51609
+Terra Nova|o|1817|-11042|-37201
+Terra Seca|o|2176|-13065|-39163
+Terra Santa|o|469|-3992|-44764
+Terra Quebrada|o|2794|-19813|-44630
+Santa Tereza 4|l|1469|-8755|-35582
+Fazenda Santa Tereza|o|3318|-23138|-48970
+Terreiro Bonito|o|1477|-7955|-40523
+Santa Terezinha|o|1508|-7780|-35297
+Comunidade Santa Teresinha Antigo Km-21 Estrada União Indústria|o|3262|-22094|-43069
+Santa Terezinha|o|940|-5049|-40593
+Santa Tereza I|o|903|-4662|-37860
+Santa Tereza II|o|903|-4638|-37906
+Santa Tereza III|o|903|-4647|-37897
+Terra Nova|o|3981|-24884|-49982
+Sítio Santa Terezinha|o|3540|-23141|-47096
+Santa Tereza|o|3706|-21970|-47267
+Assentamento Santa Terezinha|o|533|-6167|-46368
+Assentamento Terra Nova|o|1045|-4748|-38342
+Santa Terezinha|o|234|-1638|-55993
+Comunidade da Terra Preta 1|o|101|-2922|-60946
+Terra Preta|l|1756|-10768|-37367
+Sítio Terra Molhada|o|1289|-7015|-38574
+Terra Branca|o|1953|-10513|-38830
+Terra Branca II|o|1953|-10522|-38827
+Terra Nova|a|2049|-13603|-40277
+Terra Dura|o|954|-3343|-41095
+Comunidade Terra Preta|o|212|-2304|-55781
+Terreiro Campinhos|o|1494|-8548|-37109
+Terreiro Campinhos 1|o|1494|-8552|-37121
+Santa Terezinha|o|920|-4812|-39712
+Terra Dura|o|1852|-11264|-39011
+Santa Tereza II|o|1051|-3990|-41006
+Santa Tereza III|o|1051|-3990|-40995
+Santa Tereza IV|o|1051|-3990|-40992
+Sítio Santa Tereza|o|1051|-3991|-40984
+Sítio Santa Tereza I|o|1051|-3986|-40971
+Fazenda Terra Rica|o|2086|-10450|-39262
+Santa Teresa Velha|o|548|-4482|-45082
+Terra de Sal|a|863|-7536|-42400
+Terra Branca|o|1821|-10807|-37883
+Santa Tereza|o|971|-4311|-40498
+Santa Tereza I|o|971|-4309|-40500
+Assentamento Terra Preta|o|745|-3883|-42139
+Terra Vermelha|o|1779|-11241|-37803
+Terreiro Muquém|o|1779|-11223|-37759
+Sítio Santa Tereza|o|1027|-5467|-39774
+Terra Nostra|o|666|-3294|-45956
+Terras Branca|o|2168|-11122|-39353
+Terra Nova|o|998|-3569|-40382
+Assentamento Nova Terra|o|808|-7042|-42259
+Terra Dura|o|823|-4414|-41432
+Assentamento Nova Terra|o|972|-4502|-41181
+Terezas|o|1681|-9824|-36780
+Sítio Terra Seca|o|2075|-12860|-39052
+Terra Firme|o|95|-6817|-69950
+Povoado Santa Tereza|o|624|-5548|-44433
+Terra Vermelha|o|1763|-10347|-37060
+Terra Boa|o|3971|-25211|-49535
+Terras de Santa Bárbara|o|3498|-24571|-47523
+Santa Teresa|o|3184|-22156|-42455
+Assentamento Terra da Paz|o|3231|-22548|-43911
+Comunidade Terapêutica São Francisco de Assis|o|2946|-19987|-45308
+Povoado Santa Tereza|o|570|-3249|-45573
+Comunidade Terra Nova|o|97|-2533|-66258
+Santa Teresinha|o|97|-2389|-66572
+Comunidade Santa Tereza|o|116|-3746|-58397
+Terra Nossa|o|2206|-9516|-40861
+Santa Tereza 2|o|1469|-8758|-35600
+Santa Tereza 3|o|1469|-8757|-35598
+Santa Terezinha - Engenho Gabinete|o|1469|-8820|-35541
+Terreiro Assentamento Souza 1|o|1469|-8756|-35521
+Terreiro Assentamento Souza 2|o|1469|-8759|-35521
+Santa Terezinha|o|4234|-25009|-54234
+Santa Terezinha|o|2254|-19701|-41373
+Santa Terezinha|o|3516|-23364|-49187
+Fazenda Terra Nova|o|1405|-6862|-34988
+Santa Terezinha|o|2082|-11450|-40758
+Terra Preta|o|1504|-8847|-36143
+Santa Teresa 2|o|1468|-8501|-35960
+Santa Tereza|o|963|-3987|-41013
+Santa Tereza I|o|963|-3985|-41002
+Sítio Terra Vermelha|o|910|-7130|-39104
+Terra Vermelha|o|1678|-9874|-36643
+Santa Terezinha|o|4415|-27137|-51467
+Terra Vermelha|o|1805|-10792|-38209
+Santa Terezinha|o|1042|-5050|-37930
+Terra Seca|o|2051|-13176|-39481
+Terra de Arroz|o|2634|-19349|-43631
+Santa Tereza|o|2116|-13516|-42110
+Terrão|o|2182|-12795|-39088
+Bairro Santa Terezinha|o|3358|-23842|-48500
+Terra Preta 1|o|1616|-8555|-35878
+Terra Preta 2|o|1616|-8554|-35879
+Fazenda Santa Terezinha|o|3669|-23576|-48708
+Terreiro Mata da Canoa|o|572|-2931|-43936
+Fazenda Terra Santa|o|2037|-13107|-38945
+Fazenda Tereza dos Delmiro|o|960|-4317|-40486
+Santa Teresa do Chico Manoel|o|960|-4309|-40471
+Assentamento Santa Tereza|o|1521|-8590|-40593
+Terra Preta|o|2954|-19914|-43019
+Santa Teresinha|o|2025|-12736|-39651
+Comunidade Santa Tereza|o|113|-3150|-64601
+Terras|o|2268|-20050|-43214
+Santa Tereza|o|546|-4985|-44797
+Condomínio Terra Rica|o|4286|-22600|-52566
+Assentamento Nova Terra|o|1003|-3581|-40049
+Santa Terezinha|o|1831|-11753|-38744
+Santa Tereza|o|619|-4824|-44547
+Terra de Santa Cruz|o|2169|-15414|-39388
+Terramare|o|2562|-20723|-45870
+Residencial Terras de São Lázaro|o|2621|-19896|-49518
+Terra Preta|o|3555|-22926|-46294
+Terra Branca|o|2965|-19706|-43333
+Balneário Terra Nova|o|3379|-24994|-47945
+Terra Vermelha|o|1825|-11347|-37853
+Santa Tereza|o|969|-4877|-40840
+Fazenda Santa Terezinha|o|2366|-21113|-45911
+Terra Seca|o|2129|-13736|-39317
+Santa Tereza|o|1011|-4338|-38967
+Santa Tereza I|o|1011|-4337|-38963
+Santa Terezinha|o|2853|-16807|-41506
+Santa Tereza|o|1033|-4289|-40492
+Santa Tereza do Vicentinho|o|1033|-4290|-40487
+Santa Terezinha|o|3344|-23077|-48276
+Terras Frias 2|o|3243|-21959|-41979
+Terra de Sal|l|869|-7538|-42406
+Fazenda Terra Boa|o|1854|-15304|-39447
+Santa Teresa|o|816|-9972|-44587
+Terra a Vista|o|2154|-15254|-40635
+Terra Caída|o|2563|-20584|-43122
+Terra dos Padres|o|2038|-11583|-37767
+Terra Queimada|o|2602|-22062|-46214
+Santa Teresa|o|701|-4207|-41743
+Terra Preta|o|779|-4428|-42510
+Terra Cavada|o|1949|-12865|-39491
+Terra Vermelha|o|1759|-10494|-36540
+Terreirão|o|2094|-13014|-39124
+Assentamento Terra Prometida|o|2528|-16721|-40687
+Santa Terezinha|o|3846|-22682|-44880
+Terra Santa|o|3949|-24669|-51471
+Povoado Terra Santa|o|481|-4716|-44638
+Fazenda Santa Tereza|o|1864|-14062|-39553
+Terra Boa|o|2783|-18066|-41232
+Santa Teresa|o|780|-8786|-41521
+Terra Prometida|o|724|-4608|-42021
+Assentamento Terçado|o|735|-8576|-44846
+Terra Fria|o|2555|-22715|-45850
+Fazenda Santa Teresa|o|3766|-20361|-51027
+Santa Terezinha|o|3021|-19019|-43054
+Assentamento Santa Terezinha|o|3909|-21031|-50075
+Santa Terezinha|o|4111|-26045|-53410
+Terra Roxa|o|3355|-21124|-50183
+Santa Terezinha|o|4735|-28134|-55124

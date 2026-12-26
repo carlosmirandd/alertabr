@@ -1,0 +1,536 @@
+Santa Maria|b|1754|-10998|-37108|36114
+Santa Maria|b|3654|-23578|-46812|29184
+Santa Maria|b|882|-4990|-42840|21923
+Parque Santa Maria|b|949|-3851|-38500|14420
+Maria Aparecida Pedrossian|b|5122|-20482|-54540|14495
+Maria da Graça|b|3242|-22883|-43264|7209
+Maria Paula|b|3247|-22876|-43017|12910
+Maria Goretti|b|2309|-19863|-43910|8201
+Santa Maria|b|3812|-23634|-46553|18173
+Santa Maria|b|3066|-19759|-47957|13206
+Santa Maria|b|2309|-19935|-44013|6360
+Maria Ortiz|b|3174|-20258|-40299|12538
+Maria Helena|b|2309|-19800|-43994|5606
+Santa Maria|b|3183|-22727|-43382|8154
+Vila Maria|b|2309|-19852|-43886|4665
+Santa Maria|b|3759|-22377|-47586|10628
+Santa Maria|b|3801|-23648|-46551|5871
+Maria Antonieta|b|4176|-25442|-49160|10598
+Maria Paula|b|3222|-22882|-43033|6427
+MARIA AUXILIADORA|b|1509|-8272|-35999|6742
+Maria Virgínia|b|2309|-19869|-43934|3518
+Maria Paula II|b|3247|-22870|-43031|4819
+Santa Maria|b|3478|-23988|-46280|7192
+Mariano de Abreu|b|2309|-19896|-43891|3208
+Santa Maria|b|3809|-23941|-46369|5795
+Maria Tereza|b|3223|-22215|-42517|7432
+Maria Luíza|b|3980|-24973|-53448|5179
+Santa Maria|b|4377|-27110|-52602|5448
+Santa Maria Goretti|b|4931|-30006|-51175|3035
+Alto Santa Maria|b|817|-2946|-41744|5886
+Maria Goretti|b|4377|-27100|-52603|4602
+Vila Maria|b|1716|-9422|-36645|7095
+Santa Maria|b|182|-2254|-49511|5132
+Vila Maria|b|3182|-22517|-44202|4492
+Marianga|b|1778|-10701|-37419|5235
+Maria Auxiliadora|b|1590|-9388|-40495|3185
+Jardim Mariana|b|5219|-15577|-56114|2551
+Conjunto Santa Maria|b|2309|-19952|-43958|1507
+Santa Maria|b|3049|-19546|-42623|4591
+Maria Goretti|b|4648|-29158|-51526|3875
+Morro Santa Maria|b|3809|-23938|-46358|2501
+Santa Maria|b|281|-2941|-48959|4533
+Jardim Maria de Queiroz|b|3191|-21754|-41336|2192
+Maria Pinheiro|b|2003|-14811|-39264|3062
+Vila Mariana|b|2558|-18858|-41958|2729
+Santa Maria II|b|3182|-22531|-44200|3038
+Maria Farinha|b|1586|-7858|-34838|2289
+Santa Maria|b|3077|-21555|-45427|3084
+Maria Eugênia|b|2558|-18839|-41954|2459
+Maria das Graças|b|3115|-19509|-40626|3159
+Maria Céu|b|4385|-28670|-49393|2466
+Maria Leite|b|5128|-19010|-57628|3280
+Maria Níobe|b|3166|-20131|-40303|1706
+Mariano Procópio|b|2663|-21744|-43363|1722
+Santa Maria|b|1027|-5470|-39714|4202
+Jardim Santa Maria|b|4290|-24723|-53756|2537
+Vila Maria|b|3352|-22876|-48438|2522
+Maria Preta|b|2176|-12986|-39258|2783
+Santa Maria Goretti|b|2044|-9421|-40499|2017
+Maria Teresa|b|2309|-19819|-43886|911
+Maria Auxiliadora|b|3434|-23658|-46860|1919
+Maria do Carmo|b|4987|-28658|-56015|3060
+Vila Nova Mariana|b|3836|-23954|-46449|1678
+Santa Maria Gorete|b|1108|-6258|-36518|3451
+Vila Maria|b|4451|-27786|-50320|1854
+Santa Maria|b|4451|-27802|-50300|1841
+Vila Mariana|b|5201|-16078|-57684|2199
+Maria Magdalena|b|208|-4226|-56002|1860
+Mariana|b|4991|-30328|-54332|2455
+Santa Maria|b|4742|-30979|-54685|2601
+Vila Maria|b|4385|-28836|-49363|1308
+Maria Ismênia|b|3115|-19543|-40634|1587
+Maria Ortiz|b|3112|-20843|-41127|1315
+Maria Vilela|b|2630|-18956|-49458|1617
+Maria Terceira|b|1171|-6699|-36661|2779
+Santa Maria Domingas Mazzarello|b|112|-5806|-61288|1964
+Maria Luiza|b|4451|-27785|-50312|1255
+Santa Maria|b|2455|-18475|-47211|1982
+Santa Maria|b|2630|-18995|-49463|1250
+Jardim Maria Terezinha|b|4506|-26860|-52971|2008
+Jardim de Maria|b|1652|-9736|-36654|863
+Maria da Graça|b|4671|-30861|-51824|1367
+Maria Doralice Mascena|b|1513|-7991|-35215|2354
+Santa Maria|b|5047|-29634|-50802|1398
+Santa Maria|b|116|-3891|-59090|1625
+Santa Maria|b|2388|-20718|-42039|1517
+Vila Mariana|b|4575|-27116|-49983|1738
+Santa Maria|b|1136|-6374|-37346|1851
+Vila Maria|b|4991|-30348|-54313|1119
+Jardim Santa Maria|b|3434|-23635|-46842|666
+Maria Clara|b|4753|-27640|-52234|896
+Maria Delfina Benevides|b|2456|-19486|-42641|893
+Santa Maria|b|830|-4271|-41795|1023
+Vila Mariana|b|3609|-21465|-47009|1003
+Vila Maria Jorge|b|3393|-21131|-48981|814
+Maria Alice Gomes|b|4978|-29200|-54862|1032
+Parque Santa Maria|b|994|-3828|-38619|561
+Jardim Santa Maria|b|3609|-21461|-47015|851
+Vila Mariana|b|3056|-21690|-45255|743
+Maria Matos|b|2003|-14834|-39320|537
+Mariano|b|107|-2744|-66766|924
+Santa Maria Bertila|b|5230|-16349|-53766|1283
+Maria Auxiliadora|b|5006|-28417|-54946|811
+Vila Maria Gonçalves da Silva|b|5115|-22298|-53257|1222
+Santa Maria|b|2304|-21199|-43794|500
+Santa Maria|b|5184|-9867|-56096|628
+Santa Maria|b|2762|-19771|-43042|917
+Residencial Maria Luiza Peres de Faria|b|3393|-21115|-48966|462
+Santa Maria Goretti|b|194|-1893|-55124|954
+Santa Maria|b|633|-2647|-44171|333
+Santa Maria|b|2737|-18867|-48871|776
+Maria de Jesus|b|957|-4039|-38641|702
+Maria Rosália Pauli|b|5086|-29703|-52495|599
+Vila Maria|b|3525|-22440|-46809|303
+Santa Maria|b|5280|-15846|-54405|418
+Santa Maria|b|4229|-25790|-53306|393
+Maria Sabina|b|5280|-15822|-54392|322
+Vila Santa Maria|b|2626|-20061|-44615|134
+Maria Winckler|b|4601|-26882|-52388|129
+Jardim Mariana|b|4683|-29347|-50783|101
+Vila Maria|b|4584|-28556|-49165|161
+Maria Imaculada|b|3434|-23678|-46868|34
+Maria André|b|5280|-15839|-54391|68
+Maria Ivone Silveira Pereira|b|1423|-6616|-38097|129
+Santa Maria|r|5569|-16026|-48016
+Vila Maria|d|3829|-23515|-46587
+Vila Mariana|d|3829|-23581|-46639
+Maria Quitéria|d|1957|-12149|-38989
+Santa Maria|d|3191|-21269|-41449
+Mariante|d|5085|-29697|-51969
+Santa Maria do Uruará|d|248|-2144|-53633
+Marianópolis|d|587|-4839|-44640
+Mariápolis e Taboquinha|d|5494|-15362|-48225
+Santa Maria do Gurupá|d|3733|-21657|-50010
+Santa Maria|d|1014|-5530|-40666
+Maria Santa|d|4748|-30795|-52482
+Alto Santa Maria|d|3160|-19899|-40762
+Santa Maria de Marechal|d|3142|-20441|-40781
+Santa Maria|d|5409|-14757|-46674
+Santa Maria|d|3918|-22974|-52309
+Santa Maria|d|4243|-25142|-53588
+Santa Maria|d|4345|-26731|-49421
+Vila Mariana|d|1912|-14572|-41393
+Santa Maria do Rio do Peixe|d|3992|-23634|-50477
+Santa Maria do Baixio|d|2976|-19413|-42154
+Santa Maria|d|1425|-8106|-36640
+Assentamento Marias da Terra|p|5569|-15710|-47744
+Comunidade Santa Maria|p|111|-2929|-60466
+Santa Maria|p|1509|-8013|-36103
+Maria Japé|p|1990|-14832|-39071
+Santa Maria|p|2804|-18607|-45978
+Santa Maria|i|111|-2983|-60111
+Santa Maria de Baixo|p|501|-4935|-43045
+Santa Maria|p|5555|-16745|-49606
+Vila Santa Maria|p|223|-2098|-48809
+Marias|p|1152|-5933|-35546
+Assentamento Maria Izaltina|p|129|-4187|-69927
+Santa Maria|p|1114|-5647|-35298
+Comunidade Santa Maria|p|114|-3599|-57589
+Maria Preta|p|1953|-10665|-39225
+Comunidade Santa Maria Auxiliadora|p|99|-7526|-63349
+Santa Maria|p|992|-5224|-38010
+Santa Maria do Açaizal|p|292|-1301|-46491
+Maria Ferreira|p|613|-3924|-45758
+Santa Maria da Barreta|p|291|-792|-48067
+Santa Maria do Guarumã|p|291|-938|-48114
+Jardim Mariana I|n|3824|-23214|-45802
+Jardim Mariana II|n|3824|-23216|-45806
+Maria Nunes|p|2483|-18005|-43553
+Vila Santa Maria|p|80|-3491|-59395
+Maria Preta|p|599|-5146|-44417
+Santa Maria|p|509|-4371|-43187
+Santa Maria|p|3094|-20972|-42922
+Santa Maria Velha|p|147|-639|-61817
+Santa Maria I|p|214|-1916|-47520
+Santa Maria do Maruanum|q|303|176|-51248
+Maria da Eva|p|624|-5699|-44429
+Santa Maria de Tracuateua|p|285|-1038|-46949
+Maria Bonita|p|197|-6335|-49379
+Santa Maria|p|2751|-19905|-41550
+Lagoa de Maria Clemência|q|2239|-14783|-40960
+Santa Maria|p|217|-923|-47487
+Santa Maria do Caripi|p|217|-941|-47517
+Santa Maria|q|264|-2352|-54567
+Maria Luiza Ireno|q|4685|-29945|-51155
+Comunidade Santa Maria do Mamoriacá|p|115|-2299|-56892
+Santa Maria|p|1038|-6037|-40803
+Sítio Mariana|p|1100|-5671|-37662
+Residencial Jardim Mariana|n|3266|-22518|-44051
+Maria Amélia|n|5295|-16485|-54686
+Santa Maria|p|3142|-20453|-40785
+Maria Preta|p|767|-7543|-41294
+Maria Conga|q|3213|-22658|-43026
+Santa Maria|p|544|-5485|-45512
+Santa Maria|p|648|-6341|-46638
+Santa Maria|p|523|-5445|-43958
+Maria Preta|p|631|-5139|-43957
+Santa Maria|p|631|-5022|-43764
+Maria Romana|q|3186|-22628|-42126
+Maria Romana 2|q|3186|-22645|-42135
+Maria Romana 3|q|3186|-22626|-42088
+Maria Joaquina|q|3186|-22727|-41990
+Santa Maria|p|546|-5017|-44683
+Santa Maria|p|550|-3947|-44789
+Maria Preta|p|876|-7501|-40889
+Santa Maria|q|151|-1738|-48890
+Maria Tacacá|p|1227|-5652|-35540
+Santa Maria|p|716|-4688|-41795
+Mariápolis|n|5555|-16619|-49451
+Santa Maria|p|590|-2554|-44822
+Santa Maria do Maú|p|282|-996|-47858
+Santa Maria|p|5501|-17299|-50670
+Santa Maria|p|2187|-11418|-39822
+Santa Maria|q|168|-1439|-48568
+Santa Maria|q|3164|-18580|-40141
+Santa Maria dos Moreiras|q|508|-4761|-44098
+Santa Maria|i|102|-3157|-58790
+Condomínio Santa Maria do Meio|n|5446|-18310|-49166
+Maria Joaquina|q|3252|-22784|-42053
+Povoado Santa Maria|q|469|-4199|-44648
+Santa Maria|p|3250|-21385|-41905
+Santa Maria da Desordem|p|634|-5031|-44594
+Jardim Maria Fernanda|n|3587|-23274|-46605
+Maria Carmen|q|4837|-29492|-51986
+Maria Theodora Gonçalves de Paula|q|5128|-19017|-57655
+Santa Maria do Traquateua|q|223|-1942|-48547
+Santa Maria do Mirindeua|q|223|-1848|-48527
+Santa Maria|q|593|-2761|-45205
+Vila Mariana|n|931|-4141|-38341
+Maria Nossa Mãe|i|5198|-15332|-52845
+Maria das Dores|i|5198|-15266|-52929
+Santa Maria|i|533|-5914|-45984
+Santa Maria|q|234|-1322|-56472
+Residencial Maria Zeneide|n|101|-3179|-60139
+Santa Maria do Icatu|n|204|-2282|-49173
+Santa Maria de Icarucaua|q|204|-2120|-49184
+Santa Maria|n|171|-1340|-48289
+Santa Maria 2|q|476|-2808|-42927
+Loteamento Maria Santana Santos|n|1770|-11257|-37453
+Santa Maria|i|114|-3927|-57148
+Santa Maria do Caiaue|i|114|-3997|-58415
+Santa Maria / Santa Helena / Mimoso|i|1588|-8409|-36822
+Santa Maria|q|153|-1528|-48434
+Santa Maria do Curuçá|q|153|-1513|-48429
+Mariana|q|292|-1730|-46314
+Santa Maria dos Pinheiros|q|541|-3390|-44463
+Santa Maria dos Pretos|q|541|-3323|-44205
+Santa Maria|q|541|-3398|-44340
+Comunidade Santa Maria / Bela Vista|i|125|912|-67197
+Santa Maria|i|125|600|-69203
+Santa Maria|p|1090|-5968|-35894
+Santa Maria do Muraiteua|q|276|-1509|-47839
+Santa Maria do Raposo|q|662|-3047|-45165
+Santa Maria da Raposa|q|662|-3058|-45147
+Santa Maria de Teju|q|662|-3162|-45088
+Maria Conceição|q|4158|-26472|-52015
+Maria Joana Ferreira|q|4158|-26473|-51973
+Santa Maria Goretti|p|1350|-7217|-37400
+Santa Maria|q|621|-2821|-45037
+Santa Maria dos Diques|q|621|-2859|-45140
+Alto Santa Maria|n|3159|-20112|-40834
+Maria de Nazaré|q|1470|-9237|-37145
+Santa Maria|q|611|-2424|-45335
+Santa Maria|i|83|-4354|-69969
+Santa Maria|q|1520|-8075|-37741
+Santa Maria do Curuçá|q|1520|-8074|-37745
+Maria Madalena|q|608|-2942|-44222
+Maria do Fogo|q|616|-3279|-44281
+Maria do Fogo 2|q|616|-3283|-44269
+Maria de Fogo|q|616|-3283|-44269
+Santa Maria|i|2139|-16946|-39243
+Santa Maria|q|193|-1554|-50210
+Maria Ribeira 2|q|202|-1465|-51730
+Maria Ribeira|q|202|-1479|-51725
+Santa Maria|q|202|-1410|-51647
+Vila Santa Maria|n|82|-2855|-57345
+Santa Maria|q|589|-3207|-45241
+Lagoa do Mariano|q|564|-5301|-43456
+Santa Maria do Retiro|q|207|-1625|-47350
+Santa Maria do Curuça|q|207|-1636|-47543
+Mariano dos Campos|q|513|-1826|-44877
+Santa Maria|q|513|-1826|-44878
+Vila Maria|q|592|-3621|-45347
+Maria Luiza|i|1496|-8504|-39312
+Maria Ribeira|q|1898|-13942|-39115
+Santa Maria|i|124|-3030|-68266
+Maria Preta|q|1888|-12624|-38954
+Santa Maria do Ubintuba|q|266|-1034|-48202
+Maria de Jesus (Wamariwe)|i|5207|-13536|-51784
+Santa Maria|q|222|-2612|-49616
+Santa Maria de Igarapé-Açú|q|222|-2633|-49442
+Santa Maria|q|570|-3561|-45242
+Santa Maria|q|190|-1764|-47966
+Santa Maria do Paz|q|190|-1754|-47946
+Maria Preta|i|1537|-8600|-37447
+Maria Curupira|i|116|-3894|-58576
+Maria Curupira/Guajará|i|116|-3881|-58623
+Lagoa de Maria Clemência|q|1840|-14779|-40964
+Santa Maria do Igarapé do Mato|q|135|-2574|-57473
+Santa Maria|q|2076|-14213|-39100
+Santa Maria|q|245|-1234|-48751
+Santa Maria|q|536|-2639|-43994
+Condomínio Maria Vitória I|n|3423|-22585|-48313
+Condomínio Maria Vitória II|n|3423|-22582|-48315
+Condomínio Maria Vitória III|n|3423|-22579|-48315
+Mariazinha|i|445|-6203|-47456
+Santa Maria|q|563|-3059|-44981
+Santa Maria dos Meireles|q|563|-3098|-45045
+Santa Maria do Canto|q|861|-8362|-42259
+Santa Maria|q|591|-4404|-44209
+Condomínio Maria da Glória|n|3601|-20156|-48052
+Santa Maria do Arco|i|164|-3626|-56795
+Maria Preta ou Timbira|q|453|-2474|-44546
+Santa Maria|q|453|-2221|-44478
+Santa Maria|q|602|-2423|-45319
+Maria Helena|i|544|-5380|-45674
+Maria Joana|i|544|-5589|-45705
+Maria Mariana|i|544|-5473|-45561
+Maria Rodrigues|i|544|-5329|-45693
+Nova Maria|i|544|-5507|-45552
+Maria Luzia|l|882|-5159|-42679
+Santa Maria|q|494|-3494|-45066
+Loteamento Maria Madalena|n|1782|-10586|-36946
+Nossa Senhora Maria Nossa Mãe|i|5202|-14309|-52998
+Santa Maria|i|5202|-14382|-53054
+Vila Maria Santa|i|5202|-14358|-53032
+Maria Luiza I|n|3854|-21734|-48711
+Maria Luiza II e III|n|3854|-21736|-48708
+Jardim Maria Luiza|n|3529|-22233|-48709
+Vila Maria|n|4483|-28697|-49665
+Santa Maria|q|3379|-25074|-48138
+Maria Preta|q|1859|-10567|-38697
+Nova Mariano|i|25|-12543|-61623
+Santa Maria|q|468|-2831|-44071
+Mariana 2|q|1736|-9137|-36135
+Mariana|q|1736|-9141|-36134
+Mariana 3|q|1736|-9146|-36133
+Mariana 4|q|1736|-9118|-36152
+Jardim Maria Luiza (Boa Vista)|n|3985|-25127|-53826
+Santa Maria do Muraiteua|q|205|-1436|-47907
+Santa Maria|q|2920|-19412|-43093
+Maria Mendonça|n|3261|-22185|-42165
+Mariano|q|647|-1903|-45104
+Mariano dos Campos|q|647|-1855|-45120
+Santa Maria|a|1954|-16254|-39458
+Maria Monteza|i|53|-10925|-69808
+Praia de Mariana|n|3493|-20330|-49170
+Maria Madalena|n|3023|-20446|-42481
+Santa Maria|i|68|-9128|-70165
+Conjunto Residencial Maria José Correia Fontan|n|1721|-9375|-36382
+Maria Joaquina|q|4776|-29982|-53362
+Santa Maria das Mangueiras|q|357|-9124|-49278
+Santa Maria|q|598|-1933|-44674
+Mariazinha|i|2916|-16884|-40608
+Maria Auxiliadora ou Bom Jesus|i|5227|-15683|-53831
+Maria|q|766|-7965|-41470
+Santa Maria|q|746|-9377|-42779
+Santa Maria|q|472|-2781|-44721
+Santa Maria do Canto|q|710|-8152|-41878
+Santa Maria II|a|153|-1763|-48406
+Conjunto Maria de Lourdes Rufino|n|1692|-8933|-35554
+Conjunto Maria de Lourdes|n|1278|-6803|-35592
+Maria Rosa|q|3510|-24477|-48503
+Maria Bonita|a|1675|-9441|-37910
+Maria Cristina|a|1675|-9335|-38127
+Maria Cristina 2|a|1675|-9348|-38145
+Maria Cristina 3|a|1675|-9347|-38122
+Maria Bonita|a|1821|-10793|-37941
+Maria Margarida Alves|a|460|-5583|-46452
+Santa Maria do Maruanum II|o|303|177|-51248
+Santa Maria II|a|12|-9175|-61728
+Santa Maria|a|5183|-14405|-52216
+Maria Bonita|a|207|-1797|-47512
+Maria Tereza Area 17|o|1590|-9181|-40569
+Santa Maria|o|1590|-8866|-40309
+Assentamento Santa Maria|o|1509|-8015|-36109
+Maria Clara|o|1509|-8241|-36031
+Maria Bonita I|a|1804|-9815|-37719
+Maria Bonita II|a|1804|-9807|-37739
+Maria Feitosa I|a|1804|-9801|-37805
+Maria Feitosa II|a|1804|-9782|-37801
+Maria da Penha I|a|1244|-7043|-35518
+Fazenda Santa Maria|o|3452|-20652|-47396
+Loteamento Maria Rosa|o|443|-10284|-48134
+Santa Maria da Lage|a|1805|-10738|-38107
+Chácaras Santa Maria|o|3570|-22517|-47316
+Fazenda Maria|o|2044|-9395|-40357
+Maria Preta|a|1253|-6940|-35291
+Maria Zenilde dos Santos|a|1793|-10306|-36774
+Santa Maria III|a|1124|-5256|-36278
+Santa Maria|a|1126|-5482|-36763
+Maria Cleonice Alves|a|1813|-11383|-37561
+Santa Maria Florentina|a|2005|-13095|-40948
+Fazenda Maria Bonita|o|3139|-19483|-39926
+Santa Maria Auxiliadora|o|151|-1782|-48978
+Fazenda Santa Maria|o|2848|-21737|-46567
+Mariana|o|1416|-7010|-34910
+Santa Maria dos Fernandes|a|555|-4647|-44479
+Maria Vitória|a|1773|-10032|-37159
+Santa Maria|a|1077|-5470|-36653
+Santa Maria|a|1661|-9401|-37012
+Maria Tacaca|o|978|-3390|-39546
+Maria Tacaca I|o|978|-3388|-39537
+Maria Ortiz|o|3115|-19533|-40489
+Santa Maria|a|1809|-10715|-37251
+Santa Maria|l|1059|-5229|-38012
+Alto Maria Gomes|l|1584|-7990|-35527
+Fazenda Santa Maria|o|5370|-17513|-48636
+Comunidade Santa Maria|o|57|-7932|-72917
+Fazenda Santa Mariana|o|3815|-21990|-46851
+Maria Coelho|o|5128|-19292|-57600
+Sítio Maria Isabel|o|1535|-8146|-35486
+Comunidade Santa Maria|o|131|-3328|-64665
+Comunidade Santa Maria do Boto|o|131|-3827|-65097
+Comunidade Santa Maria|l|132|-2672|-67430
+Santa Maria|o|3525|-22459|-46777
+Santa Maria Gorete|o|234|-1621|-56004
+Fazenda Santa Maria|o|3288|-22618|-46824
+Assentamento Maria Vieira de Barros|o|1578|-8218|-39952
+Marias Pretas|o|1289|-6919|-38557
+Santa Maria|o|1588|-8394|-36617
+Santa Maria|o|1062|-5950|-39877
+Santa Maria|o|966|-6523|-38705
+Maria Dias I|o|992|-5201|-38145
+Santa Maria I|o|992|-5224|-38010
+Povoado Maria Ferreira|o|613|-3919|-45762
+Comunidade Santa Maria|o|212|-2399|-56397
+Comunidade Santa Maria do Curumucuri|o|212|-2154|-56010
+Fazenda Santa Maria Torre|o|3822|-21696|-46862
+Fazenda Santa Maria do Rio Pardo|o|3822|-21634|-46982
+Fazenda Vila Maria|o|3822|-21627|-46850
+Santa Maria|a|849|-7367|-41928
+Maria Lindaura|a|1819|-10379|-36868
+Maria Ermita|a|1819|-10289|-36866
+Maria da Silva|o|2064|-12952|-42931
+Fazenda Santa Maria|l|4027|-22841|-51372
+Marianos|o|3847|-22696|-46574
+Marianos/Sertãozinho|o|3847|-22629|-46591
+Santa Maria do Cabeça|l|530|-3410|-46050
+Sítio Maria Vitória|o|2168|-11305|-39241
+Santa Maria|o|465|-3128|-41986
+Santa Maria|o|1004|-7401|-39152
+Santa Maria|o|1748|-9982|-36358
+Fazenda Santa Maria do Paraíso|o|3827|-22685|-48592
+Mariano Pinto|o|4819|-29234|-56010
+Mariape|o|2197|-13599|-43539
+Santa Maria|o|486|-3610|-42685
+Santa Maria|o|660|-3245|-43370
+Santa Maria|o|564|-5222|-43394
+Santa Maria II|o|564|-5226|-43393
+Maria Preta|o|2021|-11062|-38114
+Santa Maria Gorete|o|3135|-18906|-40017
+Mariana|o|1898|-14079|-39178
+Santa Maria|o|5427|-17019|-49296
+Santa Maria do Bacuri|o|206|-2364|-47852
+Chácaras Maria Preta|o|2904|-19434|-47604
+Comunidade Santa Maria|o|116|-3894|-58576
+Santa Maria|o|622|-3379|-42475
+Maria Correia|o|2118|-10654|-37846
+Santa Maria de Baixo|o|3126|-20257|-41488
+Santa Maria do Acre|o|85|-3315|-57467
+Santa Maria|o|535|-2980|-43544
+Santa Maria 1|o|2076|-14216|-39102
+Comunidade Santa Maria 1|o|118|-5771|-60267
+Comunidade Santa Maria 2|o|118|-5296|-60680
+Assentamento Maria Olinda|o|3152|-18341|-40384
+Maria Preta|o|2106|-11349|-38545
+Fazenda Santa Maria da Fábrica|o|3357|-22163|-47932
+Santa Maria I|o|615|-3405|-42955
+Marias Pretas|o|1683|-9497|-36793
+Santa Maria do Curuçá|o|304|-503|-51489
+Santa Maria|o|2245|-19099|-45424
+Santa Maria|o|5323|-16743|-49518
+Santa Maria|o|1070|-3650|-39552
+Santa Maria I|o|1070|-3651|-39554
+Fazenda Santa Maria - Vargito - Estrada de Mascote|o|1896|-15473|-39442
+Maria Preta|o|2216|-11522|-39004
+Maria Preta 2|o|2216|-11524|-39016
+Assentamento Mariana|o|981|-4543|-39473
+Santa Maria|o|4288|-24936|-50402
+Santa Maria|o|715|-8191|-43063
+Alto Santa Maria|o|3142|-20418|-40822
+Sítio Maria Soares|o|1301|-7546|-38447
+Santa Maria Gonzaga|o|577|-3992|-45183
+Santa Maria do Manzol|o|577|-3985|-45193
+Maria|o|565|-3736|-44425
+Mariana|o|565|-3776|-44414
+Santa Maria|o|3979|-23407|-49736
+Maria Chica|o|494|-3428|-45022
+Santa Maria|o|1793|-10324|-36623
+Mariana 1|o|1554|-8118|-36480
+Mariana 2|o|1554|-8116|-36481
+Santa Maria|o|1987|-13770|-42754
+Santa Maria|o|3155|-21169|-41101
+Santa Mariana|o|4113|-24411|-51624
+Povoado Santa Maria 1|o|1610|-7878|-35911
+Povoado Santa Maria 2|o|1610|-7877|-35910
+Povoado Santa Maria 3|o|1610|-7876|-35906
+Assentamento Maria José de Aquino|o|1605|-8400|-40328
+Marianga|o|1719|-9407|-35549
+Marianos|o|2652|-16934|-41082
+Maria Preta|o|1992|-12343|-39326
+Santa Maria|o|1992|-12244|-39276
+Santa Maria|o|452|-3074|-42266
+Sítio Mariano|o|1484|-8173|-37991
+Santa Maria|o|896|-3600|-40568
+Marianos 2|o|2441|-22169|-46095
+Marianos|o|3719|-23116|-48156
+Santa Maria|o|933|-4513|-40162
+Maria Bode|o|1718|-9330|-37984
+Santa Maria|o|796|-5570|-42750
+Fazenda Santa Maria|o|3428|-21243|-48024
+Fazenda Santa Maria|o|1690|-9861|-36217
+Sítio Santa Maria|o|1242|-7386|-37681
+Santa Maria|o|2908|-19925|-42119
+Mariano|o|2087|-11632|-42872
+Santa Maria da Matinada|o|2428|-18293|-42741
+Vila Maria da Cruz|o|1344|-6689|-35385
+Maria Zilda|o|1935|-15060|-41919
+Santa Maria|o|2679|-17872|-44643
+Fazenda Santa Maria|o|3301|-23141|-49008
+Fazenda Santa Maria do Bairro São Francisco|o|3301|-23152|-48998
+Vila Maria|o|2839|-22611|-45566
+Maria Farinha|o|2015|-12401|-38066
+Fazenda Santa Maria|o|1686|-9676|-37208
+Mariana|o|3767|-21531|-49529
+Assentamento Santa Maria II|o|1176|-5761|-35754
+Santa Maria|o|3650|-20575|-49186
+Sítio Mariana|o|1463|-6521|-38223
+Marianos|o|2986|-22346|-45553
+Assentamento Marianópoles|o|838|-7989|-42654
+Santa Maria|o|3968|-25082|-52968
+Maria Nunes|o|2944|-18514|-43304
+Mariana|o|2852|-16671|-45043
+Santa Maria da Morada Nova|o|380|-8960|-47229
+Marianos|o|3018|-22199|-46126

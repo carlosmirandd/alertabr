@@ -1,0 +1,160 @@
+Pituba|b|2162|-12999|-38460|57894
+Pituaçu|b|2162|-12960|-38416|18935
+Pitimbú|b|1163|-5863|-35234|24488
+Pitangueiras|b|3242|-22817|-43180|10242
+Pitinga|b|4931|-30152|-51106|7012
+Pita|b|3247|-22849|-43079|6064
+Pita II|b|3247|-22850|-43074|5576
+Pitangueiras|b|3478|-23995|-46259|8018
+Pitanguinha|b|1696|-9636|-35733|4261
+Pitangueiras|b|2057|-12885|-38309|7104
+Piteiras|b|3182|-22557|-44149|4277
+Pitanga|b|3166|-20173|-40280|1572
+Pitangueiras|b|4981|-29836|-50524|3328
+Pitombeira|b|992|-5163|-38094|2636
+Pitombeira II|b|1045|-4959|-37993|2002
+Piteiras|b|3236|-22113|-41480|1797
+Pito|b|3134|-20345|-41531|1491
+Pitangas|b|4897|-29899|-50256|1105
+Piteiras|b|2455|-18488|-47206|1222
+Pitanga|b|1064|-3782|-40963|836
+Pitanga|b|1588|-8362|-36712|643
+Pitombeiras|b|1056|-3349|-40470|428
+Pitombeira I|b|1045|-4951|-37991|101
+Pitanga|b|3203|-22813|-42907|43
+Pitangueiras|b|3833|-23823|-45420|57
+Pitombeiras|d|931|-4449|-38338
+Pitombeira|d|977|-3780|-39436
+Pitanga da Estrada|d|1352|-6598|-35143
+Pitarana|d|2736|-14318|-44458
+Pituba|d|1964|-11671|-42718
+Pitombeira de Dentro|d|1414|-7468|-37967
+Pitanga|d|4744|-27532|-54361
+Pitingal|d|4908|-29503|-52930
+Pitombeiras|p|934|-3648|-38801
+Pitanga dos Palmares|q|2162|-12831|-38473
+Pitombeira|p|1416|-7077|-34975
+Pitanga|p|2153|-10796|-38417
+Pitombeira|p|999|-7327|-38806
+Pitombeira|p|599|-5378|-44470
+Pitanga|p|2079|-12486|-38331
+Sítio Pitanga|p|1067|-3847|-40963
+Sítio Pitanga I|p|1067|-3843|-40970
+Pituba|p|963|-3965|-40877
+Pitanga dos Palmares|q|1897|-12710|-38349
+Pitanga|p|1281|-7469|-34918
+Pitial|p|2184|-11116|-41754
+Pitaguary|i|994|-3921|-38629
+PITJIPTJIA|i|158|-5413|-54460
+Sítio Pituba|p|1088|-6494|-35011
+Pitanga dos Palmares|q|2203|-12683|-38383
+Pitomas|p|1344|-6709|-35353
+Pitombas|p|732|-10797|-44902
+Piteiras|n|3612|-22463|-46989
+Pitangueiras de Cima|p|3681|-22769|-46357
+Pita Canudos|q|5201|-16065|-57673
+Pitaguary|i|1018|-3947|-38611
+Pitombeiras|q|2642|-15109|-44394
+Pitombeira|p|768|-6181|-42477
+Pitombeiras|i|920|-4908|-39915
+Pitopo|i|9|-11074|-65196
+Bairro Pitanga|n|3552|-23124|-46772
+Pituba|q|2197|-13643|-43559
+Pitatko / Pytotko / Pytako|i|161|-4399|-51327
+Pitombeira 2|q|486|-3784|-42751
+Pitombeira|q|486|-3838|-42795
+Vila de Pitinga|n|121|-776|-60086
+Pitombeiras|n|943|-2884|-40171
+Pitombeira|i|1006|-4899|-39905
+Pitombeira|q|1412|-6828|-36967
+Pitombeira|i|1507|-8441|-38705
+Pitombeiras|q|1034|-4746|-41211
+Pitoró dos Pretos|q|498|-4555|-44283
+Pititinga|n|1172|-5380|-35336
+Pitombeira 2|q|834|-8445|-41360
+Pitombeira 3|q|834|-8436|-41361
+Pitombeira|q|834|-8439|-41368
+Pitanga I - Área I|a|1539|-7862|-34992
+Pitangueiras|q|2428|-18365|-42845
+Pitombeira|q|1462|-6827|-36975
+Pitangueiras|o|3191|-21967|-41160
+Pitombeira|o|1509|-8342|-35995
+Pitombeira de Tabocas|o|1509|-8044|-36155
+Pitombeiras I|o|934|-3651|-38808
+Piteiras|o|2490|-20001|-44954
+Pitanga 1|o|1539|-7868|-34948
+Pitanga 2|o|1539|-7897|-34976
+Pitanga 3|o|1539|-7856|-34964
+Pitanga|o|1817|-10974|-37218
+Pitanga 1|o|1465|-7900|-34979
+Pitanga 2|o|1465|-7896|-35015
+Fazenda Pitombeira|a|704|-5265|-41313
+Sítio Pitombeira|o|1477|-7847|-40481
+Pitanga|o|2231|-13379|-39102
+Pitanga|o|1074|-3554|-41180
+Pitombeira 1|o|1567|-7777|-35432
+Pitombeira 2|o|1567|-7785|-35426
+Fazenda Pitanga|o|2175|-12533|-38807
+Pitanga|o|2175|-12531|-38768
+Pitombeira|o|921|-7456|-39031
+Sítio Pitombeira|o|921|-7462|-39029
+Pitomba|o|1824|-10895|-38106
+Pitombeira|o|920|-5015|-39757
+Pitombeira|o|958|-4236|-40971
+Pitombeira|o|1779|-11239|-37890
+Pitombeira|o|1614|-8374|-36081
+Pitubas|o|1681|-9725|-36834
+Pitanga|o|1067|-3841|-40981
+Pitanga II|o|1067|-3841|-40980
+Pitombeira|o|985|-4913|-37838
+Pitombeira|o|793|-4146|-42877
+Pitombeiras I|o|943|-2879|-40180
+Pitomba|o|497|-3634|-44300
+Sítio Pitombeira|o|1332|-7341|-38191
+Pitombeira|o|935|-6497|-39205
+Pitombeira I|o|935|-6500|-39205
+Pitombeira II|o|935|-6491|-39199
+Sítio Pitombeira|o|1524|-7953|-35409
+Pitu|o|2209|-14061|-41011
+Pitinga|o|4136|-25558|-48787
+Vila Pitó|o|581|-6360|-43932
+Pitombeira|o|767|-7321|-41091
+Pitombeira|o|1382|-7192|-38046
+Pitombeira do Jiqui|o|1040|-6163|-39043
+Sítio Pitombas|o|1253|-6787|-35355
+Sítio Pitombas 2|o|1253|-6775|-35404
+Fazenda Pitimiju|o|1662|-9340|-36135
+Pitanguinha|o|1335|-6616|-35237
+Piteira|o|1884|-14929|-39312
+Pitangueiras|o|2355|-22015|-46474
+Piteira|o|2559|-16324|-43115
+Comunidade Pitangua|o|937|-4691|-39295
+Sítio Pitombeira|o|1499|-8812|-36299
+Pito Aceso|o|3176|-21631|-42144
+Pitombeira|o|683|-10190|-43960
+Pitangueira de Baixo|o|2816|-22256|-45532
+Pitangueira de Cima|o|2816|-22253|-45550
+Pitangueira do Meio|o|2816|-22260|-45542
+Piteira|o|2920|-19489|-43115
+Pitombeira|o|801|-3420|-42046
+Pitombeira|o|1644|-7851|-39005
+Piteiras|o|5536|-13573|-46476
+Pituba|o|2102|-11699|-39632
+Pitombeira|o|787|-3600|-42590
+Pitombeira|o|1264|-7480|-35994
+Sítio Pitombas|o|1344|-6706|-35357
+Pitangueiras|o|3054|-22761|-46333
+Pitombeira|o|682|-5894|-41121
+Pitombeira|o|2048|-13506|-41541
+Pito|o|2701|-19564|-44744
+Sítio Pitombeira|o|1068|-6612|-38734
+Sítio Pitombeira I|o|1068|-6614|-38735
+Nova Pitanga|o|4152|-24448|-51876
+Pitangueiras de Baixo|o|3681|-22801|-46409
+Pitangueiras do Meio|o|3681|-22786|-46383
+Pitomba de Leite|o|795|-4722|-41336
+Sítio Pitombas|o|1288|-6617|-35338
+Pitas|o|5032|-30699|-51611
+Pitombeira|o|846|-6812|-42160
+Pitangas|o|2338|-19005|-42794
+Pitas|o|2316|-21632|-43690

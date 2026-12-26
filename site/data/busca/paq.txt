@@ -1,0 +1,23 @@
+Paquetá|b|2309|-19880|-43992|10041
+Paquetá|b|3242|-22760|-43108|3486
+Paquetá|b|4358|-27145|-48939|7687
+Paquetá|b|2315|-20029|-44239|1922
+Vila Paquetá|b|2309|-19866|-43993|526
+Paquetá|b|3809|-23936|-46319|703
+Paquevira|d|1504|-8892|-36101
+Paquete|d|4692|-29705|-51387
+Condomínio Paquetá II|n|3298|-21048|-50522
+Residencial Paquerê|n|3298|-21161|-50482
+Paqueve|p|1229|-6412|-38150
+Paqueta - Mirim|i|125|-359|-66575
+Paquatíua|q|453|-2381|-44502
+Paquiçamba|i|293|-3503|-51804
+Paquiçambá II|i|293|-3498|-51808
+Paquetá|q|859|-6932|-41879
+Condomínio Paquetá I|o|3298|-21049|-50523
+Paquevira|o|1488|-7745|-35550
+Comunidade Paquequer Madeira|o|116|-3811|-59043
+Paquevira 1|o|1568|-7474|-35455
+Paquevira 2|o|1568|-7481|-35449
+Paquevira 3|o|1568|-7473|-35465
+Paquetas|o|981|-4586|-39646

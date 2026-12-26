@@ -1,0 +1,20 @@
+Gasparinho|b|4406|-26946|-48965|3254
+Gaspar Grande|b|4406|-26943|-48979|2144
+Gaspar Mirim|b|4406|-26943|-48952|1499
+Gasparetto|b|5080|-28498|-50943|820
+Alto Gasparinho|b|4406|-26973|-48916|36
+Gás Químico|n|3139|-19539|-40021
+Gaspar Lopes|n|2259|-21366|-45931
+Gaspar|q|2612|-17933|-43009
+Gaspar de Baixo|q|1898|-14108|-39234
+Gasparinho|n|1937|-10277|-38049
+Loteamento Gasparelli III|n|3920|-22771|-51200
+Gaspar|o|882|-4967|-42611
+Gaspar|o|1795|-10160|-37498
+Gaspar|o|509|-4198|-43161
+Centro do Gastão|o|577|-4179|-45111
+Gaspar de Baixo|o|2332|-22252|-46148
+Gaspar|o|2210|-13563|-42435
+Sítio Gaspar|o|1040|-6136|-39059
+Sítio Gaspar I|o|1040|-6139|-39064
+Gaspar|o|2338|-18981|-42738

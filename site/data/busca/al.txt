@@ -1,0 +1,61 @@
+Novo Aleixo|b|111|-3051|-59966|102536
+Alvorada|b|111|-3073|-60042|61696
+Dos Alvarenga|b|3811|-23748|-46591|72403
+Alto Boqueirão|b|4005|-25540|-49237|51178
+Aldeota|b|949|-3738|-38502|42580
+Bairro Alto|b|4005|-25411|-49207|42767
+Aleixo|b|111|-3087|-59992|28638
+Álvaro Weyne|b|949|-3716|-38567|21809
+Alto Vera Cruz|b|2309|-19910|-43891|18941
+Alves Dias|b|3811|-23720|-46586|27157
+Alto do Cabrito|b|2162|-12911|-38475|15654
+Alto Maron|b|2239|-14849|-40822|28441
+Alecrim|b|1163|-5797|-35219|21976
+Alto do Céu|b|1337|-7084|-34868|18728
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Alphaville|b|3331|-23492|-46855|24597
+Santo Aleixo|b|1552|-8098|-35018|18352
+Alto da Boa Vista|b|3242|-22961|-43261|8079
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Alves Pereira|b|5122|-20530|-54609|15383
+Aliança|b|3654|-23507|-46785|16335
+Alto do Mateus|b|1337|-7138|-34911|15348
+Alvorada|b|3560|-23185|-46919|19192
+Jardim Alterosas 2 Seção|b|2315|-19941|-44166|19586
+Alto da Balança|b|949|-3765|-38513|10407
+Jardim Alvorada|b|3224|-22762|-43488|15054
+Alto José do Pinho|b|1596|-8022|-34908|11313
+Alto José Bonifácio|b|1596|-8013|-34913|10365
+Alto do Sumaré|b|1162|-5239|-37335|18910
+Jardim Alvorada|b|2309|-19899|-43988|8063
+Alípio de Melo|b|2309|-19895|-44004|7924
+Almerinda|b|3247|-22839|-43003|10626
+Alvorada|b|5219|-15577|-56082|11841
+Altiplano Cabo Branco|b|1337|-7135|-34829|10443
+Alto da Rua XV|b|4005|-25427|-49251|8102
+Alvinópolis|b|3314|-23126|-46570|18509
+Vila Alzira|b|3801|-23675|-46522|10719
+Cidade Alta|b|3700|-22729|-47641|12590
+Aluizio Afonso Campos|b|1293|-7293|-35880|12155
+Alto Caiçaras|b|2309|-19897|-43975|6729
+Alto de São Manoel|b|1162|-5211|-37333|14287
+Jardim Alvorada|b|3801|-23696|-46523|9550
+Parque Albano|b|934|-3752|-38613|12248
+Alpes|b|4102|-23284|-51164|10163
+Alvorada|b|138|2821|-60751|10656
+Alto Turu|b|633|-2510|-44195|13354
+Albano Franco|b|1798|-10836|-37064|14141
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Alto da Glória|b|4005|-25420|-49262|6242
+Aliança|b|3753|-23691|-46429|16233
+Alto|b|3543|-21250|-48341|18474
+Cidade Alta|b|5219|-15606|-56122|8276
+Algodoal|b|151|-1733|-48890|13272
+Parque Alvorada|b|653|-5130|-42833|12734
+Jardim Alzira Franco|b|3801|-23653|-46500|7602
+Alto das Pombas|b|2162|-13001|-38514|4986
+Jardim Alterosas 1 Seção|b|2315|-19950|-44156|9059
+Alto Umuarama|b|3067|-18886|-48241|7335
+Alto Branco|b|1293|-7204|-35881|8349
+Cidade Alta|b|1509|-8312|-35982|8541
+AL|b|3345|-23292|-47683|1208

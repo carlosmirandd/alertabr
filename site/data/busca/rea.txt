@@ -1,0 +1,47 @@
+Realengo|b|3242|-22881|-43434|167027
+Real Copagri|b|882|-5053|-42816|5205
+Real Parque|b|4559|-27567|-48642|7561
+Real|b|3726|-24061|-46554|6016
+Vila Real|b|4337|-27009|-48630|7993
+Vila Real|b|4377|-27064|-52608|5497
+Vila Real|b|989|-7235|-39341|3842
+Vila Real|b|5201|-16112|-57691|2916
+Real II|b|2309|-19876|-43951|575
+Vila Real|b|3115|-19517|-40648|1554
+Vila Real|b|3434|-23632|-46856|1175
+Real|b|4974|-30864|-55531|1124
+Vila Real|b|189|-8282|-49282|1040
+Jardim Real|b|3346|-23143|-46467|696
+Parque Real|b|4897|-29894|-50280|524
+Real I|b|2309|-19879|-43954|115
+Vila Real|b|3066|-19815|-48010|186
+Realeza|d|2698|-20250|-42151
+Realejo|d|940|-5265|-40806
+Realidade|d|99|-6982|-63097
+Real Forte Príncipe da Beira|d|7|-12426|-64425
+Fazenda Real|n|882|-5053|-42643
+Fazenda Real|p|292|-1192|-46217
+Vila Real|n|3502|-23045|-47184
+Vila Real|p|199|-7338|-49591
+Vila Real de Itu|n|3539|-23317|-47328
+Jardim Parque Real|n|3314|-23109|-46612
+Loteamento Real Park|n|3363|-23068|-45712
+Condomínio Fazenda Real|n|259|-1312|-48204
+Real|p|2526|-18155|-43226
+Condomínio Parque Real|n|3690|-24262|-47035
+Realengo do Ouro|i|1528|-8504|-38010
+Condomínio Fazenda Real|n|1381|-7217|-35148
+Reata|i|5207|-13481|-51898
+Condomínio Real Village|n|3297|-23414|-47056
+Real Village|n|3707|-22400|-49152
+Vila Real|a|475|-5688|-45275
+Vila Real|a|348|-8228|-48589
+Condomínio Fazenda Real Residence|l|1781|-11269|-37280
+Jardim Real|o|2902|-19795|-43774
+Real Park|o|414|-10591|-48387
+Vila Real Brasil|o|490|-4349|-46380
+Reassentamento Barragem dos Corredores|o|713|-5118|-42009
+Comunidade Realeza|o|118|-5298|-60710
+Condomínio Residencial Real Ville|o|2397|-20293|-44715
+Vila Real|o|140|2798|-60663
+Real|o|4972|-30362|-54240

@@ -1,0 +1,40 @@
+Vila Yara|b|3654|-23550|-46763|7622
+Vila Yara|b|3247|-22823|-43052|3737
+Jardim Yamaguchi|b|4164|-25562|-48561|2880
+Yakã Porã|i|4491|-27771|-48634
+Yama|i|158|-5839|-54508
+Yarume|i|158|-4041|-53348
+Yaka Mirim|i|3519|-24165|-46824
+Yakã xi Porã|i|3519|-24019|-46693
+Yawara|i|234|-1145|-57158
+Yawá|i|234|1353|-56131
+Comunidade Yauawira|i|125|42|-67283
+Yamirim 1|i|125|269|-66639
+Yamirim 2|i|125|276|-66639
+Yamirim 3|i|125|275|-66639
+Sítio Yawara Ponta|i|125|-24|-67164
+Yamasá Ei|i|5240|-11198|-59241
+Yawakuny|i|71|-8251|-71677
+Yawarani|i|71|-8231|-71682
+Yawarany 1|i|71|-8221|-71671
+Yawativa|i|71|-8139|-71620
+Yapap / Jatykap|i|5282|-11471|-53438
+Yaruma|i|5282|-11638|-52942
+Yanawá|i|305|3464|-51507
+Yahodo|i|5267|-14235|-54722
+Yakamav|i|137|2968|-63889
+Yakeplaopi|i|137|3333|-62972
+Yamasipiu|i|137|2676|-63705
+Loteamento Yamada / Loteamento Toyoshima|n|3332|-21966|-50758
+Yahu|i|260|-1820|-46970
+Yarape Ywazu / Iarape Iwazu / Yarape Iwazu / Iarape Ywazu|i|260|-1768|-46938
+Yawanapiwei|i|81|1269|-63073
+Yariwa Syna|i|117|-1586|-61197
+Yatch Clube São Francisco|n|3555|-22956|-46393
+Yaropi|i|143|1784|-62277
+Yaitapa|i|5224|-11259|-53291
+Yaramy|i|5226|-12854|-53383
+Yawalapiti / Yawalapiti Novo|i|5226|-12166|-53338
+Yawalapiti Novo / Hemakapuko|i|5226|-12209|-53389
+Yacht Club de Araçatuba|o|3298|-21049|-50518
+Fazenda Yamamoto|o|3736|-21854|-50255

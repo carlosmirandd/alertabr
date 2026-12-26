@@ -1,0 +1,28 @@
+Jardins|b|1205|-5736|-35307|26955
+Jardins|b|1754|-10945|-37056|11880
+Jardins|b|3353|-22937|-46565|13134
+Parque dos Jardins|b|303|14|-51148|4761
+Jardins|b|1416|-7129|-34970|4424
+dos Jardins|b|4974|-30890|-55512|5251
+Jardinópolis|b|2309|-19943|-44005|1486
+Jardins Colina Verde (I e II)|b|4120|-23394|-51886|2409
+Jardins de Tatuí|b|3870|-23326|-47868|1653
+Jardins|b|3988|-23379|-52948|1550
+Jardins|b|3105|-19821|-40266|621
+Jardins das Acácias|b|2762|-19771|-43025|889
+Jardins|b|4377|-27088|-52641|310
+Residencial Jardins|b|2433|-19929|-48380|140
+Parque Residencial Jardins|b|3115|-19504|-40647|66
+Jardinésia|d|2860|-19263|-48677
+Jardins do Morumbi|p|5569|-15521|-47631
+Jardins de Mairiporã|n|3587|-23321|-46631
+Jardins da Cidade|n|3644|-22774|-47269
+Jardinópolis|p|32|-11497|-61889
+Jardinópolis|n|4274|-25412|-54040
+Loteamento Jardins do Continente|n|2458|-21629|-43343
+Cidade Jardins|o|476|-2783|-42847
+Jardineiro|o|1289|-6832|-38555
+Lagoa dos Jardins|o|918|-4317|-37957
+Jardinzinho|o|3438|-22132|-46836
+Residencial jardins|o|2397|-20214|-44730
+Jardineira|o|1521|-8418|-40604

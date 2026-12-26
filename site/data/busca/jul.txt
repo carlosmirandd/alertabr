@@ -1,0 +1,46 @@
+Juliana|b|2309|-19816|-43943|6161
+Jardim Julia|b|3434|-23657|-46796|5296
+Vila Julieta|b|3237|-22474|-44464|5321
+Parque Julião Nogueira|b|3191|-21749|-41353|3274
+Vila Júlia|b|5079|-29781|-57082|5326
+Julia Kubitschek|b|2456|-19505|-42625|3104
+Parque Juliana|b|882|-5167|-42755|714
+Julia Santiago|b|1007|-5097|-38366|1124
+Residencial Juliatti de Carvalho|b|3393|-21117|-48941|831
+Jardim Juliana|b|5310|-12747|-56508|1265
+Jardim Juliana|b|4452|-28443|-48806|780
+Julho|b|978|-3482|-39562|500
+Juliana|b|5072|-29072|-53844|804
+Santa Júlia|b|4977|-33529|-53342|674
+Santa Júlia|b|4760|-28730|-52858|573
+Jardim Júlia Caparroz|b|3393|-21111|-48960|265
+Jardim Juliana|b|2449|-21193|-45433|644
+Jardim Júlia|b|3335|-20932|-48498|197
+Vila Julieta|b|4663|-30133|-51958|57
+Santa Júlia|d|3165|-19760|-40723
+Júlio Borges|d|4962|-29152|-53083
+Juliânia|d|3482|-21902|-50365
+Comunidade Julião|p|111|-3009|-60208
+Jardim Santa Júlia|n|3824|-23239|-45824
+Santa Júlia|p|230|-6770|-55480
+São Julião 2|q|3048|-17621|-41156
+Condomínio Julieta|n|3525|-22470|-46809
+Residencial Santa Julia|n|3788|-20274|-50947
+Julião|i|1641|-8656|-37308
+Julia|i|145|3785|-59763
+Julião|n|2070|-14293|-43674
+Santa Júlia|i|62|-9099|-69766
+Júlia Mulata|q|2689|-16329|-44666
+Santa Julieta|i|5227|-15573|-53894
+Santa Juliana|a|324|-5665|-47846
+Sítio Santa Júlia|o|3570|-22711|-47436
+Santa Juliana|a|329|-5639|-47826
+São Julião|o|3115|-19462|-40824
+Santa Júlia|a|5471|-13012|-48736
+Vila São Julião|o|190|-1865|-47959
+Fazenda Júlia|o|1806|-9835|-37295
+Centro do Julião|o|596|-4817|-45039
+Juliana|o|2092|-12098|-41375
+Juliana|o|1731|-9248|-36458
+Fazenda Juliana|o|33|-12677|-61101
+Júlio de Castilhos|o|4964|-29437|-51481

@@ -1,0 +1,42 @@
+Parque das Grevíleas|b|4120|-23382|-51931|5025
+Gressler|b|5085|-29618|-52206|2531
+Greenville|b|281|-2929|-48955|2303
+São Gregório|b|4742|-30994|-54674|2681
+Grêmio|b|1550|-7772|-34906|2066
+São Gregório|b|4991|-30325|-54316|573
+Green Ville|b|3345|-23301|-47641|340
+Jardim das Grevílias|b|5135|-23786|-54281|456
+Condomínio Green Park Residence|b|5155|-23055|-54177|240
+Greenville|n|5569|-15742|-47708
+Grêmio|q|3191|-21725|-41306
+Gregório|p|1048|-3512|-40254
+Gregório (Núcleo Colonial)|p|2143|-11070|-39629
+Green Valley|n|3434|-23664|-46894
+São Gregório|p|1530|-8550|-35413
+Morro do Gregorio|p|1921|-11147|-41985
+São Gregório|p|2894|-18125|-42924
+Condomínio Green Village|n|3314|-23080|-46510
+Green Waley|n|3352|-22950|-48426
+Green Valley|n|3907|-23558|-47490
+Green Ville|n|3677|-22792|-47112
+Residencial Green Park|n|3540|-23195|-47099
+Residencial Green Ville I|n|3345|-23308|-47635
+Residencial Green Ville II|n|3345|-23301|-47640
+São Gregório 2|i|125|-3|-67234
+Green Park Santo Antônio|n|3341|-23591|-46001
+Condomínio Green Village|n|3699|-23078|-46425
+Residencial Green Ville|n|3423|-22578|-48309
+Sítio Gregório|i|1650|-9158|-37902
+Green Ville|n|433|-5565|-47493
+Gregório 1|q|1964|-11670|-42608
+Gregório 2|q|1964|-11673|-42602
+Gregório|q|1964|-11673|-42602
+Grêmio do Castanho|a|109|-3268|-60915
+Condomínio Green Ville|n|1437|-7209|-35155
+Greenvile / Jacaré / Santa Amélia|n|3887|-21142|-49665
+Conjunto das Grevíleas|n|4300|-23092|-52176
+Condomínio Greengolf|o|3896|-22930|-46978
+Greenville|o|460|-5616|-46461
+Gregorio|o|2106|-11332|-38548
+São Gregório|o|511|-3730|-44922
+Gregório|o|1939|-11400|-43875

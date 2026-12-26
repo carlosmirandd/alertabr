@@ -1,0 +1,463 @@
+Flamengo|b|3242|-22934|-43174|43099
+Flores|b|111|-3059|-60010|60588
+Floresta|b|949|-3721|-38576|24363
+Parque Fluminense|b|3199|-22732|-43318|29978
+Floresta|b|4447|-26335|-48851|22084
+Floresta|b|3980|-24919|-53418|24184
+Floresta|b|2309|-19914|-43929|10601
+Floramar|b|2309|-19837|-43934|8983
+Flávio Marques Lisboa|b|2309|-19995|-44000|7340
+Floresta|b|4931|-30019|-51211|8798
+Floriano|b|1552|-8093|-34993|10935
+Jardim das Flores|b|3654|-23537|-46794|9265
+Vila Floresta|b|3801|-23672|-46545|8338
+Cidade das Flores|b|3654|-23538|-46808|8316
+Vila das Flores|b|2315|-19931|-44182|9785
+Floresta|b|16|-8779|-63881|8550
+Parque Flora|b|3224|-22711|-43453|6718
+Flodoaldo Pontes Pinto|b|16|-8747|-63871|7781
+Nova Floresta|b|16|-8787|-63889|7200
+Nova Floresta|b|2309|-19893|-43934|3813
+Jardim Florianópolis|b|5219|-15547|-56080|5347
+Flexal II|b|3113|-20284|-40385|6474
+Jardim Floresta|b|138|2830|-60706|5856
+Lagoa das Flores|b|2239|-14828|-40793|5383
+Floresta|b|264|-2458|-54721|5127
+Flávio de Oliveira|b|2309|-20001|-44003|2187
+Flor do campo|b|882|-5098|-42709|3065
+Nova Floresta|b|2804|-18575|-46497|5311
+Flexal I|b|3113|-20292|-40379|3840
+Floresta|b|208|-4264|-56000|5388
+Flórida Mirim|b|3615|-24134|-46713|6981
+Das Flores|b|978|-3477|-39579|5128
+Flor de Nápolis|b|4559|-27605|-48645|3887
+Jardim Floridiana|b|3759|-22382|-47560|4395
+Chácara das Flores|b|4970|-29664|-53822|3915
+Jardim Floresta|b|4931|-30000|-51159|2228
+Florestal|b|4837|-29454|-51974|5595
+Jardim Flórida|b|2044|-9429|-40511|3763
+Flamboyants|b|3827|-22745|-48576|7276
+Jardim Flórida|b|3434|-23645|-46806|3706
+Florida|b|4793|-30152|-51329|5041
+Jardim Flamboyant II|b|3191|-21773|-41305|2470
+Alto das Flores|b|2315|-19935|-44186|2623
+Vila Flamengo|b|633|-2564|-44190|3027
+Floresta|b|3077|-21562|-45433|3717
+Flórida|b|3726|-24072|-46576|2451
+Flor da Serra|b|5275|-15244|-59326|4322
+Floresta|b|5024|-29667|-50999|3811
+Jardim Floresta|b|4032|-26047|-53047|3114
+Flexeiras|b|3252|-22818|-42128|2698
+Parque das Flores|b|3223|-22235|-42505|2169
+Conjunto Floramar|b|2309|-19830|-43931|885
+Floresta|b|2558|-18839|-41899|1881
+Floresta|b|4701|-29176|-51203|1525
+Floresta|b|2456|-19484|-42629|2539
+Jardim Floriza|b|5309|-14615|-57476|2451
+Parque Flamingo|b|3393|-21126|-48995|2428
+Jardim Flamboyant|b|3677|-22781|-47172|2399
+Jardim Flamboyant I|b|3191|-21770|-41306|1395
+Floresta|b|830|-4265|-41799|2778
+Floresta|b|4762|-29645|-51159|3014
+Floresta|b|3|-11437|-61435|2331
+Jardim Floresta|b|4168|-26252|-52693|2302
+Flores|b|171|-1373|-48246|2357
+Flores|b|653|-5086|-42867|1626
+Floriópolis|b|817|-2899|-41717|1659
+Das Flores|b|967|-6355|-39300|1748
+Residencial Florença|b|3759|-22366|-47528|1312
+Vila Floresta II|b|4385|-28680|-49407|1200
+Floriano|b|3182|-22458|-44290|1301
+Flores|b|1050|-4333|-40145|2165
+Floresta|b|4837|-29472|-52007|1544
+Floresta|b|4788|-29371|-50893|2031
+Floresta|b|2663|-21753|-43279|797
+Floresta|b|4598|-27005|-51160|1730
+Floresta|b|4467|-26777|-53197|2145
+Jardim Flamboyant|b|3352|-22858|-48446|1217
+Floresta|b|4355|-28279|-49152|1970
+Fluminense|b|4974|-30887|-55521|1433
+Fluminense|b|3252|-22829|-42091|1274
+Floresta|b|4737|-29576|-51090|1965
+Vila Floresta|b|5006|-28411|-54978|1839
+Florestal|b|102|-3123|-58429|1198
+Vila Flor|b|4371|-28425|-48948|1981
+Flores|b|713|-4822|-42181|1491
+Jardim Flórida|b|11|-10902|-61935|1014
+Jardim das Flores|b|5184|-9844|-56067|1341
+Floresta|b|4805|-28623|-53082|1930
+Jardim Flórida|b|3972|-24046|-52367|1083
+Floresta|b|4379|-27240|-52024|1134
+Flor da Serra|b|4446|-27157|-51523|1600
+Floresta|b|1136|-6376|-37338|2056
+Vila Floresta I|b|4385|-28673|-49406|776
+Vila das Flores|b|4463|-26094|-49813|1223
+Floresta|b|920|-5108|-39724|1256
+Floresta|b|2304|-21206|-43794|894
+Flor do Cerrado|b|5259|-13800|-56074|1106
+Jardim das Flores|b|2967|-19323|-46062|1180
+Flamengo|b|2309|-19805|-43991|290
+Do Flamengo|b|90|-4870|-66883|1327
+Flor|b|4603|-26971|-52523|1232
+Flamengo|b|2737|-18879|-48877|1439
+Floresta|b|4671|-30836|-51816|775
+Floresta|b|686|-4230|-42303|775
+Flores e Florestas|b|2315|-19959|-44260|343
+Florença|b|2456|-19507|-42639|550
+Flora|b|5080|-28497|-50933|646
+Floresta|b|4836|-28222|-51516|810
+Residencial Flora Ville|b|3345|-23286|-47648|527
+Jardim Floresta|b|308|-10|-51166|419
+Jardim Floresta|b|2804|-18581|-46506|366
+Flamengo|b|4379|-27241|-52054|459
+Flamboyant|b|5259|-13828|-56100|509
+Floresta|b|4|-13199|-60830|801
+Flores|b|2160|-12284|-40467|648
+Flores|b|31|-8791|-63699|690
+Flores|b|1|-9928|-63035|405
+Jardim das Flores|b|1|-9931|-63033|399
+Nova Floresta|b|194|-1889|-55113|767
+Floresta|b|98|-7535|-72558|773
+Parque das Flores|b|2287|-19629|-46932|359
+Floresta|b|4474|-27104|-53411|831
+Jardim das Flores|b|4585|-27002|-51423|816
+Florentino|b|70|-9052|-68672|432
+Jardim das Flores|b|5108|-22156|-53770|691
+Chácara das Flores|b|2851|-20378|-42906|383
+Jardim Flamboyant|b|5184|-9862|-56067|375
+Floresta|b|4707|-28153|-54735|617
+Flor dos Campos|b|830|-4280|-41787|335
+Flora|b|3056|-21641|-45359|316
+Jardim Flamboyant|b|3345|-23283|-47654|319
+Floresta|b|4984|-27854|-53785|531
+das Flores|b|4366|-26391|-53083|554
+Floresta|b|4525|-26952|-50140|634
+Jardim Floresta|b|4185|-25721|-53759|417
+Floresta|b|4675|-27987|-54848|560
+Floresta|b|2388|-20745|-42014|293
+Floresta|b|5041|-29409|-53026|381
+Floresta|b|3922|-25911|-53465|309
+Flor de Liz|b|5262|-14669|-52361|280
+Florestal|b|5211|-11509|-54870|402
+Floriani|b|4486|-27492|-50119|309
+Alto da Floresta|b|935|-6599|-39065|253
+Jardim das Flores|b|5286|-16485|-52692|413
+Floresta|b|4473|-26778|-53059|353
+Florestinha|b|4761|-27903|-52260|304
+Floresta|b|4804|-28623|-52510|348
+Floresta|b|2296|-18111|-44256|308
+Floresta|b|20|-11913|-61771|190
+Flamengo/Praias: Ribeira e Sete Fortes|b|3888|-23515|-45114|58
+Floresta|b|4579|-28825|-49851|61
+Flamboyant|b|5286|-16482|-52691|21
+Floriano|d|4120|-23526|-52053
+Santa Flora|d|4970|-29883|-53883
+Vila Nova Floresta|d|2558|-18958|-42245
+Floresta do Sul|d|3731|-21963|-51308
+Florestal|d|2039|-13801|-39846
+Florestina|d|2281|-18489|-48025
+Floresta|d|4807|-28338|-53831
+Flores|d|1045|-5063|-38065
+Fleicheiras|d|1065|-3221|-39270
+Florida|d|4978|-29250|-54599
+Fluviópolis|d|4263|-26021|-50605
+Flores|d|971|-4346|-40561
+Floriano Peixoto|d|86|-9066|-67399
+Vila Floresta|d|4161|-24199|-53717
+Nova Floresta|d|984|-5950|-38905
+Flor da Serra|d|8|-11408|-60754
+Florália|d|2907|-19952|-43312
+Morro das Flores|d|2160|-12407|-40595
+Floresta|d|5066|-27354|-53913
+Flamengo|d|1046|-6261|-39760
+Floresta|d|2416|-18816|-41260
+Floresta|d|5030|-28688|-52966
+Flor de Minas|d|2573|-18932|-49839
+Parque Florestal|n|3829|-23806|-46765
+Parque Florestal|p|5090|-30234|-51050
+Residencial Floresta Nacional|n|5569|-15694|-48092
+Flores|q|4931|-30077|-51202
+Floresta|p|475|-5214|-44922
+Lagoa da Floresta|p|475|-5488|-44992
+Flores|p|533|-5455|-45926
+Flor do Dia|p|512|-4160|-44164
+Floresta|p|613|-4086|-45876
+Condomínio Flor da Mata|n|5219|-15547|-55992
+Condomínio Flor do Cerrado|n|5219|-15492|-56069
+Floresta|p|3245|-21514|-41223
+Floresta|p|548|-4944|-45138
+Sítio das Flores|p|1908|-10704|-39404
+Floresta|p|147|-1405|-61658
+Floresta|p|1084|-5656|-38003
+Flores|p|2088|-11456|-40982
+Alto Flexa|p|483|-4157|-46700
+Comunidade Jardim Floresta|p|121|-1879|-60071
+Flexeiras|p|1743|-9943|-36589
+Floriano|p|1345|-7132|-35841
+Flexeiras|p|535|-2652|-43612
+Condomínio Nova Floresta|n|3452|-20536|-47275
+Flores|p|461|-3344|-44626
+Floresta|p|2043|-11246|-41523
+Flexeiras|p|1684|-10160|-36731
+Sítio das Flores|p|2163|-11841|-38939
+Flora|p|2111|-12445|-42635
+Flexeiras|p|1730|-10159|-36735
+Flor da Serra|p|4209|-25620|-53558
+Jardim Flamingo|n|3593|-22253|-49992
+Flexeiras 2|n|1652|-9799|-36606
+Sítio Flexeiras|n|1652|-9792|-36604
+Residencial das Flores|n|3524|-23548|-46971
+Florentina|p|2608|-15240|-44096
+Floresta|p|1000|-3618|-40421
+Flamengo|p|772|-3556|-42127
+Flecheira Grande|p|452|-2842|-42171
+Flor da Serra|p|25|-12458|-61916
+Flecheiras|p|1816|-10714|-36902
+Lagoa das Flores|p|1910|-11698|-39762
+da Floresta Estadual Metropolitana|i|4181|-25430|-49075
+Floriano|i|239|-2644|-46603
+Fluvião|p|1792|-10354|-36964
+Chácara das Flores|n|2626|-20124|-44547
+Residencial Floresta|n|3612|-22474|-46950
+Centro do Floreano Rosa Guajajara|i|475|-5697|-45334
+Flor|i|475|-5711|-45224
+Floresta|p|1266|-7552|-36237
+Flor Roxa|q|2201|-11715|-39094
+Flórida do Ivaí|p|4038|-24272|-51428
+Flor de Porcelana|n|3288|-22683|-46780
+Flórida|n|3435|-23850|-46818
+Flechal|i|99|-6634|-61861
+Flexal Piraha|i|99|-6410|-61700
+Flor da Serra|q|4694|-28295|-52786
+Flexal|q|153|-1540|-48310
+Parque Florianópolis|n|3547|-22705|-46963
+Flecheiras|n|1065|-3223|-39255
+Flexeiras|q|541|-3368|-44393
+Flexeiras 1|q|541|-3360|-44405
+Sítio Floresta|i|125|1075|-66844
+Flora Akaoka|l|5569|-15732|-48163
+Flechal|p|307|1729|-50877
+Flexeiras|p|1679|-10331|-36314
+Flexal|n|232|-1917|-55182
+Flexeira|q|662|-3290|-45002
+Flechal|i|108|-8050|-66014
+Flores 2|q|1487|-9249|-36752
+Flores 3|q|1487|-9244|-36762
+Sítio Flores|q|1487|-9234|-36751
+Sítio Flores 2|q|1487|-9262|-36747
+Sítio Flores 3|q|1487|-9225|-36739
+Flores 1|q|1487|-9249|-36762
+Floresta|q|611|-2331|-45373
+Loteamento Floresta Escura|n|3830|-22598|-47854
+Flecheira|q|608|-3023|-44270
+Nova Floresta|i|59|-9478|-71303
+Flexeira|i|95|-7057|-69693
+Alto da Floresta|n|1164|-6083|-35198
+Flamengo|n|2036|-10044|-40227
+Sítio Flores|q|1546|-9065|-37164
+Flores / Vilãozinho|q|1546|-9052|-37170
+Flores|q|1546|-9051|-37170
+Flexinha|q|202|-1409|-51647
+Flechal|q|589|-3219|-45125
+Flecha|q|658|-1924|-45212
+Loteamento Vila Flora|n|8|-11557|-61033
+Flamã|i|305|3232|-51339
+Flexa|i|305|3685|-51376
+Floresta Amazônica|i|124|-3398|-69246
+Flexeira|q|467|-3372|-44771
+Bairro das Flores|q|2160|-12287|-40468
+Vila Florestal|n|1345|-7152|-35872
+Sítio Flor|i|1537|-8592|-37582
+Flor da Selva|i|5195|-10003|-59967
+Flor do Prado|i|5195|-10714|-60401
+Flexeira|q|535|-2653|-43613
+Flexeira|q|461|-3369|-44598
+Floresta 1|q|1902|-11680|-41596
+Floresta II|q|1902|-11662|-41590
+Floresta do Sul|n|3151|-18262|-40079
+Parque das Flores|n|2634|-19551|-43878
+Nova Floresta|i|120|-7930|-67126
+Florença|q|643|-2887|-44850
+Floresta|i|81|-235|-63880
+Floresta|q|1921|-11189|-42136
+Flexalzinho|i|150|4471|-60186
+Floresta|q|494|-3343|-45170
+Flores|q|494|-3425|-45011
+Flores|i|79|-4541|-71400
+Nova Floresta|i|110|-3445|-60395
+Residencial Parque Flamboyant - Residencial Primavera|n|3707|-22382|-49130
+Condomínio Flamboyant III|o|5569|-15982|-48084
+FLONA / EC16|o|5569|-15793|-48066
+FLONA / IFB|o|5569|-15791|-48097
+Parque Florianópolis|n|2545|-20303|-49212
+Flores - Fazenda Jardim|q|1572|-8158|-38607
+Flores Velha|q|5409|-14455|-47038
+Praia das Flores|n|3500|-24834|-47677
+Flexal|i|103|-6650|-68276
+Floresta|q|1851|-12169|-38173
+Jardim Nova Floresta|n|4026|-23544|-52051
+Flecheiras|n|3106|-21036|-41181
+Flexeiras Rodovia BR 101|n|3106|-21016|-41148
+Floresta|n|448|-7087|-48158
+Flor da Floresta|i|60|-9492|-72129
+Flor da Mata|i|60|-9345|-71895
+Chácara das Flores|n|3487|-22887|-49139
+Florestan Fernandes|a|1817|-11000|-37263
+Flor Roxa|q|1986|-11716|-39096
+Flora Agrícola|a|131|-3455|-64765
+Lagoa das Flores|q|886|-9360|-42776
+Flor da Serra|a|414|-10867|-48283
+Floresta|o|882|-5190|-42602
+Recanto das Flores|n|3451|-22922|-50704
+Bairro das Flores|n|2926|-22032|-43221
+Flor da Serra|a|1653|-9541|-36199
+Floresta|a|3100|-20688|-41581
+Flor da Serra|a|1804|-9921|-37868
+Florestan Fernandes|a|1804|-9701|-37717
+Flor do Campo|a|1014|-5599|-40736
+Flexal|l|223|-2940|-49535
+Flor da Serra|a|5248|-10088|-55130
+Sítio Flamboyant|o|3570|-22670|-47283
+Flores|a|1873|-12992|-40641
+Flor do Brejo|a|1793|-10381|-36636
+Florestan Fernandes|a|2005|-13182|-40947
+Fazenda Floresta do Alto|o|3522|-23669|-48005
+Flor da Serra|a|5258|-10431|-56018
+Flor da Índia|a|1773|-9978|-37159
+Florestan Fernandes|a|1709|-9023|-35632
+Chácaras Floresta|o|3553|-22265|-48430
+Flor do Mundaú|a|1660|-9243|-36031
+Fazenda das Flores|o|2304|-21296|-43713
+Floresta|o|2281|-18532|-48008
+Flecheira|o|508|-4817|-43857
+Floresta|o|2768|-19832|-45040
+Flexeira I|l|285|-927|-46855
+Flexeira II|l|285|-938|-46850
+Flechas|o|1778|-10652|-37434
+Flecha|o|1784|-10795|-37720
+Floresta|o|2794|-19826|-44502
+Floresta|o|1535|-8140|-35623
+Assentamento Floresta|o|1039|-4859|-38989
+Flor de Anápolis|l|5548|-16460|-48861
+Flores|o|2201|-11608|-38948
+Sítio Flexeira|o|1483|-8258|-36390
+Flamenga dos Ferreiras|o|922|-2940|-40883
+Flamenga dos Reginos|o|922|-2936|-40860
+Flamenga dos Reginos I|o|922|-2945|-40852
+Flamenga dos Reginos II|o|922|-2943|-40842
+Flamenga dos Reginos III|o|922|-2951|-40857
+Flamenga dos Reginos VI|o|922|-2961|-40862
+Flamenga dos Vitorianos|o|922|-2956|-40892
+Flor da Praia|o|4671|-31083|-51609
+Flor do Mucuri 1|a|1769|-10701|-37183
+Flexeiras|o|1722|-10068|-36471
+Flechal|o|613|-4507|-45922
+Flor da Mata|o|294|-6893|-49769
+Condomínio Floresta|o|3058|-21474|-45580
+Recanto (Floresta)|o|3058|-21469|-45483
+Nova Floresta|o|2569|-21314|-46667
+Flexas|o|1919|-12403|-38529
+Chácaras Floresta Azul|o|3786|-22878|-49657
+Flor de Maio|o|3245|-21469|-41182
+Florestinha|o|3245|-21533|-41217
+Florestinha de Cacimba|o|3245|-21342|-41093
+Recanto das Flores|l|4421|-28315|-48850
+Floresta|o|3225|-22666|-43813
+Fazenda Florada da Serra|o|2271|-21996|-46573
+Flores|o|2185|-12459|-38941
+Flor da Roda|o|1779|-11186|-37731
+Centro da Floresta|o|510|-6235|-44121
+Floresta|o|637|-4016|-44438
+Condomínio Flamboyant|o|5526|-17775|-50742
+Flor de Bonito|o|1489|-8456|-35608
+Floresta|o|1489|-8526|-35645
+São Floriano|o|3119|-20427|-40950
+Floresta|o|972|-4486|-40715
+Flechas|o|1991|-11743|-38308
+Condomínio Flor de Laranjeiras|o|4108|-23329|-52708
+Flores|o|1392|-6843|-37846
+Vila de Floresta|o|1025|-6587|-40626
+Flexeiras 2|o|1743|-9939|-36592
+Alto Floresta do Itapecuru|o|582|-5509|-43856
+Flor do Tempo|o|582|-5692|-43212
+Sítio Flores|o|991|-6805|-39091
+Nova Floresta|o|1059|-5550|-38006
+Floriano 1|o|1345|-7134|-35845
+Floresta|o|1804|-9973|-37629
+Flor do Campo II|o|1014|-5589|-40642
+Flamengo|o|1806|-9863|-37313
+Povoado Flores|o|652|-4243|-43756
+Floresta|o|2056|-11373|-41881
+Flexeiras 2|o|535|-2650|-43611
+Flores|o|2242|-13626|-39479
+Floresta|o|1796|-10499|-37146
+Alto Florido|o|4248|-25986|-53588
+Sítio Flexeirinha|o|1615|-8892|-36347
+Chácaras Floresta|o|3423|-22265|-48425
+Jardim das Flores|o|499|-7342|-47452
+Comunidade Flora|o|94|-3458|-62621
+Flexera|o|3236|-22114|-41179
+Flexeras 2|o|3236|-22118|-41243
+Flexeiras 2|o|1684|-10151|-36734
+Fazenda Flores|o|2216|-11516|-38998
+Flores|o|2216|-11516|-39001
+Sítio Flexeiras|o|1514|-8189|-35445
+Fazenda da Floresta|o|2676|-21971|-45372
+Comunidade Floresta|o|130|-5706|-64412
+Floresta|o|480|-2459|-44753
+Santa Flor|o|480|-2523|-44766
+Flor de Minas|o|2620|-16664|-41503
+Floresta de Cima|o|1583|-8251|-40062
+Flores|o|4289|-25898|-49169
+Flor do Dia|o|521|-6670|-46243
+Flores|o|927|-4012|-40429
+Flecheira|o|930|-4144|-40893
+Residencial Florais das Palmeiras|o|3359|-21057|-50111
+Sítio Flecheira|o|1516|-9134|-36407
+Flor da América|o|929|-6762|-39564
+Floresta|o|1873|-12450|-40592
+Floresta|o|3562|-24338|-47633
+Flores|o|2228|-14795|-42792
+Centro do Florêncio|o|550|-4069|-44937
+Flor dos Campos|o|1667|-9346|-36059
+Floresta|o|2339|-22366|-45639
+Floresta de Cima|o|2339|-22366|-45640
+Flecha|o|2246|-20403|-42460
+Flexeiras|o|1564|-8643|-35909
+Flexeira|o|2736|-14488|-44730
+Fazenda Floresta|o|2078|-15547|-39378
+Assentamento Floresta|o|672|-5376|-42282
+Fazenda Florida|o|3342|-21959|-48533
+Lagoa das Flores|o|1799|-10519|-36548
+Flecheirinha|o|452|-2845|-42140
+Floresta|o|2349|-22326|-45685
+Flores|o|896|-3632|-40523
+Flecheiras II|o|1816|-10738|-36988
+Flor do Adelaide|o|4292|-25451|-53286
+Floresta|o|2816|-22254|-45435
+Flor do Vale|o|2920|-19516|-43144
+Florença|o|2920|-19423|-43175
+Flores|o|2920|-19371|-43064
+Floresta|o|3837|-23587|-47765
+Sítio Floresta|o|3264|-20944|-41842
+Vila Flex|o|5205|-14282|-59258
+Sítio Flores de Cima|o|1369|-6446|-36212
+Floresta|o|3002|-20289|-45013
+Floresta de Baixo|o|2840|-22354|-45638
+Centro dos Flores|o|552|-4636|-44976
+Condomínio Florata|o|5534|-16490|-49264
+Fazenda Flor da Índia|o|1822|-10488|-37128
+Florentina|o|2329|-20311|-44259
+Flor da América|o|728|-7379|-42157
+Florentinos|o|2858|-22185|-44941
+Fazenda Floresta|o|3456|-22385|-49701
+Floresta|o|2574|-22063|-45480
+Floresta|o|841|-7101|-41871
+Jardim Floresta|o|4033|-25761|-52131
+Residencial Nova Floresta|o|2708|-19639|-42605
+Floresta|o|3361|-22527|-49378
+Flexeiras 2|o|1679|-10295|-36299
+Floresta|o|863|-7450|-42543
+Flores|o|706|-6784|-42368
+Nova Flórida|o|4735|-28176|-55087
+Florianos|o|3018|-22136|-46178

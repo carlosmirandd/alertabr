@@ -1,0 +1,19 @@
+Weissópolis|b|4176|-25456|-49186|19966
+Wenzel|b|3759|-22395|-47581|6589
+Jardim Novo Wenzel|b|3759|-22408|-47603|5282
+Weber|b|5066|-27445|-53937|2009
+Werneck|d|3226|-22222|-43313
+Novo Jardim Wenzel|n|3759|-22408|-47603
+Condomínio West Lake|n|3492|-23652|-47167
+Wedari|i|125|-197|-66998
+Condomínio Residencial West Country Residence|n|1573|-8102|-35168
+Wedeze|i|5207|-13585|-51924
+Werreria|i|363|-11973|-50641
+Wedepai Wairó|i|5202|-14488|-53115
+Wedera|i|5285|-13289|-51579
+Wessa / Barroso|i|33|-12685|-60774
+Wenceslau Braz|l|3033|-19390|-44224
+Webaj Karej Sagapuga|i|5294|-10912|-60850
+Wenceslau Brás|o|3033|-19399|-44217
+Condomínio West Village|o|3492|-23682|-47084
+Vila Weber|o|4357|-27329|-50809

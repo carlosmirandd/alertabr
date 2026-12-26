@@ -1,0 +1,8 @@
+Bailique|d|303|871|-50049
+Bailique|q|166|-2768|-49767
+Bailique Centro|q|166|-2807|-49670
+Bailique 2|q|233|-2783|-49810
+Bailique 3|q|233|-2778|-49805
+Bailique 4|q|233|-2771|-49805
+Bailique 1|q|233|-2789|-49809
+Bailique|q|233|-2786|-49795

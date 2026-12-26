@@ -1,0 +1,20 @@
+Taveirópolis|b|5122|-20472|-54671|5062
+Jardim Tavares|b|1293|-7205|-35872|4802
+Vila Tavares|b|2626|-20069|-44570|536
+Tavares de Minas|d|2794|-19844|-44521
+Vila Taveira|d|5480|-14773|-48623
+Tavares|p|1405|-6815|-34977
+Comunidade do Tavil|p|164|-3772|-55429
+Tavares|n|3492|-23713|-47207
+Tava''i|i|4728|-30986|-52020
+Tavares|o|2490|-20259|-44854
+Tavares 2|l|1405|-6820|-34984
+Lagoa dos Tavares|o|972|-4531|-40808
+Lagoa dos Tavares I|o|972|-4529|-40805
+Tavares 1|o|1405|-6817|-34969
+Bairro dos Tavares|o|3291|-23492|-48365
+Tavares I|o|2903|-18541|-43043
+Tavares II|o|2903|-18544|-43047
+Tavares|o|2867|-20435|-41916
+Tavares 06|o|5050|-31280|-51155
+Tavares 07|o|5050|-31269|-51064

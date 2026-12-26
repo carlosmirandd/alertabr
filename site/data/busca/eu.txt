@@ -1,0 +1,72 @@
+Jardim Europa|b|3067|-18942|-48338|16212
+Eucaliptos|b|4020|-25638|-49300|25971
+Jardim Europa|b|2309|-19802|-43967|9030
+Santa Eugênia|b|3224|-22750|-43468|11667
+Jardim Europa/América|b|4290|-24739|-53708|13260
+Jardim Europa|b|4931|-30025|-51159|4372
+Jardim Europa|b|1416|-7146|-34964|8259
+dos Eucaliptos|b|3209|-22668|-43605|6605
+Eucaliptal|b|3266|-22527|-44120|4597
+Jardim Europa|b|5309|-14609|-57478|2355
+Jardim Europa|b|5219|-15624|-56088|1186
+Eurico Salles|b|3166|-20238|-40275|1155
+Eurípedes Barsanulfo|b|2904|-19875|-47453|3056
+Eucaliptos|b|4648|-29164|-51489|1752
+Eugênio Areal|b|70|-9083|-68679|2471
+Jardim Europa|b|3936|-24414|-53515|2496
+Eugênio Schneider|b|4528|-27224|-49641|1923
+Jardim Europa|b|4969|-29693|-52417|1514
+Eugênio Ferreira|b|4683|-29356|-50793|2011
+Jardim Europa|b|5307|-12553|-55735|1348
+Jardim Europa|b|2630|-18974|-49489|1194
+Jardim Europa II|b|2630|-18971|-49494|1064
+Jardim Europa|b|3266|-22528|-44131|742
+Eucaliptos|b|1001|-7314|-38953|1640
+Jardim Europa|b|3|-11462|-61425|747
+Jardim Europa|b|1|-9891|-63036|622
+Jardim Europa|b|3870|-23341|-47868|572
+Residencial Europark|b|3870|-23332|-47845|504
+Jardim Europa|b|4991|-30355|-54316|618
+Jardim Europa|b|3260|-22413|-42974|399
+Jardim Europa|b|4377|-27080|-52595|277
+Eufrasino Moura|b|743|-6200|-42133|328
+Eufrasino Neto|b|1034|-4745|-40910|325
+Jardim dos Eucaliptos|b|5140|-23662|-54561|234
+Euzébio Izabelino Bermudez|b|4712|-33691|-53443|182
+Eucaliptal|b|3237|-22479|-44453|39
+Eugênio de Melo|d|3824|-23139|-45786
+Santa Eudóxia|d|3813|-21774|-47793
+Euzébio de Oliveira|d|4050|-23810|-50364
+Euclidelândia|d|3192|-21906|-42261
+Euxenita|d|2903|-18544|-43027
+Jardim dos Eucaliptos|p|3829|-23913|-46765
+Eufrasina|p|4164|-25461|-48573
+Jardim Europa|n|882|-5154|-42688
+Lagoa do Eufrazino|p|1062|-5838|-39931
+Recanto dos Eucaliptos|n|3824|-23229|-45843
+Eugenópolis|p|697|-9214|-44442
+Santa Eulália|p|580|-2720|-45080
+Eucalipto|p|2093|-12037|-40490
+Recanto dos Eucaliptos|n|3539|-23256|-47170
+Eugênia|p|1755|-11348|-37637
+Chácara Eucaliptos|n|3587|-23269|-46520
+Eucalipto|i|475|-5744|-45333
+Residencial Jardim Europa|n|10|-10471|-62467
+Euzebio Grande|q|621|-2892|-45171
+Santa Eulália|q|621|-2831|-45006
+Recanto dos Eucaliptos|n|3561|-21508|-51474
+Eureca|q|2184|-11051|-41606
+Jardim Europa|n|3271|-22448|-46580
+Eugenio Lira|q|1877|-12000|-41347
+Santo Euzébio|i|79|-4401|-71138
+Jardim Europa|o|2743|-16838|-43846
+Jardim dos Eucaliptos|o|3851|-23656|-46289
+Eugênio Lyra|a|1877|-12000|-41344
+Europa|a|2005|-13089|-41118
+Vila dos Euclides|l|115|-2312|-56838
+Eusébio|o|990|-6475|-39639
+Eugênio|o|861|-8347|-42022
+Alto de Eujasto|o|2184|-11186|-41902
+Eucalipto|o|1866|-11830|-41790
+Lagoa do Eugenio|o|2080|-13773|-42816
+Eusébia|o|1595|-7776|-37853

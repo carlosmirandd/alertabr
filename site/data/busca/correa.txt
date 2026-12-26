@@ -1,0 +1,11 @@
+Corrêas|p|3692|-23748|-47532
+Bairro Correa I|p|3748|-24268|-48921
+Nova Correa|q|657|-1693|-45464
+Bairro dos Corrêas|n|3385|-23485|-47798
+Correa|q|4786|-27889|-54347
+Bairro Correa II|l|3748|-24250|-48901
+Bairro dos Corrêas|o|3692|-23731|-47505
+Correas|o|2352|-19786|-43584
+Correas|o|2816|-22315|-45461
+Corrêas de Baixo|o|2709|-22435|-45160
+Corrêas de Cima|o|2709|-22439|-45164

@@ -1,0 +1,45 @@
+Independência|b|3811|-23703|-46582|22784
+Independência|b|3871|-23038|-45585|16011
+Independência|b|2309|-20020|-44030|7325
+Independência|b|4931|-30028|-51213|6885
+Vila Independência|b|3700|-22721|-47629|6299
+Vila Independência|b|3113|-20336|-40407|5452
+Jardim Independente I|b|158|-3217|-52229|7263
+Vila Independência I|b|2309|-20017|-44026|2457
+Jardim Independente II|b|158|-3250|-52240|4659
+Jardim Independência|b|3836|-23963|-46371|3367
+Independência|b|4991|-30322|-54323|5479
+Independência|b|3112|-20851|-41106|3288
+Independência|b|4130|-25302|-54115|4686
+Independente|b|171|-1353|-48251|4296
+Independência|b|1636|-7509|-35310|4068
+Vila Independência|b|3182|-22560|-44180|2511
+Independência|b|4969|-29696|-52445|2605
+Vila Independência II|b|2309|-20017|-44022|815
+Independência-Casa Branca|b|3434|-23651|-46795|1465
+Independência|b|2630|-18993|-49457|1804
+Alto Independência|b|3112|-20851|-41101|1395
+Independência|b|994|-3885|-38623|821
+Independência|b|4807|-28410|-53919|913
+Vila Independência IV|b|2309|-20019|-44031|274
+Independência|b|4516|-27266|-49932|1297
+Independência|b|2229|-14588|-39285|908
+Jardim Independência|b|3234|-22406|-44254|1030
+Jardim Independência|b|4290|-24716|-53705|432
+Independência|b|4611|-29792|-55797|513
+Independência|b|4730|-28655|-53582|491
+Independência|b|124|-3110|-67953|609
+Independência|b|4843|-27565|-51673|662
+Independência|d|2876|-19177|-41258
+Independência|p|1338|-7142|-35560
+Vila Independente|i|126|-3601|-69390
+Independência|n|591|-4450|-44378
+Independência|a|1162|-5210|-37446
+Independente de Mottas|l|3260|-22209|-42744
+Independência|l|4168|-26210|-52736
+Independência Nossa Senhora do Carmo|a|1799|-10582|-36712
+Independência|o|3553|-22191|-48406
+Comunidade Independência|o|86|-8875|-67585
+Fazenda Independência|o|2563|-20595|-43105
+Vila Independência|o|679|-6156|-41996
+Indequesse|o|2484|-20466|-43107

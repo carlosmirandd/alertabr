@@ -1,0 +1,60 @@
+Pedrinhas|b|989|-7202|-39273|13463
+Pedrinhas|b|303|4|-51066|4700
+Pedrinhas|b|16|-8746|-63908|3285
+Pedrinhas|b|1057|-3687|-40341|2293
+Pedrinhas|b|826|-7071|-41423|2086
+Vila Pedrini|b|4446|-27165|-51533|2817
+Pedrita|b|4398|-27645|-48479|894
+Pedrinhas|b|686|-4239|-42309|1485
+Pedrinhas|b|971|-4335|-40697|953
+das Pedrinhas|b|1060|-4839|-40321|543
+Loteamento Pedrinho|b|4185|-25728|-53761|66
+Pedrinhas|d|966|-6347|-38590
+Pedrinhas|p|1590|-9278|-40329
+Pedrinhas|p|1024|-3348|-39179
+Pedrinhas|p|622|-3292|-42309
+Pedrinhas|p|1955|-10619|-38250
+Pedrinhas|p|1182|-5232|-36716
+Pedrinhas|n|3475|-22763|-45356
+Pedrinhas|p|3867|-23955|-48630
+Pedrinhas|p|1095|-5252|-36114
+Vila de Pedrinhas|p|265|-867|-47376
+Pedrinhas|i|475|-5697|-45295
+Pedrinhas|q|541|-3349|-44501
+Pedrinhas|p|4500|-28429|-49122
+Pedrinhas|q|461|-3347|-44504
+Pedrinhas|n|1756|-10824|-37317
+Pedrinhas|q|636|-4384|-44674
+Pedrinhas|i|1691|-9031|-35724
+Pedrinhas 2|i|1691|-9030|-35710
+Pedrinhas|n|1126|-5583|-36875
+Pedrinhas|n|3500|-24893|-47798
+Pedrinha|q|590|-2565|-44943
+Pedrinhas|q|2095|-11813|-43387
+Pedrinhas|q|538|-4531|-44791
+Pedrinha|i|2731|-14870|-44416
+Fazenda Pedrinhas|o|1590|-9355|-40364
+Pedrinhas I|o|1057|-3825|-40640
+Pedrinhas II|o|1057|-3825|-40636
+Pedrinhas dos Araújos|o|593|-2532|-45241
+Pedrinhas|o|893|-3081|-40008
+Pedrinhas I|o|893|-3077|-39999
+Pedrinhas|o|1494|-8588|-37116
+Pedrinhas|o|2189|-12514|-38372
+Pedrinhas|o|745|-3854|-42291
+Pedrinha|o|1023|-3502|-38963
+Pedrinhas|o|2150|-11817|-39328
+Pedrinho|o|1762|-9609|-37884
+Pedrinhas|o|324|-5381|-48320
+Pedrinhas|o|2151|-13639|-43205
+Pedrinhas|o|467|-3584|-44811
+Pedrinhas|o|1804|-9925|-37666
+Pedrinhas|o|3371|-24698|-48172
+Sítio Pedrinhas|o|1031|-4075|-38335
+Sítio Pedrinhas I|o|1031|-4074|-38346
+Pedrinha Sítio|o|602|-2536|-45255
+Pedrinhas|o|2230|-12104|-41142
+Pedrinhas|o|2070|-14390|-43780
+Praia de Pedrinhas|o|3500|-24913|-47775
+Pedrinhas|o|2148|-11476|-39417
+Pedrinhas|o|2101|-14664|-40247

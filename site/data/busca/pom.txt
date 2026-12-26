@@ -1,0 +1,48 @@
+Pompéia|b|3700|-22759|-47607|17530
+Pompéia|b|3809|-23966|-46342|12399
+Pompéia|b|2309|-19912|-43904|5246
+Alto das Pombas|b|2162|-13001|-38514|4986
+Cidade Pomar|b|3166|-20144|-40272|7270
+Pomerode Fundos|b|4510|-26719|-49220|1557
+Residencial Pomar|b|2456|-19511|-42597|876
+Pomarosa|b|4648|-29179|-51519|791
+Pompéia|b|5045|-28628|-52876|724
+Vila do Pombal|b|2309|-19896|-43940|103
+Pompeu Machado|d|4748|-30876|-52906
+Pombinhas|p|1027|-5597|-39875
+Pombas|p|4071|-25241|-49380
+Pombo|p|1840|-14622|-41083
+Pombos|p|2493|-15744|-41111
+Vila Pompeia|n|3970|-25441|-49450
+Pomar do Carmo|n|3341|-23558|-46014
+Pombal|i|210|-6526|-58322
+Pombal|q|5353|-14976|-48925
+Pombal|q|5529|-14788|-48984
+Pombal|o|2304|-21251|-43679
+Pombos|o|1784|-10774|-37714
+Pombal|o|2973|-21073|-44270
+Pompeu|l|2435|-18872|-43323
+Pompeia|o|1883|-14239|-41611
+Comunidade Pompom|o|212|-2474|-56297
+Pombal|l|1790|-10626|-37361
+Pombal|o|3693|-23864|-47769
+Pomerânia|o|4410|-27046|-49012
+Pombal|o|2216|-11534|-38914
+Pombo|o|1038|-5796|-40755
+Pombo I|o|1038|-5790|-40756
+Pombo dos Ne|o|1038|-5784|-40749
+Sítio Pombo|o|1038|-5785|-40759
+Sítio Pombo dos Ne|o|1038|-5789|-40754
+Pombal de Cima|o|3168|-20601|-41006
+Pomária|o|2703|-22286|-45377
+Pombas|o|2072|-13835|-40732
+Sítio Pombo|o|953|-3982|-40771
+Pombal|o|2062|-12078|-40310
+Comunidade Pompeu|o|2248|-18982|-42575
+Sítio Pombos|o|1454|-6607|-35524
+Sítio Pombos 2|o|1454|-6602|-35528
+Sítio Pombos 3|o|1454|-6603|-35518
+Pombas|o|810|-7441|-40859
+Sítio Pombinho|o|1280|-6420|-37895
+Pompeia|o|1463|-6586|-38255
+Povoado Pombal|o|2772|-21899|-43973

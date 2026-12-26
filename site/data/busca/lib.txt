@@ -1,0 +1,79 @@
+Liberdade|b|2162|-12947|-38493|34451
+Morro da Liberdade|b|111|-3139|-60001|11761
+Liberdade|b|1293|-7238|-35894|12599
+Liberdade|b|2309|-19861|-43956|5126
+Liberdade|b|1110|-5931|-35245|8264
+Liberdade|b|138|2820|-60700|6361
+Liberdade|b|109|-3287|-60619|9383
+Liberdade|b|264|-2427|-54740|5628
+Liberdade|b|4892|-29720|-51142|6553
+Liberdade|b|158|-3181|-52233|6902
+Liberdade|b|1377|-7026|-37291|6510
+Liberdade|b|4120|-23417|-51895|3744
+Liberdade|b|208|-4272|-55992|4194
+Liberdade|b|16|-8747|-63891|2551
+Vila Liberdade|b|3237|-22467|-44466|3580
+Liberdade|b|4763|-29856|-51165|4221
+Libório|b|1784|-10901|-37675|3639
+Liberdade|b|3|-11445|-61450|2420
+Liberdade|b|177|-3768|-49566|3113
+Vila Nova Liberdade|b|3237|-22463|-44463|1937
+da Liberdade|b|14|-10714|-62258|2625
+Liberdade|b|4753|-27649|-52219|1527
+Liberdade|b|9|-10770|-65316|1892
+Liberdade|b|58|-11022|-68736|2465
+Liberdade|b|171|-1363|-48239|1509
+Liberdade|b|1469|-8700|-35529|1995
+Alto da Liberdade|b|1048|-3451|-40210|1656
+Liberdade|b|4883|-29597|-50908|1936
+Liberdade|b|4379|-27240|-52015|1064
+Liberdade|b|8|-11532|-61010|1308
+Da Liberdade|b|100|-7039|-71693|1258
+Liberdade|b|968|-5392|-40313|1160
+Liberal|b|4629|-30094|-51741|1376
+Santa Líbera|b|4400|-28729|-49425|908
+Liberdade|b|0|-11936|-61993|1029
+Liberata|b|4401|-27063|-50899|760
+Liberdade|b|78|-7200|-59882|884
+Liberdade|b|135|-3121|-58152|626
+Liberdade|b|4385|-28681|-49417|279
+Fazenda Liberatos|b|2315|-19924|-44213|202
+Liberdade|b|1209|-6445|-36883|923
+Liberdade|b|4|-13195|-60819|525
+Liberdade|b|4586|-27313|-49801|617
+Liberdade|b|1221|-6671|-37393|599
+Liberdade|b|4611|-29801|-55808|252
+Liberdade II|b|968|-5397|-40313|335
+Da Liberdade|b|85|-2968|-57575|218
+Liberdade|b|35|-10611|-62730|313
+Liberdade|b|4964|-29445|-51507|316
+Liberdade|d|3829|-23557|-46636
+Liberdade|p|303|815|-50719
+Comunidade Liberdade|p|57|-7798|-72023
+Liberdade|q|635|-2529|-44282
+Comunidade Liberdade|p|114|-3796|-57960
+Liberdade|p|883|-4377|-42938
+Liberdade I|n|2448|-19828|-44100
+Liberdade|n|66|-10016|-67674
+Vila Libânia|p|1010|-3859|-40750
+Jardim da Liberdade|n|281|-2948|-48980
+Nova Liberdade|i|114|-3715|-57113
+Liberdade Africana|q|4991|-30502|-54099
+Nova Liberdade|i|82|-3359|-56945
+Santa Liberdade|i|150|4289|-60260
+Liberdade|i|79|-6833|-72205
+Liberdade|n|3143|-19365|-40540
+Liberdade|i|53|-10924|-69948
+Nova Liberdade|i|68|-9113|-69895
+Loteamento Liberdade|n|4167|-24652|-54302
+Liberdade|u|1495|-8280|-35156
+Libertação|a|1546|-8962|-37379
+Liberal|a|1469|-8591|-35501
+Liberdade|a|2076|-14214|-39393
+Liberdade|o|3048|-17943|-41520
+Lagoa do Líbano|o|1778|-10619|-37444
+Comunidade Nova Liberdade Oca|o|116|-3728|-59070
+Vila Liberal 1|o|1469|-8579|-35492
+Vila Liberal 2|o|1469|-8589|-35498
+Fazenda Liberdade|o|3516|-23543|-49000
+Liberdade|o|2563|-20628|-43000

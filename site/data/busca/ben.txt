@@ -1,0 +1,365 @@
+Benedito Bentes|b|1696|-9560|-35715|110746
+Bento Ribeiro|b|3242|-22867|-43361|37306
+Benfica|b|3242|-22892|-43241|22661
+Bengui|b|169|-1375|-48457|23549
+São Bento|b|3199|-22733|-43291|27604
+Benfica|b|2663|-21687|-43443|23414
+Benfica|b|949|-3742|-38538|12511
+São Bento|b|949|-3856|-38482|12247
+São Benedito|b|2663|-21751|-43332|12870
+São Bento|b|138|2784|-60713|13244
+São Benedito|b|3066|-19762|-47944|10970
+Morro São Bento|b|3809|-23937|-46339|7552
+Bento Ferreira|b|3174|-20315|-40307|7683
+São Benedito|b|2176|-12959|-39254|10503
+São Benedito|b|653|-5105|-42837|8013
+São Bento|b|2309|-19957|-43954|2967
+Parque São Benedito|b|3191|-21788|-41324|3553
+São Benedito|b|2309|-19871|-43898|1658
+São Bento|b|1267|-7123|-34906|5379
+São Benedito|b|3174|-20302|-40308|2897
+São Benedito|b|119|-2630|-56743|3516
+São Benedito|b|1575|-8000|-34896|2176
+São Bento|b|5122|-20476|-54602|1536
+Parque Benta Pereira|b|3191|-21777|-41297|1898
+São Bento|b|4837|-29461|-52030|3415
+São Benedito|b|3113|-20357|-40382|2114
+São Bento|b|941|-7208|-39393|2783
+São Bento|b|3677|-22783|-47190|2893
+São Benedito|b|817|-2905|-41758|2489
+São Benedito|b|2802|-20721|-46602|2379
+Bento Munhoz da Rocha|b|4299|-26223|-51057|2998
+São Benedito|b|3475|-22817|-45185|2225
+São Benedito|b|82|-2800|-57067|2906
+São Bento|b|3475|-22799|-45171|1750
+São Benedito|b|182|-2240|-49495|1600
+São Bento|b|4648|-29170|-51507|1619
+São Benedito|b|633|-2548|-44058|1203
+Benfica|b|3263|-22236|-43694|1784
+São Benedito|b|2805|-18930|-47000|1507
+São Benedito|b|2577|-19495|-46545|2254
+Benedito|b|4424|-26879|-49253|1382
+Bento Figueiredo|b|1293|-7212|-35904|721
+Benedita Monteiro|b|3121|-18365|-40840|1939
+São Benedito|b|3525|-22430|-46825|1201
+São Bento|b|1018|-3985|-38608|1089
+Benjamim Raiser|b|5307|-12541|-55710|743
+São Benedito|b|910|-6951|-38964|1323
+São Bento|b|2626|-20091|-44618|595
+Benfica - Conservatória|b|3263|-22287|-43918|675
+Vila São Benedito|b|3352|-22902|-48452|497
+São Bento|b|1132|-6021|-37406|1491
+São Benedito|b|3234|-22406|-44259|952
+São Bento|b|4991|-30334|-54344|563
+São Bento|b|3175|-23012|-44322|368
+São Benedito|b|5296|-14829|-56425|769
+Bentos|b|4452|-28408|-48796|473
+Bento Gonçalves|b|4925|-31432|-53097|613
+Benjamin Carlos dos Santos|b|3115|-19519|-40608|298
+Bento Gonçalves|b|4977|-33535|-53364|475
+Benedito Storani/Distrito Industrial|b|3903|-23071|-47006|269
+Benjamin Constant|b|126|-3463|-68948|217
+Bento Soares da Silva|b|1423|-6619|-38096|259
+São Bento|b|3263|-22203|-43652|64
+Benjamin Constant|b|4628|-31463|-52395|137
+São Bento|b|3531|-23433|-46272|22
+São Benedito|d|2918|-19786|-43930
+Benfica|d|171|-1310|-48302
+São Benedito das Areias|d|3609|-21320|-47030
+São Bento|d|4694|-28291|-52890
+Bentevi|d|1489|-8551|-35639
+São Benedito da Cachoeirinha|d|3541|-20245|-47874
+São Bento|d|4900|-27817|-53418
+Bengalas|d|1584|-8013|-35485
+Bento Simões|d|1999|-12144|-38744
+São Bento de Mirabela|d|2728|-16130|-44227
+São Bento Baixo|d|4483|-28709|-49491
+São Benedito|d|2099|-13716|-39358
+Bentópolis de Minas|d|3064|-16376|-45016
+São Bento de Caldas|d|2933|-22133|-46311
+Bentópolis|d|4044|-22927|-51715
+São Benedito|p|303|811|-50634
+Comunidade Benjamin Constant|p|102|-3256|-58916
+Bento Pereira|p|1045|-4849|-37892
+São Bento|p|966|-6431|-38561
+Benfica|p|512|-4188|-44123
+São Benedito|p|659|-3130|-42685
+São Bento|p|659|-2969|-42395
+São Bento|p|921|-7464|-38903
+Bento|p|1852|-11120|-39199
+São Bento|p|255|-763|-47365
+São Benedito|p|5437|-15924|-49790
+Bento|p|2189|-12511|-38396
+São Benedito|p|666|-3290|-45538
+São Benedito|p|637|-4078|-44468
+São Bento de Baixo|p|656|-5785|-44712
+São Bento de Cima|p|656|-5802|-44720
+São Benedito do Rio Pedreira|q|303|254|-50898
+Benedito Fagundes|n|3560|-23099|-46867
+São Bento|p|1059|-5414|-38008
+São Benedito|p|785|-2976|-41589
+São Benedito|p|622|-3184|-42351
+São Bento|p|217|-983|-47478
+Comunidade São Benedito|p|85|-2928|-57570
+Vila São Benedito|p|536|-2775|-43757
+Benedito Mendes|p|614|-2530|-45875
+Bengo|p|1749|-9763|-36996
+Benta|p|1703|-9154|-37695
+São Benedito|p|268|-5633|-48910
+Parque São Bento|n|3850|-22849|-47297
+São Bento de Baixo|p|1812|-11005|-37502
+São Bento de Cima (São Raimundo)|p|1812|-10992|-37508
+São Benedito|p|496|-1611|-45699
+São Bento|p|2263|-20762|-46379
+Bento|p|1276|-7492|-36180
+São Bento das Lajes|p|2069|-11756|-40344
+São Bento|p|828|-6956|-40723
+Vila São Bento|p|1521|-8640|-40589
+São Bento|p|523|-5466|-43925
+Benfica|n|3223|-22337|-42333
+São Bento|p|1863|-11811|-42091
+São Benedito|q|151|-1813|-48843
+São Bento / Almas|p|627|-6005|-43148
+São Bento|p|1964|-11510|-42732
+Vila São Benedito|q|182|-2249|-49503
+São Bento|p|705|-4377|-42485
+São Bento|i|208|-3947|-57065
+São Bento|n|3896|-22963|-46919
+Assentamento São Beneditos dos Afonsos|q|508|-4880|-44156
+São Benedito dos Colocados 2|q|508|-4529|-43899
+São Benedito dos Colocados|q|508|-4535|-43911
+São Benedito|q|5446|-18418|-49233
+São Benedito|q|469|-4215|-44673
+São Benedito|n|3370|-23314|-46863
+São Bento|p|634|-5079|-44638
+Sítio dos Bentos|n|3587|-23312|-46496
+Bento Gonçalves|p|806|-6533|-41922
+Benfica|i|924|-4397|-39369
+São Bento|p|574|-7046|-46329
+São Bento|p|2549|-19415|-44025
+São Benedito|i|114|-3780|-57271
+São Bento|i|114|-3751|-57263
+Benfica|q|541|-3344|-44195
+São Bento|q|541|-3300|-44131
+São Benedito|p|3621|-22870|-45776
+São Bento|i|125|-361|-66567
+Benedito Costa|q|2956|-15977|-44763
+São Benedito|p|5564|-17129|-49604
+São Benedito|q|621|-2834|-44969
+São Bento|p|1432|-7179|-37336
+Benfica|q|611|-2138|-45129
+São Bento|q|611|-2320|-45455
+São Benedito|q|611|-2239|-45301
+São Bento|q|2950|-21541|-43651
+São Benedito|q|3246|-21715|-41800
+São Bento|n|3119|-20330|-41042
+Sítio São Bento|i|1618|-8029|-38731
+São Bento|q|486|-3778|-42897
+São Benedito|q|2280|-16993|-41839
+Lagoa do Bento 2|q|1546|-8858|-37365
+Lagoa do Bento 1|q|1546|-8872|-37371
+Lagoa do Bento|q|1546|-8855|-37368
+São Bento|i|82|-3306|-57024
+São Benedito|q|589|-3277|-45216
+São Bento|n|1698|-9053|-35241
+São Benedito|q|513|-1843|-44870
+São Benedito|q|592|-3624|-45347
+São Benedito|q|664|-3708|-44921
+São Benedito|q|5272|-16016|-56988
+Benoá|i|305|3689|-51719
+Lagoa do Bento|q|1641|-8758|-37338
+São Benedito de Viseu|q|222|-2598|-49592
+São Benedito|q|222|-2579|-49500
+São Benedito|q|190|-1735|-47895
+São Benedito I|q|190|-1751|-47905
+São Benedito Ii|q|190|-1726|-47890
+São Benedito Iii|q|190|-1724|-47891
+São Benedito|i|210|-9106|-56958
+Bairro São Benedito|q|461|-3267|-44613
+São Benedito|q|461|-3259|-44616
+São Benedito da Ponta|q|256|-792|-48595
+São Benedito|q|256|-766|-48517
+São Benedito Ii|q|179|-1734|-47887
+São Benedito|n|1693|-9901|-36485
+São Bento|i|146|4026|-60449
+São Benedito|i|163|-2350|-47956
+Benevides|q|163|-2029|-47756
+São Bento|i|257|-1136|-48253
+Bentivir|q|563|-3117|-44965
+Benvinda|q|5542|-12949|-50523
+Bento Brasil|i|140|2812|-60616
+São Benedito do Elcias|q|591|-4494|-44125
+São Bento Luirtito|q|591|-4437|-44211
+São Bento do Juvenal|q|591|-4429|-44224
+São Benedito|i|120|-7834|-67150
+São Benedito|q|453|-2479|-44543
+São Benedito|q|595|-3710|-44094
+São Benedito dos Pretos|q|595|-3876|-44185
+São Benedito|q|471|-1730|-45135
+São Benedito|q|537|-3606|-45122
+Benedito|n|1829|-11656|-38044
+São Bento Alto|n|4483|-28661|-49552
+São Benedito dos Carneiros|q|578|-2957|-45005
+São Benedito|q|578|-2957|-45005
+Benfica|i|1939|-11732|-44569
+São Bento|i|1507|-8458|-38751
+Vila Benevide|i|75|-3357|-68093
+São Benedito|q|600|-3098|-44056
+Alto Benedito|n|4345|-26783|-49410
+São Benedito do Caratatiua|q|534|-2065|-44627
+Benfica|i|1261|-6681|-34955
+Bento|i|1261|-6705|-35014
+São Bento|i|2119|-15357|-39686
+Vila São Benedito|n|3773|-22809|-47677
+São Bento|i|444|-9645|-48392
+São Benedito|i|5196|-17000|-56461
+São Benedito|i|5301|-14462|-53504
+São Bento|q|2658|-16919|-42644
+São Benedito|a|673|-5126|-42527
+São Bento|n|3734|-23326|-48055
+Beneditos|q|4375|-27735|-50871
+São Bento|n|4478|-28778|-49750
+São Bento|a|925|-4433|-38940
+São Bento|a|5200|-11891|-58383
+Bento Rodrigues|l|2704|-20235|-43419
+São Benedito|l|212|-2207|-55949
+São Benedito do Aporema|a|309|1090|-50914
+São Bento|o|151|-1837|-48990
+Fazenda Bento Moreira|u|1724|-9663|-36083
+São Bento|o|3304|-22251|-47364
+Residencial São Bento do Jardim|o|3896|-22980|-46949
+São Benedito|a|626|-5293|-47276
+São Benedito|o|508|-4543|-43972
+Benfica|o|2176|-12999|-39208
+São Bento|o|473|-7558|-46113
+Fazenda São Bento|o|3523|-23647|-48814
+Vila São Bento|o|475|-5277|-45038
+São Bento|o|1041|-5243|-39499
+São Bento|a|431|-6127|-47980
+Sítio Bento Pereira|o|1045|-4873|-37902
+Sítio Bento Pereira I|o|1045|-4879|-37919
+Sítio Bento Pereira II|o|1045|-4877|-37908
+Sítio Bento Pereira III|o|1045|-4873|-37912
+Sítio Bento Pereira IV|o|1045|-4855|-37899
+Sítio Bento Pereira V|o|1045|-4864|-37904
+Sítio Bento Pereira VI|o|1045|-4858|-37895
+São Benedito II|a|784|-7292|-43962
+Benção de Deus|o|1452|-6713|-38248
+Fazenda São Bento|o|3609|-21428|-46833
+São Bento|o|2642|-15504|-44494
+Fazenda Benson|o|3607|-20897|-49523
+São Bento|l|1063|-3991|-39702
+São Benedito|o|541|-3341|-44282
+São Benedito|o|512|-4142|-44025
+São Benedito dos Barros|o|512|-4380|-44156
+Bengalas|o|3187|-22540|-42662
+São Benedito do Turvo|o|3649|-20855|-48974
+Lagoa dos Bentinhos|o|918|-4548|-38258
+São Bento I|o|921|-7459|-38911
+São Bento II|o|921|-7461|-38914
+São Bento|o|3310|-22609|-47144
+São Bento|o|673|-4986|-42596
+São Benedito|o|883|-4671|-42814
+São Bento|o|4094|-25929|-49805
+São Bento|l|2351|-19339|-44407
+São Bento|o|971|-4451|-40583
+Bengala|o|2950|-21472|-43623
+Fazenda São Benedito|o|2271|-22001|-46536
+Fazenda São Benedito|o|2938|-22290|-45725
+São Bento|o|1779|-11298|-37771
+Fazenda São Benedito|o|3438|-22211|-46825
+Fazenda São Bento|o|3477|-21403|-48170
+Bento Rodrigues|o|1005|-5617|-39782
+São Bentinho|o|656|-5338|-44572
+São Bento|o|1944|-9152|-39635
+Benfica|o|4159|-25372|-50019
+São Bento|o|660|-3172|-43259
+Vila São Bento do Massauari|o|82|-3079|-57307
+São Bento|o|1523|-7571|-39684
+Bentos 1|o|3828|-23967|-47870
+Bentos 2|o|3828|-23970|-47868
+Benefício|o|1321|-6995|-35886
+São Benedito|o|3097|-20230|-41110
+São Bento|o|1048|-3572|-40261
+São Bento de Baixo|o|2426|-20464|-44849
+São Bento de Cima|o|2426|-20490|-44843
+São Bento do Meio|o|2426|-20478|-44848
+São Bento|o|2388|-20750|-42194
+São Benedito de Baixo|o|785|-2976|-41596
+Benjamin Constant|o|2258|-21956|-42878
+Benfica|o|697|-9187|-44409
+São Bento|o|467|-3564|-44821
+São Bento|o|2398|-18950|-46297
+São Benedito|o|723|-3426|-41618
+Povoado São Benedito|o|570|-3296|-45477
+São Bento|o|1043|-4167|-38750
+São Bento|o|2357|-22734|-46101
+São Benedito|o|1961|-10918|-45243
+São Bento|o|535|-2709|-43678
+São Bento 1|o|1633|-7938|-36075
+São Bento 2|o|1633|-7936|-36073
+Vila Bendo|o|4244|-25502|-54418
+São Bento|o|1695|-9830|-36551
+São Bento|o|497|-3552|-44090
+Centro do Benga|o|588|-2842|-45374
+São Bento|o|2345|-16854|-45009
+Bento 1|o|1597|-8062|-35895
+Bento 2|o|1597|-8057|-35894
+Bento 3|o|1597|-8067|-35895
+São Bento|o|2111|-12494|-42907
+São Bento|o|4288|-24773|-50524
+São Bento|o|2113|-11006|-41108
+Benfica|o|480|-2439|-44810
+Fazenda São Benedito|o|2565|-21226|-46777
+Comunidade São Benedito|o|170|-3025|-54880
+São Benedito do Vale|o|636|-4392|-44852
+São Bento|o|636|-4433|-44821
+São Bento|o|1909|-10121|-39122
+São Bento|o|2361|-21869|-45357
+São Bento|o|3884|-21366|-51632
+Beneduzi|o|3696|-22788|-46605
+Benfica|o|3258|-22147|-42715
+São Bento|o|67|-7898|-72793
+Bento José|o|2617|-22264|-44775
+São Benedito|o|546|-4966|-44800
+São Bento|o|3155|-21181|-41089
+Comunidade dos Bento|o|2326|-19889|-42327
+Fazenda São Bento|o|2152|-10856|-38332
+Sítio Benta Hora|o|1362|-7257|-35486
+Bengalau|o|2339|-22455|-45645
+Bentos|o|2339|-22627|-45640
+Benfica|o|953|-4002|-40756
+Benfica|o|1992|-12364|-39290
+Bengalas 2|o|1510|-7716|-35684
+Bentos|o|2327|-22465|-46128
+Vila Bender|o|4727|-27422|-54224
+São Bento|o|4732|-29476|-52039
+Fazenda São Bento|o|3910|-23034|-49769
+Sítio São Bento|o|1606|-7868|-38196
+Sítio Benedito|o|896|-3570|-40526
+Sítio São Bento|o|896|-3609|-40567
+São Benedito|o|3163|-20897|-41644
+São Bento|o|4292|-25416|-53282
+Fazenda Bengue|o|2218|-12361|-38617
+Benetton|o|3344|-22999|-48134
+São Bento|o|3092|-18862|-42695
+São Benedito|o|492|-2980|-44039
+Bengo|o|1875|-14301|-40636
+São Bento|o|2563|-20543|-43086
+Bentos|o|3002|-20152|-45108
+Assentamento São Benedito|o|626|-5289|-47252
+São Bento|o|932|-6178|-39901
+São Benedito|o|2274|-17753|-42300
+Bentos|o|2839|-22624|-45526
+Benfica|o|2592|-15703|-42162
+Assentamento São Bento|o|839|-7603|-45282
+Sítio São Bento|o|1410|-6710|-38662
+Bentos|o|2953|-19560|-42044
+São Bento|o|775|-5098|-41697
+São Bento|o|2934|-22126|-43990
+São Bento|o|1274|-6504|-37940
+São Benedito|o|2461|-22609|-46004
+São Benedito|o|3647|-22448|-50005
+Fazenda São Bento|o|2374|-18542|-42666
+Bentópolis|o|4138|-22929|-51715
+Vila Benta|o|2772|-21894|-43953

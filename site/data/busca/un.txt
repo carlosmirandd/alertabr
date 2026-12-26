@@ -1,0 +1,259 @@
+Cidade Universitária|b|1696|-9543|-35769|118017
+Jardim Cidade Universitária|b|1337|-7156|-34835|25582
+Universitário|b|5122|-20522|-54586|22611
+Vila União|b|949|-3767|-38536|13275
+União|b|2309|-19881|-43923|13207
+União|b|5122|-20482|-54664|14873
+Universidade|b|303|-13|-51090|15790
+Universitário|b|3980|-24990|-53444|14009
+União da Vitória|b|4102|-23388|-51119|10031
+Universitário|b|1509|-8263|-35965|11362
+Universitário|b|169|-1463|-48442|7385
+Universidade|b|4102|-23330|-51208|8700
+União|b|93|-4118|-63141|14812
+Una|b|169|-1371|-48426|5182
+Una|b|3871|-23008|-45514|6650
+União das Vilas|b|5079|-29791|-57062|9352
+União|b|138|2843|-60731|4976
+Universitário|b|4377|-27124|-52608|5976
+Cidade Universitária|b|1590|-9395|-40475|5175
+Vila União|b|1057|-3681|-40371|5698
+Universitário|b|1293|-7211|-35908|4245
+Universal|b|3170|-20360|-40451|7622
+Universitário|b|4837|-29433|-51958|6724
+Jardim Universitário|b|5219|-15618|-56034|3314
+Vila Universal|b|2315|-19932|-44107|3912
+Parque União|b|3211|-22325|-41742|4487
+Universitário|b|4701|-29152|-51179|3576
+Cidade Universitária|b|3242|-22854|-43233|1303
+Universitário|b|2309|-19867|-43943|1834
+Universitário|b|4451|-27826|-50316|4390
+Universitário|b|4969|-29699|-52437|4536
+União|b|219|-1351|-48339|4586
+Cidade Universitária|b|1596|-8053|-34951|1819
+União|b|5197|-15072|-57204|7355
+União|b|109|-3281|-60630|4445
+Universitário|b|4648|-29148|-51521|4089
+União|b|4762|-29659|-51171|5022
+Universo|b|2309|-19830|-43983|1272
+Universidade|b|2239|-14888|-40783|2289
+Alto União|b|3112|-20884|-41096|2852
+Universitário|b|5128|-19002|-57629|3397
+Jardim Universo|b|4120|-23458|-51942|2003
+Cidade Universitária|b|989|-7254|-39308|2158
+Nova União|b|308|-30|-51158|2723
+Universitário|b|5158|-22218|-53337|3423
+Universitário|b|2630|-18970|-49448|2563
+União|b|208|-4291|-55957|2228
+Universitário|b|4598|-26995|-51172|2761
+Residencial União|b|3335|-20970|-48471|2435
+Universitário|b|2558|-18843|-41921|1355
+Residencial Universitário|b|5184|-9903|-56098|2147
+Universitário|b|189|-8251|-49260|2067
+Universitário|b|3174|-20296|-40341|1026
+União|b|4161|-24289|-53850|2193
+União|b|5085|-29600|-52197|1748
+Universitário|b|4385|-28704|-49411|1089
+Nova União III|b|1|-9886|-63042|1399
+União|b|4467|-26759|-53166|2054
+União|b|4773|-29035|-51191|1989
+Universitário|b|4114|-24562|-54042|1570
+Universitário|b|4666|-30042|-52920|1308
+Una|b|3531|-23453|-46327|750
+Universidade|b|1013|-4709|-40561|1775
+Jardim dos Universitários|b|2044|-9420|-40490|795
+União|b|4737|-29574|-51082|1419
+União|b|14|-10722|-62259|1308
+Cidade Universitária|b|1045|-4948|-37975|994
+União|b|31|-8795|-63702|1404
+Universitário|b|2456|-19518|-42611|803
+Nova União I|b|1|-9907|-63017|777
+Parque Universitário|b|5307|-12532|-55748|722
+União|b|4753|-27633|-52240|695
+União|b|5262|-14654|-52356|1106
+Jardim União|b|5201|-16103|-57680|694
+Una|b|3125|-20633|-40445|587
+União II|b|11|-10914|-61909|569
+Universitário Waldemar Ortigari|b|4388|-27308|-50565|852
+União|b|4378|-28605|-49314|1135
+União|b|514|-5521|-47395|1108
+Universitário|b|2626|-20066|-44577|549
+União|b|2455|-18481|-47190|842
+Universitário|b|2802|-20735|-46624|504
+Vila União|b|3535|-23113|-48610|903
+União|b|3202|-22823|-42220|777
+Universitário|b|5085|-29637|-52171|539
+União|b|4252|-25824|-52719|991
+Universitário|b|3100|-20763|-41535|647
+União|b|5048|-29781|-51855|662
+União|b|5202|-14547|-52794|783
+União|b|5041|-29412|-53024|789
+União|b|12|-9428|-61989|554
+União|b|5267|-14437|-54048|575
+União|b|11|-10885|-61945|292
+União|b|126|-3473|-68974|449
+União|b|4760|-28733|-52845|576
+União|b|4819|-29149|-56558|399
+União|b|4712|-33689|-53466|726
+Parque União|b|653|-5091|-42826|215
+Jardim União|b|4051|-25121|-53020|697
+Unileste|b|3700|-22722|-47592|150
+Universitário|b|4807|-28388|-53947|262
+Unida|b|4805|-28621|-53088|404
+Jardim União|b|5211|-11501|-54883|437
+Universal|b|5087|-28919|-51546|282
+Universitário|b|4991|-30336|-54358|203
+Jardim Universitário|b|2577|-19473|-46551|279
+Jardim União|b|5155|-23055|-54190|200
+União|b|4594|-26861|-52162|420
+Chácaras União|b|3113|-20392|-40378|76
+Parque Universitário|b|5309|-14643|-57499|110
+União|b|4661|-27619|-53737|330
+Jardim Universidade|b|3936|-24411|-53535|139
+Universitário|b|4467|-26765|-53193|70
+União|b|4507|-27046|-51220|118
+Unisul|b|3700|-22803|-47607
+Cidade Universitária|b|2626|-20054|-44577
+Alto da União|d|4807|-28454|-53859
+União|d|4979|-28254|-54422
+Universo|d|3883|-21903|-50597
+Nova União|d|1005|-5870|-39556
+União do Norte|d|5270|-10429|-54448
+Vila União|d|4680|-29534|-52907
+União da Floresta|d|220|-3512|-53145
+União do Leste|d|5262|-14329|-52510
+União|d|993|-4776|-39434
+União do Oeste|d|4237|-25711|-53399
+Vila União|d|5131|-22111|-54168
+Nova União|d|5218|-9369|-58951
+Nova União|p|4298|-23549|-53323
+Vila União|p|239|-2926|-46711
+União|p|223|-2020|-48703
+Alto Cidade Universitária|n|3375|-22787|-47064
+Comunidade Unidos do 26|p|101|-3191|-60286
+Vila Unidos do Norte|p|231|-4812|-50727
+União da Serra|p|5184|-10390|-56407
+Vila União|p|2012|-16740|-39758
+Vila União|p|613|-4747|-46110
+União Portugal|p|490|-4065|-46359
+Vila União|p|921|-7557|-39015
+Unha de Gato|p|548|-4806|-45303
+Vila União|p|289|-3734|-47523
+União dos Bandeirantes|n|16|-9708|-64531
+Comunidade Nova União II|p|121|-1736|-60039
+Una 2|p|1381|-7304|-35177
+Una de São José|p|1381|-7330|-35182
+Vila Nova União|p|570|-3411|-45260
+Vila União|p|217|-1016|-47559
+Unha de Gato|p|615|-3416|-42630
+Vila União|p|140|2063|-60648
+Vila União|n|216|-5531|-50192
+União Queimada|p|2011|-14680|-39475
+Una dos Moraes|p|572|-2837|-44042
+Unha de Gato|p|675|-6279|-42796
+Vila União|p|155|-6911|-50007
+União|p|530|-3441|-46155
+Vila União|p|338|-5343|-48189
+Unha de Gato|p|649|-6519|-44262
+Nova União|i|208|-3715|-56951
+Novo Unido|i|208|-3723|-56938
+União|p|626|-5105|-47484
+União do Cabajá|p|30|-10342|-63657
+União|p|2687|-15880|-44301
+Unidos do Lajeado|q|4837|-29427|-51985
+União Baiana|p|2008|-16234|-39892
+Recanto União-Jacuba|n|3525|-22379|-46869
+Vila União|q|234|-1503|-56058
+Unidade Curicuriari Fonte Boa|i|125|-205|-66796
+Una dos Cordeiros|q|1613|-8593|-36569
+Universidade Federal dos Vales do Jequitinhonha e Mucuri|n|2483|-18201|-43575
+Novo Universo / Carapanã|i|71|-8443|-71357
+Comunidade Nova União|i|83|-4410|-69886
+União São João|q|248|-1626|-53402
+União|n|3119|-20346|-41051
+Vila União|p|442|-12396|-48817
+Nova União|i|124|-3293|-69102
+União da Boa Fé|i|124|-2941|-68318
+Cidade Universitária|n|697|-9084|-44327
+União|a|2239|-14997|-40795
+Santa União|i|97|-2323|-66648
+Unilab|n|1043|-4220|-38716
+Uniquituba São José|q|461|-3178|-44602
+Uniquituba São José 1|q|461|-3189|-44599
+Vila União|q|256|-867|-48576
+Nova União|q|163|-2095|-47742
+Nova União|i|132|-2743|-67409
+Unasp|n|3437|-22505|-47162
+Universitário|n|3437|-22490|-47160
+Comunidade Nova União|i|136|3572|-60941
+Vila União|q|1877|-11990|-41344
+Fazenda União|o|5569|-15816|-47619
+Una|n|2965|-19796|-43383
+União dos Rosários|q|3090|-16830|-42368
+União I|i|75|-3384|-68428
+Nova União|n|2605|-18462|-41297
+Nova União|i|60|-9294|-71906
+Nova União|i|53|-10925|-69923
+Vila União|n|4225|-24293|-51192
+Unicamping|l|633|-2608|-44107
+Vila União|q|2413|-15319|-43189
+União|n|4178|-26036|-53510
+Unidos do Palame|a|1952|-12065|-37756
+Nova União|a|2117|-12412|-43205
+Vila União|a|531|-2037|-45741
+União Boa Vista|a|542|-4141|-47331
+Vila União|n|3420|-20475|-50606
+Universo|a|385|-9801|-48517
+União|a|385|-9783|-48639
+Fazenda União|u|5393|-16303|-47627
+União dos Conselheiros|a|1791|-10058|-37651
+União da Chapada|a|2005|-12976|-41086
+Unha de Gato|o|501|-4446|-42996
+União|a|607|-6067|-47408
+Vila União|o|967|-6393|-39206
+Una Mirim|o|2231|-13350|-39179
+Vila União|o|506|-3794|-43361
+União da Serra|l|2634|-19378|-43732
+Nova União|a|4265|-24946|-53838
+União|a|755|-7232|-41403
+União|o|1900|-10288|-40275
+Loteamento Parque Universiário|o|541|-3401|-44386
+Una|o|1440|-7005|-35198
+Assentamento União|o|2134|-14695|-40310
+União|o|2134|-14695|-40310
+Unha de Gato|o|774|-4731|-42542
+Unha de Gato|o|972|-4588|-40777
+Fazenda Unussu|o|1724|-9602|-36082
+Unicem|o|483|-3585|-45640
+Vila União|o|483|-4345|-46819
+União|o|1511|-8740|-35758
+Una 3|o|1381|-7308|-35175
+Fazenda União|o|570|-3669|-45239
+União|a|3471|-20033|-50310
+Vila União|o|457|-3660|-45695
+Assentamento União|o|1565|-8643|-40252
+Sítio Unha de Gato|o|910|-6906|-38826
+União|o|1703|-9066|-37624
+Povoado Vila União|o|580|-2705|-45087
+União|o|3576|-21634|-50988
+UNASP II|o|3437|-22495|-47172
+Unacau|o|2227|-15131|-39249
+Vila União|o|4438|-27144|-53768
+Unha de Gato|o|929|-6741|-39346
+União|o|1871|-11683|-38836
+Unidade Regional de Pesquisa e Desenvolvimento de Pindorama|o|3695|-21221|-48897
+Unha de Gato|o|2092|-11970|-41591
+Nova União|o|3985|-25031|-53759
+Assentamento União|o|630|-6271|-46725
+União|o|2563|-20566|-42958
+Nova União|o|2195|-14463|-43219
+União|o|3737|-22427|-44741
+Fazenda União|o|3082|-15628|-43646
+Fazenda União|o|2303|-21210|-42319
+Vila União|o|2803|-16038|-44111
+Vila Unida|o|2539|-17353|-44356
+União Simpatia 1|o|1545|-8777|-38701
+União Simpatia 2|o|1545|-8749|-38691
+Unha de Gato|o|575|-6617|-43933
+Vila União|o|4679|-28874|-52979
+Unha de Gato|o|867|-6794|-41271

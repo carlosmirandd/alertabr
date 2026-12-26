@@ -1,0 +1,111 @@
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Parque Oratório|b|3801|-23631|-46508|11886
+Orleans|b|4005|-25426|-49365|8261
+Órfãs|b|4186|-25074|-50163|13116
+Novo Oriente|b|994|-3843|-38613|8260
+Oriente|b|3113|-20329|-40379|4630
+Oriboca|b|219|-1383|-48349|5597
+Vila Orlandélia|b|3182|-22536|-44160|3568
+Recanto das Orquídeas|b|3252|-22824|-42037|3231
+Jardim Oriental|b|4120|-23370|-51945|1529
+Oriental|b|4764|-29492|-51963|2644
+Jardim das Orquídeas|b|5259|-13810|-56088|2052
+Orozino Teixeira|b|2287|-19578|-46927|1501
+Residencial Ordália Borges|b|2917|-19314|-47537|2103
+Orleans Ji-Paraná I|b|11|-10906|-61907|958
+Orleans Ji-Paraná II|b|11|-10886|-61886|724
+Oriente|b|3230|-22524|-44003|1073
+Jardim Oreana|b|3345|-23288|-47673|747
+Novo Oriente|b|22|-11699|-62712|987
+Parque das Orquídeas|b|4788|-29370|-50868|662
+Orobozinho|b|2160|-12296|-40493|650
+Orquídeas|b|121|-2041|-60014|621
+Orvisa|b|4709|-29967|-51622|525
+Jardim Oriental|b|3393|-21165|-48935|230
+Orlando Bússolo|b|4485|-28351|-49277|147
+Oriente Novo|d|2039|-14179|-40107
+Oriente Novo|d|12|-9588|-62281
+Ori|d|1623|-7691|-39363
+Oriente|b|1453|-7662|-36871
+Orvalho|d|2685|-21790|-43675
+Condomínio Jardim Oriente|n|5569|-15752|-47658
+Orindi|p|3201|-22544|-42893
+Oriente|p|980|-3145|-39948
+Oratório|p|3847|-22594|-46580
+Oratório de Baixo|p|3847|-22578|-46568
+Orozimbo|p|584|-6516|-43878
+Orozimbo|p|581|-6513|-43879
+Oriente|p|63|-8835|-72761
+Oralina|n|3593|-22134|-50031
+Oricó|p|2223|-14277|-39368
+Oratório|p|1510|-7724|-35746
+Órfão|p|516|-4090|-43019
+Orobozinho|p|2077|-13216|-40909
+Oreke|i|5309|-14245|-58704
+Oriente|p|5484|-15066|-49497
+Ordália|p|5445|-16211|-49738
+Oriente|i|475|-5810|-45376
+Ore Teepu|i|234|2205|-55951
+Orokofa Velha|i|234|2301|-55948
+Condomínio Orquídea Bela Vista|n|101|-3195|-60156
+Orokofa Velha|i|232|2305|-55939
+Oroy Entu / Oroi Entu|i|232|2268|-55878
+Ortizes|n|3692|-23712|-47362
+Ororoba|i|209|-5168|-50390
+Novo Oriente|i|83|-4395|-69962
+Novo Oriente|i|86|-8102|-68193
+Oriente|q|589|-3238|-45120
+Orojó|q|1898|-14065|-39221
+Oro Eo|i|23|-10438|-64835
+Oralina|p|4825|-29044|-52988
+Oratório|n|4485|-28371|-49330
+Oroxohi|i|137|3341|-62994
+Oratório|q|643|-2872|-44848
+Orion|q|3080|-15755|-43859
+Orgânica Água Mineral|o|5569|-15753|-47700
+Orion|n|2382|-16196|-43622
+Vila Orestina|n|3350|-21608|-49188
+Recanto do Oriçanga|n|3911|-22267|-46971
+Orobó|q|1846|-12349|-39184
+Condomínio Orypaba|n|3616|-22696|-46708
+Novo Oriente|a|450|-4557|-47116
+Orlando Muniz|q|503|-2192|-44838
+Fazenda Oriçanga|o|3611|-22284|-47052
+Oratório do Meio|l|3847|-22602|-46582
+Comunidade Novo Oriente|o|109|-3635|-61228
+Oriente|a|802|-6975|-42652
+Orobo|o|2231|-13435|-39218
+Vila Orlanda|o|3790|-23324|-46210
+Orindi (RJ-122)|o|3201|-22565|-42871
+Ortiga|o|621|-2714|-44900
+Oriundo|o|883|-4755|-42869
+Alto do Oriente|a|1201|-5227|-36057
+Oriente I|o|980|-3143|-39938
+Oriente II|o|980|-3145|-39927
+Oriente III|o|980|-3146|-39924
+Oratório de Cima|o|3847|-22607|-46590
+Lagoa dos Órfãos|o|1073|-6852|-39239
+Sítio Oriente - Santa Fé|o|1523|-7486|-39811
+Novo Oriente|o|785|-3137|-41380
+Orico|o|1898|-14134|-39345
+Oriente|o|1060|-4842|-40505
+Fazenda Oriente|o|1728|-9021|-35446
+Oriente|o|968|-5248|-40063
+Sítio Oriental|o|1738|-9005|-36109
+Orico Grande|o|2223|-14265|-39360
+Orange|o|1006|-5082|-40152
+Sítio Novo Oriente|o|951|-3679|-40843
+Vila Oriente|o|898|-5398|-38297
+Orelha da Onça|o|772|-3437|-42130
+Oricana|o|2078|-15792|-39333
+Oriente|o|2920|-19479|-43101
+Fazenda Oriente|o|3837|-23583|-47845
+Novo Oriente|o|538|-4480|-44802
+Oriel|o|1688|-9074|-35317
+Orozimbo|o|2859|-21040|-44000
+Novo Oriente|o|688|-5772|-42453
+Vila Oriental|o|4258|-23792|-53799
+Sítio Oriente|o|1291|-7137|-35320
+Novo Oriente|o|5389|-14048|-48162
+Novo Oriente|o|820|-5276|-42401
+Fazenda Oroite|o|3505|-21678|-50946

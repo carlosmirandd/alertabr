@@ -1,0 +1,18 @@
+Conventos|b|4837|-29431|-52039|7542
+Convívio Park Residencial|b|3352|-22922|-48429|1493
+Morro dos Conventos Parte Alta|b|4329|-28936|-49373|834
+Conventos|b|5086|-29715|-52490|1063
+Morro dos Conventos Parte Baixa|b|4329|-28936|-49360|122
+Convívio Nosso Recanto|n|3700|-22791|-47681
+Convívio Villa Rica / Recanto Bella Suíça|n|3700|-22750|-47727
+Convento|p|1777|-11438|-37429
+Nova Convivência|i|466|-5039|-46104
+Convívio Reconquista|n|3431|-23113|-47322
+Loteamento Convívio Ondas Grandes|n|3292|-22604|-48229
+Convívio Bella Vista|o|3700|-22759|-47760
+Convento|o|940|-5313|-40729
+Convento I|o|940|-5309|-40729
+Sítio Convales 1|o|1567|-7727|-35433
+Sítio Convales 2|o|1567|-7723|-35439
+Fazenda Convenção|o|2229|-14534|-39292
+Conjunto Convento|o|1864|-14061|-39553

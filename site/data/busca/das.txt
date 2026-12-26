@@ -1,0 +1,464 @@
+Jardim das Oliveiras|b|949|-3781|-38504|26351
+Jardim das Margaridas|b|2162|-12896|-38358|20637
+Nossa Senhora das Graças|b|111|-3105|-60019|14568
+Jardim das Américas|b|4005|-25459|-49229|15059
+Parque das Nações|b|3801|-23637|-46521|17511
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Jardim das Palmeiras|b|3067|-18947|-48313|11987
+das Nações|b|4337|-26980|-48649|20950
+Nossa Senhora das Graças|b|4685|-29939|-51148|14968
+Nossa Senhora das Graças|b|4701|-29214|-51191|13072
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Parque das Américas|b|3066|-19775|-47958|13854
+Jardim das Flores|b|3654|-23537|-46794|9265
+Parque das Bandeiras|b|3836|-23985|-46496|11988
+das Graças|b|3183|-22759|-43395|9787
+Cidade das Flores|b|3654|-23538|-46808|8316
+Vila das Flores|b|2315|-19931|-44182|9785
+Nossa Senhora das Graças|b|3067|-18871|-48278|7919
+Parque das Nações|b|1110|-5930|-35224|10949
+Alto das Pombas|b|2162|-13001|-38514|4986
+Praia das Gaivotas|b|3173|-20376|-40313|8219
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Bairro Novo das Indústrias|b|2309|-19975|-43997|4560
+Jardim das Palmeiras|b|5203|-13647|-57916|16115
+Senhora das Graças|b|2315|-19941|-44192|6964
+NOSSA SENHORA DAS GRAÇAS|b|1509|-8296|-36045|6952
+Parque das Gaivotas|b|3166|-20042|-40197|5421
+Jardim das Palmeiras|b|3759|-22429|-47586|7557
+Nossa Senhora das Dores|b|1509|-8286|-35969|5838
+Parque das Árvores|b|1110|-5904|-35219|6607
+Lagoa das Flores|b|2239|-14828|-40793|5383
+Parque das Grevíleas|b|4120|-23382|-51931|5025
+Jardim das Maravilhas|b|3801|-23622|-46517|3795
+Parque das Palmeiras|b|4377|-27103|-52644|5256
+Jardim das Araras|b|208|-4263|-55975|6500
+Nossa Senhora das Dores|b|4970|-29690|-53792|4935
+Parque das Indústrias|b|2315|-19956|-44176|4183
+N.S.das Graças|b|882|-5100|-42804|3036
+Jardim das Oliveiras|b|5306|-11827|-55506|4669
+das Graças|b|3990|-25339|-49172|4449
+Jardim das Américas|b|4046|-25388|-51513|4841
+Nossa Senhora das Graças|b|4479|-26872|-48681|6066
+Morro das Pedras|b|4398|-27712|-48506|3222
+Jardim das Laranjeiras|b|4120|-23391|-51961|3551
+Recanto das Acácias|b|3247|-22790|-43020|2643
+Parque das Acácias|b|2315|-19937|-44127|3449
+Das Flores|b|978|-3477|-39579|5128
+Parque das Nações|b|934|-3747|-38607|3538
+Chácara das Flores|b|4970|-29664|-53822|3915
+Parque das Chácaras|b|3434|-23668|-46812|3831
+Jardim das Palmeiras|b|5306|-11842|-55509|3918
+Parque das Emas|b|5244|-13073|-55943|5245
+Jardim das Américas|b|5219|-15608|-56070|2640
+Parque das Laranjeiras|b|308|-12|-51175|4887
+Recanto das Palmeiras|b|882|-5084|-42759|2337
+Nossa Senhora das Graças|b|2558|-18847|-41950|3482
+das Nações|b|4379|-27245|-52031|5002
+Nossa Senhora das Graças|b|2176|-12973|-39247|4514
+Das Comunicações|b|129|-4233|-69930|5064
+Jardim das Palmeiras|b|5219|-15625|-56048|2293
+Alto das Flores|b|2315|-19935|-44186|2623
+Parque das Araras|b|5306|-11830|-55493|3193
+Jardim das Seringueiras|b|11|-10917|-61922|3794
+Parque das Américas|b|5244|-13103|-55907|3879
+Residencial Jardim das Oliveiras|b|21|-12728|-60136|3708
+das Nações|b|4424|-26889|-49243|4036
+Nossa Senhora das Graças|b|16|-8763|-63890|2024
+Bairro das Indústrias II|b|2309|-19959|-44000|1119
+Recanto das Orquídeas|b|3252|-22824|-42037|3231
+Jardim das Acácias|b|303|99|-51102|1910
+Parque das Gemas|b|1|-9920|-63016|3131
+Parque das Palmeiras|b|4120|-23383|-51940|1931
+Balneário das Conchas|b|3252|-22827|-42152|3009
+Parque das Bandeiras|b|4120|-23387|-51938|1864
+Parque das Araras|b|5244|-13094|-55905|3041
+Nossa Senhora das Graças|b|924|-4365|-39329|3173
+Nossa Senhora das Graças|b|2804|-18574|-46521|2346
+Nossa Senhora das Graças|b|2802|-20738|-46607|2636
+Parque das Flores|b|3223|-22235|-42505|2169
+Jardim das Esmeraldas|b|9|-10759|-65301|3681
+Jardim das Avenidas|b|4329|-28947|-49463|2987
+Nossa Senhora das Grotas|b|2044|-9431|-40519|1918
+Parque das Águas|b|4974|-30869|-55551|2758
+Parque das Hortências|b|3346|-23124|-46475|4410
+Jardim das Hortências|b|4701|-29138|-51121|1502
+das Graças|b|2626|-20070|-44583|2547
+Jardim das Palmeiras|b|1|-9929|-63028|2470
+Parque das Laranjeiras|b|3112|-20845|-41142|1940
+Alto das Palmeiras|b|4369|-26188|-50407|2897
+N. S. das Graças|b|3266|-22504|-44095|1652
+Jardim das Acácias|b|3048|-17870|-41527|2036
+Parque das Palmeiras|b|3175|-22997|-44303|1810
+Parque Das Palmeiras|b|633|-2474|-44196|1541
+Parque das Estrelas|b|713|-4847|-42171|2790
+das Torres|b|4010|-25742|-53047|2524
+Alto das Antenas|b|2309|-19997|-43989|632
+das Nações|b|4401|-27026|-50907|2763
+Jardim das Palmeiras|b|5275|-15245|-59308|2246
+Jardim das Orquídeas|b|5259|-13810|-56088|2052
+Das Flores|b|967|-6355|-39300|1748
+Jardim das Acácias|b|3252|-22811|-42111|1643
+das Rosas|b|4762|-29636|-51168|2025
+das Paineiras|b|3060|-18597|-48692|2135
+Jardim das Palmeiras|b|3346|-23135|-46471|2192
+Nossa Senhora das Graças|b|2389|-19747|-42133|1330
+Jardim das Nascentes|b|4176|-25408|-49126|1130
+Jardim das Paineiras|b|4385|-28720|-49365|903
+Jardim das Flores|b|5184|-9844|-56067|1341
+Jardim das Araras|b|5184|-9899|-56075|1339
+Parque das Aroeiras|b|2558|-18879|-41940|801
+Jardim das Américas|b|5307|-12559|-55724|1030
+Parque das Avenidas|b|4573|-29103|-49631|1661
+Jardim das Laranjeiras|b|3335|-20939|-48472|1205
+Jardim das Oliveiras|b|1034|-4747|-40938|2289
+Jardim Das Oliveiras|b|15|-11677|-61200|1479
+Vila das Flores|b|4463|-26094|-49813|1223
+Jardim das Oliveiras|b|5260|-14785|-57274|1851
+Jardim das Palmeiras|b|3345|-23286|-47666|1136
+das Granjas|b|3209|-22671|-43627|895
+Jardim das Flores|b|2967|-19323|-46062|1180
+das Quintas|b|4762|-29658|-51197|1135
+Nossa Senhora das Graças|b|3922|-25923|-53480|1502
+Jardim das Alterosas|b|3056|-21684|-45237|935
+das Águas|b|2600|-19498|-42539|622
+Parque das Colinas|b|3056|-21715|-45270|888
+Nossa Senhora das Graças|b|883|-4594|-42865|1044
+Nossa Senhora das Graças|b|3049|-19574|-42637|852
+Jardim das Hortências|b|4991|-30337|-54338|874
+das Andorinhas|b|3060|-18600|-48706|1065
+Nossa Senhora das Graças|b|4355|-28284|-49145|944
+Chácara das Palmeiras|b|5080|-28518|-50969|765
+das Rosas|b|4883|-29579|-50901|1131
+Chácara das Rosas|b|3056|-21694|-45263|690
+das Populares|b|2160|-12296|-40490|957
+das Nações|b|4837|-29490|-51994|595
+Jardim das Primaveras|b|2287|-19615|-46926|543
+Nossa Senhora das Graças|b|2883|-20225|-42645|1152
+Das Palmeiras|b|298|2500|-50953|1108
+Jardim das Palmeiras|b|5229|-9938|-54913|779
+Jardim das Camélias|b|4451|-27770|-50330|424
+Parque das Acácias|b|4563|-28325|-49166|995
+Jardim das Perdizes|b|3870|-23340|-47863|461
+das Damas|b|4593|-28511|-49321|841
+Parque das Orquídeas|b|4788|-29370|-50868|662
+Recanto das Mangueiras|b|2287|-19603|-46923|417
+Nossa Senhora das Graças|b|2003|-14793|-39296|349
+Parque das Nações|b|3532|-24117|-49326|571
+Jardim das Hortênsias|b|4526|-27188|-49815|995
+Jardim das Américas|b|4168|-26230|-52681|414
+Jardim das Flores|b|1|-9931|-63033|399
+Parque das Flores|b|2287|-19629|-46932|359
+Jardim das Fontes|b|4683|-29327|-50782|462
+Jardim das Flores|b|4585|-27002|-51423|816
+Nossa Senhora das Graças|b|952|-4049|-39447|880
+das Pedrinhas|b|1060|-4839|-40321|543
+Jardim das Flores|b|5108|-22156|-53770|691
+Chácara das Flores|b|2851|-20378|-42906|383
+Jardim das Acácias|b|3335|-20942|-48462|337
+Das Missionárias|b|1001|-7320|-38941|480
+Parque das Águas|b|5259|-13840|-56085|339
+Jardim das Oliveiras|b|4589|-28924|-49671|580
+Jardim das Américas|b|46|-11774|-63030|588
+Jardim das Hotências|b|3056|-21677|-45266|294
+das Chácaras|b|4807|-28393|-53893|281
+Parque das Acácias Sul|b|4746|-30103|-51629|367
+Recanto das Pedras|b|2851|-20398|-42887|316
+das Nações|b|5108|-22159|-53768|547
+Das Laranjeiras|b|110|-3431|-60461|474
+Jardim das Hortências|b|4401|-27028|-50930|360
+das Flores|b|4366|-26391|-53083|554
+Residencial das Mangueiras ou Simplesmente R das Mangueiras|b|5184|-9911|-56102|283
+Jardim das Palmeiras|b|4378|-28622|-49340|421
+Jardim das Palmeiras|b|5135|-23787|-54292|482
+das Laranjeiras|b|4553|-26276|-48661|270
+Jardim das Grevílias|b|5135|-23786|-54281|456
+Recanto das Garças|b|2558|-18835|-41876|144
+Nossa Senhora das Graças|b|4299|-26193|-51042|232
+Jardim das Oliveiras|b|3162|-19005|-40535|274
+Jardim das Garças|b|3870|-23342|-47860|164
+das Canções|b|5001|-27778|-51601|432
+Nossa Senhora das Dores|b|2917|-19308|-47524|244
+Nossa Senhora das Graças|b|3292|-22930|-48157|353
+Jardim das Américas|b|5280|-15828|-54400|207
+Nossa Senhora das Graças|b|4579|-28833|-49838|355
+Jardim das Flores|b|5286|-16485|-52692|413
+das Trincheiras Republicanas|b|4925|-31452|-53098|211
+Parque das Acácias Norte|b|4746|-30085|-51640|155
+das Lagoas|b|4599|-26880|-49819|247
+das Águas|b|4762|-29637|-51138|96
+Jardim das Araucárias|b|4401|-27034|-50921|107
+Jardim das Paineiras|b|5072|-29069|-53851|126
+Parque das Garças|b|3801|-23793|-46439|34
+Jardim Das Oliveiras|b|20|-11908|-61768|172
+Vila das Palmeiras|b|3314|-23226|-46621|57
+Das Águas|b|4585|-26994|-51401|151
+Jardim das Nações|b|5190|-9564|-57386|148
+Praia das Conchas|b|1655|-9845|-35901|132
+Vila das Palmeiras|b|4594|-26865|-52160|145
+Praia das Goiabas|b|3175|-23026|-44509|28
+Recanto das Emas|r|5569|-15905|-48076
+Nossa Senhora das Neves|b|3809|-23890|-46331|2
+Lagoa das Mercês|d|978|-3158|-39601
+Parque das Águas|b|4176|-25440|-49139
+Senhora das Dores|d|2304|-21196|-43642
+Lagoa das Pedras|d|940|-5420|-40776
+Nossa Senhora das Graças|d|3134|-20384|-41538
+Morro das Flores|d|2160|-12407|-40595
+Chácaras das Mansões|p|5122|-20675|-54575
+Jardim das Fontes|n|3829|-23865|-46754
+Jardim das Oliveiras|n|3829|-23852|-46697
+Jardim das Palmeiras|n|3829|-23754|-46755
+Parque das Cachoeiras|p|240|-5971|-50003
+Vila das Mercês|p|1495|-8318|-35099
+Nossa Senhora das Graças|p|151|-1751|-49061
+Centro das Cabeceiras|p|501|-5052|-43558
+Lagoa das Pedras dos Rodrigues|p|978|-3472|-39432
+Bairro das Pedras|p|3523|-24020|-48760
+Condomínio Parque das Veredas|n|3375|-22901|-47163
+Lagoa das Carnaúbas|p|1007|-5075|-38590
+Jardim das Palmeiras|n|882|-5090|-42677
+Lagoa das Almécegas|p|1065|-3335|-39197
+Lagoa das Porteiras|p|918|-4383|-37936
+Parque das Gaivotas|n|3754|-21166|-47713
+Das Pedras|p|1919|-12421|-38499
+Lagoa das Pedras|p|2086|-10622|-39345
+Parque das Andorinhas|p|2655|-17710|-46288
+Lagoa das Cabras|p|2168|-11155|-39333
+Lagoa das Moças|p|1908|-10595|-39751
+Sítio das Flores|p|1908|-10704|-39404
+Recanto das Aves/São Luiz Ipiguá|n|3823|-20731|-49383
+Alto das Barreiras|p|1944|-8770|-39663
+Sítio das Moças|p|2027|-10792|-39966
+Vila das Vertentes|p|984|-6075|-38578
+Parque das Varinhas|n|3610|-23602|-46248
+Lagoa das Pedras|p|785|-3072|-41381
+Lagoa das Pedras|p|1014|-5677|-40748
+Lagoa das Lontras|p|3218|-22534|-43483
+Lagoa das Bestas|i|934|-3750|-38724
+Lagoa das Bestas / Tapeba 1|i|934|-3743|-38730
+Chácara das Rosas|q|4685|-29918|-51168
+Vila das Graças|p|2063|-15743|-40407
+Sítio das Flores|p|2163|-11841|-38939
+Recanto das Águas|n|3285|-22718|-47206
+Condomínio Recanto das Águas|n|2490|-20114|-44935
+Residencial das Flores|n|3524|-23548|-46971
+Vila das Chácaras|n|3524|-23516|-46988
+Sítio das Chagas|p|1845|-10392|-38347
+Lagoa das Pedras|p|2233|-11542|-40059
+Recanto das andorinhas|n|3780|-22800|-47428
+Condomínio Jardim das Palmeiras|n|3353|-22870|-46531
+Lagoa das Pedras|p|901|-3898|-39424
+Parque das Garças/Parque Residencial Atibaia|n|3314|-23093|-46569
+Chácara das Garças|n|3795|-23426|-46931
+Jardim das Esmeraldas|n|3521|-23695|-46812
+Lagoa das Covas|p|734|-10230|-44240
+Lagoa das Figuras|p|1187|-6123|-35630
+Lagoa das Flores|p|1910|-11698|-39762
+Centro das Canas|p|526|-5030|-44189
+Sítio das Mangueiras|i|158|-4250|-53662
+Recanto das Cascatas|n|3907|-23577|-47321
+Loteamento Recanto das Estrelas|n|3534|-23070|-46843
+Lagoa das Caraibas|p|566|-3414|-42868
+Parque das Garças|n|3475|-22791|-45269
+Morro das Rosas|p|2054|-13322|-40254
+Chácara das Flores|n|2626|-20124|-44547
+Lagoa das Ovelhas|p|1707|-9607|-37272
+Parque das Esmeraldas|n|3368|-23405|-46680
+Nossa Senhora das Graças|q|223|-1896|-48564
+Parque das Araras|p|5332|-14174|-49340
+Parque das Paineiras|n|1152|-5936|-35316
+Vila das Margaridas|p|2015|-12413|-38041
+Residencial Recanto das Canjaranas|n|3903|-23020|-46951
+Parque das Oliveiras|n|4979|-28256|-54336
+Condomínio Chácara das Águas|n|3492|-23725|-47161
+Jardim das Angélicas|n|3540|-23136|-47072
+Residencial Parque das Videiras|n|3540|-23185|-47024
+Jardim das Oliveiras|i|5198|-15410|-52845
+Nossa Senhora das Graças|i|5198|-15418|-52933
+Recanto das Vertentes|n|3435|-23850|-46829
+Lagoa das Piranhas|q|1874|-13182|-43471
+Chácaras das Araras|n|3333|-20901|-47560
+Nossa Senhora das Graças|q|232|-2083|-55240
+Nossa Senhora das Graças (Paraná de Baixo)|q|232|-1898|-55513
+Recanto das Palmeiras / Califórnia|n|3310|-22528|-47158
+Recanto das Águas|n|3310|-22556|-47142
+Condomínio das Paineiras|n|3819|-20564|-47857
+Bairro das Nações|n|3786|-22924|-49622
+Lagoa das Emas|q|872|-9234|-42774
+Parque das Macadâmias|n|3899|-21877|-46975
+Parque das Videiras e Estâncias São Luiz|n|3552|-23135|-46721
+Condomínio Recanto das Matas|n|5354|-16909|-48962
+Condomínio das Palmeiras|n|5354|-16896|-48982
+Vila das Almas|q|486|-3778|-42823
+Nossa Senhora das Graças|q|202|-1411|-51651
+das Quebradeiras de Coco|q|589|-3278|-45176
+das Quebradeiras de Coco Bairro Novo|q|589|-3185|-45324
+Residencial Sítio das Rosas|n|3474|-23331|-46099
+Parque Residencial das Posses|n|3842|-22606|-46736
+Vila das Almas|q|488|-3853|-42794
+Bairro das Alagoas|n|2433|-19908|-48348
+Bairro das Flores|q|2160|-12287|-40468
+Condomínio Recanto das Garças e Outros|n|5330|-16147|-48587
+Nossa Senhora das Graças Vila do Cravo|q|190|-1774|-48034
+Nossa Senhora das Graças|i|116|-3884|-58679
+Jardim das Palmeiras|n|3563|-23930|-47008
+Dasupati|i|210|-7389|-57200
+Recanto das Águas|n|3501|-20392|-51328
+Praia das Graças|n|3516|-23308|-49016
+Lagoa das Melancias|q|1015|-4417|-38410
+Lagoa das Pedras|q|1060|-4769|-40320
+Nossa Senhora das Graças Vila do Cravo|q|179|-1780|-48055
+Bairro das Palmeiras|i|140|2612|-60588
+Parque das Flores|n|2634|-19551|-43878
+Recanto das Araras|n|2634|-19588|-43784
+Chácara das Paineiras|n|3742|-22232|-51338
+Lagoa das Pedras|q|1650|-9318|-37870
+Recanto das Andorinhas|n|3696|-22750|-46610
+Alto das Negras|q|1666|-8994|-37487
+Praia das Neves I|n|3155|-21277|-40966
+Praia das Neves II|n|3155|-21232|-40968
+Jardim das Palmeiras|n|3695|-21176|-48926
+Lagoa das Carnaíbas|q|877|-7914|-41874
+Recanto das Garças|n|2264|-21283|-46163
+Praia das Flores|n|3500|-24834|-47677
+Parque das Estâncias|n|3624|-22902|-46793
+Bairro das Ostras|q|3430|-24597|-48393
+Lagoa das Pedras|i|1507|-8472|-38655
+Condomínio Fazenda das Roseiras|n|3178|-22295|-43149
+Recanto das Águas|n|3497|-23222|-46163
+Parque das Colinas|l|2663|-21818|-43294
+Recanto das Garças|n|3719|-23238|-48101
+Loteamento Parque das Águas|n|4956|-27750|-52777
+Condomínio Fazenda das Paineiras Gleba D|n|3804|-21035|-50463
+Chácara das Flores|n|3487|-22887|-49139
+Recanto das Aves|n|3882|-22850|-46675
+Recanto das Águas|n|3769|-21327|-49560
+Jardim das Oliveiras|n|3549|-23251|-45685
+Fazenda das Cabras|o|3375|-22881|-46862
+Lagoa das Cascas|q|886|-9282|-42808
+Lagoa das Flores|q|886|-9360|-42776
+Recanto das Palmeiras|l|5520|-17729|-50941
+Vila das Graças|n|3741|-23260|-45529
+Jardim das Oliveira e Pontal do Juá|n|2633|-21335|-44636
+Condomínio Recanto das Águas|n|3451|-22906|-50693
+Recanto das Flores|n|3451|-22922|-50704
+Parque das Andorinhas|o|3067|-18796|-48141
+Recanto das Palmeiras|n|3613|-22947|-47535
+Bairro das Flores|n|2926|-22032|-43221
+Condomínio das Palmeiras|n|3604|-19943|-50141
+Recanto das Perobas|o|4102|-23369|-51073
+Parque das Emmas|o|1590|-9426|-40553
+Conjunto das Grevíleas|n|4300|-23092|-52176
+Recanto das Garças|o|3452|-20441|-47350
+Recanto das Hortências|o|3452|-20491|-47480
+Recanto das Estrelas|o|2558|-18791|-42059
+Fazenda Lagoa das Palminhas|o|3139|-19417|-40188
+Vila das Cerâmicas|o|322|-7460|-48391
+Condomínio Recanto das Maravilhas|o|2581|-20029|-44085
+Chácara das Águas|o|2804|-18640|-46580
+Lagoa das Piabas|l|1681|-9711|-36796
+Lagoa das Mercês I|o|978|-3166|-39579
+Lagoa das Pedras|o|978|-3460|-39511
+Lagoa das Pedras dos Paulos|o|978|-3451|-39500
+Lagoa das Pedras dos Rodrigues I|o|978|-3480|-39442
+Lagoa das Pedras dos Rodrigues II|o|978|-3478|-39448
+Fazenda das Flores|o|2304|-21296|-43713
+Condomínio das Acácias|o|2802|-20713|-46655
+Sítio das Oliveiras|o|2768|-19874|-44944
+Condomínio das Acácias|o|3657|-23056|-49878
+Lagoa das Antas Muarama|o|183|-6587|-49711
+Lagoa das Pedras|o|1039|-4988|-38840
+Lagoa das Pedras I|o|1039|-4987|-38848
+Centro das Mangas|o|593|-2432|-45164
+Cidade das Águas|o|593|-2518|-45121
+Lagoa das Carnaúbas|o|903|-4626|-37954
+Recanto das Sucupiras|o|2534|-20487|-45574
+Recanto das Varas|o|476|-3024|-43005
+Lagoa das Carnaúbas I|o|1007|-5082|-38594
+Lagoa das Carnaúbas II|o|1007|-5081|-38587
+Lagoa das Carnaúbas III|o|1007|-5075|-38590
+Lagoa das Carnaúbas|o|992|-5094|-38044
+Centro das Moedas|o|613|-3877|-45736
+Alto das Caraúbas|o|918|-4367|-38082
+Fazenda Lagoa das Pedras|o|2086|-10627|-39350
+Vila das Almas|o|2655|-18006|-45873
+Lagoa das Cabaças|o|2060|-13936|-41994
+Centro das Palmeiras|o|548|-4930|-45169
+Recanto das Flores|l|4421|-28315|-48850
+Bairro das Chácaras|o|3457|-22238|-49687
+Recanto das Garças|o|2271|-21935|-46581
+Parque das Estâncias|o|3847|-22552|-46595
+Nossa Senhora das Gracas|o|1908|-10698|-39587
+Parque das Palmeiras|o|460|-5549|-46773
+Chácara das Paineiras|o|3733|-21516|-49748
+Povoado Alto das Beatas|o|624|-5634|-44268
+Lagoa das Antas 2|o|2036|-10329|-40099
+Lagoa das Antas Um|o|2036|-10319|-40117
+Condomínio Recanto das Garças|o|2426|-20326|-44717
+Recanto das Palmeiras|o|2426|-20413|-44722
+Condomínio Jardim das Flores|o|3381|-22929|-50488
+Comunidade das Pedras|o|3057|-18007|-45114
+Morro das Pedras|o|3498|-24497|-47563
+Lagoa das Pedras I|o|988|-2928|-40521
+Recanto das Palmeiras|o|2946|-20078|-45354
+Condomínio das Nascentes|o|5330|-16011|-48561
+Bairro das Senhorinhas|o|3563|-23991|-47052
+Das Laranjeiras|o|3563|-23842|-47047
+Loteamento Recanto das Flores|o|3563|-23947|-46959
+Alto das Vacas|o|1806|-9904|-37450
+Lagoa das Braunas|o|2043|-11327|-41614
+Lagoa das Baraúnas|o|1565|-8735|-40334
+Condomínio Recanto das Pedrinhas|o|2397|-20299|-44718
+Jardim das Flores|o|499|-7342|-47452
+Lagoa das Craíbas|o|1683|-9520|-36802
+Praia das Melancias|o|965|-4761|-37279
+Condomínio Recanto das Araras|o|5169|-18939|-54916
+Bairro das Cinzas|o|3924|-23099|-50252
+Bairro das Pacas|o|3748|-24278|-48862
+Recanto das Águas|o|2400|-20580|-44692
+Lagoa das Pedras|o|1069|-3700|-39434
+Lagoa das Pedras I|o|1069|-3703|-39423
+Centro das Negas|o|525|-5098|-44244
+Centro das Canas|o|631|-5091|-43636
+Bairro das Corujas|o|3562|-24129|-47629
+Bairro das Onças|o|3562|-24364|-47691
+Recanto das Traíras|o|3562|-24334|-47655
+Lagoa das Velhas|o|1253|-6763|-35370
+Lagoa das Velhas 2|o|1253|-6773|-35376
+Residencial Vila das Tulipas|o|3483|-22645|-47038
+Alto das Estrelas|o|3696|-22765|-46581
+Fazenda Lagoa das Pedras|o|1842|-10367|-40041
+Morro das Quinas|o|2333|-21638|-46344
+Alto das Palmeiras|o|646|-5475|-47382
+Lagoa das Pedras|o|1003|-3452|-39965
+Vila das Quebradeiras de Coco|o|433|-5541|-47586
+Vila das Crianças|o|1549|-7381|-37211
+Lagoa das Pipucas|o|1326|-7074|-35442
+Morro das Batatas|o|4772|-29425|-51312
+Lagoa das Baraúnas|o|2155|-13910|-41539
+Lagoa das Flores|o|1799|-10519|-36548
+Alto das Cruzes|o|2349|-22320|-45813
+Centro das Cuias|o|485|-4336|-45053
+Centro das Palmeiras|o|485|-4347|-45005
+Recanto das Aves|o|3463|-21511|-49680
+Sítio Lagoa das Balas|o|1499|-8693|-36344
+Lagoa das Pedras|o|1891|-14317|-40816
+Recanto das Pedras|o|5361|-18153|-48873
+Alto das Mangueiras|o|1718|-9260|-37980
+Parque das Águas|o|5391|-15775|-48653
+Bairro das Paineiras|o|3826|-23245|-45299
+Recanto das Capivaras|o|3920|-22799|-51283
+Lagoa das Malhadas|o|1794|-10339|-37511
+Recanto das Garças|o|2478|-20403|-46873
+Lagoa das Velhas|o|1949|-12920|-39537
+Bairro das Palmeiras|o|3629|-23421|-45292
+Bairro das Anhumas|o|3301|-23155|-49017
+Condomínio das Ameixas|o|2323|-22019|-44180
+Lagoa das Queimadas|o|699|-9198|-42933
+Lagoa das Palmeiras (Araújo)|o|2988|-19904|-42591
+Recanto das Pedras|o|2251|-20933|-45475
+Bairro das Pacas|o|3347|-24334|-49227
+Fazenda das Laranjeira|o|4871|-28401|-51341
+Morro das Pedras|o|4741|-29362|-49864

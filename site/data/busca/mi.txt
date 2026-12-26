@@ -1,0 +1,669 @@
+Vila Militar|b|3242|-22862|-43403|12956
+Milionários|b|2309|-19981|-44001|11188
+Minascaixa|b|2309|-19809|-43957|9262
+Miramar|b|1337|-7121|-34836|11483
+Miami / Riviera|b|3801|-23742|-46494|11660
+Nova Mirim|b|3726|-24023|-46500|15101
+Mirueira|b|1586|-7966|-34902|14938
+Minaslândia|b|2309|-19852|-43931|6379
+Minas Gerais|b|3067|-18863|-48266|9466
+São Miguel|b|4005|-25503|-49363|6689
+Miramar|b|2309|-19994|-44011|5267
+da Mina|b|3221|-22814|-43405|12758
+Miritiua|b|633|-2495|-44196|10404
+Miriambi|b|3247|-22822|-42988|6559
+Miguel Couto|b|3224|-22679|-43512|6831
+Fazenda dos Mineiros|b|3247|-22781|-43039|5881
+Mineirão|b|2309|-20025|-44027|4129
+Conjunto Minascaixa|b|2309|-19803|-43959|3916
+São Miguel|b|5004|-29764|-51160|8563
+Mirim|b|3726|-24031|-46493|6561
+Minas Brasil|b|2309|-19917|-43991|3392
+São Miguel|b|934|-3745|-38602|5946
+São Miguel|b|989|-7206|-39310|5648
+São Miguel|b|5079|-29769|-57085|7739
+Mirantes de Periperi|b|2162|-12873|-38466|2590
+São Miguel|b|3247|-22817|-43034|3558
+Miramar|b|3211|-22377|-41788|4927
+Miringuava|b|4261|-25616|-49175|4376
+Mina União|b|4385|-28687|-49441|5073
+São Miguel|b|941|-7226|-39396|5369
+Setor Militar|b|3654|-23520|-46808|2958
+Jardim dos Migrantes|b|11|-10878|-61966|5149
+Miguel de Castro Moreira|b|4949|-32045|-52120|4335
+Mina do Mato|b|4385|-28663|-49386|4048
+Jardim Mimas|b|3434|-23619|-46818|3659
+São Miguel|b|4032|-26078|-53080|4950
+São Miguel|b|1478|-8424|-37062|5044
+São Miguel|b|4451|-27828|-50289|3748
+São Miguel|b|4401|-27055|-50936|6192
+Miguel Teles de Mendonça|b|1778|-10712|-37417|3892
+Cidade Mineira Nova|b|4385|-28685|-49424|2980
+Alto São Miguel|b|1465|-7903|-34906|3841
+Mirante da Lagoa|b|3211|-22409|-41845|2657
+Mirante|b|1293|-7234|-35866|2142
+Miritizal|b|219|-1374|-48337|3224
+Morro do Milagre|b|3252|-22826|-42081|3226
+Michel|b|4385|-28689|-49373|2392
+Cidade Mineira Velha|b|4385|-28694|-49419|2349
+São Miguel|b|4709|-29983|-51638|4173
+Miniguaçu|b|4032|-26066|-53030|2738
+Mirandão|b|941|-7237|-39396|2462
+Fazenda Militar|b|3331|-23519|-46872|1749
+São Miguel|b|1543|-8395|-35063|2338
+Milanese|b|4385|-28697|-49386|1725
+Mina Brasil|b|4385|-28665|-49356|1685
+Minerlândia|b|3266|-22533|-44123|1474
+Vila Minaslândia|b|2309|-19859|-43928|684
+São Miguel|b|1990|-14764|-39059|1636
+Jardim Mituo|b|5309|-14604|-57477|1836
+Mirante das Agulhas|b|3237|-22488|-44489|1691
+Vila Militar/Vila Sumaia/Vila Nova Jardim Goiás|b|5508|-17312|-48277|2645
+Mina do Toco|b|4385|-28640|-49381|1181
+Missões|b|5042|-28820|-52500|2331
+Mirante|b|2309|-19833|-43917|496
+Miramar|b|169|-1408|-48490|578
+Mirititiua|b|633|-2550|-44074|975
+São Miguel / São Francisco|b|5508|-17299|-48273|1979
+São Miguel|b|4418|-27108|-49527|2050
+São Miguel|b|3203|-22799|-42900|873
+São Miguel|b|4730|-28639|-53599|1404
+Milani|b|5172|-19394|-54565|1717
+Vila Militar|b|4415|-27170|-51488|1813
+Mirim|b|4422|-28224|-48726|1293
+Mirtes|b|2309|-19843|-43884|326
+São Miguel|b|939|-3543|-40656|1684
+Milão|b|11|-10860|-61994|817
+São Miguel|b|4379|-27237|-52021|961
+Miquilina|b|1474|-8371|-35452|1600
+Nova Miritituba|b|208|-4299|-55948|748
+Jardim Da Mina/Alv.De Barra Bonita/Vila Real De Barra Bonita|b|3352|-22696|-48294|721
+Missões|b|4978|-29170|-54899|954
+Minas Gerais|b|5|-13131|-60548|1373
+Militar|b|16|-8787|-63907|405
+Miramar|b|697|-9074|-44352|1042
+Vila Miguel|b|4385|-28647|-49424|505
+São Miguel|b|4780|-29260|-51499|951
+Vila Militar|b|70|-9059|-68655|846
+Minas Novas|b|3048|-17860|-41534|560
+Mina|b|971|-4335|-40724|805
+Novo Milênio|b|1004|-7242|-39167|822
+Mirante da Serra|b|3237|-22486|-44502|527
+São Miguel|b|3202|-22829|-42219|898
+Mirandópolis|b|3234|-22411|-44268|1120
+Vila Militar|b|3654|-23528|-46808|274
+Miguel dos Anjos|b|1758|-11140|-37599|882
+Minas Gerais|b|2398|-18990|-46307|828
+Vila Minghini|b|3870|-23352|-47840|490
+São Miguel|b|3933|-25525|-49377|396
+Miguel de Sousa Martins|b|957|-4046|-38639|744
+São Miguel|b|5201|-16073|-57695|442
+Morro do Mirim|b|4422|-28247|-48697|514
+São Miguel|b|4737|-29586|-51119|631
+Mirante|b|3162|-19011|-40535|588
+Minuano|b|4788|-29372|-50881|542
+Mirandinha|b|1051|-4046|-40878|503
+Michelon|b|5007|-28949|-51078|674
+São Miguel|b|4926|-27321|-53056|771
+Vila Militar|b|3056|-21703|-45272|357
+São Miguel|b|3986|-25851|-52528|546
+Minuano|b|5080|-28519|-50936|365
+Das Missionárias|b|1001|-7320|-38941|480
+São Miguel|b|4977|-33518|-53345|429
+São Miguel|b|4859|-30138|-52036|630
+Minerlândia|b|3182|-22538|-44123|194
+Vila Militar|b|3560|-23228|-46870|125
+Militar|b|4611|-29807|-55801|217
+Vila Militar|b|5115|-22296|-53260|420
+Militar|b|3726|-24019|-46394|119
+Mini Parque Industrial|b|3936|-24407|-53503|204
+São Miguel|b|4700|-28260|-54015|320
+Militar|b|4730|-28625|-53617|153
+Minério|b|3259|-22726|-42731|183
+São Miguel|b|3263|-22096|-43826|104
+Miguel Saraiva|b|955|-6888|-39225|264
+Mirim|b|2630|-18990|-49477|76
+Mirandas|b|1051|-4039|-40876|67
+Loteamento Miguel Elias|b|3393|-21150|-49011|44
+Mirante do Lago|b|4637|-29374|-51513|50
+São Miguel|d|3829|-23492|-46445
+Miraporanga|d|3067|-19254|-48428
+Miralta|d|2743|-16532|-43903
+Mirambé|d|934|-3824|-38665
+São Miguel|d|4290|-24616|-53842
+Miracica|d|1531|-8958|-36618
+São Miguel dos Macacos|d|178|-1171|-50484
+Miragaia|d|3063|-21042|-43000
+São Miguel|d|1041|-5343|-39520
+Miguel Burnier|d|2782|-20435|-43773
+Mirasselvas|d|184|-1090|-46986
+Nova Milano|d|4768|-29275|-51338
+Mimoso|d|1588|-8401|-36898
+São Miguel do Pracuúba|d|226|-1535|-49493
+São Miguel|d|999|-7337|-38667
+São Miguel|d|4849|-28440|-52313
+São Miguel do Cambuí|d|4116|-23611|-51858
+Miraguaia|d|4981|-29841|-50674
+Mineirolândia|d|1027|-5525|-39600
+Minas do Mimoso|d|2198|-10278|-41412
+Missão Nova|d|1004|-7320|-39195
+Mil|d|230|-7729|-55207
+Mirandópolis|d|3041|-15853|-42011
+São Miguel da Serra|d|4515|-26373|-51079
+Miranga|d|2135|-12337|-38207
+Miranda|d|1025|-6289|-40582
+Miranda|d|1763|-10588|-37032
+Miguel Antônio|d|1013|-4742|-40635
+Mirim|d|4977|-33203|-53250
+São Miguel do Caparaó|d|3124|-20745|-41751
+Miragem|d|928|-7044|-39373
+Milton Belo|d|904|-4549|-38678
+Missi|d|974|-3622|-39823
+Milho Verde|d|3032|-18473|-43498
+São Miguel|d|935|-6583|-39231
+Mirador|d|4519|-27068|-49709
+Milagre|d|2742|-21306|-47013
+Mirorós|d|1977|-11439|-42317
+Mimoso|d|5302|-16273|-55800
+Minas do Espírito Santo|d|1863|-12055|-42137
+Missão de Aricobé|d|1843|-12065|-44463
+São Miguel|d|2295|-18169|-41384
+Mimoso|d|1378|-6627|-37515
+Missionário|d|2266|-21007|-43491
+Miraguaí do Norte|d|5311|-10365|-55029
+Miraluz|d|3631|-20942|-49690
+São Miguel|d|4708|-28062|-53136
+Mirante do Piquiri|d|3919|-24202|-53392
+Vila Milani|d|4552|-26475|-52526
+Nova Minda|d|2644|-15971|-44380
+Migrantinópolis|d|28|-11728|-62147
+São Miguel|d|5001|-27732|-51621
+Mingote|d|4755|-32119|-53386
+Mirantão|d|2320|-22253|-44495
+Minuano|d|4606|-31798|-54070
+Mirim|d|5038|-27377|-52074
+Mirim / Pé de Serra de São Francisco|p|1509|-8297|-35891
+Mingau|p|934|-3825|-38738
+Mingau 2|p|934|-3813|-38727
+Mil e Setecentos|p|539|-5238|-47512
+São Miguel|p|2137|-16447|-39168
+São Miguel|p|653|-5025|-42870
+São Miguel|p|4164|-25430|-48453
+Miritizal|p|57|-7682|-72640
+Mirolândia|p|826|-7012|-41591
+Mineiro|p|1103|-5580|-35492
+Comunidade Missões|p|131|-3375|-64655
+Milagres|p|2002|-12454|-40263
+Mirinzal das Brancas|p|476|-2834|-43097
+São Miguel|p|476|-2858|-43001
+Mimoso 1|p|1628|-7904|-35732
+Missão|p|1062|-6190|-40461
+Mirim|p|292|-1206|-46190
+Miranda|p|4553|-26335|-48659
+Mirante do Buriquinha|n|3824|-23111|-45921
+São Miguel de Baixo|p|977|-3755|-39535
+Vila do Mirinzal|p|162|-1090|-46537
+Mirilândia|p|5449|-15699|-49159
+São Miguel|p|599|-5176|-44383
+Miranda|p|2168|-11137|-39257
+São Miguel|p|1908|-10712|-39460
+São Miguel|p|808|-6838|-41935
+Mirador|p|972|-4571|-40714
+São Miguel|p|656|-5602|-44553
+Comunidade São Miguel do Miriti|p|121|-2042|-59602
+São Miguel|p|1321|-6987|-35830
+São Miguel|p|3364|-22842|-44930
+Mineiro|p|1664|-9797|-36303
+Mineração Emal Itaipu|p|5197|-15161|-56838
+Vila Miguel Gustavo|p|220|-3482|-52974
+São Miguel|p|1807|-10278|-36800
+São Miguel do Itaquerê|p|217|-704|-47543
+São Miguelzinho|p|4234|-24960|-54212
+São Miguel|p|535|-2904|-43566
+Mineirinho|p|457|-3704|-45964
+Mirixituba|i|264|-2960|-55224
+Sítio Minador|p|1570|-8896|-37499
+Miracema|p|1695|-9674|-36542
+São Miguel|p|2106|-11365|-38513
+Vila Miriti|p|31|-8684|-63003
+São Miguel|p|2971|-15899|-43931
+Vila Militar|n|3871|-23046|-45530
+Jardim Mimosa|n|3851|-23609|-46280
+Nova Minação|p|2110|-11552|-38293
+Mimoso|p|1805|-10775|-38198
+Minha Casa Minha Vida I|n|989|-7255|-39256
+Minha Casa Minha Vida II|n|989|-7254|-39257
+Minha Casa Minha Vida III|n|989|-7253|-39259
+Minha Casa Minha Vida IV|n|989|-7252|-39260
+São Miguel|p|580|-2730|-44996
+São Miguel|p|1038|-5885|-40709
+Comunidade São Miguel do Marajazinho|p|134|-2456|-57658
+Minas I|p|4420|-26939|-48845
+Mina Alegre|p|180|-1938|-46491
+Milho Branco|p|1604|-8502|-36557
+Mirador|p|1276|-7521|-36202
+Jardim Mirandola|n|3285|-22749|-47285
+São Miguel|p|463|-1557|-45039
+Mirante de Itapevi|n|3524|-23535|-46954
+São Miguel|p|267|-731|-47966
+Mirandas|p|2093|-11960|-40637
+Mimoso|p|1554|-8172|-36522
+Minação|p|1867|-11589|-39139
+Minuim|p|2164|-9835|-38078
+Mirandas 2|p|3771|-23551|-45809
+Mineirinho|p|3155|-21173|-41060
+São Miguel|p|1126|-5609|-36804
+Milagres|p|1863|-12030|-41998
+Miranda|p|1236|-5712|-37430
+Vila Minas Gerais|p|1220|-5209|-36996
+Morro do Miriqui|i|1990|-14785|-39108
+Mijada da Veia|p|1612|-8790|-35895
+Mirapé|i|2137|-16374|-39022
+Vila Mirim|p|4727|-27494|-54113
+São Miguel|q|151|-1622|-48807
+Mimoso|p|627|-6219|-43152
+Sítio Milagre|p|896|-3606|-40588
+São Miguel|q|501|-4642|-42913
+Mimoso|q|501|-5034|-43505
+Miguel Velho|q|1834|-12143|-38447
+Mineiro|p|2129|-13756|-39350
+Vila Miguel|p|5173|-23900|-54890
+Mina / Portal da Barra|n|3352|-22709|-48262
+Minador do Lúcio|p|1661|-9399|-36926
+Mineiro|p|983|-5680|-38488
+Centro do Militão|p|538|-4561|-44807
+Misai|i|158|-4442|-52644
+São Miguel|i|158|-4822|-52799
+Miritituba|n|208|-4296|-55958
+Minador|p|677|-9110|-43018
+São Miguel|p|487|-4215|-45650
+Mirandas|n|3870|-23386|-47760
+Condomínio Miguelão|n|2763|-20120|-43965
+Mina de Gesso|q|508|-4864|-44055
+Minhoca|p|1665|-10032|-36716
+Mineiro|p|2013|-13847|-39698
+Mirante do Mantiqueira|n|3587|-23269|-46617
+Minador|q|1969|-14317|-42983
+Miranda|q|593|-2578|-45110
+Miliano Rodrigues|i|475|-5659|-45479
+Mireli Pompeu|i|475|-5707|-45229
+Micaela|i|475|-5704|-45299
+Missão de Sai|n|2196|-10521|-40232
+Condomínio Mirim Açu|n|3492|-23624|-47238
+São Miguel|p|776|-10320|-44118
+Minas de Inhandjara|n|3540|-23135|-47017
+Mirim|i|533|-5881|-45887
+Mirindiba|i|533|-5918|-45604
+Miguel Pereira|n|1045|-5047|-38049
+São Miguel do Dururuá|i|93|-3886|-62991
+São Miguel do Dururuá / São José do Dururá|i|93|-3920|-63030
+Missão Tiriyó|i|234|2233|-55961
+Missão Velha|i|234|2221|-55961
+Chácaras Miracatu|n|3622|-22912|-47269
+São Miguel|p|859|-6838|-41934
+Minas|i|1588|-8353|-36788
+Miroró|q|749|-6659|-42876
+Mirandópolis|p|5474|-16096|-50126
+Militoa|p|642|-5075|-44970
+Residencial Milton Amorim|n|541|-3370|-44355
+Mirim|q|541|-3409|-44088
+Mimosa dos Marinhos|p|411|-12251|-46668
+Comunidade São Miguel|i|112|-5869|-61576
+Miriti Verde|i|112|-5856|-61284
+Comunidade São Miguel|i|125|-53|-67163
+Micura|i|125|168|-69130
+Miguel Quirino|i|125|-116|-67083
+Mirim|i|125|980|-67493
+Miriti|i|125|1251|-68832
+Miuá de Camanaus|i|125|-153|-66871
+São Miguel|i|125|84|-69674
+São Miguel (Rio Papuri)|i|125|543|-70005
+Milhã|p|878|-7920|-42406
+de São Miguel do Guamá|q|276|-1527|-47845
+Miguel Russo|n|3692|-23825|-47455
+Mina Grande|i|1494|-8638|-37281
+São Miguel|q|662|-3148|-45100
+Miguel Rodrigues|p|2484|-20461|-43266
+São Miguel|p|1201|-5165|-35937
+Mininawa|i|71|-8314|-71672
+Miguel|i|80|-3790|-59153
+Miguel / Ferro Quente|i|80|-3778|-59137
+Miuá|i|80|-3841|-59194
+São Miguel|q|661|-3519|-43982
+Minador/Angico 1|q|1470|-8999|-37022
+Minador/Angico 2|q|1470|-8994|-37012
+Comunidade São Miguel|i|83|-4369|-69973
+Mimoso|q|1520|-7939|-37623
+Miranda|q|608|-2925|-44250
+São Miguel|q|608|-3000|-44239
+Miritiba|q|616|-3132|-44302
+Miranda|i|460|-5128|-46226
+Mirapé|i|2139|-17072|-39212
+Miritizal|q|193|-1643|-50181
+Missão Velha|i|1944|-8544|-39363
+Fazenda São Miguel|i|1944|-8534|-39381
+Micaela|i|87|-4157|-59205
+do Miracaoera|i|87|-4195|-58965
+Vila Miquilles|i|82|-3278|-57060
+Mirueira Pataxó - Serra da Candonga|i|2561|-18877|-42942
+Lagoa Mirim|q|589|-3307|-45278
+São Miguel do Povoado Querés|q|589|-3242|-45224
+Assentamento São Miguel|i|1496|-8550|-39276
+Minadouro 2|q|5272|-16078|-56568
+Mituaçu|q|1303|-7234|-34865
+Minador|q|1014|-5528|-40886
+Miranda|q|2890|-15891|-42741
+Comunidade Minerua|i|97|-2663|-65991
+Comunidade Mineruazinho|i|97|-2908|-66154
+Minhocoçu|i|210|-8877|-57372
+Missão São Francisco|i|210|-7565|-57736
+Missão Velha|i|210|-7546|-57670
+Mineiro|i|5195|-10688|-60325
+Minério|q|2076|-14139|-39142
+Miratú / Muratú|i|279|-3516|-51810
+Mirante dos Rios / Três Rios|n|3423|-22599|-48311
+Milikowaxi do Geladeira Uxiu|i|137|2723|-62631
+Minautheri|i|137|2519|-63885
+São Miguel|i|146|4518|-61009
+São Miguel do Rio Maracá|q|304|-229|-51609
+Miguel Vieira dos Santos|n|3722|-22828|-45291
+Chácara São Miguel II|n|3742|-22196|-51293
+Milpyan|i|120|-7632|-67026
+Mipiri|i|120|-7667|-66947
+Mira Lago|n|3669|-23376|-48994
+Mina Fluorita|n|4477|-28617|-49257
+Mirindiba|i|363|-12647|-50647
+Miguel Chico|q|2212|-13626|-39284
+Mirante do Tietê|n|3359|-21114|-50214
+Mimbó|q|675|-6413|-42799
+Comunidade dos Miguelenos|i|45|-12294|-63398
+Miramar|i|544|-5527|-45594
+Mirian|i|544|-5717|-45556
+Nova Missão|i|544|-5515|-45570
+Milagre / Monte Claro|i|145|3540|-60069
+Milho Verde|q|1921|-11213|-42029
+Milho|i|150|4675|-60247
+São Miguel das Passagens - dos Correa|q|494|-3358|-45133
+Mirituba|i|117|-1987|-61290
+Mimoso|n|2191|-11658|-38486
+São Miguel|i|5202|-14495|-53035
+Miratu|i|133|-3021|-65181
+Miratu Braga|i|133|-3002|-65169
+Milho Verde|q|2140|-11214|-42028
+São Miguel|q|4947|-29742|-53363
+Miranda 1|l|3067|-19057|-47986
+Miranda 2|l|3067|-19060|-47975
+Miranda 2000|l|3067|-18957|-48021
+Miranda 3|l|3067|-18938|-48017
+Miranda 4|l|3067|-19055|-47954
+Miranda 5|l|3067|-18972|-48015
+Mirante do Miranda|l|3067|-19061|-47989
+Milagre|i|540|-5388|-45860
+Missão Pohoroa|i|123|571|-65248
+Missão Salesiana Marauia|i|123|452|-65072
+São Miguel|n|1895|-11035|-40211
+São Miguel|n|4364|-26166|-49220
+São Miguel da Aldeia|q|2421|-15298|-45625
+Mingu|i|1507|-8364|-38685
+Mingu de Baixo|i|1507|-8379|-38679
+Milagres|i|1507|-8343|-38744
+Mirandela|i|1859|-10660|-38632
+Mirinzal da Julita|q|468|-2944|-44135
+Mirinzal|q|600|-3141|-44032
+São Miguel|q|600|-2982|-44130
+Loteamento Mineiro / Mussupapa / Terra Nova|n|3853|-20973|-49007
+Fazenda Minerva|q|1856|-14385|-39515
+Miramar|n|5052|-29615|-49932
+Mimoso|q|326|-12937|-46937
+Mimoso|q|647|-1851|-45119
+Nova Mina|i|60|-9261|-72035
+da Missão|i|4945|-27496|-53629
+São Miguel|i|1261|-6690|-34951
+Mirassol|i|5226|-12984|-53233
+Comunidade Miriti|i|105|-1991|-66017
+Misericordia|q|2420|-17090|-42542
+Fazenda Milagrosa|i|2119|-15406|-39729
+Mina|n|2787|-20405|-45680
+Mirassol|i|444|-9532|-48109
+Miguel Wawruk|n|4638|-27515|-52449
+Minas Gerais|i|68|-9450|-70509
+São Miguel|q|503|-2197|-44884
+São Miguel|n|4811|-27837|-54167
+Mirante da Serra|n|2649|-19160|-43979
+São Miguel do Macacoari|q|301|541|-50761
+São Miguel|a|1103|-5474|-35366
+Vila Miloca|q|4834|-29240|-52759
+São Miguel|q|472|-2783|-44691
+Santa Mina|i|5254|-14565|-52328
+Loteamento Mirante do Rio Jacaré|n|3518|-21923|-48862
+Lagoa do Mineiro|a|899|-3086|-39788
+Milton Santos|a|1653|-9531|-36172
+Minguaú|o|934|-3820|-38745
+Minguaú I|o|934|-3819|-38720
+Minguaú II|o|934|-3830|-38732
+Mimoso 4|l|1483|-8159|-36511
+Miragem|a|3121|-18428|-40788
+Mirapeua|l|246|-1949|-51120
+Milagres|a|870|-5605|-40916
+Minerasul|u|270|-6565|-51268
+Miranda|o|501|-4953|-43540
+São Miguel I|o|501|-4587|-42880
+Vila Militar do Depósito de Munição do Exército|l|3225|-22654|-43717
+Milagres|o|1834|-12173|-38331
+Mina Barra Verde|u|1108|-6330|-36549
+Mina do Brejuí|u|1108|-6320|-36547
+Núcleo Milano|u|1609|-9012|-39984
+Minador|a|630|-6621|-47052
+Mineiros|o|3177|-22791|-42441
+São Miguel|u|157|-902|-52733
+São Miguel|o|3164|-18809|-39805
+Vila São Miguel|a|405|-11595|-48529
+Milagres|l|793|-4302|-42620
+Minas d`Água|o|1817|-11003|-37118
+Mina do Calaba|o|2176|-13079|-39173
+Mina do Sapé|o|2176|-13025|-39182
+Sítio Mina do Sope|o|2176|-13032|-39187
+Mirador|o|1543|-8398|-35085
+São Miguel de Crispim|l|218|-1027|-47744
+São Miguel Cachoeirinha|o|4168|-26155|-52573
+Bairro dos Mineiros|l|3516|-23406|-49181
+Sítio Miracema 2|l|1695|-9680|-36537
+São Miguel|o|1477|-7631|-40454
+São Miguel dos Flores|o|475|-5297|-44882
+São Miguel|o|3256|-22683|-43684
+Mineração|o|4666|-30460|-52962
+Comunidade Mirini|o|131|-3441|-64507
+Comunidade Miriti|o|131|-3650|-64555
+Missão do Sahy|o|2196|-10499|-40253
+Vila Mirindiba|o|893|-2944|-39984
+Vila Mirindiba I|o|893|-2952|-40013
+Vila Mirindiba II|o|893|-2951|-40015
+Vila Mirindiba III|o|893|-2948|-40015
+Vila Mirindiba IV|o|893|-2912|-39978
+Vila Mirindiba V|o|893|-2913|-39975
+Mirim|o|476|-2899|-42897
+Mirinzal dos Reis|o|476|-3007|-42805
+Mimoso 2|o|1628|-7908|-35738
+Mimoso 3|o|1628|-7900|-35735
+Sítio Mimoso|o|1628|-7910|-35733
+Miranga|o|1770|-11289|-37401
+Miranguinha|o|1770|-11292|-37393
+Mineradora Britamazon|u|81|-1405|-61766
+Mineração Rio Norte|u|81|-1557|-61566
+Miguel|o|1602|-8039|-39191
+Milho Branco|o|1588|-8505|-36560
+Lagoa do Milho|o|1485|-8214|-35813
+Lagoa dos Milhomes|o|966|-6261|-38608
+Mineiro II|o|966|-6545|-38916
+Miradinha|o|1065|-3395|-39314
+Fazenda Miranda|o|2669|-20122|-45450
+Fazenda Milhã|o|3386|-23042|-47475
+Alto do Mira|o|1852|-11208|-39044
+São Miguel|o|1051|-3995|-40855
+São Miguel I|o|1051|-3992|-40862
+São Miguel II|o|1051|-3990|-40858
+São Miguel|o|1919|-12375|-38430
+Assentamento Mimosos|o|686|-4150|-42377
+Michellin Vila I|u|5235|-17550|-55101
+Mirador 1|o|1636|-7488|-35380
+Mirador 2|o|1636|-7488|-35378
+Comunidade do Miguel|o|80|-3779|-59137
+Lagoa do Mineiro|o|980|-3032|-39766
+Mineiro|o|958|-4194|-40784
+Mirinduba|o|899|-3057|-39683
+Mirinduba I|o|899|-3056|-39681
+Miguel José|o|1795|-10233|-37510
+São Miguel|o|4263|-25945|-50378
+Assentamento São Miguel|o|1609|-8689|-39976
+Mirante|o|745|-3818|-42296
+Miranda|o|510|-5991|-44461
+Mina de Ferro|o|4220|-25204|-49281
+Mina do Encaibro|o|2198|-9528|-41114
+Miranda|o|1029|-3745|-39194
+Miranda I|o|1029|-3746|-39191
+Miranda II|o|1029|-3747|-39187
+Comunidade Midouro|o|86|-8804|-68744
+Miramar|o|657|-1516|-45359
+Milhã|o|972|-4503|-40866
+Mirador II|o|972|-4581|-40707
+Miradouro|o|5514|-14109|-46403
+Mirante|o|3041|-15833|-42186
+São Miguel|o|1024|-3417|-39219
+Milho Verde|o|1523|-7551|-39753
+Milagre|o|564|-5593|-43203
+Mirante do Lago - Rio Bagagem|o|5480|-14390|-48124
+Mirinzal|o|513|-1328|-44959
+Milagre|o|1639|-7803|-40247
+Sítio dos Miúdos|o|1639|-7661|-40321
+Miroro|o|1923|-10548|-38562
+Miguel Lopes|o|2426|-20412|-44698
+Mingu|o|2515|-14958|-42805
+São Miguel|o|2358|-22640|-46077
+Fazenda São Miguel|o|2165|-16279|-39119
+Mineiro|o|1345|-7143|-35822
+Mirandas|o|2946|-20128|-45457
+Bairro dos Mimis|o|3699|-23061|-46327
+São Miguel|o|1469|-8561|-35476
+Povoado São Miguel|o|457|-3647|-45732
+Lagoa do Miguel|o|923|-6941|-40210
+Sítio Minhocas|o|1031|-4086|-38340
+Sítio Miracema|o|1695|-9676|-36532
+Miranda|o|974|-3699|-39698
+Bairro Mineiros|o|3296|-24546|-48897
+Condomínio Mirrage Náutico Club|o|2397|-20293|-44725
+São Miguel dos Barreiros|o|3291|-23506|-48275
+Fazenda São Miguel|o|1931|-11774|-37569
+Minhuns|o|1751|-9409|-36193
+Mimoso|o|3373|-21243|-47272
+Residencial Mirante das Águas|o|3373|-21257|-47265
+Sítio Minador|o|910|-6920|-38793
+Sítio Minador I|o|910|-6920|-38794
+Sítio São Miguel|o|910|-7017|-39116
+Condomínio Mirante do Tietê|o|3495|-22511|-48612
+Minação do Cedro|o|2110|-11379|-38281
+Mimoso|o|606|-7291|-46442
+Miriam|o|2577|-19401|-46776
+Povoado Milindrosa|o|594|-3932|-45194
+Mirante|o|2216|-11521|-38926
+Minério|o|2634|-19433|-43626
+São Miguel|o|3061|-17235|-42780
+São Miguel I|o|1038|-5885|-40709
+Mirasol|o|721|-5413|-41719
+Miranda|o|2385|-17286|-41348
+Mirador|o|1259|-7518|-35731
+Minas|o|4420|-26953|-48826
+Mirinzal|o|572|-2876|-43793
+Assentamento Miguel Bernardo 1 - Floresta de Baixo|o|1583|-8253|-40041
+Miguel Bernardo - Floresta|o|1583|-8224|-40010
+Milagres|o|1058|-5976|-39090
+Miroró|o|581|-6318|-43906
+Mitra|o|3603|-24348|-47384
+Missões|o|355|-11548|-46802
+Miranda|o|1069|-3738|-39450
+Miranda I|o|1069|-3741|-39442
+Milhans|o|1047|-7182|-40321
+Milhans I|o|1047|-7172|-40283
+Milagres|o|1810|-10505|-37399
+Sítio Milagre|o|1255|-6489|-35869
+Sítio Mirim 1|o|1621|-7622|-35485
+Sítio Mirim 2|o|1621|-7622|-35483
+Sítio Mirim 3|o|1621|-7621|-35476
+Mimoso Velho|o|2191|-11644|-38464
+São Miguel|o|505|-2348|-46293
+Mimoso 1|o|1554|-8168|-36519
+Mimoso 2|o|1554|-8149|-36508
+Mimoso 3|o|1554|-8157|-36513
+Mine|o|1559|-8758|-36363
+Mirante|o|1928|-12825|-39200
+Mirandas|o|3771|-23557|-45818
+Mirim|o|511|-3775|-44848
+São Miguel Novo|o|4947|-29725|-53386
+Mil e Quinhentos|o|1983|-12445|-42136
+Sítio São Miguel|o|1357|-7179|-35766
+Fazenda Miracema|o|2042|-14023|-39833
+Mil e Um|o|2152|-11052|-38513
+Sítio Mineiro|o|1455|-7200|-36939
+Milagre|o|1857|-12701|-44497
+São Miguel|o|440|-12404|-46728
+Minador|o|895|-6668|-40149
+Mineiros|o|3939|-25518|-49641
+Bairro Miraí|o|2730|-21077|-42631
+Miragem|o|2241|-11821|-43811
+Michelin|o|1988|-13819|-39172
+Mingau|o|1880|-13101|-39722
+São Miguel|o|366|-7915|-47304
+São Miguel|o|4732|-29594|-51996
+Miranda|o|2359|-21889|-45282
+Mimoso II|o|627|-6224|-43148
+Miranda|o|907|-4369|-39046
+Miruiras|o|590|-2562|-44881
+São Miguel|o|2431|-21102|-46154
+Vila Mineiro|o|983|-5652|-38486
+Fazenda Mirabela|o|2018|-14982|-39568
+Fazenda Misteriosa|o|2193|-10965|-40441
+Minador|o|718|-9305|-43334
+Centro dos Mineiros|o|663|-5230|-47974
+Migliavacca|o|4698|-28621|-51870
+Milagrosa|o|2119|-15406|-39724
+Novo Milagres|o|566|-3536|-42642
+Mirante|o|2248|-19045|-42561
+Mirassol|o|2248|-18985|-42563
+Alto Miro|o|1367|-7526|-35511
+Milhão|o|2533|-19918|-44494
+Milhã|o|753|-7231|-41233
+Minerópolis|o|321|-12846|-49928
+Condomínio Mina Encantada|o|5442|-15776|-50888
+Mirandas|o|2481|-20720|-44341
+Assentamento São Miguel I|o|975|-4732|-37779
+São Miguel|o|975|-4732|-37779
+Mirandas|o|2329|-20260|-44144
+Mirandas|o|3054|-22685|-46411
+Miraima|o|704|-5115|-41406
+Fazenda Minador|o|2065|-9078|-39097
+Comunidade dos Miguel|o|2590|-19552|-41989
+Mirante|o|1426|-6935|-38221
+Bairro dos Mira|o|3549|-23234|-45686
+Milagres|o|945|-5987|-38258
+Milhas|o|1020|-3970|-40720
+Milhãs I|o|1020|-3971|-40723
+Milhãs II|o|1020|-3978|-40727
+São Miguel|o|3949|-24876|-51562
+São Miguel|o|698|-3151|-41582
+Assentamento Milhã|o|755|-7269|-41211
+Sítio Miguel|o|1386|-6827|-35547
+Sítio Miguel 2|o|1386|-6831|-35543
+Comunidade Vila Mirtis|o|2975|-18768|-41096
+São Miguel|o|2778|-20409|-42772
+Miranda|o|3011|-18787|-42437
+Minador|o|1542|-7718|-37398
+Mimoso|o|2643|-20158|-45494
+Milagre|o|887|-6527|-42229
+Lagoa da Mira|o|777|-9240|-43188
+São Miguelin|o|2741|-16914|-41214
+Assentamento Mirante|o|690|-8093|-41812
+Mirindiba|o|685|-6532|-42094
+Sítio Minhuns|o|1390|-6349|-38485
+Loteamento Migliano 1|o|2926|-22017|-43202
+Mineração Oriente|o|18|-9620|-62709
+Miramar|o|1373|-6990|-36250
+Mingu|o|2709|-22402|-45170

@@ -1,0 +1,714 @@
+Córrego Grande|b|4398|-27601|-48506|12723
+Córrego do Jenipapo|b|1596|-8003|-34937|8086
+Córrego Novo|b|2600|-19466|-42589|3032
+Córrego Dantas|b|3223|-22272|-42580|1889
+Córrego Caçador|b|3049|-19560|-42653|1474
+Córrego Alto|b|2456|-19477|-42620|1223
+Córrego dos Rodrigues|b|903|-4562|-37737|959
+Córrego das Pedras|b|2762|-19773|-43010|1009
+Córrego do Fubá|b|2470|-20391|-44332|82
+Córrego dos Melquíades|d|2558|-18827|-42223
+Córregos do Bernardo|d|2558|-18806|-42159
+Córrego do Ouro|d|3211|-22258|-41978
+Córrego dos Monos|d|3112|-20870|-41207
+Córrego Rico|d|5509|-15173|-47771
+Córrego do Barro|d|2794|-19729|-44490
+Córrego dos Fernandes|d|903|-4580|-37875
+Córrego Rico|d|3543|-21291|-48265
+Córrego Fundo|d|1065|-3361|-39356
+Córrego do Ouro|d|2369|-21369|-45779
+Córregos|d|2435|-18885|-43501
+Córrego|d|914|-4297|-38571
+Córrego Januário|d|2595|-19585|-42073
+Córrego da Prata|d|3194|-21865|-42485
+Córrego de São Mateus|d|1133|-6100|-35548
+Córrego Dantas do Suaçuí|d|2995|-18239|-42532
+Córrego da Onça|p|5569|-15972|-47963
+Córrego do Arrozal|p|5569|-15647|-47733
+Córrego do Alexandre|p|934|-3690|-38732
+Córrego Falso|p|2490|-20046|-44993
+Córrego do Bebedouro|p|3112|-20871|-41225
+Córrego d'Antas|p|2848|-21735|-46604
+Córrego Novo|p|450|-4769|-47055
+Córrego da Chica|p|3207|-21328|-41670
+Córrego d'Água|p|3105|-19714|-40278
+Córrego|p|967|-6320|-39260
+Córrego da Nica|p|903|-4546|-37725
+Córrego do Retiro|p|903|-4610|-37657
+Córrego da Catita|p|1045|-4935|-37927
+Córrego das Varas|p|893|-2939|-40122
+Córrego de Ana Veríssimo|p|893|-2884|-40034
+Córrego da Ramada|p|1065|-3309|-39348
+Córregos dos Furtado|p|1065|-3311|-39324
+Córrego do Pântano|p|918|-4234|-38161
+Córrego do Sal|p|918|-4344|-37942
+Córrego dos Moreira|p|918|-4289|-38128
+Córrego do Molha Gibão|p|2194|-12509|-41714
+Córrego da Volta|p|980|-3068|-39890
+Córrego de Pedras|p|1993|-13940|-39737
+Córrego do Ouro|p|2319|-21202|-45607
+Sítio Córrego|p|1084|-5662|-37877
+Córrego do Machado|p|985|-4908|-37783
+Córrego do Machado 3|p|985|-4913|-37786
+Córrego da Forquilha|p|988|-2888|-40491
+Córrego da Forquilha I|p|988|-2892|-40521
+Córrego do Facó|p|1015|-4568|-38629
+Bairro Córrego Fria|p|3296|-24460|-48930
+Córrego da Onça|p|3399|-22557|-47742
+Condomínio Residencial Córrego Azul|n|3298|-21090|-50562
+Córregos dos Monos|n|3112|-20849|-41200
+Córregos dos Monos II|n|3112|-20862|-41193
+Córrego do Matos|p|956|-3894|-40337
+Córrego|p|1123|-4948|-37191
+Córrego do Açude|q|3048|-17974|-41279
+Córrego do Tapa|q|3164|-18655|-39973
+Córrego Seco|q|3164|-18662|-40243
+Córrego Grande|q|3164|-18711|-40071
+Córrego Mata Sede|q|3164|-18725|-39869
+Córrego Santaninha|q|3164|-18582|-40140
+Córrego São Domingos|q|3164|-18717|-39880
+Córrego do Chiado|q|3164|-18728|-39857
+Córrego do Macuco|q|3164|-18722|-39856
+Córrego do Inhambu|q|5446|-18397|-49244
+Córrego Fundo|p|3210|-21262|-42142
+Córrego do Ouro|i|3105|-19811|-40063
+Córrego do Soldado|n|2626|-20188|-44561
+Córrego Feio|n|2805|-18831|-46921
+Córrego|p|781|-4374|-41569
+Córrego São João|p|2678|-21321|-42448
+Córrego|p|698|-3253|-41639
+Córrego das Ubaranas|q|903|-4611|-37667
+Córrego das Ubaranas 2|q|903|-4612|-37675
+Córrego das Ubaranas 3|q|903|-4615|-37680
+Córrego das Ubaranas 4|q|903|-4617|-37686
+Córrego das Pedras|n|3444|-20298|-50202
+Córrego João Pereira|i|893|-3117|-40004
+Córrego dos Iús|q|893|-2830|-40358
+Córrego dos Lús|q|893|-2834|-40347
+Córrego dos Peixes|n|3333|-20923|-47567
+Córrego das Corujas|l|5569|-15832|-48176
+Córrego do Atoleiro|l|5569|-15622|-47625
+Córrego do Bação|n|2606|-20283|-43829
+Córrego do Meio|i|5175|-20871|-55176
+Córrego Seco/Cruzeiro|i|5111|-20353|-55705
+Córrego do Feijão|n|2340|-20136|-44109
+Córrego do Narciso do Meio|q|2280|-16946|-41987
+Córrego Fundo|q|2612|-17925|-43011
+Córrego dos Iús|q|943|-2869|-40333
+Córrego do Sossego|q|3124|-20699|-41640
+Córrego do Alexandre|q|3116|-18597|-39767
+Córrego do Macuco|q|3116|-18513|-39929
+Córrego do Sertão|q|3116|-18426|-39937
+Córrego Grande|q|3116|-18535|-39767
+Córrego da Angélica|q|3116|-18589|-39766
+Córrego do Felipe|q|3116|-18464|-39764
+Córrego Rodrigues|n|3167|-19060|-40230
+Córrego do Urubu|n|988|-2871|-40464
+Jardim Córrego Bonito|n|3803|-22625|-46914
+Córrego Maria Pinto|q|2726|-17135|-42625
+Córrego do Cedro|i|1896|-15320|-39608
+Córrego Frio|n|2512|-20842|-42678
+Córrego da Velha|n|2691|-19801|-45720
+Loteamento Córrego das Pedras|n|2762|-19775|-43010
+Córrego Boa Sorte|i|2876|-19245|-41280
+Córrego das Almas|q|2838|-20621|-43252
+Córrego Grande|i|5302|-16595|-55213
+Córrego da Mata|i|5202|-14204|-53350
+Córregos dos Patos|i|5202|-14522|-53196
+Córrego Quilombo|q|2979|-18561|-42851
+Córrego Barreiro|o|5569|-15984|-48119
+Córrego da Colmeia|o|5569|-15912|-47692
+Córrego do Ouro|o|5569|-15513|-47922
+Córrego da Fonte|q|2903|-18705|-43153
+Córrego Carneiro|q|2295|-18019|-41253
+Córrego de Ouro|i|5165|-20679|-56948
+Córrego dos Mulatos|n|2517|-22425|-45977
+Córrego Fundo|n|2307|-19842|-43075
+Córrego do Rocha|q|2312|-16950|-42459
+Córrego de Santa Rita|q|2420|-17063|-42614
+Córrego do Rocha|q|2420|-17028|-42505
+Córrego da Misericórdia|q|2420|-17052|-42537
+Córrego das Almas|q|2420|-17090|-42618
+Córrego do Cuba|q|2420|-17062|-42588
+Córrego do Pedro|q|2420|-17176|-42349
+Córrego Simeão|q|2248|-19018|-42334
+Córrego do Julho|q|2248|-19058|-42586
+Córrego do Monjolo|q|2248|-18952|-42431
+Córrego do Meio|q|2807|-20811|-42959
+Loteamento Córrego da Conceição|n|5385|-16993|-49769
+Córrego Capão|q|2274|-17674|-42317
+Córrego do Capão|q|2274|-17730|-42269
+Córrego do Engenho|q|2274|-17689|-42318
+Córrego do Inhambu|q|5367|-18497|-49689
+Córrego Fundo|q|1827|-13183|-41671
+Córrego Santana|q|2412|-17377|-41390
+Residencial Córrego do Jacu|n|3779|-20019|-50793
+Córrego das Moças|q|3913|-24721|-48821
+Córrego do Franco|q|3913|-24797|-48552
+Córrego da Posse|q|2646|-17266|-42099
+Córrego da Roca|q|2646|-17182|-42145
+Córrego do Barreiro|q|2646|-17265|-42124
+Córrego dos Macacos|q|2646|-17268|-42102
+Córrego Carneiro|q|2783|-17999|-41263
+Córrego Santana|q|2886|-20912|-43428
+Córrego dos Anjos|q|2886|-20803|-43528
+Córrego Amarelo|q|3118|-20614|-41704
+Córrego Cachoeira|q|2496|-18796|-43257
+Córrego da Foice|n|2555|-22649|-45750
+Córrego Fundo|q|337|-10856|-48651
+Córrego Frio|q|2808|-18383|-42818
+Córrego Carvalho - Fazenda Sete Lagoas|n|5421|-18446|-50076
+Córrego do Boi|n|3295|-20541|-50918
+Córrego Fundo|q|2713|-18478|-43021
+Córrego do Pezinho|i|2360|-18225|-41672
+Córrego Fundo|o|3191|-21916|-41076
+Córrego do Alexandre I|o|934|-3696|-38736
+Córrego do Quinxinxé|a|904|-4621|-38647
+Córrego Fundo|o|4261|-25734|-49119
+Córrego de Cana Brava|l|1152|-5988|-35414
+Córrego Bernardo 4|o|2558|-18841|-42218
+Córrego dos Caetanos|o|2558|-18789|-42245
+Chácaras Córrego do Paiol|o|2490|-20203|-44854
+Chácaras Córrego do Pari|o|2490|-20195|-44889
+Chácaras Fazenda Córrego Sujo e Barra|o|2490|-20096|-44888
+Córrego do Paiol|o|2490|-20196|-44868
+Córrego Cachoeira|o|2848|-21693|-46544
+Córrego da Tapera|o|2848|-21785|-46430
+Chácaras Córrego Capoeira|o|5555|-16686|-49446
+Chácaras Córrego Taboca|o|5555|-16679|-49664
+Córrego Mutum|o|3048|-17485|-41491
+Córrego Novo|o|3048|-17583|-41359
+Córrego do Arrozal|o|3048|-17937|-41529
+Córrego da Mata Fresca I|o|978|-3138|-39531
+Córrego dos Cajueiros|o|978|-3312|-39546
+Córrego Japira|o|3164|-18580|-40268
+Córrego da Areia|o|3164|-18793|-40079
+Córrego da Úrsula|o|3164|-18710|-40140
+Córrego do Piqui|o|3164|-18888|-39928
+Córrego Santana|o|3115|-19593|-40614
+Córrego do Vinho|a|1981|-17691|-39911
+Córrego Fundo|o|3915|-25261|-49400
+Córrego do Machado 2|l|985|-4902|-37786
+Córrego do Retiro|o|2287|-19560|-47008
+Córrego dos Bastos|o|2287|-19679|-46848
+Córrego do Meio|o|2604|-19705|-43213
+Córrego Olhos d'Água|o|2768|-19793|-44942
+Córrego Alegre|o|3063|-21147|-42899
+Córrego Santo Anastácio|o|3063|-21067|-42931
+Córrego do Mosquito|o|2630|-18784|-49727
+Córrego Fundo|o|3657|-22872|-49871
+Córrego Alegre|o|3105|-19691|-40294
+Córrego do Bom Jesus|o|3105|-19599|-40053
+Córrego das Pedras|o|2794|-19778|-44635
+Córrego do Angico|o|2794|-19790|-44619
+Sítio Córrego|o|967|-6406|-39335
+Sítio Córrego I|o|967|-6406|-39337
+Córrego Barra Alegre|o|2698|-20097|-42188
+Córrego Boa Vista|o|2698|-20022|-42166
+Córrego Santa Catarina|o|2698|-20059|-42190
+Córrego São Francisco|o|2698|-20328|-42090
+Córrego da Raiz|o|2698|-20344|-42095
+Córrego das Pedreiras|o|2698|-20246|-42189
+Córrego do Facão|o|2698|-20104|-42176
+Córrego dos Hottes|o|2698|-20363|-42065
+Córrego do Pescador|o|2973|-21302|-44552
+Comunidade Córrego Cachoeira Alegre|o|2389|-19909|-42212
+Córrego dos Dias|o|2389|-19722|-41939
+Córrego Valentin|o|5418|-16427|-49406
+Córrego das Quintas|o|961|-4130|-38434
+Córrego Fundo|o|3087|-20714|-42902
+Córrego dos Nobres|o|3087|-20738|-42924
+Córrego da Inveja|o|903|-4508|-37808
+Córrego da Inveja I|o|903|-4510|-37799
+Córrego da Inveja II|o|903|-4511|-37800
+Córrego da Inveja III|o|903|-4513|-37793
+Córrego da Inveja IV|o|903|-4511|-37796
+Córrego do Algodão|o|903|-4584|-37958
+Córrego do Gondim|o|903|-4675|-37780
+Córrego da Lage|a|3146|-18030|-40638
+Córrego Fundo|a|387|-10560|-48240
+Córrego da Catita I|o|1045|-4952|-37926
+Córrego da Catita II|o|1045|-4933|-37929
+Córrego da Catita III|o|1045|-4950|-37928
+Córrego do Cocho|o|3525|-22494|-46777
+Loteamento Córrego São João|o|414|-10413|-48373
+Correguinho do Augustinho|o|893|-2928|-40067
+Correguinho do Augustinho I|o|893|-2932|-40065
+Correguinho do Augustinho II|o|893|-2924|-40066
+Córrego Fechado|o|893|-2848|-40175
+Córrego Fechado I|o|893|-2854|-40176
+Córrego Fechado II|o|893|-2857|-40176
+Córrego da Ana Veríssimo|o|893|-2875|-40036
+Córrego da Ana Veríssimo I|o|893|-2889|-40037
+Córrego das Oliveiras|o|893|-2838|-40198
+Córrego de Itapuã|o|893|-2909|-39986
+Córrego do Tope|o|893|-2859|-40232
+Córrego do Tope I|o|893|-2860|-40230
+Córrego do Tope II|o|893|-2860|-40223
+Córrego do Tope III|o|893|-2856|-40252
+Córrego do Braço|o|922|-2898|-40573
+Córrego do Meio|o|1074|-3464|-41212
+Córrego do Meio I|o|1074|-3469|-41204
+Córrego do Feijão|o|992|-5080|-38151
+Córrego Doce|o|1065|-3375|-39387
+Córrego da Ramada I|o|1065|-3309|-39349
+Córrego dos Furtados|o|1065|-3311|-39328
+Córrego dos Furtados I|o|1065|-3314|-39327
+Córrego dos Furtados II|o|1065|-3313|-39320
+Córrego Ranchador|o|2851|-20426|-42842
+Córrego do Sapo|o|2851|-20501|-42874
+Córrego do Cipó|o|1052|-3572|-38942
+Córrego Muriti II|o|918|-4237|-38220
+Córrego da Isabel|o|918|-4221|-38173
+Córrego da Isabel I|o|918|-4223|-38170
+Córrego da Palmeira|o|918|-4338|-38028
+Córrego de Santa Maria|o|918|-4337|-38011
+Córrego de Santa Maria I|o|918|-4338|-37987
+Córrego de Santa Maria II|o|918|-4335|-37979
+Córrego de Santa Maria III|o|918|-4328|-38033
+Córrego de Santa Maria IV|o|918|-4335|-38024
+Córrego do Cajueiro|o|918|-4275|-38217
+Córrego do Cajueiro I|o|918|-4278|-38217
+Córrego do Sal I|o|918|-4344|-37942
+Córrego do Lino|o|954|-3392|-40895
+Córrego Areado|o|2322|-19571|-45166
+Córrego da Areia|o|2322|-19666|-45306
+Córrego do Retiro|o|2669|-20031|-45512
+Córrego Ponciano|o|2930|-19348|-42477
+Córrego do Cavalo|o|2740|-18588|-47404
+Córrego dos Micos|o|3227|-23297|-44713
+Córrego Alegre|o|980|-3169|-39944
+Córrego Alegre I|o|980|-3161|-39946
+Córrego Grande|o|980|-2980|-39887
+Córrego Grande I|o|980|-2980|-39884
+Córrego Grande II|o|980|-2970|-39894
+Córrego Grande do Meio|o|980|-2973|-39957
+Córrego Grande do Meio I|o|980|-2973|-39953
+Córrego da Volta I|o|980|-3057|-39888
+Córrego das Moças|o|980|-3025|-39801
+Córrego do Arroz I|o|980|-3145|-39893
+Córrego dos Nunes|o|980|-2917|-39958
+Córrego dos Nunes I|o|980|-2916|-39945
+Córrego dos Nunes II|o|980|-2919|-39962
+Córrego do Ouro|o|3159|-20053|-40756
+Córrego da Sapucaia|o|3108|-18683|-40846
+Córrego do Engenho|o|3108|-18655|-40829
+Córrego do Itá|o|3108|-18656|-40866
+Córrego do Rochedo|o|3108|-18839|-41008
+Córrego Grande|o|899|-3103|-39620
+Córrego Grande I|o|899|-3101|-39624
+Córrego da Ema|o|899|-3191|-39853
+Córrego da Onça|o|899|-3143|-39682
+Córrego das Moças|o|899|-3215|-39776
+Córrego do Paulo|o|899|-3097|-39710
+Córrego do Reinaldo|o|899|-3231|-39711
+Córrego do Zé|o|899|-3119|-39571
+Córrego do Zé I|o|899|-3120|-39564
+Córrego das Almas|o|2289|-20339|-45532
+Córrego das Pedras|o|2950|-21445|-43500
+Córrego da Canaduca|o|1023|-3485|-38964
+Córrego da Forquilha|o|1023|-3477|-38961
+Córrego do Curu|o|1023|-3543|-38979
+Córrego do Ipê|o|2377|-17728|-42340
+Córrego do Campo|o|2319|-21049|-45707
+Córrego Ferreira|o|2340|-20181|-44010
+Córrego das Almas|o|2340|-20209|-44049
+Córrego do Sapo|o|2775|-20703|-44891
+Córrego dos Porcos (ou Fundão)|o|2775|-20684|-44754
+Córrego do Feijão - Linha São Roque 1|o|1488|-7779|-35491
+Córrego do Feijão - Linha São Roque 2|o|1488|-7779|-35496
+Córrego|o|2854|-15649|-43030
+Córrego do Matão|o|2854|-15818|-43081
+Córrego|o|1837|-13067|-39574
+Córrego Seco|o|3185|-21202|-41718
+Córrego das Pedras|o|984|-6001|-38830
+Córrego das Pedras II|o|984|-6006|-38833
+Sítio Córrego do Saco|o|984|-5990|-38862
+Correguinho|o|919|-2973|-40175
+Correguinho I|o|919|-2981|-40175
+Correguinho dos Silva|o|919|-2965|-40181
+Correguinho dos Silva I|o|919|-2969|-40175
+Córrego do Sete|o|3162|-18965|-40590
+Córrego dos Amaros|o|2612|-18061|-43012
+Córrego Nicolau|o|2561|-18955|-42595
+Córrego da Prata|o|3103|-20741|-40789
+Córrego Buriti - Rio Maranhão|o|5480|-14612|-48975
+Córrego da Pedra|o|985|-5040|-37694
+Córrego da Pedra II|o|985|-5033|-37701
+Córrego das Anas|o|943|-2878|-40396
+Córrego das Anas I|o|943|-2876|-40398
+Córrego das Anas II|o|943|-2876|-40405
+Córrego das Anas III|o|943|-2874|-40407
+Córrego das Anas IV|o|943|-2870|-40402
+Córrego das Anas V|o|943|-2869|-40401
+Córrego das Panelas|o|943|-2874|-40414
+Córrego da Onça|o|2302|-19980|-43510
+Córrego Fundo|o|2426|-20344|-44893
+Córrego da Areia|o|2426|-20376|-44675
+Córrego da Fábrica|o|2426|-20395|-44651
+Córrego Jundiá|o|3135|-18896|-40133
+Córrego Jundiá 2|o|3135|-18871|-40151
+Córrego Vargem Grande|o|3135|-18844|-40151
+Córrego do Patrimônio|o|3124|-20738|-41625
+Córrego Recreio|o|3134|-20376|-41586
+Córrego da Boa Vista|o|829|-3882|-41430
+Córrego Patrocínio|o|2751|-19992|-41556
+Córrego dos Franças|o|2751|-20049|-41487
+Córrego dos Leandros|o|2751|-20086|-41381
+Córrego da Forquilha II|o|988|-2877|-40536
+Córrego da Forquilha III|o|988|-2878|-40540
+Córrego da Forquilha IV|o|988|-2878|-40553
+Córrego da Forquilha V|o|988|-2889|-40521
+Córrego do Mourão|o|988|-2941|-40446
+Córrego do Mourão I|o|988|-2937|-40448
+Córrego do Mourão II|o|988|-2930|-40439
+Córrego do Mourão III|o|988|-2928|-40438
+Córrego do Mourão IV|o|988|-2931|-40452
+Córrego do Mourão V|o|988|-2945|-40453
+Córrego do Urubu I|o|988|-2870|-40479
+Córrego do Urubu II|o|988|-2869|-40470
+Córrego do Urubu III|o|988|-2872|-40471
+Córrego Floresta|o|3126|-20240|-41538
+Córrego Santa Isabel|o|3126|-20259|-41587
+Córrego São José do Meriti|o|3126|-20213|-41454
+Chácaras Córrego Três Pontes|o|5388|-15768|-48483
+Córrego Laginha I|o|2700|-18690|-41012
+Córrego Barreiro|o|2769|-17244|-41962
+Córrego Fundo|o|2769|-17445|-41905
+Córrego do Gato|o|2769|-17448|-41783
+Chácaras Córrego da Onça – GO-156|o|5443|-15604|-49855
+Chácaras Córrego dos Paios|o|5433|-17061|-47902
+Córrego do Facó I|o|1015|-4575|-38631
+Córrego do Facó II|o|1015|-4581|-38623
+Córrego da Prata|o|2797|-19296|-44264
+Córrego Chalé|o|2514|-20640|-41954
+Córrego Santo amaro|o|2514|-20678|-41845
+Córrego do Brejo (Santo Antônio)|o|2514|-20548|-41846
+Córrego Itaúnas|o|3152|-18387|-40347
+Córrego do Jundiá|o|3152|-18403|-40009
+Córrego do Galinheiro|o|2397|-20185|-44668
+Córrego do Moinho|o|2397|-20146|-44758
+Córrego Fundo|o|2310|-19191|-42441
+Córrego das Campanhas|o|2872|-19950|-42179
+Córrego Capitão|o|2726|-17275|-42385
+Córrego Santa Rosa|o|2595|-19593|-42180
+Córrego Sujo|o|3251|-22208|-43046
+Córrego Seco|o|3873|-22597|-52175
+Córrego Dois de Setembro|o|3121|-18405|-40889
+Córrego da Explosão|o|3121|-18291|-40749
+Córrego do Perdido|o|2081|-17382|-40180
+Sítio Córrego|o|909|-7028|-39782
+Sítio Córrego I|o|909|-7024|-39774
+Córrego Carvalho|o|2675|-20137|-41585
+Córrego Pedra Queimada|o|2675|-20191|-41632
+Córrego Ponte Alta|o|2675|-20189|-41603
+Córrego Rico|o|2675|-20155|-41534
+Córrego Sapucaia|o|2675|-20162|-41435
+Córrego São Manoel|o|2675|-20091|-41578
+Córrego Taquaraçu|o|2487|-20658|-42186
+Córrego Fundo|o|2622|-20422|-45248
+Córrego do Areado|o|2622|-20388|-44965
+Córrego dos Henrique|o|2512|-20950|-42613
+Córrego da Fortuna|o|2614|-18013|-41760
+Córrego do Engenho|o|2614|-18013|-41760
+Córrego dos Redondos|o|2614|-17997|-41817
+Córrego do Lessa|o|2699|-20329|-41892
+Córrego do Ouro|o|2699|-20368|-41992
+Córrego Cachoeirão|o|3037|-20010|-42002
+Córrego do Funil|o|3037|-20076|-41994
+Córrego do Mato|o|3037|-19962|-42042
+Córrego dos Miguelinos|o|3037|-19952|-42035
+Córrego dos Passos|o|3037|-19979|-42081
+Córrego Araujo|o|3156|-19283|-40299
+Córrego Capitão José Lindenberg|o|3156|-19301|-40295
+Córrego Santo Isidoro|o|3156|-19180|-40393
+Córrego do Barro|o|2722|-16323|-41477
+Córrego do Barro/Sapé|o|2722|-16297|-41462
+Córrego Grande|o|2385|-17145|-41539
+Córrego do Martinho|o|2385|-17209|-41509
+Córrego dos Dias|o|2385|-17206|-41715
+Córrego do Ouro|o|1970|-16646|-40028
+Córrego do Leite|o|3723|-21026|-49427
+Córrego Novo|o|2620|-16688|-41580
+Córrego Bom Fim|o|2717|-20335|-42265
+Córrego Gambá|o|2717|-20328|-42288
+Córrego Pombal|o|2717|-20261|-42262
+Córrego Revolta|o|2717|-20350|-42353
+Córrego Vargem Alegre|o|2717|-20239|-42289
+Córrego do Ouro|o|3142|-20440|-40894
+Vila Córrego do Ouro|o|3142|-20432|-40891
+Córrego Palmital|o|3150|-19199|-40737
+Córrego Visagem|o|2392|-17630|-41194
+Córrego das Pedras|o|4289|-25873|-49072
+Córrego Fundo|o|2400|-20568|-44692
+Córrego do Paiol|o|2400|-20497|-44606
+Córrego Grande|o|3619|-20855|-48663
+Córrego Grande I|o|3619|-20852|-48680
+Córrego Grande II|o|3619|-20859|-48646
+Córrego da Ferrugem|o|2016|-17180|-40315
+Córrego do Mutum|o|2016|-17266|-40451
+Córrego Grande|o|2810|-18604|-42447
+Córrego do Engenho|o|2810|-18552|-42572
+Chácaras Córrego Poções|o|5324|-16239|-48750
+Córrego Bom Sucesso|o|2762|-19649|-43011
+Córrego do Bengo|o|2785|-17048|-41430
+Córrego do Gato|o|2785|-17081|-41564
+Córrego Bom Jardim|o|2919|-20412|-42213
+Córrego Carapina|o|2919|-20501|-42316
+Córrego Moinho|o|2919|-20449|-42316
+Córrego São Paulo|o|2919|-20438|-42225
+Córrego do Lobo|o|2917|-19280|-47626
+Córrego do Lobo 2|o|2917|-19337|-47637
+Córrego|o|1040|-6169|-39072
+Córrego I|o|1040|-6180|-39081
+Córrego do Cavalo|o|2767|-21104|-46352
+Córrego Gonçalves|o|2979|-18397|-42799
+Córrego Sítio|o|2979|-18634|-42724
+Córrego da Usina|o|2979|-18482|-42745
+Córrego das Palmeiras|o|2979|-18590|-42737
+Córrego do Aricanga|o|2979|-18412|-42740
+Córrego dos Lopes|o|2979|-18462|-42727
+Córrego dos Pereira|o|2979|-18375|-42761
+Córrego dos Rodrigues|o|2979|-18409|-42787
+Córrego Boa Esperança|o|3130|-20324|-41715
+Córrego Palmital|o|3130|-20297|-41698
+Córrego São José|o|3130|-20271|-41614
+Córrego da Tia Velha|o|3130|-20322|-41576
+Córrego do Aventureiro|o|3130|-20353|-41673
+Córrego Moledo|o|2508|-19170|-42033
+Córrego dos Ilhéus|o|2508|-19181|-42042
+Córrego dos Italianos|o|2508|-19190|-42026
+Córrego Barra Grande de Baixo|o|2326|-19864|-42273
+Córrego do Coqueiro|o|2246|-20371|-42449
+Córrego São Francisco|o|2903|-18661|-43065
+Córrego Novo|o|2373|-20776|-45083
+Córrego do Cavalo|o|2373|-20776|-45181
+Córrego Curvina|o|2667|-17671|-41677
+Córrego Jardim|o|2667|-17687|-41828
+Córrego Seco|o|2295|-18095|-41152
+Córrego Grande|o|3111|-20127|-41324
+Córrego do Cedro|o|3111|-20074|-41297
+Córrego Paranã|o|2856|-17828|-41807
+Córrego Quarta-Feira|o|2856|-17816|-41760
+Córrego São Benedito|o|2856|-17794|-41752
+Córrego do Papagaio|o|2856|-17801|-41635
+Córrego dos Dias|o|2856|-17826|-41908
+Córrego dos Pereiras|o|2856|-17757|-41852
+Córrego dos Fiéis|o|2739|-21294|-46312
+Córrego Fundo|o|2823|-19939|-45059
+Córrego Fundo II|o|2823|-19947|-45048
+Córrego Paixão|o|3143|-19478|-40534
+Córrego Santo Hilário|o|3143|-19383|-40557
+Córrego Bom Sucesso|o|2894|-18407|-43097
+Córrego Gentil|o|2894|-18273|-42950
+Córrego Gordura|o|2894|-18229|-43057
+Córrego Quente|o|2894|-18167|-43086
+Córrego do Meio|o|2894|-18192|-42991
+Córrego do Ouro|o|2894|-18391|-43034
+Córrego dos Andrés|o|2894|-18187|-43024
+Córrego do Cadelo|o|2575|-19458|-42208
+Córrego dos Veados|o|2575|-19467|-42243
+Córrego Cachoeira|o|2647|-20487|-42671
+Córrego Maravilha|o|2647|-20514|-42757
+Córrego da Laje|o|2647|-20463|-42652
+Córrego do Bálsamo|o|2647|-20388|-42708
+Córrego do Veado|o|2647|-20551|-42504
+Córrego Bonfim|o|3099|-18685|-40914
+Córrego Santa Cruz|o|3099|-18517|-41000
+Córrego do Garfo|o|3099|-18636|-41005
+Córrego Formoso|o|2349|-22336|-45770
+Córrego São Domingos|o|2843|-21264|-43035
+Córrego do Pirapetinga|o|2843|-21311|-43027
+Córrego dos Ferreira|o|2843|-21242|-43073
+Fazenda Córrego Azul|o|5119|-21446|-52162
+Córrego Fundo|o|2974|-20402|-42141
+Córrego São Sebastião|o|2974|-20358|-42165
+Córrego Vista Alegre|o|2974|-20406|-42122
+Córrego do Brejo|o|3090|-16548|-42302
+Córrego Moacir|o|3123|-19251|-40507
+Córrego Rio Bonito|o|3123|-19158|-40466
+Loteamento do Córrego do Limite|o|3853|-20998|-49037
+Fazenda Córrego|o|956|-3900|-40336
+Córrego dos Bessas|o|2454|-18584|-42398
+Córrego dos Reis|o|2454|-18709|-42262
+Córrego Baixo do Queiroga|o|2619|-19135|-41787
+Córrego do Funil|o|2619|-19216|-41750
+Córrego do Macunã|o|2619|-19143|-41861
+Córrego da Saúde|o|3165|-19704|-40617
+Córrego da Garrucha|o|2347|-21532|-46402
+Córrego Seco|o|2853|-17005|-41437
+Córrego da Boa Vista|o|2853|-17000|-41361
+Córrego dos Mendes|o|3072|-20365|-42716
+Comunidade do Córrego do Fundão|o|2920|-19461|-42951
+Córrego Boa Vista|o|2605|-18495|-41240
+Córrego Ferruginha|o|2605|-18582|-41222
+Córrego Itabirinha|o|2605|-18521|-41266
+Córrego Itabirão|o|2605|-18521|-41238
+Córrego Panorama|o|2605|-18562|-41198
+Córrego Sumidouro|o|2605|-18534|-41179
+Córrego da Farinha|o|2960|-20912|-42847
+Córrego das Posses|o|3092|-18810|-42723
+Córrego Vassouras|o|2610|-17362|-41632
+Fazenda Córrego das Pedras|o|3834|-21784|-46699
+Córrego Santa Cruz|o|3098|-18988|-40780
+Córrego Coqueiros|o|3013|-17590|-42280
+Córrego Soturno|o|3013|-17647|-42055
+Córrego da Laje|o|2563|-20627|-43010
+Chácaras Córrego Barro Branco|o|2286|-19927|-45166
+Córrego das Colheres|o|3002|-20192|-45013
+Córregos|o|3002|-20302|-45000
+Córrego Todos os Anjos|o|3171|-18635|-40692
+Córrego da Poia|o|3171|-18571|-40731
+Córrego Carnaúba|o|2384|-20237|-42234
+Córrego Crispim|o|2384|-20105|-42236
+Córrego Sucanga|o|2384|-20224|-42257
+Córregos dos Pedroso|o|2384|-20214|-42303
+Córrego Dumer|o|3161|-19083|-40485
+Córrego dos Pintos|o|2311|-20451|-43978
+Córrego Nossa Senhora de Fátima|o|2779|-20566|-42204
+Córrego do Bálsamo|o|2779|-20524|-42198
+Córrego do Camelo|o|2779|-20492|-42207
+Córrego Canadá|o|2711|-20222|-41884
+Córrego Espraiado|o|2711|-20272|-41843
+Córrego Palmeiras|o|2711|-20250|-41808
+Córrego Vai-e-Volta|o|2711|-20226|-41850
+Córrego dos Batista|o|2711|-20280|-41874
+Córrego dos Teixeiras|o|2711|-20292|-41845
+Córrego Água Limpa|o|2711|-20265|-41827
+Córrego Batalha|o|2248|-19075|-42597
+Córrego Boa Vista|o|2248|-19041|-42373
+Córrego Bom Sucesso|o|2248|-19081|-42621
+Córrego Caeté|o|2248|-18970|-42571
+Córrego Canudo|o|2248|-19029|-42490
+Córrego Davi|o|2248|-18982|-42600
+Córrego Lagoa|o|2248|-18975|-42520
+Córrego da Pedra|o|2248|-19059|-42595
+Córrego da Peroba|o|2248|-19004|-42534
+Córrego da Virada|o|2248|-19158|-42383
+Córrego do Peixe|o|2248|-18965|-42488
+Córrego Água Limpa|o|2248|-19008|-42504
+Córrego Cavalo|o|2833|-20364|-45830
+Córrego do Poté|o|2879|-16075|-43249
+Córrego do Pião de Baixo|o|2908|-19914|-42135
+Córrego do Feio|o|2867|-20389|-41863
+Córrego dos Óleos|o|2735|-21693|-45397
+Córrego Valentim|o|2533|-19831|-44406
+Córrego da Areia|o|2758|-21285|-44578
+Córrego da Regência|o|2849|-19600|-41524
+Córrego Rico - Vila Colonial|o|5484|-15127|-49523
+Córrego São Domingos|o|5484|-15071|-49598
+Córrego Imbé|o|5385|-17133|-49689
+Córrego Arrozal|o|2874|-20291|-41972
+Córrego Guarani|o|2874|-20291|-41902
+Córrego da Onça|o|2874|-20183|-41958
+Córrego Pau Alto|o|2457|-16542|-42185
+Córrego Cantagalo|o|2428|-18283|-42861
+Córrego Correias|o|2428|-18262|-42892
+Córrego São Pedro|o|2428|-18252|-42887
+Córrego Vendinha|o|2428|-18263|-42820
+Córrego Vermelho|o|2428|-18195|-42899
+Córrego dos Maias|o|2428|-18335|-42791
+Córrego dos Mendes|o|2428|-18228|-42900
+Córrego dos Piaus|o|2428|-18337|-42825
+Córrego dos Pires|o|2428|-18344|-42816
+Córrego Água Fria|o|2428|-18146|-42859
+Córrego São João|o|2506|-20179|-41777
+Córrego São Sebastião|o|2506|-20175|-41754
+Córrego Água Limpa|o|3102|-19004|-41037
+Córrego do Retiro|o|2597|-18642|-44322
+Córrego do Café|o|2812|-20462|-42344
+Córrego Verde|o|1056|-3190|-40481
+Córrego Frio|o|2427|-20826|-42732
+Córrego dos Moinhos|o|2427|-20815|-42811
+Córrego Rosa|o|2570|-21116|-42835
+Córrego Sobradinho|o|2570|-21135|-42850
+Córrego da Fortaleza|o|2688|-20474|-42116
+Córrego dos Barroso|o|2688|-20400|-42048
+Córrego dos Hottes|o|2688|-20370|-42066
+Córrego Lajedão|o|2412|-17372|-41596
+Córrego Fundo|o|2391|-22076|-45680
+Córrego Preto|o|2262|-18983|-42037
+Córrego dos Martins|o|2262|-18965|-42010
+Córrego Frio|o|3120|-20621|-41796
+Córrego da Onça|o|3328|-24791|-48528
+Córrego Raso|o|3681|-22743|-46462
+Córrego do Cavalo|o|3779|-19944|-50724
+Córrego Santa Cruz|o|2489|-18751|-42611
+Córrego Fonseca|o|2989|-18206|-42667
+Córrego Laranjeira|o|2989|-18218|-42611
+Córrego da Onça|o|3668|-21025|-48829
+Córrego Fioravante Pitol|o|2550|-18809|-41471
+Comunidade Córrego dos Hilários|o|2416|-18794|-41273
+Córrego do Fama|o|2265|-20482|-41924
+Córrego dos Cardosos|o|698|-3271|-41631
+Córrego do Belém|o|2953|-19550|-42026
+Córrego Bacia com Rio Claro|o|5407|-16203|-50870
+Córrego Seco|o|4068|-23029|-50355
+Córrego São Francisco|o|2330|-16278|-46393
+Córrego do Centro|o|2723|-18580|-41318
+Córrego do Campo|o|3406|-21293|-50264
+Comunidade Córrego São Domingos|o|2975|-18765|-41083
+Córrego Canivete|o|2975|-18778|-41109
+Córrego Rico|o|5382|-16459|-49546
+Córrego Dantas|o|2372|-21022|-45150
+Córrego da Cutia|o|2556|-18844|-42504
+Córrego dos Araújos|o|2556|-18792|-42561
+Córrego Seco|o|2778|-20492|-42829
+Córrego dos Gomes|o|3011|-18777|-42337
+Córrego Pedra Bonita|o|3038|-19325|-42146
+Córrego do Tatu|o|2541|-18042|-41993
+Córrego dos Macacos|o|2725|-19248|-42585
+Córrego Chacrinha|o|2913|-20260|-42854
+Córrego Gambá (ou Gongo)|o|2913|-20272|-42859
+Córrego do Geronimo|o|2913|-20276|-42877
+Córrego dos Correias|o|2913|-20175|-42731
+Córrego dos Nogueiras|o|5343|-19105|-51726
+Córrego do Brejo|o|2741|-16890|-41258
+Comunidade Córrego Grande|o|2338|-19030|-42700
+Córrego Alto|o|2338|-18935|-42715
+Córrego do Candinho|o|2338|-18996|-42674
+Córrego do Caeté|o|3093|-18468|-42333
+Córrego Matias|o|2808|-18502|-42919
+Córrego do Palmito|o|2808|-18449|-42812
+Córrego dos Ferreira|o|2808|-18458|-42846
+Córrego dos Pereiras|o|2808|-18449|-42841
+Córrego São Pedro|o|2659|-18325|-42417
+Córrego Sujo|o|2814|-20280|-45203
+Córrego da Onça|o|2607|-16921|-43242
+Córrego Boa Vista|o|2653|-19205|-42667
+Córrego Jabuticaba|o|2374|-18464|-42662
+Córrego Jacaré|o|2374|-18571|-42676
+Córrego Saracura|o|2374|-18440|-42624
+Córrego da Lama|o|2374|-18463|-42633
+Córrego José Pinto|o|2713|-18430|-42992
+Córrego do Arame|o|2713|-18387|-42937
+Córrego dos Adão|o|2713|-18390|-42939
+Córrego dos Pinheiros|o|2713|-18438|-42998
+Córrego Safirinha|o|2984|-18343|-42136
+Córrego do Feijão|o|3025|-18384|-43162
+Córrego Fundo|o|5412|-16458|-48729
+Córrego Seco|o|2484|-20472|-43238
+Córrego do Borá|o|2660|-16467|-42510
+Córrego do Brejo|o|2660|-16481|-42524
+Córrego Cachoeira|o|2544|-18151|-42802
+Córrego das Flores|o|2544|-18115|-42767
+Córrego dos Marcondes|o|2582|-22076|-46436
+Córrego Ponte Alta|o|5352|-16129|-52473
+Córrego do Meio|o|5352|-16164|-52542
+Córrego de Areia|o|2537|-19562|-44525
+Córrego do Bom Será|o|2961|-18831|-42318
+Córrego do Sossego|o|2961|-18887|-42298
+Córrego Agrião|o|2962|-18854|-41301
+Córrego do Rapa|o|2962|-18955|-41382
+Córrego Barro Branco|o|2761|-18471|-41121
+Córrego Fundo|o|2460|-19833|-45900
+Córrego Pau do Óleo|o|2990|-19995|-41776
+Córrego dos Almeidas|o|2828|-21445|-43289
+Córrego dos Almeidas 2|o|2828|-21455|-43298
+Córrego Palmeira|o|2553|-18995|-41198
+Córrego do Arroz|o|2530|-19083|-42075
+Córrego do Muquém|o|3068|-17266|-40685
+Córrego Mundo Velho|o|2753|-18466|-42155
+Córrego Fundo|o|3031|-21861|-44482
+Córrego Três Barras|o|3594|-20531|-50814
+Córrego dos Casados|o|3004|-19268|-43192

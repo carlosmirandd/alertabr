@@ -1,0 +1,40 @@
+Rondônia|b|4892|-29708|-51119|11456
+Ronda|b|4186|-25102|-50178|8268
+Roncon|b|3753|-23717|-46391|6490
+Jardim Rony|b|3475|-22803|-45213|2046
+Ronaldo Cunha Lima|b|1293|-7230|-35855|736
+Ronaldo Amaral|b|1516|-9141|-36313|1541
+Rondon|b|11|-10904|-61895|702
+Rondinha|b|3922|-25909|-53472|663
+Ronda|b|5047|-29655|-50797|214
+Rondominas|d|14|-10511|-61998
+Roncador|p|653|-5096|-42942
+Roncador|p|1047|-7271|-40501
+Roncador|p|2090|-13136|-41495
+Rondinha|i|3970|-25443|-49467
+Jardim Rondinha|n|3970|-25451|-49474
+Roncador|p|526|-4958|-44167
+Ronko|i|158|-7517|-54856
+Ronkojagot|i|158|-7696|-54677
+Roncador|p|5287|-15225|-58180
+Ronelândia|p|5396|-17167|-49328
+Ronco|q|1898|-13940|-39106
+Residencial Ronaldo Amaral|n|1516|-9141|-36313
+Rondinha|n|4169|-26164|-50903
+Ronda|a|1228|-6328|-35832
+Ronda|a|1208|-6356|-35839
+Roncador|o|508|-4523|-43816
+Roncador|o|899|-3122|-39592
+Roncador I|o|899|-3138|-39598
+Roncadozinho|o|1480|-8790|-35290
+Roncador|o|2946|-20004|-45069
+Bairro Roncador|o|3296|-24390|-48992
+Roncador|o|3092|-18886|-42559
+Assentamento Ronaldo Valença|o|1087|-5803|-37244
+Distrito de Rondolândia|o|6|-13012|-60822
+Residencial Ronda|o|5107|-22217|-52703
+Ronco d'Água|o|2094|-13062|-39128
+Rondinha|o|4831|-28816|-53960
+Roncador|o|1426|-6937|-38234
+Ronda|o|2709|-22477|-45140
+Rondinha|o|4857|-28228|-54642

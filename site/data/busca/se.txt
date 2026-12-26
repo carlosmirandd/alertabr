@@ -1,0 +1,61 @@
+Senador Camará|b|3242|-22897|-43490|107267
+Sepetiba|b|3242|-22968|-43693|58738
+Nossa Senhora da Apresentação|b|1163|-5747|-35278|76177
+Senador Vasconcelos|b|3242|-22894|-43530|32296
+Setor Socioeconômico 15|b|3824|-23248|-45901|62190
+Setor Socioeconômico 12|b|3824|-23282|-45888|56532
+Setor Socioeconômico 27|b|3824|-23176|-45785|47193
+Serrinha|b|949|-3785|-38541|27889
+Setor Socioeconômico 01|b|3824|-23151|-45912|40909
+Setor Socioeconômico 05|b|3824|-23174|-45844|39506
+Setor Socioeconômico 16|b|3824|-23249|-45919|38549
+Setor Socioeconômico 29|b|3824|-23244|-45827|35828
+Setor Socioeconômico 13|b|3824|-23251|-45886|33184
+Setor Socioeconômico 07|b|3824|-23190|-45812|32782
+Senador Hélio Campos|b|138|2799|-60763|36731
+Serraria|b|1696|-9601|-35718|26590
+Serra|b|2309|-19940|-43920|19239
+Setor Socioeconômico 14|b|3824|-23226|-45887|27804
+Sete de Abril|b|2162|-12914|-38431|16473
+Setor Socioeconômico 19|b|3824|-23221|-45934|25467
+Serraria|b|3419|-23704|-46610|29633
+Setor Socioeconômico 17|b|3824|-23237|-45928|23647
+Serraria|b|4559|-27544|-48633|30170
+Setor Socioeconômico 04|b|3824|-23190|-45875|21916
+Nossa Senhora das Graças|b|111|-3105|-60019|14568
+Setor Socioeconômico 09|b|3824|-23212|-45845|21086
+Serrotão|b|1293|-7230|-35941|24731
+Setor Socioeconômico 06|b|3824|-23147|-45789|20613
+Setor Socioeconômico 20|b|3824|-23202|-45892|18671
+Serra Verde|b|2309|-19790|-43956|12268
+Setor Socioeconômico 30|b|3824|-23208|-45759|17627
+Segismundo Pereira|b|3067|-18927|-48227|17077
+Setor Socioeconômico 26|b|3824|-23196|-45913|16856
+Setor Socioeconômico 02|b|3824|-23165|-45892|16012
+Serrano|b|2309|-19882|-44011|10382
+Setor Socioeconômico 03|b|3824|-23182|-45883|15544
+Nossa Senhora da Conceição|b|1586|-7890|-34835|19701
+Nossa Senhora de Nazaré|b|1163|-5817|-35231|15052
+Setor Central - C|b|3754|-21179|-47810|14890
+Nossa Senhora de Fátima|b|2309|-19937|-43906|9779
+Setor Socioeconômico 08|b|3824|-23188|-45852|14260
+Setor Socioeconômico 11|b|3824|-23264|-45857|13866
+Serpa|b|3368|-23347|-46752|27210
+São Sebastião|b|882|-5108|-42726|12511
+Setor Socioeconômico 18|b|3824|-23187|-45943|13453
+Setor Socioeconômico 31|b|3824|-23226|-45806|11763
+Nossa Senhora das Graças|b|4685|-29939|-51148|14968
+Nossa Senhora das Graças|b|4701|-29214|-51191|13072
+Severiano Moraes Filho|b|1531|-8890|-36453|18892
+São Sebastião|b|4931|-30004|-51144|7514
+Nossa Senhora de Fátima|b|4701|-29143|-51178|10782
+Nossa Senhora da Vitoria|b|1990|-14856|-39033|14631
+Serra Grande|b|3222|-22927|-43018|10152
+Nossa Senhora do Ó|b|1586|-7896|-34830|11070
+Seminário|b|5122|-20420|-54619|7797
+Serrano|b|4701|-29110|-51146|9915
+Nossa Senhora da Conceição|b|2309|-19936|-43915|5556
+Nossa Senhora do Rosário|b|4701|-29131|-51160|9627
+Nossa Senhora Aparecida|b|3067|-18906|-48267|8021
+Nossa Senhora das Graças|b|3067|-18871|-48278|7919
+Sé|d|3829|-23550|-46634

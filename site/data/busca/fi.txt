@@ -1,0 +1,161 @@
+Filipe Camarão|b|1163|-5823|-35256|44416
+Figueira|b|3199|-22681|-43296|16511
+Dos Finco|b|3811|-23793|-46546|10163
+Fidélis|b|4347|-26838|-49065|6246
+Filadélfia|b|2315|-19969|-44187|5500
+Conjunto Jardim Filadélfia|b|2309|-19910|-44008|2623
+Fiuza|b|5090|-30104|-50980|5713
+Figueiras|b|3224|-22691|-43437|2445
+Figueira|b|4406|-26916|-48983|4447
+Figueira|b|4806|-29557|-50796|4927
+Fischer|b|3260|-22357|-42961|2044
+Figueira|b|3475|-22825|-45206|1728
+Fião|b|5004|-29775|-51151|1340
+Figueroa|b|4359|-26791|-51030|1783
+Residencial Figueiras|b|2558|-18885|-41987|1087
+Filadélfia|b|3048|-17882|-41509|1186
+Figueira|b|4975|-27882|-54451|1402
+Figueira (Pé da Serra)|b|3888|-23399|-45118|1297
+Fioravante Marino|b|3115|-19516|-40645|686
+Filadélfia|b|22|-11697|-62724|688
+Parque Figueira|b|3677|-22789|-47140|373
+Figueira|b|4442|-28996|-49752|822
+Figueirinha|b|4412|-26505|-49004|465
+da Figueira|b|4593|-28525|-49330|624
+Figueira|b|20|-11907|-61771|667
+Do Fio|b|743|-6211|-42136|544
+Recanto da Figueira|b|3292|-22796|-48133|720
+Fischer|b|4401|-27040|-50900|300
+Figueira do Pontal|b|4439|-26179|-48611|234
+da Fita|b|4316|-27081|-52985|261
+Figueiras|b|5091|-27158|-53407|225
+Parque Figueira|b|5309|-14647|-57511|62
+Figueiras|b|1648|-8138|-35300|34
+Figueira|d|4377|-26975|-52744
+Fidalgo|d|2819|-19529|-43966
+São Filipe|d|921|-7434|-39065
+Fazenda Fialho|d|5047|-29758|-50877
+Filadélfia|d|5240|-11116|-59170
+Figueiredo|d|985|-4790|-37830
+Filadélfia d'Oeste|d|0|-12438|-62044
+Fidelândia|d|2295|-18194|-41241
+Figueira do Oeste|d|4014|-23779|-52352
+Firmamento|d|1148|-5517|-36195
+Santa Filomena|d|2929|-19954|-41834
+Figueira|d|4924|-28003|-55338
+Fazenda Fialho|d|5020|-29021|-51796
+Filhos Desta Terra / Wassu|i|3479|-23410|-46540
+Fim do Córrego|p|1064|-3837|-40991
+Filomena|p|940|-5200|-40802
+Firmiana|p|292|-1316|-46406
+Lagoa dos Filós|p|920|-4782|-39862
+Firmino|p|599|-5298|-44410
+Figueira|p|4452|-28461|-48855
+Santa Filomena|p|616|-3200|-44286
+Vila Firmino|p|1040|-6261|-39243
+São Filipe|p|2219|-14841|-41395
+Condomínio Figueira Garden|n|3314|-23034|-46573
+Lagoa das Figuras|p|1187|-6123|-35630
+Fiicolândia|p|5460|-13963|-49549
+Final da Área 1|i|11|-10763|-61500
+Final da Área 2|i|11|-10765|-61497
+Fiorópolis|p|4163|-22752|-52136
+Figueiredo|p|932|-6345|-40071
+Figueira|i|5309|-14715|-58662
+Figueira|n|3492|-23655|-47241
+Figueiredo|p|1105|-6371|-36186
+Filipinho|n|3435|-23819|-46830
+Loteamento Santa Filomena|n|3491|-21809|-48882
+Filipa|q|541|-3394|-44362
+Bairro da Figueira|n|3790|-23285|-46166
+Filhos dos Quilombos|q|4684|-31407|-52671
+Centro dos Firminos|p|343|-5385|-48051
+Santa Filomena Pirapema|q|611|-2068|-45171
+Lagoa da Firmeza|q|872|-9282|-42826
+Filadélfia|i|83|-4382|-69992
+Firmino|i|460|-4889|-46056
+Figueirinha|i|5239|-10905|-57509
+Figueirinha 2|i|5239|-10911|-57496
+Filhos de Pajeú|q|1528|-8596|-38570
+Fazenda Figueira|i|5153|-20378|-56173
+Vila Firmino|q|563|-3090|-45080
+Fio Velasco|n|5542|-12884|-50498
+Firmino|i|130|-6341|-65095
+Fidelis|i|1038|-5937|-40825
+Filadélfia|q|628|-2966|-44920
+Fidelão 1|q|1505|-8629|-36653
+Fidelão 2|q|1505|-8627|-36682
+Condomínio Filhos do Sol|n|3483|-22618|-47064
+Filus 2|q|1736|-9069|-36147
+Filus|q|1736|-9076|-36148
+Figueiredo|i|1718|-9234|-38027
+Filomena|q|603|-3461|-44049
+Filomena 2|q|603|-3455|-44062
+Finca Pé|q|603|-3463|-44013
+Fincapé I|q|603|-3459|-44016
+Santa Filomena|q|603|-3469|-44056
+Bairro da Figueira|n|3737|-22549|-44789
+Figueirinha|n|3961|-23651|-51254
+Figueira|i|4599|-26828|-49728
+Lagoa da Firmeza|q|886|-9281|-42829
+Santa Filomena|q|1715|-9679|-37305
+Fidalgo|q|2247|-20432|-43045
+Figueira|i|5217|-14842|-59328
+Fiicolândia|n|5335|-13962|-49548
+Firmeza|o|1509|-8223|-36061
+Fidel Castro - Pimentas|a|1691|-9109|-35703
+Fidel Castro|a|1691|-9108|-35701
+Filhos da Luta 1|l|1609|-9003|-39973
+Figueira|o|2611|-22459|-45513
+Figueira|o|3612|-22567|-47048
+São Fidélis|o|2231|-13347|-39131
+Fidel|o|593|-2726|-45228
+Figueiredo|o|3573|-22807|-45118
+Final das Pedras|o|476|-2779|-43088
+Fazenda Figueiredo|o|5393|-16888|-47567
+Filadélfia|a|403|-7513|-48839
+Fazenda Filadélfia|o|2655|-17306|-46282
+Figueira Branca|o|3195|-22428|-42205
+Bairro Figueirinha São Roque|o|3786|-22882|-49501
+Figueira|o|3680|-22293|-48791
+Fazenda Figueira|o|3841|-21238|-47640
+Lagoa dos Firminos|o|958|-4135|-40825
+Fifiri|o|2064|-12911|-42585
+Fio|o|510|-5921|-44131
+Filó|o|1748|-9888|-36398
+Vila Fischer|o|4401|-27024|-50846
+Firminos|u|2829|-19734|-42052
+Figueiredo do Bruno|o|985|-4813|-37835
+Fidalgo|o|1899|-9433|-43355
+Figueira|o|2258|-21705|-42754
+Figueirinha|o|3381|-22919|-50424
+Figueiras|o|1584|-7939|-35610
+Comunidade Filadelfia|o|116|-3637|-58233
+Fialho|o|2397|-20251|-44715
+Filadélfia|o|304|-609|-51611
+Sítio Figueiras 1|o|1576|-7719|-35562
+Sítio Figueiras 2|o|1576|-7720|-35579
+Sítio Figueiras dos Vianas|o|1576|-7706|-35558
+Santa Filomena|o|2634|-19545|-43890
+Fazenda Figueira|o|3669|-23567|-48664
+Fim|o|572|-2811|-43725
+Santa Filomena|o|572|-2992|-43616
+Figueirinha|o|4339|-29112|-49585
+Figueira|o|2328|-20882|-44707
+Firmeza|o|5491|-16881|-48183
+Fischer|o|4539|-27044|-50639
+Comunidade Filadélfia|o|113|-3235|-64449
+Figueira Grande|o|3781|-23391|-45944
+Fiugueiras|o|1384|-7239|-35240
+Fidalgo|o|896|-3575|-40503
+Fidalgo I|o|896|-3581|-40499
+Figueiras|o|1790|-10573|-37375
+Vila da Figueira|o|2521|-21093|-42206
+Figueira|o|4517|-29184|-49940
+Figueiras|o|4966|-28424|-53279
+Fialho|o|2812|-20413|-42361
+Firmeza|o|370|-8796|-47549
+Firma Araújo|o|2988|-19904|-42590
+Figueirinha Guardi|o|2556|-18896|-42520
+Alto do Fino|o|650|-6452|-43568
+São Fidélis|o|2418|-21695|-43233

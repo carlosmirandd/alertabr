@@ -1,0 +1,179 @@
+Bacia do Córrego Água da Grama|b|3334|-22318|-49109|72417
+Bacia do Córrego Água do Castelo|b|3334|-22299|-49085|43984
+Bacacheri|b|4005|-25401|-49230|23989
+Bacia do Córrego Água do Sobrado|b|3334|-22343|-49102|39968
+Bacia do Córrego Água Comprida|b|3334|-22330|-49038|37738
+Bacia do Córrego Água da Ressaca|b|3334|-22370|-49056|34868
+Bacia do Ribeirão Vargem Limpa|b|3334|-22321|-49007|29859
+Bacia do Córrego do Pau d'Alho|b|3334|-22277|-49077|24098
+Bacia do Córrego Barreirinho|b|3334|-22296|-49057|23652
+Bacia do Córrego das Flores/Avenida Nações Unidas|b|3334|-22328|-49058|20003
+Bacia do Córrego Vargem Limpa|b|3334|-22283|-49035|19370
+Bacia do Córrego Água da Forquilha|b|3334|-22353|-49089|16078
+Bacaxá|b|3255|-22894|-42469|4523
+Bacuri|b|501|-4842|-43338|1690
+Bacurizeiro|b|673|-5025|-42454|2123
+Bacaetava|b|3990|-25242|-49205|1146
+Bacci|b|3353|-22957|-46468|639
+Bacurau|b|2309|-19826|-43945|64
+Vila Bacuri|b|514|-5536|-47394|142
+Bação|d|2606|-20341|-43830
+Bacaetava|d|3507|-23385|-47653
+Bacatuba|d|489|-5665|-43701
+Bacuriti|d|3366|-21586|-49441
+Bacupari|d|4899|-30480|-50465
+Bacilândia|d|5407|-16145|-50885
+Bacuri Prata|p|174|-1072|-46846
+Bacabinha|p|508|-4542|-43879
+Novo Bacabal|p|450|-4689|-46984
+Vila Bacuriteua|p|223|-1993|-48607
+Bacabal|p|593|-2648|-45241
+Vila Bacuri|p|284|-2502|-48383
+Bacabalzinho|p|225|-2007|-54355
+Bacabal dos Vianas|p|512|-4051|-44025
+Bacurizeiro|p|662|-3172|-45051
+Bacuri|p|661|-3647|-43677
+Bacupari|p|624|-5771|-44509
+Bacabeira|p|658|-2175|-45480
+Bacuri|p|570|-3523|-45412
+Bacuriteua|p|218|-622|-47676
+Bacuri|p|181|-1017|-48684
+Bacuri|p|606|-7117|-46520
+Bacuri do Quaresma|p|594|-3800|-45162
+Bacabal|p|580|-2683|-45098
+Bacabalzinho|p|550|-3895|-44801
+Bacuri|p|558|-3242|-42241
+Bacuri I|p|617|-3112|-42356
+Bacuri II|p|617|-3106|-42357
+Bacurizal|i|11|-10768|-61513
+Bacuriteua|n|174|-988|-46750
+Bacuri|p|644|-3989|-45265
+Bacurizeiro|q|469|-3892|-44660
+Bacuri|q|593|-2519|-45103
+Bacuri do Rio Corda|i|475|-5857|-45373
+Bacurizinho|i|533|-5866|-45975
+Bacabal|q|234|-1495|-56201
+Bacuri|q|204|-2177|-49238
+Bacabal|q|541|-3421|-44092
+Comunidade de Bacabau|i|125|-361|-66221
+Bacaiuval|i|5203|-13037|-58193
+Bacaval|i|5203|-13641|-58288
+Bacuri|i|80|-3636|-59119
+Bacabinha|q|661|-3631|-43715
+Bacabalzinho|q|611|-2395|-45452
+Bacuri|q|611|-2210|-45093
+Bacurizeiro|i|666|-3180|-46177
+Bacabalzinho|i|460|-5328|-46660
+Bacuri|i|460|-5272|-46731
+Bacuri II|i|460|-5265|-46735
+Bacuri III|i|460|-5245|-46745
+Bacuri IV|i|460|-5151|-46758
+Bacurizinho|i|460|-5092|-46733
+Recanto Bacuri|i|460|-5338|-46577
+Baco Pari|q|5514|-14162|-46468
+Baco Pari Rajado|q|5514|-14171|-46477
+Bacá do Ipixuna|q|202|-1645|-51889
+Baco do Pari|n|5480|-14153|-48508
+Bacabal|q|513|-1826|-44880
+Bacabal|i|107|-2891|-67065
+Bacuri|i|107|-4476|-67171
+Bacuri|i|466|-5256|-46316
+Bacabal|q|461|-3340|-44568
+Bacabal|q|256|-763|-48586
+Bacajá / Bakajá|i|279|-4915|-51429
+Bacuri dos Pires|q|497|-3607|-44096
+Bacaba|i|445|-6324|-47575
+Bacabinha|i|445|-6340|-47575
+Bacuri|i|445|-6238|-47540
+Bacurizal|i|5215|-12717|-60004
+Comunidade Bacabal|i|81|-486|-62922
+Comunidade Bacuquara|i|81|155|-63176
+Bacaval|i|5200|-11194|-58362
+Bacuri|q|631|-4831|-43812
+Bacabal|i|136|3611|-61247
+Bacabal|a|186|-1094|-47846
+Bacuri|i|123|-540|-65213
+Bacuri|i|366|-7973|-47278
+Bacabal|q|600|-3080|-44050
+Bacabal|i|520|-6166|-45294
+Bacabal I|i|143|1891|-62330
+Bacabal II|i|143|1891|-62327
+Bacabal III|i|143|1892|-62325
+Bacabal do Paraíso|q|647|-1915|-45072
+Bacabal|q|647|-1926|-45042
+Bacurizal|i|5255|-14152|-59645
+Bacurizal Wasusu|i|5255|-14157|-59630
+Bacaba|i|5254|-14289|-52089
+Bacaba|o|303|273|-50727
+Bacabal do Birilo|l|508|-4643|-43935
+Bacaba|a|588|-3074|-45490
+Bacaba|o|539|-5375|-47570
+Bacuri|a|640|-7198|-45633
+Bacuri da Linha|a|577|-4018|-45066
+Bacuri|o|653|-5087|-42929
+Bacuri I|a|438|-5660|-47623
+Bacuri II|a|438|-5650|-47617
+Alto da Bacabinha|o|508|-4521|-43880
+Bacaba|o|508|-4671|-43906
+Vila Bacabal|o|469|-3932|-44685
+Bacurau|l|3236|-22054|-41417
+Bacuri do Moisés|o|506|-3416|-43438
+Bacuri|o|476|-2821|-42870
+Sítio Bacoma|o|2409|-21408|-42528
+Bacumixá do Meio|o|1065|-3305|-39475
+Bacumixá do Meio I|o|1065|-3302|-39476
+Bacumixá do Meio II|o|1065|-3298|-39484
+Lagoa do Bacumixá|o|1065|-3327|-39473
+Fazenda Baculere|o|3649|-20574|-48866
+Fazenda Bacalhau|o|1919|-12318|-38442
+Bacuri|o|883|-4799|-42928
+Bacuri|o|774|-4844|-42491
+Bacurizeiro|o|774|-4669|-42489
+Povoado Bacabeira|o|666|-3163|-45606
+Bacupari|o|972|-4517|-40779
+Bacupari I|o|972|-4520|-40777
+Bacias|o|2158|-11670|-37852
+Bacabal|o|660|-3369|-43420
+Bacabal|o|582|-5625|-43159
+Comunidade Bacaba|o|90|-4507|-66539
+Bacuri|o|488|-4022|-42968
+Bacabalzinho|o|467|-3533|-44716
+Bacabeira|o|467|-3650|-44613
+Sítio Bacalhau|o|1449|-6790|-35800
+Bacabeira|o|652|-4080|-43912
+Bacuri|o|535|-2905|-43559
+Povoado Bacuri|o|457|-3652|-45813
+Loteamento Bacuri|o|5142|-21878|-54689
+Vila Bacuri|o|531|-2140|-45831
+Sítio Bacupari|o|1245|-7066|-35733
+Bacaba I|o|580|-2815|-45129
+Bacaba II|o|580|-2794|-45140
+Povoado Bacurizeiro|o|580|-2686|-44988
+Bacuri I|o|591|-4336|-44288
+Bacuri|o|586|-4420|-45256
+Vila Bacabal Grande|o|172|-5290|-48882
+Bacaba|o|572|-2949|-43776
+Bacaba II|o|572|-2775|-43700
+Bacadaru|o|89|-6663|-64573
+Bacia|o|3254|-22138|-42853
+Bacurizinho|o|577|-4023|-45165
+Bacamarte|o|1330|-7252|-35637
+Bacuri|o|525|-5143|-44086
+Bacaba|o|648|-6139|-46535
+Bacuri|o|523|-5453|-43948
+Bacabinha|o|631|-4896|-43720
+Bacia|o|2217|-13578|-39421
+Bacuri|o|511|-3849|-44702
+Bacuri dos Reis|o|511|-3778|-44978
+Povoado Bacurituba|o|511|-3845|-44803
+Bacuri|o|871|-5703|-42817
+Bacuri|o|629|-3499|-46161
+Bacabal|o|249|-908|-47114
+Bacuri dos Mendonças|o|551|-6268|-43377
+Bacamarte|o|1022|-4139|-38819
+Bacalhauzinho|o|2563|-20557|-43099
+Bacabeira|o|566|-3427|-42763
+Recanto do Bacuri|o|3509|-20706|-49380
+Fazenda Bacaba|o|344|-9516|-49885
+Bacuri 1|o|5400|-18094|-47674
+Bacuri 2|o|5400|-18081|-47667

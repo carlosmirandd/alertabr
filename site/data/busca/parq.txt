@@ -1,0 +1,576 @@
+Parque 10 de Novembro|b|111|-3078|-60006|45570
+Parque Verde|b|169|-1362|-48449|42541
+Parque Dois Irmãos|b|949|-3811|-38548|32065
+Parque Anchieta|b|3242|-22836|-43415|21552
+Parque Duque|b|3199|-22796|-43288|39850
+Parque Guajará|b|169|-1324|-48459|28220
+Parque Fluminense|b|3199|-22732|-43318|29978
+Cidade Parque Paulista|b|3199|-22643|-43257|27210
+Parque Araruama|b|3249|-22794|-43337|30575
+Parque Potira|b|934|-3759|-38631|28186
+Parque Santa Maria|b|949|-3851|-38500|14420
+Parque da Fonte|b|4261|-25497|-49181|28614
+Parque Iracema|b|949|-3806|-38496|13669
+Parquelândia|b|949|-3737|-38560|12842
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Parque Brasil|b|882|-5007|-42838|16985
+Parque João Ramalho|b|3801|-23648|-46505|17735
+Parque das Nações|b|3801|-23637|-46521|17511
+Parque Colúmbia|b|3242|-22814|-43342|8222
+Parque do Lago|b|5316|-15671|-56085|23259
+Parque Presidente Vargas|b|949|-3826|-38600|10906
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Parque Ipê|b|1957|-12214|-38958|15568
+Parque Erasmo Assunção|b|3801|-23641|-46503|14131
+Parque Guarani|b|4447|-26361|-48808|14256
+Parque Capuava|b|3801|-23644|-46491|13414
+Parque Oratório|b|3801|-23631|-46508|11886
+Parque São José|b|949|-3797|-38589|7645
+Parque Mambucaba|b|3175|-23006|-44533|18960
+Parque Ideal|b|882|-5100|-42749|10742
+Parque dos Ferreiras|b|3183|-22722|-43331|12575
+Parque Aeroporto|b|3211|-22341|-41754|15687
+Parque Ambaí|b|3224|-22703|-43440|10448
+Parque Bitaru|b|3836|-23970|-46396|14351
+Parque das Américas|b|3066|-19775|-47958|13854
+Parque Vitória|b|633|-2515|-44205|15383
+Parque Continental|b|3836|-23955|-46458|13171
+Parque Guarus|b|3191|-21720|-41323|11170
+Parque Albano|b|934|-3752|-38613|12248
+Parque Soledade|b|934|-3727|-38635|12145
+Parque Marajoara|b|3801|-23668|-46491|9420
+Parque Eldorado|b|3199|-22642|-43299|8981
+Parque Araxá|b|949|-3736|-38548|6100
+Parque Piauí|b|653|-5099|-42845|15340
+Parque Residencial Piracicaba|b|3700|-22676|-47706|11136
+Parque Guadalajara|b|934|-3764|-38619|11687
+Parque do Piauí|b|882|-5144|-42788|8618
+Parque Manibura|b|949|-3792|-38486|5938
+Parque Cuiabá|b|5219|-15662|-56044|9337
+Parque das Bandeiras|b|3836|-23985|-46496|11988
+Parque Jóckey Club|b|3191|-21778|-41292|10136
+Parque Belém|b|3175|-22961|-44287|14504
+Parque dos Faróis|b|1798|-10912|-37136|13724
+Parque Santa Fé|b|4931|-30009|-51105|6673
+Parque Capibaribe|b|1620|-8009|-35038|15343
+Parque São Vicente|b|3836|-23955|-46397|10374
+Parque Alvorada|b|653|-5130|-42833|12734
+Parque das Nações|b|1110|-5930|-35224|10949
+Parque Verde|b|3980|-24939|-53497|9719
+Parque Luzardo Viana|b|994|-3863|-38644|10955
+Parque Bom Retiro|b|3677|-22791|-47182|14292
+Parque São Paulo|b|3980|-24975|-53461|9523
+Parque Sul|b|882|-5145|-42753|6773
+Parque Flora|b|3224|-22711|-43453|6718
+Parque Atalaia|b|5219|-15669|-56058|6912
+Parque Residencial Laranjeiras|b|3166|-20199|-40250|7254
+Parque Pirajussara|b|3434|-23650|-46814|8338
+Parque Prazeres|b|3191|-21745|-41300|6527
+Parque Leblon|b|934|-3698|-38604|7261
+Parque Fazenda Grande|b|3191|-21778|-41313|6372
+Parque Vicente Gonçalves Dias|b|3191|-21748|-41317|6319
+Parque Jaçatuba|b|3801|-23650|-46517|5319
+Parque São João|b|4164|-25557|-48551|9246
+Parque Conselheiro Tomaz Coelho|b|3191|-21751|-41331|5737
+Parque Industrial|b|3560|-23158|-47005|5941
+Parque Poti|b|882|-5112|-42738|4656
+Parque das Gaivotas|b|3166|-20042|-40197|5421
+Parque Atlântico|b|3211|-22334|-41744|7120
+Parque Aeroportuário|b|303|57|-51081|5603
+Parque São José|b|2309|-19964|-43979|3207
+Parque Alvorada|b|882|-5060|-42828|4470
+Parque Novo Mundo|b|3191|-21726|-41312|5360
+Parque João Maria|b|3191|-21777|-41320|5313
+Parque das Árvores|b|1110|-5904|-35219|6607
+Parque do Janga|b|1586|-7941|-34842|5748
+Parque Avenida Pelinca|b|3191|-21760|-41333|4988
+Parque Jair|b|633|-2508|-44184|6303
+Parque Recreio|b|941|-7203|-39421|7725
+Parque Residencial Juazeiro|b|2044|-9495|-40465|6201
+Parque São Pedro|b|2309|-19815|-43952|2827
+Parque Turf Club|b|3191|-21768|-41310|4798
+Parque Rui Barbosa|b|3191|-21785|-41331|4779
+Parque Estuário|b|3478|-23941|-46293|5787
+Parque das Grevíleas|b|4120|-23382|-51931|5025
+Parque dos Jardins|b|303|14|-51148|4761
+Parque Residencial Tubarão|b|3166|-20151|-40238|4420
+Parque Residencial Vinte E Quatro De Maio|b|3352|-22933|-48444|7049
+Parque Nova Brasília|b|3191|-21744|-41359|4445
+Parque Niterói|b|3191|-21736|-41321|4416
+Parque Tamandaré|b|3191|-21757|-41338|4399
+Parque Santo Amaro|b|3191|-21768|-41340|4321
+Parque das Palmeiras|b|4377|-27103|-52644|5256
+Parque São Luis|b|3416|-23925|-46414|7107
+Parque Esplanada|b|3191|-21747|-41363|4032
+Parque Primavera|b|4763|-29861|-51131|7687
+Parque das Indústrias|b|2315|-19956|-44176|4183
+Parque Geórgia|b|5219|-15651|-56060|3517
+Parque Cidade Luz|b|3191|-21723|-41333|3896
+Parque Jacaraípe|b|3166|-20152|-40189|3549
+Parque Fundão|b|3191|-21732|-41331|3639
+Parque Aurora|b|3191|-21778|-41329|3602
+Parque Itaipu|b|4120|-23451|-51977|3836
+Parque Barão do Rio Branco|b|3191|-21734|-41312|3587
+Parque São Benedito|b|3191|-21788|-41324|3553
+Parque Residencial Tuiuti|b|4120|-23402|-51894|3784
+Parque União|b|3211|-22325|-41742|4487
+Parque Tropical|b|994|-3874|-38584|4495
+Parque Vera Cruz|b|3191|-21737|-41329|3486
+Parque Pecuária|b|3191|-21740|-41354|3440
+Parque Progresso|b|994|-3868|-38579|4395
+Parque São João|b|882|-5132|-42801|2794
+Parque Piratininga|b|994|-3870|-38629|4287
+Parque Residencial Cidade Nova|b|4120|-23397|-51930|3516
+Parque Julião Nogueira|b|3191|-21749|-41353|3274
+Parque das Acácias|b|2315|-19937|-44127|3449
+Parque Brasil 500|b|3677|-22798|-47153|5430
+Parque Centenário|b|3560|-23145|-46911|3335
+Parque das Nações|b|934|-3747|-38607|3538
+Parque Jardim Santanense|b|2626|-20088|-44612|5568
+Parque Gerassi|b|3801|-23680|-46494|2666
+Parque de Exposições|b|1110|-5898|-35261|3848
+Parque do Jiqui|b|1110|-5912|-35196|3829
+Parque das Chácaras|b|3434|-23668|-46812|3831
+Parque das Emas|b|5244|-13073|-55943|5245
+Parque das Laranjeiras|b|308|-12|-51175|4887
+Parque João Seixas|b|3191|-21769|-41326|2909
+Parque dos Presidentes|b|5058|-30020|-50156|6289
+Parque Novo Mundo|b|3345|-23263|-47672|5941
+Parque Bandeirantes|b|3191|-21722|-41308|2836
+Parque do Prado|b|3191|-21792|-41297|2790
+Parque Agari|b|4164|-25565|-48571|4284
+Parque Salo Brand|b|3191|-21762|-41305|2763
+Parque Havaí|b|946|-3902|-38448|5233
+Novo Parque Iracema|b|995|-3916|-38693|4656
+Parque Eldorado|b|3191|-21715|-41303|2640
+Novo Parque|b|3112|-20836|-41117|3673
+Parque Tarcísio Miranda|b|3191|-21782|-41304|2584
+Parque Santa Rosa|b|3191|-21726|-41299|2576
+Parque Boa Vista|b|2003|-14773|-39259|3611
+Parque Corrientes|b|3191|-21745|-41353|2439
+Parque das Araras|b|5306|-11830|-55493|3193
+Parque Dr. Beda|b|3191|-21784|-41322|2377
+Parque Alberto Torres|b|3191|-21748|-41342|2340
+Parque Getúlio Vargas|b|1957|-12254|-38938|2101
+Parque Alvorada|b|3191|-21739|-41316|2288
+Parque São Silvestre|b|3191|-21712|-41301|2243
+Parque Vale do Sol|b|231|-4256|-49958|4614
+Parque São João|b|995|-3901|-38675|3796
+Parque Riachuelo|b|3191|-21758|-41309|2181
+Parque das Américas|b|5244|-13103|-55907|3879
+Parque Tangará|b|5309|-14626|-57509|3663
+Parque São Pedro|b|11|-10864|-61938|3415
+Parque Bela Vista|b|3191|-21799|-41295|2157
+Parque São Domingos|b|3191|-21726|-41305|2155
+Parque Residencial Mestre Álvaro|b|3166|-20163|-40270|2063
+Parque Quinze de Novembro|b|3191|-21726|-41356|2104
+Parque Residencial Quebec|b|4120|-23389|-51937|2213
+Parque São Caetano|b|3191|-21759|-41343|2048
+Parque São José|b|3191|-21728|-41332|1901
+Parque São Paulo|b|21|-12748|-60105|3263
+Parque Benta Pereira|b|3191|-21777|-41297|1898
+Parque Aliança|b|653|-5117|-42833|2702
+Parque Presidente Vargas|b|3191|-21729|-41317|1869
+Parque Ohara|b|5219|-15632|-56044|1638
+Parque das Gemas|b|1|-9920|-63016|3131
+Parque do Sol|b|3475|-22786|-45187|3012
+Parque das Palmeiras|b|4120|-23383|-51940|1931
+Parque Iracema|b|3393|-21147|-48957|3020
+Parque Perequê|b|3175|-23021|-44536|2619
+Parque São João|b|2003|-14779|-39281|2529
+Parque São Francisco|b|653|-5086|-42841|2585
+Parque Residencial Aeroporto|b|4120|-23441|-51895|1911
+Parque Santa Fé|b|995|-3901|-38688|3102
+Parque Califórnia|b|3191|-21760|-41287|1779
+Parque das Bandeiras|b|4120|-23387|-51938|1864
+Parque Luiza|b|3434|-23647|-46819|2185
+Parque Santo Antônio|b|3191|-21738|-41325|1709
+Parque dos Jequitibás|b|3789|-22441|-47538|5061
+Parque das Araras|b|5244|-13094|-55905|3041
+Parque Rosário|b|3191|-21774|-41329|1695
+Parque Hortência II|b|4120|-23394|-51978|1782
+Parque Represa Billings III|b|3801|-23772|-46466|1432
+Parque San Raphael|b|3870|-23363|-47845|2672
+Parque Industrial Novo Tempo|b|21|-12720|-60133|2796
+Parque de Exposição|b|826|-7085|-41435|3022
+Parque São Mateus|b|3191|-21717|-41314|1605
+Parque São José|b|4974|-30870|-55495|2952
+Parque das Flores|b|3223|-22235|-42505|2169
+Parque Sarapuí|b|3199|-22779|-43280|1305
+Parque Verde|b|2003|-14774|-39253|2188
+Parque Oliveira Botelho|b|3191|-21761|-41312|1542
+Parque Silvana|b|1057|-3673|-40355|2022
+Parque das Águas|b|4974|-30869|-55551|2758
+Parque das Hortências|b|3346|-23124|-46475|4410
+Parque Fazendinha|b|3191|-21771|-41318|1470
+Parque Flamingo|b|3393|-21126|-48995|2428
+Parque Granjeiro|b|941|-7252|-39419|2292
+Parque do Imbuí|b|3260|-22394|-43002|2090
+Parque Moscoso|b|3174|-20320|-40342|1654
+Parque de Exposições|b|4379|-27224|-52003|2658
+Parque 35|b|4793|-30107|-51334|2582
+Parque São Salvador|b|3191|-21747|-41348|1410
+Parque das Laranjeiras|b|3112|-20845|-41142|1940
+Parque Vista Alegre|b|3191|-21776|-41300|1368
+Parque São Lino|b|3191|-21782|-41331|1341
+Parque da Represa|b|3677|-22770|-47194|2242
+Parque Fragata|b|4690|-31754|-52466|3690
+Parque Hortência I|b|4120|-23400|-51972|1399
+Parque Residencial Serra Negra|b|3352|-22865|-48431|1992
+Parque São Clemente|b|3191|-21743|-41347|1292
+Parque Vila Tucuruí|b|231|-4251|-49941|2677
+Parque Jacinta|b|882|-5170|-42765|1056
+Parque de Exposições|b|3077|-21603|-45440|1964
+Parque das Palmeiras|b|3175|-22997|-44303|1810
+Parque Estoril|b|3252|-22853|-42058|2119
+Parque José do Patrocínio|b|3191|-21781|-41302|1227
+Parque Das Palmeiras|b|633|-2474|-44196|1541
+Parque das Estrelas|b|713|-4847|-42171|2790
+Parque Zuza Mota|b|3191|-21734|-41317|1187
+Parque Nossa Senhora das Graças|b|3345|-23279|-47662|2441
+Parque Iracema|b|995|-3907|-38682|2011
+Parque Jalisco|b|3237|-22465|-44455|1846
+Parque Aurora|b|3203|-22749|-42936|1487
+Parque Dom Pedro|b|976|-3908|-38511|2243
+Parque São Leonardo|b|3434|-23644|-46904|1430
+Parque Residencial Patrícia|b|4120|-23413|-51900|1191
+Parque Eldorado|b|3335|-20937|-48502|2152
+Parque Dom Bosco|b|3191|-21761|-41338|1092
+Parque Bonsucesso|b|3191|-21723|-41316|1082
+Parque Dourado|b|1108|-6253|-36514|2561
+Parque Eldorado 1|b|4746|-30091|-51656|2599
+Vila Parque Ibituruna|b|2558|-18884|-41943|1340
+Parque Gramado|b|3113|-20357|-40388|1182
+Parque São Paulo|b|2057|-12871|-38353|1389
+Parque Imperial|b|3352|-22908|-48458|1548
+Parque Glória V|b|3393|-21126|-48945|1663
+Parque Mansões|b|5309|-14613|-57496|1655
+Parque São José|b|3056|-21684|-45256|1879
+Parque Mariela|b|3077|-21554|-45461|1517
+Parque Nossa Senhora do Rosário|b|3191|-21750|-41343|966
+Parque Ipiranga II|b|3237|-22486|-44459|1516
+Parque do Sol|b|4974|-30891|-55504|1756
+Parque Ipiranga I|b|3237|-22484|-44469|1493
+Parque Glória III|b|3393|-21123|-48954|1560
+Parque Redenção|b|4753|-27646|-52233|1591
+Parque Vila Nova|b|231|-4242|-49957|1890
+Parque Leopoldina|b|3191|-21753|-41343|888
+Parque do Centenário|b|2044|-9426|-40489|1120
+Parque Juliana|b|882|-5167|-42755|714
+Parque Residencial Agudo Romão|b|3393|-21147|-48991|1437
+Parque Santa Fé|b|4709|-29956|-51645|2171
+Parque Santana / Hene Saud|b|5508|-17312|-48290|2217
+Parque Santa Fé|b|3166|-20050|-40198|798
+Parque Espigão|b|231|-4252|-49951|1732
+Alto do Parque|b|4837|-29453|-51954|1488
+Parque Industrial (Pantanal)|b|826|-7067|-41404|1539
+Parque Glória IV|b|3393|-21121|-48952|1358
+Parque Carlos de Lacerda|b|3191|-21775|-41325|809
+Parque Jussara|b|3056|-21704|-45235|1567
+Parque Dom João VI|b|3223|-22305|-42511|1116
+Parque Marajoara|b|3352|-22913|-48457|1231
+Parque Residencial Esplanada|b|3345|-23273|-47677|1659
+Parque Cidade Jardim|b|2850|-19242|-44990|2098
+Parque do Som|b|4168|-26234|-52652|1396
+Parque Industrial I|b|3972|-24063|-52426|1354
+Parque Recreio|b|976|-3978|-38527|1508
+Parque Santa Luzia|b|3187|-22471|-42660|1623
+Vila Parque Santa Maria|b|3870|-23346|-47827|1212
+do Parque|b|4768|-29226|-51337|1403
+Parque Presidente Juscelino|b|3191|-21759|-41346|697
+Parque do Pedroso|b|3801|-23730|-46504|603
+Parque Pentagna|b|3263|-22241|-43692|1387
+Parque Residencial Nova Almeida|b|3166|-20051|-40222|662
+Parque Maíra|b|3230|-22490|-44027|1995
+Residencial Parque Brizon|b|3|-11418|-61451|1211
+Parque Nova Friburgo|b|3203|-22669|-42769|868
+Parque Tropical|b|3105|-19845|-40272|1162
+Parque dos Meninos|b|3252|-22828|-42139|1135
+Parque do Sol|b|5259|-13837|-56090|1357
+Parque Ipiranga|b|2315|-20018|-44214|697
+Parque Residencial Santo Antônio|b|3335|-20964|-48471|1265
+Parque Residencial Colina das Estrelas|b|3870|-23369|-47796|1048
+Parque das Aroeiras|b|2558|-18879|-41940|801
+Jardim Parque Industrial|b|3789|-22447|-47541|1866
+Parque Glória VI|b|3393|-21124|-48941|1052
+Parque das Avenidas|b|4573|-29103|-49631|1661
+Parque Veneza|b|3187|-22477|-42661|1326
+Parque dos Imigrantes|b|4753|-27647|-52280|1066
+Alto Novo Parque|b|3112|-20835|-41114|850
+Parque América|b|3801|-23777|-46407|520
+Parque Glória I|b|3393|-21125|-48957|985
+Parque da Ladeira|b|231|-4255|-49948|1215
+Parque São Joaquim|b|3181|-22459|-43808|1029
+Parque Santa Clara|b|2003|-14821|-39295|806
+Parque Aratanha|b|1018|-3979|-38613|1066
+Parque Joaquim Lopes|b|3393|-21154|-48987|953
+Parque Emboaba|b|5058|-29980|-50228|1235
+Parque Dos Pinheiros|b|3352|-22939|-48433|843
+Parque Verde|b|3972|-24058|-52423|934
+Parque São Luiz|b|3260|-22413|-42961|766
+Parque Represa Billings II|b|3801|-23757|-46464|443
+Parque Esperança|b|1283|-7083|-34855|1021
+Parque Santo Antônio Do Cascatinha / Chácara Capão Bonito|b|3352|-22896|-48485|749
+Parque Livia|b|4753|-27635|-52241|839
+Parque Eldorado 3|b|4746|-30121|-51651|1178
+Parque Alvorada|b|3|-11413|-61466|851
+Parque dos Coqueiros|b|4709|-29961|-51640|1203
+Parque Tamariz|b|3202|-22842|-42231|1269
+Parque Eldorado 2|b|4746|-30109|-51639|1132
+Parque das Colinas|b|3056|-21715|-45270|888
+Parque Universitário|b|5307|-12532|-55748|722
+Parque Continental|b|3654|-23543|-46761|387
+Parque Santa Maria|b|994|-3828|-38619|561
+Parque dos Lagos|b|3|-11416|-61489|770
+Parque Humaitá|b|5058|-30016|-50168|937
+Parque Glória II|b|3393|-21125|-48954|685
+Parque Centenário|b|3532|-24117|-49321|957
+Parque dos Pinheiros|b|4773|-29044|-51168|1078
+Parque Santana|b|3181|-22513|-43807|722
+Jardim Parque Ecológico|b|3345|-23290|-47658|831
+Parque Marajoara|b|3870|-23333|-47848|623
+Parque dos Rodeios|b|5080|-28489|-50920|777
+Parque Arruda|b|3252|-22812|-42031|607
+Parque Residencial Irmãos Furquim|b|3335|-20960|-48471|666
+Parque Morumbi|b|231|-4249|-49960|712
+Parque do Ingá|b|3260|-22440|-42991|476
+Parque São Clemente|b|3223|-22299|-42549|449
+Parque Malwee|b|4444|-26498|-49135|443
+Parque dos Buritis|b|298|2490|-50965|1160
+Parque Uirapuru|b|231|-4246|-49950|611
+Parque dos Rodoviários|b|3191|-21756|-41347|292
+Parque das Acácias|b|4563|-28325|-49166|995
+Parque da Água Fria|b|3263|-22233|-43706|569
+Parque das Orquídeas|b|4788|-29370|-50868|662
+Parque Residencial Guedes|b|3870|-23359|-47839|432
+Parque Tabajara|b|1051|-4029|-40872|585
+Parque das Nações|b|3532|-24117|-49326|571
+Parque Residencial do Arroio Duro|b|4671|-30865|-51812|481
+Parque Três Marias|b|3870|-23345|-47824|375
+Parque Real|b|4897|-29894|-50280|524
+Parque Figueira|b|3677|-22789|-47140|373
+Parque Primavera|b|4692|-29689|-51306|833
+Parque da Rua do Porto|b|3700|-22723|-47656|227
+Parque das Flores|b|2287|-19629|-46932|359
+Parque Marina|b|3255|-22887|-42482|348
+Parque Industrial II|b|4229|-25788|-53304|612
+Parque de Exposição|b|3121|-18385|-40814|539
+Parque Tecnológico|b|4020|-25670|-49274|259
+Parque Verde|b|1283|-7093|-34847|335
+Parque Moinho Velho|b|4902|-28294|-53512|390
+Parque dos Buritis|b|5244|-13092|-55924|294
+Parque das Águas|b|5259|-13840|-56085|339
+Parque Histórico|b|5058|-29989|-50216|333
+Parque das Acácias Sul|b|4746|-30103|-51629|367
+Parque União|b|653|-5091|-42826|215
+Parque Bela Vista|b|2398|-18997|-46294|401
+Parque do Taboão|b|2398|-18998|-46321|333
+Parque Beija Flor|b|5155|-23066|-54188|267
+Parque do Lago|b|5229|-9957|-54897|313
+Parque Gerbeli|b|3870|-23357|-47867|185
+Parque da Bica|b|4925|-31455|-53109|354
+Parque da Banheira|b|2398|-18995|-46310|293
+Parque Rio Grande|b|3801|-23777|-46421|88
+Parque da Serra|b|5309|-14623|-57529|157
+Parque do Café|b|3066|-19774|-47843|101
+Parque do Sol|b|4897|-29898|-50276|199
+Parque Saint’Hilaire|b|5090|-30104|-51095|112
+Parque dos Caetes|b|3434|-23631|-46900|105
+Parque Industrial Governador Jerônimo Santana|b|3|-11444|-61483|133
+Parque Industrial de Betim|b|2315|-19990|-44253|70
+Parque Universitário|b|5309|-14643|-57499|110
+Parque Rodoviário|b|5280|-15834|-54393|187
+Parque das Acácias Norte|b|4746|-30085|-51640|155
+Parque Tecnológico|b|3066|-19720|-47958|70
+Do Parque|b|4969|-29792|-52430|93
+Parque dos Lagos|b|5184|-9899|-56081|97
+Parque Industrial|b|3535|-23095|-48612|137
+Parque Araguaia|b|5286|-16491|-52691|266
+Parque Residencial Jardins|b|3115|-19504|-40647|66
+Parque Eldorado 4|b|4746|-30144|-51635|99
+Parque das Garças|b|3801|-23793|-46439|34
+Parque Figueira|b|5309|-14647|-57511|62
+Parque Industrial I|b|5155|-23073|-54201|75
+Parque Ipiranga|b|3393|-21123|-48991|55
+Parque Panorama|b|5280|-15838|-54406|84
+Parque Industrial II|b|5155|-23054|-54231|51
+Parque Nacional|b|4030|-25594|-54394|26
+Parque Industrial Tatuí I|b|3870|-23351|-47828|35
+Parque Ipanema|b|2600|-19470|-42540|24
+Parque Industrial II|b|4010|-25764|-53087|42
+Parque Industrial Novo Reno|b|2456|-19510|-42609|22
+Parque Industrial|b|3170|-20374|-40437|12
+Parque Industrial do Pinheirinho|b|3434|-23675|-46853|6
+Parque do Carmo|d|3829|-23582|-46471
+Parque Industrial|b|5280|-15821|-54385|5
+Parque Industrial I|b|4010|-25768|-53077|2
+Parque Industrial|d|2448|-19956|-44026
+Parque Empresarial|b|3066|-19723|-47978
+Parque Industrial|b|3174|-20259|-40242
+Parque Francisco Rizzo|b|3434|-23659|-46855
+Parque Meia Lua|d|3544|-23262|-45964
+Parque Durval de Barros|d|2581|-19977|-44065
+Parque Exapicor|b|3237|-22482|-44476
+Parque das Águas|b|4176|-25440|-49139
+Parque Perequê|b|3416|-23841|-46411
+Parque Cotia-Pará|b|3416|-23907|-46431
+Parque Ecológico|b|3345|-23296|-47655
+Parque Eldorado|d|4746|-30114|-51641
+Parque Industrial|b|3230|-22491|-44016
+Loteamento Parque São Mateus|p|882|-5092|-42651
+Parque Florestal|n|3829|-23806|-46765
+Parque das Cachoeiras|p|240|-5971|-50003
+Parque Florestal|p|5090|-30234|-51050
+Parque Boa União X Brejal|p|3260|-22288|-42920
+Parque dos Cisnes|n|5417|-16576|-49241
+Parque Ribeirão Orquidiama|n|3479|-23360|-46383
+Condomínio Parque das Veredas|n|3375|-22901|-47163
+Parque Centenário|n|3375|-22985|-47067
+Parque Luciamar|n|3375|-22801|-47016
+Parque São Quirino|n|3375|-22755|-47017
+Parque Xangrilá|n|3375|-22796|-47023
+Parque Boa Vista|p|3435|-23917|-46851
+Parque Bom Futuro|n|882|-5091|-42679
+Parque Andreense|n|3801|-23763|-46467
+Chácaras Parque Maravilha|n|3067|-18906|-48347
+Parque das Gaivotas|n|3754|-21166|-47713
+Parque Interlagos|n|3824|-23271|-45866
+Parque das Andorinhas|p|2655|-17710|-46288
+Parque dos Pássaros|n|3823|-20859|-49294
+Cidade Parquelândia|n|3610|-23478|-46251
+Parque Nove de Julho|n|3610|-23611|-46252
+Parque São Martinho|n|3610|-23613|-46234
+Parque das Varinhas|n|3610|-23602|-46248
+Parque Santa Terezinha|n|3334|-22327|-48978
+Parque dos Ypês|n|3452|-20478|-47327
+Parque Astúrias/Jardim Brasil|n|3851|-23664|-46311
+Parque Residencial Samambaia|n|3851|-23615|-46316
+Parque Dante Marmirolli|n|3850|-22886|-47286
+Parque São Bento|n|3850|-22849|-47297
+Parque da Grama|n|3502|-23180|-47166
+Parque Itaipu|n|3813|-22065|-47806
+Parque Tropical|n|3303|-21755|-48210
+Parque Residencial Tancredi / Jardim Iate Clube Campinas|n|3285|-22731|-47264
+Parque Imperial|n|3447|-23562|-46357
+Parque Caeté|n|3353|-23025|-46541
+Parque Residencial Kurumin|n|3539|-23414|-47307
+Parque Residencial Quinta das Laranjeiras|n|3539|-23399|-47324
+Jardim Parque Real|n|3314|-23109|-46612
+Parque Alvorada|n|3314|-23088|-46658
+Parque Bela Vista|n|3314|-23235|-46619
+Parque das Garças/Parque Residencial Atibaia|n|3314|-23093|-46569
+Parque Alvorada|n|3795|-23478|-46935
+Parque Sinai|n|3795|-23436|-46879
+Parque Santa Adélia|n|3521|-23702|-46877
+Parque Frei Galvão|n|3553|-22389|-48683
+Parque Portugal|n|3896|-22924|-46971
+Parque Valinhos|n|3896|-22992|-46953
+Condomínio Parque da Fazenda|n|3534|-23079|-46849
+Loteamento Parque São Gabriel|n|3534|-23042|-46871
+Parque Nova Xampirra|n|3534|-23058|-46847
+Parque das Garças|n|3475|-22791|-45269
+Parque Industrial|n|3416|-23848|-46377
+Parque Santa Rita|n|1817|-10961|-37230
+Parque Residencial Alvorada / Vila Menino Jesus / Vila Paraíba|n|3363|-23072|-45713
+Parque Residencial Eldorado|n|3363|-23080|-45718
+Condomínio Parque do Alto|n|3368|-23395|-46682
+Parque Santa Inês|n|3368|-23408|-46674
+Parque Suíça|n|3368|-23402|-46692
+Parque das Esmeraldas|n|3368|-23405|-46680
+Parque Bela Vista|n|3587|-23238|-46614
+Parque Cerros Verdes|n|3587|-23355|-46618
+Parque Petrópolis|n|3587|-23374|-46614
+Parque Petrópolis Paulista|n|3587|-23386|-46628
+Parque Petrópolis Paulista 1º Seção|n|3587|-23400|-46636
+Parque Petrópolis Paulista 8º Seção|n|3587|-23378|-46605
+Parque Residencial Igapó|n|3587|-23378|-46621
+Parque Residencial Sossego|n|3587|-23362|-46569
+Parque Suíço da Cantareira - Chácara da Serra|n|3587|-23350|-46547
+Parques Dinamarca|n|3587|-23295|-46589
+Parques da Aclimação|n|3587|-23303|-46461
+Loteamento Parque Aruanã|n|3318|-23201|-48984
+Parque das Araras|p|5332|-14174|-49340
+Parques do Vale|n|2389|-19482|-42437
+Parque Aquático Havaí|n|4807|-28344|-53854
+Parque das Paineiras|n|1152|-5936|-35316
+Parque Niágara / Chácara Essen|n|3376|-23183|-46764
+Parque das Oliveiras|n|4979|-28256|-54336
+Parque dos Cafezais II|n|3540|-23179|-47087
+Parque dos Cafezais IV|n|3540|-23163|-47089
+Parque dos Cafezais VI|n|3540|-23176|-47095
+Parque dos Resedas|n|3540|-23159|-47091
+Residencial Parque das Videiras|n|3540|-23185|-47024
+Condomínio Parque Real|n|3690|-24262|-47035
+Parque Municipal Adalgiso Batoni e Parque Turístico|n|3288|-22653|-46747
+Parque Bela Vista|n|3622|-22926|-47250
+Parque São Clemente|n|3622|-22930|-47243
+Parque São Rafael|n|3622|-22950|-47281
+Residencial Parque do Café I|n|3622|-22925|-47259
+Residencial Parque do Café II|n|3622|-22924|-47262
+Parque dos Pinheiros|n|3644|-22800|-47337
+Parque Florianópolis|n|3547|-22705|-46963
+Parque dos Estados|n|3575|-23087|-46962
+Parque Belbancy|n|3900|-23627|-47045
+Parque Caravelas|n|2930|-19456|-42528
+Parque Veneza|n|2930|-19456|-42522
+Parque Altos da Serra|n|4897|-29879|-50284
+Parque Industrial Adib Rassi|n|3551|-21040|-47810
+Parque de Pirapora|n|3775|-23618|-47565
+Parque América|n|3761|-23766|-46412
+Parque das Macadâmias|n|3899|-21877|-46975
+Parque das Videiras e Estâncias São Luiz|n|3552|-23135|-46721
+Parque Náutico|n|3645|-21606|-49271
+Parque dos Lagos|n|3267|-21693|-51046
+Parque Agrinco|n|3474|-23367|-46107
+Parque Vale do Tietê|n|3325|-22156|-48743
+Parque Residencial das Posses|n|3842|-22606|-46736
+Parque Ecológico Monte Alegre do Paranapanema|n|3701|-23205|-49345
+Parque Náutico Jaguari|n|3699|-22996|-46386
+Parque Náutico|n|3516|-23279|-49184
+Parque Dr. Ruy Brasil|n|5505|-17173|-49208
+Parque das Flores|n|2634|-19551|-43878
+Parque Riviera|n|3669|-23327|-48898
+Parque Laranjeiras|n|3704|-23400|-47021
+Parque Payol I e II|n|3704|-23415|-46979
+Parque Residencial dos Imigrantes|n|3483|-22616|-47065
+Residencial Parque Flamboyant - Residencial Primavera|n|3707|-22382|-49130
+Parque Gatume|o|5569|-15885|-48134
+Parque Florianópolis|n|2545|-20303|-49212
+Parque Samba|i|5303|-11029|-53287
+Parque das Estâncias|n|3624|-22902|-46793
+Parque Industrial|n|4364|-26208|-49297
+Parque Náutico|n|3379|-24964|-47906
+Parque Alpina|n|3497|-23178|-46110
+Parque Palmeiras / Jardim Panorama|n|3497|-23185|-46194
+Parque das Colinas|l|2663|-21818|-43294
+Loteamento Parque das Águas|n|4956|-27750|-52777
+Condomínio Parque Recreio Beira Rio|n|3804|-21024|-50445
+Residencial Parque Jupiazinho|n|3676|-21141|-51785
+Parque da Mantiqueira|n|3806|-22824|-45749
+Condomínio Parque Aquático I|n|3571|-22516|-46626
+Parque Industrial|n|3549|-23325|-45734
+Parque das Andorinhas|o|3067|-18796|-48141
+Parque Industrial|n|4138|-22912|-51808
+Parque Paraíso|n|3604|-19947|-50183
+Parque Industrial e Comercial de Gastão Vidigal|n|3458|-20785|-50196
+Parque das Emmas|o|1590|-9426|-40553
+Parque Residencial Vale das Águas|n|4541|-28026|-49122
+Parque Saint Patrick|o|3813|-21996|-47831
+Parque Vale do Uirapuru|o|3813|-22100|-47836
+Residencial Parque Monterrey|o|3929|-23426|-51481
+Parque da Fronteira|l|738|-5310|-42717
+Loteamento Parque Universiário|o|541|-3401|-44386
+Parque dos Buritis|l|2351|-19355|-44365
+Parque dos Pássaros|o|2938|-22260|-45666
+Parque das Estâncias|o|3847|-22552|-46595
+Parque das Palmeiras|o|460|-5549|-46773
+Parque Industrial|l|4129|-23895|-51204
+Parque Nacional do Itatiaia|o|3208|-22441|-44609
+Parque dos Pinheirais|l|2749|-22647|-46245
+Condomínio Parque dos Ipês|o|3605|-21145|-51079
+Residencial Parque dos Ypês|o|3693|-23831|-47780
+Parque dos Ipês|o|499|-7329|-47445
+Parque São João|o|2359|-21839|-45306
+Parque das Águas|o|5391|-15775|-48653
+Parque dos Ipês|o|2459|-21058|-44194

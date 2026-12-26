@@ -1,0 +1,25 @@
+Vila Mota|b|3393|-21121|-48978|4092
+Alto do Motor|b|920|-5126|-39735|1161
+Vila Motta|b|4663|-30135|-51965|415
+Vila Mota|b|909|-6876|-39868|236
+dos Motoristas|b|4803|-28369|-51643|128
+Mottas|p|3260|-22225|-42751
+Mota|p|2782|-20442|-43829
+Mota|p|217|-626|-47426
+Vila Mota|p|3913|-24675|-48906
+Sítio Motorista|p|1285|-7073|-37156
+Sítio Motorista|p|1397|-7073|-37153
+Mota|q|2016|-17102|-40433
+Mota|q|569|-2065|-44774
+Motraf Coroa da Onça|a|1835|-17518|-39267
+Motraf Valdemar|a|1835|-17529|-39280
+Mottas 2|o|3260|-22219|-42760
+Vila dos Motoristas e Rua Brasília|u|1664|-9808|-36209
+Mota|o|513|-1777|-44791
+Mota|o|939|-3540|-40856
+Motuca|o|3603|-24340|-47499
+Bairro dos Motas|o|3467|-24150|-48597
+Motas|o|2373|-20755|-45082
+Condomínio Mota|o|4014|-23690|-52122
+Motas|o|2957|-20737|-45067
+Motas|o|2798|-19393|-43144

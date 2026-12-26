@@ -1,0 +1,60 @@
+Alto Boqueirão|b|4005|-25540|-49237|51178
+Bairro Alto|b|4005|-25411|-49207|42767
+Alto Vera Cruz|b|2309|-19910|-43891|18941
+Alto do Cabrito|b|2162|-12911|-38475|15654
+Alto Maron|b|2239|-14849|-40822|28441
+Alto do Céu|b|1337|-7084|-34868|18728
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Alto da Boa Vista|b|3242|-22961|-43261|8079
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Alto do Mateus|b|1337|-7138|-34911|15348
+Jardim Alterosas 2 Seção|b|2315|-19941|-44166|19586
+Alto da Balança|b|949|-3765|-38513|10407
+Alto José do Pinho|b|1596|-8022|-34908|11313
+Alto José Bonifácio|b|1596|-8013|-34913|10365
+Alto do Sumaré|b|1162|-5239|-37335|18910
+Altiplano Cabo Branco|b|1337|-7135|-34829|10443
+Alto da Rua XV|b|4005|-25427|-49251|8102
+Cidade Alta|b|3700|-22729|-47641|12590
+Alto Caiçaras|b|2309|-19897|-43975|6729
+Alto de São Manoel|b|1162|-5211|-37333|14287
+Alto Turu|b|633|-2510|-44195|13354
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Alto da Glória|b|4005|-25420|-49262|6242
+Alto|b|3543|-21250|-48341|18474
+Cidade Alta|b|5219|-15606|-56122|8276
+Alto das Pombas|b|2162|-13001|-38514|4986
+Jardim Alterosas 1 Seção|b|2315|-19950|-44156|9059
+Alto Umuarama|b|3067|-18886|-48241|7335
+Alto Branco|b|1293|-7204|-35881|8349
+Cidade Alta|b|1509|-8312|-35982|8541
+Morro Alto|b|4046|-25376|-51446|11116
+Altinópolis|b|2558|-18858|-41968|9813
+Alto Tarumã|b|4176|-25412|-49176|12450
+Alto Alegre|b|3980|-24963|-53489|8473
+Alto Barroca|b|2309|-19934|-43969|4397
+Alto da Bondade|b|1575|-7985|-34910|7746
+Alto Brasília|b|1057|-3673|-40342|8690
+Alto da Serra I|b|5219|-15580|-56025|5770
+Alto do Mandu|b|1596|-8022|-34928|4221
+Cidade Alta|b|1163|-5786|-35209|5345
+Alto do Santana|b|3759|-22389|-47571|8257
+Alto Alegre|b|882|-5040|-42825|4583
+Alto da Conquista|b|1575|-7981|-34899|6240
+Alto Cristo|b|1057|-3686|-40360|7250
+Alto dos Passos|b|2663|-21777|-43347|5077
+Alto Lage|b|3113|-20332|-40373|5866
+Alto Alegre I|b|994|-3832|-38607|6616
+Alto dos Pinheiros|b|2309|-19931|-44004|2997
+Alto Ribeirão Leste|b|4398|-27706|-48520|4410
+Alto de Pinheiros|b|3677|-22741|-47173|7664
+Alto de São Pedro|b|3871|-23032|-45544|5142
+Alto Guaramiranga|b|924|-4357|-39305|8139
+Alto da Mangueira|b|994|-3887|-38630|5357
+Alto José Leal|b|1648|-8113|-35303|6488
+Alto Do Cocar|b|1590|-9374|-40533|4420
+Nova Altamira|b|158|-3175|-52190|6467
+Alto do Moura|b|1509|-8293|-36028|4444
+Jardim Altamira|b|158|-3198|-52225|6415
+Alto Santa Maria|b|817|-2946|-41744|5886
+Alto|b|3260|-22439|-42980|5787

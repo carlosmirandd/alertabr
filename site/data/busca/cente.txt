@@ -1,0 +1,41 @@
+Centenário|b|5122|-20538|-54647|22304
+Centenário|b|3199|-22772|-43312|17342
+Jardim Centenário|b|1754|-10897|-37096|12481
+Centenário|b|138|2794|-60709|8450
+Centenário|b|1293|-7227|-35905|6721
+Centenário|b|4701|-29131|-51178|5809
+Centenário|b|5024|-29627|-51014|9710
+Parque Centenário|b|3560|-23145|-46911|3335
+Centenário|b|1509|-8284|-35980|3416
+Centenário|b|4548|-26239|-49343|5789
+Centenário|b|1588|-8364|-36691|6069
+Centenário|b|3759|-22403|-47593|3936
+Centenário|b|3077|-21580|-45424|4329
+Centenário|b|4451|-27841|-50334|2731
+Centenário|b|2044|-9420|-40495|1821
+Residencial Centenário|b|3335|-20945|-48463|2653
+Centenário|b|4444|-26482|-49033|1778
+Centenário|b|4864|-29673|-51458|2393
+Centenário|b|4837|-29430|-52001|2090
+Centenário|b|19|-11719|-61764|2334
+Centenário|b|2663|-21742|-43357|1057
+Centenário|b|1824|-11175|-37984|2291
+Vila Centenário|b|967|-6370|-39307|1687
+Parque do Centenário|b|2044|-9426|-40489|1120
+Centenário|b|4768|-29213|-51322|1663
+Centenário|b|4959|-30254|-54940|1330
+Centenário|b|2762|-19772|-43036|1709
+Novo Centenário|b|99|-7504|-63023|1068
+Centenário|b|4671|-30845|-51819|1070
+Parque Centenário|b|3532|-24117|-49321|957
+Centenário|b|4611|-29789|-55761|649
+Vila Centenária|b|2851|-20413|-42900|401
+Residencial Centenário|b|5006|-28414|-54936|350
+Centenário|b|102|-3134|-58462|144
+Centenário|b|923|-7078|-40361|209
+Centenário|d|2751|-19690|-41468
+Centenário|p|3223|-22323|-42671
+Parque Centenário|n|3375|-22985|-47067
+Centenário|p|2238|-17072|-40156
+Condomínio Chácaras Centenário|n|3983|-22699|-51570
+Comunidade Vila Centenário|o|116|-3752|-58355

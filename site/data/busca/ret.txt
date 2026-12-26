@@ -1,0 +1,247 @@
+Retiro|b|3266|-22498|-44120|26337
+Retiro|b|3560|-23180|-46909|11145
+Retiro São Joaquim|b|3203|-22748|-42897|8782
+Retiro|b|3255|-22883|-42463|4091
+Retiro Saudoso|b|3113|-20302|-40378|2296
+Retiro|b|3203|-22735|-42872|1938
+da Reta|b|4553|-26240|-48596|3013
+Retiro|b|2162|-12959|-38475|754
+Retiro|b|4398|-27615|-48446|1162
+Retiro|b|1485|-8250|-35755|2412
+Retiro|b|3475|-22795|-45257|1270
+Retiro|b|1048|-3462|-40208|878
+Retroporto|b|3478|-23956|-46271|388
+Retto Júnior|b|2317|-21714|-43055|957
+Retiro do Paraíso|b|3237|-22476|-44472|350
+Retiro dos Lagos|b|2558|-18853|-41990|189
+Retiro|b|3175|-22998|-44331|216
+Retiro do Muriaé|d|3207|-21178|-42009
+Retiro|d|2956|-16053|-45011
+Retiro de Santo Antônio|d|2336|-16066|-44394
+Retiro|d|1934|-12129|-38812
+Retiro|d|1070|-3610|-39570
+Vila Retiro Velho|d|2421|-15593|-45140
+Retiro|p|1990|-14587|-39080
+Retiro|p|2201|-11683|-39117
+Retirada|p|1852|-11346|-39022
+Retiro|p|3245|-21318|-40984
+Retiro da Picada|p|2243|-11475|-43214
+Retiro de Cima|p|2198|-9968|-42122
+Retiro de Baixo|p|2198|-9894|-42094
+Retiro|q|2239|-14821|-40915
+Retiro do Parauá|i|264|-2859|-55182
+Retiro Grande|p|181|-936|-48726
+Retiro|p|1693|-9839|-36436
+Retiro 2|p|1693|-9884|-36464
+Retiro Velho|p|1693|-9848|-36390
+Retiro Grande|p|965|-4643|-37533
+Retirada|p|1281|-7480|-34947
+Retiro|p|1730|-10079|-36696
+Retiro|p|1723|-10367|-36491
+Retiro|p|1965|-9336|-38325
+Retiro|n|3522|-23782|-48320
+Retiro|i|501|-4703|-43462
+Retiro|p|502|-1940|-44556
+Sítio Retiro|p|932|-6139|-39824
+Novo Retiro|n|2513|-19831|-44166
+Retiro da Roça|p|2668|-17955|-46696
+Morro do Retiro|n|3311|-23365|-46297
+Retiro da Saudade|p|2430|-16159|-41813
+Retiro|q|1874|-13483|-43384
+Retiro|q|2642|-15495|-44372
+Retiro|i|1588|-8367|-36891
+Retiro|n|3345|-23281|-47730
+Retiro|n|3790|-23358|-46292
+Retomada Maria do Carmo|i|5111|-20289|-56038
+Retomada da Ouro Preto|i|5111|-20291|-56101
+Retiro|q|611|-2460|-45479
+Retomada Guapoy Mirim|i|5105|-23053|-55171
+Retiro|p|752|-7295|-40808
+Retiro|q|872|-9258|-42767
+Retiro das Pedras|n|2340|-20085|-43991
+Sitio Retiro 3|q|1520|-7960|-37593
+Sítio Retiro 1|q|1520|-7963|-37607
+Sítio Retiro 2|q|1520|-7961|-37603
+Sítio Retiro de Cima|q|1520|-7955|-37594
+Retiro|q|1520|-7949|-37587
+Retiro|q|616|-3175|-44452
+Retiro|q|589|-3161|-45275
+Retiro|p|434|-12612|-48287
+Retiro|q|5272|-16086|-56655
+Retomada|i|1541|-8646|-37923
+Retomada 2|i|1541|-8660|-37935
+Povoado Retiro|q|461|-3204|-44450
+Retiro|q|536|-2582|-43814
+Retiro dos Pimentas|n|2825|-21052|-45018
+Retiro Três Barras|n|2634|-19412|-43782
+Retiro|n|1309|-6479|-36174
+Retiro|q|906|-7104|-40144
+Sítio Retiro 2|q|1536|-9319|-36938
+Sítio Retiro 3|q|1536|-9347|-36956
+Sítio Retiro 5|q|1536|-9268|-36933
+Sítio Retiro|q|1536|-9315|-36947
+Sítio Retiro 4|q|1536|-9272|-36941
+Retiro|q|494|-3400|-44990
+Retomada Tekoha Japara|i|5127|-23211|-55456
+Retiro|q|569|-2105|-44754
+Retiro|q|2728|-16305|-44274
+Povoado Retiro|q|578|-3013|-44974
+Retiro dos Bois|q|2421|-15304|-45627
+Retiro|i|1507|-8439|-38732
+Bairro Retiro - Ex Colônia Velha|q|3379|-24877|-48011
+Fazenda Retiro|q|2218|-12402|-38621
+Retiro|l|3191|-22073|-41184
+Retiro|q|5549|-14408|-46713
+Retorna|l|5090|-30345|-50996
+Retiro|q|2247|-20429|-43037
+Retiro Capão de Coco|a|673|-5168|-42576
+Retiro dos Moreiras|q|2537|-19515|-44540
+Condomínio Retiro das Palmeiras|l|5180|-20646|-51798
+Retiro 2|o|3191|-22060|-41199
+Retiro Santo Antônio|o|303|369|-50828
+Retiro|o|4916|-31618|-52328
+Sítio Retroz|o|2044|-9228|-40293
+Retiro|o|3112|-20927|-41099
+Retiro|l|713|-4776|-42112
+Retiro 2|o|3522|-23739|-48403
+Retiro Novo|o|978|-3478|-39488
+Retiro Novo I|o|978|-3477|-39485
+Retiro Novo II|o|978|-3480|-39481
+Retiro Novo III|o|978|-3480|-39483
+Sítio Retiro|o|3304|-22438|-47335
+Retiro|o|508|-4576|-44183
+Retiro|o|3105|-19720|-40326
+Reta dos Garcias|o|2626|-20116|-44610
+Retiro dos Farias|o|2626|-20054|-44705
+Retiro|o|967|-6227|-39354
+Retiro I|o|967|-6229|-39354
+Retiro II|o|967|-6230|-39358
+Fazenda Retiro|o|3568|-22120|-47221
+Retiro|o|2611|-22406|-45422
+Retiro|o|2973|-21113|-44376
+Retiro dos Lagos|l|2397|-20253|-44731
+Retiro Umuarama|o|183|-6592|-49783
+Retiro|o|2034|-11263|-40569
+Retiro|o|1041|-5190|-39500
+Fazenda Retirada|o|2201|-11621|-39039
+Retiro|o|940|-5174|-40572
+Retirinho|o|903|-4630|-37581
+Retirinho I|o|903|-4629|-37584
+Retirinho|o|3056|-21691|-45232
+Retiro|o|1017|-4146|-38533
+Retiro|o|1045|-4916|-37905
+Retiro I|o|1045|-4919|-37899
+Retiro|o|1883|-14120|-41624
+Retiro|o|3525|-22426|-46783
+Retiro|o|2534|-20675|-45673
+Retiro|o|966|-6245|-38537
+Sítio Retiro|o|966|-6388|-38820
+Sítio Retiro I|o|966|-6390|-38823
+Sítio Retiro II|o|966|-6382|-38813
+Retalho I|o|1065|-3375|-39384
+Retiro Fazenda Pontal|o|294|-6877|-49157
+Retiro|o|2175|-12481|-38825
+Retiro|a|820|-5170|-42577
+Comunidade de Retireiros Rancho da Família|o|5472|-17779|-48827
+Comunidade Retiro do Irateua|o|212|-2070|-55740
+Retiro|o|673|-5165|-42573
+Comunidade de Retireiros Assentamento Bela Vista|o|1852|-11154|-39244
+Retiro I|o|1795|-10103|-37395
+Retiro II|o|1795|-10114|-37378
+Retirinho|o|2271|-22083|-46624
+Sítio Retiro|o|1566|-8637|-36351
+Retiro Serrano|o|2352|-19702|-43629
+Retiro|o|3299|-23518|-47669
+Fazenda do Retiro|o|2662|-19977|-44332
+Retiro dos Crioulos|o|2561|-18751|-42940
+Retiro|o|2021|-11317|-38022
+Bairro Retiro|o|3828|-23930|-47932
+Retiro 1|o|3828|-23934|-47927
+Retiro 2|o|3828|-23936|-47931
+Assentamento Retiro II|o|1025|-6129|-40764
+Retiro|o|1025|-6118|-40748
+Retiro|o|513|-1327|-44994
+Sítio Retiro|o|1639|-7706|-40349
+Retiro|o|3971|-25282|-49438
+Retiro Baixo|o|3971|-25284|-49444
+Retiro da União|o|4573|-29097|-49687
+Retiro Bonito|o|4221|-26042|-49700
+Retiro|o|1740|-9158|-35604
+Retiro 2|o|1740|-9160|-35607
+Retiro|o|3498|-24575|-47553
+Retiro Pedra Branca|o|3184|-22195|-42447
+Retiro|o|4110|-25770|-49301
+Retiro|o|1345|-7121|-35884
+Sítio Retiro|o|1647|-7684|-35310
+Retovado|o|5000|-31896|-51917
+Retiro Grande I|o|181|-943|-48739
+Retiro Grande II|o|181|-938|-48748
+Retiro Grande III|o|181|-942|-48761
+Retiro 1|o|1633|-7944|-36064
+Retiro 2|o|1633|-7940|-36058
+Retiro 3|o|1693|-9893|-36457
+Retiro Velho 2|o|1693|-9856|-36392
+Retiro|o|580|-2628|-45072
+Retiro|o|2634|-19450|-43635
+Retiro|o|1967|-12585|-39022
+Retiro|o|2111|-12172|-42973
+Retiro 2|o|1730|-10065|-36693
+Assentamento Retiro dos Simões|o|1309|-6548|-35974
+Assentamento Retiro dos Simões 1|o|1309|-6559|-35969
+Retiro Três de Maio Assentamento Santo Antônio|o|5143|-23225|-54031
+Retiro|o|715|-8209|-43032
+Retiro Pecuária Rio de Pedras|o|5377|-13060|-46762
+Retirada Bonita|o|2363|-19344|-49729
+Retiro|o|927|-3970|-40428
+Comunidade da Reta (Cabeceira das Pérolas)|o|2954|-19967|-42940
+Retiro|o|648|-6527|-46643
+Reta 1|o|2706|-20066|-44200
+Reta 2|o|2706|-20078|-44201
+Retiro de Fora|o|1848|-11758|-38250
+Retiro|o|761|-6655|-41755
+Comunidade Reta do Onça|o|3046|-19276|-42066
+Retiro|o|2006|-14229|-40012
+Retiro Grande|o|876|-7718|-40723
+Retiro|o|2703|-22323|-45303
+Retiro de Baixo|o|2703|-22319|-45311
+Retiro dos Preto|o|537|-3661|-45111
+Retiro|o|1863|-12012|-42077
+Retiro|o|1857|-12309|-44320
+Retiro|o|440|-12212|-46419
+Retiro|o|684|-7859|-45138
+Retiro|o|1813|-11310|-37476
+Retiro de Mangaraí|o|3158|-20151|-40460
+Retiro dos Bandeirantes|o|2624|-20225|-44387
+Fazenda Retimar|o|5140|-23504|-54816
+Retiro|o|2155|-13908|-41502
+Chácaras do Retiro|o|2823|-19940|-45136
+Retiro|o|2823|-19946|-45129
+Retiro|o|936|-3084|-41255
+Retiro I|o|936|-3081|-41250
+Retiro do PI|o|2437|-21941|-45088
+Retirinho|o|2349|-22325|-45730
+Retiro de Cima|o|1600|-8293|-35742
+Retiro|o|2724|-21219|-43270
+Fazenda Retiro|o|3092|-18816|-42675
+Retiro|o|692|-5324|-42577
+Retiro|o|2840|-22318|-45613
+Retiro|o|2342|-17867|-44066
+Retiro Velho|o|805|-4021|-42640
+Retiro 11|o|4199|-23579|-49872
+Retiro|o|3253|-21799|-42050
+Sítio Retiro|o|1287|-7195|-37118
+Retiro dos Barbosas|o|3567|-22492|-44916
+Retiro|o|1534|-7702|-39786
+Retiro dos Oitis|o|728|-7240|-42265
+Retiro|o|676|-6074|-42710
+Retiro dos Mendes|o|2925|-19029|-43780
+Reta Grande|o|4270|-23930|-50559
+Retiro|o|2957|-20753|-45058
+Retiro da Mata|o|2649|-19241|-43990
+Retiro|o|839|-7804|-45146
+Sítio Retiro|o|1410|-6693|-38653
+Retiro|o|2555|-22674|-45851
+Retiro do Baú|o|2877|-21083|-43811
+Retiro Terra Grande|o|334|-8095|-48970
+Retiro|o|818|-5845|-42381
+Retiro Fazenda Novos Horizontes|o|390|-7035|-48777

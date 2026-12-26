@@ -1,0 +1,635 @@
+Cidade de Deus|b|111|-3021|-59948|82992
+Cidade de Deus|b|3242|-22948|-43363|30576
+Del Castilho|b|3242|-22880|-43272|20597
+Nova Descoberta|b|1596|-8005|-34928|28697
+Demarchi|b|3811|-23740|-46557|25267
+Praia de Itaparica|b|3173|-20371|-40304|28676
+Deodoro|b|3242|-22852|-43386|10402
+Dendê|b|949|-3798|-38557|13438
+Dezoito do Forte|b|1754|-10899|-37071|20235
+Vila de Cava|b|3224|-22680|-43452|16413
+Desvio Rizzo|b|4701|-29204|-51236|18864
+Demócrito Rocha|b|949|-3762|-38565|10460
+Vila Nova de Colares|b|3166|-20181|-40210|16721
+Nossa Senhora de Nazaré|b|1163|-5817|-35231|15052
+Nossa Senhora de Fátima|b|2309|-19937|-43906|9779
+Nova Descoberta|b|1163|-5827|-35198|10359
+DEPUTADO JOSÉ ANTÔNIO LIBERATO|b|1509|-8287|-35944|12544
+Alto de São Manoel|b|1162|-5211|-37333|14287
+Santa Delmira|b|1162|-5145|-37359|14012
+Nossa Senhora de Fátima|b|4701|-29143|-51178|10782
+Despraiado|b|5219|-15570|-56093|9268
+Distrito de Várzea Nova|b|1416|-7121|-34960|14624
+Balneário de Carapebus|b|3166|-20221|-40211|8304
+Nossa Senhora de Lourdes|b|4701|-29168|-51161|8574
+Decoville|b|219|-1377|-48328|13423
+de Gravatá|b|4479|-26833|-48635|14276
+Nossa Senhora de Lourdes|b|2663|-21770|-43325|7589
+Desterro|b|1465|-7894|-34917|13126
+Nossa Senhora de Fátima|b|3221|-22810|-43434|11219
+Nossa Senhora de Fátima|b|4970|-29695|-53817|8443
+Centro de Engenheiro Pedreira|b|3209|-22678|-43609|11199
+Centro de Olinda|b|3221|-22817|-43412|9512
+Cidade Jardim de Florianópolis|b|4559|-27571|-48627|7440
+Centro de Vila Velha|b|3173|-20332|-40291|6113
+Nossa Senhora de Fátima|b|2003|-14778|-39268|8435
+Centro de Campina Grande|b|1293|-7220|-35883|6175
+Praia de Iracema|b|949|-3721|-38516|3033
+de Machados|b|4479|-26870|-48688|9487
+Praia de Carapebus|b|3166|-20233|-40218|4640
+Nossa Senhora de Lourdes|b|4970|-29698|-53796|5844
+Senhora de Fátima|b|2315|-19938|-44173|4895
+Alto de Pinheiros|b|3677|-22741|-47173|7664
+Alto de São Pedro|b|3871|-23032|-45544|5142
+De Lourdes|b|949|-3741|-38463|2310
+Nossa Senhora de Fátima|b|95|-6644|-69876|8927
+São Defende|b|4385|-28704|-49457|4526
+Lagoa de Carapebus|b|3166|-20224|-40219|3157
+Bairro de Fátima|b|3166|-20248|-40264|3143
+Nossa Senhora de Fátima|b|903|-4556|-37771|6227
+Del Rey|b|4261|-25588|-49158|3637
+Parque de Exposições|b|1110|-5898|-35261|3848
+Nossa Senhora de Fátima|b|281|-2921|-48946|5445
+Derby|b|1596|-8056|-34900|1867
+Nossa Senhora de Fátima|b|2804|-18559|-46532|4008
+Alto de São João|b|3871|-23031|-45552|3158
+Delamare|b|3209|-22687|-43587|4396
+Praia de Belas|b|4931|-30051|-51231|1522
+Nossa Senhora de Lourdes|b|903|-4579|-37775|3992
+Dehon|b|4587|-28477|-49020|3470
+Desbravador|b|4377|-27055|-52602|2426
+Jardim de Alah|b|3113|-20378|-40373|2201
+Nossa Senhora de Fátima|b|3112|-20834|-41112|2698
+Nossa Senhora de Nazaré|b|119|-2637|-56728|3127
+Nossa Senhora de Fátima|b|2851|-20414|-42888|3757
+Nossa Senhora de Fátima|b|11|-10882|-61900|2626
+Praia de Capuba|b|3166|-20108|-40182|1573
+Parque de Exposição|b|826|-7085|-41435|3022
+Nossa Senhora de Fátima|b|4501|-26792|-48658|3959
+Nossa Senhora de Fátima|b|3260|-22433|-42975|2281
+Nossa Senhora de Fátima|b|1045|-4938|-37959|2864
+Parque de Exposições|b|4379|-27224|-52003|2658
+Nossa Senhora de Fátima|b|1622|-7980|-38289|2500
+Nossa Senhora de Fátima|b|1953|-10508|-39029|2892
+de Lourdes|b|3174|-20306|-40316|1602
+Nossa Senhora de Fátima|b|4419|-28695|-49301|2873
+Nossa Senhora de Fátima|b|5128|-19019|-57655|2427
+De Fátima|b|817|-2906|-41768|1949
+Jardim de Lourdes|b|3434|-23638|-46838|1638
+Parque de Exposições|b|3077|-21603|-45440|1964
+Centro de Japeri|b|3209|-22644|-43656|2124
+Nossa Senhora de Lourdes|b|4367|-27392|-51227|2952
+Nossa Senhora de Lurdes|b|4010|-25767|-53063|2664
+Nossa Senhora de Lourdes|b|4601|-26860|-52402|2469
+Vila de Carli|b|4598|-27019|-51146|2361
+Nossa Senhora de Fátima|b|2805|-18935|-46989|2004
+De Campinas|b|126|-3472|-68944|2801
+Nossa Senhora de Fátima|b|2967|-19317|-46048|2556
+de Lazzer|b|4701|-29149|-51147|1091
+Vila De Vitoriana|b|3352|-22780|-48401|1551
+Nossa Senhora de Fátima|b|90|-4883|-66902|2518
+Nossa Senhora de Fátima|b|713|-4839|-42170|2182
+Nossa Senhora de Fátima|b|108|-7255|-64792|2122
+Nossa Senhora de Fátima|b|1057|-3664|-40383|1196
+Bairro de Fátima|b|3263|-22241|-43712|1603
+Nossa Senhora de Aparecida|b|134|-2536|-57752|2506
+Jardim de Itapoan|b|3677|-22767|-47143|1311
+Nossa Senhora de Fátima|b|4355|-28264|-49169|1916
+Nossa Senhora de Fátima|b|913|-7315|-39299|1433
+Jardim de Lúcia|b|3335|-20936|-48476|1459
+Centro de Barão de Juparanã|b|3263|-22345|-43681|1475
+Nossa Senhora de Fátima|b|684|-7874|-45209|2544
+Jardim de Deus|b|308|-6|-51180|1201
+Lagoa de Dentro|b|1293|-7200|-35956|725
+Nossa Senhora de Fátima|b|4440|-27441|-49617|1890
+Nossa Senhora de Fátima|b|116|-3884|-59083|1848
+Nossa Senhora de Fátima|b|5047|-29643|-50789|1462
+Jardim de Maria|b|1652|-9736|-36654|863
+de Villa|b|4593|-28537|-49299|1931
+de Pedreiras|b|4479|-26848|-48669|1121
+Nossa Senhora de Fátima|b|4902|-28294|-53492|1463
+Nossa Senhora de Santana|b|3181|-22463|-43830|1075
+de Carli|b|3105|-19822|-40283|1048
+Nossa Senhora de Fátima|b|1412|-6875|-36934|2045
+De São José|b|80|-3584|-59135|1372
+Nossa Senhora de Fátima|b|2577|-19484|-46532|1733
+Nossa Senhora de Fátima|b|2754|-17842|-40379|1442
+Nossa Senhora de Fátima|b|131|-3357|-64706|1068
+Nossa Senhora de Fátima|b|5080|-28512|-50936|1117
+Nossa Senhora de Fátima|b|2606|-20237|-43801|1156
+Vila de Sá|b|2309|-19877|-43921|304
+Nossa Senhora de Fátima|b|998|-3532|-40336|1272
+Nossa Senhora de Nazaré|b|81|-974|-62921|1683
+Jardim de São Brás|b|4887|-28770|-51604|1455
+de Fátima|b|4730|-28636|-53589|1082
+Nossa Senhora de Fátima|b|4415|-27177|-51494|1419
+Nossa Senhora de Lourdes|b|713|-4832|-42175|1078
+Distrito de Encantado do Oeste|b|3936|-24414|-53653|1121
+Bairro de Americana|b|3870|-23319|-47783|731
+Alto de São Marcos|b|1655|-9836|-35902|1895
+de Fátima|b|3255|-22895|-42461|776
+Centro de Sucesso|b|1060|-4945|-40537|1226
+Nossa Senhora de Aparecida|b|80|-3575|-59129|980
+De São Francisco|b|127|-2570|-57863|1510
+De Fátima|b|686|-4256|-42295|920
+De Olinda|b|80|-3581|-59128|907
+Nossa Senhora de Fátima|b|2842|-17336|-44938|838
+Nossa Senhora de Fátima|b|2304|-21239|-43774|613
+De Santa Luzia|b|80|-3584|-59131|861
+Nossa Senhora de Lourdes|b|5508|-17313|-48284|962
+Nossa Senhora de Fátima|b|999|-7386|-38782|850
+Nossa Senhora de Lourdes|b|4446|-27179|-51519|912
+Nossa Senhora de Lourdes|b|1795|-10217|-37432|812
+Cidade de Deus|b|3654|-23548|-46771|285
+Distrito de Bragantina|b|3936|-24609|-53615|811
+Nossa Senhora de Fátima|b|986|-7592|-39277|875
+Nossa Senhora de Oliveira|b|5080|-28493|-50933|633
+Nossa Senhora de Aparecida|b|198|-2169|-56742|1250
+De Fátima|b|826|-7084|-41473|567
+Nossa Senhora de Fátima|b|5215|-13665|-59790|920
+Nossa Senhora de Fátima|b|4237|-25827|-53480|986
+Nossa Senhora de Fátima|b|4601|-26884|-52421|591
+Nossa Senhora de Fátima|b|990|-6522|-39524|758
+Nossa Senhora de Fátima|b|85|-2967|-57582|733
+Centro de Conservatória|b|3263|-22290|-43928|507
+Centro de Parapeúna|b|3263|-22094|-43831|471
+Centro de Campos Belos|b|926|-4100|-39056|784
+Centro de Guatá|b|4455|-28384|-49439|775
+Nossa Senhora de Fátima|b|1474|-8377|-35446|612
+Centro de Barro Branco|b|4455|-28417|-49411|658
+de Costa|b|4477|-28650|-49202|583
+Parque de Exposição|b|3121|-18385|-40814|539
+Nossa Senhora de Fátima|b|2917|-19314|-47525|594
+Nossa Senhora de Lourdes|b|2577|-19504|-46547|489
+Nossa Senhora de Lurdes|b|4333|-26961|-49378|644
+Nossa Senhora de Fátima|b|4696|-29313|-51500|392
+Nossa Senhora de Fátima|b|951|-3749|-40808|437
+Nossa Senhora de Lourdes|b|4185|-25717|-53766|455
+Centro de Pentagna|b|3263|-22159|-43753|253
+de Brida|b|4593|-28514|-49311|373
+Centro de Santa Isabel do Rio Preto|b|3263|-22228|-44067|223
+Nossa Senhora de Lourdes|b|4583|-28514|-49454|514
+Nossa Senhora de Fátima|b|23|-10405|-65324|117
+Nossa Senhora de Fátima|b|4699|-28265|-51690|222
+Nossa Senhora de Lourdes|b|4828|-29488|-54688|136
+De Piapara - Antiga Estação Alambari|b|3352|-22842|-48283|18
+Chácara de Recreio Recanto do Bosque|b|5155|-23058|-54172|6
+Alto de Pinheiros|d|3829|-23554|-46709
+Vila Nova de Campos|d|3191|-21444|-41406
+Vila Nova de Minas|d|2743|-16461|-43868
+Alto de Santa Helena|d|2558|-18654|-41572
+Distrito de Mandacaru|d|2044
+Lagoa de Santo Antônio|d|2819|-19570|-44034
+Lagoa de São José|d|1487|-9266|-36705
+Vila de Volta Grande|d|4530|-26479|-49607
+Vila de Fátima|d|2336|-16035|-44460
+Vila Nova de Bananal|d|3107|-19687|-41126
+Nossa Senhora de Fátima|d|3135|-18906|-40171
+Nossa Senhora de Fátima|d|4836|-28471|-51572
+Praia de Marudá|d|218|-631|-47644
+Lagoa de São João|d|904|-4400|-38741
+Nossa Senhora de Fátima|d|5116|-22084|-56599
+Lagoa de Fora|d|1521|-8550|-40484
+Nossa Senhora de Fátima|d|4984|-27819|-53750
+Lagoa de João Carlos|d|1529|-7879|-35860
+Praia de Fagundes|d|1349|-6945|-34866
+Vila de Laranja da Terra|d|3138|-19903|-41014
+Vila Nova de Florença|d|4251|-23592|-50869
+Lagoa de Baixo|d|2900|-16289|-42426
+Morro de São João|d|428|-11329|-48357
+Lagoa de Pau|d|2638|-19562|-42710
+Morro de Dentro|d|4866|-29395|-49985
+Núcleo de apoio rural Rio Preto|p|16|-8333|-62891
+Alto de Areias|p|3191|-21917|-41212
+Vila de Palha|p|3191|-21547|-41331
+Lagoa de Pedras|p|2044|-9334|-40243
+Jardim de Laje|p|1620|-8011|-35182
+Centro de Ressocialização de Ariquemes|p|1|-9788|-63080
+Nossa Senhora de Fátima|p|5370|-17666|-48706
+Nova de Carli ou Botavo|p|473|-8520|-46735
+Lagoa de Dentro 1|p|1477|-7660|-40507
+Vila de Graça|p|940|-5293|-40719
+Vila de Cajazeiras 2|p|903|-4865|-37514
+Jardim de São José|p|1045|-5016|-38049
+Lagoa de Algodão|p|1883|-14135|-41673
+Praia de Fátima|p|129|-4305|-69889
+Vila de Fátima|p|1114|-5658|-35293
+Vila de São Sebastião|p|1114|-5674|-35255
+Centro de Acolhimento Warao - Emater|i|882|-5061|-42705
+Centro de Acolhimento Warao - Memorare|i|882|-5047|-42817
+Centro de Acolhimento Warao - Poty Velho|i|882|-5035|-42828
+Centro de Acolhimento Warao - Vila Concórdia|i|882|-5130|-42778
+Vila de Cabeceira|p|292|-1188|-46334
+Lagoa de Dentro|p|918|-4295|-37995
+Lagoa de Fora|p|1892|-13860|-42445
+Centro de Detenção Provisória ASP Nayan Xavier Ribeiro|n|3754|-21204|-47684
+Bairro de Jaguari|n|3824|-23159|-45945
+Lagoa de Pedra|p|1492|-8052|-36291
+Lagoa de Cima|p|2086|-10591|-39417
+Sítio de Baixo|p|2086|-10485|-39520
+Lagoa de Daniel|p|2060|-13866|-41930
+Vila de Fátima|p|509|-4133|-43222
+Núcleo de Serviço 1 - NS - 1/B|p|2639|-15146|-43984
+Sítio Lagoa de Negro|p|1488|-7832|-35685
+Alto de Areia|p|587|-4786|-44584
+Nossa Senhora de Fátima|p|214|-1980|-47523
+Lagoa de Cima|p|2125|-9441|-43632
+Lagoa de Cima|n|3191|-21756|-41523
+Cidade de Palha|q|3191|-21724|-41315
+Lagoa de Baixo|p|2158|-11586|-37888
+Centro de Detenção Provisória de Mogi das Cruzes|n|3610|-23427|-46244
+Comunidade de Pescadores Boa União|p|121|-1547|-60174
+Sítio Lagoa de Pedra|p|1321|-7012|-35893
+Comunidade de Pescadores Barreirão|p|513|-1305|-44991
+Vila de São Pedro|p|1923|-10591|-38296
+Praia de Mangue Seco|p|605|-2451|-44159
+Lagoa de João Gomes|n|1293|-7173|-35991
+Sítio de Dentro|p|4546|-27660|-48776
+Residencial Lagoa de Pedra / Nina Liberato|n|1509|-8271|-36034
+Lagoa de Maria Clemência|q|2239|-14783|-40960
+Lagoa de Melquíades|q|2239|-15272|-41049
+Lagoa de Vitorino|q|2239|-14730|-40864
+Lagoa de Areia|p|1537|-8476|-37517
+Lagoa de Praia|p|1405|-6799|-34919
+Praia de Campina|p|1405|-6815|-34917
+Lagoa de Dentro|p|2082|-11270|-40852
+Lagoa de Caldeirão|p|1683|-9508|-36553
+Praia de Quitéria|p|965|-4727|-37301
+Lagoa de Santa Cruz|p|1703|-9126|-37770
+Lagoa de São João|p|1394|-7755|-37956
+Jardim de Baixo|p|950|-4490|-37793
+Jardim de Cima|p|950|-4496|-37790
+Sítio de Recreio Vila Real I, II e III|n|3593|-22083|-49858
+Morro de Igino|p|2046|-11144|-41960
+Vila de Nogueira|p|74|-3300|-64782
+Sítio de Araçá|p|1526|-7474|-35269
+Condomínio de Chácaras Laginha|n|5457|-16332|-48361
+Condomínio de Chácaras Mato Grande|n|5457|-16340|-48339
+Condomínio de Chácaras Pirapitinga|n|5457|-16358|-48303
+Lagoa de Dionísio|p|1983|-12460|-42225
+Sítio Lagoa de Dentro 1|p|1335|-6598|-35318
+Alto de São Francisco|p|1978|-12980|-42218
+de Monte Alegre|q|3112|-20732|-41269
+Lagoa de Ouro|p|528|-5455|-44157
+de Guaxuma|i|2137|-16781|-39470
+Nossa Senhora de Fátima|q|151|-1718|-48888
+Nossa Senhora de Nazaré Rio Itacuruçá Alto|q|151|-1871|-48925
+Nossa Senhora de Nazaré Rio Itacuruçá Médio|q|151|-1864|-48927
+Lagoa de Dentro|p|1882|-11956|-42574
+Sítio de Lazer Tarumã|n|5555|-16659|-49560
+Nossa Senhora de Nazaré|q|182|-2224|-49412
+Vila de Carapajó|q|182|-2279|-49378
+Loteamento de Baú|q|1648|-8106|-35314
+de São José|i|978|-3180|-39417
+de São Daniel|q|978|-3568|-39537
+de São Daniel (1)|q|978|-3571|-39547
+de São Daniel (2)|q|978|-3569|-39551
+Condomínio de Chácaras Ribeirão|n|5381|-18092|-47989
+Sítio Jardim de Cima|p|1366|-6988|-35463
+Morro de Santo Antônio|q|2604|-19531|-43174
+Vila de Lindoia|n|102|-2909|-59053
+Recanto de Itumbiara/Recanto da Serra|n|5446|-18317|-49044
+Nossa Senhora de Fátima I|i|109|-3348|-60538
+Vila de Fátima|p|1491|-7367|-37362
+de Caieiras Velha|i|3105|-19921|-40174
+de Guaxindiba|i|3105|-19862|-40128
+Vila de Tibicanga|p|4047|-25341|-48270
+Fazenda de Baixo|p|1109|-6133|-38428
+Lagoa de Santo Antônio|q|2793|-17148|-46829
+Praia de Itamambuca|n|3888|-23401|-45008
+Morro de Dentro|q|1969|-14296|-42828
+Lagoa de Cruz|p|1595|-7647|-37832
+Vila de Pedrinhas|p|265|-867|-47376
+Lagoa de Santo Antônio|p|2649|-19259|-44011
+Centro do de Baixo|p|532|-5383|-44280
+Lagoa de Fora|p|1213|-5917|-35586
+Lagoa de Jucá|p|1247|-7688|-35997
+Nossa Senhora de Fátima|i|5198|-15451|-52860
+de Lage dos Negros|q|1900|-10181|-40961
+Nossa Senhora de Aparecida|i|129|-4226|-69816
+Nossa Senhora de Nazaré do Itaboca|i|93|-4142|-63325
+Sítio de Janoca|q|1874|-13148|-43389
+Nossa Senhora de Nazaré|i|114|-3680|-57077
+Senhora de Nazaré|i|114|-3866|-57174
+Condomínio de Chácaras Aeroporto|n|3883|-21894|-50499
+Povoado de Pimentel|q|2819|-19639|-44083
+Chácara de Recreio Represa|n|3644|-22743|-47223
+Centro de Aguida|q|541|-3300|-44439
+Alto de Pedra|q|541|-3231|-44113
+Lagoa de Cima|p|850|-9061|-43023
+Chácaras de Recreio San Remos|n|3409|-22602|-47225
+Lagoa de Baixo|p|758|-9327|-43720
+Bairro de Fátima|q|2851|-20412|-42886
+Comunidade de Aruti|i|125|-309|-66015
+Comunidade de Bacabau|i|125|-361|-66221
+Nossa Senhora de Nazaré|i|125|-256|-66903
+de Cucuí|i|125|1190|-66837
+de São Miguel do Guamá|q|276|-1527|-47845
+Nossa Senhora de Fátima do Crauateua|q|276|-1555|-47726
+de Campinho|q|2442|-20485|-43862
+Vila de Santa Brígida Residence & Club|n|3575|-23080|-46972
+Jardim de Portugal|n|3790|-23303|-46208
+Alto de Piedade|n|3692|-23753|-47423
+de Areias Pequenas|q|4328|-26368|-48700
+Loteamento Alto de Campina|n|1396|-7285|-35930
+Lagoa de João|q|2134|-14528|-40565
+Residencial Jardim de Liz|n|673|-5042|-42496
+Distrito de Taunay|i|5111|-20291|-56075
+De Boa Esperança|n|3195|-22470|-42086
+Parque de Pirapora|n|3775|-23618|-47565
+Nossa Senhora de Fátima|q|2377|-17510|-42599
+Lagoa de Dentro|q|872|-9325|-42754
+de Varginha|q|2340|-20270|-44082
+Comunidade de São Gabriel|i|83|-4347|-69968
+Lagoa de Barro|q|2639|-15223|-43325
+Cidade de Deus|q|608|-2929|-44259
+Nossa Senhora de Fátima|n|3875|-23156|-47663
+Lagoa de Dentro|i|460|-5376|-46493
+São de Deus|i|460|-5374|-46539
+Nossa Senhora de Nazaré|i|126|-3548|-69150
+de Cuapu|i|126|-3601|-69238
+Alto de Negras|q|1546|-8986|-37486
+Nossa Senhora de Lourdes|i|82|-3317|-57018
+Vila de Pitinga|n|121|-776|-60086
+Condomínio de Ranchos - Tupiraçaba|n|5480|-14412|-48963
+Nossa Senhora de Nazaré|i|124|-2992|-67824
+de Ipiranga|q|1303|-7248|-34848
+Nossa Senhora de Fátima|a|1590|-9108|-40737
+Sítio dos Dé|q|1641|-8775|-37228
+Lagoa de Dentro|q|1014|-5701|-40802
+Lagoa de Dentro 1|q|1014|-5703|-40801
+Lagoa de Dentro 2|q|1014|-5703|-40805
+Lagoa de Dentro 3|q|1014|-5706|-40800
+de Furada|q|1014|-5765|-40871
+de Itabatinga|q|222|-2550|-49629
+de Uxizal|q|222|-2570|-49648
+Assentamento de Sobradinho|n|2206|-9504|-40800
+Lagoa de Maria Clemência|q|1840|-14779|-40964
+Nossa Senhora de Fátima|i|5153|-20368|-56137
+de Baiano|q|256|-826|-48653
+de Mangabal|q|256|-866|-48657
+Vila de Câmara do Marajó|q|181|-891|-48668
+Recanto de São Marcos|n|2744|-22404|-46492
+Chácaras de Recreio Ouro Verde|n|3423|-22344|-48316
+Praia de João Francisco|n|3236|-22206|-41477
+Nossa Senhora de Fátima|i|84|-4389|-62072
+Alto de Pedra 2|q|563|-2946|-45093
+Alto de Pedra|q|563|-2943|-45082
+Setor de São Francisco|n|2216|-11448|-38881
+de São Lourenço|i|120|-8178|-67301
+de Siqueira|q|1599|-8676|-35133
+Lagoa de Fora|q|2184|-11022|-41623
+de Belterra|i|170|-2632|-54941
+Praia de Baixo|q|453|-2296|-44632
+Morro de São Paulo|n|1894|-13404|-38916
+Vila de Monte Alegre|q|1894|-13612|-38920
+Lagoa de Fora|n|4339|-29134|-49607
+de Sibaúma|q|1231|-6278|-35039
+Nossa Senhora de Fátima|i|77|-4383|-62074
+Comunidade de Santa Inês|i|81|-755|-63205
+Nossa Senhora de Nazaré - A|i|81|-974|-62920
+Nossa Senhora de Nazaré - B|i|81|-974|-62919
+Nossa Senhora de Fátima|i|1691|-9061|-35731
+Morro de Lúcio|q|1921|-11164|-41967
+Chácaras de Recreio Danúbio Azul|n|3483|-22687|-47099
+Alto de Negras 2|q|1666|-8994|-37479
+Nossa Senhora de Fátima|i|113|-2792|-64866
+Setor de Chácaras Moinho Velho|o|5569|-15616|-47851
+Setor de Chácaras do Bananal|o|5569|-15599|-47856
+Jardim de Alá|l|3067|-18838|-48143
+Vila de Aroeiras|n|2609|-20321|-44617
+Povoado de Santa Maria|q|5409|-14758|-46676
+Praia de Carapebus|n|3189|-22249|-41588
+Nossa Senhora de Lourdes|n|4483|-28661|-49512
+Lagoa de Sanguessuga|n|5121|-19588|-54037
+Alto de Pedra|q|578|-2942|-45080
+de Paulos|q|2295|-18412|-41306
+Comunidade de Ilhinha|i|123|-420|-65023
+Chácara de Santa Rita de Cássia|n|2964|-20063|-44820
+Lagoa de Dentro|q|1125|-5812|-35502
+Alto de Pariconha|i|1718|-9259|-38007
+Vila Residencial de Peixoto|n|2580|-20306|-47072
+de Ribanceiras|q|2996|-16471|-45104
+de Guarimandiua|q|502|-2045|-44655
+de Engole|q|502|-2021|-44622
+de Mata|q|502|-2033|-44668
+Sítio de Santana|q|2055|-11838|-38932
+Lagoa de Pedra|q|1151|-6340|-38357
+Condomínio de Chácaras|n|5456|-16596|-48941
+Sítio de Zaza|q|2172|-12042|-38858
+Nossa Senhora de Fátima|n|2982|-20691|-46351
+Praia de Mariana|n|3493|-20330|-49170
+Recanto de Apertados|n|4029|-24215|-53326
+Sítio de Recreio São Francisco|n|3651|-22176|-50071
+Sítio de Recreio São Francisco de Assis|n|3651|-22174|-50094
+Chácaras de Itapuã|n|4275|-22981|-50924
+Praia de Pedra Grande|n|1186|-4978|-36855
+Nossa Senhora de Fátima|q|3083|-17510|-42600
+Morro de São João|q|337|-11023|-48571
+Centro de Jacu|o|882|-4890|-42776
+Lagoa de Dentro|o|882|-4972|-42660
+Nossa Senhora de Fátima|o|882|-5269|-42730
+Condomínio de Chácaras El Colorado|o|3067|-19007|-48445
+Condomínio de Chácaras Peroba|o|3067|-19032|-48520
+de Água Limpa|q|2944|-18494|-43194
+Bairro de Lavras|o|3824|-22962|-46001
+Bairro Vila de Fátima|q|2459|-21027|-44225
+Fazenda Lagoa de Pedra|o|1957|-12089|-38981
+Lagoa de Pedra|o|1957|-12092|-38988
+Lagoa de Itaparica|a|2243|-10993|-42760
+Vila de Santa Bárbara|n|3909|-21077|-50099
+Lagoa de Baixo|l|978|-3491|-39458
+Chácaras de Recreio Felicidade|o|3823|-20749|-49345
+Chácaras de Lazer Rio das Antas|n|3577|-22431|-49511
+Condomínio de Chácaras Aldeia dos Pilões|n|5390|-16503|-50600
+Centro de Santa Rita|a|582|-5321|-43790
+Comunidade de Olhos d'Água|o|2743|-16893|-43896
+Comunidade de Pau d'Óleo|o|2743|-16447|-44005
+Distrito de Inhobim|o|2239|-15157|-40872
+Lagoa de Justino|o|2239|-14703|-40779
+Fazenda de Cima|l|1784|-10868|-37792
+de São João|a|904|-4407|-38729
+Lagoa de Baixo|l|1483|-8210|-36450
+Morro de São João|q|369|-11244|-48443
+Distrito de Goio-Ên|o|4377|-27240|-52758
+Lagoa de Dentro|a|2113|-10920|-40988
+Vila de Moura|a|81|-1458|-61635
+Lagoa de Dentro|o|1652|-9791|-36686
+Condomínio de Chácaras Canto da Mata|o|5306|-11775|-55586
+Alto de Santo Antônio|a|1793|-10378|-36586
+Vila de Campina|a|88|-3311|-61116
+Alto de Vieira|o|3223|-22260|-42703
+Loteamento de Bananal do Sul|o|3139|-19528|-39973
+Centro de João Joaquim|o|501|-5293|-43732
+Comunidade de Nossa Senhora de Nazaré|l|91|-3383|-59733
+Lagoa de Dentro 2|o|1477|-7659|-40513
+Lagoa de Dentro 3|o|1477|-7668|-40513
+Lagoa de Dentro 4|o|1477|-7668|-40505
+Lagoa de Dentro 5|o|1477|-7652|-40510
+Lagoa Nova de Baixo|o|1039|-4947|-38677
+Lagoa Nova de Baixo I|o|1039|-4943|-38674
+Alto de Fora|o|2201|-11719|-38999
+Condomínio Recanto de Fama|o|2259|-21461|-45839
+Sítio de Paivas|o|2259|-21359|-46025
+Lagoa de Dentro|o|903|-4792|-37589
+Lagoa de Sousa|o|931|-4172|-38353
+Lagoa de Sousa II|o|931|-4171|-38368
+Lagoa de Sousa III|o|931|-4170|-38356
+Lagoa de Sousa IV|o|931|-4174|-38357
+Sítio Alto de Pedra|l|1527|-7996|-38018
+Alto de Pedra|l|1730|-10114|-36752
+Comunidade de Pescadores do Castanho|o|234|-1586|-55970
+Distrito de Aroeira|o|1929|-11673|-39169
+Lagoa de Fora|o|1628|-7926|-35713
+Lagoa de Fora - Tamanduá de Cima|o|1628|-7925|-35722
+Lagoa de Dentro|o|830|-4393|-41776
+Lagoa de Baixo|l|2207|-12054|-41575
+Lagoa de Dentro|o|1065|-3252|-39268
+Condomínio de Ranchos São José|o|3491|-21768|-49043
+Condomínio de Ranchos (Ranchos Bedori)|o|2548|-20322|-48934
+Lagoa de Serra|o|1325|-6839|-35450
+Chácaras de Recreio Ouro Verde|o|3333|-20864|-47604
+Morro de São Miguel|o|954|-3355|-41011
+Comunidade de Retireiros Rancho da Família|o|5472|-17779|-48827
+Lagoa de Dentro|o|2220|-10947|-38977
+Comunidade de Retireiros Assentamento Bela Vista|o|1852|-11154|-39244
+Comunidade de Nova Vitória|l|4151|-25566|-53441
+Lagoa de Pedra 2|l|1510|-7806|-35730
+Povoado de São Gabriel|o|980|-3002|-39840
+Lagoa de Fora|l|2868|-19481|-44129
+Lagoa de Santa Marta|o|4452|-28563|-48807
+Jardim de Dentro|o|1779|-11322|-37773
+Assentamento Lagoa de Fora|o|872|-9043|-42566
+Lagoa de Duas Mães|o|1908|-10665|-39439
+Fazenda de Dentro|o|2040|-10193|-38140
+Sítio Lagoa de Cobra - Sítio Velho|o|1488|-7798|-35648
+Nossa Senhora de Fátima 1|o|1489|-8483|-35609
+Nossa Senhora de Fátima 2|o|1489|-8487|-35608
+Praia de São Jorge|l|524|-1173|-45638
+Lagoa de Dentro|o|1681|-9798|-36877
+Lagoa de Cima|o|2158|-11569|-37901
+Alto São de Gonçalo|o|2027|-10899|-39878
+Sítio de Piaus|o|2027|-10560|-39771
+Lagoa de Cima|o|624|-5561|-44455
+Povoado Lagoa de Baixo|o|624|-5574|-44438
+Povoado de são sebastião barra seca|o|3162|-18910|-40584
+Comunidade de Pescadores Porto 55 Goiabeira|o|4039|-24215|-54314
+Morro de Areia|o|793|-4069|-42800
+Vila de Floresta|o|1025|-6587|-40626
+Lagoa de Baixo|o|943|-2894|-40235
+Lagoa de Pedra|o|1321|-7013|-35889
+Sítio Lagoa de Pedra 1|o|1321|-7009|-35900
+Lagoa de Dentro|o|1899|-9494|-43030
+Lagoa de Dentro do Pombo|o|1899|-9536|-43067
+Comunidade de Pescadores Ponta do Rela|o|513|-1483|-44952
+Centro de Nazaré II|o|582|-5328|-43825
+Lagoa de Corumbá|o|2426|-20399|-44678
+Vila de Quatro Bocas|l|215|-846|-47591
+Povoado de Candiais Placas|o|1584|-7971|-35542
+Lagoa de Dentro|o|723|-3542|-41496
+Bairro de Gardênia I|o|3740|-22620|-50903
+Bairro de Gardênia II|o|3740|-22615|-50903
+Lagoa de Dentro|o|1804|-9927|-37651
+Fazenda de Cima|o|731|-10445|-44836
+Lagoa de Dentro|o|1861|-13702|-40873
+Fazenda de Cima|o|2143|-11121|-39583
+Lagoa de Emiliano|o|2056|-11383|-41871
+Lagoa de Ademar|o|2043|-11327|-41616
+Comunidade de Pescadores Congos|o|632|-6690|-43732
+Alto de Paulo|o|2242|-13611|-39551
+Morro de Baixo|o|497|-3586|-44317
+Morro de Cima|o|497|-3586|-44301
+Lagoa de Dentro|o|1902|-11733|-41703
+Lagoa de Felix|o|1902|-11864|-41658
+Bairro de Santa Cecília|o|3291|-23453|-48577
+Lagoa de Cima|o|1683|-9569|-36709
+Loteamento de Lazer|o|5114|-21650|-52288
+Lagoa de Pedra|o|1717|-9674|-37357
+Lagoa de Barro|o|1256|-6894|-35757
+Centro do de Cima|l|532|-5381|-44288
+Lagoa de Fora|o|2209|-14302|-41195
+Lagoa de Sao Joao 2|o|1394|-7751|-37951
+Lagoa de Salsa|l|1195|-4853|-37293
+Lagoa de Três Irmãos 2|o|1597|-8020|-35915
+Lagoa de Dentro|o|981|-4609|-39551
+Lagoa de Dentro I|o|981|-4602|-39556
+Lagoa de Baixo|o|2796|-22491|-45734
+Lagoa de Fora|o|2116|-13461|-42274
+Fazenda Lagoa de Dentro|o|2113|-10933|-41042
+Lagoa de Dentro|o|1430|-7127|-38465
+Sítio Lagoa de Fora|o|1333|-6818|-35303
+Alto de Eujasto|o|2184|-11186|-41902
+Lagoa Nova de Abilio|o|2184|-11070|-41665
+Lagoa de Fora II|o|2184|-11016|-41632
+Lagoa de Cima|o|3080|-15595|-44024
+Comunidade de Aramanaí|o|170|-2699|-54998
+Lagoa de Dentro|o|947|-6935|-39585
+Lagoa de Fora|o|927|-4007|-40458
+Comunidade de Fazenda|o|2210|-13606|-42476
+Lagoa de Cima|o|2207|-12050|-41611
+Vila Nova de Calixto|o|2876|-19255|-41142
+Lagoa de Cima|o|675|-6329|-42716
+Lagoa de Ze Mendes|o|1984|-11568|-42032
+Morro de Higino|o|2046|-11003|-42011
+Lagoa de Boi 2|o|1253|-6942|-35343
+Núcleo de Santa Bárbara|u|2296|-18022|-44069
+Cidade de Deus|o|2191|-11496|-38609
+Sítio Lagoa de Onça|o|1286|-6653|-35772
+Lagoa de Aninha 1|o|1518|-8039|-35723
+Lagoa de Aninha 2|o|1518|-8040|-35727
+Sítio de Fora|o|1030|-6007|-38476
+Povoado de Palmeiras|o|2889|-19180|-46435
+Lagoa de Dominguinhos|o|2126|-14499|-42666
+Lagoa de Baixo|o|1983|-12486|-42270
+Lagoa de Cima|o|1983|-12517|-42288
+Sítio Lagoa de Dentro|o|1335|-6600|-35318
+Povoado Alto de Areia|o|619|-4792|-44587
+Praia de Pedrinhas|o|3500|-24913|-47775
+Praia de Ubatuba|o|3500|-24890|-47747
+Lagoa de Fátima|o|540|-5192|-45747
+Lagoa de Anjo|o|1866|-11900|-41794
+Lagoa de Feliciano|o|2155|-13507|-41730
+Lagoa de Pedra 1|o|1510|-7798|-35731
+Lagoa de Pedra 3|o|1510|-7798|-35736
+Lagoa de Palha|o|2009|-10932|-42304
+Sítio Lagoa de Almeida|o|1606|-7841|-38149
+Lagoa de Dentro|o|905|-4810|-40818
+Condomínio de Chácaras Ribeirão Sozinho|o|5357|-16562|-49007
+Comunidade de Alto Santa Maria|o|3106|-20935|-41117
+Sítio Lagoa de Dentro|o|1713|-9495|-37204
+Lagoa de Fora|o|2760|-15194|-41708
+Lagoa de Prudente|o|1995|-11908|-42541
+Sítio Fazenda de Baixo|o|1676|-9322|-37070
+Comunidade de Saracura|o|105|-1769|-66749
+Comunidade de Jacu|o|2420|-17109|-42367
+Lagoa de Ferreira|o|2130|-15008|-41649
+Jardim de cima|o|1366|-6997|-35457
+Lagoa de Boi|o|1366|-6943|-35343
+Comunidade de Pau Preto|o|2644|-16009|-44291
+Vila de Andu|o|2644|-15971|-44368
+Lagoa de Dentro|o|1324|-7573|-35824
+Lagoa de Umburana|o|1324|-7612|-35822
+Lagoa de São José|o|707|-3047|-41386
+Distrito de Rondolândia|o|6|-13012|-60822
+Lagoa de Pedra|o|3082|-15556|-43734
+Lagoa de Campo|o|1287|-7235|-37127
+Vila de Fátima|o|4047|-25292|-48153
+Morro de Abaira|o|1827|-13273|-41669
+Povoado de Carapã|o|5151|-22442|-55018
+Lagoa de Juá|o|1347|-7323|-36984
+Comunidade de Ilhéus Água Amarela de Baixo|o|3927|-25890|-50185
+Vila de Piramor|o|2568|-17637|-47043
+Lagoa de Fora|o|781|-4385|-41553
+Sítio Lagoa de Telha|o|1317|-7331|-38381
+Lagoa de Pedra|o|1429|-7252|-35346
+Lagoa de Pedra 2|o|1429|-7252|-35341
+Lagoa de Fora|o|1410|-6778|-38534
+Sítio de Fora|o|959|-4253|-38980
+Sítio Lagoa de Pedra|o|1247|-7722|-36051
+Lagoa de Baixo|o|1447|-6746|-35405
+Sítio Lagoa de Baixo|o|1427|-7271|-38345
+Comunidade de Fátima (Curuto)|o|2658|-16900|-42554
+Nossa Senhora de Fátima|o|3734|-23293|-48043
+Lagoa de Dentro|o|1431|-7821|-38116
+Vila de Fátima|o|2747|-18629|-44633
+Sítio Lagoa de Cima|o|1306|-7616|-36679

@@ -1,0 +1,343 @@
+Lins de Vasconcelos|b|3242|-22914|-43285|30910
+Lindéia|b|2309|-19979|-44051|21928
+Linha do Tiro|b|1596|-8009|-34905|14202
+Lindóia|b|4102|-23284|-51112|12520
+Vila Linda|b|3801|-23687|-46521|11291
+Lindóia|b|4005|-25479|-49276|8336
+Linhares|b|2663|-21734|-43325|11950
+Jardim Lindóia|b|4931|-30004|-51151|7587
+Lindo Parque II|b|3247|-22838|-43052|5491
+Linha Santa Cruz|b|4969|-29674|-52404|4744
+Linha Batista|b|4385|-28657|-49297|3259
+Praia Linda|b|3252|-22840|-42170|3829
+Linho|b|4753|-27638|-52253|3241
+Lindo Parque|b|3247|-22834|-43056|1514
+Linhares V|b|3139|-19360|-40052|2559
+Parque São Lino|b|3191|-21782|-41331|1341
+Linha 40|b|4701|-29105|-51218|1113
+Linha Café Baixa|b|5062|-29490|-50771|3129
+Linha 28|b|5062|-29515|-50797|1902
+Linha São Cristóvão|b|4589|-28934|-49673|1029
+Lino Teixeira|b|17|-11171|-61898|768
+Lindner|b|4585|-26991|-51413|942
+Linha Cabral|b|4385|-28646|-49322|222
+Lindoca|b|5080|-28504|-50922|327
+Lindóia|b|5080|-28485|-50961|277
+Vila Linhares|b|5016|-29621|-54166|257
+Linha do Meio|b|4964|-29450|-51515|263
+Linha Contessi|b|4589|-28899|-49723|198
+Lindolfo Veloso|b|2787|-20367|-45666|230
+Linha Seminário|b|4589|-28912|-49700|129
+Linguado|b|4338|-26373|-48676|86
+Linha Anta|b|4385|-28671|-49262|21
+Lindolfo Teodoro|b|2787|-20378|-45651|53
+Linha 6 Norte|d|4807|-28245|-53906
+Centro Linha Brasil|d|5085|-29537|-52301
+Vila Lindoeste|d|270|-5626|-51136
+Linha Brasil|d|4680|-29668|-52877
+Linha do Rio|d|4680|-29613|-52800
+Alto Lindo|d|963|-3982|-40943
+Linha Rosa|d|4218|-25619|-52550
+Linha 21 de Abril|d|4622|-28868|-51248
+Alto Lindo|d|366|-8385|-47767
+Linha Ocidental|d|4630|-29279|-53109
+Linha Silveira|d|4775|-28987|-52275
+Linha Harmonia|d|4795|-28140|-54627
+Linha Porto Alegre|d|4795|-28246|-54545
+Linha Comprida|d|4964|-29485|-51525
+Linha São João|d|4964|-29420|-51612
+Linha Pinheiro Machado|d|4662|-29527|-51604
+Linópolis|d|2488|-18731|-41489
+Linha Ferrari|d|4679|-28907|-52950
+Linha das Palmeiras|d|4602|-27022|-52329
+Linha 8|d|4722|-28390|-53994
+Linha Bonita|d|5056|-29471|-54325
+Linha Vitória|d|4613|-28061|-52966
+Linha Bonita|d|4615|-28839|-52980
+Linha Glória|d|4835|-28589|-52779
+Comunidade Lindo Amanhecer|p|111|-2652|-60609
+Linda Flor|p|1076|-5495|-36908
+Alto Lindo|p|1908|-10662|-39650
+Linda França|p|1806|-9925|-37480
+Lindosa|p|461|-3358|-44638
+Lindemberg|p|4370|-27392|-51698
+Linha União|p|4370|-27408|-51639
+Linha Gramadinho / Gramadinho / Kondá|i|4377|-27205|-52562
+Linha Vitório Rosa|n|4377|-27111|-52655
+Linha 86|i|11|-10827|-61524
+Linha 2|i|11|-11082|-61997
+Linha 82|i|11|-10785|-61540
+Linha Caçador|p|4585|-26966|-51473
+Linharinho|q|3164|-18783|-39869
+Linda Vista|p|5385|-17088|-49817
+Vila de Lindoia|n|102|-2909|-59053
+Centro do Lino|q|469|-4238|-44659
+Linha Adolfo Konder|p|4434|-27220|-52218
+Vila Lino|n|3832|-23613|-47051
+Linha Três Irmãos|p|4380|-26982|-52658
+Linha Anta|n|4419|-28678|-49256
+Linda Vista|n|5511|-13316|-49116
+Linha Tarumãzinho|p|4317|-26843|-52878
+Linha Corredeira Norte|q|4367|-27492|-51169
+Linha Corredeira Sul|q|4367|-27518|-51119
+Linha Rei Davi|n|8|-11566|-61006
+Linha 14 C|i|23|-10442|-65077
+Linha 20|i|23|-10347|-64976
+Linha 24|i|23|-10432|-64891
+Linha 26|i|23|-10429|-64852
+Linha 28|i|23|-10426|-64807
+Linha 8|i|23|-10453|-65186
+Linharinho|q|3116|-18542|-39791
+Linha Lontra|i|5195|-10564|-59615
+Lindo Horizonte|n|1840|-14550|-40735
+Linha Brasil|n|4886|-29339|-51026
+Linha Imperial|n|4886|-29360|-51056
+Linha Riachuelo|i|5007|-28911|-51170
+Linha Cabral|n|4477|-28638|-49316
+Linha Torrens|n|4477|-28638|-49262
+Linha 1|i|5215|-13535|-60033
+Linha Seca|i|145|3918|-59728
+Linha Esperança / Gamelinhas|i|5051|-27434|-53702
+Linha Bananeira|i|4875|-27381|-52924
+Lindamar|i|4067|-25144|-54386
+Linha 135|i|33|-12744|-60811
+Linha Mineral|n|4935|-27896|-55208
+Linha Baixada|i|4956|-27681|-52816
+Linha Mó (Redentora)|i|4945|-27497|-53679
+Linha São Jose|i|4945|-27539|-53602
+Linha Passo do Uvá|n|4434|-27262|-52337
+Linha São Francisco|n|4434|-27250|-52275
+Linha Wilmsen|n|4637|-29396|-51464
+Linha Gramado|n|4524|-26971|-51118
+Linha Bento Gonçalves|n|4380|-26973|-52626
+Linha Caneleira|i|5065|-27666|-52832
+Linha da Boa Esperança|i|5065|-27649|-52862
+Linha Santo Antonio|i|5065|-27678|-52789
+Linha Mó (Miraguaí)|i|4860|-27500|-53682
+Linha São Paulo|n|3952|-26199|-53644
+Linha Limeira|i|4393|-26747|-52602
+Linha Matão|i|4393|-26753|-52542
+Linha Nova Baixa|n|4937|-29530|-51216
+Linha C 85|o|16|-9792|-63778
+Assentamento Lindolpho Silva|o|1590|-9081|-40691
+Linha Cachoeira|o|4377|-27224|-52724
+Linha Palmeira|o|4377|-27186|-52548
+Linha Pequena|o|4377|-27146|-52542
+Linha São Pedro B|o|4377|-27100|-52560
+Linhas das Palmeiras|o|4377|-27202|-52528
+Linha Bela Vista|i|4749|-27664|-52893
+Linha Luzzatto|i|4749|-27681|-52899
+Linha Polita|i|4749|-27653|-52895
+Língua de Vaca|a|1126|-5470|-36811
+Linha Comin|o|4290|-24745|-53675
+Alto Linha Santa Cruz|o|4969|-29644|-52406
+Linha João Alves|o|4969|-29715|-52329
+Linha Nova Baixa|o|4969|-29637|-52331
+Linha Alcântara|o|4648|-29093|-51628
+Linha 4|o|4753|-27594|-52192
+Linha Santa Bárbara|o|4032|-26083|-53113
+Linha Água Vermelha|o|4032|-26117|-53136
+Linha Laudelino|o|4379|-27290|-52155
+Linha Cascata Norte|o|4975|-27863|-54559
+Linha Cerro Branco|o|4359|-26817|-50911
+Linha Pagnan|l|4477|-28619|-49250
+Linha Caçador|o|4768|-29223|-51407
+Linha Ely|o|4768|-29268|-51391
+Linha Arroio Grande|o|5085|-29591|-52252
+Linha Bem Feita|o|5085|-29642|-52220
+Linha Castelhano|o|5085|-29637|-51974
+Linha Hansel|o|5085|-29679|-52259
+Linha Mangueirão|o|5085|-29680|-52047
+Linha Sapé|o|5085|-29622|-52279
+Linha Tangerinas|o|5085|-29629|-52241
+Linha Travessa|o|5085|-29562|-52138
+Linha Travessa São José|o|5085|-29575|-52157
+Linha Base de Baixo|o|1007|-5169|-38385
+Linha Manduri|o|4197|-25189|-50920
+Linha Rio dos Patos 1|o|4197|-25203|-50935
+Linha Rio dos Patos 2|o|4197|-25205|-50939
+Linha Quatro Irmãos|o|4010|-25840|-53027
+Lino|o|2060|-13922|-41939
+Condomínio Linda Vista|o|5560|-14236|-48977
+Linas Frutas|o|1609|-9049|-39980
+Linha I|o|2639|-15330|-43726
+Linha II|o|2639|-15374|-43739
+Linha Palmeira|o|4367|-27590|-51226
+Linha 200|o|14|-10632|-62189
+Povoado Centro Lindor|o|624|-5675|-44290
+Linha Caloni|o|4806|-29581|-50721
+Linha T15c|o|12|-9518|-62379
+Linha 21 de Abril|o|4779|-27373|-53369
+Linha Wink|o|4764|-29495|-51861
+Linha Pinhal|o|4446|-27186|-51681
+Linha 80|o|4773|-29053|-51225
+Linha Doze|o|4696|-29347|-51508
+Linha Nossa Senhora|o|4696|-29294|-51533
+Linha Vitória|o|4696|-29285|-51534
+Linha Novo Horizonte|o|4202|-25500|-52998
+Linha Cacic|o|4264|-25374|-54271
+Linha Marfim|o|4264|-25466|-54195
+Linha Alta|o|4680|-29626|-52766
+Linha Bernardino|o|4680|-29652|-52822
+Linha Curitiba|o|4680|-29663|-52815
+Linha Palmeira|o|4680|-29724|-52917
+Linha|o|1985|-12328|-43193
+Linha Capão|o|5086|-29745|-52515
+Linha Fundinho|o|5086|-29743|-52544
+Linha Henrique D'Avila|o|5086|-29785|-52535
+Linha Sítio|o|5086|-29775|-52506
+Linha 15|o|4887|-28764|-51522
+Linha José Bonifácio|o|4887|-28815|-51548
+Linha Navegantes|o|4234|-25009|-54252
+Linha Pacuri|o|4234|-24957|-54298
+Linha Valdomeira|o|4248|-26017|-53675
+Lindoia|o|1055|-5588|-39410
+Linha Savoia|o|4370|-27356|-51634
+Linha 659|o|31|-8826|-63453
+Linha do Caju|o|31|-8725|-63688
+Linha Jordani|o|3998|-25963|-52572
+Linha Araripe|o|4886|-29341|-51005
+Linha Garibaldi|o|4747|-29253|-51926
+Fazenda Linhares|o|885|-6357|-41872
+Linha 102 SUL|o|22|-11825|-62533
+Linha Pinheirinho|o|4415|-27163|-51467
+Fazenda Linda Aurora|o|2216|-11501|-38970
+Linha da Serra|l|959|-4237|-38983
+Linha Scopel|o|3986|-25731|-52543
+Linda II|o|981|-4609|-39600
+Comunidade linha|o|130|-5736|-63311
+Língua d'Água|o|2738|-15275|-43091
+Linha Vila Nova|o|4209|-25669|-53553
+Linha São Paulo|o|4873|-28522|-52919
+Linha Limeira|o|4312|-26593|-52417
+Linha 25|o|45|-12082|-63870
+Lindeza|o|982|-5677|-38811
+Linha São João|o|4112|-25883|-52172
+Linha Teutônia|o|4608|-29632|-53212
+Linha Salto|o|4985|-27841|-54581
+Linha Concórdia|o|4003|-26093|-51277
+Linha Fuck Pinare|o|4003|-25815|-51087
+Linha da Paz|o|5051|-27323|-53668
+Linha Araújo|o|4237|-25821|-53386
+Linha Herval|o|5041|-29371|-52994
+Linha Alagado|o|4218|-25529|-52561
+Linha Bandeirantes|o|4218|-25539|-52538
+Linha Ronda|o|4875|-27331|-52754
+Linha Alto Bela Vista|o|4151|-25587|-53277
+Fazenda Lindoia|o|2883|-20178|-42614
+Lindo Amor / Grota da Estiva|o|2894|-18229|-43170
+Linha Progresso|o|5027|-27472|-53350
+Linha Esperinha|o|4396|-26753|-52261
+Linha Vargem Bonita|o|4292|-25475|-53302
+Linha Taipas|o|4568|-26936|-53029
+Linha São Pedro|o|4442|-29012|-49816
+Linha Teutônia|o|5045|-28700|-52849
+Linha Liberato|o|4513|-26877|-52091
+Linha Roncador|o|4381|-26825|-52799
+Linha Saltinho|o|4381|-26818|-52729
+Linha Primeira|o|4935|-27939|-55133
+Linha Emília|o|5082|-29671|-52676
+Comunidade Linha Siqueira|o|4414|-27159|-52738
+Linha Kilian|o|4414|-27097|-52798
+Linha Aparecidinha|o|4366|-26537|-53050
+Linha Bicudo|o|4366|-26408|-53154
+Linha São Bento|o|4585|-26982|-51381
+Linha 20 Doutor Montaury|o|4698|-28556|-52093
+Linha 20 Parizzi|o|4698|-28547|-52059
+Linha Campo Grande|l|4544|-26557|-53194
+Linha Espanhola|o|4706|-30591|-51791
+Linha Primavera|o|5040|-29521|-52584
+Linha Rio Grande|o|5040|-29499|-52553
+Linha São João|o|4428|-26658|-52508
+Linha Bom Sucesso|o|4429|-26995|-52228
+Linha Jaguatirica|o|4429|-27087|-52131
+Linha|o|2477|-22505|-45295
+Linha Km-19|o|4901|-27296|-53591
+Linha Santo Antônio|o|4901|-27367|-53515
+Linha Brasil|o|3950|-25496|-53402
+Linha Hípica|o|3950|-25464|-53400
+Linha Barragem|o|5067|-27580|-52786
+Linha São Paulo|o|5067|-27584|-52818
+Linha Brasil|o|4492|-26368|-53369
+Linha Cachoeira|o|4847|-29627|-50234
+Linha Padre Vieira|o|4695|-29805|-50289
+Linha Nova|o|4728|-31030|-51811
+Linha São Sebastião|o|4156|-24852|-53850
+Linha Machado|o|4757|-27582|-53511
+Linha Polonesa|o|4625|-27326|-52282
+Linha Macagnan|o|4315|-26994|-51544
+Linha Esquina Becker|o|4718|-28077|-53545
+Linha Creolin|o|4272|-25733|-52554
+Linha Tateto|o|4272|-25687|-52591
+Linha 48 Baixa|o|4841|-29566|-51218
+Linha Milan|o|4524|-26958|-51115
+Linha Araçá|o|4658|-29334|-52343
+Linha Maidana|o|4316|-26993|-52933
+Linha Barigui|o|4167|-24599|-54244
+Linha Teresa|o|4675|-28016|-54755
+Linha Nogueira|o|4461|-27127|-51499
+Linha Ipê|o|5012|-28021|-54886
+Linha da Serra I|o|959|-4239|-38980
+Linha Tomaz|o|4144|-25910|-53265
+Linha Três Cerros|o|4676|-27730|-52711
+Linha General Osório|o|4380|-26972|-52644
+Linha Savaris|o|4380|-26989|-52695
+Linha Três Irmãos I|o|4380|-26960|-52667
+Linha São Pedro|o|4588|-27022|-53649
+Linha Tigre|o|4662|-29529|-51636
+Linha São Pedro|o|4678|-27589|-53802
+Linha Mendes|o|4670|-27200|-53459
+Linha Boa Vista|o|4017|-25380|-52761
+Linha Paraguai|o|4017|-25368|-52732
+Linha Caaró|o|4669|-28318|-54647
+Linha Volta Grande|o|4373|-27210|-52992
+Língua d'Água|o|2413|-15299|-43095
+Linha Garibaldi|o|4481|-26918|-52813
+Linha Santa Lúcia|o|4870|-29141|-51897
+Linha Coração|o|4596|-27006|-51804
+Linha Sete de Setembro|o|4951|-29687|-50371
+Linha Rubert|o|4778|-28786|-53151
+Linha Pelizan|o|4860|-27501|-53754
+Linha Santa Catarina|o|4932|-27809|-54874
+Linha Stanga|o|4496|-26606|-53675
+Linha Santo Antônio|o|4850|-27523|-51891
+Linha Suzana|o|4850|-27450|-51994
+Linha Biriva|o|4896|-27908|-53141
+Linha Rio Grandense|o|4227|-26156|-53380
+Linha Sertãozinho|o|4227|-26109|-53440
+Linha Perau|o|4853|-29374|-52054
+Linha Vila Nova|o|4430|-26801|-53352
+Linha Pfeiffer|o|4704|-29708|-52959
+Linha Santo Antônio|o|4704|-29569|-52967
+Linha São Luiz|o|4704|-29670|-52985
+Linha Pedrão|o|4594|-26840|-52155
+Linha São Jorge|o|4679|-28879|-53016
+Linha Pfeiffer|o|4891|-29701|-52978
+Linha Santa Catarina|o|4238|-25347|-53542
+Linha Nova Treviso|o|4889|-28951|-51389
+Linha Graeff|o|5054|-28623|-52612
+Linha Machado|o|5054|-28632|-52568
+Linha Três Léguas|o|4790|-29261|-52566
+Linha Fátima|o|5049|-27431|-53516
+Linha Ávila|o|4743|-29493|-53301
+Linha Gonçalves|o|4754|-28439|-52518
+Linha Bernardes|o|4820|-29526|-50122
+Linha Cordilheira|o|4838|-27712|-53211
+Linha Umbu|o|4838|-27709|-53203
+Linha Plataneia|o|4484|-26574|-52735
+Linha Alegre|o|4332|-27075|-52476
+Linha Fernandes|o|4797|-29427|-52714
+Linha 1º de Maio|o|4996|-27793|-53061
+Linha Onze|o|42|-13485|-61027
+Linha Campina|o|4924|-28039|-55247
+Linha Schleder|o|5094|-28147|-52133
+Linha Cachoerinha|o|4879|-28026|-53003
+Linha Nona Turvo|o|4939|-28740|-51426
+Linha Mantuanos|o|5039|-29614|-53583
+Linha Fuzil - PCH Flor do Sertão|o|4397|-26789|-53374
+Linha São Domingos|o|4852|-27282|-52180
+Linha Salamoni|o|4462|-26761|-51296
+Linha Espinilho|o|5014|-27815|-53268
+Linha Progresso|o|4731|-27646|-52694
+Linha Final Norte|o|4934|-27759|-54925
+Linha Roncador|o|4934|-27773|-54931

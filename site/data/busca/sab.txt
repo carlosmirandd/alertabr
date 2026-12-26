@@ -1,0 +1,83 @@
+Jardim Sabará|b|4931|-30036|-51142|11270
+Saboeiro|b|2162|-12963|-38446|6742
+Saboó|b|3809|-23933|-46350|9848
+Sabiaguaba|b|949|-3800|-38429|3466
+Sabará|b|4102|-23315|-51214|5011
+Sabaúna|b|3519|-24183|-46825|4752
+Morro Saboó|b|3809|-23937|-46348|1311
+Sabiazal|b|817|-2953|-41754|1554
+Sabiá|b|3933|-25577|-49387|967
+Saborá|b|98|-7542|-72581|1436
+Sabão|b|3263|-22284|-43930|430
+Jardim Sabá|b|3870|-23360|-47882|173
+Sabesp|b|3870|-23360|-47864|117
+Morro do Sabiá|b|4991|-30357|-54296|120
+Sabugueiro|b|4599|-26879|-49837|62
+Sabaúna|d|3610|-23480|-46087
+Sabiaguaba|d|899|-3099|-39587
+Sítio Sabiá|p|989|-7213|-39234
+Sabiá II|p|2044|-9497|-40637
+Sabonete|p|533|-5594|-45722
+Praia Sababa|p|657|-1352|-45355
+Sabonete|p|3248|-21888|-41120
+Sabonete|p|656|-5733|-44471
+Sabonete|p|624|-5736|-44469
+Sabonete I|p|1060|-4683|-40392
+Sabonete|p|544|-5149|-45507
+Sabonete|p|596|-4819|-44999
+Alto do Sabiá|n|3832|-23525|-46999
+Saboó / Mombaça|n|3832|-23443|-47155
+Sabiá|i|125|605|-69256
+Sabonete|i|1496|-8536|-39316
+Saba|i|5195|-10334|-59930
+Sabino|q|2043|-11387|-41652
+Sabalangá|q|1751|-9373|-36227
+Recanto Sabiá|n|2634|-19548|-43786
+Sabazinho|i|130|-5767|-63186
+Sabonete do Leão|i|544|-5589|-45707
+Sabonete|i|1507|-8294|-38797
+Sabane|i|33|-12808|-60465
+Sabonete|q|763|-7746|-41740
+Vila do Sabugueiro 1|q|4783|-29845|-51871
+Vila do Sabugueiro 2|q|4783|-29842|-51870
+Saboeiro|a|1784|-10792|-37623
+Sabonete|q|709|-7714|-41775
+Recanto do Sabiá|o|5338|-16299|-49007
+Sabonete|l|1039|-4974|-39082
+Sabiá I|o|2044|-9492|-40630
+Sabonete|o|1057|-3687|-40020
+Sabiá|a|1236|-5556|-37394
+Sítio Sabiá|o|1648|-8284|-35334
+Recanto do Sabiá|o|2902|-19789|-43769
+Sabiazal|o|508|-4506|-43875
+Saboó|o|3587|-23317|-46437
+Sabiá|o|830|-4528|-41721
+Sítio Sabugo|o|1074|-3531|-41022
+Comunidade Sabina|o|212|-3006|-56629
+Sabiá|o|1050|-4308|-40113
+Sabinos ou Sabinada|o|2693|-21684|-46090
+Sabonete|o|1005|-5833|-39586
+Sabonete I|o|1005|-5835|-39586
+Recanto Sabiá|o|1952|-11738|-38104
+Sítio Sabiá|o|1059|-5281|-38001
+Sabão|o|2118|-10695|-37888
+Saboeiro|o|1262|-6716|-35594
+Sabiazal|o|594|-3910|-45183
+Sítio Sabonete|o|1703|-9133|-37718
+Sabarazinho|o|2622|-20469|-44947
+Sabesa|o|586|-4542|-45327
+Sabia|o|1870|-15097|-41108
+Sabonete|o|1044|-4167|-40597
+Sabão|o|1035|-7569|-39092
+Lagoa do Sabino|o|767|-7418|-41231
+Sabonete|o|993|-4764|-39512
+Sítio Sabonete|o|1457|-7256|-37297
+Sabará|o|2703|-22357|-45370
+Sabiá|o|953|-4025|-40818
+Povoado Sabonetal|o|578|-3001|-44954
+Sabiá|o|1046|-6639|-39799
+Centro do Sabino|o|860|-3760|-42414
+Sabinópolis|o|1822|-10571|-37130
+Morro do Sabão|o|2353|-20717|-41901
+Sabiá|o|1343|-6569|-37842
+Fazenda Sabará|o|2250|-20092|-48110

@@ -1,0 +1,43 @@
+Segismundo Pereira|b|3067|-18927|-48227|17077
+Segato|b|3105|-19827|-40269|1256
+Segurança do Lar|b|3174|-20263|-40297|528
+Seger|b|4786|-28033|-54352|898
+Segundo Distrito|b|59|-8163|-70350|603
+Segundo Distrito|d|4684|-31281|-52606
+Segrêdo|d|2207|-12016|-41668
+Segundo Distrito|d|4925|-31662|-53061
+Vila Segredo|d|4813|-28762|-51378
+Segunda Aguada|p|2201|-11634|-38978
+Segredo|p|184|-1111|-47083
+Novo Segredo|p|2153|-10659|-38571
+Segundo Campo|p|723|-3459|-41492
+Segredo|p|1753|-10344|-37102
+Segundo Distrito ou Humaitá|p|65|-8264|-72736
+Segmento da 432|p|5300|-10373|-51003
+Segredo|q|593|-2532|-45159
+Segredo do Artesão|i|71|-8320|-71198
+Novo Segredo|i|59|-9079|-70695
+Segredo|q|1902|-11692|-41613
+Segredo|q|1998|-12238|-41615
+Segurado|q|453|-2423|-44608
+Segunda|i|5200|-11308|-58337
+Segredo|q|1977|-11670|-41936
+Segredo|q|1640|-7898|-38031
+Segredo|q|1866|-11794|-41830
+Segredo|q|2092|-11972|-41641
+Loteamento Segala|n|4372|-27065|-51690
+Segredo|q|1875|-14311|-40611
+Novo Segredo|i|60|-9582|-72154
+Seguidores do Canudo|a|1780|-10095|-37183
+Assentamento Segredo|o|686|-4146|-42416
+Segredo|o|883|-4516|-42733
+Segunda Rodagem|o|599|-5425|-44477
+Segunda Etapa|o|1024|-3448|-39212
+Segunda Etapa I|o|1024|-3430|-39209
+Segredo|o|1840|-14637|-41020
+Segredo|o|906|-7147|-39933
+Segredo|o|929|-6732|-39419
+Segunda Eixo|o|5|-13295|-60702
+Segredo|o|2466|-20845|-45601
+Segurança|o|726|-5075|-42204
+Segredinho|o|4613|-28161|-52837

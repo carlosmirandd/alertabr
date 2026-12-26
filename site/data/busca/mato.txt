@@ -1,0 +1,227 @@
+Sítio Mato Dentro|b|3531|-23485|-46296|21180
+Mato das Cobras|b|3479|-23384|-46411|12355
+Mato Grande|b|4685|-29930|-51217|16377
+Matosinhos|b|2973|-21135|-44231|19511
+Lagoa do Mato|b|1162|-5205|-37360|11218
+Mato Dentro|b|3314|-23091|-46577|4671
+Novo Mato Grosso|b|5219|-15579|-56046|1731
+Mato Preto|b|4548|-26200|-49400|3481
+Mato Alto|b|4329|-28956|-49507|3553
+Mato Dentro (Carolina, Trevo, Samambaia)|b|3888|-23441|-45092|2914
+Mato Grosso|b|16|-8770|-63891|1341
+Mato Dentro|b|3560|-23129|-46855|1338
+Vila Matoso|b|1045|-4948|-37968|2292
+Mato Queimado|b|4788|-29352|-50881|1725
+Matozinhos|b|2606|-20257|-43811|871
+Mato Alto|b|4452|-28452|-48806|777
+Jardim Mato Grosso|b|5215|-13658|-59782|959
+Mato Dentro do Lajeado|b|3314|-23023|-46628|417
+Mato Grosso|b|5|-13110|-60543|747
+Mato de Pipa|b|3236|-22110|-41484|166
+Mato Perso|d|4773|-29097|-51332
+Lagoa do Mato|d|981|-4649|-39676
+Mato Grande|d|4786|-28077|-54248
+Novo Mato Grosso|d|5261|-12908|-54856
+Mato Grande|d|5010|-28587|-54617
+Mato Seco|d|5327|-14970|-48023
+Mato Seco|p|2743|-16836|-43943
+Matões|p|934|-3583|-38821
+Matões II|p|934|-3626|-38819
+Matões III|p|934|-3588|-38827
+Mato Fino|p|2201|-11640|-39129
+Mato Grosso|p|2201|-11635|-39139
+Lagoa do Mato|p|903|-4592|-37635
+Lagoa do Mato|p|1052|-3602|-39101
+Lagoa do Mato|p|921|-7544|-39024
+Lagoa do Mato 2|p|921|-7538|-39009
+Lagoa do Mato I|p|921|-7539|-39026
+Mato Grosso|p|971|-4261|-40751
+Lagoa do Mato|p|2040|-10088|-38132
+Lagoa do Mato do Sertão|p|2040|-10026|-38544
+Mato Escuro|p|3248|-21894|-41055
+Mato Verde|p|656|-5600|-44585
+Mato Grande|p|660|-3006|-43265
+Mato Seco|p|793|-4312|-42883
+Lagoa do Mato|p|1806|-9892|-37363
+Mato Grosso|p|461|-3238|-44597
+Mato Verde|p|2450|-16500|-44227
+Lagoa do Mato|p|1160|-6141|-35365
+Sítio Matolotagem|p|1527|-7854|-37850
+Lagoa do Mato|p|1753|-10210|-36989
+Mato Grosso|p|572|-2835|-44008
+Matões|p|595|-3819|-44263
+Vila Mato Grosso|p|1220|-5208|-37086
+Mato Grande|p|604|-3004|-43266
+Matões I|p|604|-2719|-43400
+Mato Grosso|p|2155|-13464|-41837
+Mato Grosso|p|556|-6843|-45111
+Mato Verde|p|1997|-13572|-40780
+Mato Dentro|n|3454|-23273|-46668
+Lagoa do Mato|p|718|-9315|-43342
+Mato Dentro|q|2445|-20619|-43888
+Vila Mato Grosso|p|76|-3574|-61693
+Mato Grosso|p|2195|-14618|-42885
+Matões dos Moreiras|q|508|-4668|-44175
+Mato Dentro|p|3752|-24098|-48403
+Mato Grosso|p|1534|-7863|-39573
+Mato Dentro|n|3587|-23273|-46640
+Mato Dentro II|n|3587|-23289|-46625
+Lagoa do Mato|n|1152|-5872|-35450
+Mato Verde|q|2000|-11302|-41843
+Mato Dentro|p|3327|-24479|-48955
+Mato Alagado I|q|541|-3485|-44271
+Lagoa do Mato|q|1892|-13727|-42363
+Mato Seco|n|2322|-19568|-45215
+Mato Grosso|q|2243|-10688|-42677
+Mato Grosso|q|661|-3502|-44043
+Comunidade Mato Grosso|i|83|-4400|-69836
+Mato Redondo|p|317|-6412|-47853
+Mato Grosso|q|608|-3027|-44252
+Lagoa do Mato|n|919|-3051|-40191
+Mato Branco|n|4057|-25181|-50660
+Alto do Mato Verde|q|1902|-11620|-41624
+Mato Verde|q|1902|-11614|-41623
+Mato Preto|q|1998|-12273|-41559
+Mato Grande|q|2726|-17424|-42226
+Mato Grosso|i|0|-12003|-62477
+Mato Branco|i|3986|-25862|-52327
+Mato do Tição|q|2634|-19511|-43773
+Mato Seco|n|3398|-23189|-47838
+Mato do Brito|q|602|-2477|-45261
+Mato Grosso|i|5202|-14465|-53254
+Matozinho|i|123|-526|-65052
+Mato Limpo|q|1851|-12169|-38149
+Mato Grosso|q|1964|-11505|-42680
+Mato Queimado|i|4945|-27518|-53648
+Lagoa do Mato|i|1261|-6622|-34979
+Lagoa do Mato e Quati|q|1151|-6414|-38385
+Mato do Côco|i|444|-9452|-48316
+Lagoa do Mato / Camará|a|903|-4752|-37539
+Mato Dentro|o|3848|-23463|-47320
+Matões|q|350|-12385|-47412
+Mato Grande|q|4871|-28325|-51222
+Mato Grande 1|q|4871|-28338|-51220
+Mato Grande 2|q|4871|-28322|-51187
+Mato Castelhano Urbano|i|4855|-28280|-52183
+Mato Grosso|a|664|-3544|-44901
+Mato Verde|o|2743|-17071|-44072
+Matões I|o|934|-3595|-38820
+Mato Dentro|o|3871|-23089|-45341
+Mato Verde|a|2100|-10828|-39373
+Mato Escuro|a|870|-5733|-41339
+Lagoa do Mato|o|1652|-9869|-36580
+Matos de Baixo|o|3033|-19526|-44200
+Matos de Cima|o|3033|-19514|-44190
+Lagoa do Mato|a|916|-3058|-41135
+Fazenda Mato Grosso|o|2581|-20050|-44077
+Mato Dentro|l|3227|-23211|-44783
+Mato Seco|o|3522|-23529|-48008
+Lagoa do Mato|o|978|-3159|-39479
+Lagoa do Mato|o|2201|-11649|-38958
+Mato Alto|l|3257|-22687|-42425
+Fazenda Mato Seco|o|5416|-15326|-49354
+Lagoa do Mato|o|1900|-10575|-40491
+Assentamento Mato Grosso|o|2642|-15325|-44556
+Mato Grosso|o|1770|-11133|-37433
+Povoado Matões do Jasen|o|512|-4309|-44192
+Lagoa do Mato I|o|1052|-3604|-39098
+Lagoa do Mato|o|918|-4344|-38198
+Lagoa do Mato I|o|918|-4346|-38187
+Lagoa do Mato II|o|921|-7543|-39019
+Lagoa do Mato III|o|921|-7541|-39013
+Lagoa do Mato IV|o|921|-7533|-39008
+Lagoa do Mato V|o|921|-7536|-39001
+Lagoa do Mato VI|o|921|-7558|-39020
+Mato Escuro|o|1860|-10665|-42949
+Mato Dentro|o|3880|-22895|-45622
+Mato Dentro 1|o|3310|-22528|-47087
+Mato Dentro 2|o|3310|-22527|-47074
+Mato Dentro|o|2683|-21452|-42715
+Mato Preto|o|4094|-25882|-49966
+Mato Queimado|o|4094|-25781|-50163
+Mato Verde|o|1821|-10687|-37821
+Matozinhos|o|3226|-22295|-43266
+Mato do Meio|o|745|-3724|-42083
+Lagoa do Mato|o|509|-4415|-43039
+Lagoa do Mato|o|510|-5892|-44039
+Mato Dentro|o|2340|-20210|-44238
+Matozão|o|2340|-20164|-44216
+Mato Limpo|o|2168|-11134|-39309
+Mato Verde|o|823|-4523|-41608
+Lagoa do Mato I|o|919|-3018|-40186
+Lagoa do Mato II|o|919|-3029|-40184
+Fazenda Mato Limpo|o|5304|-13527|-58802
+Assentamento Vila Matões|o|793|-4357|-42649
+Lagoa do Mato|o|793|-4088|-42793
+Matões|o|793|-4372|-42678
+Mato Dentro|o|3364|-22699|-44956
+Mato Seco|o|488|-3903|-43053
+Mato Branco dos Carvalhos|o|4110|-25856|-49396
+Mato Alto|o|723|-3625|-41620
+Mato|o|2357|-22721|-45970
+Mato Alto|o|5086|-29779|-52574
+Mato Seco|o|1980|-14167|-39411
+Mato Grosso|o|535|-2709|-43500
+Lagoa do Mato|o|2144|-10641|-38822
+Mato Grande|o|461|-3184|-44581
+Mato Queimado|o|1015|-4538|-38464
+Mato Queimado I|o|1015|-4538|-38459
+Lagoa do Mato|o|1695|-9782|-36489
+Mato Grosso|o|2232|-11392|-39456
+Mato Dentro|o|2397|-20114|-44730
+Lagoa do Mato|o|1749|-9979|-36841
+Matões|o|654|-4577|-44660
+Mato Alto 2|o|3257|-22673|-42410
+Mato Grosso|o|1927|-12515|-39031
+Mato Grosso|o|981|-4664|-39440
+Mato Grosso I|o|981|-4658|-39449
+Lagoa do Mato|o|2116|-13708|-42129
+Mato Grosso 1|o|1599|-8697|-35196
+Mato Grosso 2|o|1599|-8697|-35199
+Mato Branco|o|3994|-25694|-49511
+Mato Dentro|o|3669|-23518|-48869
+Mato Branco dos Andrade|o|4205|-25828|-49395
+Mato Grosso|o|1383|-6436|-36266
+Lagoa do Mato|o|1694|-9800|-36733
+Mato Limpo|o|521|-6336|-46195
+Mato Grosso|o|870|-5558|-41369
+Lagoa do Mato|o|1063|-3913|-39453
+Mato Grosso|o|1000|-3523|-40483
+Lagoa do Mato|o|1677|-9408|-36765
+Mato Preto|o|3984|-24774|-49182
+Mato Grosso|o|1460|-6568|-38319
+Povoado Mato Virgem|o|2268|-20068|-43052
+Mato Grosso|o|2126|-14446|-42675
+Matosa|o|1831|-11887|-38802
+Mato Chiqueiro Bugre|o|3939|-25519|-49604
+Mato Grosso|o|2589|-20908|-45772
+Matos de Cima|o|2868|-19515|-44183
+Mato Escuro|o|1964|-11698|-42749
+Mato do Meio|o|1964|-11561|-42634
+Matos|o|1964|-11493|-42446
+Lagoa do Mato|o|798|-9770|-45125
+Mato Dentro|o|3898|-22937|-46412
+Bairro do Mato Dentro|o|3826|-23182|-45364
+Lagoa do Mato|o|816|-10532|-44592
+Comunidade Mato Grosso 1|o|76|-3606|-61689
+Comunidade Mato Grosso 2|o|76|-3613|-61680
+Mato Grosso|o|2563|-20616|-43004
+Mato Dentro|o|2840|-22450|-45519
+Mato Dentro de Baixo|o|2840|-22376|-45517
+Mato Dentro de Cima|o|2840|-22446|-45539
+Mato Verde|o|1008|-3428|-40824
+Assentamento Mato Verde|o|753|-7148|-41154
+Mato Félix|o|2645|-20508|-43995
+Mato Fino|o|781|-4371|-41573
+Mato Grosso dos Brazilios|o|781|-4379|-41573
+Mato Dentro|o|3039|-22082|-45031
+Fazenda Mato Grosso|o|1836|-14750|-39630
+Matões|o|650|-6456|-43578
+Mato Seco 2|o|5327|-14967|-48014
+Mato Virgem|o|2684|-21971|-44292
+Lagoa do Mato|o|1446|-6858|-35669
+Mato Grosso|o|2607|-16958|-43210
+Mato Dentro|o|3347|-24348|-49181
+Condomínio Mato Seco - Lago Azul|o|5554|-18387|-47831
+Comunidade Mato Grande|o|4871|-28321|-51219
+Fazenda Mato Verde|o|345|-9258|-47626

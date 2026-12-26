@@ -1,0 +1,119 @@
+Estiva|b|3871|-23019|-45573|11253
+Estiva do Agudo|b|3353|-22837|-46459|500
+Estilac Leal|b|5262|-14647|-52356|330
+Estiva|b|2720|-19224|-45965|79
+Lagoa da Estiva|d|4323|-27748|-51026
+Estiva|p|3033|-19359|-44252
+Estiva|p|1798|-10834|-37154
+Estiva|p|4346|-27360|-48651
+Estiva|p|2475|-18443|-44251
+Estiva|p|2196|-10361|-40170
+Estivas|p|1114|-5667|-35267
+Estiva|p|659|-2821|-42257
+Estiva|p|2178|-12491|-45200
+Estiva|p|660|-3189|-43143
+Estiva|p|1907|-15263|-41210
+Estiva|p|500|-1299|-45978
+Estiva|p|2650|-16169|-41207
+Estiva|p|260|-1359|-47052
+Comunidade Estirão do Equador|p|79|-4531|-71618
+Estica|p|573|-3444|-43944
+Estiva dos Paus|p|1783|-10577|-36765
+Estiva do Geraldo|p|1349|-6911|-34987
+Estiva|p|366|-7990|-47111
+Estiva de Baixo|p|2108|-12793|-42074
+Estiva 2|q|1531|-8945|-36457
+Estiva|q|1531|-8937|-36462
+Estiva|p|2018|-14934|-39472
+Estivadinho|i|5309|-14584|-58646
+Estiva de Cima|n|1817|-10950|-37126
+Estirao São Luiz|i|57|-7599|-72629
+Estiva|q|593|-2276|-44963
+Estirão Grande Tenharin|i|99|-6430|-61714
+Estiva|q|662|-3309|-44983
+Estirão|i|108|-7467|-65278
+Estirão|i|95|-7151|-70191
+Povoado Estiva|q|467|-3387|-44777
+Estirão 1|i|466|-5158|-46214
+Estirão 2|i|466|-5170|-46216
+Estirão das Cobras / Estirao das Cabras / Restirão das Cobras / Restirão das Cabras|i|210|-6584|-57651
+Estiva|n|1826|-11368|-37685
+Estiva|n|3667|-23439|-45612
+Estiva|q|471|-1726|-45145
+Estiva|n|2618|-22266|-44886
+Estiva dos Mafras|q|569|-1996|-44732
+Estivinha|n|2623|-22777|-46244
+Estiva do Raposo|n|1799|-10440|-36658
+Estivas do Cotó|q|603|-3319|-43909
+Estiva de Baixo|q|492|-3248|-43990
+Estiva de Cima|q|492|-3248|-43980
+Estiva dos Cotós|q|492|-3249|-43990
+Estiva|i|4945|-27560|-53649
+Estiva Velha|i|1354|-6708|-35009
+Estiva|n|5536|-13683|-46564
+Estirão|i|68|-9475|-70520
+Estirão Novo|i|68|-9480|-70511
+Estirão do Capitão|i|68|-9486|-70508
+Estiva dos Oliveiras|q|503|-2187|-44828
+Estivinha|q|598|-1965|-44671
+Estiva|q|2646|-17231|-42175
+Estiva|o|635|-2757|-44342
+Estiva|q|2270|-20469|-42756
+Estiva|q|2658|-16917|-42546
+Estiva|o|2490|-20107|-44987
+Estiva|o|5090|-30099|-50762
+Estiva|o|1865|-12403|-45229
+Estiva|o|501|-4930|-43243
+Sítio Estivado|o|1531|-9001|-36435
+Estiva|o|2304|-21178|-43612
+Estiva|o|2604|-19676|-43444
+Estirão|o|469|-4244|-44984
+Estirão do Remanso|o|57|-7615|-72634
+Sítio Estivado|o|1064|-3692|-41017
+Estiva|o|476|-2991|-42907
+Estivas|o|1065|-3217|-39403
+Estivas I|o|1065|-3220|-39399
+Povoado Estiva|o|512|-4001|-44029
+Fazenda Estiva|o|2851|-20414|-42868
+Estibalde|o|918|-4310|-38216
+Estiva|o|2683|-21494|-42695
+Estivas|o|1051|-4107|-40884
+Estivinha|o|2194|-12384|-41797
+Estivado|o|958|-4309|-40798
+Estivas|o|958|-4231|-40771
+Estivas I|o|958|-4146|-40829
+Estiva|o|2340|-20217|-44039
+Estiva de Cima|o|2178|-12498|-45203
+Estiva|o|2426|-20378|-44703
+Estirão|o|665|-4316|-45366
+Fazenda Estiva|o|3623|-20858|-48143
+Estiva|o|622|-3372|-42532
+Estiva|o|3699|-22970|-46355
+Sítio Estiva|o|1570|-8813|-37440
+Sítio Estivas|o|1695|-9768|-36401
+Condomínio Estiva Grande|o|2397|-20210|-44733
+Estiva|o|2397|-20291|-44647
+Estiva|o|2116|-13653|-42122
+Estiva|o|3630|-23251|-46396
+Estiva|o|1307|-7054|-35123
+Estivas|o|1594|-8827|-36084
+Estil|o|4112|-26015|-52302
+Estiva|o|3696|-22804|-46533
+Estivinha 2|o|4875|-27364|-52735
+Estiva Nova|o|2090|-12871|-41509
+Estiva|o|2454|-18562|-42393
+Estiva|o|2816|-22268|-45418
+Estiva dos Mamedes|o|492|-3092|-43955
+Estivinha do Gerson|o|492|-3025|-44029
+Estiva|o|2286|-19930|-45177
+Estiva da Josefa|o|477|-3122|-43419
+Estiva|o|835|-9466|-44658
+Estiva|o|2477|-22447|-45289
+Fazenda Estirão|o|2733|-19812|-45429
+Estivado|o|1849|-13895|-39732
+Fazenda Estiva|o|2745|-15216|-42543
+Estiva do Campestre|o|3681|-22804|-46522
+Estiva|o|2325|-19691|-43444
+Estiva|o|2372|-21121|-45250
+Estiva|o|2814|-20304|-45211
+Estiva|o|2527|-18029|-43314

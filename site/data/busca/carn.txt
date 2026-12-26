@@ -1,0 +1,186 @@
+Carneiro de Mendonça|b|994|-3907|-38623|1514
+Carneiros|b|4837|-29443|-51937|1964
+Carniel|b|4788|-29357|-50849|1582
+Carneiro|b|1590|-9378|-40454|557
+Carnaúba Torta|b|1065|-3291|-39250|928
+Residencial Carneiro|b|11|-10861|-61902|590
+Carnaubinha|b|1018|-3980|-38621|201
+Carnaíba do Sertão|d|2044|-9591|-40427
+Lagoa do Carneiro|d|893|-3040|-40053
+Carneiro|d|1494|-8535|-37123
+Carnaúbas|d|1005|-5880|-39775
+Carnaíba de Baixo|d|2127|-10730|-40451
+Carnaubinha|d|1002|-5560|-39162
+Carnaúba|d|987|-7694|-39073
+Carnaúba|d|1218|-6146|-35143
+Carneiro|p|303|871|-50140
+Carnaíba de Dentro|p|2044|-9584|-40372
+Carneiros|p|2044|-9562|-40370
+Carnaubinha|p|653|-5199|-43004
+Carnaúba de Pedra|p|653|-5023|-42967
+Carnaubinha|p|1064|-3503|-40856
+Carnaíba|p|826|-7046|-41498
+Carnaubeira|p|476|-2750|-42851
+Lagoa das Carnaúbas|p|1007|-5075|-38590
+Carnaíba|p|1953|-10576|-38899
+Carnaubinha|p|966|-6478|-38784
+Carnaubal dos Medeiro|p|1051|-4052|-40974
+Carnaúbas|p|1073|-6734|-39194
+Carnaubeiras|p|465|-2834|-41964
+Carnaíba|p|2040|-10060|-38486
+Carnaubinha|p|823|-4490|-41521
+Carnaúbas|p|823|-4338|-41441
+Carnaubal|p|1233|-5258|-35554
+Sítio Carnaubal|p|985|-4840|-37751
+Carnaubal|p|1059|-5212|-38128
+Centro do Carneiro|p|665|-4002|-45357
+Carnaubal|i|934|-3709|-38697
+Carnaúba dos Lacerda|p|1001|-7348|-38867
+Carnaúba I|p|914|-4276|-38600
+Carnaúba II|p|914|-4275|-38599
+Carnaíbas|p|1730|-10181|-36781
+Carnaubinha|p|1040|-6167|-39214
+Carnaúba|p|1181|-6470|-35203
+Carneiro|p|936|-3165|-41321
+Carnaíba|p|1755|-11238|-37655
+Carnaúba Grande|p|2087|-11857|-42907
+Carnaíba|p|711|-7265|-41081
+Carne de Vaca|n|1533|-7575|-34834
+Carnaubinha|p|1140|-6398|-38256
+Vila Carneiro|n|1929|-11512|-39257
+Carnaúba 1|i|1494|-8595|-37272
+Carnaúba 2|i|1494|-8601|-37284
+Carnaúba de Carnaubal|i|1051|-4088|-40911
+Sítio Carnaúba 2|i|1051|-4084|-40916
+Carnaúba|q|1051|-4081|-40917
+Carnaúba II|q|1051|-4082|-40910
+Vila Carneiro|q|82|-2969|-57184
+Carnaúba Amarela|q|689|-4082|-42195
+Carneiros|n|2966|-21989|-45636
+Carnaúba de Carnaubal|i|930|-4090|-40915
+Carnaúba|q|930|-4064|-40938
+Carnaúba II|q|930|-4090|-40915
+Carnaúba|q|562|-3660|-43298
+Carneiro|i|79|-6818|-72182
+Carnaúba / Casinhas|a|1057|-3677|-40087
+Lagoa das Carnaíbas|q|877|-7914|-41874
+Fazenda Carnaubinha|i|1572|-8271|-38613
+Carneira|i|1354|-6745|-34998
+Carneiros|n|2840|-22423|-45530
+Carneirinhos|o|1509|-8121|-36106
+Carnaúba dos Limões|a|1255|-6544|-35820
+Carneiro|a|926|-4197|-39044
+Carnot|a|298|2695|-51361
+Carnaúba|o|978|-3411|-39700
+Carnaúba I|o|978|-3410|-39704
+Fazenda Carnaubau|o|978|-3197|-39598
+Fazenda Carnaubau I|o|978|-3197|-39595
+Carnaúbas|a|712|-3782|-42616
+Carneiros|o|2626|-19968|-44599
+Carnaúba 1|o|1622|-7952|-38149
+Carnaúba 2|o|1622|-7959|-38180
+Carnaúba|l|786|-3571|-42321
+Carnaíba II|o|826|-7051|-41495
+Carnaúba|o|1041|-5429|-39483
+Carnaubal|o|506|-4011|-43323
+Carnaubal|o|940|-5291|-40675
+Lagoa das Carnaúbas|o|903|-4626|-37954
+Carnaúba dos Arruda|o|924|-4443|-39372
+Carnaúba dos Barroso|o|924|-4328|-39534
+Carnaúba dos Barroso I|o|924|-4324|-39536
+Sítio Carnaubal|o|1452|-6697|-38323
+Sítio Carnaubinha|o|1452|-6750|-38292
+Lagoa das Carnaúbas I|o|1007|-5082|-38594
+Lagoa das Carnaúbas II|o|1007|-5081|-38587
+Lagoa das Carnaúbas III|o|1007|-5075|-38590
+Sítio Carnaubinha|o|966|-6472|-38787
+Sítio Carnaubinha I|o|966|-6475|-38788
+Sítio Carnaubinha II|o|966|-6475|-38780
+Sítio Carnaubinha III|o|966|-6472|-38781
+Sítio Carnaubinha IV|o|966|-6473|-38785
+Sítio Carnaubinha V|o|966|-6472|-38786
+Carnaubal|o|1074|-3415|-41136
+Lagoa das Carnaúbas|o|992|-5094|-38044
+Carnaúba Torta|o|918|-4373|-38019
+Carnaubal Preto|o|954|-3212|-40757
+Carnaubal Preto I|o|954|-3212|-40744
+Carnaúba Furada|o|954|-3086|-41042
+Fazenda dos Carneiros|o|3822|-21590|-46771
+Sítio Carnaubal dos Medeiros|o|1051|-4053|-40979
+Lagoa do Carneiro|o|2086|-10453|-39220
+Sítio Carnaubinha|o|999|-7489|-38699
+Lagoa da Carnaúba|l|1094|-6269|-35423
+Carnaúba|o|2243|-10929|-42717
+Carneiro|o|2243|-10492|-42518
+Lagoa do Carneiro|o|1795|-10220|-37504
+Carnaúba|o|1023|-3481|-39114
+Carneiros|o|2340|-20215|-43995
+Carnaubinha|o|1029|-4041|-39148
+Sítio Carnaúba|o|1004|-7256|-39213
+Sítio Carnaúba I|o|1004|-7245|-39200
+Sítio Carnaúba II|o|1004|-7252|-39197
+Fazenda Carnaúba|o|1653|-9518|-36152
+Sítio Carnaúba|o|991|-6620|-38875
+Carneiro do Piauí|o|785|-3158|-41327
+Sítio Carneiros|o|928|-7102|-39333
+Carnaúba|o|1001|-7351|-38873
+Carne Assada|o|1840|-14725|-41025
+Carneiro Morto|o|786|-3700|-42348
+Carnaúba|o|974|-3774|-39715
+Carnaúba I|o|974|-3779|-39706
+Carnaúba|o|914|-4281|-38603
+Carnaúbas|o|1042|-5121|-37908
+Carnaúbas I|o|1042|-5123|-37910
+Carnaúbas II|o|1042|-5130|-37918
+Sítio Carnaúba|o|1527|-7866|-37949
+Carne Dantas|o|2146|-12451|-39718
+Sítio Carnaúba|o|915|-7147|-38797
+Carnaúba|o|1333|-6835|-35292
+Carnaúba 2|o|1333|-6832|-35286
+Carnaúba|o|1044|-4178|-40563
+Carnaúba I|o|1044|-4175|-40564
+Carnaúba II|o|1044|-4176|-40562
+Carnaúba III|o|1044|-4176|-40559
+Carnaíba|o|1808|-11107|-37791
+Sítio Carnaúba|o|947|-6847|-39528
+Carnaubinha|o|950|-4505|-37889
+Sítio Carnaubal|o|942|-4381|-40951
+Carnaubal dos Madeiros|o|930|-4060|-40978
+Carneiro|o|2954|-19899|-43054
+Carnaúba dos Paulos|o|1069|-3626|-39326
+Carnaíbas|o|836|-6469|-42595
+Sítio Carnaubinha|o|1032|-5762|-39462
+Carnaúbas|o|1255|-6531|-35815
+Nova Carnaúba|o|1255|-6506|-35705
+Povoado Carnaúba|o|631|-5020|-43630
+Carnaubinha dos Camilos|o|1040|-6194|-39157
+Sítio Carneiros|o|1460|-6413|-38422
+Carnaúbas|o|1003|-3567|-39838
+Carnaúba|o|462|-3602|-43000
+Assentamento Carnaíbas|o|871|-5692|-42770
+Carnaubinha|o|937|-4832|-39121
+Carnaubinha|o|1484|-8162|-37978
+Carnaubal|o|590|-2596|-44767
+Carnaíba|o|705|-4400|-42313
+Carnaíba de Cima|o|1755|-11238|-37656
+Alto dos Carneiros|o|1404|-6453|-37650
+Carnaubinha|o|1315|-7263|-37130
+Carnaubinha|o|2087|-11762|-43057
+Carnaúba I|o|987|-7695|-39094
+Carnaúba III|o|987|-7695|-39094
+Carnaúba IV|o|987|-7693|-39092
+Carnaubal|o|682|-5865|-41072
+Carneiro|o|2048|-13605|-41517
+Carneiros|o|2048|-13603|-41516
+Carneira|o|1340|-6944|-36682
+Carnaubal|o|725|-3665|-41405
+Carnaubal|o|879|-7032|-41385
+Sítio Carnauba|o|1399|-6637|-35321
+Carnaúba Baixa|o|698|-3163|-41478
+Carnaubinha|o|911|-6718|-38785
+Carnaubinha|o|773|-3512|-42422
+Carnaúba Seca|o|1413|-7567|-38324
+Assentamento Carnaubinha|o|717|-8555|-41933
+Carnaubal|o|1078|-6230|-38291
+Carnaubal de Cima|o|1078|-6225|-38291
+Carnaúbas|o|1422|-6782|-38012

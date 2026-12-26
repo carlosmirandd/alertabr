@@ -1,0 +1,9 @@
+do Molha|b|4444|-26521|-49078|825
+Praia Mole|b|4398|-27602|-48437|178
+Alto Moledo|p|3112|-20742|-41106
+Mola|q|182|-2445|-49566
+Molongotuba|i|82|-3383|-56965
+Vila Molongotuba|i|82|-3375|-56967
+Sítio Moleque|o|989|-7157|-39232
+Moleque|o|968|-5732|-40373
+Molha Coco Baixo|o|4579|-28779|-49829

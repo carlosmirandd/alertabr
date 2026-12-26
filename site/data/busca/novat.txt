@@ -1,0 +1,4 @@
+Centro dos Novatos|o|512|-4128|-44444
+Novato|o|3041|-15817|-41916
+Centro dos Novatos|o|456|-4130|-44442
+Novato|o|1857|-12455|-44649

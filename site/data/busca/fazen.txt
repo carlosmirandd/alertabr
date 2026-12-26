@@ -1,0 +1,60 @@
+Fazenda Grande do Retiro|b|2162|-12943|-38480|41056
+Fazendinha|b|4005|-25482|-49325|25380
+Fazenda Coutos|b|2162|-12848|-38462|20328
+Fazenda Grande II|b|2162|-12895|-38398|17158
+Fazenda Grande I|b|2162|-12893|-38404|11167
+Fazenda|b|4436|-26926|-48652|20566
+Fazenda Grande III|b|2162|-12904|-38395|8749
+Fazenda Grande IV|b|2162|-12910|-38393|7921
+Fazenda Grande|b|3560|-23164|-46978|12837
+Fazenda dos Mineiros|b|3247|-22781|-43039|5881
+Fazendinha|b|303|-35|-51118|6709
+Parque Fazenda Grande|b|3191|-21778|-41313|6372
+Fazenda Santo Antônio|b|4559|-27622|-48639|7631
+Fazendinha|b|2309|-19931|-43905|3628
+Fazenda Velha|b|3933|-25574|-49405|7067
+Fazendinha|b|501|-4875|-43381|3091
+Fazenda São Borja|b|5004|-29792|-51110|2758
+Fazendinha|b|978|-3494|-39587|2714
+Fazenda Militar|b|3331|-23519|-46872|1749
+Parque Fazendinha|b|3191|-21771|-41318|1470
+Fazenda Vitali|b|3115|-19551|-40643|1873
+Fazendinha|b|3266|-22486|-44107|1316
+Fazenda Americana|b|3209|-22649|-43634|1602
+Fazenda Leão|b|5024|-29661|-50979|1604
+Fazenda Conceição|b|3560|-23111|-46835|627
+Fazendinha|b|3260|-22424|-42972|819
+Fazenda da Laje|b|3223|-22212|-42539|775
+Fazenda Morro do Engenho|b|2626|-20097|-44569|972
+Residencial Fazendinha|b|2456|-19485|-42635|420
+Fazenda Bela Vista|b|3223|-22300|-42483|310
+Fazenda Velha|b|3353|-22934|-46664|286
+Fazenda Liberatos|b|2315|-19924|-44213|202
+Fazenda Paraíso|b|2315|-19905|-44242|193
+Fazenda Serrinha|b|2315|-20023|-44197|166
+Fazenda Passos|b|4955|-29669|-50660|336
+Fazenda Serra|b|2315|-19886|-44219|106
+Praia da Fazenda|b|3888|-23359|-44854|150
+Fazenda Barros|b|4657|-29603|-51920|168
+Fazenda Potreiro|b|4463|-26151|-49790|92
+Fazenda da Chácara|b|2626|-20066|-44572|35
+Fazenda Souza|d|4701|-29125|-51016
+Fazenda Fialho|d|5047|-29758|-50877
+Fazenda Nova|d|1492|-8172|-36194
+Fazenda Guandu|d|3097|-20214|-41104
+Fazendinha|d|4221|-25982|-49846
+Fazenda Nova|d|986|-7677|-39236
+Fazenda Velha|d|3398|-23194|-47875
+Fazenda Zandavalli|d|4414|-27072|-52761
+Fazenda São José|d|4912|-29526|-51803
+Fazenda Colorado|d|4778|-28906|-53284
+Fazenda Laranjeiras|d|4871|-28418|-51296
+Fazenda Fialho|d|5020|-29021|-51796
+Fazenda Velha (Capão da Erva)|p|5569|-15731|-47703
+Fazenda Soares|p|882|-4918|-42812
+Fazenda Velha|p|1293|-7296|-35865
+Fazenda Cajazeira|p|1897|-12507|-38100
+Fazenda Velha|p|3033|-19562|-44226
+Fazenda Sucupira|n|5569|-15888|-48005
+Loteamento Fazenda do Jacaré|p|3182|-22635|-44150
+Fazenda Velha|p|2039|-13875|-40186

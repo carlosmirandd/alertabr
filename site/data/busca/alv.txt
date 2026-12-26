@@ -1,0 +1,175 @@
+Alvorada|b|111|-3073|-60042|61696
+Dos Alvarenga|b|3811|-23748|-46591|72403
+Álvaro Weyne|b|949|-3716|-38567|21809
+Alves Dias|b|3811|-23720|-46586|27157
+Alves Pereira|b|5122|-20530|-54609|15383
+Alvorada|b|3560|-23185|-46919|19192
+Jardim Alvorada|b|3224|-22762|-43488|15054
+Jardim Alvorada|b|2309|-19899|-43988|8063
+Alvorada|b|5219|-15577|-56082|11841
+Alvinópolis|b|3314|-23126|-46570|18509
+Jardim Alvorada|b|3801|-23696|-46523|9550
+Alvorada|b|138|2821|-60751|10656
+Parque Alvorada|b|653|-5130|-42833|12734
+Alvorada|b|3173|-20345|-40348|6245
+Parque Alvorada|b|882|-5060|-42828|4470
+Vila Jardim Alvorada|b|2309|-19893|-43987|3035
+Nova Alvorada|b|3067|-18930|-48209|3761
+Jardim Alvorada|b|5180|-20788|-51681|6259
+Alvorada|b|264|-2458|-54756|4349
+Alvorada|b|4377|-27080|-52641|4050
+Alvorada|b|4168|-26268|-52681|5181
+Alvorada|b|2315|-19939|-44098|2875
+Alvorada|b|2287|-19591|-46950|4029
+Parque Alvorada|b|3191|-21739|-41316|2288
+Alvorada|b|5244|-13079|-55920|4042
+Alvorada|b|5203|-13646|-57890|4826
+Alvorada|b|4032|-26080|-53066|3638
+Álvaro Camargos|b|2309|-19915|-44007|1143
+Alvorada|b|303|36|-51094|1937
+Alvorada|b|4114|-24543|-54054|4010
+Alvorada|b|3049|-19550|-42659|3545
+Alvorada|b|4030|-25496|-54509|2175
+Alvorada|b|2804|-18562|-46527|2499
+Alvorada|b|3067|-18922|-48198|1440
+Alvorada|b|2630|-18971|-49481|2731
+Jardim Alvorada|b|3335|-20943|-48508|2927
+Vila Nova Alvorada|b|4422|-28216|-48672|2980
+Jardim Novo Alvorada|b|4120|-23385|-51906|1441
+Alvorada|b|4603|-26954|-52531|3284
+Jardim Alvorada|b|3532|-24102|-49322|2605
+Alvorada|b|4793|-30132|-51316|1951
+Alvorada|b|4807|-28369|-53938|1967
+Alvorada|b|4768|-29226|-51314|1972
+Jardim Alvorada|b|2558|-18904|-41958|1216
+Vila Alvorada|b|4422|-28221|-48666|2045
+Alvorada|b|1522|-8385|-35256|1988
+Jardim Alvorada|b|3609|-21455|-47016|1890
+Jardim Alvorada|b|3972|-24023|-52370|1539
+Alvorada|b|967|-6353|-39317|1519
+Jardim Alvorada|b|5275|-15250|-59314|1824
+Alvorada|b|15|-11675|-61181|2041
+Residencial Alvorada|b|1|-9891|-63015|1375
+Alvorada|b|4902|-28268|-53488|1856
+Alvorada|b|3255|-22870|-42506|1419
+Vila Alvarenga|b|2851|-20408|-42914|1669
+Jardim Alvorada|b|5307|-12551|-55725|1264
+Alvorada|b|2363|-19538|-49497|2455
+Alvorada|b|2810|-18556|-42557|2347
+Alvorada|b|4598|-27011|-51147|1419
+Alvorada|b|4164|-25524|-48525|852
+Alvorada|b|2398|-18996|-46306|1348
+Residencial Alvorada|b|3870|-23348|-47861|776
+Parque Alvorada|b|3|-11413|-61466|851
+Alvorada|b|4730|-28654|-53597|956
+Jardim Alvorada|b|5262|-14680|-52351|1252
+Alvorada|b|5118|-21121|-56489|1221
+Alvorada|b|3988|-23385|-52940|1591
+Alvaro Maia|b|124|-3102|-67946|1095
+Alvorada|b|4371|-28435|-48958|1138
+Alvorada|b|14|-10713|-62250|740
+Álvaro Tavares (União)|b|3112|-20879|-41097|410
+Alvorada|b|2787|-20383|-45671|1093
+Alvorada|b|4|-13197|-60813|800
+Jardim Alvorada|b|3352|-22877|-48419|360
+Nova Alvorada|b|2810|-18552|-42562|615
+Jardim Alvorada|b|2433|-19927|-48383|507
+Alvorada|b|3108|-18766|-40891|399
+Jardim Alvorada|b|4550|-27087|-53009|503
+Conjunto Alvorada / Hélio Laghi|b|3936|-24388|-53524|307
+Jardim Alvorada|b|5155|-23052|-54209|253
+Alvorada|b|1453|-7681|-36889|362
+Jardim Alvorada|b|2160|-12281|-40492|276
+Alvorada|b|4926|-27325|-53062|345
+Alvorada|b|5185|-17310|-53214|260
+Vila Alvorada|b|5260|-14786|-57294|264
+Alvorada|b|5108|-22159|-53777|287
+Alvorada|b|5158|-22251|-53326|167
+Jardim Alvorada|b|3393|-21137|-49011|91
+Alvorada|b|4473|-26781|-53049|183
+Alvorada do Iguaçu|d|4030|-25403|-54513
+Alvorada|d|290|-3630|-53396
+Alvorada|d|2388|-20727|-42142
+Alvação|d|2450|-16415|-44219
+Nova Alvorada|d|5215|-13651|-59913
+Alto Alvorada|d|5491|-17151|-48162
+Alvarenga|n|3811|-23754|-46631
+Alvelândia|p|5449|-15894|-49500
+Alvorada|p|2040|-10167|-38275
+Alvorada da Amazônia|p|230|-7298|-55313
+Sítio Alvinho 3|p|1345|-7160|-35897
+Alvino|p|1977|-11755|-41975
+Alvinópolis|p|1978|-12824|-42317
+Jardim Alvorada|n|3182|-22507|-44177
+Alvorada|p|1882|-11980|-42535
+Parque Alvorada|n|3314|-23088|-46658
+Parque Alvorada|n|3795|-23478|-46935
+Chácaras Alvorada|n|3522|-23576|-47986
+Chácaras Alvorada|n|3611|-22232|-46982
+Alvorada|p|1935|-15084|-41966
+Condomínio Chácara Alvorada|n|3313|-22619|-50396
+Parque Residencial Alvorada / Vila Menino Jesus / Vila Paraíba|n|3363|-23072|-45713
+Alvorada|n|4479|-26848|-48751
+Jardim Alvorada|n|3622|-22928|-47264
+Jardim Nova Alvorada|n|3622|-22933|-47253
+Alves Rodrigues|i|70|-10571|-69952
+Jardim Alvorada|n|3507|-23435|-47564
+Jardim Alvorada|q|589|-3281|-45181
+Alvorada|i|5267|-14170|-54060
+Alvorada|n|5330|-16128|-48596
+Loteamento Alves Canuto|n|1695|-9769|-36550
+Jardim Alvorada|n|3603|-24324|-47567
+Alvorada|i|5202|-14445|-53430
+Alverne|q|1471|-8579|-36761
+Alves de Barros|i|5165|-20434|-56961
+Jardim Alves de Souza|n|3427|-22423|-49401
+Vila Alves|n|3389|-20171|-49968
+Alvorada III|n|3920|-22729|-51242
+Loteamento Alvorada|n|3631|-20778|-49645
+Recanto Nova Alvorada|n|3413|-20423|-47416
+Alves Rodrigues|i|53|-10573|-69947
+Alvorada|n|2262|-19000|-42009
+Alvorada IV|a|460|-5018|-46860
+Vila Alvoradinha|a|460|-5100|-46865
+Alvorada I|a|545|-5102|-46898
+Alvorada III|a|545|-5081|-46893
+Condomínio Alvorada|o|3570|-22539|-47319
+Residencial Alvimar Mourão|o|2490|-20225|-44899
+Alvorada|a|2835|-16122|-45150
+Alvação de Baixo|l|968|-5558|-40546
+Alvação de Cima I|l|968|-5571|-40548
+Condomínio Chácara Alvorada|o|3311|-23353|-46311
+Alves|o|2034|-11093|-40506
+Bairro dos Alves|o|3492|-23824|-47193
+Lagoa dos Alves|o|3981|-24711|-49585
+Novo Alvorecer|o|114|-3506|-57766
+Alves|o|2060|-13733|-41991
+Alves Cardosos|o|4094|-25790|-49601
+Alvorada|o|774|-4765|-42443
+Alvorada|o|5420|-18133|-49287
+Fazenda Alvorada|o|1664|-9757|-36333
+Alvaca Goiabeira|o|1048|-3458|-40158
+Alvinho|o|1345|-7163|-35893
+Sítio Alvinho|o|1345|-7178|-35905
+Sítio Alvinho 1|o|1345|-7172|-35905
+Sítio Alvinho 2|o|1345|-7141|-35899
+Alvorada 2|o|5330|-16141|-48610
+Comunidade Alvorada|o|118|-5257|-60413
+Alvação de Cima|o|968|-5575|-40559
+Alvação do Meio|o|968|-5564|-40548
+Alves|o|2795|-21548|-45792
+Alves|o|2487|-20579|-42185
+Fazenda dos Alves|o|4384|-27591|-50496
+Alvora|o|3845|-20794|-48847
+Bairro dos Alves|o|3555|-22932|-46182
+Alvarengas|o|2466|-20858|-45412
+Alves|o|2466|-20836|-45418
+Alves I|o|3092|-18768|-42645
+Alves II|o|3092|-18736|-42653
+Alves III|o|3092|-18714|-42681
+Bairro dos Alvarengas|o|3826|-23148|-45322
+Alves|o|3002|-20185|-45110
+Alvorada|o|3679|-20191|-49556
+Álvaro Botelho|o|2881|-21158|-45053
+Alvoredo|o|838|-8022|-42651
+Alvarenguinha|o|2267|-19473|-41727

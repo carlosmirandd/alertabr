@@ -1,0 +1,212 @@
+Vista Alegre|b|3247|-22811|-42963|22944
+Vista Alegre|b|3242|-22830|-43315|7059
+Vila Vista Alegre|b|2309|-19954|-43993|9867
+Vista Alegre|b|4005|-25408|-49295|10790
+Nova Vista|b|2309|-19888|-43899|7478
+Vista Alegre|b|1552|-8110|-35024|9820
+Jardim Vista Alegre|b|3434|-23630|-46828|12913
+Vista do Sol|b|2309|-19849|-43891|5562
+Vista Alegre|b|2162|-12854|-38460|4663
+Vista da Serra I|b|3166|-20137|-40300|7670
+Vista Alegre|b|2309|-19954|-44000|4205
+Vista Mar|b|3113|-20357|-40368|5939
+Residencial Vista do Mestre|b|3166|-20188|-40276|4188
+Visconde de Araújo|b|3211|-22382|-41784|5394
+Vista da Serra II|b|3166|-20139|-40294|3707
+Jardim Vista Alegre|b|3182|-22511|-44196|4882
+Vista Alegre|b|5180|-20794|-51675|4584
+Vista Alegre|b|3182|-22513|-44190|3842
+Vista Dourada|b|3113|-20333|-40430|2906
+Jardim Vista Alegre|b|3|-11430|-61475|4592
+Vista Alegre|b|3903|-23026|-47000|3908
+Vista Linda|b|3338|-23808|-46074|3419
+Vista Alegre|b|4379|-27222|-52022|3110
+Vista Alegre|b|830|-4277|-41792|3190
+Vila Visconde|b|3203|-22701|-42908|1897
+Parque Vista Alegre|b|3191|-21776|-41300|1368
+Vista Linda|b|3113|-20393|-40372|1465
+Vista da Penha|b|3173|-20352|-40300|1241
+Vista Alegre|b|2304|-21203|-43772|1969
+Visconde|b|3203|-22708|-42901|1553
+Vista Alegre|b|8|-11539|-61017|3018
+Vista Alegre|b|4530|-26251|-49542|2603
+Vista Alegre|b|4601|-26889|-52399|1775
+Jardim Vista Alegre|b|3677|-22760|-47149|1328
+Vista Alegre|b|4978|-29174|-54883|1727
+Vista Linda|b|3980|-24919|-53470|773
+Vista Alegre|b|5219|-15635|-56050|600
+Vista da Serra|b|3115|-19548|-40621|1079
+Vista Alegre|b|5080|-28518|-50920|836
+Vista alegre|b|5267|-14415|-54049|879
+Vista Alegre|b|4823|-29618|-51162|811
+Vila Visconde|b|4385|-28655|-49435|343
+Vista Alegre|b|4451|-27769|-50374|320
+Vista Bela|b|3182|-22567|-44176|255
+Alto Vistoso|b|876|-7604|-40815|600
+Vista Alegre|b|3989|-26398|-52340|434
+Vista do Atlântico|b|785|-2914|-41567|145
+Visgueiro|b|3236|-22187|-41425|94
+Vista Alegre do Abunã|d|16|-9655|-65736
+Visconde de Itaboraí|d|3203|-22711|-42898
+Visconde de Mauá|d|3237|-22322|-44527
+Vista Alegre|d|2409|-21449|-42582
+Vista Alegre|d|5152|-21731|-55507
+Vista Alegre|d|3998|-25933|-52709
+Vista Alegre|d|942|-4467|-40887
+Vista Nova|d|4727|-27540|-54031
+Visconde de Imbé|d|3261|-22067|-42161
+Vista Alegre|d|2425|-16927|-44235
+Vista Gaúcha|d|4757|-27481|-53521
+Vista Alegre|d|4013|-25948|-53097
+Vista Alegre|d|4717|-28432|-52963
+Vista Bela|p|2220|-11043|-38859
+Vista Alegre|p|673|-5051|-42576
+Nova Vista|p|5514|-14257|-46384
+Chácaras Vista Alegre|n|3823|-20874|-49387
+Chácaras Vista Alegre II e III|n|3823|-20879|-49394
+Vista Alegre|p|3228|-22322|-43380
+Vista Alegre do Pará|p|218|-647|-47705
+Vista Alegre de Moju|p|224|-2625|-54678
+Vista Alegre do Capixaua|i|264|-2628|-55175
+Nova Vista do Ituqui 2|q|264|-2515|-54528
+Nova Vista do Ituqui|q|264|-2519|-54538
+Vista Alegre|p|4154|-24119|-51201
+Vila Vista Alegre|p|141|1735|-61141
+Vista Alegre|p|1684|-10184|-36657
+Recanto Vista Alegre|n|3411|-23595|-46930
+Residencial Vista das Araucárias|n|3544|-23327|-45926
+Jardim Vista Bonita|n|3731|-22147|-51354
+Nova Vista|p|1921|-11189|-41989
+Vista Bela|p|2148|-11497|-39479
+Nova Vista|p|1841|-12591|-41125
+Nova Vista|p|1882|-11882|-42729
+Vista Alegre|n|3352|-22862|-48493
+Vista Alegre|p|282|-964|-47811
+Vista Alegre|p|645|-5304|-43898
+Nova Vista I e 2|q|3164|-18629|-40033
+Nova Vista|q|3164|-18684|-39869
+Vista Alegre|p|1490|-9009|-36564
+Condomínio Vista das Paineiras|n|3475|-22777|-45212
+Vista Alegre|q|508|-4699|-44157
+Visgueiro|p|1792|-10383|-36938
+Vista Alegre|n|2626|-20064|-44689
+Vista Alegre|n|2513|-19846|-44376
+Vista Alegre|n|3376|-23230|-46787
+Condomínio Vista Alegre|n|3572|-21554|-49625
+Vista Alegre / Bela Vista / Morada dos Deuses|n|3540|-23189|-47025
+Vista Alegre|i|129|-4283|-69540
+Vista Alegre|i|93|-3865|-63619
+Vista Alegre|i|114|-3695|-57094
+Vista Alegre|p|4016|-24720|-54197
+Vista Alegre dos Marmelos|i|99|-6342|-61807
+Nova Vista|i|225|-1413|-54594
+Vista Alegre|q|541|-3320|-44309
+Vista Alegre|i|112|-8023|-61864
+Vista Alegre I|i|112|-6207|-61967
+Vista Alegre II|i|112|-5666|-60921
+Vista Alegre III|i|112|-5673|-60918
+Vista Alegre IV|i|112|-5670|-60906
+Vista Nova|i|112|-6176|-61772
+Vista Alegre|i|125|1689|-68141
+Sítio Vista Alegre|i|125|-393|-66288
+Jardim Vista Alegre|n|3575|-23099|-46997
+Vista Alegre|p|2267|-19389|-41578
+Vista Alegre|i|108|-7500|-65376
+Vista Alegre 1|i|108|-7502|-65361
+Vista Alegre|i|71|-8435|-71295
+Nova Vista|q|2243|-10522|-42572
+Loteamento Vista Alegre|n|3830|-22617|-47877
+Vista Alegre|q|513|-1821|-44871
+Vista Alegre|n|1664|-9793|-36355
+Vista Alegre do Marmelo|i|124|-2874|-68461
+Vista Alegre|i|210|-8086|-57731
+Vista Alegre 2|i|210|-7321|-58150
+Residencial Vista Verde|n|3699|-23083|-46430
+Vista Alegre 1|i|118|-4896|-60022
+Vista Nova|i|118|-4911|-60057
+Vista Alegre|q|536|-2727|-44008
+Vista Alegre|n|4370|-27452|-51562
+Condomínio Vista Alegre|n|3346|-23115|-46456
+Bairro Vista Alegre|n|3722|-22827|-45270
+Nova Visão|i|132|-2791|-67430
+Nova Vista|i|120|-7968|-67160
+Vista Alegre|q|643|-2916|-44933
+Vista Alegre|i|164|-3561|-56846
+Vista Alegre|q|453|-2156|-44482
+Residencial Vista Linda|n|3431|-23082|-47302
+Vista Alegre|i|81|-1712|-62822
+Vista Alegre Rosário|n|470|-2968|-44259
+Vista Alegre|i|110|-3693|-60490
+Vista Alegre 1|i|110|-3702|-60482
+Vista Alegre 13|i|110|-3708|-60460
+Vista Alegre 2|i|110|-3709|-60483
+Vista Alegre 3|i|110|-3707|-60477
+Vista Alegre 6|i|110|-3708|-60471
+Vista Alegre|n|2883|-20090|-42624
+Vista Alegre|q|647|-1710|-44938
+Visão de Águia|q|391|-11698|-47722
+Vista Alegre|q|3082|-15687|-43614
+Vista Alegre|i|68|-9292|-70353
+Vista Alegre|q|2648|-17376|-44491
+Nova Vista|q|598|-1970|-44670
+Recanto Vista Alegre|n|3767|-21417|-49582
+Visão de Águia|q|428|-11449|-48117
+Vista Bela|q|691|-7507|-40990
+Condomínio Vista Alegre|o|2448|-19827|-44116
+Visão de Águia|q|347|-11613|-47752
+Vista Alegre|o|653|-5372|-42898
+Fazenda Vista Alegre|o|3522|-23488|-48116
+Vista Alegre|o|4290|-24781|-53689
+Vista Alegre|o|3077|-21497|-45468
+Vista Alegre|l|254|-4223|-55115
+Visagem|o|475|-5328|-45003
+Alto Vistoso|o|1062|-5898|-39908
+Nova Vista|o|1052|-3572|-39031
+Nova Vista I|o|1052|-3568|-39033
+Nova Vista II|o|1052|-3569|-39034
+Nova Vista III|o|1052|-3568|-39030
+Nova Vista IV|o|1052|-3581|-39033
+Comunidade Vista do Urucurituba|o|108|-7103|-64674
+Vista Nova|o|2243|-10413|-42484
+Visconde Sotello|o|3847|-22697|-46611
+Vistosa|o|872|-9026|-42795
+Vista Alegre|o|2854|-15799|-43061
+Vista Nova|o|2125|-9766|-43294
+Fazenda Vista Alegre|o|1664|-9789|-36354
+Vista Alegre|o|3319|-20891|-49452
+Vistoso|o|1907|-15501|-41185
+Loteamento Vista Alegre|o|3495|-22509|-48625
+Vista Alegre|o|489|-5962|-43824
+Conjunto Viscoza - Piabanha|o|1896|-15488|-39573
+Visitação|o|939|-3689|-40652
+Comunidade Vista Alegre|o|130|-5749|-63216
+Vista Alegre|o|628|-2922|-44931
+Sítio Vista alegre|o|1058|-5730|-39133
+Vista Nova|o|1058|-5793|-39126
+Vista Grande|o|3603|-24341|-47355
+Vista Alegre I|o|942|-4449|-40915
+Visgueira|o|2093|-12054|-40887
+Comunidade Nova Vista|o|194|-1913|-55167
+Alto do Vistoso|o|1791|-10100|-37452
+Sítio Vista Alegre|o|1002|-5728|-39134
+Visgueiro|o|1593|-8395|-35374
+Vista Alegre|o|2559|-16343|-43140
+Condomínio Vista Alegre|o|2964|-20012|-44855
+Vista Alegre|o|2974|-20409|-42129
+Condomínio Vista Linda|o|2395|-20556|-44843
+Vista Alegre|o|2454|-18614|-42244
+Visconde Imbé|o|3261|-22081|-42200
+Vista Alegre|o|2770|-17106|-41167
+Sítio Vista Alegre|o|1490|-9012|-36543
+Vista Alegre|o|1981|-17790|-39781
+Assentamento Nova Vista|o|779|-4376|-42543
+Vista Alegre|o|482|-1773|-46251
+Vista Alegre|o|2994|-20153|-42527
+Vista Alegre|o|4625|-27482|-52241
+Vista Alegre|o|4761|-27944|-52327
+Vista Alegre|o|2413|-15356|-43096
+Vista Alegre|o|2402|-21612|-44714
+Sítio Nova Vista|o|1278|-6793|-35583
+Vista Alegre|o|5019|-27528|-52546
+Vista Alegre|o|2460|-19673|-45999
+Vista Alegre|o|2747|-18582|-44587

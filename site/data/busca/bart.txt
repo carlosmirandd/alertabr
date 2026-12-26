@@ -1,0 +1,17 @@
+Chacaras Bartira|b|3434|-23643|-46890|431
+Bartz|b|4386|-26891|-53183|309
+São Bartolomeu|d|2782|-20313|-43577
+São Bartolomeu|d|929|-6624|-39506
+São Bartolomeu de Minas|d|2347|-21422|-46426
+São Bartolomeu de Sem Peixe|d|3014|-20049|-42824
+Chácaras São Bartolomeu|p|5393|-16565|-47787
+São Bartolomeu|p|5393|-16540|-47799
+Chácara Bartira|n|3434|-23642|-46891
+São Bartolomeu|p|2745|-15314|-42522
+São Bartolomeu|q|497|-3712|-44203
+São Bartolomeu|q|595|-3712|-44202
+São Bartolomeu|o|501|-5238|-43486
+Sítio Bartolomeu|o|1289|-7026|-38582
+Sítio São Bartolomeu|o|1735|-9447|-37263
+Fazenda Bartira|o|3740|-22162|-50976
+Bartolomeu|o|1275|-7311|-38483

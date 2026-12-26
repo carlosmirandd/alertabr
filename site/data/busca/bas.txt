@@ -1,0 +1,61 @@
+Vila Bastos|b|3801|-23660|-46534|4441
+Basílio|b|1990|-14791|-39053|5740
+Basilea|b|3255|-22879|-42587|3206
+Basiléia|b|3112|-20850|-41124|2374
+São Basílio Magno|b|4299|-26243|-51092|2122
+Basalto|b|4887|-28758|-51623|2594
+Base AeroNaval|b|3252|-22800|-42083|1356
+São Basílio|b|4355|-28285|-49163|1669
+Base Aérea|b|4398|-27674|-48549|429
+Bastiana|b|967|-6360|-39304|566
+Bastos|b|3263|-22098|-43816|146
+Bastiões|d|973|-5869|-38398
+Bastião|d|1876|-12819|-41721
+Basílio|d|4755|-31876|-53024
+Vila Basevi|n|5569|-15644|-47887
+Basília|p|292|-1168|-46319
+Vila Bastião|p|828|-6533|-40793
+Bastos|p|267|-980|-48000
+Base Física|p|1126|-5538|-36871
+Bastiões|p|1682|-9017|-35909
+Bastião|p|2156|-14414|-41945
+Bastiões|p|962|-4646|-38711
+Vila do Basílio|p|250|-1008|-47015
+Vila do Basílio|p|249|-1009|-47016
+Sítio Basílio|p|1022|-4135|-38828
+Vila Basílio|p|4755|-31876|-53024
+da Base|q|1017|-4148|-38505
+Basílio da Gama|p|4921|-27182|-53711
+Bastiôn|i|305|3731|-51713
+São Basílio|l|3066|-19635|-47609
+Base Jocum|o|16|-8687|-63911
+Bastiões|o|978|-3323|-39617
+Bastiões I|o|978|-3327|-39614
+Bastiões II|o|978|-3319|-39618
+Bastiões III|o|978|-3318|-39623
+Bastiões IV|o|978|-3314|-39625
+Bastiões V|o|978|-3312|-39617
+Bastos|o|2630|-19329|-49644
+Bastiões|o|1007|-4532|-38363
+Bastiões I|o|1007|-4531|-38361
+Bastiões II|o|1007|-4536|-38358
+Bastiões III|o|1007|-4530|-38359
+Basílio|o|3238|-22781|-42659
+Bastinha|o|2365|-20976|-45249
+Basílio|o|1613|-8568|-36366
+Sítio Basílio|o|1613|-8548|-36372
+Bastião|o|2086|-10328|-39443
+Bastos|o|899|-3133|-39694
+Bastiana|o|1013|-4670|-40591
+Sítio Bastião Mineiro|o|3842|-22571|-46648
+Bastiões|o|1498|-8782|-36595
+Bairro dos Basilios|o|4154|-24372|-50796
+Fazenda Bastião|o|2100|-10943|-39399
+Bastiões II|o|973|-5880|-38406
+Fazenda Bastião|o|2148|-11577|-39463
+Lagoa do Basto|o|1876|-12827|-41997
+Bastiões|o|1603|-8962|-36732
+Basílio|o|2155|-13762|-41568
+Basílio 2|o|2155|-13762|-41569
+Bastião|o|1825|-11423|-37832
+Bastos|o|2485|-19884|-42818

@@ -1,0 +1,372 @@
+Macedo|b|3479|-23464|-46518|23219
+Macaxeira|b|1596|-8012|-34931|20126
+Macuco|b|3809|-23959|-46313|17461
+Macapaba|b|303|83|-51096|11705
+Macaúbas|b|2162|-12966|-38496|6109
+Macaúba|b|882|-5110|-42801|4578
+de Machados|b|4479|-26870|-48688|9487
+Vila Macarrão|b|281|-2930|-48936|8067
+Maceió|b|3222|-22915|-43070|4054
+Macaxeiral|b|86|-8754|-67387|5783
+Macuco|b|3182|-22552|-44189|2254
+Macuco|b|3049|-19580|-42582|2948
+Maçaranduba|b|1205|-5758|-35364|2066
+Vila Macarini|b|4385|-28673|-49447|1225
+Macucos|b|3525|-22457|-46813|1719
+Macedo|b|4611|-29782|-55800|1573
+Macacheira|b|280|-716|-48520|2138
+Macedo|b|5085|-29623|-52185|1442
+Macaé|b|1824|-11190|-37991|1485
+Morro dos Macacos|b|2309|-19876|-43903|368
+Macena|b|1059|-5264|-38130|1594
+Maccari|b|4477|-28643|-49223|1568
+Vila Machado|b|976|-3966|-38538|758
+Praia do Machado|b|3175|-23000|-44255|529
+Macajatuba|b|128|-2842|-58208|1128
+Macieira|b|4401|-27079|-50893|716
+Morro do Machado|b|3237|-22476|-44444|309
+Macumbé|b|3525|-22437|-46802|376
+Macaco|b|971|-4351|-40720|401
+Machado|b|4730|-28657|-53605|277
+Macucos|b|4406|-26982|-48904|202
+Machadinho|b|4494|-27077|-53165|321
+Morro Maccari|b|4477|-28642|-49217|110
+Maciéis|b|3175|-23046|-44231|2
+Machados Serrano|d|2321|-17144|-43230
+Macaraú|d|1050|-4099|-40428
+Macujê|d|1472|-7504|-35167
+Macaúba|d|324|-5892|-47934
+Machado|d|4506|-26819|-53016
+Macadame|d|2595|-19477|-42058
+Macabuzinho|d|3196|-22085|-41736
+Maceió|d|950|-4407|-37782
+Macaia|d|2328|-21144|-44912
+Machados de Bom Sucesso|d|2328|-20939|-44733
+Macaoca|d|993|-4764|-39483
+Machado Mineiro|d|2253|-15527|-41495
+Macambira|d|1034|-4796|-41098
+Macucos|d|3461|-21745|-50107
+Macuco de Minas|d|2631|-21283|-44760
+Machados de Minas|d|2645|-20557|-44040
+Macedônia das Laranjeiras|d|2488|-18755|-41429
+Macega|d|4848|-29592|-51549
+Macedônia|p|303|878|-50048
+Macaquinho|p|1834|-12213|-38344
+Maceió II|p|978|-3140|-39491
+Macuco|p|2750|-21143|-42492
+Macapazinho|p|593|-2549|-45177
+Macambira|p|1045|-5007|-37985
+Macajuba|p|893|-2962|-40127
+Maceió|p|922|-2878|-40954
+Macacos|p|512|-3995|-44223
+Maciel|p|1325|-6878|-35420
+Maciel de Cima|p|1325|-6881|-35434
+Macapá|p|918|-4156|-38138
+Macambira|p|999|-7326|-38803
+Macajuba|p|661|-3849|-43981
+Machado|p|2280|-17104|-42207
+Macambira de Baixo|p|2036|-10152|-40163
+Macambira de Cima|p|2036|-10164|-40163
+Sítio Macena|p|1739|-9505|-37465
+Vila dos Macacos|p|1592|-8129|-35355
+Macacos|p|1014|-5520|-40826
+Macedônia|p|2043|-11261|-41689
+Macaúbas|p|2082|-11353|-40803
+Machado|p|1717|-9693|-37349
+Lagoa dos Macacos|p|2133|-14682|-40527
+Macambira|p|1678|-9833|-36691
+Machados|p|2825|-21012|-45095
+Macacos|p|1042|-5172|-37925
+Macapazinho|p|580|-2692|-44981
+Macambira|p|1394|-7745|-37947
+Macajubal|p|480|-2502|-44781
+Macuco|p|2954|-19969|-42814
+Macambira|p|1873|-12768|-40436
+Macapazinho|q|186|-1388|-47982
+Macanudos|q|4949|-32065|-52147
+Lagoa da Macamba|p|1876|-12684|-42002
+Vila Machado|n|4046|-25581|-51468
+Macambira|p|1939|-11610|-44158
+Sítio Macaco|p|896|-3581|-40572
+Macaúbas|p|2383|-20547|-46102
+Loteamento Fazenda MAC|n|3352|-23042|-48499
+Maçarico|p|534|-2113|-44695
+Vila Macena|p|1459|-6502|-38511
+Machado Portela|p|2077|-13158|-40768
+Machado|p|5459|-14456|-46159
+Macaco|p|1904|-11848|-39187
+Machadinho|q|2793|-17214|-46894
+Vila Machado|n|3587|-23341|-46659
+Bairro dos Machado|p|3882|-22862|-46702
+Macaúbas|n|2805|-18933|-47229
+Macaúbas de Baixo|n|2805|-18980|-47256
+Macacos|p|3846|-22813|-44839
+Macaúba|i|475|-5791|-45382
+Macedo|p|1399|-6661|-35251
+Macapazinho|q|259|-1375|-48108
+Macaubas Capim Pubo|q|2642|-15388|-44653
+Macedônia|i|114|-3751|-57222
+Comunidade Macedonia|i|125|877|-66899
+Comunidade Maçarico|i|125|744|-67502
+Macaco Ponta (Ilha das flores)|i|125|-53|-67161
+Macedonia|i|125|1239|-68968
+Sítio Maçarico|i|125|881|-66882
+Sítio Macambira|q|1494|-8619|-37029
+Macaxeira|q|662|-3151|-45166
+Maçambique|q|4684|-30948|-52690
+Macacoal|i|108|-7421|-65394
+Macedinho|i|108|-7291|-64799
+Macaúba Bela Vista|q|2321|-17366|-43319
+Macajubal|q|621|-2837|-45091
+Macacos|q|1487|-9273|-36616
+Macambira|q|1470|-9209|-37191
+Macangano|q|2340|-20303|-44084
+Parque das Macadâmias|n|3899|-21877|-46975
+Machado|n|3557|-21131|-49788
+Macaco Branco e Bom Jardim|q|4930|-29630|-51255
+Macaco Branco|q|4930|-29629|-51254
+Macambira|i|87|-4028|-59137
+Macambira 2|i|87|-4032|-59136
+Macambira 3|i|87|-4042|-59131
+Macaúba|i|483|-3651|-45476
+Maçaranduba|i|483|-3698|-46057
+Macaúba|i|5282|-11293|-53268
+Macaco|i|1641|-8650|-37345
+Macaco 2|i|1641|-8654|-37328
+Sítio do Macaco|q|1641|-8801|-37211
+Sítio do Macaco 2|q|1641|-8803|-37206
+Sítio do Macaco 3|q|1641|-8805|-37203
+Assentamento Macambira|a|1509|-8050|-36043
+Macacos I|n|1014|-5538|-40798
+Macaúba|i|466|-5154|-46214
+Macaúba II|i|466|-4966|-46047
+Macambira|q|2056|-11504|-41778
+Maceté|n|2144|-10741|-38982
+Macacos|i|1631|-9106|-38184
+Bairro do Machadinho|n|3291|-23573|-48395
+Machado|i|146|4171|-60613
+Macuco|q|2726|-17215|-42590
+Macaúba|i|445|-6134|-47497
+Machadinha - Núcleo Bacurau|q|3236|-22039|-41437
+Machadinha - Núcleo Mutum|q|3236|-22057|-41457
+Machadinha - Núcleo Senzala|q|3236|-22033|-41453
+Machadinha - Sítio Boa Vista|q|3236|-22061|-41470
+Machadinha - Sítio Santa Luzia|q|3236|-22018|-41466
+Machadinha|q|3236|-22073|-41493
+Macuã|i|84|-4812|-62788
+Macuco|n|3396|-23161|-49189
+Macapá|i|130|-5394|-62984
+Povoado Macape|q|2184|-10928|-41638
+Macaco de Baixo|q|1958|-10627|-40171
+Macaco|n|1756|-10748|-37314
+Macaco|q|453|-2545|-44600
+Macacos|q|453|-2543|-44599
+Macacoã|i|89|-6741|-64660
+Macega|n|2824|-19249|-47212
+Macundu|n|3239|-22842|-44075
+Macaúba|i|544|-5500|-45540
+Maçaranduba|i|544|-5549|-45500
+Povoado Macacos|q|471|-1620|-45063
+Macaco|i|145|3942|-59554
+Macuxi|i|145|3722|-59896
+Macaxeira|i|136|3734|-64149
+Macambira|q|1146|-6081|-36556
+Nova Macedonia|i|113|-3123|-64724
+Machado|q|1876|-12801|-41849
+Macaco|i|540|-5350|-45985
+Macacos|i|540|-5339|-45982
+Macaco Seco|q|2005|-12922|-41108
+Macambira|q|1198|-6037|-36560
+Macacos|q|458|-10020|-45940
+Macaco de Cima|q|1847|-10630|-40184
+Macuco|q|2920|-19413|-43053
+Macajubal|q|534|-2163|-44679
+Maceió|a|978|-3132|-39491
+Macuco|q|2420|-17144|-42575
+Macuca|q|1688|-9087|-35329
+Macuca|q|1490|-9009|-36563
+Sítio Macuca|q|1490|-9036|-36533
+Condomínio Macaúba|n|5469|-15533|-51728
+Macabeira|q|391|-11697|-47722
+Macaúba|i|444|-9582|-48269
+Macaúba|i|410|-10473|-50483
+Macaúba|i|370|-8492|-47477
+Macambira|q|1230|-6142|-36716
+Macaúbas Curral|q|2773|-17379|-43302
+Bairro Nova Macaúbas|n|3608|-20572|-49469
+Macaco Branco|q|4998|-29525|-51268
+Macineros|q|2313|-16811|-40596
+Lagoa dos Macacos|a|745|-3904|-42302
+São Macário|a|1653|-9539|-36046
+Macaco|o|3191|-22026|-41575
+Machadinho|a|12|-9523|-62074
+Maçaranduba|o|1509|-8331|-35890
+Macuco|o|3871|-23048|-45307
+Machados|o|3303|-21820|-48196
+Macuco|o|2490|-20032|-44925
+Machados|o|3033|-19524|-44223
+Macapá|o|1057|-4044|-40019
+Macaranjipe|o|1057|-4091|-39931
+Macaé|o|3223|-22411|-42520
+Macaé de Cima|o|3223|-22375|-42466
+Macaco Seco / São Judas Tadeu.|a|2005|-12921|-41124
+Macaúba|o|653|-5177|-43062
+Maçaranduba|o|2857|-22374|-45972
+Macaco|l|2183|-12601|-38652
+Macaco I|o|978|-3368|-39595
+Maceió I|o|978|-3124|-39502
+Núcleo Macedo|u|5480|-14357|-48439
+Macambira|o|2120|-9509|-38371
+Machado|o|2604|-19477|-43262
+Macife|a|5199|-12269|-51571
+Comunidade Macaxeiral|o|57|-7572|-72813
+Macuco|o|3815|-22061|-46716
+Bairro dos Macucos|o|3523|-24120|-48689
+Macacos|o|475|-5665|-44991
+Machado|o|1064|-3692|-40892
+Machado I|o|1064|-3687|-40887
+Fazenda Macario|o|2201|-11561|-38982
+Macambira|o|2201|-11642|-38913
+Macajuba|o|506|-4082|-43325
+Sítio Macaúba|o|913|-7357|-39408
+Comunidade Macari|o|131|-3330|-64597
+Maciel|o|2782|-20289|-43599
+Lagoa do Macal|o|924|-4343|-39486
+Macaúba|o|5466|-17646|-52558
+Fazenda Macambira|o|1900|-10495|-40436
+Macambira|o|1900|-10494|-40442
+Sítio Macapá|o|1045|-5027|-38028
+Macaco|o|1716|-9391|-36603
+Macacos|o|1452|-6683|-38212
+Macabeu|o|893|-2954|-40110
+Macabeu I|o|893|-2962|-40093
+Macabeu II|o|893|-2954|-40113
+Macambira|o|830|-4351|-41788
+Macapá|o|966|-6168|-38803
+Macagetuba I|o|1074|-3581|-41136
+Macagetuba VI|o|1074|-3574|-41143
+Macajetuba|o|1074|-3583|-41124
+Macajetuba II|o|1074|-3582|-41153
+Macajetuba III|o|1074|-3580|-41162
+Macajetuba IV|o|1074|-3584|-41172
+Macajetuba V|o|1074|-3595|-41157
+Maceió|o|1065|-3328|-39178
+Vila Maciel|o|3744|-24530|-47973
+Macaco Duro|o|2012|-17071|-39769
+Maceió da Taíba|o|1052|-3509|-38925
+Macedo|o|2606|-20338|-43865
+Machadinho|o|2365|-21005|-45267
+Macaco|o|1824|-10873|-37997
+Macena|o|2569|-21217|-46632
+Vila Machado|o|1673|-10162|-36332
+Sítio Macacos|o|1396|-7399|-35833
+Fazenda Macacos|o|1919|-12291|-38290
+Macapazinho|o|255|-660|-47369
+Macambira I|o|999|-7326|-38803
+Macaco|o|1636|-7485|-35402
+Macaco|o|980|-3062|-39830
+Macuco|o|3996|-23235|-50683
+Macaubinhas|o|2064|-12890|-42492
+Macajubal|o|611|-2266|-45141
+Macuco|o|2271|-22160|-46487
+Macaquinho|o|1779|-11374|-37703
+Macambiral|o|510|-5993|-43971
+Macacos|o|872|-9038|-42827
+Maciel|o|2168|-11272|-39767
+Macacos|o|1029|-3885|-39039
+Macambira / Brejo da Palmeira|o|1614|-8355|-36072
+Macujê 1|o|1472|-7537|-35148
+Macujê 2|o|1472|-7532|-35215
+Morro da Macaca|o|564|-5198|-43231
+Machadinho|o|5480|-14845|-48371
+Sítio Macaúba|o|1299|-6445|-37767
+Centro dos Machados|o|582|-5473|-43583
+Machadinho|o|2426|-20340|-44740
+Macambira|o|1496|-8410|-39401
+Macajuba|o|488|-3974|-43155
+Macambira|o|1537|-8543|-37534
+Macambira|o|689|-4075|-41935
+Machados|o|2637|-22298|-46692
+Macaúba|o|2082|-11357|-40805
+Macaquinho|o|1826|-11375|-37691
+Machadinho|o|3291|-23546|-48400
+Bairro Machadinho|o|4180|-24566|-49936
+Machadinho|o|4180|-24568|-49936
+Macedônia|o|304|-498|-51724
+Macaxeira|o|531|-1960|-45718
+Sítio Macacos|o|1256|-6982|-35732
+Macambira dos Dionisio|o|1394|-7636|-37989
+Machado|o|567|-6374|-44427
+Macedo|o|2622|-20393|-45033
+Macacos 1|o|1514|-8273|-35482
+Macacos 2|o|1514|-8290|-35494
+Macacos 3|o|1514|-8275|-35482
+Macacos 4|o|1514|-8262|-35476
+Macacos 5|o|1514|-8292|-35497
+Macacos 6|o|1514|-8304|-35504
+Macedinha|o|1812|-11054|-37522
+Macaco|o|1527|-7966|-37929
+Machadinho|o|1941|-11460|-38167
+Macacos|o|1764|-10501|-37769
+Machado Alto|o|1970|-16538|-39987
+Sítio Macacos|o|1333|-6832|-35299
+Macota|o|572|-3052|-43719
+Macedônia|o|4205|-25873|-49533
+Macambira|o|1583|-8052|-39833
+Macaúba|o|2190|-12698|-39187
+Macacos|o|581|-6382|-43984
+Macaco|o|2037|-13124|-39140
+Macaco|o|2210|-13543|-42634
+Macaubal|o|525|-5129|-44066
+Sítio Macambira|o|1255|-6486|-35781
+Macedos|o|3467|-24206|-48511
+Sítio Macatu|o|1388|-7388|-34861
+Alto do Macaco|o|1867|-11552|-39117
+Fazenda Maciel|o|2070|-14433|-43779
+Macacos|o|2007|-14148|-39831
+Machadinho|o|2007|-14165|-39822
+Macurá I|o|194|-1907|-55155
+Macurá II|o|194|-1900|-55155
+Macurá III|o|194|-1889|-55156
+Macaúba|o|5414|-16547|-49033
+Macaco|o|1003|-3576|-39809
+Macambira|o|1830|-10586|-38059
+Macuca|o|2041|-13341|-39598
+Macieira|o|3951|-25222|-49189
+Centro dos Machados|o|491|-5515|-47152
+Machado|o|2965|-19781|-43340
+Macaco|o|896|-3597|-40569
+Machado|o|896|-3597|-40554
+Macaúba|o|438|-5701|-47697
+Sítio Macaco|o|1322|-7353|-35718
+Machado|o|2341|-22493|-46410
+Macambira|o|764|-7489|-41467
+Morro dos Macacos|o|1334|-7449|-35624
+Macuca|o|2188|-12975|-39463
+Macacos|o|3092|-18848|-42670
+Macacos|o|326|-12842|-46822
+Macaco|o|2531|-19150|-42848
+Machado|o|2276|-19641|-42921
+Macaco dos Dameões|o|566|-3502|-42832
+Macaco|o|1408|-7746|-35850
+Macaúbas de Baixo|o|2329|-20325|-44154
+Macaúbas de Cima|o|2329|-20374|-44187
+Maciel|o|3752|-24166|-48375
+Macuco|o|2538|-16888|-42212
+Bairro Maciel|o|3681|-22791|-46435
+Macuco|o|2489|-18769|-42593
+Macuco|o|2627|-20743|-43561
+Machado|o|2470|-20445|-44345
+Macambira|o|1627|-7597|-37625
+Macaúbas|o|3083|-17509|-42648
+Macuco|o|2503|-21064|-43137
+Assentamento Macaúba|o|574|-7130|-46370
+Macaquinhos|o|2501|-19116|-42809
+Machadinho|o|2251|-20907|-45398
+Macaúba|o|744|-8079|-43634
+Machado|o|1715|-9689|-37336
+Macuco|o|3045|-19723|-43676
+Machado|o|2986|-22350|-45506
+Machado|o|2247|-20419|-43058
+Machados|o|2713|-18439|-43073
+Sítio Machado|o|1431|-7827|-38088

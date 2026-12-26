@@ -1,0 +1,39 @@
+Caçari|b|138|2851|-60649|4889
+Caçador|b|4371|-28444|-48948|4838
+Caçaroca|b|3166|-20127|-40303|1333
+Caçaroca|b|3113|-20396|-40372|324
+Caça e Tiro|b|4451|-27840|-50319|250
+Caçador|b|4454|-27235|-49733|705
+Caçador|b|4683|-29323|-50789|288
+Praia da Caçandoca (Pulso e Raposa)|b|3888|-23565|-45222|176
+Cacau Pirêra|d|101|-3167|-60086
+Caçaratiba|d|3061|-17258|-43045
+Cacatu|d|3926|-25322|-48750
+Caçarema|d|2382|-16042|-43555
+Cacau|p|475|-5213|-45210
+Caçador|p|2196|-10331|-40083
+Caçacoeira|p|513|-1509|-44755
+Bairro Caçador do Meio|p|3748|-24217|-48861
+Caçador|p|4273|-24475|-49416
+Caçapava Velha|n|3363|-23116|-45644
+da Caçandoca|q|3888|-23562|-45222
+Cacaual|i|87|-4328|-58929
+Cacau|i|23|-10536|-65284
+Cacau|i|141|1727|-62303
+Cacau|i|96|-7434|-69977
+Cacau|i|117|-1808|-61241
+Cacau|q|188|-850|-48166
+Cacaria|i|1507|-8456|-38714
+Cacau|o|3139|-19359|-39901
+Cacaria|o|3204|-22697|-43790
+Comunidade Cacai/Sacai|o|131|-3634|-64534
+Comunidade Cacautuba|o|131|-4138|-65080
+Cacau|l|602|-2747|-45452
+Caçapoeira|o|954|-3315|-40873
+Cacaiguera|o|3967|-25300|-49077
+Sítio Cacatuba|o|1584|-7941|-35558
+Cacau|o|2622|-20622|-45033
+Cacaré|o|1430|-7121|-38634
+Bairro Caçador Nunes|o|3748|-24206|-48856
+Sítio Cacaré|o|1250|-6795|-38552
+Caçador|o|4650|-27700|-54068

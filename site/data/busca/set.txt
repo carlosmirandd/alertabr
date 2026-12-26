@@ -1,0 +1,198 @@
+Setor Socioeconômico 15|b|3824|-23248|-45901|62190
+Setor Socioeconômico 12|b|3824|-23282|-45888|56532
+Setor Socioeconômico 27|b|3824|-23176|-45785|47193
+Setor Socioeconômico 01|b|3824|-23151|-45912|40909
+Setor Socioeconômico 05|b|3824|-23174|-45844|39506
+Setor Socioeconômico 16|b|3824|-23249|-45919|38549
+Setor Socioeconômico 29|b|3824|-23244|-45827|35828
+Setor Socioeconômico 13|b|3824|-23251|-45886|33184
+Setor Socioeconômico 07|b|3824|-23190|-45812|32782
+Setor Socioeconômico 14|b|3824|-23226|-45887|27804
+Sete de Abril|b|2162|-12914|-38431|16473
+Setor Socioeconômico 19|b|3824|-23221|-45934|25467
+Setor Socioeconômico 17|b|3824|-23237|-45928|23647
+Setor Socioeconômico 04|b|3824|-23190|-45875|21916
+Setor Socioeconômico 09|b|3824|-23212|-45845|21086
+Setor Socioeconômico 06|b|3824|-23147|-45789|20613
+Setor Socioeconômico 20|b|3824|-23202|-45892|18671
+Setor Socioeconômico 30|b|3824|-23208|-45759|17627
+Setor Socioeconômico 26|b|3824|-23196|-45913|16856
+Setor Socioeconômico 02|b|3824|-23165|-45892|16012
+Setor Socioeconômico 03|b|3824|-23182|-45883|15544
+Setor Central - C|b|3754|-21179|-47810|14890
+Setor Socioeconômico 08|b|3824|-23188|-45852|14260
+Setor Socioeconômico 11|b|3824|-23264|-45857|13866
+Setor Socioeconômico 18|b|3824|-23187|-45943|13453
+Setor Socioeconômico 31|b|3824|-23226|-45806|11763
+Setor Socioeconômico 28|b|3824|-23233|-45875|5447
+Setor Socioeconômico 25|b|3824|-23121|-45872|3718
+Sete Estrelas|b|653|-5157|-42824|5910
+Setor Buenos Aires|b|5514|-14089|-46349|9251
+Setor 02|b|1|-9919|-63026|5952
+Sete|b|3310|-22569|-47157|7550
+Setor Militar|b|3654|-23520|-46808|2958
+Sete de Setembro|b|4406|-26922|-48941|6410
+Setor Comercial|b|5306|-11855|-55508|3883
+Setor Socioeconômico 10|b|3824|-23222|-45865|2560
+Setor 03|b|1|-9909|-63041|4448
+Setor Sul|b|2630|-18986|-49462|3694
+Sete de Setembro|b|5024|-29637|-50993|3882
+Setor Residencial Norte|b|5306|-11851|-55501|2548
+Setor 04|b|1|-9909|-63028|3174
+Setor 10|b|1|-9946|-63026|2986
+Sétimo Céu|b|4931|-30120|-51242|1166
+Setor Residencial Sul|b|5306|-11861|-55504|2024
+Setor Socioeconômico 21|b|3824|-22934|-45940|1348
+Setor Norte|b|2630|-18963|-49467|2609
+Setor Santa Luzia|b|5514|-14087|-46354|3600
+Setor Mãe Bela|b|5514|-14076|-46346|3045
+Sete de Setembro|b|3|-11414|-61427|2029
+Setiba|b|3125|-20631|-40433|1661
+Sete Casas|b|1377|-7012|-37262|1793
+Setor dos Funcionários|b|5514|-14087|-46371|2477
+Setor Socioeconômico 17A|b|3824|-23243|-45944|839
+Setor Industrial / Mauá|b|5508|-17316|-48263|2339
+Setor Augusto José Valente I|b|5514|-14088|-46363|2068
+Setor Socioeconômico 03A|b|3824|-23183|-45902|696
+Setor Industrial|b|5306|-11859|-55493|959
+Sete de Setembro|b|967|-6367|-39302|1254
+Setor Guarani|b|5514|-14079|-46354|1727
+Setor Socioeconômico 05A|b|3824|-23156|-45851|536
+Sete de Setembro|b|2754|-17832|-40343|1357
+Sete Barras|b|3353|-22911|-46587|743
+Setor Central|b|5514|-14092|-46369|1239
+Setor Vila Morena|b|5514|-14099|-46369|1023
+Setor Socioeconômico 01A|b|3824|-23179|-45966|342
+Setor Augusto José Valente II|b|5514|-14082|-46363|785
+Setor Socioeconômico 06A|b|3824|-23127|-45800|262
+Setor Trevo|b|5184|-9894|-56092|596
+Setor Apoio Rodoviário|b|1|-9917|-63051|477
+Setor Socioeconômico 25A|b|3824|-23126|-45849|219
+Setor Dom Prudêncio|b|5514|-14093|-46360|528
+Sete de Setembro|b|4823|-29611|-51161|581
+Setor Socioeconômico 02A|b|3824|-23172|-45903|167
+Sete de Setembro|b|4737|-29582|-51080|490
+Setor dos Bancários|b|5508|-17296|-48280|385
+Setor Industrial|b|5108|-22164|-53781|485
+Sete Pontes|b|3353|-23003|-46424|79
+Setor Hortifrutigranjeiro|b|23|-10411|-65324|140
+Setor Norte Industrial|b|2630|-18951|-49455|41
+Setor Industrial|b|78|-7206|-59895|41
+Setor Industrial|b|684|-7835|-45210|41
+Sete Pontes|d|3247|-22846|-43053
+Sete de Setembro|d|4975|-27905|-54580
+Setor Industrial Sul|b|684|-7887|-45218
+Sete Cachoeiras|d|2531|-19221|-42880
+Sete de Setembro|d|4756|-27463|-52557
+Sete Lagoas|d|4821|-27325|-52497
+Sete Portas|p|1957|-12047|-39217
+Setor 01|p|1057|-3775|-40458
+Setor 3|p|1057|-3750|-40429
+Setor Oficinas Placa das Mercedes - Riacho Fundo|n|5569|-15881|-47996
+Setor CH1|p|1007|-5122|-38315
+Setor CH2|p|1007|-5135|-38295
+Setor O|p|1007|-5158|-38272
+Setparque São José dos Campos|n|3824|-23234|-45792
+Setville Altos de São José|n|3824|-23218|-45817
+Sete Fogões|p|3875|-23094|-47609
+Setor C 1|p|1024|-3455|-39172
+Setor D1|p|1024|-3480|-39153
+Setor D2|p|1024|-3465|-39153
+Setor E|p|1024|-3476|-39175
+Setor Gerencial|p|1024|-3462|-39199
+Setor 1|p|948|-3779|-40269
+Setor 2|p|948|-3755|-40280
+Setor Agrícola|p|527|-5715|-47479
+Setúbal dos Barreiros|p|577|-4010|-45114
+Setor Industrial|n|5520|-17713|-50843
+Sete Ranchos|p|1610|-7863|-35857
+Sete Barracas|p|433|-5519|-47579
+Vila Sete Posses|p|2667|-17726|-41926
+Sete Ranchos|p|1529|-7863|-35857
+Sete Ilhas|p|297|1054|-52308
+Residencial Sete Quedas e Chácaras Sete Quedas|n|3539|-23218|-47344
+Condomínio Residencial Sete Lagos|n|3534|-22953|-46842
+Sete Fogões|p|3739|-23094|-47605
+Sete|q|508|-4678|-43698
+Sete Barras|p|3913|-24680|-48810
+Sete Irmão|i|533|-5868|-45923
+Setor K|n|1007|-5145|-38247
+Setor NH3|n|1007|-5128|-38366
+Setúbal|n|3586|-23564|-47234
+Sete Estrelas|i|71|-8293|-71667
+Sete Placas|i|5167|-21586|-54865
+Setor B|n|1024|-3438|-39167
+Sete Porcos|q|5272|-15920|-56923
+Vila Sete de Setembro|p|4432|-26626|-52857
+Sete Voltas|n|2904|-20164|-47056
+Sete Ladeiras|q|2971|-15781|-43652
+Setor Aeroporto|n|5384|-15338|-49613
+Setor de São Francisco|n|2216|-11448|-38881
+Sete Estrelas|i|63|-9061|-72268
+Setor Balneário|n|376|-10778|-49641
+Sete Flores|i|145|3894|-60276
+SETOR 49 - Núcleo Rural Vargem da Benção|o|5569|-15920|-48110
+Setor Maranata - Chácaras|o|5569|-15702|-48220
+Setor de Chácaras Moinho Velho|o|5569|-15616|-47851
+Setor de Chácaras do Bananal|o|5569|-15599|-47856
+Condomínio Sétimo Céu|n|3835|-21454|-47551
+Sete Cerros|i|5162|-23562|-55484
+Condomínio Sete Lagos|n|2379|-19615|-44205
+Loteamento Sete Nascentes|n|3344|-23136|-48295
+Sete de Maio|n|3964|-23688|-51508
+Sete Canais|q|2457|-16504|-42245
+Sete Ladeiras e Terra Dura|q|3082|-15613|-43598
+Setor Bom Tempo|n|400|-13050|-48395
+Sete Rios|i|5301|-14463|-53452
+Sete de Setembro|i|5294|-10852|-61419
+Sete Salto de Cima|o|4186|-25207|-49757
+Sete Voltas|o|3871|-23083|-45384
+Sete Casas|l|1770|-11108|-37418
+Fazenda Sete Léguas|o|5520|-18016|-51152
+Sete Lagoas|o|2490|-20294|-44880
+Sete Brejos|a|1777|-11505|-37523
+Setor Nove|o|1057|-3778|-40468
+Setor Nove I|o|1057|-3787|-40469
+Sete Quedas|o|3539|-23173|-47408
+Fazenda Sete de Setembro|u|5183|-13880|-52414
+Setor Chacareiro de Vilhena|o|21|-12730|-60193
+Setor Lagoa Quente|o|5370|-17711|-48578
+Setor Chácaras Beira Rio Corda|o|475|-5561|-45254
+Setor Vinte e Oito|o|893|-3276|-39961
+Setor Vinte e Oito II|o|893|-3277|-39958
+Sete Barraca|o|1588|-8291|-36631
+Setor CH2 I|o|1007|-5139|-38305
+Setor CH6|o|1007|-5122|-38319
+Setor CH7|o|1007|-5122|-38316
+Setor N|o|1007|-5147|-38308
+Setenta|o|2189|-12561|-38456
+Sete Casas|o|1951|-11952|-38141
+Sete Porcos|o|1911|-11419|-40042
+Fazenda Sete Povos|o|2178|-12900|-46158
+Setor D I|o|1024|-3492|-39156
+Setor D II|o|1024|-3489|-39154
+Setor D III|o|1024|-3466|-39161
+Setor D IV|o|1024|-3465|-39166
+Chácaras Sete Lagoas|o|2426|-20268|-44899
+Sete Lagoas|o|2426|-20292|-44885
+Sítio Sete Colinas|o|3563|-23943|-47172
+Setuba|o|652|-4257|-43978
+Povoado Sete Voltas|o|531|-2082|-45875
+Sete Voltas|o|496|-1600|-45691
+Setor Leitão|o|17|-11201|-61908
+Sete Ferro|o|1871|-11676|-38871
+Sete Ferros|o|1871|-11670|-38875
+Assentamento Sete Lagoa|o|877|-7619|-42050
+Sete Casas|o|2152|-10824|-38265
+Sete Baraúnas|o|1471|-8445|-36752
+Setor 12|o|7|-12447|-63681
+Sete Lagoas|o|2563|-20570|-42890
+Sete Brejos|o|2094|-13025|-39130
+Sete Buracos|o|2836|-20546|-44430
+Sete Lagoas|o|841|-7267|-41743
+Sete Quedas do Giliet|o|4307|-24723|-49326
+Bairro Sete Copas|o|3503|-22091|-51288
+Assentamento Sete Lagoas|o|780|-8471|-41712
+Sete Lagoas|o|780|-8442|-41700
+Fazenda Sete Irmãos|o|5327|-14814|-47700
+Comunidade Sete Barreiro|o|5279|-15434|-57191

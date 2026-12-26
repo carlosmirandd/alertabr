@@ -1,0 +1,122 @@
+Joaquim Távora|b|949|-3745|-38517|20749
+São Joaquim|b|882|-5056|-42836|8161
+Joaquim de Oliveira|b|3203|-22732|-42883|6135
+Joaquim Pedrosa|b|3048|-17848|-41519|5958
+Joaquim Marques|b|998|-3517|-40351|3493
+Joaquim Murtinho|b|5201|-16066|-57663|1730
+São Joaquim|b|3903|-23060|-46983|1674
+São Joaquim|b|4299|-26207|-51078|1853
+Jardim Joaquim Eugênio de Lima|b|3801|-23748|-46349|645
+Parque São Joaquim|b|3181|-22459|-43808|1029
+Joaquim Fonseca Milano|b|4611|-29788|-55805|1126
+Parque Joaquim Lopes|b|3393|-21154|-48987|953
+Joaquim Coutinho|b|1469|-8711|-35522|1399
+Joaquim Fernandes Colares|b|1059|-5257|-38136|1303
+Joaquim Nascimento|b|5006|-28396|-54972|574
+Joaquim da Silva|b|5251|-14453|-56796|1069
+Joaquim Ferreira|b|955|-6890|-39220|666
+São Joaquim|b|3989|-26404|-52343|343
+Joaquim Egídio|d|3375|-22887|-46943
+São Joaquim do Pacuí|d|303|808|-50752
+São Joaquim|d|5309|-14644|-57311
+São Joaquim|d|2642|-15490|-45156
+São Joaquim do Ituquara|d|166|-3030|-49641
+São Joaquim dos Melos|d|656|-5899|-44826
+São Joaquim|d|2450|-16627|-44696
+São Joaquim do Salgado|d|1055|-5421|-39604
+São Joaquim|d|1069|-3691|-39450
+São Joaquim|d|3193|-21478|-41472
+São Joaquim do Retiro|d|2947
+São Joaquim do Pontal|d|4068|-22972|-50481
+São Joaquim|p|1057|-3672|-40527
+Joaquim Moreira|p|1062|-6125|-40457
+São Joaquim|p|966|-6236|-38551
+São Joaquim|p|1051|-3988|-40854
+São Joaquim|p|713|-4570|-42260
+São Joaquim|p|2064|-13222|-42780
+São Joaquim I|p|611|-2234|-45171
+São Joaquim II|p|611|-2397|-45620
+São Joaquim de Paulo|q|2239|-15012|-40801
+São Joaquim do Sertão|q|2239|-14848|-41039
+São Joaquim do Capinal|q|2239|-15010|-40786
+São Joaquim de Cima|p|1055|-5417|-39622
+São Joaquim|p|546|-4934|-44816
+São Joaquim|p|1843|-11992|-44687
+São Joaquim|p|814|-5730|-42986
+Joaquim Romão|q|2039|-13856|-40091
+São Joaquim|p|2563|-20512|-43044
+São Joaquim da Bocaina|p|2276|-19557|-42775
+São Joaquim|p|2102|-11701|-39689
+Joaquim|i|3|-11204|-61299
+Joaquim Rodrigues|p|2836|-20479|-44448
+São Joaquim|p|2947|-15189|-42638
+São Joaquim|p|804|-4574|-42256
+Joaquim Maria|q|541|-3395|-44363
+São Joaquim|q|541|-3514|-44377
+São Joaquim|i|125|1249|-68881
+São Joaquim / Keradaro|i|125|1704|-69385
+São Joaquim Mirim|i|125|-123|-67127
+São Joaquim|q|232|-1108|-56052
+Joaquim Murtinho|n|2442|-20562|-43816
+São Joaquim|p|2544|-18173|-42705
+Vila São Joaquim|p|2864|-18878|-44119
+São Joaquim dos Povos|q|661|-3771|-43703
+São Joaquim 2|q|589|-3199|-45214
+São Joaquim|q|589|-3222|-45190
+São Joaquim|i|5207|-13507|-51873
+São Joaquim|q|497|-3651|-44044
+São Joaquim da Rampa|q|497|-3655|-44043
+Joaquim Maria 2|q|568|-3509|-44504
+Joaquim Maria|q|568|-3479|-44531
+Joaquina|q|304|-292|-51733
+São Joaquim|q|643|-2913|-44977
+Joaquim de Moura|i|77|-4357|-62119
+São Joaquim do Mura|i|77|-4354|-62117
+São Joaquim da Grama|n|3239|-22656|-44044
+São Joaquim|i|79|-5899|-71551
+São Joaquim|i|60|-9227|-71986
+São Joaquim|i|105|-1608|-66463
+Vila Joaquina|q|4706|-30553|-51722
+Joaquim Alves|n|3806|-22822|-45677
+São Joaquim|q|413|-11731|-47141
+São Joaquim|o|2239|-14995|-40809
+Joaquim Avelino Pires|a|1998|-12161|-41450
+São Joaquim|a|2062|-12046|-40400
+Joaquim Murtinho|o|2445|-20555|-43812
+São Joaquim|o|1039|-4858|-39039
+São Joaquim|o|1041|-5064|-39561
+Sítio São Joaquim|o|913|-7364|-39302
+São Joaquim|o|924|-4357|-39454
+São Joaquim|o|830|-4391|-41894
+São Joaquim dos Bezerras|o|966|-6253|-38582
+São Joaquim|a|768|-6158|-42685
+Fazenda São Joaquim|o|2569|-21360|-46724
+São Joaquim III|o|977|-3742|-39684
+Assentamento Joaquim Lino Concórdia|o|883|-4498|-42730
+São Joaquim|l|452|-3071|-42222
+São Joaquim|o|611|-2395|-45618
+São Joaquim|o|657|-1572|-45538
+São Joaquim|o|3228|-22360|-43450
+Fazenda São Joaquim|o|3785|-21884|-47276
+São Joaquim|o|277|-1477|-49548
+São Joaquim|o|974|-3743|-39688
+São Joaquim I|o|974|-3746|-39697
+São Joaquim II|o|974|-3745|-39699
+Joaquim Murtinho|o|4180|-24388|-49879
+São Joaquim|o|257|-1144|-48263
+Fazenda São Joaquim|o|3297|-23480|-47066
+São Joaquim|o|580|-2634|-44951
+São Joaquim|o|981|-4666|-39655
+Fazenda São Joaquim 1|o|1583|-8131|-39434
+Fazenda São Joaquim 2|o|1583|-8107|-39432
+São Joaquim|o|525|-5072|-43969
+São Joaquim|o|3205|-21379|-41684
+Joaquim Leite|o|3234|-22356|-44247
+São Joaquim|o|1876|-12793|-41851
+Vila Joaquim Leite|o|2396|-22156|-45101
+São Joaquim|o|962|-4850|-38652
+São Joaquim|o|905|-4837|-40732
+São Joaquim|o|827|-6455|-40972
+São Joaquim|o|3072|-20353|-42703
+São Joaquim|o|1644|-7864|-39031
+Povoado São Joaquim|o|2772|-21870|-44017

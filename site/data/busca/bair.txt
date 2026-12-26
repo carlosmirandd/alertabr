@@ -1,0 +1,618 @@
+Bairro Alto|b|4005|-25411|-49207|42767
+Bairro da Paz|b|2162|-12929|-38375|20933
+Bairro E|b|3241|-22510|-41948|28713
+Bairro Aruana|b|1754|-11008|-37079|17517
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Bairro I|b|3241|-22482|-41918|25310
+Bairro G|b|3241|-22500|-41934|21123
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Bairro B|b|3241|-22544|-41974|16192
+Bairro F|b|3241|-22516|-41923|15415
+Bairro A|b|3241|-22529|-41982|14744
+Bairro Novo do Carmelo|b|1501|-8021|-34981|12142
+Bairro Novo das Indústrias|b|2309|-19975|-43997|4560
+Bairro Novo|b|1575|-8002|-34843|7810
+Bairro D|b|3241|-22526|-41948|10033
+Bairro H|b|3241|-22495|-41909|9201
+Bairros Chácaras|b|3338|-23794|-46077|11870
+Bairro C|b|3241|-22522|-41970|6705
+Bairu|b|2663|-21739|-43350|3949
+Bairro dos Estados|b|1501|-8026|-34975|5964
+Bairro de Fátima|b|3166|-20248|-40264|3143
+Bairro da Fonte|b|108|-7270|-64803|6950
+Bairro Novo|b|219|-1361|-48337|4666
+Bairro das Indústrias II|b|2309|-19959|-44000|1119
+Bairro K|b|3241|-22456|-41884|2814
+Novo Bairro|b|171|-1344|-48243|3736
+Bairro Verde|b|3700|-22750|-47641|1927
+Novo Bairro|b|114|-3405|-57694|3620
+Bairro Novo|b|1607|-7953|-36203|1872
+Bairro Industrial|b|19|-11717|-61792|2230
+Bairro J|b|3241|-22425|-42007|1295
+Bairro de Fátima|b|3263|-22241|-43712|1603
+Novo Bairro|b|4467|-26770|-53198|2112
+Bairro Baixo|b|1757|-10913|-37037|1493
+Bairro L|b|3241|-22427|-41937|936
+Bairro Novo|b|3185|-21138|-41672|1565
+Bairro Elite|b|3237|-22472|-44476|809
+Bairro de Americana|b|3870|-23319|-47783|731
+Bairro Novo|b|3166|-20059|-40189|349
+Bairro Junqueira|b|3870|-23342|-47843|553
+Bairro Velho|b|3532|-24118|-49344|714
+Bairro Bela Vista|b|3870|-23333|-47819|452
+Bairro Da Moda|b|1607|-7938|-36230|288
+Bairro Novo|b|108|-7276|-64781|265
+Bairro do Km Sete|b|3393|-21196|-49009|68
+Bairro Fortaleza|b|684|-7845|-45223|124
+Bairro da Vila|b|3263|-22166|-43765|55
+Bairro Industrial|b|3217|-22773|-43409
+Bairro M|b|3241|-22423|-41867
+Bairro Alto|d|3629|-23477|-45351
+Bairro dos Remédios|p|3824|-22921|-45920
+Bairro dos Mendes|p|3411|-23764|-47026
+Bairro Marimbondo|p|3304|-22387|-47263
+Bairro Morro Grande|p|3304|-22378|-47243
+Bairro Castanheira|p|109|-3261|-60656
+Bairro São Luiz|p|3181|-22357|-43897
+Bairro da Sambra|p|3523|-24035|-48884
+Bairro Amarela Velha|p|3523|-23671|-48936
+Bairro Betânia|p|3523|-24059|-48935
+Bairro Caputera|p|3523|-23700|-48910
+Bairro Cercadinho|p|3523|-23655|-48937
+Bairro das Pedras|p|3523|-24020|-48760
+Bairro dos Prestes|p|3692|-23847|-47457
+Bairro Buquirinha|n|3824|-23113|-45914
+Bairro da Pernambucana|n|3824|-23246|-45819
+Bairro de Jaguari|n|3824|-23159|-45945
+Bairro dos Ferreiras|p|3384|-24065|-48387
+Bairro dos Pereiras|p|3847|-22639|-46512
+Bairro dos Rubins|p|3847|-22665|-46545
+Bairro Jangaí|p|4080|-24368|-49650
+Bairro Morro Azul|p|4080|-24434|-49489
+Bairro do Poste|n|3560|-23134|-46976
+Bairro São Geraldo 2|n|2743|-16794|-43885
+Bairro Capuan|i|934|-3733|-38709
+Bairro do Pião|p|3699|-23097|-46236
+Bairro Caximba|p|3296|-24454|-48719
+Bairro Conceição do Herval|p|3296|-24413|-48951
+Bairro Córrego Fria|p|3296|-24460|-48930
+Bairro Encapoeirado|p|3296|-24465|-48934
+Bairro Fazenda Santa Rosa|p|3296|-24458|-48926
+Bairro Saival|p|3296|-24343|-48840
+Bairro Paiol|n|3871|-23199|-45443
+Bairro do Registro|n|3871|-23137|-45502
+Bairro do Tatu / Vila Pecin|n|3570|-22697|-47390
+Bairro dos Pires|n|3411|-23693|-47008
+Bairro da Ponte|p|3669|-23476|-48636
+Bairro Km-10|p|4302|-23859|-49857
+Bairro Água Grande|p|4302|-23757|-49763
+Bairro Brasílio|p|3748|-24228|-48850
+Bairro Cachoeira|p|3748|-24281|-48819
+Bairro Caçador do Meio|p|3748|-24217|-48861
+Bairro Correa I|p|3748|-24268|-48921
+Bairro São Roque I|p|3748|-24239|-48775
+Bairro dos Boavas|p|3748|-24175|-48805
+Bairro da Represa|p|3630|-23145|-46358
+Bairro do Engano|p|3603|-24008|-47158
+Bairro do Jardim|n|3544|-23299|-45893
+Bairro do Cedro|p|3667|-23548|-45594
+Bairro Monte Verde|n|3285|-22686|-47236
+Bairro Alegre de Cima|p|3467|-24171|-48472
+Bairro Capinzal|p|3467|-24266|-48611
+Bairro Monjolada|p|3467|-24183|-48593
+Bairro Pinheiro do Amaral|p|3467|-24174|-48505
+Bairro Santana|p|3467|-24212|-48617
+Bairro Tigres|p|3467|-24189|-48626
+Bairro do Capuavada|p|3467|-24171|-48622
+Bairro dos Elias|p|3467|-24250|-48510
+Bairro do Pinhalzinho|p|4273|-24397|-49251
+Bairro Cruzeirinho|p|3528|-23693|-49417
+Bairro Cruzeirão|p|3528|-23715|-49353
+Bairro Samambaial|p|3528|-23653|-49539
+Bairro Santo Antônio|p|3528|-23601|-49466
+Bairro São Sebastião da Ilha Nova|p|3528|-23538|-49499
+Bairro Mãe dos Homens|n|3353|-22869|-46622
+Bairro Quinta da Baronesa|n|3353|-22953|-46693
+Bairro da Usina|n|3353|-22879|-46636
+Bairro do Menin|n|3353|-22894|-46498
+Bairro da Raposa 2|p|3844|-24457|-47948
+Bairro Osório|p|1947|-13767|-41795
+Bairro do Iara|n|3314|-23211|-46700
+Bairro Caratuva|p|4251|-23641|-50762
+Bairro da Ressaca|p|3837|-23659|-47694
+Bairro do Rodeio|p|3837|-23635|-47781
+Bairro Elihu Root|n|3304|-22305|-47333
+Bairro da Estação|p|3410|-20495|-49803
+Bairro Jardim dos Coqueiros|n|3393|-21176|-48999
+Bairro Luz|q|3063|-21114|-42925
+Bairro Barreiro Cabral|p|3752|-24147|-48353
+Bairro Caju|n|3568|-22175|-47198
+Bairro Taquari|n|3568|-22106|-47292
+Bairro Taquari Ponte|n|3568|-22101|-47252
+Bairro Formigas|p|3867|-24015|-48678
+Bairro da Cachoeirinha|p|3629|-23477|-45408
+Bairro Canelinha|n|3|-11411|-61373
+Bairro dos Messias|p|4145|-23471|-50488
+Bairro dos Machado|p|3882|-22862|-46702
+Bairro Pedregulho|n|3815|-21891|-46863
+Bairro Mangueirinha|p|4259|-24014|-49653
+Bairro Padilhas|p|3755|-23858|-49500
+Bairro dos Paes|n|3492|-23687|-47235
+Bairro Novo Progresso|i|129|-4233|-69907
+Bairro dos Limas|n|3525|-22493|-46820
+Bairro IFNMG|q|2642|-15457|-44372
+Bairro Jerivá|n|3345|-23266|-47707
+Bairro Peropava|q|3744|-24445|-47659
+Bairro dos Veados|p|3526|-24480|-49197
+Bairro Anna Florência|n|2851|-20368|-42844
+Bairro de Fátima|q|2851|-20412|-42886
+Bairro dos Souzas|p|3621|-22893|-45839
+Bairro Boa Esperança|i|125|-128|-67085
+Bairro Fortaleza|i|125|-134|-67088
+Bairro São Jorge|i|125|-131|-67076
+Bairro da Praia|i|125|-134|-67080
+Bairro da Serra|p|3510|-24554|-48679
+Bairro da Figueira|n|3790|-23285|-46166
+Bairrinho|n|3310|-22609|-47093
+Bairro Samambaial|p|3323|-23650|-49537
+Bairro Serra dos Paes|p|3323|-23564|-49578
+Bairro da Fonte - A|i|108|-7268|-64802
+Bairro da Fonte - B|i|108|-7269|-64803
+Bairro Cachoeirinha|n|2321|-17127|-43841
+Bairro Caí|n|3362|-23279|-47108
+Bairro Graminha|n|3786|-22941|-49652
+Bairro das Nações|n|3786|-22924|-49622
+Bairro do Cerrado|n|3532|-24045|-49347
+Bairro Pitanga|n|3552|-23124|-46772
+Bairro Giocondo|n|3830|-22563|-47861
+Bairro Nova Esperança|i|1589|-8961|-38223
+Bairro dos Patinhos|n|3733|-21503|-49740
+Bairro Novo|q|589|-3286|-45180
+Bairro Pocinho|n|3828|-23859|-48163
+Bairro da Serra|n|3842|-22596|-46631
+Bairro Alcides|q|2117|-12697|-43182
+Bairro Casinhas|q|2117|-12696|-43183
+Bairro Casqueiro|n|3341|-23604|-45989
+Bairro das Alagoas|n|2433|-19908|-48348
+Bairro das Flores|q|2160|-12287|-40468
+Bairro Arurá|n|3403|-22295|-47182
+Bairro Km-4|n|3282|-22051|-51431
+Bairro Santo Inácio|n|3623|-20632|-48278
+Bairro da Cachoeirinha|n|3563|-23917|-47067
+Bairro da Senhorinhas 1|n|3563|-23957|-47051
+Bairro da Senhorinhas 2|n|3563|-23958|-47067
+Bairro dos Camargos 1|n|3563|-23918|-47093
+Bairro dos Camargos 2|n|3563|-23920|-47103
+Bairro Augusta Alves Menezes|n|3565|-23107|-47815
+Bairro Aracy|n|2980|-21526|-42933
+Bairro São Benedito|q|461|-3267|-44613
+Bairro do Ypê|n|3501|-20455|-51315
+Bairro Marilândia|n|262|-1351|-47592
+Bairro Alto|q|256|-734|-48586
+Bairro Aleixo|n|3866|-23494|-49321
+Bairro da Fé|q|588|-3022|-45250
+Bairro Campininha|n|3296|-24540|-48823
+Bairro Palmital|n|3296|-24538|-48833
+Bairro Queimadas|n|3296|-24403|-48817
+Bairro do Machadinho|n|3291|-23573|-48395
+Bairro da Ressaca|n|4180|-24510|-49987
+Bairro Jutuba|n|3385|-23420|-47718
+Bairro da Canguera|n|3385|-23490|-47722
+Bairro do Cercadinho|n|3385|-23470|-47758
+Bairro do Iperó|n|3385|-23479|-47692
+Bairro dos Corrêas|n|3385|-23485|-47798
+Bairro Industrial Trevo|n|3332|-21928|-50715
+Bairro das Palmeiras|i|140|2612|-60588
+Bairro Vista Alegre|n|3722|-22827|-45270
+Bairro Novo Horizonte|n|3192|-21931|-42368
+Bairro Capoavinha|n|3669|-23471|-48771
+Bairro Serra Velha|n|3669|-23395|-48912
+Bairro Serrinha|n|3669|-23457|-48823
+Bairro Bueirinho|n|3398|-23229|-47990
+Bairro Campininha|n|3398|-23245|-47883
+Bairro dos Torninos|n|3398|-23215|-47908
+Bairro do Conchal|n|3673|-24628|-47893
+Bairro Fogaça|n|3979|-23422|-49747
+Bairro da Laranjeira|n|3667|-23397|-45669
+Bairro Ipezinho|n|3359|-20997|-50061
+Bairro Itararé|n|3280|-23565|-47260
+Bairro da Mata|q|1984|-11546|-41973
+Bairro dos Paes|n|3467|-24148|-48623
+Bairro São José I|n|3365|-21520|-46637
+Bairro São José II|n|3365|-21515|-46634
+Bairro Alegre|n|3483|-22606|-47077
+Bairro Anhumas / Distrito Industrial Pedro José Kyrillos|n|3707|-22414|-49113
+Bairro do Pinhal|n|3696|-22766|-46581
+Bairro dos Mendes|n|3696|-22756|-46561
+Bairro da Grama|n|3771|-23528|-45876
+Bairro do Alegre (Bragança)|n|3771|-23539|-45960
+Bairro Capelinha|n|3511|-20489|-47992
+Bairro Industrial|n|3511|-20463|-48010
+Bairro Felisberto|n|4006|-24038|-50630
+Bairro Dom Walter|i|123|-418|-65009
+Bairro Bahia|i|5156|-21174|-55829
+Bairro dos Pintos|n|3555|-22949|-46282
+Bairro das Ostras|q|3430|-24597|-48393
+Bairro Tibiriçá|n|3844|-24365|-47936
+Bairro Luiz José Torres|i|1507|-8317|-38748
+Bairro Retiro - Ex Colônia Velha|q|3379|-24877|-48011
+Bairro do Dias|n|3810|-22673|-45744
+Bairro do Pinheiro|n|3810|-22688|-45760
+Bairro do Veloso|n|3764|-22881|-45281
+Bairro dos Nunes|n|3719|-23171|-48112
+Bairro do Lopo|n|3898|-22919|-46392
+Bairro Cerâmica/ Paulo Macedo|n|3322|-22669|-44307
+Bairro Chico Vieira|i|105|-1880|-66993
+Bairro da Roseira I|n|3410|-20468|-49850
+Bairro Queimador|n|3689|-23086|-47963
+Bairro Rio da Várzea|n|3689|-23196|-48001
+Bairro da Figueira|n|3737|-22549|-44789
+Bairro da Barra|n|3616|-22722|-46692
+Bairro do Falcão|n|3616|-22708|-46641
+Bairro Primavera|n|2729|-20891|-42335
+Bairro Catarinense|n|4031|-24139|-53856
+Bairro Nova Pastora|n|1914|-11978|-37962
+Bairro Barreiro|n|3804|-20832|-50682
+Bairro Aparecida e Arrozal|n|4323|-27674|-51130
+Loteamento do Bairro Taquaruçu|n|3306|-21980|-48881
+Bairro dos Góes|n|3862|-23884|-47583
+Bairro Industrial|n|4584|-28632|-49178
+Bairro|n|3339|-21399|-50459
+Bairro Bom Jardim|n|2439|-15456|-44365
+Bairro Barreiro|n|3806|-22812|-45652
+Bairro do Arraial|n|3882|-22836|-46647
+Bairro do Passa Três|n|3882|-22855|-46718
+Bairro Paraíso|n|3328|-24938|-48293
+Bairro Faveira|n|610|-5517|-44574
+Bairro dos Izidoros|n|3549|-23292|-45789
+Bairro dos Roque|q|3913|-24687|-48844
+Bairro Brejão|n|3300|-20191|-47787
+Bairro Canindé|n|3300|-20170|-47839
+Bairro São João|n|2988|-19928|-42693
+Bairro do Faxinal|n|3564|-23110|-45228
+Bairro Nova Macaúbas|n|3608|-20572|-49469
+Bairro do Palmital|n|3741|-23236|-45540
+Bairro Arilena II|l|3731|-22197|-51442
+Bairro Paraíso|n|3783|-22077|-47421
+Bairro Industrial|n|4025|-26251|-53324
+Bairro dos Pereiras|n|3872|-23294|-49228
+Bairro das Flores|n|2926|-22032|-43221
+Bairro Chácara Santa Bárbara|o|3824|-22877|-45935
+Bairro de Lavras|o|3824|-22962|-46001
+Bairro do Turvo|o|3824|-23056|-45969
+Bairro Vila de Fátima|q|2459|-21027|-44225
+Bairro Fundec|n|4821|-27403|-52454
+Bairro Scaramussa|n|3909|-21188|-50045
+Bairro Beijamin Constant|n|4628|-31464|-52394
+Bairro Brasil para Cristo|n|4628|-31444|-52457
+Bairro Cerrito|n|4628|-31400|-52377
+Bairro Leitzke|n|4628|-31429|-52457
+Bairro Progresso|n|4628|-31408|-52402
+Bairro dos Campos|n|2774|-22080|-45263
+Bairro dos Dini|o|3700|-22687|-47824
+Bairro Água Santa|o|3700|-22647|-47580
+Bairro do Limoeiro|n|3678|-22575|-49349
+Bairro do Saltinho|n|3877|-23235|-48177
+Bairro do Pinhal|o|3871|-23180|-45426
+Bairro Limpo Grande|o|5316|-15747|-56182
+Bairro José Augusto 1|o|3851|-23626|-46286
+Bairro José Augusto 2|o|3851|-23628|-46279
+Chácaras do Bairro Jaguari|o|3570|-22671|-47299
+Bairro Fazenda Paraná III|o|2490|-19939|-44939
+Bairro do Couto|o|3353|-22897|-46660
+Bairro Pirai Acima|o|3539|-23305|-47217
+Bairro Zanetti|o|2848|-21762|-46477
+Bairro dos Valos|o|3454|-23298|-46667
+Bairro do Urânio|o|3237|-22498|-44643
+Bairro dos Morros|o|3907|-23526|-47378
+Bairro do Goulart|o|3340|-21169|-50330
+Bairro Km-7|o|3393|-21194|-49006
+Bairro do Pinho|o|3657|-23052|-49906
+Bairro da Cabiúna|o|3313|-22691|-50412
+Bairro dos Mineiros|l|3516|-23406|-49181
+Bairro Gramado Acima|l|3296|-24469|-48925
+Bairro Cachoeira|o|3523|-24048|-48873
+Bairro Capuavinha|o|3523|-23725|-48840
+Bairro Caputera 2|o|3523|-23784|-48893
+Bairro da Barra|o|3523|-24077|-48709
+Bairro da Invernada|o|3523|-24096|-48605
+Bairro do Colégio|o|3523|-24005|-48734
+Bairro dos Carvalhos|o|3523|-24020|-48619
+Bairro dos Macucos|o|3523|-24120|-48689
+Bairro dos Pintos|o|3523|-24119|-48664
+Bairro Gabriel|o|3492|-23742|-47174
+Bairro do Salto|o|3492|-23791|-47294
+Bairro dos Alves|o|3492|-23824|-47193
+Bairro dos Camargos|o|3492|-23767|-47111
+Bairro dos Cláudios|o|3492|-23836|-47138
+Bairro dos Paulos|o|3492|-23803|-47117
+Bairro dos Pires|o|3492|-23786|-47139
+Bairro Caixeiro|o|3706|-21963|-47304
+Bairro da Balsa|o|3706|-22013|-47298
+Bairro Areião|o|3525|-22312|-46750
+Bairro Correa II|l|3748|-24250|-48901
+Bairro São Roque II|l|3748|-24245|-48769
+Bairro Palhares|o|3288|-22764|-46802
+Bairro Pedrosos|o|3288|-22774|-46760
+Bairro Boqueirão|o|3569|-22707|-48834
+Bairro Fartura|o|3569|-22654|-48721
+Bairro Limal|o|3692|-23664|-47398
+Bairro da Serra|o|3692|-23791|-47575
+Bairro dos Cláudios|o|3692|-23836|-47264
+Bairro dos Corrêas|o|3692|-23731|-47505
+Bairro dos Pires|o|3692|-23785|-47338
+Bairro dos Prestes 2|o|3692|-23862|-47480
+Bairro dos Soares|o|3692|-23792|-47362
+Sítio Bairrinho|o|3310|-22602|-47106
+Bairro dos Mellos|o|3377|-22777|-45654
+Bairro Figueirinha São Roque|o|3786|-22882|-49501
+Bairro Moreira|o|3384|-23907|-48471
+Bairro Pinhalzinho|o|3384|-24136|-48476
+Bairro dos Gomes|o|3384|-24119|-48451
+Bairro Iandara|o|3426|-21454|-51625
+Bairro Morro Vermelho|o|3532|-24005|-49309
+Bairro Santa Bárbara|o|3532|-23982|-49412
+Bairro do Matão|o|3532|-23949|-49428
+Bairro das Chácaras|o|3457|-22238|-49687
+Bairro Itapirema|o|509|-4279|-43032
+Bairro do Porto|o|3847|-22550|-46579
+Bairro dos Camilos|o|3847|-22656|-46528
+Bairro dos Cardosos|o|3847|-22515|-46536
+Bairro dos Moraes|o|3847|-22687|-46506
+Bairro Laranjal|o|4078|-23095|-49861
+Bairro dos Pinto|l|3898|-22886|-46385
+Bairro São Judas Tadeu|o|3438|-22296|-46789
+Bairro Três Fazendas|o|3438|-22108|-46788
+Bairro do Quadro|o|3527|-21582|-48581
+Bairro da Conceição|o|2693|-21688|-45976
+Bairro do Gentio|o|4080|-24405|-49727
+Bairro do Limas|o|2781|-22187|-46381
+Bairro Retiro|o|3828|-23930|-47932
+Bairro Jardim|o|3364|-22653|-45048
+Bairrinho|o|3760|-22887|-47693
+Bairro Petronilo|o|665|-4307|-45260
+Bairro Iara|o|3940|-23040|-50450
+Bairro da Serra de Cima|o|3842|-22622|-46630
+Bairro dos Leais|o|3842|-22553|-46751
+Bairro de Gardênia I|o|3740|-22620|-50903
+Bairro de Gardênia II|o|3740|-22615|-50903
+Bairro Claro|o|3693|-23835|-47770
+Bairro João Leite|o|3563|-23895|-47107
+Bairro Juquiá|o|3563|-23954|-47110
+Bairro das Senhorinhas|o|3563|-23991|-47052
+Bairro do Juquiazinho|o|3563|-23986|-47009
+Bairro dos Padeiros|o|3563|-23881|-47068
+Bairro dos Soares|o|3563|-23885|-47075
+Bairro dos Vitalinos de Baixo|o|3563|-23949|-47156
+Bairro do Cateto|l|3849|-20722|-50921
+Bairro Adão Silva|o|3699|-22993|-46337
+Bairro do Pinhal|o|3699|-23020|-46387
+Bairro do Ribeirão|o|3699|-23037|-46395
+Bairro dos Baldins|o|3699|-23115|-46428
+Bairro dos Cubas|o|3699|-23024|-46416
+Bairro dos Mimis|o|3699|-23061|-46327
+Bairro dos Leandros|o|3516|-23440|-49184
+Bairro São José|o|4001|-23874|-53104
+Bairro do Barreiro|o|3866|-23454|-49289
+Bairro dos Costas|o|3866|-23431|-49206
+Bairro da Estação|o|4212|-24645|-50910
+Bairro Bom Retiro|o|3296|-24503|-48903
+Bairro Butiá|o|3296|-24324|-49085
+Bairro Capivara|o|3296|-24537|-48959
+Bairro Caximbinha|o|3296|-24448|-48715
+Bairro Chapeuzinho|o|3296|-24417|-49011
+Bairro Coelho|o|3296|-24528|-48937
+Bairro Mafalda|o|3296|-24446|-48877
+Bairro Mineiros|o|3296|-24546|-48897
+Bairro Pinhalzinho|o|3296|-24392|-48797
+Bairro Roncador|o|3296|-24390|-48992
+Bairro Roseiras|o|3296|-24455|-48855
+Bairro dos Garcias|o|3296|-24445|-48930
+Bairro do Lago|o|3897|-21161|-50921
+Bairro dos Basilios|o|4154|-24372|-50796
+Bairro dos Leal|o|4154|-24302|-50844
+Bairro dos Sales|o|4154|-24206|-50975
+Bairro Barreiro|o|3291|-23528|-48470
+Bairro da Aguinha|o|3291|-23473|-48348
+Bairro da Barra|o|3291|-23514|-48476
+Bairro da Ponte|o|3291|-23477|-48625
+Bairro da Ponte 2|o|3291|-23479|-48624
+Bairro da Prata|o|3291|-23577|-48296
+Bairro da Prata 2|o|3291|-23588|-48311
+Bairro de Santa Cecília|o|3291|-23453|-48577
+Bairro do Bombom|o|3291|-23503|-48319
+Bairro do Campo|o|3291|-23510|-48575
+Bairro dos Leites|o|3291|-23428|-48314
+Bairro dos Tavares|o|3291|-23492|-48365
+Bairro Aeroporto|o|4277|-23666|-49808
+Bairro Água da Pedreira|o|4277|-23714|-49824
+Bairro Machadinho|o|4180|-24566|-49936
+Bairro do Cercadinho 2|o|3385|-23474|-47768
+Bairro do Iperó 2|o|3385|-23478|-47687
+Bairro Palmital|o|3702|-21835|-49215
+Bairro da Barra|o|3417|-23193|-44943
+Bairro Entre Rios|o|3396|-22924|-49032
+Bairro Capituvas|o|2362|-21771|-46368
+Bairro dos Campos|o|2676|-22019|-45450
+Bairro Matão|o|3358|-23678|-48739
+Bairro Santa Terezinha|o|3358|-23842|-48500
+Bairro Taquarussu|o|3358|-23774|-48695
+Bairro dos Costas|o|3358|-23749|-48652
+Bairro Conceicao|o|3437|-22484|-47215
+Bairro das Cinzas|o|3924|-23099|-50252
+Bairro Araçá 2|o|3398|-23221|-47857
+Bairro Bueirinho 2|o|3398|-23221|-47988
+Bairro Alto|o|3673|-24595|-47848
+Bairro Turma Nove|o|4302|-23782|-49803
+Bairro Aleixo|o|3748|-24188|-48734
+Bairro Aleixo 2|o|3748|-24177|-48739
+Bairro Batista do Meio|o|3748|-24147|-48725
+Bairro Cachoeira 2|o|3748|-24314|-48799
+Bairro Capelinha|o|3748|-24214|-48700
+Bairro Caçador Nunes|o|3748|-24206|-48856
+Bairro Cerrado|o|3748|-24183|-48665
+Bairro Coimbra|o|3748|-24289|-48704
+Bairro Kantian|o|3748|-24297|-48846
+Bairro Medeiros|o|3748|-24222|-48840
+Bairro Morro Alto|o|3748|-24201|-48703
+Bairro Palmeirinha|o|3748|-24125|-48799
+Bairro Pinheiros|o|3748|-24195|-48855
+Bairro Rio Apiaí|o|3748|-24249|-48694
+Bairro Usina|o|3748|-24157|-48721
+Bairro Varginha|o|3748|-24183|-48841
+Bairro das Pacas|o|3748|-24278|-48862
+Bairro dos Marques|o|3748|-24311|-48715
+Bairro Castelinho|o|517|-4849|-44870
+Bairro Melamico|o|3603|-24248|-47457
+Bairro do Engenho|o|3603|-24178|-47371
+Bairro do Fau|o|3603|-24225|-47462
+Bairro do Mono|o|3603|-24041|-47226
+Bairro Cafezal Novo|o|3515|-23913|-49053
+Bairro Comum Dois|o|3515|-23818|-49229
+Bairro Serrinha|o|3515|-23881|-49159
+Bairro dos Aquinos|o|3515|-23896|-49099
+Bairro dos Bernardos|o|3515|-23838|-49260
+Bairro Capim D'Angola|o|3667|-23564|-45589
+Bairro Goiabeira|o|3667|-23357|-45666
+Bairro Itapeva|o|3667|-23335|-45653
+Bairro Moraes|o|3667|-23557|-45643
+Bairro Remedinho dos Prazeres|o|3667|-23600|-45652
+Bairro da Grama|o|3667|-23461|-45620
+Bairro do Lageado|o|3667|-23486|-45637
+Bairro do Rio Pardo|o|3667|-23560|-45509
+Bairro Cachoerinha|o|3467|-24160|-48651
+Bairro Gracianada|o|3467|-24192|-48577
+Bairro Invernada|o|3467|-24091|-48588
+Bairro Pinheiro dos Costas|o|3467|-24190|-48499
+Bairro Serrinha da Conceição|o|3467|-24104|-48614
+Bairro do Pica Pau|o|3467|-24170|-48607
+Bairro do Pinhal|o|3467|-24133|-48595
+Bairro dos Claudinos|o|3467|-24132|-48544
+Bairro dos Franciscos|o|3467|-24202|-48581
+Bairro dos Gomes|o|3467|-24251|-48498
+Bairro dos Motas|o|3467|-24150|-48597
+Bairro da Serra|o|3365|-21587|-46534
+Bairro dos Limas|o|4273|-24412|-49459
+Bairro das Corujas|o|3562|-24129|-47629
+Bairro das Onças|o|3562|-24364|-47691
+Bairro 70|o|3546|-24613|-48119
+Bairro Palmeiras|o|3483|-22581|-47053
+Bairro do Capinzeiro|o|3696|-22813|-46612
+Bairro dos Freitas|o|3696|-22774|-46602
+Bairro dos Pintos|o|3696|-22791|-46558
+Bairro dos Pretos|o|3696|-22768|-46497
+Bairro da Onça|o|3984|-24869|-49282
+Bairro da Rocinha|o|3476|-23432|-48090
+Bairro Glória|o|3729|-21902|-51463
+Bairro do Pau d'Alho|o|3729|-21910|-51536
+Bairro Amendoim|o|2355|-21851|-46436
+Bairro da Roça|o|2339|-22508|-45675
+Bairro Barra Grande|o|3528|-23587|-49442
+Bairro Putenchein|o|3528|-23676|-49527
+Bairro do Lajeado|o|3528|-23710|-49386
+Bairro do Ribeirão Branco|o|3528|-23740|-49380
+Bairro dos Narcisos|o|3528|-23731|-49462
+Bairro dos Silvas|o|3528|-23756|-49519
+Bairro Miraí|o|2730|-21077|-42631
+Bairro Espigão Bonito|o|4006|-23948|-50393
+Bairro São Sebastião|o|3555|-22958|-46332
+Bairro do Cancan|o|3555|-22929|-46211
+Bairro dos Alves|o|3555|-22932|-46182
+Bairro dos Azevedos|o|3555|-22927|-46248
+Bairro dos Carvalhos|o|3555|-22895|-46267
+Bairro dos Cunhas|o|3555|-22978|-46248
+Bairro dos Morettis 1|o|3555|-22937|-46267
+Bairro dos Morettis 2|o|3555|-22942|-46266
+Bairro dos Pires|o|3555|-22907|-46286
+Bairro Romano|o|3857|-23463|-49447
+Bairro Cruz de Cedro|l|3734|-23265|-48050
+Bairro São José|o|3698|-22613|-45110
+Bairro do Cruzeiro|o|4089|-23439|-49863
+Bairro do Moquem|o|4089|-23547|-49934
+Bairro do Baú|o|3810|-22720|-45668
+Bairro do Borá|o|3317|-21561|-50004
+Bairro Colorado|o|2479|-19980|-47818
+Bairro Alto|o|3497|-23168|-46195
+Bairro 80 I|o|4135|-23970|-53081
+Bairro 80 II|o|4135|-23976|-53075
+Bairro dos Nunes 2|o|3719|-23169|-48112
+Bairro da Usina|o|3898|-22912|-46403
+Bairro dos Frias|o|3898|-22875|-46481
+Bairro dos Godói|o|3898|-22880|-46391
+Bairro Taquaruçu|o|4240|-23070|-50518
+Bairro Água Santa Maria|o|4240|-23106|-50503
+Bairro São Sebastião|o|3826|-23232|-45384
+Bairro da Osina|o|3826|-23253|-45289
+Bairro das Paineiras|o|3826|-23245|-45299
+Bairro do Mato Dentro|o|3826|-23182|-45364
+Bairro dos Alvarengas|o|3826|-23148|-45322
+Bairro dos Lobos|o|3826|-23269|-45295
+Bairro dos Pimentas|o|3826|-23228|-45291
+Bairro Bom Sucesso|o|3308|-22679|-48649
+Bairro dos Paes|o|3689|-23110|-47927
+Bairro do Otair|o|4291|-23789|-49991
+Bairro do Chá|o|3862|-24032|-47605
+Bairro Brandinos|o|3752|-24143|-48376
+Bairro Cachoeirinha|o|3752|-24063|-48320
+Bairro Jabaquara|o|3752|-24257|-48417
+Bairro Lagoa|o|3752|-24123|-48333
+Bairro Queiroz|o|3752|-24098|-48326
+Bairro dos Romas|o|2591|-22294|-46296
+Bairro do Imbé|o|3339|-21458|-50444
+Bairro Palmital|o|3831|-22720|-49652
+Bairro Costa|o|3571|-22491|-46678
+Bairro Alto 2|o|3629|-23507|-45384
+Bairro da Marmelada|o|3629|-23326|-45455
+Bairro das Palmeiras|o|3629|-23421|-45292
+Bairro do Pinheiro|o|3629|-23335|-45480
+Bairro dos Remédios|o|3629|-23462|-45479
+Bairro das Anhumas|o|3301|-23155|-49017
+Bairro da Lorica|o|3882|-22842|-46650
+Bairro do Lima Rico|o|3882|-22789|-46678
+Bairro do Pântano|o|3882|-22786|-46693
+Bairro dos Caetano|o|3882|-22871|-46676
+Bairro dos Elói|o|3882|-22863|-46672
+Bairro dos Godói|o|3882|-22846|-46686
+Bairro Maciel|o|3681|-22791|-46435
+Bairro do Campo|o|3681|-22761|-46393
+Bairro do Ribeiro|o|3681|-22804|-46445
+Bairro dos Tuncuns|o|3681|-22722|-46481
+Bairro dos Francos|o|3549|-23234|-45683
+Bairro dos Mira|o|3549|-23234|-45686
+Bairro Boa Vista do Herval|o|4971|-29458|-50969
+Bairro Vila Kuntz|o|4971|-29501|-50952
+Bairro Lopes|o|4022|-25555|-50520
+Bairro São Francisco|o|3652|-20164|-49330
+Bairro Pedra Branca|o|4068|-22917|-50374
+Bairro Quarenta e Cinco|o|4068|-22948|-50436
+Bairro dos Melos|o|4307|-24712|-49481
+Bairro do Barreiro|o|3691|-21548|-50704
+Bairro do Bueno|o|3691|-21557|-50564
+Bairro Mendonça|o|3755|-23826|-49557
+Bairro São Mateus|o|3755|-23812|-49384
+Bairro dos Fróes|o|3755|-23889|-49508
+Bairro da Placa|o|4038|-24148|-51480
+Bairro Pontes|o|3327|-24452|-49072
+Bairro Sete Copas|o|3503|-22091|-51288
+Bairro do Golfo|o|3599|-20475|-50251
+Bairro do Carapeba|o|3741|-23187|-45406
+Bairro do João Correia|o|3741|-23224|-45457
+Bairro dos Venancios|o|3741|-23247|-45490
+Bairro do Fundão|o|3407|-23539|-49468
+Bairro Branco|o|3053|-22404|-46141
+Bairro Graminha|o|3367|-21966|-51204
+Bairro Areia Branca|o|3323|-23612|-49607
+Bairro Cazonato|o|3323|-23546|-49574
+Bairro Parte Norte|o|3323|-23504|-49589
+Bairro Gramadinho|o|3347|-24302|-49172
+Bairro das Pacas|o|3347|-24334|-49227
+Bairro do Pocinho|o|3347|-24315|-49162
+Bairro dos Campos|o|3347|-24364|-49223
+Bairro do Buzo|o|3697|-21694|-51644
+Bairro Seção Cedro|o|4140|-23284|-50751
+Bairro Ferradura|o|4035|-24205|-51964
+Bairro João Vieira|o|4004|-24011|-51411
+Bairro do Vacari|o|3455|-21505|-50570
+Bairro Água Parada|o|3018|-22172|-46147
+Bairro dos Almeida|o|3877|-23278|-48227
+Bairro Rio do Peixe|o|3751|-21702|-51521

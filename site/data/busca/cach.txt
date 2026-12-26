@@ -1,0 +1,565 @@
+Cachambi|b|3242|-22890|-43274|39022
+Cachoeirinha|b|111|-3127|-60006|16242
+Cachoeira|b|4005|-25354|-49259|11462
+Cachoeirinha|b|2309|-19887|-43947|7580
+Cachoeira|b|3478|-23980|-46256|14396
+Chácara Cachoeira|b|5122|-20463|-54578|6869
+Nova Cachoeirinha|b|2309|-19884|-43955|4057
+Cachoeira do Bom Jesus Leste|b|4398|-27429|-48424|5020
+Cachoeira|b|3933|-25588|-49389|7099
+Vila Cachoeira do Vale|b|3049|-19538|-42668|6515
+Vila Nova Cachoeirinha I|b|2309|-19884|-43953|1795
+Cachoeira|b|3222|-22910|-43079|2998
+Cachoeira do Bom Jesus|b|4398|-27433|-48438|2732
+Cachoeira|b|4261|-25593|-49232|2266
+Cachoeira|b|2315|-19964|-44227|2088
+Cachoeira dos Mendes|b|3543|-21259|-48299|3672
+Vila Nova Cachoeirinha IV|b|2309|-19884|-43947|514
+Vila Cachoeira|b|1990|-14802|-39141|1080
+Cachimbo|b|1025|-6220|-40705|1724
+Cachoeira da Onça|b|3162|-19041|-40541|1574
+Cachoeira|b|3314|-23081|-46482|519
+Cachoeirinha|b|2810|-18539|-42559|1040
+Cachoeirinha|b|78|-7197|-59876|961
+Cachoeira|b|1622|-7980|-38320|494
+Vila Nova Cachoeirinha II|b|2309|-19889|-43956|112
+Cachoeira|b|1051|-4048|-40870|372
+Cachoeira das Garças|b|5219|-15623|-56042|106
+Cachoeira|b|3903|-23038|-46959|221
+Cachoeira|b|4535|-26980|-50011|492
+Cachoeirinha|b|2757|-22117|-45525|216
+Morro Cachoeira|b|3809|-23948|-46360|43
+Cachoeirinha|d|3829|-23474|-46667
+Cachoeiros de Macaé|d|3211|-22376|-42125
+Cachoeira do Mato|d|2214|-17311|-39970
+Cachoeira da Serra|d|158|-8623|-55052
+Cachoeira|d|995|-4070|-38759
+Cachoeira do Vale|d|3049|-19532|-42666
+Cachoeira de Santa Cruz|d|3087|-20749|-42781
+Cachoeira do Campo|d|2782|-20348|-43672
+Cachoeira de Emas|d|3706|-21928|-47369
+Cachoeira do Brumado|d|2704|-20399|-43277
+Cachoeira|d|1325|-6893|-35481
+Cachoeirinha de Itaúna|d|3108|-18875|-40930
+Cacha Pregos|d|2237|-13122|-38795
+Cachoeirinha|d|928|-7084|-39221
+Cachoeira do Fogo|d|968|-5572|-40345
+Cachoeira|d|910|-6985|-39028
+Cachoeira do Manteiga|d|2345|-16660|-45084
+Cachoeira|d|981|-4693|-39448
+Cachoeira do Roberto|d|1467|-8637|-41143
+Cachoeira de Cima|d|3926|-25229|-48752
+Cachoeirinha|d|1572|-8019|-38804
+Cachoeira do Espírito Santo|d|4214|-23264|-49702
+Cachoeira Grande|d|1034|-4597|-41195
+Cachoeira do Norte|d|2420|-17052|-42652
+Cachoeira de Fátima|d|4517|-29143|-49893
+Cachoeira de Fora|d|908|-6191|-40151
+Cachoeirinha|d|1328|-7514|-38346
+Cachaço|d|295|883|-52018
+Cachoeira Alegre|d|2303|-21253|-42314
+Cachoeirinha|d|2460|-19717|-46025
+Cachoeira do Aruã|p|264|-2649|-55722
+Cachoeira de São José|p|4261|-25616|-49239
+Parque das Cachoeiras|p|240|-5971|-50003
+Cachoeira|p|2490|-19946|-44877
+Cachoeira|q|2162|-12950|-38440
+Cachoeirinha|p|2626|-20165|-44611
+Cachoeira do Choro|p|2475|-19040|-44693
+Cachoeira|p|476|-3052|-42758
+Cachoeira I|p|1588|-8408|-36632
+Cachoeira II|p|1588|-8403|-36625
+Cachoeira do Pai Senhor|p|1062|-5623|-40115
+Sítio Cachoeira|p|966|-6387|-38711
+Cachorro Preto|p|613|-4285|-46013
+Comunidade Cachoeirinha|p|112|-5498|-60829
+Cachoeira de Mandaçaia|p|1492|-8064|-36181
+Cachoeira|p|162|-1118|-46369
+Cachoeira do Pinto|p|1487|-9199|-36545
+Cachoeira|p|894|-6196|-39431
+Sítio Cachoeira Dantas|p|1073|-6826|-39384
+Sítio Cachoeira|p|1004|-7212|-39149
+Cachoeirinha|p|2693|-21711|-46032
+Cachoeira de Domingos Lopes|p|2088|-11552|-40908
+Sítio Cachoeira do Boi Morto|p|1067|-3885|-41005
+Cachoeira|p|1392|-6776|-37703
+Cachoeira Seca|n|1509|-8113|-36022
+Cachoeira|q|2239|-15342|-40937
+Cachoeira das Araras|q|2239|-14901|-41025
+Cachoeira dos Porcos|q|2239|-14956|-41006
+Cachoeira do Maroh|i|264|-2740|-55692
+Cachoeira do Maroh II|i|264|-2725|-55710
+Cachoeira do Maroh III|i|264|-2724|-55717
+Cachoeira|p|2171|-12963|-44152
+Cachoeirinha|p|141|-1174|-61906
+Cachoeira dos Marques|p|935|-6634|-38964
+Fazenda Cachoeira|p|2111|-12064|-42779
+Cachoeira I|p|1100|-5697|-37555
+Cachoeira Grande|p|1259|-7474|-35799
+Cachoeirinha I|p|2697|-14642|-44260
+Bairro Cachoeira|p|3748|-24281|-48819
+Cachoeirinha I|p|180|-1958|-46549
+Cachoeirinha|p|3431|-23022|-47444
+Cachoeira do Norte|p|930|-4120|-40892
+Sítio Cachoeira do Zé Elias|p|1697|-9602|-37114
+Cachoeirinha|n|2490|-20086|-44939
+Chácaras Cachoeirinha|n|2490|-20087|-44943
+Cachoeira|p|5491|-16903|-48122
+Cachoeira|p|1983|-12585|-42633
+Cachoeirinha|p|5193|-15300|-58341
+Cachoeira do Livramento|p|2246|-20344|-42481
+Cachoeirinha|p|243|-6406|-48922
+Cachimbeiro|p|495|-6215|-47327
+Cachoeira|p|1227|-5585|-35543
+Cachoeira|p|2586|-19939|-44765
+Cachoeira Grande|p|1832|-13420|-42167
+Cachoeirinha|p|1832|-13432|-42163
+Cachoeirinha / Corguinho / Mata Verde|i|3048|-17566|-41265
+Cachoeirinha|i|11|-10654|-61768
+Cachoeirinha|p|2240|-12199|-41203
+Cachá|p|2077|-13113|-40595
+Cachoeira|p|1342|-7456|-37801
+Condomínio Cachoeiras do Imaratá|n|3534|-23000|-46771
+Cachoeirinha|i|5309|-14597|-58041
+Cachoeirinha|p|48|-10187|-62277
+Cachoeirinha|p|4783|-29950|-51763
+Cachoeirinha|p|1454|-6597|-35533
+Cachimbo|p|543|-5912|-44296
+Cachoeira|p|2048|-13553|-41532
+Cachoeira da Fumaça|p|5265|-15091|-52804
+Bairro da Cachoeirinha|p|3629|-23477|-45408
+Fazenda Cachoeira|i|1622|-7932|-38344
+Sítio Cachoeira|n|3587|-23337|-46453
+Cachaço|p|1068|-6626|-38832
+Cachoeira de Cima|n|3612|-22384|-46906
+Cachoeirinha|n|2513|-19673|-44462
+Cachoeira / Tucumã|i|475|-5689|-45295
+Cachoeira do Meio|i|475|-5730|-45315
+Cachoeirinha|i|475|-5884|-45378
+Cachoeira Grande|n|2034|-11340|-40413
+Cachoeira/Araçaty|i|4666|-30222|-52850
+Cacheado|i|940|-5277|-40850
+Cachoeirinha|q|2196|-10493|-40154
+Cachoeira|n|3492|-23639|-47242
+Cachoeirinha|p|2576|-21495|-44047
+Cachoeira do Marapi|i|234|-1782|-55856
+Cachoeira Porteira (Beiradão)|q|234|-1080|-57046
+Cachoeira da Pancada|q|234|-1778|-55860
+Cachoeira da Porteira (Beiradão)|q|234|-1783|-55857
+Cachoeira|p|1105|-6361|-36164
+Jardim Cachoeira|n|3288|-22689|-46740
+Cachoeira de Cima|p|1463|-6504|-38259
+Sítio Cachoeirinha|i|1588|-8352|-36835
+Cachoeirinha|n|3345|-23328|-47757
+Cachoeira|q|541|-3345|-44417
+Condomínio Cachoeira dos Cayapós|n|3333|-20927|-47560
+Cachoeirinha|q|1994|-12218|-39499
+Cachoeirinha|i|125|143|-66329
+Cachoeira Roda d'Água|l|5569|-15907|-48186
+Cachoeirinha|p|741|-4235|-41400
+Cachoeirinha|p|5191|-15711|-51809
+Bairro Cachoeirinha|n|2321|-17127|-43841
+Cachoeira da Várzea|q|2194|-12570|-41714
+Cacheado|p|343|-5351|-47940
+Cachoeira|i|70|-10606|-70045
+Cachoeirinha|q|2950|-21524|-43668
+Cachoeira|q|872|-9215|-42792
+Cachoeira da Onça - Pau Ferro 1|q|1520|-7951|-37614
+Cachoeira|q|1520|-8071|-37612
+Cachoeira da Onça|q|1520|-7936|-37616
+Cachoeirinha|i|157|1996|-55182
+Cachoeirinha|q|5514|-14208|-46435
+Cachoeira|i|1138|-5531|-35952
+Cachoeira|i|483|-3754|-46160
+Cachoeira|p|2405|-20892|-43963
+Cachoeirinha|i|124|-2892|-68354
+Cachoeira Alta|q|2142|-13465|-39500
+Cachoeirinha|i|5197|-15064|-57057
+Bairro da Cachoeirinha|n|3563|-23917|-47067
+Cachoeirinha 2 Saw Biwun|i|210|-6606|-57637
+Cachoeirinha Rio Kabitutu|i|210|-6608|-57636
+Cachoeirinha|i|5195|-10426|-59992
+da Cachoeira|i|5195|-10194|-59680
+Cachoeira|q|535|-2769|-43631
+Cachoeirinha|i|5153|-20191|-56279
+Cachoeirinha|q|256|-926|-48600
+Cachoeira Lisa|q|2242|-13690|-39542
+Cachoeirinha|q|536|-2801|-44026
+Cachoeiras|q|1931|-11712|-37625
+Cachoeira|i|137|3034|-63800
+Cachoeirinha|i|146|4224|-60900
+Cachoeira|q|2726|-17460|-42263
+Cachoeirinha|n|3346|-23174|-46484
+Cachoeira dos Palmares|n|2634|-19603|-43806
+Cachoeira|i|120|-7952|-67069
+Cachoeirinha|q|906|-7101|-40211
+Cachoeira de Santa Maria|i|134|-1611|-58510
+Cachoeira Rica|q|5210|-15268|-55607
+Cachoeira do Bom Jardim|q|5210|-15168|-55845
+Cachoeirinha de Mulungu|n|1604|-8419|-36526
+Cachimbo|q|1958|-10749|-40134
+Cachaui de Baixo|i|1482|-8675|-39214
+Cachaui de Cima 1|i|1482|-8651|-39215
+Cachaui de Cima 2|i|1482|-8660|-39217
+Cachaui de Cima 3|i|1482|-8663|-39218
+Cachoeirinha|q|2212|-13508|-39167
+Cachoeira do 12|i|5215|-12802|-59871
+Cachoeira do Aracá|i|81|890|-63874
+Cachoeira Grande|q|81|-1884|-61678
+Cachoeirinha|i|5200|-12855|-58021
+Fazenda da Cachoeira|q|4925|-31588|-53139
+Cachoeira Comprida|i|544|-5645|-45506
+Cachoeirinha|q|471|-1607|-45049
+Cachoeira do Pato|i|150|4789|-60233
+Cachoeira|q|117|-1887|-61675
+Cachoeira|i|136|3848|-64438
+Nova Cachoeirinha|i|136|3815|-62505
+Cachoeira do Sapo|i|139|2898|-59999
+Cachoeirinha do Sapo|i|139|2901|-60000
+Cachoeira Parabubure|i|5202|-14417|-53450
+Cachoeira do Rio Couto|i|5202|-14572|-53181
+Cachoeirinha|o|5569|-15990|-47751
+Cachoeira|n|3974|-25719|-52226
+Fazenda Cachoeira|i|1572|-8148|-38826
+Cachoeira Simoes|q|2903|-18714|-43093
+Recanto da Cachoeira I e II / Jardim do Costão do Rio Paraíba|n|3781|-23416|-45976
+Cachoeirinha|n|5368|-18667|-51321
+Cachoeirinha - Ytumiti|i|297|1150|-52684
+Cachimbo|q|2241|-12122|-43886
+Cachoeira|n|5346|-16957|-49431
+Cachoeira|i|366|-8258|-47514
+Cachoeira I|i|1507|-8330|-38768
+Cachoeira I 2|i|1507|-8332|-38776
+Cachoeira I 3|i|1507|-8335|-38784
+Cachoeira II|i|1507|-8345|-38876
+Cachirimbu|a|501|-5068|-43415
+Condomínio Cachoeiras do Tangará|n|2882|-20112|-43733
+Cachimbó|i|2154|-15291|-40638
+Nova Cachoeira|i|60|-9254|-72009
+Cachoeira|q|3013|-17615|-42227
+Cachoeira do Andorinha|i|105|-819|-69558
+Cachoeira dos Forros|q|2800|-20534|-44521
+Cachoeira das Almas|n|2533|-19867|-44490
+Cachoeirão|n|2849|-19437|-41588
+Cachoeira da Laje|n|2982|-20751|-46317
+Cachoeira|i|444|-9659|-48381
+Cachoeirinha (Kâkarê)|i|444|-9544|-48174
+Cachoeira dos Ricartes|n|1061|-6780|-39706
+Cachoeira dos Forros|q|2836|-20507|-44480
+Cachoeira|q|2646|-17166|-42186
+Cachoeira|i|5227|-15475|-53854
+Cachoeira de Arana|n|2542|-18075|-41550
+Chácaras Cachoeira de Ripas|l|2490|-19950|-44878
+Cachoeira|i|5254|-14574|-52190
+Cachimbo ou Vila 7 de Setembro|a|512|-4253|-44247
+Jardim Cachoeira|o|3224|-22643|-43451
+Fazenda Cachoeira Grandes Baianos|o|3191|-21714|-41616
+Cachoeirinha|a|1546|-8906|-37201
+Cachoeira Seca 2|o|1509|-8113|-36033
+Cachoeira dos Paulinos|o|934|-3935|-38833
+Cachoeira dos Paulinos I|o|934|-3923|-38842
+Cachoeira dos Paulos|o|934|-3921|-38818
+Cachoeira|a|1674|-9633|-36816
+Cachoeira de Fogo|a|968|-5553|-40349
+Lagoa da Cachoeira|a|1726|-9577|-37692
+Cachoeira|a|821|-8071|-41265
+Condomínio Cachoeira|l|3003|-20853|-46991
+Cachoeira|o|2044|-9250|-40293
+Cachoeirinha dos Militão|l|1289|-6851|-38511
+Cachoeira|a|870|-5439|-41281
+Cachimba|o|2490|-20184|-44829
+Cachoeira Ponte de Ferro|o|2490|-20216|-44918
+Chácaras Cachoeira do Caixão|o|2490|-20081|-44882
+Chácaras Cachoeira do Tamboril|o|2490|-20112|-45007
+Chácaras Cachoeira dos Costas|o|2490|-19973|-44922
+Chácaras Fazenda Cachoeirinha|o|2490|-20096|-44951
+Cachoeiras|o|1057|-3820|-40630
+Cachimbo|o|653|-5351|-43087
+Cachoeirinha|a|1773|-10104|-37335
+Cachoeirinha I|a|1773|-10096|-37369
+Cachoeira dos Laços|o|1648|-8075|-35403
+Cachoeirinha|o|3329|-20682|-48698
+Residencial Cachoeirinha|o|5381|-18089|-47997
+Cachoeira Alta|o|2604|-19579|-43487
+Cachoeira|o|508|-4247|-43720
+Cachoeirinha 1|o|2680|-21167|-45032
+Cachoeirinha 2|o|2680|-21166|-45029
+Cachoeirinha do Riacho|o|3105|-19728|-40144
+Cachoeira do Ajudante|o|1622|-7931|-38345
+Cachoeira Grande|o|2611|-22375|-45371
+Cachoeira do Ano Bom|o|2611|-22379|-45382
+Cachoeira|o|2513|-19806|-44348
+Recanto da Cachoeira|o|2513|-19814|-44196
+Cachoeirinha dos Carvalhos 3|l|1615|-8846|-36426
+Bairro Cachoeira|o|3523|-24048|-48873
+Cachoeirinha|o|1041|-5519|-39204
+Cachoeirinha|o|3056|-21736|-45257
+Cachoeira Cercada|o|924|-4602|-39436
+Cachoeira|o|1883|-14144|-41634
+Cachoeira do Taepe 1|o|1628|-7938|-35754
+Cachoeira do Taepe 2|o|1628|-7937|-35759
+Cachoeira do Taepe 3|o|1628|-7938|-35751
+Cachoeira|o|830|-4370|-41909
+Cachoeira|l|3926|-25261|-48743
+Sítio Cachoeira dos Cocos|o|1289|-6979|-38599
+Sítio Cachoeirinha|o|1289|-6987|-38556
+Sítio Cachoeirinha das Batalhas|o|1289|-6845|-38509
+Cachoeira 2|l|828|-6826|-40595
+Sítio Cachoeira|o|1602|-8019|-39146
+Cachoeira III|o|1588|-8425|-36635
+Sítio Cachoeira|o|1588|-8401|-36640
+Cachoeira dos Buegas|o|1062|-5971|-39979
+Sítio Cachoeira II|o|966|-6382|-38708
+Cachoeira|o|749|-6865|-43126
+Cachoeira Lisa|u|1530|-8559|-35394
+Cachoeirinha|o|1892|-13957|-42451
+Cachoeirinha|o|2365|-20833|-45110
+Cachoeira|o|1860|-10819|-43243
+Cachoeirinha|o|3865|-21533|-48637
+Cachoeira dos Silvestre|o|920|-4791|-39884
+Cachoeira de Mandaçaia 1|o|1492|-8069|-36190
+Cachoeira de Mandaçaia 2|o|1492|-8078|-36211
+Cachoeira de Mandaçaia 3|o|1492|-8070|-36196
+Cachoeira de Mandaçaia 4|o|1492|-8073|-36203
+Cachoeira de Mandaçaia 5|o|1492|-8057|-36172
+Cachoeira de Tabocas 2|o|1492|-8059|-36177
+Sítio Cachoeira|o|1613|-8477|-36449
+Cachoeira|o|2134|-14516|-40196
+Cachoeira|o|686|-4335|-42410
+Povoado Cachimbo Seco|o|548|-4541|-45180
+Cachoeirinha de Itaúnas|o|3108|-18865|-40896
+Sítio Cachoeira do Sul|o|958|-4165|-40905
+Cachoeira|o|1795|-10141|-37692
+Cachoeira|o|1466|-7786|-37618
+Cachoeira Seca|o|2905|-16056|-42189
+Cachoeira|o|2340|-20168|-44206
+Cachoeira Dantas|o|1073|-6818|-39372
+Cachoeira Dantas I|o|1073|-6818|-39372
+Sítio Cachoeira|l|1512|-7693|-39257
+Nova Cachoeirinha|o|2639|-15159|-43740
+Cachoeira|o|1748|-10022|-36323
+Fazenda Cachoeira|u|3834|-21767|-46702
+Cachoeirinha|o|1005|-5719|-39573
+Cachoeira de Santo Antônio|o|302|-653|-52507
+Cachoeirinha|o|2075|-12784|-38951
+Sítio Cachoeirinha Barragem|o|2075|-12836|-38942
+Cachimbo|o|5514|-14101|-46437
+Povoado Cachoeira|o|5514|-14227|-46509
+Cachoeira|o|4930|-29629|-51268
+Cachoeirinha|o|4603|-26984|-52478
+Sítio Cachoeira do Boi Morto I|o|1067|-3876|-41013
+Sítio Cachoeira do Boi Morto II|o|1067|-3872|-41017
+Sítio Cachoeira do Boi Morto III|o|1067|-3874|-41025
+Sítio Cachoeira do Boi Morto IV|o|1067|-3885|-41005
+Cachoeirinha|o|1938|-13365|-44646
+Cachoeira do Edgar|o|1952|-12210|-37864
+Cachoeira Seca Reunida|o|1962|-13809|-39496
+Cachimbo|o|2561|-18857|-42788
+Cachoeira Alegre|o|2561|-18807|-42871
+Cachoeira Escura|o|2561|-19057|-42811
+Fazenda Cachoeira|o|1698|-8984|-35250
+Fazenda Cachoeira 2|o|1698|-8983|-35248
+Cachoeira do Puiu|o|1025|-6105|-40756
+Cachoeira do Coelho|o|2426|-20485|-44771
+Cachoeira dos Pios|o|2426|-20393|-44815
+Cachoeira de Baixo|o|1013|-4675|-40537
+Cachoeira de Baixo I|o|1013|-4680|-40540
+Cachoeira de cima|o|1013|-4682|-40534
+Fazenda Cachoeirinha 1|o|1496|-8368|-39238
+Fazenda Cachoeirinha 2|o|1496|-8380|-39239
+Cachoeira|o|2515|-14790|-42858
+Cachoeira Dourada|o|2455|-18697|-46974
+Cachoeira Grande|o|2142|-13483|-39396
+Cachoeirinha|o|3371|-24745|-48128
+Cachoeira|o|1014|-5602|-40869
+Cachoeira Bonita|o|2946|-19946|-45270
+Cachoeira dos Borges|o|2946|-20129|-45288
+Cachoeirinha|o|2946|-20085|-45311
+Cachoeira|o|3693|-23877|-47607
+Cachorra Parida|o|2357|-22695|-46118
+Fazenda Cachoeira|o|1861|-13593|-41261
+Cachoeirinha|o|1806|-9956|-37441
+Cachoeira Grande|o|2242|-13669|-39504
+Cachoeira do Arroz|o|1633|-7956|-36075
+Cachoeira do Loreto|o|948|-3795|-40131
+Cachoeira do Loreto I|o|948|-3802|-40133
+Cachoeira do Loreto II|o|948|-3786|-40125
+Cachimbo|o|497|-3660|-44291
+Cachoeirinha dos Carvalhos 1|o|1615|-8827|-36412
+Cachoeirinha dos Carvalhos 2|o|1615|-8816|-36424
+Cachoeira|o|974|-3789|-39696
+Cachoeira I|o|974|-3789|-39694
+Cachoeira II|o|974|-3787|-39699
+Cachoeira III|o|974|-3804|-39681
+Cachoeira IV|o|974|-3799|-39683
+Cachoeira V|o|974|-3805|-39681
+Cachoeirinha|o|1998|-12256|-41751
+Sítio Cachoeira dos Alves|o|1332|-7325|-38233
+Cachoeira do Gafanhoto|o|2397|-20100|-44839
+Cachoeira|o|1683|-9499|-36652
+Cachoeira Grande|o|1751|-9413|-36350
+Sítio Cachoeira Grande|o|1751|-9317|-36297
+Cachoeira do Teobaldo|o|2345|-16924|-45212
+Cachoeira do Cocal|o|606|-7224|-46452
+Cachoeirinha dos Coelhos|o|935|-6548|-38987
+Sítio Cachoeira do Cumbe|o|1524|-7917|-35380
+Cachorro Morto|o|1805|-10748|-38204
+Povoado Cachoeira de Minas|o|1394|-7634|-38065
+Cachoeira Alta|o|2675|-20110|-41529
+Cachoeira|o|2622|-20457|-45078
+Cachoeira do Gaúcho|o|2622|-20558|-45105
+Cachoeira do Trindade|o|2622|-20289|-44935
+Cachoeirinha|o|2622|-20351|-45164
+Cachoeira|o|939|-3612|-40632
+Cachoeira do Brundué|o|2111|-12059|-42775
+Cachoeira do Tanquinho|o|2742|-21167|-46831
+Cacho de Banana|o|1812|-10961|-37516
+Cachoeira|o|1527|-8022|-38072
+Cachoeira Alta|o|2097|-13422|-39517
+Cachoeirinha|o|2097|-13248|-39511
+Vila Cachoeirão|o|3037|-20017|-42001
+Cachoeira|o|4288|-24694|-50553
+Cachoeirão|o|4288|-24552|-50708
+Fazenda Cachoeira|o|1982|-14021|-39655
+Cachoeira|o|2717|-20251|-42316
+Cachoeira Alegre|o|2717|-20251|-42316
+Cachoeira do Ipanema|o|4205|-25795|-49461
+Cachoeira dos Knopick|o|4205|-25794|-49467
+Bairro Cachoeira 2|o|3748|-24314|-48799
+Cachoeirinha|o|1058|-5738|-39111
+Sítio Cachoeirinha I|o|1058|-5738|-39107
+Sítio Cachoeirinha II|o|1058|-5735|-39124
+Cachoeira dos Carvalhos|o|1301|-7552|-38564
+Cachoeira Grande|o|2212|-13615|-39336
+Cachoeira da Moça|o|1250|-6593|-38384
+Cachoeira|o|947|-7023|-39586
+Cachoeira I|o|947|-7023|-39583
+Cachaço|o|2037|-13143|-39200
+Cachoeira do Barbosa|o|1330|-7203|-35591
+Cachoeira|o|979|-4501|-38959
+Cachoeira I|o|979|-4501|-38954
+Cachoeira|o|960|-4470|-40470
+Cachoeira I|o|942|-4367|-40815
+Cachoeira de Lídice|o|3239|-22772|-44137
+Assentamento Cachoeirinha|o|828|-6903|-40462
+Cachoeira do Norte I|o|930|-4152|-40901
+Cachoeira do Norte II|o|930|-4157|-40905
+Cachoeira do Norte III|o|930|-4163|-40915
+Cachoeira do Sul I|o|930|-4170|-40915
+Cachoeira do Sul II|o|930|-4169|-40919
+Cachoeira de São Bento|o|2685|-21846|-43897
+Cachoeirinha|o|1697|-9606|-37117
+Cachoeira do Peixe|o|1006|-4920|-40177
+Cachoeira|o|1932|-14956|-42030
+Cachoeirinha|o|1049|-7081|-39808
+Cachoeira dos Pintos I|o|929|-6602|-39330
+Cachoeira dos Pintos II|o|929|-6600|-39328
+Cachoeirinha|o|929|-6631|-39430
+Bairro Cachoerinha|o|3467|-24160|-48651
+Cachoeira|o|3467|-24208|-48562
+Cachoeirinha|o|3562|-24150|-47563
+Cachoeira de Todos os Santos|o|1066|-3583|-39487
+Cachoeira de Todos os Santos I|o|1066|-3583|-39488
+Cachoeirinha|o|2025|-12655|-39663
+Balneário Nova Cachoeira|o|4276|-23889|-50963
+Sítio Cachoeira|o|1000|-3557|-40455
+Comunidade Cachoeira|o|79|-4488|-70283
+Cachoeirinha 1|o|3696|-22733|-46565
+Cachoeirinha 2|o|3696|-22751|-46554
+Cachoeirinha 3|o|3696|-22744|-46538
+Cachoeira Grande|o|1666|-9026|-37515
+Cachoeira de Santo Antônio|o|2889|-19064|-46253
+Cachoeira|o|2617|-22294|-44696
+Cachoeirinha|o|2617|-22238|-44794
+Fazenda Cachoeira|o|2126|-14419|-42605
+Cachoeira|o|3188|-21559|-41928
+Comunidade Cachoeira|o|88|-3045|-61556
+Sítio Cachoeira do Gama|o|1357|-7141|-35725
+Cachoeira|o|2339|-22547|-45621
+Sítio Cachoeira do Convento|o|1593|-8300|-35361
+Cachoeira|o|2903|-18733|-43103
+Cachoeirinha|o|2373|-20779|-45247
+Cachoeira|o|895|-6688|-40079
+Cachoeirinha|o|895|-6689|-40082
+Sítio Cachoeira|o|895|-6689|-40082
+Cachorrinho|o|297|700|-51892
+Cachoeira|l|2459|-21010|-44201
+Cachoeira dos Forros|o|2671|-20782|-44149
+Cachoeira dos Pretos|o|3555|-22964|-46173
+Fazenda Cachoeirinha|o|3342|-22029|-48426
+Cachimbo|o|522|-6767|-45987
+Cachoeira do Carmo|o|2965|-19866|-43282
+Cachoeira do Carmo (2)|o|2965|-19866|-43282
+Cachoeira do Apa|o|5165|-22174|-57530
+Cachoeira Grande I|o|1034|-4620|-41129
+Cachoeira Torta|o|2099|-13667|-39407
+Cachoeirinha|o|2349|-22320|-45717
+Cachoeira das Marias|o|2273|-21857|-44330
+Cachimbeiro|o|1825|-11398|-37783
+Sítio Cachoeira dos Leites|o|1484|-8191|-37907
+Sítio Cachoeira|o|1606|-7872|-38184
+Cachoeira Grande|o|298|2162|-50921
+Cachoeira Alta|o|2129|-13859|-39421
+Cachoeira dos Dias|o|2395|-20603|-44769
+Cachoeira dos Martins|o|2395|-20518|-44810
+Cachoeira Grande|o|1773|-10051|-37372
+Cachoeira Nova|o|1600|-8354|-35708
+Cachoeirinha|o|2616|-21129|-47038
+Sítio Cachoeira Grande|o|1713|-9470|-37110
+Cachoeira|o|798|-9728|-45278
+Cachoeirinha|o|2174|-12672|-39644
+Cachoeira|o|205|-1451|-47758
+Cachoeira|o|2157|-13044|-42350
+Cachoeirinha|o|2431|-21061|-46289
+Cachoeira Comprida|o|2532|-20691|-42273
+Cachoeira do Mel|o|2085|-14203|-40734
+Sítio Cachoeira 1|o|1341|-7351|-35210
+Cachoeira|o|3002|-20172|-45096
+Condomínio Cachoeira das Pedras|o|3002|-20218|-44935
+Cachoeira|o|2531|-19272|-43093
+Cachoeira do Tenente|o|2531|-19199|-42831
+Cachoeira|o|4058|-25651|-51171
+Cachoeira do Funil|o|3240|-22116|-43559
+Sítio Cachoeira|o|2478|-20238|-46996
+Cachoeirinha|o|2758|-21259|-44668
+Cachoeira|o|1665|-10001|-36725
+Cachoeirinha|o|2477|-22492|-45343
+Bairro Cachoeirinha|o|3752|-24063|-48320
+Cachoeira|o|1287|-7225|-37118
+Cachoeirinha|o|2013|-13791|-39698
+Cachoeira Dantas|o|1580|-9005|-36352
+Cachimbo|o|897|-6990|-39685
+Cachimbo I|o|897|-6988|-39683
+Cachoeira|o|952|-4075|-39420
+Cachoeirinha|o|2836|-20532|-44468
+Cachoeira Nossa Senhora Aparecida|o|2538|-16960|-42283
+Cachoeira Grande|o|1886|-15046|-40279
+Assentamento Cachoeirinha|o|3059|-18981|-41623
+Cachoeira dos Amorins|o|2470|-20350|-44352
+Cachoeirinha|o|2470|-20442|-44387
+Cachoeira|o|2305|-20321|-42964
+Cachimbos|o|2476|-18490|-43650
+Cachoeirinha|o|2436|-19774|-44953
+Fazenda Cachoeira dos Pássaros|o|2832|-20404|-44208
+Cachoeira|o|2480|-21466|-43018
+Cachoeira de Baixo|o|1463|-6505|-38253
+Cachoeira de Baixo 1|o|1463|-6513|-38248
+Sítio Cachoeira do Gama 1|o|1359|-7122|-35801
+Cachoeira II|o|3076|-15325|-42252
+Cachoeirinha|o|2985|-19654|-44549
+Cachoeira dos Reis|o|2338|-19018|-42759
+Cachoeira Feia|o|4500|-28437|-49212
+Cachoeira dos Camargos|o|2814|-20207|-45246
+Cachoeira dos Lemos|o|2814|-20319|-45272
+Cachoeira dos Paivas|o|2814|-20216|-45152
+Cachoeira dos Pereira|o|2814|-20288|-45316
+Cachoeira|o|2910|-21232|-43578
+Cachoeiras|o|696|-6938|-41307
+Cachoeira dos Costas|o|2374|-18547|-42694
+Assentamento Cachoeira|o|1428|-6814|-37345
+Cachoeira|o|1820|-10444|-37347
+Sítio Cachoeira de Dentro|o|1285|-7066|-37188
+Cachoeira|o|2709|-22414|-45185
+Cachoeirinha|o|2393|-19110|-43250
+Sítio Cachoeira|o|1422|-6768|-38015
+Cachoeirinha|o|2798|-19361|-43229

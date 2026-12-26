@@ -1,0 +1,159 @@
+Panamá|b|5122|-20439|-54672|18196
+Panamericano|b|949|-3756|-38565|8580
+Panorama|b|4030|-25543|-54545|15742
+Panorama|b|3067|-18956|-48342|7421
+Pantanal|b|4398|-27609|-48519|7599
+Panazzolo|b|4701|-29181|-51177|7795
+Jardim Panorama|b|2600|-19465|-42547|8707
+Vila Panorama|b|4290|-24762|-53732|9240
+Jardim Panorâmico|b|2804|-18592|-46488|6515
+Jardim Pancera|b|4290|-24743|-53753|6110
+JARDIM PANORAMA|b|1509|-8267|-35989|4193
+Pântano do Sul|b|4398|-27772|-48513|3534
+Pantanal|b|303|69|-51040|2294
+Panaquatira|b|633|-2494|-44044|2291
+Pantanal|b|108|-7268|-64790|3694
+Jardim Panorama|b|3352|-22864|-48460|2063
+Jardim Panorâmico|b|4451|-27802|-50288|1735
+Jardim Panorâmico|b|4823|-29615|-51180|3326
+Panair|b|16|-8747|-63916|1108
+Panazzolo|b|4598|-27002|-51170|2115
+Jardim Panorama|b|5184|-9913|-56072|1918
+Jardim Panorama|b|3936|-24396|-53501|1789
+Pantanal|b|2309|-19956|-43962|403
+Pancó|b|1539|-7862|-34912|1094
+Jardim Panorama|b|5201|-16106|-57697|1168
+Panorama|b|4864|-29669|-51468|1183
+Panorâmico|b|4130|-25307|-54103|911
+Panorama|b|3260|-22417|-42979|583
+Panorama|b|5267|-14421|-54054|922
+Pantanal|b|72|-10651|-68498|1049
+Panosso|b|4779|-27369|-53390|684
+Panorama|b|2388|-20745|-42037|691
+Panorâmico|b|4897|-29892|-50242|590
+Panorama|b|4096|-25414|-52408|644
+Jardim Panorâmico|b|4209|-25776|-53540|728
+Panorâmico|b|4622|-28858|-51271|803
+Panorama|b|4728|-30995|-52053|886
+Panorama|b|128|-2836|-58215|531
+Panorama|b|4506|-26845|-52984|357
+Parque Panorama|b|5280|-15838|-54406|84
+Panorâmica|d|2743|-16370|-43998
+Panambi|d|5134|-22116|-54694
+Pandeiros|d|2642|-15501|-44760
+Pântano de Santa Cruz|d|2455|-18559|-46816
+Panacuí|d|996|-3224|-40417
+Pana|d|5157|-21609|-53862
+Pangaré|d|4205|-25921|-49483
+Pântano|d|2517|-22385|-46029
+Panelinhas|d|2731|-14725|-44340
+Panacauera I|p|204|-1794|-49128
+Panan|p|1065|-3238|-39392
+Panon I|p|1076|-5444|-36895
+Panon II|p|1076|-5426|-36889
+Panelinha|p|209|-5395|-50113
+Panelas|p|599|-5406|-44514
+Panorama|n|66|-9946|-67773
+Panambi|p|1961|-10951|-46266
+Panambizinho|i|5134|-22123|-54674
+Panelas|p|1955|-10521|-38147
+Panacauera|q|151|-1732|-48893
+Pantanal|n|3611|-22287|-46938
+Residencial Panorâmico|n|5410|-14775|-47349
+Panati|p|1155|-6381|-38228
+Pangaykeren|i|21|-11637|-60438
+Jardim Panorama|n|3363|-23067|-45718
+Pantanal 2|i|475|-5705|-45326
+Pancada|q|234|-1070|-56044
+Pancada Erepecuru|q|234|-1773|-55855
+Jardim Panorama|n|3622|-22950|-47288
+Sítio Panelas|p|1427|-7287|-38328
+Panorama|i|99|-6255|-61810
+Povoado Panela|q|541|-3340|-44309
+Panorama|p|5287|-15270|-58040
+Panomarama III|i|112|-6252|-61736
+Panorama|i|112|-6258|-61739
+Panorama II|i|112|-6257|-61733
+Pana Pana / Makaloanaa|i|125|1679|-69155
+Pana-Pana|i|125|1198|-69155
+Pancada|q|232|-1064|-56042
+Pancada 2|q|232|-1063|-56043
+Pancada 3|q|232|-1033|-56055
+Panelinha I|p|2731|-14711|-44324
+Chácaras Panorama|n|3790|-23247|-46196
+Pantojo|n|3586|-23535|-47216
+Pantaleão (Urbanos)|i|80|-3587|-59135
+Panam|i|980|-2948|-39823
+Pana|i|980|-2957|-39821
+Jardim Panorama|n|3684|-22724|-46908
+Pankararu 2|i|1589|-8968|-38362
+Panelada|q|589|-3296|-45222
+Panzap|i|8|-11509|-60559
+Panzyrey|i|8|-11357|-60556
+Panela 1|i|1496|-8546|-39332
+Panela 2|i|1496|-8543|-39339
+Pantanalzinho|q|5272|-16267|-56647
+Pancada Grande|q|2004|-14275|-39099
+Jardim Panorama|n|3693|-23768|-47659
+Pankararu|i|1631|-9102|-38196
+Panelão|i|1896|-15281|-39620
+Panamirim|q|595|-3840|-44171
+Pantanal|i|544|-5502|-45547
+Panorama|l|882|-5101|-42646
+Panorama|i|5202|-14469|-53370
+Pankaiwka|i|1555|-9279|-38177
+Pankara Brigida|i|1577|-8514|-39579
+Jardim Pankara|i|1507|-8432|-38734
+Panela d'Água|i|1507|-8477|-38659
+Nova Pankararé|i|2159|-8900|-38720
+Pantanal|n|1054|-3685|-39240
+Pankaru|i|2095|-12186|-43238
+Panelas|q|2331|-15251|-44956
+Pangakigi (Caramujo)|i|5226|-12785|-52985
+Nova Pantano|a|2630|-19296|-49524
+Panambi / Lagoa Rica|i|5133|-21982|-54638
+Panema|a|1946|-12543|-38382
+Novo Panorama|n|5220|-15592|-57822
+Panang|i|5294|-10879|-61425
+Pandarawej|i|5294|-10669|-60776
+Panjirawã|i|5294|-10568|-60819
+Panelas|a|1565|-8711|-40178
+Pancada do Camaipi|a|304|173|-51629
+Pântano|o|2857|-22310|-45992
+Panarica|l|141|-1371|-61880
+Pantaneira Campinas|o|2201|-11660|-39144
+Vila Pandoca|o|506|-3980|-43407
+Panorama|l|2892|-21301|-43191
+Panan I|o|1065|-3235|-39386
+Panan II|o|1065|-3233|-39385
+Panan III|o|1065|-3238|-39381
+Panan IV|o|1065|-3238|-39381
+Pantanal|o|613|-4545|-46081
+Fazenda Pantanal II|u|5386|-18647|-52676
+Fazenda Panelas|o|1919|-12304|-38456
+Pantanal|o|2086|-10528|-39562
+Panema|o|2189|-12530|-38433
+Pântano|o|2271|-22106|-46450
+Panelas|o|3119|-20355|-40637
+Panela Furada|o|665|-4044|-45390
+Comunidade Pantoja|o|206|-2484|-47661
+Panorama|o|3699|-22991|-46362
+Panelas de Baixo|o|1015|-4542|-38526
+Panambi|o|2344|-15796|-46469
+Panelão|o|2362|-21695|-46352
+Panorama|o|3156|-19316|-40360
+Pantanal de Areia|o|164|-4067|-56284
+Panelas|o|3603|-24356|-47497
+Pangauá de Cima|o|1518|-7988|-35677
+Pancadão|o|2050|-14170|-42229
+Pântano|o|2466|-20839|-45531
+Pântano dos Teodoros|o|2517|-22446|-46064
+Panorama|o|3198|-22137|-42504
+Panela Furada|o|549|-4569|-45014
+Sítio Panasco de Baixo|o|1315|-7293|-37059
+Bairro do Pântano|o|3882|-22786|-46693
+Panaty|o|1409|-6566|-38017
+Sítio Panelas|o|1247|-7721|-36079
+Panela|o|804|-4684|-42133
+Pancadinha|o|1836|-14734|-39663
+Pangarito|o|2277|-21016|-42158

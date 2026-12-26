@@ -1,0 +1,62 @@
+Jangurussu|b|949|-3844|-38514|70651
+Janga|b|1586|-7935|-34829|47765
+Jandaiguaba|b|934|-3721|-38693|5765
+Parque do Janga|b|1586|-7941|-34842|5748
+São Januário|b|1293|-7208|-35933|2646
+Januária|b|4573|-29093|-49638|3951
+São Januário|b|4355|-28303|-49150|734
+Janua Coeli|d|182|-1964|-49392
+Jansen|d|4768|-29135|-51373
+Janauacá|d|91|-3527|-60231
+Jandrangoeira|d|968|-5485|-40212
+Jangada do Sul|d|4034|-26376|-51255
+Jangada|d|3960|-24012|-53527
+Januário|p|2973|-21237|-44374
+Comunidade do Janauari|p|101|-3215|-60034
+Bairro Jangaí|p|4080|-24368|-49650
+Comunidade do Janauacá|p|91|-3566|-60293
+Vila Janari|p|201|-4137|-49419
+Janeiro|p|963|-3950|-40901
+Januncio Afonso|p|1141|-6185|-37130
+Vila do Janauacá|p|110|-3362|-60209
+Nova Jangada|p|5237|-15180|-56519
+Sítio de Janoca|q|1874|-13148|-43389
+Jandia|i|125|557|-69931
+Jandu Cachoeira|i|125|1506|-68712
+Sítio Jandu|i|125|28|-67278
+Janeiro|q|662|-3188|-45022
+Jandinópolis|p|4097|-22956|-50664
+Janaubeira|q|611|-2130|-45125
+Jangada|q|2189|-12506|-38479
+Jandaira|i|87|-4579|-59403
+Januária|i|483|-3646|-45473
+Janela|i|107|-4278|-67393
+Januária Kalankó|i|1650|-9176|-37893
+Janã|q|453|-2341|-44599
+São Januário|n|3500|-24793|-47622
+Janyrapory|i|297|1148|-52671
+Jandiritiuá|q|534|-2100|-44611
+Jangada|q|1914|-12129|-37943
+Sítio São Januário|o|1293|-7203|-35935
+Jandiaguara|o|151|-1679|-48788
+Sítio Januário - Usina Sítio Feliciano|o|1543|-8377|-35104
+Jandaíra|o|1065|-3222|-39447
+Fazenda Janaina|o|1919|-12256|-38397
+Jandoim|o|2079|-12417|-38209
+Lagoa do Januário|o|1908|-10731|-39533
+Jangada|o|658|-2201|-45352
+Sítio Jangada|o|1381|-7345|-35099
+Sítio Jangada 1|o|1381|-7332|-35088
+Januários|o|2595|-19567|-42082
+Fazenda Januária|o|2216|-11536|-38999
+Januária|o|2216|-11542|-39008
+Janico|o|2190|-12737|-39156
+Janary 2|o|309|1282|-50979
+Sítio Januário|o|1484|-8148|-37997
+Janaína|o|2195|-14505|-43124
+Januarinha|o|2248|-19109|-42507
+Januária|o|2248|-19110|-42492
+Jan Agropecuária|o|410|-10013|-49900
+Jangada|o|1689|-9720|-36994
+Jangada|o|1948|-12947|-39170
+Jandaia|o|3504|-19909|-50343

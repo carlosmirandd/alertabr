@@ -1,0 +1,71 @@
+Aglomerado Rural Lami|p|4931|-30209|-51061
+Aglomerado Rural Taim|p|4949|-32267|-52558
+Aglomerado Rural Guaíba|p|4793|-30146|-51444
+Aglomerado Fortaleza|p|4864|-29760|-51585
+Aglomerado Rural Rua Nova|p|4864|-29814|-51457
+Aglomerado Rural Vendinha|p|4864|-29819|-51472
+Aglomerado Rural Triunfo|p|5275|-16007|-59571
+Aglomerado Rural Ação|p|977|-3749|-39449
+Aglomerado Rural Mulungu|p|977|-3741|-39589
+Aglomerado Rural Serra Brava|p|999|-7257|-38799
+Aglomerado Rural Alto Alegre|p|980|-2945|-39809
+Aglomerado Rural Patos I|p|980|-3006|-39749
+Aglomerado Rural Boa Vista|p|5068|-29857|-51482
+Aglomerado Surara|p|84|-4137|-61584
+Aglomerado Rural Paraíso do Manso|p|5210|-14793|-55697
+Aglomerado Rural Ponte de Arame|p|4663|-30254|-52023
+Aglomerado Várzea da Palha|p|1072|-4178|-40467
+Aglomerado Rural Praia do Pontal|p|4631|-32333|-52830
+Aglomerado Magro|p|761|-6614|-41817
+Aglomerado Poços de Baixo|p|1457|-7243|-37202
+Aglomerado Alecrim|p|754|-6946|-40440
+Aglomerado Cacimba do Marco|p|754|-6959|-40482
+Aglomerado Rural Espraiado|p|4847|-29718|-50202
+Aglomerado Rural Ribeirão|p|4847|-29754|-50157
+Aglomerado Rural Vila Arroio Guimarães|p|4695|-29764|-50322
+Aglomerado Rural Assentamento Novo Horizonte|p|5212|-14357|-51021
+Aglomerado Urbano Esquina Tucunduva|p|5069|-27641|-54407
+Aglomerado 1|p|4844|-29145|-56070
+Aglomerado Rural Votouro|p|4770|-27408|-52654
+Aglomerado União HortiFrut|o|5569|-16016|-48173
+Aglomerado Buriti|o|3067|-18806|-48249
+Aglomerado Trilha da Chapada|o|5219|-15517|-56012
+Aglomerado Fazendinha|o|5316|-15567|-56166
+Aglomerado Rural Falabretti|l|5259|-13813|-56188
+Aglomerado Rural Granja Farias|u|5259|-14017|-56095
+Aglomerado 1|a|3918|-23181|-52373
+Aglomerado 2|a|3918|-23116|-52286
+Aglomerado Rural Fazenda Tucano|u|5204|-15229|-54760
+Aglomerado A|o|11|-10960|-61997
+Aglomerado B|o|11|-10968|-61995
+Aglomerado C|o|11|-10966|-61991
+Aglomerado Rural Fazenda Tucunaré|u|5304|-13473|-58907
+Aglomerado Vila Progresso|o|5281|-15528|-54210
+Aglomerado Linha 21|o|3|-11376|-61146
+Aglomerado Jataí|o|3069|-16342|-46691
+Aglomerado Ilha da Pescada|l|132|-2561|-67296
+Aglomerado Fazendas|o|5198|-15631|-52693
+Aglomerado RO - 383|o|19|-11727|-61708
+Aglomerado Gleba|o|5184|-9884|-56056
+Aglomerado na Estrada Municipal IBG-464|o|3491|-21810|-48866
+Aglomerado Linha São Roque|o|4598|-27046|-51092
+Aglomerado 1|a|3938|-23107|-52113
+Aglomerado Linha 108|o|15|-11694|-60548
+Aglomerado Aldeia da Cris|o|5216|-10654|-51534
+Aglomerado Divisa|o|5229|-10042|-55028
+Aglomerado da Estrada Paraíso|o|2860|-19288|-48590
+Aglomerado Rural Safira|l|4815|-27174|-53236
+Aglomerado Projeto Casulo|o|5280|-15828|-54429
+Aglomerado Rural Casulo|l|5288|-11952|-55316
+Aglomerado Centro Norte|o|5253|-9953|-58028
+Aglomerado Rural Fazenda Açucena|o|1880|-13128|-39859
+Aglomerado 01|o|39|-10035|-63359
+Aglomerado Massangana|o|39|-10036|-63335
+Aglomerado Rural Povoado Cariri|o|2083|-12928|-39728
+Aglomerado Lago Grande|o|5300|-10008|-50303
+Aglomerado Manga|o|5188|-14490|-56477
+Aglomerado Sítio Araújo|o|3831|-22831|-49831
+Aglomerado Ponte de Fernandópolis|o|5298|-15013|-57722
+Aglomerado Rio Uru - Central|o|5426|-15757|-49879
+Aglomerado Rural Rio das Formigas I|o|4351|-26713|-52374
+Aglomerado Rural Rio das Formigas II|o|4351|-26713|-52368

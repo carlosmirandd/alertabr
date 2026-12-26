@@ -1,0 +1,72 @@
+Almerinda|b|3247|-22839|-43003|10626
+Almir Gabriel|b|219|-1382|-48304|9989
+Almirante Tamandaré|b|5150|-19019|-57610|2341
+Nova Almeida Centro|b|3166|-20054|-40195|457
+Nova Almeida|b|2851|-20414|-42898|591
+Almoxarifado|b|3989|-26413|-52359|894
+Almira Silva|b|817|-2969|-41772|246
+Almeida Monchão Dourado|b|5280|-15836|-54377|208
+Almeida|b|4586|-27300|-49806|239
+Almada|b|3888|-23362|-44885|93
+Nova Almeida|d|3166|-20155|-40185
+Almoço|d|174|-1275|-46937
+Almofala|d|980|-2940|-39827
+Almeida|d|2634|-19435|-43851
+Almécegas|p|893|-2903|-40048
+Lagoa das Almécegas|p|1065|-3335|-39197
+Almeida|p|510|-5901|-44142
+Almas|p|2178|-12646|-45088
+Almas Sozinhas|p|652|-4226|-43930
+Almas|p|927|-3847|-40413
+Almécegas|p|684|-8012|-44999
+Nova Almacega|p|2005|-13015|-40960
+Almas|p|1183|-6257|-38041
+Almescla|i|460|-5316|-46699
+Vila das Almas|q|486|-3778|-42823
+Vila das Almas|q|488|-3853|-42794
+Almeidas|q|5548|-16690|-48256
+Almeida|q|2084|-10620|-40904
+Almeidas|q|5565|-16738|-48493
+Almécegas|o|5569|-15539|-48172
+Almirante do Rio Verde|a|2137|-16605|-39101
+Almas|q|3090|-16799|-42337
+Almerindonópolis|n|5367|-18497|-49687
+Fazenda Almas|a|2009|-10874|-42246
+Almeidas|o|2445|-20639|-43727
+Alma Arruda|a|50|-9664|-61908
+Almécegas I|o|893|-2908|-40046
+Almécegas II|o|893|-2901|-40052
+Almécegas III|o|893|-2899|-40048
+Almécegas IV|o|893|-2898|-40050
+Almécegas V|o|893|-2897|-40052
+Almécegas VI|o|893|-2918|-40055
+Sítio Almas|o|1289|-6840|-38436
+Almecegas|a|820|-5230|-42428
+Vila das Almas|o|2655|-18006|-45873
+Almeida|o|661|-3520|-44089
+Almoço|o|2064|-12978|-42544
+Almorreimas|o|2340|-20179|-44167
+Alto Nova Almeida|o|3119|-20304|-40837
+Nova Almeida|o|3119|-20394|-40804
+Sítio Almas|o|1005|-5852|-39901
+Sítio Almas|o|1681|-9745|-36792
+Fazenda Almeida Prado|o|3788|-20325|-51004
+Almas|o|919|-3138|-40198
+Almas I|o|919|-3131|-40213
+Almas|o|2781|-22329|-46397
+Almeida|o|1740|-9159|-35705
+Sítio Almeida|o|1345|-7136|-35914
+Sítio Almeida 1|o|1345|-7141|-35921
+Almécegas|o|2450|-16471|-44303
+Almeidas|o|2744|-22375|-46538
+Almas|o|974|-4089|-39814
+Almas I|o|974|-4086|-39817
+Almécegas|o|715|-8146|-43083
+Alto Nova Almeida|o|3142|-20391|-40847
+Almeida|o|355|-11887|-46789
+Sítio Almas|o|1000|-3587|-40474
+Almeida|o|2007|-14208|-39957
+Os Almeidas|o|2007|-14208|-39956
+Almeidas|o|2808|-18371|-42818
+Bairro dos Almeida|o|3877|-23278|-48227
+Almoço|o|447|-8384|-48123

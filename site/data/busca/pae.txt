@@ -1,0 +1,9 @@
+Pae Cará|b|3478|-23949|-46292|32592
+Paes Leme|b|4422|-28245|-48680|2561
+Paes de Carvalho|b|256|-758|-48532|2946
+Paese Novo|b|4622|-28862|-51276|848
+Paes|p|618|-2939|-43148
+Bairro dos Paes|n|3492|-23687|-47235
+Bairro dos Paes|n|3467|-24148|-48623
+Paes Leme|o|3218|-22612|-43649
+Bairro dos Paes|o|3689|-23110|-47927

@@ -1,0 +1,38 @@
+Bola Branca|b|1060|-4948|-40546|689
+Bolívia|b|72|-10660|-68504|553
+Bolívia|b|5194|-14451|-56849|199
+Bolívia|b|5289|-14496|-56998|43
+Bolso|d|4972|-30268|-54196
+Sítio Bola 1|p|1483|-8378|-36467
+Bolandeira|p|1838|-12395|-38728
+Bolandeira|p|528|-5395|-44096
+Vila Bolsão|p|5484|-15156|-49495
+Bola|p|1454|-6511|-35598
+Bolos|q|611|-2412|-45369
+Bola|i|95|-6679|-70031
+Bola Terra Nova|i|95|-6674|-70033
+Bola Verde|n|2216|-11491|-38979
+Bolonha|q|494|-3355|-44948
+Bolsa da Candiota|q|4913|-31732|-53585
+Sítio Bola 2|o|1483|-8370|-36472
+Bolandeira|o|156|-1752|-54714
+Bolandeira|o|966|-6266|-38609
+Bolandeira|o|1065|-3454|-39275
+Bolero|o|613|-4069|-45736
+Lagoa da Bolacha|o|918|-4307|-38005
+Lagoa da Bolacha I|o|918|-4306|-37995
+Lagoa da Bolacha II|o|918|-4311|-37998
+Bolivar|o|1743|-10028|-36505
+Bolandeira|o|904|-4363|-38831
+Bolandeira I|o|904|-4536|-38657
+Bolas|o|1015|-4508|-38486
+Bolas I|o|1015|-4518|-38466
+Bolera|o|2310|-19247|-42433
+Bolachinha|o|1989|-14641|-39990
+Bolívia|o|1858|-11990|-40212
+Bolívia|o|2037|-13227|-39124
+Bolandeira|o|2169|-15384|-39073
+Sítio Bolas|o|1334|-7437|-35725
+Bolívia|o|796|-5583|-42658
+Sítio Bola|o|1707|-9581|-37305
+Sítio Bola 2|o|1707|-9577|-37308

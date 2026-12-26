@@ -1,0 +1,48 @@
+Antares|b|1696|-9576|-35737|25454
+Antártica|b|3726|-24006|-46459|14385
+Antares|b|4102|-23318|-51124|11550
+Santo Antão|b|4648|-29192|-51496|2087
+Vila Antártica|b|3352|-22872|-48457|1152
+Antão|b|1064|-3727|-41001|904
+Santo Antão|b|4747|-29239|-51882|1136
+Antas|b|4474|-27095|-53387|1213
+Santo Antão|b|4730|-28656|-53621|347
+Antar Ville|b|2851|-20408|-42887|107
+Santo Antão|d|4970|-29657|-53847
+Anta Gorda|d|4598|-26946|-51239
+Anta|d|3254|-22039|-42990
+Antari|d|1863|-12161|-42024
+Fazenda Antas|p|2177|-12461|-39213
+Lagoa da Anta|p|1852|-11103|-39062
+Antas|p|1739|-9571|-37346
+Anta|p|588|-2907|-45326
+Antas|p|1395|-7165|-35914
+Antas|p|1788|-10718|-37323
+Condomínio da Anta|n|3077|-21592|-45393
+Anta Gorda - Córrego Buriti|n|5381|-17843|-47642
+Sítio Antas do Sono|p|1448|-7172|-35230
+Anta Magra|p|3327|-24493|-49041
+Anta|i|460|-4944|-46543
+Antas dos Limas|q|910|-7006|-38914
+Antas 1|o|1509|-8211|-35906
+Antas 2|o|1509|-8211|-35903
+Anta Gorda - Córrego da Prata|o|5381|-17796|-47592
+Lagoa das Antas Muarama|o|183|-6587|-49711
+Fazenda Antas|o|2153|-10754|-38395
+Anta dos Anjos|o|1440|-7151|-35206
+Lagoa das Antas 2|o|2036|-10329|-40099
+Lagoa das Antas Um|o|2036|-10319|-40117
+Anta Gorda|o|4515|-26330|-51246
+Sítio Antas|o|1739|-9592|-37336
+Antas do Raso|o|2118|-10675|-37936
+Anta Gorda|o|4212|-24677|-50843
+Anta Magra|o|4212|-24675|-50875
+Lagoa da Anta 1|o|2133|-14577|-40528
+Antas|o|3884|-21414|-51563
+Sítio Antas|o|1395|-7168|-35927
+Sítio Antas 2|o|1395|-7160|-35926
+Sítio Antas 3|o|1395|-7167|-35921
+Sítio Antas 4|o|1395|-7171|-35921
+Anta Gorda|o|1906|-14380|-42883
+Sítio Anta do Sono|o|1448|-7176|-35226
+Anta|o|459|-1585|-45926

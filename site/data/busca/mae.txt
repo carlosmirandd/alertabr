@@ -1,0 +1,44 @@
+Mãe Luíza|b|1163|-5794|-35188|12295
+Mãe Preta|b|3759|-22374|-47543|11461
+Mãe de Deus|b|2558|-18864|-41972|1557
+Setor Mãe Bela|b|5514|-14076|-46346|3045
+Mãe Luzia|b|4385|-28704|-49470|730
+Maestra|b|4701|-29114|-51194|297
+Mãe Rainha|b|1556|-7857|-35599|451
+Mãe dos Homens|b|3353|-22900|-46619|206
+Mãe Maria|b|3416|-23909|-46466|7
+Mãe dos Homens|d|3001|-18129|-42591
+Mãe D'Água|d|987|-7654|-39095
+Recanto Maestro|d|4994|-29688|-53521
+Bairro Mãe dos Homens|n|3353|-22869|-46622
+Sítio Mãe Joana|p|1322|-7454|-35763
+Comunidade Mãe Rainha|p|3261|-22041|-42187
+Mãe Cue|q|234|-1445|-56777
+Mae Txanayá|i|59|-8392|-70483
+Mãe Rosa|i|1496|-8496|-39446
+Mãe Maria|i|5207|-13711|-51983
+Mãe Terra|i|5153|-20225|-56276
+Mãe Maria / Hopryre|i|172|-5191|-49012
+Mae Xeni|i|79|-4683|-70266
+Vila da Mãe d'Água.|q|1305|-7017|-37987
+Mãe D’Água|q|1305|-7020|-37980
+Assentamento Mãe Maria|i|5303|-11601|-51588
+Mãe d'Água|n|2965|-19845|-43322
+Mãe Punara|q|2159|-8845|-38769
+Mãe Bena / Mãe Bina|i|60|-9328|-71905
+Santa Mãe de Deus|i|5227|-15381|-52983
+Lagoa Mãe Luzia|o|4329|-28871|-49325
+Mãe D'Água|o|1452|-6814|-38204
+Assentamento Mãe Rainha|o|1289|-6977|-38520
+Mãe Luiza|o|966|-6272|-38787
+Mãe Luzia|l|4483|-28701|-49476
+Mãe Cosma I|o|980|-2996|-39888
+Mãe Cosma II|o|980|-3000|-39891
+Mãe d'Água 1|o|1305|-7019|-37980
+Mãe d'Água 2|o|1305|-7011|-37988
+Vila da Mãe Dagua|o|1305|-7021|-37988
+Mãe Rosa|o|573|-3439|-43937
+Mãe de Deus|o|1517|-8407|-35562
+Mãe Maria|o|2563|-20549|-42919
+Mãe Peregrina|o|4330|-28227|-49018
+Mãe D''Água|o|806|-6414|-41914

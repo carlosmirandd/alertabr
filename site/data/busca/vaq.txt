@@ -1,0 +1,18 @@
+Vaquejador|q|830|-4345|-42001
+Vaqueta|q|2956|-15938|-44846
+Vaquejador|q|2124|-12986|-41808
+Lagoa dos Vaqueiros|o|1860|-10934|-43623
+Vaquetal|o|1840|-14646|-41175
+Assentamento Vaqueirinho|o|594|-3869|-45128
+Vaqueador|o|703|-3262|-41707
+Vaquejador|o|715|-8126|-42961
+Vaqueijador|o|927|-4055|-40473
+Vaquejada|o|1942|-12247|-44461
+Vaquejador|o|1651|-9709|-36257
+Vaquejador|o|558|-3424|-42270
+Vaqueta|o|756|-9862|-45406
+Fazenda Vaqueta|o|2248|-19133|-42563
+Assentamento Vaquejador|o|820|-5270|-42594
+Vaquejador II|o|820|-5271|-42587
+Vaquejador|o|863|-7497|-42604
+Vaquejador|o|2537|-19476|-44553

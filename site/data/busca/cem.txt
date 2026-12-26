@@ -1,0 +1,6 @@
+Vila CEMIG|b|2309|-19995|-43992|5089
+Cemitério|b|785|-2888|-41668|878
+Cemoaba|d|1066|-3465|-39421
+Cemitério do Peixe|l|2435|-18662|-43824
+Cembalzinho|o|512|-4103|-44356
+Cemoaba II|o|1066|-3469|-39394

@@ -1,0 +1,307 @@
+Malvinas|b|1293|-7236|-35925|27526
+Malaquias Cardoso|b|1607|-7947|-36196|16310
+Malaquias|b|1495|-8292|-35033|9716
+Malvinas|b|3211|-22359|-41787|9088
+Malhado|b|1990|-14783|-39048|8424
+Malhada da Areia|b|2044|-9445|-40504|4895
+Malvinas|b|913|-7306|-39275|5755
+Malhada do Meio|b|1607|-7922|-36241|4347
+Jardim Maluche|b|4358|-27110|-48934|3596
+Vila Maloca|b|2309|-19880|-43953|528
+Malota|b|3560|-23215|-46907|786
+Malva|b|826|-7087|-41472|1002
+Malvinas|b|2851|-20419|-42897|939
+Parque Malwee|b|4444|-26498|-49135|443
+Malheiros|b|4730|-28643|-53623|561
+Malvinas|b|3182|-22554|-44115|329
+Mala e Cuia|b|2309|-19949|-43935|45
+Malhador|d|1994|-12118|-39883
+Malhada Grande|d|1050|-4072|-40314
+Malhada Grande|d|2173|-10754|-44254
+Malhada|d|1046|-6646|-39959
+Malhada Barreiras Queimadas|p|1509|-8059|-36065
+Malhada de Pedra|p|1509|-8247|-35916
+Malvinas|q|2162|-12849|-38460
+Malhada|p|941|-7118|-39405
+Malhada Grande|p|2120|-9465|-38125
+Malhada do Juá|p|1622|-7958|-38199
+Malhada do Alto|p|2201|-11654|-39114
+Vila do Malacacheta|p|184|-1123|-47110
+Malhador|p|1929|-11565|-39330
+Malhada Grande|p|1953|-10556|-39115
+Malhada I|p|966|-6506|-38654
+Malhada 2|p|1494|-8412|-37159
+Maloca|q|1754|-10910|-37059
+Malhada do Meio|p|745|-3794|-42051
+Malhada Vermelha|p|2040|-9910|-38318
+Malhada Grande|p|808|-6701|-42100
+Maluda 2|p|1681|-9749|-36828
+Malhador|p|2150|-11846|-39291
+Chácara Maltoni|n|3560|-23128|-46872
+Malhada da Onça|p|1743|-9908|-36574
+Malhada da Areia|p|632|-6605|-43705
+Malhada de Areia|p|2149|-11598|-45024
+Malhada Grande|p|2216|-11526|-38996
+Sítio Malhadinha 1|p|1514|-8187|-35469
+Malhada Inga|p|715|-8006|-43009
+Malhadinha|p|1858|-12028|-40028
+Malhadinha|p|1518|-7959|-35694
+Malemba|p|1965|-9316|-38262
+Malhada das Areias|p|1845|-10340|-38293
+Malhada do Muro|p|1831|-11876|-38785
+Malhada Bonita|p|3064|-16383|-44907
+Malhadinha|p|1113|-6233|-35306
+Malhadinha|p|1832|-13413|-42124
+Malhada Nova|p|2062|-12104|-40146
+Malhada Vermelha|p|1098|-6192|-36147
+Malhada da Areia|p|1644|-8013|-38904
+Malhadinha|p|1920|-13214|-42428
+Malú|p|5199|-12430|-51751
+Malhada de Areia|p|712|-3830|-42600
+Malhada Redonda|p|864|-6897|-41451
+Malhada|p|1310|-6893|-35498
+Malhada|q|1969|-14325|-42978
+Malhada dos Bois|p|688|-5846|-42461
+Malhadinha de Dentro|q|2034|-11228|-40573
+Malvinas|q|902|-3969|-38512
+Sítio Malhada Bonita|p|1410|-6699|-38662
+Malhada Vermelha|p|1224|-5783|-37912
+Malhada da Ema 1|p|1542|-7684|-37390
+Malhada alta|p|671|-7240|-40802
+Malhada das Candeias|p|681|-6682|-42522
+Malhadinha|p|681|-6528|-42509
+Malhada Vermelha|p|750|-6437|-42262
+Malhada da Roça|p|1424|-7303|-36388
+Maloca Cidade|i|112|-5560|-60802
+Maloca dos Baetas|i|112|-6192|-62186
+Maloca Anchieta|i|125|577|-69866
+Maloca Bela Vista|i|125|240|-69754
+Maloca Floresta|i|125|222|-69608
+Maloca Fátima|i|125|142|-69608
+Maloca Iauaretê Ponta|i|125|1087|-69363
+Maloca Maracajá|i|125|222|-69671
+Maloca Piraiba Poco|i|125|203|-69486
+Maloca Santa Cruz do Inambu|i|125|535|-70037
+Maloca Santa Luzia|i|125|614|-69355
+Maloca Santa Marta|i|125|563|-69615
+Maloca Santa Rosa|i|125|268|-69882
+Maloca São Domingos|i|125|259|-69849
+Maloca São Francisco|i|125|226|-69653
+Maloca São Gabriel|i|125|723|-69497
+Maloca São José 1|i|125|220|-69616
+Maloca São José 2|i|125|224|-69613
+Maloca São João|i|125|227|-69723
+Maloca São Miguel|i|125|538|-70004
+Maloca São Paulo 3|i|125|267|-69870
+Maloca São Sebastião|i|125|275|-69764
+Maloca Uirapixuna|i|125|585|-69816
+Malhada|p|696|-6933|-41362
+Malhada|q|1892|-13744|-42328
+Malhadinha|n|2147|-9897|-42296
+Malocão|i|87|-5126|-59389
+São Malaquias|q|589|-3135|-45308
+Malhada Vermelha|i|1528|-8491|-38531
+Malhador|i|1641|-8551|-37312
+Malhada do Meio|q|2173|-10723|-44260
+Maloquinha do Rio Cabitutu|i|210|-6502|-57707
+Maloquinha do Rio das Tropas|i|210|-6569|-57436
+Malhada|q|563|-3063|-45107
+Malhada 1|q|861|-8239|-42307
+Malhada|q|861|-8353|-42242
+Malai Manso|n|5210|-14943|-55784
+Malhadinha|q|2697|-14634|-43935
+Malhada Redonda|q|1035|-7475|-39184
+Maloca Saúde|i|81|1761|-63927
+Maloquinha Buriti|i|81|1518|-62823
+Malhada da Onça|i|1006|-4829|-40051
+Malhada|q|675|-6633|-42860
+Maloca do Cabeça|i|136|3561|-62346
+Maloca Santiago 2|i|79|-4418|-70158
+Maloca do Marubo|i|79|-4397|-70167
+Malhadalta de Adão|q|573|-3481|-43917
+Malhada Nova|n|2123|-10097|-38050
+Malvinas|q|1866|-11747|-41825
+Malalahá|i|123|-35|-64371
+Maloca|i|62|-9274|-69902
+Malhada dos Bois|q|1484|-8221|-38014
+Malhadinha|q|1484|-8210|-38009
+Malhada Branca|q|3090|-16733|-42413
+Malhada|q|1964|-11548|-42798
+Malhada|q|590|-2506|-44983
+Malhada dos Pretos|q|590|-2504|-44980
+Malhada Vermelha|q|1718|-9215|-37974
+Malhadinha|q|2551|-15045|-43154
+Malhadinha|q|337|-11020|-48569
+Fazenda Malhada Nova|o|1957|-12072|-38928
+Malhada Grande|o|1957|-12045|-38917
+Malhada das Caveiras 1|o|1509|-8298|-35936
+Malhada das Caveiras 2|o|1509|-8295|-35938
+Malhadinha|q|369|-11243|-48443
+Malhada II|l|966|-6504|-38647
+Malhada Grande|l|1396|-7352|-35973
+Malha do Jatobá|o|1865|-12221|-45256
+Malhada de Areia|o|501|-4807|-43490
+Malhada Velha|o|1778|-10661|-37342
+Malhada Limpa|o|967|-6352|-39150
+Malhadinha|o|1622|-7845|-38359
+Malhadinha|o|1041|-5297|-39532
+Malhada dos Franceses|o|506|-3675|-43511
+Assentamento Malícia|o|924|-4555|-39081
+Malvão|o|1916|-9324|-41028
+Malhadinha|o|1045|-4975|-37928
+Fazenda Malhadinha|o|1929|-11590|-39212
+Malhada dos Alves|o|1452|-6726|-38284
+Sítio Malhada da Pedra|o|1452|-6634|-38183
+Malhadinha|o|830|-4362|-41843
+Malhada|o|966|-6504|-38650
+Malhada Vermelha|o|966|-6390|-39083
+Malhada Vermelha II|o|966|-6391|-39081
+Malhada Vermelha III|o|966|-6393|-39084
+Malhada Vermelha IV|o|966|-6393|-39082
+Malhada Real|o|954|-3215|-41327
+Malhada|o|1675|-9481|-37969
+Malhada Grande 1|o|1396|-7349|-35981
+Malhada Grande 2|o|1396|-7360|-35981
+Sítio Malhada Grande|o|1396|-7362|-35977
+Malhada das Pedras|o|673|-4916|-42409
+Malhada Bonita|o|2655|-17798|-45683
+Fazenda Malhada|o|2194|-12467|-41743
+Malicia|o|2194|-12398|-41614
+Malhada da Areia|o|883|-4538|-42836
+Malhada|o|2060|-13737|-41979
+Malhadinha|o|2060|-13984|-41777
+Malha de Areia|o|2064|-13175|-42676
+Malhada de Baixo|o|2170|-13144|-44608
+Malhada|o|1029|-3818|-39227
+Malhadinha|o|1951|-11857|-38116
+Malhada Alta|o|808|-6830|-41929
+Malhada Funda|o|1004|-7450|-39152
+Maluda|o|1681|-9753|-36828
+Malhada da Areia|o|2088|-11499|-41469
+Malhada Preta|o|2280|-17004|-41860
+Malhadinha|o|1938|-13513|-44706
+Malhada|o|1523|-7586|-39644
+Malaquias|o|1025|-6225|-40741
+Malhada|o|1899|-9561|-43354
+Malhadinha|o|1059|-5213|-38192
+Malhada Vermelha|o|829|-3881|-41851
+Sítio Malhadinha|o|986|-7650|-39216
+Malhadinha de Baixo|l|1336|-6502|-37756
+Malvas|o|1985|-12181|-43107
+Malhadinha|o|1961|-11154|-45069
+Malhada Cumprida|o|1806|-9919|-37305
+Malhada Velha|o|1806|-9923|-37320
+Malhada do Umbu|o|2144|-10704|-39028
+Lagoa da Malhada|o|1674|-9598|-36783
+Assentamento Fazenda Malhada Real 1|o|1565|-9037|-40040
+Assentamento Fazenda Malhada Real 2|o|1565|-9036|-40038
+Assentamento Fazenda Malhada Real 3|o|1565|-9041|-40044
+Fazenda Malavazi|o|3357|-22350|-48231
+Malhada Funda|o|910|-6932|-38892
+Malhada Funda I|o|910|-6933|-38886
+Malhada do Pau Ferro|l|1771|-10291|-37287
+Malhada Grande|o|454|-4458|-43520
+Malhada Grande|o|1805|-10815|-38013
+Malhada da Onça|o|1805|-10813|-38138
+Malamba|o|1684|-10134|-36635
+Malhadinha|o|2216|-11407|-38850
+Fazenda Malhada|o|1659|-9598|-36235
+Malhada Vermelha|o|939|-3571|-40678
+Sítio Malhadinha 2|o|1514|-8191|-35463
+Sítio Malhadinha 3|o|1514|-8189|-35469
+Malhadão|o|1812|-11111|-37461
+Malhada Vermelha|l|1129|-5746|-37865
+Malhada Bonita|o|715|-8059|-43006
+Malhada das Flores|o|1430|-7004|-38423
+Malhada das Pedras|o|1650|-9285|-37870
+Malhada dos Bois|o|1044|-4071|-40508
+Malhadinha|o|1760|-10702|-37559
+Malhada|o|1250|-6636|-38424
+Malhada da Areia|o|1955|-10671|-38156
+Fazenda Malhada Grande|o|2210|-13483|-42548
+Malaquias|o|1063|-3960|-39543
+Malaquias I|o|1063|-3957|-39546
+Malaquias II|o|1063|-3954|-39552
+Malaquias III|o|1063|-3959|-39528
+Malhadinha|o|675|-6536|-42865
+Fazenda Malhada de Areia|o|1932|-15045|-41984
+Malhada das Capelas|o|1810|-10468|-37394
+Malhada do Barro|o|929|-6583|-39488
+Sítio Malhada Grande|o|929|-6564|-39523
+Malhada Grande|o|1873|-12472|-40725
+Sítio Malica|o|1253|-6902|-35341
+Malhadas|o|1848|-11774|-38150
+Malhada da Baixa|o|1554|-7956|-36480
+Fazenda Malhada Redonda|o|1867|-11504|-39112
+Malhada Bonita|o|1867|-11442|-39068
+Sítio Malaquias|o|3696|-22797|-46548
+Malhada|o|761|-6669|-41607
+Malhada de Areia|o|1395|-7140|-35983
+Sítio Malícia|o|1395|-7181|-35946
+Sítio Malícia 2|o|1395|-7186|-35941
+Assentamento Malhada Bonita|o|876|-7559|-40903
+Malhada Grande|o|1555|-9266|-38247
+Malhadas|o|1830|-10669|-38077
+Malhada dos Cavalos|o|1630|-8311|-36261
+Malhada Bonita|o|2123|-10007|-37954
+Malícia|o|1813|-11305|-37503
+Malhada|o|1010|-3866|-40819
+Malhada Nova|o|1992|-12340|-39286
+Malhada da Pedra|o|2628|-16688|-41772
+Malva|o|2235|-11192|-41044
+Malhada da Faveira|o|672|-5286|-42141
+Malhada da Pedra|o|1378|-6545|-37662
+Malhada da Pedra 1|o|1378|-6556|-37553
+Fazenda Malhada da Areia|o|1484|-8224|-38067
+Malhadinha|o|827|-6240|-41382
+Malacacheta|o|2341|-22498|-46447
+Malhada|o|764|-7296|-41410
+Malhada Vermelha|o|551|-6092|-43350
+Malassado|o|603|-3459|-44072
+Malhadinha|o|816|-10171|-44655
+Malhado|o|2563|-20580|-43040
+Lagoa das Malhadas|o|1794|-10339|-37511
+Malhada dos Bois|o|1794|-10319|-37444
+Malhador|o|1794|-10329|-37462
+Malhadinha|o|2038|-11674|-37599
+Malhada|o|2055|-11716|-38885
+Malha do Canto 1|o|1635|-8182|-39332
+Malha do Canto 2|o|1635|-8184|-39339
+Sítio Malheiros|o|1367|-7500|-35518
+Malhada dos Bois|o|1404|-6485|-37639
+Malhada Vermelha|o|779|-4576|-42616
+Sítio Malhadinha|o|1264|-7467|-35990
+Sítio Malemba|o|1645|-7803|-35803
+Fazenda Malhadinha|o|1935|-15094|-41964
+Malhadinha|o|1935|-15094|-41964
+Sítio Malhadinha|o|1336|-6487|-37752
+Sítio Malva|o|1454|-6463|-35608
+Malhada Vermelha|o|682|-5879|-41104
+Malhada|o|2048|-13458|-41529
+Malhada da Areia|o|1061|-6758|-39857
+Malhada da Bezerra|o|1380|-6797|-36406
+Malhada Ferreira|o|864|-6890|-41453
+Sítio Malhada|o|1310|-6892|-35502
+Malhada|o|4909|-29783|-52307
+Malhada Comprida|o|1282|-7412|-36292
+Malhada Grande|o|853|-7236|-42330
+Malhada do Gravata|o|1314|-6622|-35952
+Malhada da Ema|o|1542|-7683|-37357
+Malhada Grande|o|859|-6836|-41928
+Malhada do Cajueiro|o|859|-7009|-41758
+Malhadinha|o|2413|-15330|-43080
+Malhada Grande|o|846|-6715|-42308
+Malhador|o|783|-6473|-41410
+Malha Alta|o|2296|-18133|-44207
+Malhada do Jatobá|o|887|-6568|-42230
+Malhada Bonita|o|681|-6630|-42604
+Malícia|o|1712|-10066|-36791
+Malacacheta|o|2337|-20822|-43249
+Malhada Vermelha|o|845|-6961|-41464
+Malhada Grande|o|696|-6913|-41313
+Malhada|o|2658|-16821|-42674
+Malhada do Juazeiro|o|849|-7527|-41922
+Malhada dos Negros|o|1820|-10423|-37395
+Malhadinha|o|2552|-16917|-43623
+Malhada do Meio|o|1421|-7637|-36383
+Sítio Malhada da Quixaba|o|1251|-7564|-37003

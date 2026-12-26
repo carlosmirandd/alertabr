@@ -1,0 +1,125 @@
+Camargos|b|2309|-19941|-44017|16119
+Camaquã|b|4931|-30107|-51239|17935
+Camarão|b|3247|-22827|-43064|2897
+Camalaú|b|1283|-6982|-34833|3978
+Camará|b|3166|-20205|-40225|1633
+Camacuã|b|4064|-25472|-50675|1820
+Camarão|b|3499|-23835|-45381|1078
+Camargos|b|2630|-18979|-49447|707
+Camaratuba|d|1798|-10837|-37276
+Camará|d|902|-3953|-38485
+Camargos|d|2704|-20273|-43403
+Vila Camargo|d|17|-11127|-61974
+Camassandi|d|2037|-13168|-38993
+Camará|d|3148|-20897|-41270
+Vila Camaçari|p|1897|-12523|-38216
+Câmara|p|978|-3630|-39631
+Camarinha|p|1602|-7792|-39133
+Camaratuba|p|1352|-6641|-35121
+Camaçari Mirim|p|1781|-10984|-37354
+Vila Camargo|p|4950|-29965|-52400
+Camarazal|p|1574|-7726|-35258
+Camaçari 2|p|1381|-7401|-34970
+Camará Dois|i|934|-3705|-38758
+Camará|q|934|-3705|-38748
+Camará|i|264|-2607|-55540
+Camadanta|p|1695|-9801|-36525
+Camadanta|p|1693|-9806|-36526
+Camarinhas|p|2540|-16513|-43679
+Camacan Km-589|p|1896|-15416|-39457
+Comunidade Camaruã|p|130|-5775|-64422
+Camaçari|n|539|-5467|-47420
+Centro dos Câmaras|p|480|-2534|-44811
+Alto Camapu|p|267|-728|-48069
+Camapu Miri|p|267|-723|-48093
+Camará|p|1782|-10413|-36903
+Centro dos Câmaras|p|590|-2533|-44816
+Camará|p|1792|-10411|-36905
+Jardim Camargo|n|3832|-23643|-47076
+Camanaus|i|125|1711|-69846
+Camarão|i|125|622|-67449
+Camapã|i|86|-8678|-67279
+Camaputiua|q|589|-3303|-45174
+Camaleão|i|1496|-8519|-39394
+Camarinha|q|5197|-15354|-56975
+Camará|n|218|-595|-47685
+Bairro dos Camargos 1|n|3563|-23918|-47093
+Bairro dos Camargos 2|n|3563|-23920|-47103
+Camamu|q|2076|-13886|-38941
+Câmara do Marajó|n|181|-894|-48665
+Vila de Câmara do Marajó|q|181|-891|-48668
+Camará|i|1060|-4848|-40148
+Camadeni|i|120|-7336|-66830
+Camarapu|i|120|-7624|-66790
+Camarão|i|164|-3390|-55344
+Camararé|i|5215|-13022|-59568
+Camararé Central|i|5215|-13117|-59573
+Camararé Davi / Nambiquara do Davi|i|5215|-13538|-59806
+Condomínio Vila Camargo|n|3667|-23376|-45670
+Camaputiua|q|494|-3345|-45140
+Chácaras Camanducaia|n|3483|-22657|-47031
+Camarão 1|n|895|-6570|-40131
+Camarão 2|n|895|-6582|-40137
+Camacho|l|1957|-12334|-38931
+Camargo|n|3200|-22533|-43666
+Camari|n|1608|-8160|-40604
+Sítio Camaçari|a|2175|-12580|-38790
+Camará I|o|934|-3704|-38749
+Camaçari|a|1704|-9071|-35694
+Cama Alta|o|3048|-17747|-41237
+Camarão|a|415|-5440|-47712
+Camarão II|a|415|-5467|-47708
+Camaçari|o|2176|-13065|-39231
+Camadanta 3|l|1695|-9802|-36520
+Camará|o|1041|-5062|-39211
+Bairro dos Camargos|o|3492|-23767|-47111
+Sítio Camarinha dos Geraldos|o|1602|-7792|-39123
+Camará dos Basílios|o|920|-4841|-39888
+Camará dos Basílios I|o|920|-4831|-39890
+Camará dos Ricardos|o|920|-4846|-39884
+Camará dos Ricardos I|o|920|-4843|-39886
+Camará dos Timóteos|o|920|-4851|-39881
+Camaçari|o|1673|-10140|-36226
+Sítio Camaratuba II|o|1352|-6622|-35128
+Camaroa|o|1027|-5636|-39910
+Camanducaia de Baixo|o|3847|-22685|-46576
+Camanducaia do Meio|o|3847|-22707|-46555
+Camará|o|1488|-7775|-35569
+Camará de Baixo|o|1488|-7780|-35547
+Fazenda Camamu|o|1930|-12330|-38701
+Camaçari de Cima|o|2125|-10110|-43551
+Camaçari|o|1381|-7401|-34977
+Camarada|o|1584|-8048|-35646
+Camarada / Taquari|o|1584|-8059|-35649
+Vila Camargo|o|3371|-24696|-48199
+Camanducainha|o|2357|-22717|-46068
+Povoado Câmara|o|515|-4962|-44369
+Camaratuba|o|1710|-9491|-37266
+Sítio Fazenda Camaragibe|o|1616|-8492|-35870
+Camargo|o|3052|-21196|-42990
+Camarada|o|1518|-8020|-35633
+Camarada 1|o|1518|-8030|-35647
+Camarada 2|o|1518|-8023|-35631
+Fazenda Camaratuba|o|1667|-9307|-36060
+Camaratu|o|1555|-9163|-38244
+Sítio Camaratuba|o|1603|-8950|-36649
+Camarinha|o|2208|-12367|-44238
+Camarão|o|907|-4441|-38988
+Camará|o|1773|-10022|-37131
+Camará|o|1011|-4301|-39018
+Camará I|o|891|-7336|-39087
+Camará II|o|891|-7337|-39083
+Camacan|o|2119|-15509|-39577
+Fazenda Camaçari|o|1358|-6542|-35092
+Camargos|o|2758|-21292|-44575
+Camarão|o|1665|-10003|-36789
+Camarão 2|o|1665|-10007|-36791
+Camará|o|704|-5213|-41063
+Camarão|o|459|-1682|-45865
+Camará|o|1386|-6861|-35538
+Sítio Camano|o|1420|-6847|-37760
+Camargos|o|2814|-20228|-45291
+Camargos de Cima|o|2814|-20337|-45319
+Camarão|o|2814|-20261|-45159
+Camarada|o|845|-6925|-41442
+Camarinha|o|2484|-20523|-43210

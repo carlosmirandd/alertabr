@@ -1,0 +1,7 @@
+Confisco|b|2309|-19866|-44019|4089
+Conforto|b|3266|-22523|-44124|5603
+Jardim Conforto|b|3346|-23140|-46471|643
+Confiança|i|140|2400|-60658
+Confraria|o|1561|-7876|-35351
+Sítio Confraria|o|1561|-7869|-35350
+Confins|o|2048|-13373|-41668

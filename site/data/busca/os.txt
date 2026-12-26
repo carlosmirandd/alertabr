@@ -1,0 +1,54 @@
+Oswaldo Cruz|b|3242|-22872|-43351|29819
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Osvaldo Rezende|b|3067|-18914|-48293|14650
+Vila Osasco|b|3654|-23540|-46784|12126
+Oswaldo Cruz|b|3812|-23630|-46567|13742
+Osasco|b|3990|-25355|-49214|7914
+Osmar Cabral|b|5219|-15609|-55996|5303
+Ossian Araripe (Caixa D'Água)|b|941|-7244|-39418|3585
+Oscarzão|b|1607|-7955|-36181|2327
+Vila Osório|b|3532|-24107|-49329|3060
+Osvaldo Cruz|b|4161|-24296|-53829|3134
+Osório|b|3263|-22206|-43723|1440
+Osvaldo Aranha|b|4807|-28396|-53925|1174
+Oscar Vicente e Silva|b|4742|-30993|-54665|1288
+Oscar Campos|b|3185|-21142|-41676|1209
+Oswaldo Lima|b|1556|-7856|-35596|1114
+Osmar Ferreira Dutra|b|5180|-20816|-51716|493
+Osmar Grafulha|b|4755|-32029|-53389|1378
+Osvaldo Cruz Braga|b|80|-3578|-59127|503
+Oswaldo Aranha|b|4611|-29789|-55774|341
+Osmar Freire|b|110|-3438|-60461|446
+Osvaldo Sardá|b|4486|-27512|-50102|254
+Osório da Fonseca|d|114|-3817|-58287
+Osvaldo Cruz|d|4779|-27423|-53421
+Osório Bersot|d|3243|-22036|-41888
+Osvaldo Kroeff|d|4673|-28979|-50065
+Ostra|p|893|-2853|-39992
+Centro do Oscar I|p|483|-3536|-45784
+Lagoa do Oscar|p|1942|-12224|-44069
+Bairro Osório|p|1947|-13767|-41795
+Osmar Pacheco|q|593|-2769|-45279
+Os Patos|q|563|-3039|-45008
+Os Coelhos|q|578|-2941|-45025
+Bairro das Ostras|q|3430|-24597|-48393
+Os Gomes|o|1293|-7362|-35982
+Fazenda Osório|o|2848|-21765|-46609
+Ostra II|o|893|-2855|-39987
+Ostra III|o|893|-2851|-39986
+Ostras|o|893|-2856|-39980
+Ostras I|o|893|-2858|-39977
+Os 40|o|1919|-12267|-38374
+Os Ritas|o|1331|-7285|-35407
+Os Garcia|o|2676|-22022|-45325
+Osórios|l|2555|-22635|-45761
+Os Almeidas|o|2007|-14208|-39956
+Os Maia|o|2007|-14175|-39910
+Os Neos|o|1529|-7965|-35841
+Povoado Os Paulos|o|578|-2927|-45098
+Os Nove|o|2099|-13704|-39331
+Bairro da Osina|o|3826|-23253|-45289
+Fazenda Os Mouras|o|1854|-15248|-39532
+Os Donatos|o|2945|-16541|-40208
+Os Pequenos|o|755|-7194|-41298
+Povoado os Cardosos|o|815|-7075|-41616

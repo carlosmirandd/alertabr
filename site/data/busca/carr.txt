@@ -1,0 +1,156 @@
+Carrascal|b|1039|-4968|-39039|2940
+Carrapicho|b|1006|-4784|-40068|1125
+Carrasco|b|673|-5022|-42467|580
+Carro Quebrado|b|1453|-7668|-36896|452
+Carrapatinho|b|5201|-16065|-57638|242
+Carrão|d|3829|-23551|-46548
+Carrapichel|d|2196|-10395|-40179
+Carrapateiras|d|1062|-5839|-40212
+Carrazedo|d|202|-1574|-51912
+Carrapicho|p|1607|-7920|-36315
+Carrapicho|p|1533|-7644|-34895
+Carrapateiras|p|940|-5323|-40826
+Carrapateiras|p|893|-2826|-40327
+Carrasco|p|1325|-6904|-35419
+Chácara Carreiras|n|3801|-23742|-46358
+Carrapicho|p|918|-4217|-38109
+Carreiras|p|2780|-20578|-43725
+Carrilho 3|p|1489|-8552|-35795
+Carro Quebrado|p|2096|-12625|-39085
+Carrapatal|p|535|-2370|-43674
+Carro Quebrado|p|1796|-10444|-37158
+Carrapateira|p|957|-4152|-38735
+Carrasco|p|1678|-9860|-36685
+Carrapatinho|p|2110|-11284|-38367
+Carrasco|q|1652|-9680|-36678
+Carrapicho|p|646|-5412|-47304
+Carrapicho 1|p|1471|-8454|-36699
+Carrapicho 2|p|1471|-8455|-36698
+Carro Atolado|p|892|-4286|-38681
+Carrapicho|p|1876|-12674|-41986
+Carro Quebrado|p|1783|-10450|-36714
+Carrapato|p|901|-4055|-39226
+Carro Quebrado|p|1799|-10455|-36711
+Carreiras|p|801|-3327|-41941
+Carrilho|n|1778|-10738|-37429
+Carro Quebrado|p|1797|-10039|-37000
+Carrapatos da Tabatinga|q|2322|-19741|-45243
+Carro Quebrado|q|662|-3064|-45166
+Carrazedo 2|q|202|-1651|-51902
+Carrazedo 5|q|202|-1621|-51841
+Carrazedo 6|q|202|-1634|-51813
+Carrazedo 1|q|202|-1649|-51910
+Carrapichal|q|589|-3290|-45179
+Carro Velho|q|513|-1826|-44879
+Carretão|q|5272|-15968|-57104
+Carrasco|q|1641|-8748|-37348
+Carro Quebrado|q|461|-3445|-44593
+Carrasco 2|q|1674|-9650|-36692
+Carrapateiras|i|1631|-9161|-38152
+Carrapateiras 2|i|1631|-9159|-38136
+Carrasco|q|1749|-9950|-36863
+Carrapicho|q|2124|-13201|-41687
+Carrapato|q|1958|-10710|-40026
+Carrapicho|q|453|-2463|-44699
+Balneário Carreiro|n|5033|-28706|-51853
+Carrapateiras|i|1555|-9168|-38158
+Carrapicho|q|1471|-8466|-36709
+Carro Quebrado|q|600|-3114|-44055
+Carreira|q|4503|-28374|-48920
+Carreira Siqueiro|q|4503|-28423|-48918
+Carreira do Siqueiro|q|4503|-28373|-48918
+Carreiros|q|2724|-21280|-43340
+Carreira da Vaca|q|763|-7713|-41533
+Carreira Vaca|q|763|-7715|-41534
+Carro Quebrado|q|2439|-15297|-44414
+Carrapiche|q|359|-5326|-48638
+Carreteiro|i|4607|-28184|-52017
+Carrapato|q|383|-10366|-46512
+Carrapato, Formiga e Ambrósio|q|383|-10544|-46419
+Carro Queimado|a|1681|-9690|-36840
+Carrasco|l|1299|-6232|-37704
+Carrapicho Novo 1|o|1607|-7911|-36334
+Carrapicho Novo 2|o|1607|-7914|-36338
+Carrapicho Novo 3|o|1607|-7914|-36343
+Carrapicho|o|967|-6347|-39213
+Carrasco|o|475|-5885|-45309
+Sítio Carrapicho|o|913|-7337|-39359
+Carrapateira dos Gonçalves|o|940|-5324|-40836
+Carrapateira dos Gonçalves II|o|940|-5322|-40833
+Carrasco|o|1900|-10512|-40425
+Carrapateiras I|o|893|-2823|-40314
+Carrapateiras II|o|893|-2827|-40314
+Sítio Carrapateira|o|1062|-5802|-39997
+Carrancudo|o|1953|-10534|-39048
+Sítio Carrapateira de Baixo|o|1074|-3535|-41027
+Sítio Carrapateira de Cima|o|1074|-3553|-41030
+Sítio Carrapateira de Cima I|o|1074|-3559|-41043
+Carrapicho I|o|918|-4217|-38109
+Carrapato|o|3245|-21402|-41114
+Carrapato|o|2064|-13121|-42651
+Carrasco|o|1779|-11150|-37803
+Carro Quebrado|o|1023|-3538|-39067
+Carro Quebrado I|o|1023|-3533|-39067
+Carro Quebrado II|o|1023|-3535|-39068
+Sítio Carrapateira|o|1073|-6835|-39200
+Carrilho 2|o|1489|-8548|-35792
+Carrascão|o|2854|-15804|-43068
+Carrasco|o|1681|-9847|-36779
+Sítio Carrapicho|o|1486|-7582|-40106
+Carrapato|o|2027|-10709|-40016
+Carrapatinho|o|486|-3537|-42798
+Carranca|o|2561|-18889|-42764
+Carrinho|o|2021|-11250|-38345
+Carrapicho|o|1025|-6086|-40594
+Carreira d'Água|o|582|-5405|-43575
+Carreiras|l|787|-3491|-42485
+Carrapicho|o|1584|-7964|-35601
+Carro Quebrado|o|988|-2862|-40462
+Carrasco|o|731|-10343|-44995
+Carrancudo|o|2221|-10028|-39517
+Carro Quebrado|o|1758|-11054|-37536
+Carreiro Grande|o|1998|-12199|-41617
+Carrasco|o|456|-4269|-44321
+Fazenda Carrilho|o|1704|-9117|-35544
+Carrancudo|o|2216|-11405|-38897
+Carreiro|o|1764|-10397|-37676
+Carrasco|o|703|-3129|-41915
+Fazenda Carro Queimado|o|3401|-20773|-48630
+Carrapateira|o|1383|-6353|-36355
+Carreras|o|2210|-13569|-42498
+Carrancuda|o|1040|-6055|-39027
+Carravieri|o|3546|-24698|-47992
+Carros|o|2140|-11217|-42005
+Sítio Carro Quebrado|o|1640|-7890|-38117
+Carretão|o|1863|-11832|-42058
+Povoado dos Carros|o|2529|-18613|-44973
+Carrapicho|o|2792|-19391|-44712
+Comunidade Carriel|o|4296|-24952|-51418
+Lagoa dos Carros|o|1866|-11781|-41842
+Carrapato|o|2965|-19829|-43242
+Carrapato|o|2208|-12709|-44065
+Carrasco|o|478|-3734|-45179
+Carrapicho de Baixo|o|964|-4909|-38613
+Carro Quebrado|o|1832|-13404|-42125
+Carranca|o|3022|-21017|-43622
+Carrefurzinho|o|5456|-16548|-48929
+Carrapatinho|o|566|-3526|-42799
+Carro Velho|l|881|-6635|-42340
+Carro Quebrado|o|1759|-10467|-36528
+Carrapato|o|2112|-12029|-38605
+Carrasquinho|o|1426|-6974|-38162
+Carreiro de Pedra|o|1347|-7339|-36920
+Carrasco|o|667|-8243|-40979
+Carreiras|o|841|-7218|-41723
+Sítio Carrapato|o|1746|-9505|-36452
+Carretão|o|2325|-19744|-43499
+Carreiras|o|722|-3345|-41940
+Sítio Carrapato|o|1277|-7090|-38143
+Carretão|o|1463|-6498|-38266
+Carrinhos|o|2270|-20565|-42853
+Carrasco|o|625|-7194|-44716
+Carretão|o|1391|-6635|-38517
+Carrapato|o|2484|-20436|-43072
+Carrasco|o|809|-5779|-42581
+Carretão|o|809|-5908|-42477
+Carrapato|o|848|-6075|-42690

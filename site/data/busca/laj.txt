@@ -1,0 +1,241 @@
+Lajedo|b|2309|-19833|-43912|4966
+Fazenda da Laje|b|3223|-22212|-42539|775
+Lajinha|b|2449|-21191|-45447|724
+Lajeadinho|b|4806|-29582|-50754|445
+Lajeadinho|b|4747|-29272|-51875|488
+Laje de Pedra|b|4568|-26923|-52991|624
+Laje de Pedra|b|4683|-29376|-50830|351
+Laje Grande|b|4576|-27101|-51233|513
+Lajeado|b|4377|-27075|-52650|124
+Laje dos Gatos|b|976|-3964|-38542|133
+Lajeado|d|3829|-23543|-46411
+Laje|b|4584|-28575|-49167|9
+Lajedo do Cedro|d|1509|-8206|-36080
+Lajeado Cerne|d|4979|-28205|-54403
+Lajeado Micuim|d|4979|-28214|-54374
+Laje dos Negros|d|1900|-10184|-40962
+Lajeado|d|4263|-25990|-50363
+Laje Preta|b|3499|-23839|-45274
+Laje Grande|d|1511|-8597|-35767
+Lajedo Alto|d|1972|-12725|-39872
+Lajeado Bonito|d|4154|-24172|-50767
+Laje de São José|d|1519|-8573|-35895
+Lajeado Grande|d|4990|-29095|-50627
+Lajinha|d|3150|-19159|-40772
+Lajeado Grande|d|4727|-27500|-54021
+Lajeado Bonito|d|5027|-27421|-53347
+Laje do Banco|d|1856|-14365|-39412
+Lajeado Bonito|d|5055|-27357|-54164
+Lajes 4|p|1509|-8086|-36041
+Lajinha|p|2044|-9566|-40318
+Lajes|p|2490|-20093|-45003
+Lajes|p|1057|-3763|-40101
+Lajinha|p|3048|-17964|-41538
+Jardim de Laje|p|1620|-8011|-35182
+Lajeado|p|3492|-23769|-47264
+Lajes Caldeirão|p|1716|-9509|-36523
+Fazenda Lajinha|p|1929|-11522|-39299
+Lajeiros|p|1007|-4615|-38376
+Laje|p|1953|-10506|-38944
+Lajinha|p|1097|-6250|-37051
+Lajes|p|1567|-7880|-35494
+Lajinha|p|1852|-11126|-39247
+Laje Grande|p|2086|-10470|-39266
+Lajinha|p|2086|-10462|-39232
+Laje|p|3246|-21803|-41952
+Laje do Curral|p|637|-3881|-44611
+Lajeado de Baixo|p|1138|-5465|-35799
+Lajedo do Flamengo|p|2036|-10067|-40234
+Lajes|p|592|-3686|-45453
+Laje|n|1509|-8078|-36043
+Laje|p|5129|-18527|-53012
+Lajinha|p|2751|-19720|-41416
+Lajedão do Patrício|p|2043|-11329|-41593
+Laje das Aroeiras|p|2221|-10034|-39471
+Lajedo da Fome|p|1468|-8405|-35967
+Laje Grande|p|1581|-8645|-35964
+Lajes|p|1276|-7524|-36146
+Lajeado|p|3546|-24597|-48102
+Laje Grande|p|1471|-8424|-36724
+Laje Comprida|p|537|-3720|-45090
+Lajedo|p|1564|-8634|-35908
+Lajinha|p|2148|-11481|-39351
+Lajedinho|p|1866|-11909|-41702
+Lajes|p|2009|-10945|-42426
+Laje|p|1844|-12190|-39234
+Laje dos Canjos|p|1713|-9479|-37239
+Sítio Laje|q|1531|-8949|-36486
+Laje|p|2580|-20311|-47108
+Condomínio Lajeado/Recanto das Grevilhas|n|3304|-22316|-47349
+Lajes|p|1794|-10393|-37502
+Lajedinho|p|2716|-14924|-43674
+Lajedão|p|2716|-14901|-43751
+Lajedinho|p|2132|-13117|-40295
+Lajeado|p|607|-6073|-47380
+Lajeiro Branco|p|682|-5684|-41020
+Lajedão|p|3027|-17616|-40345
+Lajeado|n|2475|-18752|-44490
+Laje dos Negros|q|2196|-10446|-40179
+Laje e Mamoeiro|q|2196|-10540|-40181
+Lajes|q|2196|-10552|-40174
+Lajeadinho|n|3492|-23697|-47173
+Laje de Cima|q|1900|-10185|-40972
+Laje de Cima 2|q|1900|-10191|-40971
+Laje Novo|i|9|-10596|-64995
+Laje Velho|i|9|-10555|-65275
+Lajes|q|2198|-9750|-41886
+Laje D'anta|q|1908|-10759|-39483
+Sítio Lajedo|q|1520|-7908|-37580
+Sítio Lajedo 2|q|1520|-7909|-37585
+Lajinha|q|3116|-18708|-39797
+Lajedo do Pau d'Arco|q|2056|-11528|-41792
+Lajeado|q|2056|-11481|-41757
+Lajedo de Eurípedes|q|2056|-11527|-41822
+Lajeiro de Couro|i|1703|-9160|-37889
+Laje das Cabras|q|2100|-10834|-39456
+Laje|q|2127|-10734|-40357
+Lagoa da Laje|q|2029|-13972|-41432
+Lajeado|q|355|-11746|-47114
+Lajedão|q|1984|-11561|-41900
+Lajedinho|q|1977|-11703|-42127
+Lajes|o|5569|-16023|-48104
+Lajedão dos Mateus|q|1839|-11326|-41526
+Laje do Carrapicho|q|1471|-8457|-36722
+Lajinha|q|2141|-14889|-41713
+Lajeado|q|2009|-11009|-42395
+Lajinha|q|2273|-21705|-44305
+Lajeadinho|n|5061|-29428|-49925
+Lajedo|q|2193|-10927|-40482
+Vila Laju|n|4474|-27070|-53429
+Laje|n|1729|-9194|-35323
+Lajedo|l|1590|-9333|-40348
+Sítio Lajes|q|1185|-6039|-37993
+Lajeado|i|444|-9429|-48100
+Lajeiro|i|444|-9370|-48251
+Lajeado|n|4584|-28554|-49191
+Laje de Tabocas 1|o|1509|-8064|-36176
+Laje de Tabocas 2|o|1509|-8060|-36168
+Lajes 1|o|1509|-8081|-36048
+Lajes 2|o|1509|-8089|-36043
+Lajes 3|o|1509|-8336|-35956
+Lajeado|o|5520|-17364|-50677
+Recanto da Laje|o|5520|-17734|-50925
+Residencial da Laje|o|5520|-17727|-50882
+Chácaras Lajes|o|2490|-20095|-44997
+Lajinha|o|2490|-20046|-45030
+Laje do Piranga|l|2851|-20427|-43000
+Lajeadinho|o|4046|-25446|-51454
+Lajeado|o|4587|-28543|-49073
+Fazenda Lajeadinho|o|3657|-23021|-49826
+Lajes|o|473|-7982|-46381
+Laje|o|1784|-10898|-37863
+Lajeado Seco|l|4154|-24163|-51149
+Comunidade da Laje|o|2389|-19780|-42106
+Lajes|o|1039|-4998|-38917
+Laje dos Caboclos|o|2201|-11588|-38956
+Lajeado Bonito|o|4975|-27819|-54487
+Lajeado Grande|o|4975|-27910|-54535
+Fazenda Lajes|o|924|-4647|-39392
+Lajes|o|830|-4292|-41560
+Lajes|o|1074|-3471|-41000
+Lajedo 1|o|1579|-8702|-35659
+Lajedo 2|o|1579|-8699|-35661
+Lajedo 3|o|1579|-8701|-35666
+Lajes dos Sousas|o|920|-4756|-39792
+Lajes dos Sousas I|o|920|-4758|-39792
+Laje|o|2321|-17147|-43175
+Lajinha|o|2194|-12392|-41816
+Lajeado de Cima|o|3377|-22785|-45643
+Lajedo do Cabral|o|1487|-9075|-36693
+Lajeiro|o|1470|-9189|-37122
+Lajes dos Cardosos|o|1027|-5614|-39861
+Lajinha|o|2905|-16145|-42016
+Lajinha|o|2340|-20209|-44062
+Laje|o|2198|-9971|-41506
+Lajinha|o|2198|-9673|-41157
+Lajedinho|o|2168|-11348|-39660
+Fazenda Lajinha|o|1908|-10648|-39466
+Lajedo|o|1908|-10547|-39645
+Laje de Farinha 1|o|1614|-8366|-36085
+Laje de Farinha 2|o|1614|-8358|-36091
+Lajeiro|o|823|-4448|-41420
+Lajes|o|2854|-15588|-42883
+Lajinha|o|3119|-20240|-41067
+Lajes|o|1991|-11619|-38380
+Fazenda Lajedo|o|2036|-10213|-40163
+Sítio Lajedo|o|1392|-6785|-37751
+Lajedo do Ouro|o|985|-4996|-37665
+Lajedo do Ouro I|o|985|-4996|-37661
+Lajedo do Ouro II|o|985|-5004|-37679
+Laje da Oiticica|o|1059|-5444|-37933
+Sítio Laje de Pedra|o|1498|-8792|-36642
+Lajeirão|o|723|-3498|-41486
+Lajeieo|o|1804|-9951|-37875
+Lajes|o|2946|-19997|-45141
+Lajeadinho / Pareci Velho|o|5017|-29640|-51384
+Lajedo|o|1519|-8606|-35888
+Lajes|o|1009|-3292|-40171
+Fazenda Lajedinho|o|2209|-14180|-41233
+Lajedo do Mel|o|1042|-5052|-37725
+Lajedo do Mel I|o|1042|-5053|-37710
+Sítio Lajedo Grande 1|o|1514|-8230|-35495
+Sítio Lajedo Grande 2|o|1514|-8228|-35493
+Sítio Lajedo Grande 3|o|1514|-8224|-35490
+Lajes|l|2305|-20379|-43029
+Lajedo de Orouca|o|2116|-13703|-42134
+Lajinha|o|3061|-17277|-42763
+Sítio Lajedo|o|1616|-8569|-35871
+Fazenda Lajinha|o|2100|-10790|-39426
+Lajinha|o|2127|-10764|-40472
+Laje Grande|o|1970|-16742|-39668
+Lajedo Bonito|o|1970|-16516|-39960
+Lajes|o|584|-6521|-43876
+Lajes|o|1623|-7796|-39152
+Laje|o|2400|-20532|-44656
+Lajes 1|o|1276|-7525|-36156
+Lajedinho|o|2207|-12113|-41641
+Lajes|o|675|-6393|-42854
+Lajedo|o|2093|-11980|-40473
+Lajeado Bonito|o|4965|-27886|-51776
+Lajedo|o|2007|-14359|-39877
+Fazenda Laje das Velhas|o|1842|-10336|-39810
+Laje dos Velhos|o|1842|-10330|-39804
+Lajedo|o|761|-6643|-41796
+Lajedo - Pe 126|o|1564|-8642|-35904
+Bairro do Lajeado|o|3528|-23710|-49386
+Lajinha|o|2373|-20748|-45264
+Laje do Juca|o|1010|-3854|-40745
+Lajedinho|o|2092|-11990|-41625
+Lajinha|o|3065|-19695|-42115
+Laje|o|2823|-19967|-45141
+Lajeado|o|2894|-18136|-43082
+Lajes de Baixo|o|2894|-18263|-42967
+Lajes de Cima|o|2894|-18256|-42977
+Lajedo|o|962|-4877|-38804
+Laje|o|556|-7120|-45132
+Lajes|o|1731|-9316|-36550
+Fazenda Lajedão|o|1997|-13578|-40713
+Lajedinho|o|1890|-11179|-40310
+Lajeado|o|3092|-18932|-42574
+Lajes|o|2610|-17365|-41640
+Lajes|o|1026|-4253|-39463
+Laje do Pirapora|o|2563|-20506|-42982
+Laje|o|2840|-22419|-45544
+Sítio Lajes|o|1284|-6975|-38655
+Lajeado da Taipa|o|4561|-27688|-50568
+Lajinha|o|2758|-21286|-44574
+Lajeado|o|3806|-22789|-45652
+Lajedinho|o|2412|-17327|-41542
+Lajeado Grande|o|4614|-27230|-52973
+Lajeado Leão|o|4614|-27230|-52988
+Lajeado Grande|o|4757|-27537|-53544
+Laje|o|2103|-13791|-39595
+Lajeado Pilão|o|4610|-27626|-54753
+Sítio Lajes|o|1243|-7115|-38198
+Lajedo|o|874|-7320|-44315
+Lajeado Bento|o|4744|-27450|-54375
+Lajeiro|o|887|-6602|-42169
+Lajeirinho|o|696|-6888|-41204
+Alto Lajeado|o|3931|-24409|-51784
+Lajinópolis|o|5477|-13791|-49461
+Laje|o|2285|-19073|-46117

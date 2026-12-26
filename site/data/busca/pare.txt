@@ -1,0 +1,30 @@
+Paredões|b|1162|-5187|-37332|6175
+Jardim Parenti II|b|3535|-23105|-48607|778
+Jardim Parenti|b|3535|-23102|-48609|606
+Parelheiros|d|3829|-23828|-46731
+Alto Paredão|d|4969|-29403|-52408
+Paredão de Minas|d|2345|-17110|-45438
+Jardim Paredão|d|3917|-23952|-53948
+Pareci Velho|d|4692|-29660|-51363
+Paredão Grande|d|5227|-15572|-53416
+Jardim Novo Parelheiros|n|3829|-23855|-46694
+Vila dos Parentes|p|3498|-24577|-47617
+Parelhas|p|990|-6488|-39459
+Parelhas|p|1160|-6125|-35442
+Pareaua|p|534|-2080|-44707
+Paredão|p|300|888|-51253
+Paredão|q|5047|-29776|-50864
+Paredão 2|q|5047|-29772|-50857
+Paredão|i|59|-8115|-70355
+Paredão|n|2245|-19217|-45207
+Paredão|i|5200|-12923|-58033
+Parentina|q|756|-9827|-45491
+Condomínio Novo Paredão|n|3462|-21204|-50149
+Paredão - Vila Reislândia|a|137|3072|-61602
+Paredão|o|3033|-19512|-44220
+Parelha|o|1908|-10623|-39548
+Chácaras do Paredão|o|2397|-20236|-44748
+Sítio Parelhas|o|990|-6488|-39458
+Paredão|o|1577|-8420|-39566
+Paredão|o|2998|-22190|-45771
+Paredão|o|4951|-29658|-50382

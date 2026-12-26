@@ -1,0 +1,98 @@
+Grotão|b|1337|-7188|-34883|4776
+Grogotó|b|2304|-21201|-43781|5252
+Grossos|b|1073|-6777|-39294|1337
+Grotinha|b|2309|-19851|-43893|298
+Grota|b|3607|-20800|-49500|984
+Morro Grosse|b|4902|-28282|-53501|851
+Grota|b|2309|-19900|-43900|125
+Grota do Feijão|b|743|-6204|-42147|369
+Groslândia|d|5244|-12802|-56219
+Grota Funda|b|3181|-22453|-43794
+Grotão|d|1643|-8703|-39704
+Grota|d|2647|-20412|-42557
+Grota d'Água|p|1652|-9850|-36596
+Grota Seca|p|185|-1707|-47164
+Grossos|p|1023|-3509|-39128
+Grosso|p|465|-3065|-42167
+Grotão|p|460|-5484|-46816
+Grotão|q|3222|-22941|-43006
+Grossos|p|689|-4060|-41983
+Grotão|p|438|-5569|-47804
+Grossos|p|1644|-8009|-38917
+Grotinha|q|2642|-15229|-45109
+Grotão|p|392|-6333|-47859
+Grota da Gangora|q|2377|-17631|-42453
+Grotão|q|1520|-8021|-37647
+Grota Verde|i|1060|-4871|-40115
+Grotas|q|2100|-10836|-39466
+Grota das Oliveiras|q|2193|-10946|-40421
+Grossos|q|1093|-6002|-35543
+Sítio Grossos|q|1093|-6002|-35551
+Grotão|q|362|-7627|-47953
+Grotão|q|890|-7280|-41818
+Groenlândia|a|1059|-5482|-38004
+Sítio Grossos|l|1619|-7549|-37268
+Grota Funda|o|2201|-11635|-39149
+Grota Verde|o|940|-5324|-40612
+Grotão|o|3056|-21614|-45336
+Grotão|o|1770|-11098|-37392
+Grotão 2|o|1770|-11104|-37373
+Sítio Grota|o|1735|-9338|-37210
+Grota da Divisa|o|2340|-20304|-44081
+Grota da Macaca|o|2340|-20224|-43994
+Grota do Tatu|o|2340|-20171|-44060
+Grossos|o|465|-3073|-42163
+Grossos|o|998|-3467|-40495
+Sítio Grossos|o|1004|-7188|-39187
+Grossos|o|972|-4619|-40871
+Grotas|o|1681|-9668|-36892
+Grotão|o|1743|-9909|-36596
+Grota da Cana|o|2426|-20438|-44729
+Grota dos Cardosos|l|2428|-18244|-42857
+Grota|o|723|-3409|-41346
+Grota do Sapo|o|2946|-20137|-45185
+Grotadas|o|2946|-19914|-45446
+Grotão|o|3693|-23856|-47706
+Grota do Triângulo|o|2769|-17493|-41903
+Fazenda Grotão|o|1708|-9256|-35927
+Povoado do Grota|o|968|-5458|-40524
+Grota d'Água|o|1678|-9852|-36601
+Grotão|o|1812|-11076|-37425
+Fazenda Grota Ferreira|o|2127|-10641|-40353
+Grota Ferreira|o|2127|-10641|-40354
+Assentamento Grossa|o|648|-5935|-46597
+Grota|o|2219|-15012|-41564
+Sítio Grossos|o|1012|-7087|-39712
+Sítio Grota D'Água|o|1671|-8958|-35776
+Grota|o|2703|-22284|-45343
+Grota I|o|2703|-22279|-45339
+Grota Escura|o|2903|-18726|-43095
+Grota do Paiol|o|2823|-19962|-45040
+Grota da Forquilha|o|2894|-18181|-42969
+Grota da Serra|o|2894|-18171|-42985
+Grota do Alamão|o|2894|-18125|-43076
+Grota do Paiol|o|2894|-18131|-42949
+Grotão|o|2349|-22326|-45761
+Grota Possinhos|o|969|-4912|-40593
+Grotinha|o|2517|-22498|-46065
+Vila Grota d'Água|o|438|-5739|-47715
+Grota Rica|o|2441|-22183|-46095
+Grotões Vila Nova|o|756|-9585|-45529
+Grota|o|2840|-22380|-45545
+Grota do Meio|o|2840|-22348|-45645
+Grotão|o|2840|-22456|-45521
+Grota das Vacas|o|2533|-19919|-44495
+Grota do Moinho|o|2428|-18209|-42816
+Grota dos Figueiras|o|2428|-18252|-42834
+Grotão|o|2428|-18247|-42871
+Grota de Cima|o|2329|-20270|-44166
+Povoado Grota de Laje|o|610|-5515|-44601
+Grotão|o|806|-6589|-42004
+Grotão|o|1372|-7201|-37812
+Grota de Areia|o|392|-6392|-47645
+Grota|o|2814|-20373|-45255
+Grota da Pedra|o|2522|-21546|-43522
+Grota|o|2707|-21676|-42972
+Grota Dantas|o|2544|-18120|-42809
+Grotão|o|2285|-19066|-46178
+Grotinha|o|2772|-21922|-43959

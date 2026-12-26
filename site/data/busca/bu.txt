@@ -1,0 +1,443 @@
+Buritis|b|2309|-19976|-43969|42342
+Novo Buritizal|b|303|19|-51084|23750
+Bugio|b|1754|-10891|-37095|15412
+Buritizal|b|303|22|-51072|15194
+Bussocaba|b|3654|-23565|-46790|12741
+Buraquinho|b|2057|-12875|-38292|16420
+Buritis|b|138|2817|-60709|8905
+Buenos Aires|b|882|-5038|-42810|7010
+Bucarein|b|4447|-26315|-48839|6969
+Buritis|b|303|72|-51091|6827
+Vila Buriti|b|111|-3145|-59969|2571
+Setor Buenos Aires|b|5514|-14089|-46349|9251
+Bultrins|b|1575|-7999|-34851|3925
+Buriti|b|3066|-19786|-48017|3468
+Budag|b|4528|-27231|-49661|3610
+Bulandeira|b|913|-7292|-39317|3518
+Jardim Buriti|b|5275|-15225|-59339|3321
+Buriti|b|913|-7303|-39282|2893
+Bubú|b|3113|-20287|-40410|1443
+Burtet|b|4807|-28401|-53904|2050
+Jardim Buritis|b|5309|-14601|-57519|1571
+Buritizinho|b|883|-4578|-42866|1925
+Bugi|b|967|-6354|-39283|1384
+Butiatumirim|b|3990|-25288|-49213|827
+Condomínio Residencial Buritis|b|2630|-18979|-49436|1005
+Bulungão|b|669|-5902|-42635|1651
+Bultrins|b|1556|-7854|-35593|1403
+Buenos Aires|b|1073|-6800|-39280|1221
+Buranhem|b|1511|-8664|-35731|1175
+Buritis|b|5259|-13840|-56094|872
+Buenos Aires|b|4385|-28650|-49313|522
+Buracão|b|2245|-19147|-45451|1070
+Jardim Buhler|b|4823|-29609|-51183|944
+Parque dos Buritis|b|298|2490|-50965|1160
+Bulhões|b|1552|-8121|-35055|238
+Bumerangue|b|1032|-5811|-39425|842
+Butuca|b|4469|-26590|-48994|741
+Bulandeira|b|1061|-6688|-39753|955
+Parque dos Buritis|b|5244|-13092|-55924|294
+Buracão|b|3903|-23062|-46963|270
+Jardim Residencial Butiá|b|4786|-28024|-54358|198
+Butiá Verde|b|4401|-27028|-50806|137
+Buritizinho|b|731|-10445|-45174|113
+Butantã|d|3829|-23568|-46718
+Buritirana|d|443|-10253|-47887
+Bueno de Andrada|d|3303|-21669|-48246
+Burarama|d|3112|-20681|-41347
+Buriti Cortado|d|653|-5160|-43193
+Morro do Bulé|b|3175|-23001|-44320
+Buarque de Macedo|d|2445|-20747|-43787
+Bulhões|d|3237|-22469|-44375
+Buriti|d|4979|-28298|-54393
+Buriqui Costa Nativa|b|3338|-23819|-46101
+Buritizinho|d|999|-7316|-38783
+Bugre|d|5042|-28771|-52707
+Buenolândia|d|5419|-15805|-50309
+Bueno|d|2446|-19424|-41503
+Buril|d|1941|-11439|-38232
+Bucuituba|d|1878|-12682|-42797
+Buranhém|d|1970|-16575|-40094
+Buriti|d|5185|-17978|-53551
+Buriti Grande|d|2710|-19481|-45318
+Bugre|d|3939|-25498|-49622
+Butiatuva|d|4899|-30284|-50446
+Buritizal|d|1034|-4839|-40933
+Buracica|d|2215|-12276|-38531
+Butiás|d|5050|-31190|-51121
+Butiá Inferior|d|5015|-28073|-54887
+Bulena|p|882|-4927|-42632
+Buriti do Campo Santo|p|2743|-16671|-44004
+Buriti|p|2490|-20249|-44872
+Residencial Buriti I|n|5569|-15947|-48232
+Buriti Corrente|p|501|-4758|-43653
+Vila Buriti|p|2061|-12035|-45738
+Condomínio Chácaras Buriti|p|2768|-19926|-44969
+Buriti|q|5122|-20742|-54532
+Buritizinho|p|490|-4299|-46492
+Buritizinho|p|659|-3103|-42598
+Bairro Buquirinha|n|3824|-23113|-45914
+Chácaras Buquirinha I|n|3824|-23097|-45909
+Chácaras Buquirinhas II|n|3824|-23100|-45897
+Buçuzinho|p|162|-1186|-46479
+Buriti Apua|p|958|-4143|-40827
+Buenos Aires|p|509|-4169|-43137
+Buenos Aires|p|608|-2938|-44283
+Buriti do Rei|p|808|-7189|-42049
+Buriti do Canto|p|808|-7018|-42374
+Residencial Buona Vita|n|3823|-20901|-49392
+Buritis das Mulatas|p|3079|-17768|-44617
+Buritirana|p|564|-5312|-43298
+Buriti Alto|p|5480|-14718|-47874
+Buritirana|p|793|-4360|-42886
+Bubasa|p|467|-3571|-44680
+Bureta|p|466|-4835|-46024
+Buraco|p|1405|-6909|-35003
+Busca Vida|n|1897|-12858|-38285
+Comunidade do Buçusal|p|134|-2373|-57583
+Buriti|n|3813|-21919|-47895
+Buri|p|1924|-11133|-38558
+Buriti|p|930|-4129|-40893
+Buriti|p|2230|-12114|-41152
+Burieta|p|2217|-13559|-39469
+Buraco do Dinheiro|p|1871|-11671|-38787
+Buriti Comprido|p|761|-6666|-41629
+Buriti Grosso|p|618|-2645|-43063
+Buritizal|p|618|-2659|-43138
+Buriti|p|433|-5625|-47558
+Buriti Cortado|p|1857|-12426|-44734
+Bugigão|i|2137|-16891|-39124
+Sítio do Buraco|n|3539|-23269|-47226
+Buriti dos Carneiros|p|1034|-4792|-40913
+Buriti do Alho|p|1882|-11912|-42658
+Buona Vitta Atibaia|n|3314|-23073|-46620
+Buritirana|p|556|-6855|-45167
+Buri|q|1834|-12141|-38438
+Fazenda Buri|q|1834|-12083|-38426
+Buriti|p|520|-5980|-44901
+Bulhões|p|1075|-6385|-36579
+Buriti Seco|p|617|-3265|-42790
+Bucubarana|q|182|-2244|-49509
+Bulandeira|p|1755|-11230|-37644
+Jardim Buru|n|3774|-23139|-47328
+Burajuba|q|168|-1531|-48694
+Buriti|i|978|-3181|-39447
+Buritizinho|p|2687|-15842|-44308
+Buriti|i|5309|-14060|-58781
+Lagoa do Buraco|p|739|-9354|-42596
+Buritizeiro|p|2878|-16309|-45850
+Buraco Azul|q|2231|-13319|-39066
+Buriti Grande|p|740|-6968|-41717
+Buieié|q|3087|-20713|-42830
+Buracão|q|5466|-17246|-52786
+Buraco|q|1900|-10121|-40829
+Buritirana|i|533|-5971|-45718
+Buritirana II|i|533|-5894|-45589
+Buritizal|i|533|-5975|-45745
+Buriti|p|775|-4850|-41474
+Buritizinho|i|2642|-14982|-44417
+Buritirama|p|601|-2305|-45842
+Buriti Grande|p|751|-6578|-42696
+Buriti Grande|p|2539|-17366|-44151
+Buragi|q|541|-3383|-44136
+Buia Igarapé|i|125|907|-67478
+Buriti Cachoeira|i|125|288|-69975
+Buriticupu 2.0 Núcleo Segundo|n|490|-4315|-46295
+Buriti do Meio|q|2956|-16056|-44571
+Buqueirão|q|920|-4974|-39959
+Buraco Vento|q|2220|-10955|-38740
+Buriti|i|108|-9271|-66106
+Buritizinho|i|5111|-20320|-55687
+Recanto Buritizinho|i|5111|-20331|-55667
+Buritizal 2|q|621|-2868|-45202
+Buritizal 3|q|621|-2871|-45171
+Buritizal|q|621|-2881|-45198
+Buena|n|3245|-21405|-41009
+Buiucu|q|247|-1826|-52200
+Buenos Aires|i|70|-9196|-69205
+Burrinho|n|3666|-22410|-50549
+Buriti do Castelo|p|851|-5956|-42196
+Bueno Aires|q|1520|-7982|-37633
+Buenos Aires / São José|q|1520|-7975|-37644
+Buenos Aires|q|1520|-8084|-37642
+Sítio Buenos Aires|q|1520|-8085|-37651
+Buritizal/Maracajú|i|86|-8875|-67765
+Buracão|i|460|-5139|-46575
+Buritirana|i|460|-5123|-46749
+Buritirana I|i|460|-5348|-46390
+Buritizinho|i|460|-5359|-46739
+Novo Buriti|i|460|-4963|-46052
+Buriti|p|809|-5876|-42498
+Buri|q|2075|-12848|-38872
+Buracão|i|5304|-13088|-58485
+Buritirana|q|589|-3255|-45274
+Buritiata|q|589|-3252|-45275
+Burgalhau|n|1698|-8996|-35207
+Bugaio|i|107|-2823|-66899
+Buritizal|i|466|-5223|-46209
+Buritizinho / Barra do Brejo|q|1961|-10837|-45228
+Buritizinho|q|1961|-11033|-45193
+Buritituba|i|210|-6257|-57713
+Buriti Largo|n|632|-6493|-43744
+Buraco|q|2435|-19095|-43497
+Buri|q|1931|-11785|-37555
+Bucoco|q|1931|-11959|-37752
+Buthatheri|i|137|2511|-63939
+Buracao|q|2726|-17391|-42293
+Bulhões - Santo Antônio|n|3233|-22462|-44349
+Buenos Aires|q|643|-2875|-44931
+Buenos Aires 2|q|643|-2873|-44950
+Bairro Bueirinho|n|3398|-23229|-47990
+Buqueirão dos Carlos Ii|q|2184|-10951|-41660
+Buriti / Buriti Negrote / Nova Buriti|i|5215|-13398|-60023
+Buritizal|i|63|-8838|-72290
+Buriti|i|96|-7648|-70564
+Buritizinho|q|675|-6645|-42860
+Bueira|i|544|-5536|-45598
+Buritizinho|n|5491|-16957|-48010
+Buqueirão|q|494|-3352|-45190
+Buraco de Lagoa|q|1146|-6109|-36549
+Bucuac|i|79|-5305|-72035
+Buritizal|i|5202|-14421|-53222
+Buruwe|i|5202|-14530|-53070
+Bulhoes|q|5156|-21162|-55808
+Buaçu|i|62|-9113|-69779
+Buraco|q|2421|-15300|-45626
+Buraquinhos|q|2421|-15345|-45478
+Burgos|q|468|-2852|-44103
+Buenos Aires|a|501|-5152|-43266
+Bugre|q|3090|-16785|-42171
+Buriti|i|5132|-20857|-55179
+Buritirana|q|520|-6121|-45375
+Buriti|q|792|-3741|-42612
+Burnil|q|1718|-9279|-37989
+Buritizinho|q|2996|-16480|-45124
+Buritizal|i|5226|-12542|-53241
+Buracao|q|2420|-17195|-42343
+Buretanba|i|5190|-8431|-57689
+Burixiua|i|5190|-7962|-57837
+Buridina|i|5349|-14916|-51082
+Buranhem|q|2112|-12081|-38602
+Buriti|i|444|-9461|-48141
+Buritizinho|n|3820|-20554|-47572
+Buritizal|i|370|-8490|-47613
+Bugio|i|4448|-26776|-49645
+Buri|q|2122|-12147|-38651
+Buriti do Meio|q|2689|-16117|-44585
+Buraco do Paiol|q|2886|-20842|-43416
+Buriti ou Buritirana|i|5254|-14506|-52280
+Buritizal / Norowede|i|5254|-14282|-52064
+Buriti|q|5096|-30349|-53922
+Bufão|q|2713|-18382|-42947
+Bubyrej|i|5294|-10476|-60942
+Buracão|q|5513|-17350|-52683
+Buenos Aires|a|1698|-8885|-35242
+Buriti Seco|o|2743|-16402|-44146
+Buritirana|a|484|-4637|-46856
+Bu|l|995|-4096|-38777
+Bujari|a|1309|-6444|-36172
+Buritis|o|2490|-20195|-44805
+Buriti do Meio|o|653|-5203|-43090
+Povoado Buriti Bravo|o|653|-4901|-42915
+Povoado Burutizinho|o|653|-4961|-42971
+Busca Vida|o|2039|-14064|-40206
+Buritizal|l|899|-3072|-39656
+Buriti Corrente II|o|501|-4751|-43673
+Buriti do Sangue|o|501|-4906|-43245
+Povoado Buriti Bravo|o|501|-4900|-42920
+Bulandeira|o|1834|-12272|-38463
+Bury|o|1834|-12081|-38426
+Buenos Aires|o|978|-3606|-39661
+Buenos Aires I|o|978|-3605|-39663
+Buritis|a|415|-5571|-47851
+Burrachudo|o|2604|-19603|-43263
+Buriti Danta|o|508|-4706|-43833
+Buta|o|3363|-23074|-45806
+Buraquinho|o|1969|-14204|-42605
+Fazenda Buriti|o|3069|-16355|-47219
+Buracão|l|3251|-22130|-42909
+Buritizinho|o|506|-3926|-43509
+Butantã|o|3832|-23491|-47077
+Buritizinho|o|940|-5201|-40925
+Butiazal|o|3981|-24824|-49735
+Butiá|o|3981|-24925|-49881
+Buia|o|1045|-4966|-37963
+Burizeiro|o|1905|-12659|-38422
+Fazenda Burro Morto|o|1883|-14205|-41972
+Buenos Aires|o|1716|-9425|-36574
+Sítio Buzu|o|1716|-9364|-36655
+Buriti Grande|o|830|-4260|-41983
+Buritizinho|o|830|-4391|-41751
+Buriti|o|922|-2926|-40641
+Buriti I|o|922|-2945|-40628
+Buira|o|1074|-3523|-41162
+Buira I|o|1074|-3534|-41145
+Buira II|o|1074|-3536|-41163
+Buira III|o|1074|-3539|-41155
+Buira IV|o|1074|-3543|-41155
+Buira V|o|1074|-3546|-41155
+Buira VI|o|1074|-3547|-41145
+Buira VII|o|1074|-3545|-41133
+Buira VIII|o|1074|-3545|-41133
+Buriti Jirau|o|1074|-3473|-41231
+Sítio Buriti Grande|o|1074|-3510|-41208
+Sítio Buraco|o|1700|-9691|-35812
+Morro do Burro|o|541|-3354|-44232
+Buriticupu Zona Rural|o|490|-4626|-46337
+Condomínio Buriti da Cascata|o|2322|-19733|-45202
+Buenos Aires|o|3822|-21621|-46922
+Bugres|o|4683|-29353|-50716
+Buriti|o|980|-2989|-39887
+Buriti I|o|980|-2992|-39881
+Buritizal|o|774|-4837|-42497
+Buraco d'Água|o|958|-4226|-40833
+Buraco d'Água I|o|958|-4219|-40835
+Buraco d'Água II|o|958|-4215|-40835
+Buraco d'Água III|o|958|-4211|-40835
+Buraco d'Água IV|o|958|-4228|-40837
+Buriti das Flores|o|958|-4207|-40802
+Buriti|l|2351|-19350|-44360
+Parque dos Buritis|l|2351|-19355|-44365
+Buraco do Tatu|o|2189|-12489|-38432
+Bujão|o|3246|-21734|-41872
+Fazenda Buri|o|1951|-12161|-37969
+Residencial Buena Vista|o|2352|-19785|-43626
+Buraco do Tatu - Sítio Campinas|o|1488|-7804|-35551
+Buranhem|o|1625|-8584|-35164
+Butequim|o|657|-1640|-45384
+Buranjica|o|460|-5442|-46836
+Sítio Buriti|o|972|-4538|-40808
+Bu|l|1022|-4099|-38778
+Sítio Buriti|o|2125|-10030|-43021
+Fazenda Busato II|o|2197|-13288|-43712
+Fazenda Butiá|o|1944|-9083|-39936
+Busca Vida|o|1938|-13517|-44753
+Buenos Aires|o|660|-3449|-43394
+Burisinho|o|1962|-13863|-39471
+Burizinho|o|1962|-13863|-39471
+Sítio Bugão|o|1523|-7613|-39852
+Buriti Frio|o|564|-5347|-43454
+Buriti Grande|o|2336|-16218|-44382
+Buenos Aires|o|793|-4246|-42772
+Bulandeira|o|1048|-3391|-40117
+Sítio Buxaxa|o|991|-6819|-39009
+Bucuí|o|3498|-24680|-47673
+Buritis|o|2946|-20174|-45311
+Condomínio dos Buritis|o|2946|-20117|-45295
+Fazenda Bugio|o|1934|-12168|-38802
+Buriti Partido|o|884|-8157|-44845
+Buraré|o|1647|-7660|-35346
+Bujuru|o|5000|-31608|-51389
+Buracão|o|2082|-11423|-40450
+Bairro Butiá|o|3296|-24324|-49085
+Comunidade Buiuçu|o|94|-3910|-62316
+Buqueirão|o|1717|-9740|-37510
+Buritizinho|o|2971|-15874|-44106
+Bumburum|o|1785|-10800|-37117
+Comunidade Buracão|o|2726|-17400|-42287
+Buritizal|o|885|-6479|-41876
+Sítio Buenos Aires|o|1703|-9185|-37743
+Bucaina|o|2622|-20409|-45197
+Bucaina|o|2116|-13681|-42058
+Buracão|o|2116|-13577|-42104
+Buraco do Bicho|o|1869|-16019|-39061
+Burgo|o|1730|-10044|-36679
+Buritizinho|o|1885|-10729|-43586
+Bujari 1|o|1309|-6466|-36156
+Buritirana|o|480|-2583|-44720
+Bairro Bueirinho 2|o|3398|-23221|-47988
+Buriti do Sobrado|o|721|-5308|-41753
+Buzato|o|3142|-20433|-40837
+Buriti do Meio|o|572|-2900|-43826
+Buriti dos Ramos|o|572|-2901|-43670
+Buritizal|o|572|-3092|-43682
+Buritizal dos Reis|o|572|-2962|-43951
+Buritizinho dos Souzas|o|572|-3133|-43569
+Bugio|o|2200|-12182|-39359
+Buraco d'Água|o|2200|-12097|-39288
+Buraco d'Água|l|668|-5786|-42642
+Buraco d'Água 2|l|668|-5784|-42635
+Buriti das Pedras|o|581|-6399|-44021
+Buritizais|o|5377|-12966|-46213
+Buriti I|o|930|-4133|-40891
+Sítio Buracão|o|1697|-9567|-37004
+Buraco|o|912|-5155|-38723
+Buritirana|o|675|-6186|-42854
+Buritizinho II|o|675|-6572|-42874
+Buritizinho dos Pereiras|o|583|-6063|-43818
+Sítio Butão|o|1040|-6280|-39213
+Buritir|o|505|-2417|-46333
+Bujari|o|1012|-7027|-39639
+Fazenda Búzios|o|1667|-9453|-36115
+Butiá|o|5046|-30634|-51415
+Bueno|o|1003|-3609|-39858
+Buriti da Barra|o|2710|-19250|-45225
+Condomínio Buritizinho|o|2710|-19402|-45347
+Buriti|o|573|-3430|-43768
+Buritizinho|o|2073|-11226|-43987
+Buenos|o|2703|-22298|-45359
+Butua|o|2609|-20428|-44494
+Buriti|o|772|-3569|-42033
+Burizinho|o|1976|-14867|-39950
+Buira|o|953|-4035|-40790
+Budega Velha|o|2123|-10233|-37787
+Sítio Buenos Aires|o|1326|-7182|-35503
+Buriti|o|604|-2619|-43402
+Buriti So|o|672|-5419|-42061
+Buriti da Areia|o|672|-5268|-42143
+Buritizal|o|672|-5232|-42088
+Buris|o|1988|-13907|-39369
+Bulandir de Baixo|o|1612|-8752|-35931
+Bugios|o|2466|-20716|-45624
+Buriti|o|1034|-4806|-40893
+Buriti I|o|1034|-4795|-40910
+Buriti II|o|1034|-4804|-40899
+Buriti dos Carreiro|o|1034|-4789|-40917
+Buritizal I|o|1034|-4865|-40972
+Buritizal II|o|1034|-4810|-40892
+Buritizal III|o|1034|-4813|-40890
+Buritizal IV|o|1034|-4822|-40891
+Buritizal V|o|1034|-4785|-40930
+Buritizal VI|o|1034|-4787|-40933
+Buritizal VII|o|1034|-4788|-40933
+Buzio|o|2099|-13718|-39282
+Buritis|o|2964|-19972|-44827
+Buriti Cristalino|o|1882|-12084|-42726
+Buritis|o|3064|-16216|-44696
+Buriti dos Braz|o|969|-4888|-40930
+Buriti dos Braz I|o|969|-4889|-40925
+Buriti da América|o|716|-4495|-42026
+Buri|o|1945|-14408|-39969
+Buriti|o|1964|-11060|-42736
+Buraco d'Água|l|778|-5787|-42641
+Buraco d'Água 2|l|778|-5785|-42635
+Lagoa do Buraco|o|683|-10149|-43931
+Buenos Aires|o|933|-4719|-40113
+Nova Buriti|o|2331|-14955|-44739
+Sítio Buenos Aires|o|1022|-4120|-38844
+Buritizinho|o|692|-5552|-42346
+Buriti da Maria Chica|o|492|-3152|-43872
+Buritizinho|o|2342|-17991|-44216
+Buriti|o|4581|-26565|-50607
+Residencial Bueno|o|5500|-18782|-50476
+Morro dos Bugres Baixo|o|4971|-29434|-50938
+Bairro do Bueno|o|3691|-21557|-50564
+Buriti|o|679|-6222|-41817
+Butiá 02|o|5050|-31225|-51158
+Buriti Grande|o|782|-5445|-42548
+Burrinho|o|2725|-19183|-42614
+Buritizinho|o|2803|-16052|-44155
+Buriti do Meio|o|751|-6597|-42697
+Buzu|o|681|-6673|-42522
+Buracão|o|2338|-19021|-42646
+Buriti do Padre|o|726|-5128|-42281
+Assentamento Bugio|o|825|-8188|-41977
+Buriti do Meio|o|820|-5258|-42359
+Burareiro|o|18|-9705|-62716
+Sítio Bulandeira|o|1270|-6473|-38567
+Buraco Grande|o|2484|-20460|-43200
+Bairro do Buzo|o|3697|-21694|-51644
+Buritizinho|o|854|-10127|-45183
+Burati|o|4923|-29067|-51498
+Buracão|o|2734|-18544|-44042
+Buraco|o|2870|-20743|-43903

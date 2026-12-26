@@ -1,0 +1,257 @@
+Nasser|b|5122|-20413|-54632|33403
+Narandiba|b|2162|-12959|-38441|16758
+Cidade Náutica|b|3836|-23947|-46414|31627
+Nazaré|b|169|-1452|-48484|17755
+Parque das Nações|b|3801|-23637|-46521|17511
+Nações|b|4020|-25666|-49295|25911
+Nambi|b|3560|-23196|-46861|18091
+Nazaré|b|2162|-12977|-38506|9018
+das Nações|b|4337|-26980|-48649|20950
+Nazaré|b|2309|-19852|-43896|7716
+Parque das Nações|b|1110|-5930|-35224|10949
+Nacional|b|16|-8727|-63913|7697
+Jardim Natal|b|2663|-21732|-43400|4781
+Vila Natal|b|3416|-23900|-46434|8081
+Navegantes|b|4931|-29998|-51200|3315
+Naelson Panta Júnior|b|1416|-7136|-34955|6443
+Parque das Nações|b|934|-3747|-38607|3538
+Alto da Nação|b|1575|-8001|-34854|3482
+Nagibão|b|239|-3031|-47461|5129
+das Nações|b|4379|-27245|-52031|5002
+Natal|b|2630|-18990|-49471|3986
+Nazaré|b|1501|-8019|-34966|3488
+Nazaré|b|4130|-25299|-54080|4689
+das Nações|b|4424|-26889|-49243|4036
+Nações|b|2805|-18928|-46965|3737
+Nancilândia|b|3203|-22738|-42848|2330
+Natal do Murubira|b|169|-1133|-48446|1179
+Nações|b|1293|-7192|-35878|1698
+Residencial Nadime Derze|b|2630|-18985|-49428|2537
+Jardim Nayara|b|3434|-23645|-46814|1668
+Jardim Nazareno|b|2315|-19999|-44134|1188
+Náutica|b|4030|-25459|-54509|1305
+das Nações|b|4401|-27026|-50907|2763
+Jardim Nazaré|b|5309|-14642|-57485|1645
+Navegantes|b|4452|-28489|-48773|1939
+Navegantes|b|4696|-29283|-51510|2126
+Nair Araújo|b|59|-8175|-70355|1868
+Nazaré|b|4379|-27235|-52036|1361
+Jardim das Nascentes|b|4176|-25408|-49126|1130
+Naspolini|b|4477|-28648|-49196|1953
+Natuba|b|1648|-8138|-35310|902
+Natureza|b|4379|-27213|-52064|983
+Navegantes|b|4528|-27185|-49601|981
+Nazaré|b|5044|-28069|-52025|1365
+Nazareth|b|3174|-20310|-40316|536
+Vila Nazaré|b|2626|-20083|-44589|765
+Conjunto Nassau|b|913|-7326|-39301|807
+Nazaré|b|2456|-19522|-42629|706
+Navegantes|b|4747|-29242|-51861|1205
+Navegantes|b|4299|-26223|-51083|791
+Navegantes|b|4626|-29406|-51940|994
+das Nações|b|4837|-29490|-51994|595
+Nações|b|12|-9424|-61991|813
+Jardim Natal|b|826|-7079|-41413|553
+Nápoli|b|4051|-25111|-53022|1289
+Parque das Nações|b|3532|-24117|-49326|571
+Vila Nazaré|b|1990|-14796|-39067|296
+Nak Nuk|b|2754|-17852|-40338|509
+Naufel|b|3609|-21464|-46995|336
+Jardim Nações Unidas|b|3393|-21153|-48965|256
+das Nações|b|5108|-22159|-53768|547
+Navegantes|b|4846|-29592|-55489|388
+Narciso Pessoa|b|1064|-3722|-41026|104
+Navegantes|b|4645|-27920|-53044|323
+Jardim das Nações|b|5190|-9564|-57386|148
+Vila Nandi|b|4584|-28569|-49148|111
+Parque Nacional|b|4030|-25594|-54394|26
+Nazaré|d|16|-8165|-63320
+Nascente|d|1477|-7881|-40476
+Natinópolis|d|5416|-15225|-49323
+Nascente|d|899|-3275|-39905
+Naraniú|d|1073|-6661|-39255
+Nagé|d|2075|-12725|-38934
+Natal|d|324|-5883|-48159
+Nazaré do Pico|d|1528|-8323|-38413
+Nazaré de Minas|d|2759|-21086|-45312
+Natingui|d|4154|-24022|-50806
+Nazaré|d|1389|-7069|-36202
+Naque-Nanuque|d|2248|-19185|-42428
+Chácara Natali|n|3829|-23877|-46754
+Vila Naval|n|5569|-15979|-47975
+Nazaré|p|186|-1431|-47680
+Narandiba|p|1834|-12200|-38402
+Nambebé|p|2120|-9479|-38367
+Naveslândia|p|5450|-18094|-51499
+Vila Nazaré|p|223|-3130|-48946
+Naru|p|475|-5359|-45453
+Vila Nova Nazaré|p|225|-2080|-54255
+Nazaré|p|196|-3953|-48028
+Vila Nazaré|p|185|-1557|-47112
+Sítio da Naninha|p|2086|-10498|-39403
+Nazaré dos Patos|p|177|-3445|-49602
+Nazaré do Mocajuba|p|195|-882|-47924
+Nazaré do Tijoca|p|195|-828|-47871
+Nazaré|p|237|-3560|-51091
+Nambuaçu de Baixo|p|608|-2923|-44192
+Nambuaçu de Cima|p|608|-2931|-44178
+Centro do Nascimento|p|483|-3590|-45803
+Centro do Nazaré|p|582|-5321|-43825
+Nazaré do Pico - Ponta da Serra|p|1528|-8260|-38258
+Natanael|p|2890|-15868|-42743
+Nazário|p|2700|-18718|-41001
+Nação Xambá|q|1575|-8001|-34893
+Nazaré|p|274|-742|-47292
+Vila Nazaré|p|268|-5504|-48733
+Nazaré|p|170|-3072|-55102
+Praia dos Namorados|n|3285|-22734|-47238
+Nazaré dos Costa|p|583|-6003|-43831
+Nascença|p|1086|-6186|-35255
+Nazaré|a|111|-3110|-59523
+Nazaré do Bruno|q|501|-4838|-42998
+Nassepotiti / Nascepotiti / Nansepotiti|i|158|-9507|-54005
+Nazaré|q|978|-3571|-39547
+Recanto da Natureza|n|3870|-23373|-47927
+Nazaré do Fugido|p|215|-881|-47586
+Nazatyw|i|239|-2735|-46724
+Namastê|q|3063|-21111|-42924
+Nabekob Abalakiba - Linha 12|i|3|-11236|-61263
+Nazaré|p|610|-5465|-44551
+Nadador|p|1111|-6155|-38349
+Nazario|i|940|-5106|-40977
+Condomínio Nascentes do Parurú|n|3492|-23702|-47329
+Namunkura|i|5198|-15184|-52859
+Senhora de Nazaré|i|114|-3866|-57174
+Namor|i|99|-7278|-62928
+Nazaré do Airi|q|225|-1962|-54117
+Narcisa|q|185|-1682|-46953
+Nazaré do Urua|i|112|-5338|-60713
+Nazaré|i|125|627|-66141
+do Sitio Nazaré|q|276|-1502|-47591
+Na'hu Hemba|i|232|-327|-55743
+Naret|i|232|-358|-55794
+Nova Nascente|i|5175|-20938|-54980
+Vila Natal / Parque Imbiry|n|3377|-22715|-45593
+Bairro das Nações|n|3786|-22924|-49622
+Natal|i|80|-3559|-59219
+Natal Felicidade|i|80|-3569|-59232
+Nascença|p|1819|-10387|-36896
+Vila Nass|n|3159|-20109|-40678
+Recanto Natalino Bertoldo/Sítio Maria Joana|n|3761|-23713|-46366
+Nazaré|q|611|-2460|-45462
+Nazário|q|872|-9230|-42743
+Parque Náutico|n|3645|-21606|-49271
+Nana Syna|i|147|-355|-61151
+Nawa|i|147|-854|-60522
+Nambiste|i|59|-9642|-71462
+Novo Natal|i|59|-8079|-70344
+Najaty|i|302|1485|-53053
+Ñandéva|i|5120|-22617|-54930
+Nazaré|q|513|-1849|-44860
+Nafukua|i|5282|-12103|-53295
+Nareje|i|5282|-11713|-52928
+Naporo|i|5229|-9590|-54252
+Náutico|n|5330|-16216|-48423
+Nazário|i|1537|-8631|-37812
+do Nazário|i|1537|-8637|-37808
+Vila Nazaré|i|116|-3630|-58803
+Condomínio Náutico Piracaia|n|3699|-23012|-46403
+Parque Náutico Jaguari|n|3699|-22996|-46386
+Nazaré|n|1001|-7302|-38906
+Parque Náutico|n|3516|-23279|-49184
+Naporepi|i|137|3161|-62169
+Nago|q|2726|-17366|-42336
+Nazaré|q|1070|-3610|-39534
+Nazaré|i|22|-12119|-62616
+Nazaré 2|i|22|-12123|-62614
+Comunidade Natal do Bom Jardim|i|132|-2582|-67295
+Vila Naiara|n|1072|-4098|-40439
+Nambikwara Aroeira Central|i|5215|-12720|-59985
+Nambikwara Mamainde Central|i|5215|-13200|-60137
+Nambiquara 13 de Maio|i|5215|-13737|-59676
+Nambiquara Auxiliadora|i|5215|-13642|-59630
+Nambiquara Cabeceira|i|5215|-13660|-59640
+Nambiquara Manduca|i|5215|-13423|-59816
+Nambiquara Verde|i|5215|-13477|-59735
+Nanbiquara Central|i|5215|-13580|-59598
+Naiva|i|544|-5506|-45555
+Natan|i|544|-5486|-45549
+Nativa|i|544|-5433|-45616
+Namuhu|i|136|4081|-64386
+Nazaré|i|79|-6858|-72221
+Natal|i|5202|-14508|-53047
+Nautico Clube|n|2545|-20191|-49095
+Nazaré do Enuixi|i|123|-525|-65079
+Parque Náutico|n|3379|-24964|-47906
+Narahipiu|i|143|2512|-63689
+Narahipiu 2|i|143|2509|-63694
+Nazaré 2|q|647|-1953|-44956
+Nautukirs Pisiors|i|5278|-16238|-59450
+Novo Natal|i|60|-9395|-72099
+Naruvôto|i|5226|-12941|-52855
+Residencial Natural Vale I e II|n|3804|-20921|-50575
+Nascente|i|444|-9651|-48388
+Condomínio Nasa Park|n|5146|-20278|-54514
+Nazaré|i|68|-9320|-70389
+Nova Nazaré|i|68|-9343|-70376
+Nanbikuara Alantesu Central|i|5255|-14159|-59835
+Nabure Eiao|i|5227|-15354|-52897
+Navegantes|n|4761|-27927|-52360
+Natinópolis|n|5527|-15226|-49325
+Naquibe|i|5294|-10914|-61418
+Nair Pereira da Costa|a|1795|-10183|-37696
+Recanto da Natureza|i|384|-6064|-47499
+Naufragados|o|4398|-27833|-48563
+Recanto Fazenda Nata|o|4102|-23356|-51043
+Comunidade na Estrada Colônia Viçosa|o|16|-8852|-63834
+Condomínio Náutico|n|2250|-20075|-48174
+Nari Bela Flor|a|58|-11030|-68668
+Natal|a|636|-4335|-44658
+Naja|a|329|-5703|-47775
+Nativo a São José|o|3164|-18903|-39771
+Nazaré do Seco|l|217|-659|-47563
+Navalha|o|1483|-8172|-36421
+Najazal|o|476|-2922|-42773
+Loteamento na Estrada Municipal Luiz Man Filho IBG 189|o|3491|-21769|-49026
+Loteamento na Rodovia SP-304 na Divisa de Município|o|3491|-21888|-48819
+Nazaré|o|1852|-11240|-38959
+Nambu|o|621|-2824|-44981
+Nado de Baixo|o|2060|-13706|-41882
+Nado de Cima|o|2060|-13701|-41896
+Nascimento|o|872|-9008|-42796
+Condomínio Naomi|o|2693|-21647|-45909
+Fazenda Nagayama|o|2139|-17156|-39509
+Nazaré|o|2981|-20062|-44214
+Condomínio Namá|o|3733|-21503|-49739
+Vila Natalina de Massambará|o|3265|-22320|-43530
+Parque Nacional do Itatiaia|o|3208|-22441|-44609
+Nascença|o|1743|-9896|-36545
+Centro de Nazaré II|o|582|-5328|-43825
+Nambu|o|488|-3795|-43033
+Nazaré|o|1014|-5575|-40819
+Condomínio das Nascentes|o|5330|-16011|-48561
+Natureza viva|o|1980|-13911|-39483
+Vila Navegante|o|594|-3724|-45087
+Nazarezinha|o|274|-879|-47196
+Nascente|o|906|-7218|-40003
+Nazlândia|o|703|-3250|-41793
+Narciso|o|1383|-6330|-36279
+Vila Naiara I|o|1072|-4097|-40442
+Nazaré dos Amados|o|463|-1569|-45007
+Condomínio Náutico Riviera do Lago|o|2328|-21171|-44883
+Nazaré|o|523|-5477|-43895
+Nascente Massapê|o|1388|-7420|-34858
+Nambi do Meio I|o|926|-4188|-39273
+Nascente Tietê|o|3771|-23590|-45753
+Bairro dos Narcisos|o|3528|-23731|-49462
+Assentamento Nancy|o|2078|-15604|-39513
+Nazaré do Aporema|o|309|1231|-50847
+Nazaré|o|3844|-24178|-47803
+Natur de Assis|o|2167|-13255|-39774
+Núcleo na Vista Longa|o|2449|-21217|-45381
+Nardo|o|2516|-21987|-45984
+Nação|o|1802|-10579|-37711
+Nazária|o|1053|-5265|-38248
+Nazária II|o|1053|-5270|-38246
+Nazária III|o|1053|-5267|-38243
+Nazária IV|o|1053|-5259|-38241

@@ -1,0 +1,39 @@
+Nova Constituinte|b|2162|-12862|-38463|9368
+Conselheiro Paulino|b|3223|-22226|-42531|11905
+Consolação|b|3759|-22425|-47569|9912
+Parque Conselheiro Tomaz Coelho|b|3191|-21751|-41331|5737
+Consolação|b|3174|-20307|-40312|2190
+Constantino|b|2805|-18939|-46985|2022
+Vila Conselheiro Rodrigues Alves|b|3475|-22805|-45205|1776
+Conservas|b|4837|-29477|-51978|1885
+Conselheiro Estelita|b|917|-4334|-38882|1657
+Nossa Senhora Consoladora|b|4785|-27877|-52232|1753
+Constantino|b|72|-10649|-68490|1017
+Centro de Conservatória|b|3263|-22290|-43928|507
+Nossa Senhora Consoladora|b|4836|-28207|-51534|471
+Consolata|b|4828|-29510|-54705|619
+Consolação|d|3829|-23543|-46650
+Conservatória|d|3263|-22291|-43927
+Conselheiro Mata|d|2483|-18290|-43982
+Conselheiro Zacarias|d|4245|-23413|-49979
+Conselvan|d|5195|-9929|-59915
+Consolata|d|5063|-27746|-54305
+Constantino|d|4938|-29183|-52317
+Conselheiro Josino|n|3191|-21500|-41343
+Consolação|p|624|-5585|-44348
+São Constâncio|p|550|-4069|-44990
+Consciência Negra|q|1062|-5987|-40293
+Povoado Conserva|q|621|-2758|-44983
+Conserva|q|621|-2756|-44984
+Conserva|q|580|-2752|-44989
+Consciência Negra|q|3081|-18002|-46895
+Constantino|i|145|4099|-60372
+Conselheiro III|a|1631|-8929|-38106
+Constantino|o|2704|-20441|-43144
+Conselho|o|954|-3223|-41168
+Conselho I|o|954|-3219|-41183
+Consolo|o|1858|-11916|-40119
+Conselho|o|1818|-10817|-37550
+Conselho|o|879|-7045|-41396
+Alto Constantino|o|4938|-29210|-52370
+Fazenda Constância|o|3277|-20500|-49174

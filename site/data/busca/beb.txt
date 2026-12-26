@@ -1,0 +1,66 @@
+Beberibe|b|1596|-8005|-34896|7089
+Bebedouro|b|817|-2921|-41772|2437
+Bebedouro|b|1696|-9620|-35765|1128
+Residencial Bebedouro|b|3335|-20930|-48474|2524
+Bebedouro|d|3139|-19472|-40114
+Bebelândia|p|1416|-7078|-34961
+Bebedouro|p|1673|-10239|-36244
+Bebedouro|p|2194|-12497|-41737
+Bebedouro|p|883|-4371|-42888
+Bebedouro|p|582|-5907|-43497
+Bebedouro 1|p|1857|-12424|-44566
+Bebida Velha|p|1188|-5344|-35534
+Bebedouro|p|1803|-10673|-36887
+Bebedouro|p|2649|-19120|-44003
+Bebedouro|q|1900|-10089|-40805
+Bebedouro|i|533|-6060|-46042
+Bebedouro|q|1874|-13522|-43422
+Bebedouro|q|1860|-10612|-42697
+Bebedouro|q|2697|-14654|-44006
+Bebe Fumo|q|602|-2503|-45455
+Bebedouro|q|2009|-11105|-42337
+Bebedouro 1|o|1590|-9085|-40283
+Bebedouro 2|o|1590|-9108|-40297
+Bebedouro 3|o|1590|-9107|-40313
+Bebedouro 4|o|1590|-9124|-40297
+Bebedouro 5|o|1590|-9105|-40325
+Bebi Água|a|588|-2994|-45486
+Bebedouro|l|662|-3025|-45150
+Bebida Nova|o|940|-5415|-40731
+Bebedouro|o|2196|-10426|-40146
+Fazenda Bebedouro|a|2720|-19234|-46041
+Bebedouro|o|2064|-13062|-42677
+Bebedouro|o|1073|-6786|-39252
+Bebedouro I|o|1073|-6773|-39249
+Fazenda Bebedouro|o|2198|-9863|-41726
+Bebedouro|o|660|-3475|-43383
+Bebedouro|o|2515|-14883|-42801
+Bebedouro|o|1915|-14264|-43739
+Bebedouro|o|2143|-11002|-39837
+Bebedouro|o|1907|-15313|-41221
+Povoado Bebedouro|o|536|-2705|-43769
+Bebedouro|o|990|-6542|-39550
+Bebedouro|o|2971|-15958|-43963
+Bebedouro|o|2110|-11314|-38380
+Bebedouro|o|2116|-13407|-42245
+Bebedouro|o|480|-2478|-44804
+Bebedouro|o|2127|-10695|-40278
+Fazenda Bebedouro|o|2127|-10694|-40278
+Bebe Mingau|o|572|-3051|-43855
+Bebe Água|o|2190|-12726|-39150
+Sítio Bebedouro|o|1250|-6894|-38416
+Sítio Bebedouro|o|1255|-6453|-35667
+Bebedouro|o|1656|-9648|-37124
+Bebedouro|o|1928|-12814|-39190
+Fazenda Bebedouro|o|1928|-12827|-39186
+Bebedouro|o|1871|-11647|-38744
+Bebinha|o|3974|-25431|-51924
+Bebedouro|o|2050|-14103|-42141
+Bebedouro|o|1326|-7152|-35529
+Assentamento Bebedouro|o|743|-5973|-42334
+Bebedouro de Almas|o|2009|-10909|-42279
+Bebedor|o|627|-6289|-43092
+Bebedouro|o|803|-5410|-42846
+Bebedouro|o|1881|-12434|-43906
+Bebedouro II|o|1803|-10654|-36849
+Bebedouro|o|5352|-16143|-52364

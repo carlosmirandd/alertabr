@@ -1,0 +1,36 @@
+Mossunguê|b|4005|-25437|-49326|12246
+Mosqueiro|b|1754|-11111|-37142|4687
+Jardim Mossoró|b|5219|-15651|-56047|2036
+Parque Moscoso|b|3174|-20320|-40342|1654
+do Moscoso|b|3174|-20316|-40343|600
+Mosteiro|b|3519|-24181|-46790|703
+Mosaico / Esplanada / Sonho Verde|b|5508|-17322|-48266|554
+Mosquito|b|4314|-27291|-49752|468
+Mosqueiro|d|169|-1123|-48430
+Mosquito|d|899|-3089|-39688
+Mostardas|d|3616|-22725|-46630
+Mosquito|p|1944|-8665|-39674
+Nova Mossoró 2|n|1162|-5123|-37327
+Mosquito|p|584|-6724|-44288
+Mosqueada|p|743|-6027|-42179
+Moskow|i|139|2736|-60177
+Balneário Mostardense|n|4869|-31152|-50812
+Alto Mosquitinho|n|4314|-27340|-49703
+Mosquito I|o|899|-3096|-39697
+Mosquito II|o|899|-3083|-39691
+Fazenda Mosquito|o|1653|-9489|-35979
+Sítio Mosquito 1|o|1523|-7510|-39650
+Sítio Mosquito 2|o|1523|-7513|-39657
+Mosquito|o|1496|-8377|-39404
+Mosquito|o|1840|-14596|-41132
+Mosquito I|o|935|-6703|-39081
+Mosquito II|o|935|-6700|-39088
+Mosquito III|o|935|-6698|-39088
+Mosquito|o|567|-6409|-44893
+Mosquito|o|939|-3678|-40669
+Mosteiro da Ressurreição|o|4420|-26868|-48792
+Mostarda|o|2268|-20156|-43125
+Mosquito|o|511|-3779|-44982
+Mostarda|o|2108|-12796|-42193
+Mosquita|o|1718|-9314|-37985
+Mosquito|o|477|-3050|-43352

@@ -1,0 +1,34 @@
+Chora|b|1051|-4049|-40872|878
+Choró|b|821|-8138|-41141|850
+Chonin de Baixo|d|2558|-18671|-41984
+Chorão|d|4807|-28295|-53902
+Choupana|d|5340|-16336|-50080
+Choro|p|2490|-20055|-44925
+Choró Vaquejador|p|931|-4212|-38232
+Choró Beberibe I|p|918|-4210|-38214
+Choró Beberibe II|p|918|-4211|-38218
+Chorão|q|1490|-9035|-36540
+Choro de Baixo|o|2490|-20044|-44912
+Choro de Cima|o|2490|-20069|-44931
+Choro do Meio|o|2490|-20063|-44919
+Choró Vaquejador|l|918|-4214|-38227
+Choró Bebedouro|o|931|-4204|-38342
+Choró Jatobá|o|931|-4235|-38363
+Choró Jatobá I|o|931|-4216|-38361
+Choró Jatobá II|o|931|-4201|-38354
+Choró Lagoinha|o|931|-4246|-38312
+Choró Beberibe|o|918|-4207|-38207
+Choró Beberibe III|o|918|-4210|-38218
+Lagoa do Chocalho|o|1795|-10173|-37403
+Choró|o|917|-4546|-38773
+Chora|o|1048|-3338|-40098
+Choró Carnaubinha|o|938|-4251|-38413
+Choró Martins|o|938|-4262|-38417
+Choró Martins I|o|938|-4276|-38436
+Choró Nova Vida|o|938|-4311|-38461
+Choró Tapera|o|938|-4289|-38448
+Chocó|o|1583|-8381|-39720
+Chorador|o|1591|-8242|-36672
+Chora|o|2477|-22447|-45289
+Chorador|o|1721|-9425|-36462
+Choro|o|2814|-20230|-45228

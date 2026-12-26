@@ -1,0 +1,77 @@
+Jiquiá|b|1596|-8085|-34924|12051
+Parque do Jiqui|b|1110|-5912|-35196|3829
+Jiquiá|b|1469|-8701|-35525|1510
+Jibóia|b|976|-3951|-38518|359
+Jirau|d|903|-4656|-37944
+Jiribatuba|d|2237|-13063|-38797
+Vila Jirau - Embaúba|p|16|-9423|-64696
+Jiquiri|p|465|-3058|-42139
+Jirau|p|1546|-8883|-37458
+Jiribá|p|2133|-14883|-40289
+Jiboia|p|180|-2208|-46347
+Jiquiri|p|517|-4833|-44957
+Jiboia|p|2148|-11483|-39385
+Jiboia|p|1912|-14598|-41245
+Jirau do Itiúba|p|1737|-10131|-36787
+Jitirana / Taiwa|i|475|-5699|-45297
+Jitirana Dois|i|475|-5704|-45297
+Jitirana|p|1129|-5802|-37936
+Sítio Jiquiri 2|p|1706|-9300|-36888
+Ji Ponta|i|125|1041|-69238
+Jikirity Manga|i|232|-331|-55831
+Jibóia|q|2060|-13646|-41848
+Jiquiri|q|616|-3234|-44302
+Jiquiri e São Raimundo|q|616|-3228|-44289
+Nova Jiboia|i|460|-5427|-46682
+Jiruru'wyry|i|302|886|-53077
+Fazenda Jiboia 1|i|1496|-8502|-39415
+Fazenda Jiboia 2|i|1496|-8500|-39413
+Fazenda Jiboia 3|i|1496|-8503|-39407
+Fazenda Jiboia 4|i|1496|-8517|-39405
+Fazenda Jiboia 5|i|1496|-8507|-39404
+Jiboia|i|1496|-8506|-39414
+Jiquiri|i|1541|-8652|-37950
+Jito|i|1631|-9131|-38190
+Jiquiri|q|591|-4405|-44209
+Alto do Jitaí|q|2148|-11560|-39422
+Jiboia|q|1847|-10593|-40251
+Jiboia Viva|i|60|-9299|-72054
+Jiboia|q|2172|-12071|-38838
+Jiboia Tucuto|a|1496|-8486|-39417
+Jiboia I|o|2239|-15050|-40819
+da Jiboia|a|1658|-9870|-37221
+Jiboia|o|2196|-10549|-40188
+Jiboia|o|1929|-11432|-39173
+Jirau de Cima|o|830|-4191|-41795
+Jiqui|o|1522|-8311|-35182
+Povoado Jiquiri|o|512|-4248|-44207
+Fazenda Jiqui|o|1994|-12236|-39430
+Lagoa do Jirau|o|918|-4308|-37977
+Lagoa do Jirau I|o|918|-4306|-37988
+Jiboia|o|5175|-21011|-54640
+Jiquiri|o|621|-2775|-44840
+Jiboia|o|1795|-10165|-37389
+Sítio Jiqui|o|1609|-8637|-39672
+Jiboia|o|1908|-10668|-39605
+Jirinário|o|1618|-8004|-38758
+Sítio Jitirana|o|1556|-7880|-35670
+Jijoca dos Lulas|o|988|-2855|-40453
+Jiboia|o|1060|-5048|-40278
+Povoado Jiquiri|o|654|-4580|-44691
+Comunidade Jiboia|o|130|-5695|-63309
+Jindaí|o|1599|-8649|-35209
+Jitirana|o|2113|-10885|-41227
+Jiqui|o|912|-5293|-39043
+Jiqui I|o|1040|-6166|-39040
+Sítio Jiquiri|o|1677|-9450|-36783
+Jiló|o|2155|-13493|-41882
+Jiboia|o|1971|-10768|-38270
+Jitirana|o|1859|-10703|-38692
+Jiboia|o|1773|-9958|-37185
+Povoado Jipuba|o|534|-2088|-44667
+Fazenda Jitirana|o|1660|-9221|-36140
+Jiboia|o|415|-5460|-47750
+Jiboia|o|566|-3527|-42979
+Jiboia|o|451|-4258|-43234
+Sítio Jiquiri|o|1706|-9291|-36895
+Jiboia|o|874|-7345|-44268

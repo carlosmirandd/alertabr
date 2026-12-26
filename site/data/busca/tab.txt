@@ -1,0 +1,476 @@
+Taboão|b|3479|-23423|-46502|75737
+Tabuleiro do Martins|b|1696|-9573|-35763|61194
+Taboão|b|3419|-23668|-46603|45772
+Taboão|b|3811|-23657|-46596|29574
+Tabajara|b|1575|-7976|-34865|12718
+Tabatinga|b|1501|-7998|-34978|12639
+Tabajaras|b|3067|-18927|-48287|5918
+Tabapuá|b|934|-3731|-38613|7384
+Tabajara|b|1586|-7972|-34880|7346
+Tabuba|b|934|-3659|-38698|6867
+Tabuazeiro|b|3174|-20295|-40325|6987
+Tabapuá - Brasília|b|934|-3741|-38625|6386
+Taboão|b|4005|-25372|-49281|3470
+Tabajara Brites|b|5079|-29789|-57113|8738
+Tabuleiro|b|4362|-27003|-48654|8641
+Tabatinga|b|1539|-7812|-34914|5811
+Taboão|b|3353|-22982|-46534|4764
+Tabuleta|b|882|-5124|-42805|2601
+Tabuleiro do Catavento|b|1045|-4918|-37987|5060
+Taboão|b|4528|-27218|-49615|4656
+Taboleiro dos Oliveiras|b|4437|-27106|-48621|3936
+Tabuleiro|b|2044|-9435|-40476|2158
+Tabajaras|b|882|-5007|-42766|1152
+Tabatinga|b|4974|-30872|-55484|2240
+Tabajara|b|3113|-20304|-40393|1168
+Taboca|b|749|-6773|-43047|1898
+Taboleiro|b|967|-6356|-39294|1401
+Tabuleiro|b|817|-2932|-41791|1145
+Tabajaras|b|3048|-17859|-41500|1118
+Taboca|b|1798|-10874|-37138|902
+Jardim Tabaetê|b|4120|-23447|-51925|543
+Tabuleiro do Alto São João|b|1045|-4940|-37999|897
+Tabuleiro da Vaquejada|b|1045|-4927|-37984|857
+Taboca|b|124|-3105|-67949|1043
+Taboqueiras|b|921|-7491|-38990|684
+Tabatinga|b|3888|-23569|-45264|529
+Parque Tabajara|b|1051|-4029|-40872|585
+Tabocal|b|135|-3119|-58156|368
+Parque do Taboão|b|2398|-18998|-46321|333
+Tabainha|d|1064|-3475|-40828
+Taboca|d|270|-6095|-52244
+Tabajara|d|12|-8934|-62056
+Tabocas|d|1523|-7434|-39843
+Taboquinhas|d|2004|-14350|-39171
+Tabaúna|d|2254|-19500|-41307
+Tabuleiro do Mato Dentro|d|2435|-19062|-43541
+Taboleiro|d|1262|-6694|-35639
+Tabajara|d|2595|-19587|-41768
+Taboãozinho|d|4630|-29239|-52991
+Taboleiro do Castro|d|2236|-12934|-39400
+Tabajara|d|4962|-29150|-53065
+Tabajara|d|3566|-21285|-51125
+Taboas|d|3240|-22209|-43625
+Taboleiro|d|900|-6737|-39956
+Tabuão|d|2323|-21987|-44034
+Taboa|d|2430|-16234|-41689
+Taboca do Pau Ferrado|p|882|-5089|-42668
+Taboquinha|p|882|-4961|-42703
+Taboquinha II|p|882|-4957|-42703
+Tábuas|p|2743|-16509|-43813
+Tabuba 2|p|934|-3668|-38710
+Taboquinha|p|1652|-9878|-36590
+Tabuleiro da Vitória|q|2162|-12909|-38436
+Tabocas|p|1778|-10755|-37416
+Tabuleiro de Várzea|p|2231|-13293|-39374
+Sítio Taboca|p|1064|-3799|-40945
+Tabuleiro|p|2201|-11694|-39090
+Taboquinha 1|p|1483|-8297|-36448
+Tabuleiro|p|903|-4617|-37831
+Tábua Lascada|p|903|-4640|-37796
+Taboca|p|476|-3040|-43129
+Tabocas|p|512|-4040|-44000
+Tabuleiro Alegre|p|1052|-3561|-39097
+Tabatinga|p|212|-2255|-55780
+Tabareuzinho|p|662|-3121|-45122
+Tabuleiro Alegre|p|920|-4856|-39719
+Tabocas|p|686|-4285|-42433
+Taboca da Onça|p|510|-5914|-44359
+Tábua|p|3246|-21493|-41750
+Tabuleiro da Lagoa Queimada|p|1837|-12983|-39601
+Tabuleiro|p|1930|-12326|-38711
+Sítio Tabocas|p|1067|-3807|-40949
+Tabuão|p|2781|-22188|-46421
+Taboquinha|p|1743|-9874|-36592
+Tabuleiro de Dentro|p|1743|-9996|-36488
+Tabuleiro Alto|p|1048|-3344|-40158
+Taboca|p|582|-5748|-43235
+Tabela|p|1898|-13922|-39125
+Tabatinga|p|1381|-7281|-35135
+Tabuleiro da Bahiana|p|2096|-12626|-39093
+Tábuas|p|1961|-10887|-45206
+Taba dos Anacé 1|i|934|-3699|-38719
+Taba dos Anacé 2|i|934|-3698|-38714
+Taba dos Anacé 3|i|934|-3701|-38715
+Tabuba (1)|i|934|-3672|-38716
+Tabuleiro Grande|i|934|-3661|-38777
+Tabocas|p|1001|-7297|-38856
+Tábua|p|2144|-10728|-38844
+Tabocal|n|264|-2620|-54732
+Taberaba|p|1405|-6834|-35048
+Taboca|p|1796|-10481|-37280
+Taboal|p|2540|-16431|-43600
+Taboca|p|515|-5097|-44357
+Taboca|p|1678|-9837|-36678
+Tabocal|p|1678|-9884|-36616
+Taboquinha|p|1678|-9871|-36593
+Taboquinha|p|885|-6360|-41711
+Tabuleirinho|p|1805|-10753|-38004
+Taboca|p|140|2459|-60211
+Tábua|p|1927|-12519|-38958
+Tabuleiro|p|715|-8233|-43015
+Tabela|p|1650|-9283|-37962
+Tabuleiro|p|1650|-9304|-37907
+Tabocas|p|3080|-15561|-43941
+Taboca|p|2866|-18031|-46511
+Tábua|p|1760|-10739|-37562
+Tabuleiro|p|1858|-11937|-40238
+Tabaroa|p|581|-6493|-43926
+Tábua|p|1955|-10676|-38175
+Tabela|p|2131|-11735|-40642
+Tabela|n|1652|-9681|-36696
+Tabuleiro|p|2181|-13561|-43912
+Taboa|p|1871|-11657|-38751
+Tábua|p|2126|-14493|-42625
+Tábua|p|1857|-12409|-44521
+Tabuleiro Grande|p|1651|-9701|-36349
+Tábua|p|2235|-11072|-41119
+Sítio Tabatinga|p|1081|-5319|-36779
+Taboleiro Alto|p|1081|-5387|-36829
+Tabatinga|p|2009|-10947|-42458
+Tábua|p|1788|-10699|-37259
+Tabuleiro|p|1033|-4213|-40647
+Tabocas|p|1113|-6390|-35324
+Tabuleiro|p|1922|-8823|-38973
+Tabocas|p|1334|-7431|-35549
+Tábua do Reduto|p|1211|-5136|-35700
+Centro Tabatinga|q|182|-2526|-49605
+Tabatinga|q|182|-2246|-49511
+Tabuleiro|p|1755|-11327|-37655
+Tabuleiro Grande|p|516|-4070|-42979
+Taboão|n|3475|-22910|-45073
+Taboca 2|i|102|-3111|-59024
+Tabuleiro do Luna|p|975|-4715|-37843
+Taboca da Onça|p|543|-5911|-44360
+Tabuleiro do Bilé|p|897|-7015|-39770
+Povoado Taboqueiro 1|q|593|-2738|-45273
+Povoado Taboqueiro 2|q|593|-2743|-45275
+Povoado Taboqueiro 3|q|593|-2750|-45277
+Tabajara|i|475|-5776|-45372
+Taboca 1|i|475|-5701|-45240
+Tabatinga|p|2989|-18169|-42661
+Tábua|q|1900|-10255|-40744
+Taboca|i|533|-5967|-45698
+Taboquinho|i|533|-5938|-45618
+Tabocas|p|1237|-6393|-35324
+Tabacaria|q|1716|-9449|-36506
+Tabaçu Reko Ypi|i|3690|-24234|-46924
+Tabebuias|n|3609|-21473|-46955
+Taboco|p|5126|-19742|-55207
+Tábua|q|2642|-15503|-44444
+Tábua 1|q|2642|-15504|-44444
+Tábua 2|q|2642|-15517|-44449
+Tabuleiro dos Negros|q|1722|-10197|-36592
+Tabuba|n|1052|-3533|-38911
+Taboca|i|112|-8010|-61960
+Tabocal do Massarabi|i|125|-302|-65907
+Tabocal dos Pereira|i|125|806|-67252
+Tabuleiro|q|2956|-15956|-44943
+Tabarelzinho|q|662|-3131|-45110
+Tabocal|p|1787|-10295|-36954
+Taboca|n|1779|-11264|-37772
+Taboca|q|510|-6155|-44103
+Tabatinga|q|2075|-12860|-38943
+Tabatinga|q|2612|-17950|-43017
+Tabatinga|i|82|-3350|-57013
+Tabuleiro / Vida Feliz|i|82|-3343|-57014
+Tabocal|i|483|-3659|-45472
+Taba Quente|q|589|-3148|-45296
+Tabareu|q|589|-3171|-45246
+Taboca|q|589|-3200|-45182
+Tabocal|q|589|-3201|-45183
+Tabuleiro|q|4546|-27693|-48784
+Taboa|q|467|-3413|-44717
+Tabuleiro da Vitória|q|1888|-12675|-38918
+Tabajara Vitoria|i|1303|-7322|-34866
+Tabajara de Barra de Gramame|i|1303|-7251|-34815
+Tabuleiro|i|1641|-8604|-37303
+Tabatinga|q|222|-2584|-49510
+Taboquinha|i|466|-5190|-46283
+Tabocal|i|224|-2615|-54721
+Tabuleiro|q|2076|-14204|-39298
+Tabocas|q|2076|-14150|-39270
+Lagoa do Tabuleiro|q|1749|-9942|-36877
+Tabuleiro|q|1749|-9955|-36877
+Tabuleiro dos Negros|q|1684|-10192|-36593
+Taboquinha|n|2634|-19373|-43724
+Tábua|q|2124|-13120|-41731
+Tabocal 3|q|643|-2890|-44821
+Tabocas|q|643|-2885|-44803
+Tabocal|q|643|-2872|-44822
+Tabocal 2|q|643|-2880|-44815
+Taboca|q|628|-2893|-44798
+Tabatinga|n|4289|-25865|-49147
+Tabocal|q|602|-2527|-45408
+Taboa|i|1006|-5059|-40031
+Taboquinha 2|q|562|-3666|-43188
+Taboquinhas|q|562|-3667|-43188
+Taboqui|i|544|-5408|-45629
+Tabatinga|i|150|4492|-60262
+Taboca|i|150|4596|-60453
+Residencial Taboquinha|o|5569|-15845|-47793
+Tábua Ii|q|2126|-14441|-42738
+Tabocal do Eneuxi|i|123|-578|-65085
+Tabocal do Téa|i|123|-537|-65182
+Taboquinha|i|5156|-21146|-55755
+Taboca|q|600|-3038|-44079
+Tabocal|q|600|-3034|-44086
+Tabuleiro|i|1718|-9222|-38035
+Tábua|q|1211|-5125|-35644
+Tabuleiro|q|2312|-16912|-42492
+Tabocas|q|2687|-15816|-44265
+Tabuleirão|q|623|-6779|-44511
+Tabua|q|2788|-15194|-43276
+Tabuleiro|q|2413|-15247|-43221
+Taboca|o|882|-4979|-42695
+Tabornas|q|2944|-18528|-43355
+Taboquinha|q|687|-9800|-45528
+Tabuleiro Grande|a|1084|-5413|-37776
+Tabuleiro da Bahiana|o|2239|-15121|-41032
+Sítio Tabuleiro da Sagrada Família|o|989|-7123|-39338
+Sítio Tabocas|l|913|-7354|-39398
+Taboca|a|828|-6757|-40572
+Taboleirão II|a|491|-5541|-47096
+Tabuleiro|l|1352|-6856|-35101
+Taboleiro do Barreto|a|1227|-5573|-35615
+Tabela|l|1779|-11289|-37715
+Tabuleiro|l|1004|-7364|-39193
+Tabocal I|o|978|-3228|-39551
+Tabuleiro da Pirunga|l|1763|-10481|-36974
+Tabuleirinho|o|2120|-9590|-38069
+Taboleiro|o|508|-4336|-43640
+Tábua de Baixo|o|1817|-10870|-37238
+Tábua de Cima|o|1817|-10863|-37248
+Tabocal|o|2176|-13008|-39273
+Tabocal 3|o|2176|-13009|-39272
+Tabuleiro do Rio da Dona|o|2176|-13059|-39200
+Tabuleiro|o|1778|-10624|-37476
+Tabuleiro da Telha|o|1778|-10621|-37460
+Tabuleiro do Chico|o|1778|-10620|-37482
+Alto da Taboca|o|469|-4100|-44712
+Taboca|o|1784|-10955|-37526
+Sítio Tabuleiro|o|967|-6347|-39147
+Tabuleiro II|o|967|-6347|-39139
+Tabuleiro III|o|967|-6346|-39138
+Taboa Grande|o|1969|-14223|-42725
+Taboado|o|2231|-13329|-39409
+Tabatinga|o|826|-7156|-41625
+Tabuleiro dos Pios|o|826|-7176|-41579
+Tabuleiro de Vertente|o|2201|-11577|-38908
+Sítio Taboquinha|o|1483|-8307|-36442
+Taboca do Monte|o|1483|-8250|-36393
+Taboquinha 2|o|1483|-8285|-36491
+Taboão|o|4666|-29832|-53062
+Taboão|o|3832|-23544|-47103
+Tabuões|o|2782|-20348|-43622
+Tabuleiro|o|1929|-11554|-39212
+Tabuleirinho|o|893|-2954|-40143
+Tabuleirinho I|o|893|-2961|-40142
+Tabuleiro Alegre|o|893|-2826|-40290
+Tabocas|a|735|-9011|-44381
+Tabua 2|l|1955|-10675|-38170
+Tabu 1|o|1628|-7829|-35829
+Tabu 2|o|1628|-7837|-35832
+Tabu 3|o|1628|-7834|-35830
+Tabu 4|o|1628|-7835|-35827
+Tabuleirinho|o|1007|-5349|-38408
+Tabua Lascada|o|1953|-10587|-38919
+Tabuleiro do Mato|o|749|-6841|-42978
+Sítio Taboca|o|1074|-3560|-41173
+Sítio Taboca I|o|1074|-3565|-41172
+Sítio Taboca II|o|1074|-3565|-41172
+Tabatinga|o|1074|-3606|-41073
+Tabatinga I|o|1074|-3607|-41072
+Tabatinga II|o|1074|-3609|-41077
+Tabuleiro Alto|o|992|-5090|-38021
+Tabuleiro Alto II|o|992|-5094|-38035
+Sítio Tabocas|o|1325|-6914|-35451
+Taborair 1|o|1585|-7864|-35140
+Taborair 2|o|1585|-7862|-35136
+Taborair 3|o|1585|-7872|-35144
+Taborair 4|o|1585|-7859|-35134
+Taborair 5|o|1585|-7856|-35132
+Tabuleiro 1|o|1567|-7869|-35394
+Tabuleiro 2|o|1567|-7861|-35398
+Tabuba I|o|1052|-3532|-38925
+Tabuba II|o|918|-4259|-38067
+Tabuba dos Marcelinos|o|918|-4256|-38070
+Tabuba dos Marcelinos I|o|918|-4252|-38065
+Tabuleiro da Onça|o|954|-3199|-41309
+Taboão|o|2322|-19815|-45249
+Tábua|o|1824|-11101|-37912
+Tabocas 1|o|1492|-8158|-36331
+Tabocas 2|o|1492|-8159|-36328
+Tabocas do Meio|o|1492|-8173|-36337
+Taboão|u|4006|-23961|-50447
+Taboa dos Lopes|o|599|-5387|-44507
+Tabua|o|2060|-13889|-41893
+Tabuleiro|o|2060|-13735|-41973
+Taboca|o|1821|-10716|-37793
+Tabocas|o|2064|-13225|-42865
+Tabuleirinho|o|2064|-13144|-42868
+Taboca|o|745|-3784|-42232
+Taboca Santa Paz|o|509|-4083|-43195
+Tabua de Brotas|o|2185|-12370|-38942
+Tabulerinho|o|2170|-13176|-44615
+Tabuleiro|l|551|-5994|-43587
+Taboqueira|o|608|-2946|-44239
+Assentamento Tabocas|o|808|-6978|-42265
+Taboleiro Grande|o|1837|-13083|-39527
+Tabuleiro de Itachama|o|1837|-13033|-39696
+Taboa|o|1618|-7833|-38812
+Taboa|o|2158|-11458|-38045
+Tabulbeiro das Navalhas|o|2075|-12783|-38966
+Tabuleiro Grande|o|2075|-12817|-38943
+Taboca|o|1781|-11032|-37363
+Tabuado|o|1991|-11905|-38357
+Tabuleiro|o|1991|-11770|-38329
+Povoado Taboca|o|624|-5705|-44323
+Sítio Taboca|o|984|-5984|-38833
+Sítio Taboca|o|1067|-3804|-40946
+Sítio Taboca Capelinha|o|1067|-3814|-40953
+Sítio Taboca I|o|1067|-3806|-40945
+Sítio Taboca II|o|1067|-3818|-40960
+Vila Tabajara|o|12|-8907|-62179
+Taboquinha|o|1523|-7412|-39840
+Tabuleiro|o|658|-2279|-45543
+Taboca|o|564|-5360|-43376
+Taba Lascada|o|1698|-8976|-35190
+Tabuleiro|o|1743|-9988|-36492
+Taboa|o|1899|-9609|-43027
+Sítio Tabuleiro Alegre|o|991|-6825|-39081
+Sítio Tabuleiro Alegre I|o|991|-6822|-39080
+Sítio Tabuleiro Alegre II|o|991|-6815|-39074
+Tabocal|o|467|-3357|-44825
+Tabuleiro|o|723|-3436|-41520
+Tabuleiro|o|1934|-12189|-38841
+Tabuleiro Redondo|o|1961|-11180|-45095
+Tabatingas|o|689|-4138|-41949
+Sítio Taboquinha|o|1001|-7277|-38856
+Sítio Taboquinha II|o|1001|-7274|-38853
+Sítio Taboquinha III|o|1001|-7261|-38839
+Lagoa do Tabuleiro|o|632|-6388|-43629
+Taborda|o|1796|-10510|-37323
+Tabuleiro|o|2106|-11278|-38596
+Taboleiro Alto|o|2978|-15321|-42162
+Tabuleiro dos Cágados|o|1826|-11421|-37622
+Tabatinga dos Vieira|o|615|-3276|-43018
+Taboca|o|615|-3353|-42866
+Tabocas|o|615|-3423|-43081
+Tabuleiro|o|1519|-8593|-35884
+Tabuleiro|o|4748|-30816|-52896
+Sítio Taboca|o|910|-6885|-38866
+Taboquinha|o|2971|-15911|-43874
+Taboca|o|454|-4628|-43261
+Tabocal 2|o|1678|-9878|-36611
+Tabocas|o|2245|-19186|-45348
+Tabuleta|o|885|-6226|-41991
+Taboinhas Pião|o|3251|-22146|-42806
+Povoado Taboca|o|594|-3938|-45204
+Sítio Taboquinha|o|909|-7001|-39782
+Taboa|o|2512|-20892|-42665
+Tabuleiro do Mendonça|o|1812|-11150|-37496
+Tábua|o|1812|-11096|-37450
+Tabuleiro|o|2097|-13249|-39489
+Taboas|o|2738|-15297|-43001
+Tábua|o|2738|-15297|-43001
+Taboquinho|o|703|-3425|-41725
+Assentamento Tabocas de Zé Wilson|o|715|-8040|-42970
+Tabuleiro 2|o|1650|-9310|-37912
+Tabocal|o|1982|-13886|-39603
+Taboca|o|3080|-15556|-43935
+Tabual|o|3080|-15604|-44039
+Tabuleiro do Alto|o|2222|-13155|-39568
+Tabuleiro|o|1044|-4089|-40544
+Tabuleirão|o|581|-6492|-43852
+Sítio Tabuleiro|o|947|-6848|-39628
+Sítio Tabuleiro I|o|947|-6845|-39629
+Sítio Tabuleiro II|o|947|-6854|-39634
+Taboca|o|577|-4099|-45032
+Tabuado|o|1276|-7497|-36077
+Tabuado 1|o|1276|-7491|-36090
+Tabuado de Baixo|o|1276|-7500|-36082
+Tabocas|o|870|-5680|-41364
+Sítio Tabuleiro|o|1049|-7119|-39783
+Taboca|o|596|-4785|-45034
+Taboca|o|523|-5660|-43984
+Taboca|o|738|-5333|-42704
+Tabajarinha|o|3884|-21344|-51594
+Sítio Tábua 1|o|1518|-8017|-35681
+Sítio Tábua 2|o|1518|-8027|-35663
+Sítio Tabuleiro|o|1012|-7070|-39651
+Tabuleiro das Almas|o|1928|-12882|-39258
+Tabuleiro de Menezes|o|1928|-12931|-39301
+Tabua|o|1871|-11652|-38751
+Tábua|o|3155|-21199|-40977
+Tabuleiro|o|1791|-10066|-37570
+Taboquinha|o|1942|-12267|-44250
+Tabuleiro das Moças|o|898|-5414|-38311
+Tabuleiro|o|2148|-11461|-39416
+Tabuleiro Grande 2|o|1651|-9704|-36341
+Taboquinha|o|2728|-16354|-44277
+Taboa de Cima|o|1813|-11425|-37478
+Tabuleiro Grande|o|743|-6327|-42283
+Fazenda Tabua de Cima|o|2156|-14266|-42137
+Tabatinga|o|1939|-11447|-43960
+Tabua|o|1939|-12010|-44249
+Lagoa do Tabuleiro|o|1880|-13130|-39845
+Tabuleirão|o|491|-5499|-47114
+Taboca|o|522|-6655|-45942
+Taboão|o|2437|-21950|-45001
+Tabocal|o|2894|-18295|-43053
+Tabuleiro|o|1799|-10469|-36687
+Tabuleiro|o|1825|-11368|-37801
+Tabocas|o|1407|-7432|-35544
+Tabuado|o|2875|-20736|-44215
+Taboca 1|o|716|-4466|-41989
+Tabocal|o|716|-4490|-42051
+Tabuleiro de Pedra Branca|o|2174|-12861|-39493
+Taboão|o|3914|-25968|-49367
+Taboca|o|551|-6163|-43428
+Tábua Melada|o|329|-5607|-47794
+Taboca|o|617|-3139|-42773
+Tabuleiro da Boa Vista|o|2188|-13078|-39469
+Povoado Taboquinha|o|516|-4082|-42938
+Tabuleiro do Castro|o|2236|-12936|-39400
+Tabuleiro dos Paus|o|891|-7395|-39030
+Tabuleiro|o|1794|-10253|-37575
+Tabua|o|2195|-14527|-43082
+Tabua de Baixo|o|1920|-13363|-42269
+Tabuleiro|o|805|-4045|-42547
+Sítio Tabuleiro Comprido|o|1252|-6808|-38047
+Tabuleiro de Emiliano|o|1949|-12869|-39503
+Tabuleiro dos Crentes|o|1949|-12923|-39510
+Tabuleiro|o|1904|-11916|-39194
+Taboleirinho|o|763|-7759|-41679
+Tabocas 1|o|2105|-12715|-41113
+Taboa|o|704|-5165|-41137
+Taboquinha|o|2451|-19149|-44298
+Tabocal|o|732|-10740|-45113
+Sítio Tabuleiro do Meio|o|1426|-6969|-38118
+Sítio Tabuleiro do Meio 1|o|1426|-6974|-38110
+Tabuleiro II|o|2935|-19903|-42136
+Sítio Tabuleiro|o|897|-7014|-39761
+Taboão|o|2858|-22152|-45011
+Tabuado|o|1733|-9872|-35985
+Tabuleiro|o|1797|-10120|-37057
+Tabatinga I|o|2989|-18155|-42676
+Tabatinga|o|2015|-12246|-38042
+Tabuleiro|o|841|-7124|-41765
+Taboão|o|2305|-20220|-43144
+Taboleiro Grande|o|773|-3626|-42423
+Taboleiro Alto|o|776|-10505|-44127
+Assentamento Tabuleiro|o|720|-7667|-41010
+Assentamento Taboca|o|751|-6650|-42705
+Taboca|o|799|-9763|-43863
+Tabocas|o|2822|-19660|-44607
+Tabuleirinho|o|3040|-21377|-43263
+Tabatinga|o|815|-7151|-41628
+Tabuleiro|o|815|-7111|-41763
+Taboão|o|4891|-29758|-52977
+Tabatinga|o|2544|-18112|-42702
+Taboca|o|2418|-21646|-43211
+Tábua de Baixo|o|1774|-10687|-36931
+Tabocal|o|2552|-16900|-43644
+Taboca|o|2278|-19264|-44173
+Tabuleiro|o|2948|-19221|-43298

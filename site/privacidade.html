@@ -3,59 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Política de privacidade · alertabr</title>
-<meta name="description" content="Como o alertabr trata dados, cookies e anúncios.">
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="pagina.css">
+<title>Política de privacidade do AlertaBR</title>
+<meta name="description" content="O que fica no seu aparelho, o que sai dele quando você usa cada parte do AlertaBR e como funcionam os anúncios.">
+<link rel="canonical" href="https://alertabr.arimtech.com.br/privacidade">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AlertaBR"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Política de privacidade do AlertaBR">
+<meta property="og:description" content="O que fica no seu aparelho, o que sai dele quando você usa cada parte do AlertaBR e como funcionam os anúncios.">
+<meta property="og:url" content="https://alertabr.arimtech.com.br/privacidade"><meta property="og:image" content="https://alertabr.arimtech.com.br/previas/br.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16191c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script>try { var t = localStorage.getItem("alertabr-tema"); if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t; } catch (e) {}</script>
+<link rel="preload" href="/fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/pagina.css">
 </head>
-<body>
-<main>
-<header><a class="voltar" href="./">← Voltar ao mapa</a></header>
+<body class="texto">
+<a class="pula" href="#texto">Ir para o texto</a>
+<header class="cab"><div><a class="marca" href="/" aria-label="AlertaBR, voltar para o mapa"><img src="/icons/favicon.svg" alt="" width="34" height="34"><span>AlertaBR</span></a><a class="bot" href="/">Abrir o mapa</a></div></header>
+<main class="pag" id="texto">
 <h1>Política de privacidade</h1>
-<p class="meta">Atualizada em 7 de novembro de 2026.</p>
-
-<p>Esta página explica, em linguagem simples, quais informações o alertabr (<b>alertabr.pages.dev</b>) usa e como funcionam os anúncios. Seguimos a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
-
+<p class="abertura">Aqui está, em linguagem simples, o que o AlertaBR (alertabr.arimtech.com.br) usa de você e como funcionam os anúncios. Seguimos a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+<p class="data">Atualizada em 25 de dezembro de 2026.</p>
+<div class="grade-pag">
+<nav class="indice" aria-label="Nesta página"><a href="#naofaz">O que não fazemos</a><a href="#aparelho">O que fica no seu aparelho</a><a href="#local">Sua localização</a><a href="#sai">O que sai do aparelho</a><a href="#registros">Registros do servidor</a><a href="#anuncios">Anúncios do Google</a><a href="#links">Links para outros sites</a><a href="#direitos">Seus direitos</a><a href="#criancas">Crianças</a><a href="#mudancas">Mudanças</a></nav>
+<div class="corpo">
+<section id="naofaz">
 <h2>O que não fazemos</h2>
-<ul>
-<li>Não pedimos cadastro, e-mail, senha, CPF ou qualquer dado pessoal para usar o site.</li>
-<li>Não pedimos nem guardamos a sua localização. A busca de município e o zoom acontecem no seu aparelho.</li>
+<ul class="pontos">
+<li>Não pedimos cadastro, e-mail, senha, CPF nem qualquer dado pessoal.</li>
+<li>Não guardamos a sua localização nem o que você procura em nenhum servidor nosso.</li>
 <li>Não vendemos dados.</li>
 </ul>
-
+</section>
+<section id="aparelho">
 <h2>O que fica no seu aparelho</h2>
-<p>Guardamos no armazenamento local do navegador apenas preferências: tema claro/escuro, a sua escolha sobre anúncios e uma cópia dos dados para o site abrir rápido e funcionar sem internet (aplicativo instalável). Você pode apagar isso a qualquer momento nas configurações do navegador.</p>
-
+<p>O navegador guarda, só no seu aparelho: o tema claro ou escuro, as cidades que você salvou e as últimas que abriu, a sua escolha sobre anúncios, e uma cópia do site com a última leitura dos dados, para abrir rápido e funcionar sem internet.</p>
+<div class="acoes-pag"><button class="bot sec" id="apaga" type="button">Apagar tudo deste aparelho</button></div>
+<p class="resposta" id="r-apaga" role="status"></p>
+</section>
+<section id="local">
+<h2>Sua localização</h2>
+<p>O site só pede a sua localização quando você toca no botão de achar onde você está, e o navegador ainda pergunta se você deixa. A posição é comparada com o mapa dentro do seu aparelho para descobrir o município. Para a previsão do tempo, o que sai é a posição arredondada para cerca de 1 km. Ela não fica guardada e não entra no endereço da página, então não vai junto quando você compartilha o link.</p>
+</section>
+<section id="sai">
+<h2>O que sai do aparelho</h2>
+<p>Cada parte do site busca só o que precisa, e só quando você usa. Como em qualquer visita a um site, o serviço que responde vê o seu endereço IP.</p>
+<dl class="itens lado">
+<div><dt>Abrir o site</dt><dd>Cloudflare, que hospeda as páginas e os dados.</dd></div>
+<div><dt>Abrir uma cidade</dt><dd>IBGE (contorno) e Serviço Geológico do Brasil (áreas de risco) recebem o código da cidade. A previsão, o nível do rio e as notícias passam pelo nosso servidor, e esses serviços não veem o seu endereço IP.</dd></div>
+<div><dt>Aproximar o mapa</dt><dd>OpenFreeMap recebe qual pedaço do mapa está na tela.</dd></div>
+<div><dt>Ver as nuvens</dt><dd>NASA GIBS recebe o pedido das imagens.</dd></div>
+<div><dt>Procurar um CEP</dt><dd>ViaCEP recebe o CEP. Se ele não responder, a BrasilAPI.</dd></div>
+<div><dt>Procurar um endereço</dt><dd>Photon, da komoot, recebe o texto que você digitou e a região aproximada do mapa, só quando você escolhe procurar o endereço. Nome de cidade e de bairro é procurado em arquivos do próprio site.</dd></div>
+</dl>
+</section>
+<section id="registros">
 <h2>Registros do servidor</h2>
-<p>O site é hospedado na <b>Cloudflare</b>, que registra dados técnicos de acesso (como endereço IP, navegador e página pedida) para segurança e funcionamento da rede. Veja a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">política da Cloudflare</a>.</p>
-
+<p>O site é hospedado na <b>Cloudflare</b>, que registra dados técnicos de acesso (como endereço IP, navegador e página pedida) para a segurança e o funcionamento da rede. Veja a <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política da Cloudflare</a>.</p>
+</section>
+<section id="anuncios">
 <h2>Anúncios do Google (AdSense)</h2>
-<p>Quando ativados, os anúncios são exibidos pelo <b>Google AdSense</b>, em uma faixa fixa na parte de baixo da tela. O Google e seus parceiros usam cookies e identificadores para exibir anúncios, limitar repetições, medir resultados e evitar fraude.</p>
-<ul>
+<p>Os anúncios são exibidos pelo <b>Google AdSense</b>, em uma faixa fixa na parte de baixo da tela. O Google e seus parceiros usam cookies e identificadores para exibir anúncios, limitar repetições, medir resultados e evitar fraude.</p>
+<ul class="pontos">
 <li><b>Padrão:</b> os anúncios podem ser personalizados com base nos seus interesses e visitas a sites.</li>
 <li><b>Sem personalização:</b> o Google exibe anúncios contextuais, sem usar o seu histórico para personalizar. Ele ainda pode usar cookies para limite de repetição, estatísticas e segurança.</li>
 <li>Os anúncios carregam quando a página abre. Se você escolher "Sem personalização" no aviso do site, a página recarrega e passa a pedir só anúncios contextuais.</li>
 </ul>
-<p>Para saber mais ou controlar a personalização: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">como o Google usa dados de sites parceiros</a> e <a href="https://adssettings.google.com/" rel="noopener">Configurações de anúncios do Google</a>. Nos celulares também há controles do sistema para limitar o rastreamento de anúncios.</p>
-<div class="caixa"><p style="margin:0 0 10px">Mudou de ideia? Apague a sua escolha e o aviso volta a aparecer na próxima vez que abrir o mapa.</p><button class="acao" id="refaz" type="button">Rever minha escolha</button> <span id="ok" style="color:var(--on3);font-size:14px"></span></div>
-
+<p style="margin-top:12px">Para saber mais ou controlar a personalização: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa dados de sites parceiros</a> e <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Configurações de anúncios do Google</a>. Nos celulares também há controles do sistema para limitar o rastreamento de anúncios.</p>
+<div class="acoes-pag"><button class="bot sec" id="refaz" type="button">Rever minha escolha sobre anúncios</button></div>
+<p class="resposta" id="r-refaz" role="status"></p>
+</section>
+<section id="links">
 <h2>Links para outros sites</h2>
 <p>As notícias e as fontes de dados levam para sites de terceiros (veículos de imprensa, INMET, INPE e outros). Cada um tem a sua própria política de privacidade.</p>
-
+</section>
+<section id="direitos">
 <h2>Seus direitos</h2>
-<p>Pela LGPD você pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e a revogação do consentimento. Como o alertabr não coleta dados pessoais por conta própria, a maior parte desses pedidos se resolve nas configurações do navegador e do Google (links acima). Para qualquer dúvida, abra um chamado em <a href="https://github.com/carlosmirandd/alertabr/issues" rel="noopener">github.com/carlosmirandd/alertabr/issues</a>.</p>
-
+<p>Pela LGPD você pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e a revogação do consentimento. Como o AlertaBR não coleta dados pessoais por conta própria, a maior parte desses pedidos se resolve no botão acima, nas configurações do navegador e nas do Google. Para qualquer dúvida, abra um chamado em <a href="https://github.com/carlosmirandd/alertabr/issues" target="_blank" rel="noopener">github.com/carlosmirandd/alertabr/issues</a>.</p>
+</section>
+<section id="criancas">
 <h2>Crianças</h2>
-<p>O alertabr é informativo e não é direcionado a menores de 13 anos.</p>
-
+<p>O AlertaBR é informativo e não é direcionado a menores de 13 anos.</p>
+</section>
+<section id="mudancas">
 <h2>Mudanças</h2>
 <p>Se esta política mudar, a data no topo será atualizada.</p>
+</section>
+</div>
+</div>
 </main>
+<footer class="pe"><div class="rodape"><p>O AlertaBR não é um serviço oficial: em emergência, siga a Defesa Civil.</p><nav aria-label="Sobre o site"><a href="/">Mapa</a><a href="/guia">O que fazer</a><a href="/sobre">Sobre e fontes</a><a href="/privacidade">Privacidade</a><a href="https://github.com/carlosmirandd/alertabr" target="_blank" rel="noopener">Código aberto</a></nav></div></footer>
 <script>
-document.getElementById("refaz").addEventListener("click", function () {
-  try { localStorage.removeItem("alertabr-consent"); document.getElementById("ok").textContent = "Pronto. Volte ao mapa para escolher de novo."; }
-  catch (e) { document.getElementById("ok").textContent = "Não foi possível acessar o armazenamento do navegador."; }
-});
+(function () {
+  var diz = function (id, t) { document.getElementById(id).textContent = t; }, falha = "O navegador não deixou mexer no armazenamento. Use as configurações dele para apagar.";
+  document.getElementById("refaz").addEventListener("click", function () {
+    try { localStorage.removeItem("alertabr-consent"); diz("r-refaz", "Pronto. A pergunta volta na próxima vez que você abrir o mapa."); } catch (e) { diz("r-refaz", falha); }
+  });
+  document.getElementById("apaga").addEventListener("click", async function () {
+    try {
+      Object.keys(localStorage).filter(function (k) { return k.indexOf("alertabr") === 0; }).forEach(function (k) { localStorage.removeItem(k); });
+      if (window.caches) for (const k of await caches.keys()) if (k.indexOf("alertabr") === 0) await caches.delete(k);
+      if (navigator.serviceWorker) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+      diz("r-apaga", "Pronto. Tema, cidades salvas, escolha sobre anúncios e cópia do site foram apagados.");
+    } catch (e) { diz("r-apaga", falha); }
+  });
+})();
 </script>
 </body>
 </html>

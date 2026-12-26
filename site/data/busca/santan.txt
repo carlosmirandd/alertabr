@@ -1,0 +1,261 @@
+Morro Santana|b|4931|-30044|-51124|21640
+Santana|b|4931|-30046|-51207|17794
+Santana|b|1552|-8121|-34989|15013
+Santana|b|264|-2433|-54697|8409
+Santana|b|3222|-22877|-43109|6813
+Santana do Cafezal|b|2309|-19935|-43909|3574
+Santana|b|3113|-20311|-40391|6785
+Alto do Santana|b|3759|-22389|-47571|8257
+Santana|b|4046|-25393|-51449|7935
+Santana|b|3759|-22400|-47569|6225
+Santana|b|1596|-8040|-34915|2574
+Santana|b|1648|-8095|-35269|5837
+Parque Jardim Santanense|b|2626|-20088|-44612|5568
+Santana|b|5079|-29757|-57071|4570
+Santana|b|3077|-21572|-45427|3755
+Santana|b|3753|-23709|-46397|3526
+Santana|b|4528|-27214|-49629|3748
+Santanense|b|2626|-20070|-44611|3273
+Santana|b|1501|-8012|-35006|2645
+Santana|b|3353|-22960|-46567|1522
+Parque Santana / Hene Saud|b|5508|-17312|-48290|2217
+Residencial Santanense|b|2626|-20083|-44607|1339
+Santana de Barra|b|3181|-22525|-43804|1339
+Parque Santana|b|3181|-22513|-43807|722
+Vila Santana|b|3352|-22896|-48452|496
+Santana|b|5262|-14654|-52360|874
+Santana|b|2762|-19775|-43025|900
+Santana|b|2317|-21723|-43068|953
+Santana|b|5080|-28505|-50917|450
+Santana|b|4761|-27919|-52266|1041
+Santana|b|993|-4859|-39573|94
+Santana|d|3829|-23497|-46626
+Santana de Patos|d|2804|-18834|-46592
+Santana|d|4807|-28335|-53903
+Santana|d|940|-5384|-40847
+Santana de São Francisco|d|2956|-16094|-44853
+Alto Santana|d|5161|-19555|-51426
+Santanésia|d|3231|-22522|-43815
+Santana do Capim|d|163|-2029|-47750
+Santana do Tabuleiro|d|2872|-19929|-42200
+Santana do Guaporé|d|22|-11727|-62496
+Santana de São Joaquim|d|1616|-8582|-35878
+Santana do Alfié|d|2954|-19767|-42864
+Santana|d|4003|-25945|-51259
+Santana do Campestre|d|2294|-21268|-42937
+Santana de Caldas|d|2355|-21826|-46405
+Santana da Serra|d|2382|-16121|-43689
+Santana|d|4622|-28881|-51416
+Santana|d|127|-2577|-57988
+Santana do Araçuaí|d|2853|-16761|-41405
+Santana|d|4708|-27991|-53093
+Santana do Paraopeba|d|2311|-20383|-44118
+Santana de Carbonita|d|2390|-17586|-42901
+Santana do Capivari|d|2858|-22248|-44933
+Santaninha|d|2937
+Santana de Piraguara|d|3020|-20832|-43350
+Santana|d|4756|-27294|-52548
+Loteamento Santana 3|p|882|-5156|-42683
+Sítio Santana|p|1293|-7312|-35813
+Santana do Ituqui|p|264|-2481|-54306
+Santana|q|2162|-12792|-38532
+Santana|p|508|-4421|-43591
+Vila Santana I|p|223|-3174|-48956
+Lagoa do Santana|p|1039|-4979|-38653
+Santana 3|p|913|-7328|-39242
+Santana|p|966|-6313|-38601
+Santana do Carvalho|p|659|-3100|-42666
+Santana|p|509|-4115|-43063
+Santana|p|2185|-12429|-38903
+Santana do Peripindeua|p|214|-1985|-47436
+Santana|p|2151|-13609|-42881
+Santana|n|3700|-22624|-47730
+Santana da Laura|p|266|-1035|-48272
+Santana|p|689|-4220|-41978
+Santana|p|2232|-11452|-39441
+Santana|p|2106|-11481|-38563
+Santana|p|1678|-9847|-36669
+Santana|p|567|-6187|-44343
+Vila Santana|p|268|-5569|-48539
+Santana|p|1100|-5634|-37674
+Santana|p|480|-2435|-44740
+Bairro Santana|p|3467|-24212|-48617
+Santana|p|2191|-11671|-38516
+Santana do Veloso|p|619|-4815|-44491
+Santana|i|1990|-14977|-39169
+Nova Santana|p|1882|-11910|-42686
+Santana|p|590|-2584|-44890
+Santana Velha|p|617|-3122|-42445
+Santaninha|p|502|-2004|-44709
+Santana|q|3164|-18726|-39888
+Santaninha|q|3164|-18579|-40118
+Santana 2|q|508|-4554|-43900
+Santana|p|2023|-13409|-39908
+Santana|p|1324|-7641|-35868
+Santana|p|1264|-7637|-35870
+Santana do Baixo Jambuaçu|q|223|-1860|-48575
+Santana do Baixo|q|223|-1882|-48756
+Santana|q|5201|-16074|-58238
+Santana do Barro|p|2489|-18732|-42521
+Santana da Prata|p|2436|-19830|-44846
+Residencial Santana|n|3572|-21645|-49728
+Santana 1|q|1602|-8186|-39246
+Santana 2|q|1602|-8187|-39253
+Santana 3|q|1602|-8185|-39237
+Santana|q|1602|-8179|-39305
+Sítio Santana|q|1602|-8185|-39238
+Santana|i|1588|-8336|-36732
+Santana|q|541|-3230|-44366
+Santana e São Patrício|q|541|-3237|-44371
+Santana|i|125|1372|-68718
+Sítio Santana|i|125|273|-67320
+Santana|n|401|-10266|-48887
+Santaninha do Aguiar|q|662|-3066|-45184
+Santana do Mundo Novo|p|2664|-16808|-43660
+Santana do Caatinga|q|2655|-17149|-45886
+Santana|n|3830|-22531|-47931
+Santana|q|1520|-7971|-37606
+Sítio Santana|q|1520|-7960|-37603
+Santana Rosário MA|q|608|-3043|-44273
+Santana|q|616|-3045|-44275
+Santana do Deserto|p|2884|-20197|-42835
+Santana|q|2280|-16851|-42056
+Fazenda Santana|q|1496|-8288|-39486
+Santana|p|867|-6711|-41262
+Santana|q|3116|-18567|-39754
+Santana|q|245|-1226|-48768
+Santana do Arari|q|245|-1204|-48761
+Santana|q|2221|-9882|-39666
+Santana de Bujaru|q|179|-1716|-47981
+Alto do Santana|q|5419|-15930|-50139
+Santana|n|4593|-28465|-49358
+Santana|n|3601|-20296|-48143
+Santana de Caboclo|q|453|-2276|-44588
+Santana|q|636|-4391|-44497
+Santana|i|5250|-14231|-55480
+Santana|q|3234|-22372|-44183
+Santana|q|3090|-16693|-42457
+Santana|n|3920|-22802|-51302
+Povoado Santana|q|534|-2105|-44730
+Santana|q|534|-2104|-44729
+Sítio de Santana|q|2055|-11838|-38932
+Santana|n|3023|-20519|-42490
+Santana|q|2412|-17374|-41385
+Santana dos Prazeres|q|503|-2197|-44834
+Santana|q|2646|-17104|-42313
+Santana do Cal|a|924|-4369|-39453
+Santana|i|5254|-14501|-51879
+Santana|q|2270|-20465|-42773
+Santana|n|4394|-28983|-49685
+Santana / Serra das Bestas|a|1006|-5069|-40107
+Santana|a|1146|-6117|-36576
+Santana|o|1057|-3668|-40533
+Santana|a|772|-3385|-42127
+Santana|o|653|-5187|-42821
+Santana I|o|653|-5195|-42830
+Nossa Senhora Santana|a|1799|-10578|-36698
+Santana dos Frades|a|1799|-10556|-36677
+Povoado Santana|o|501|-4869|-43122
+Santana|o|501|-4667|-43041
+Sítio Santana|o|1648|-8078|-35266
+Povoado Santana|o|508|-4553|-43895
+Sítio Santana|o|1622|-8103|-38089
+Sítio Santana 1|o|1622|-8096|-38069
+Sítio Santana 2|o|1622|-8110|-38099
+Santana|o|913|-7315|-39232
+Santana I|o|913|-7311|-39230
+Santana|a|840|-7774|-43127
+Santana|o|1916|-9330|-40836
+Comunidade Santana|o|234|-1540|-56001
+Santana 1|o|1578|-7826|-40188
+Santana 2|o|1578|-7830|-40184
+Santana 3|o|1578|-7826|-40174
+Santana|o|1062|-5753|-40021
+Santana|a|846|-6831|-42223
+Santana|l|1928|-12958|-39329
+Vila Santana|o|613|-4461|-46080
+Santana|o|1492|-8180|-36372
+Santana|o|2194|-12482|-41788
+Fazenda Santana|o|5111|-19710|-55413
+Santanas|o|999|-7295|-38625
+Santanas I|o|999|-7295|-38623
+Fazenda Santana|o|2938|-22251|-45633
+Santana|o|1566|-8625|-36298
+Morro Santana|o|4746|-30182|-51544
+Santana dos Benato|o|4220|-25118|-49098
+Santana|o|2040|-9978|-38209
+Santana de Cima|o|2040|-9971|-38186
+Comunidade Santana|o|86|-8805|-67560
+Santana|o|823|-4456|-41423
+Santana Velha|l|516|-4116|-43055
+Santana|o|656|-5691|-44712
+Santana|o|2150|-11866|-39317
+Santana|o|2088|-11569|-41054
+Santana|o|518|-6703|-47480
+Santana|o|660|-3253|-43182
+Fazenda Santana do Moinho|o|3828|-23934|-47986
+Fazenda Santanna|o|3740|-22197|-50874
+Fazenda Santana Horita|o|1961|-11216|-45850
+Fazenda Santana|o|1980|-14059|-39443
+Santana II|o|535|-2753|-43493
+Santana da Bela Vista|o|4562|-26564|-52794
+Santana|o|968|-5517|-40525
+Santana|o|2453|-18599|-44768
+Santana de Baixo|o|1678|-9854|-36668
+Sítio Santana|o|1678|-9851|-36666
+Sítio Santana de Baixo|o|1678|-9852|-36662
+Santana|o|1256|-6918|-35752
+Santana|o|563|-3056|-44830
+Santana|o|981|-4740|-39570
+Santana|o|2116|-13522|-42320
+Comunidade Novo Santana|o|130|-5124|-62981
+Santana de Almas|o|1527|-7860|-37884
+Senhora Santana|o|1583|-8089|-39593
+Santana|o|628|-3051|-44832
+Santana|o|870|-5568|-41363
+Santana I|o|767|-7395|-41174
+Santana do Brejo|o|2608|-15080|-44127
+Santana|o|631|-5149|-43792
+Santaninha|o|3467|-24233|-48612
+Santana|o|951|-3640|-40815
+Santana Rio da Dona|o|1928|-12937|-39334
+Santana do Sucesso|o|2618|-22315|-44979
+Santana Binos|o|3404|-23064|-48080
+Sítio Santana|o|1640|-7844|-38076
+Santana|o|194|-2091|-55103
+Vila Santana|l|3821|-22620|-44639
+Sítio Santana 1|o|1529|-7923|-35958
+Sítio Santana 2|o|1529|-7927|-35961
+Santana|o|1866|-11759|-41899
+Fazenda Santana|o|2078|-15509|-39372
+Vila Santana|o|1895|-11136|-40062
+Santaninha|o|1799|-10574|-36696
+Santana|o|629|-3525|-46227
+Santana dos Guerras 1|o|1606|-7876|-38172
+Santana dos Guerras 2|o|1606|-7886|-38179
+Santana do Cajari|o|310|-805|-51714
+Santana|o|905|-4770|-40716
+Santana|o|716|-4412|-42042
+Santana|o|2341|-22493|-46292
+Santaninha / São João Grande|o|2853|-16765|-41488
+Santana|o|3470|-20371|-49044
+Santana|o|2563|-20524|-43082
+Comunidade Fazenda Santana|o|2276|-19597|-42848
+Sítio Santana dos Almeidas|o|1404|-6441|-37704
+Santaninha|o|477|-3086|-43370
+Sítio Santana|o|1264|-7637|-35875
+Santana|o|1491|-7350|-37331
+Santana|o|2636|-21054|-46835
+Santana|o|704|-5240|-41292
+Fazenda Santana|o|3469|-21246|-51333
+Santana|o|1827|-13216|-41611
+Santanal|o|2998|-22162|-45694
+Santana de Cima|o|4170|-26053|-50793
+Santana de Cima|o|1409|-6544|-38087
+Assentamento Santana|o|840|-7752|-43044
+Sítio Santana|o|1417|-7064|-37500
+Santana|o|4771|-29536|-51816
+Fazenda Santana|o|3367|-22046|-51260
+Santana|o|1373|-6938|-36328
+Santana|o|2774|-22090|-45289
+Santana|o|3096|-22507|-45382

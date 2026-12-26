@@ -1,0 +1,40 @@
+Canoas|b|1543|-8442|-35021|14921
+Canoas|b|4528|-27217|-49654|2955
+da Canoa|b|4624|-29609|-50924|1275
+Canova|b|4786|-28027|-54342|838
+Canoas|b|749|-6775|-43002|276
+Canoão|d|1984|-11498|-42009
+Canoas|d|4353|-27807|-49774
+Canoeiros|d|2963|-18039|-45524
+Canopus|p|158|-6089|-53765
+Canoa|p|978|-3578|-39618
+Canoas|p|1732|-9446|-35801
+Canoas|p|2175|-12458|-38763
+Canoa de Baixo|p|1730|-10091|-36694
+Canoa de Cima|p|1730|-10075|-36698
+Canoaozinho|p|2140|-11306|-42047
+Canões|p|907|-4362|-39031
+Canoeiro|i|475|-5658|-45504
+Canoa Quebrada|n|903|-4527|-37704
+Canoão|q|2000|-11327|-41869
+Canoas|q|2377|-17624|-42294
+Canoa|i|5207|-13617|-51678
+Canoas|n|4561|-27541|-50857
+Canoas|a|121|-1827|-60194
+Canoas|o|2743|-16611|-43802
+Canoa Rachada|a|1469|-8747|-35394
+Canoas|l|1812|-11027|-37508
+Canoa|o|2220|-11113|-38579
+Canoas|o|2426|-20419|-44647
+Canoa Mirim|o|4977|-33186|-53285
+Canoas|o|2515|-14787|-43467
+Canoas|o|2946|-19881|-45419
+Assentamento Canoa Rachada|o|1469|-8768|-35350
+Canoa|o|536|-2696|-43804
+Condomínio Canoas II|o|3924|-22951|-50251
+Sítio Canoa|o|1623|-7691|-39311
+Canoa|o|1928|-12763|-39192
+Canoa Virada|o|2007|-14160|-39697
+Canoa de Dentro|o|1380|-6760|-36315
+Canoa de Dentro 1|o|1380|-6769|-36309
+Canoa de Dentro 2|o|1380|-6760|-36297

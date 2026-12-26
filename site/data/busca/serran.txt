@@ -1,0 +1,15 @@
+Serrano|b|2309|-19882|-44011|10382
+Serrano|b|4701|-29110|-51146|9915
+Serrano|b|1778|-10695|-37431|5543
+Serrano|b|4683|-29356|-50816|1454
+Serrano|b|4902|-28306|-53495|787
+Serrano ( Cohab Velha )|b|5230|-16353|-53764|328
+Jardim Cidade Serrana|b|3535|-23099|-48612|246
+Serrânia|d|1477|-7448|-40659
+Vila Serrana|d|2344|-15782|-46583
+Serrania do Brigadeiro|d|2729|-20867|-42467
+Serranópolis|p|436|-12092|-47842
+Jardim Serrano|n|3825|-23840|-46933
+Serrano|a|1146|-6052|-36504
+Serranea|o|1953|-10593|-39066
+Serrano|o|3810|-22716|-45783

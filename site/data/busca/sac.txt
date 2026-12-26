@@ -1,0 +1,211 @@
+Sacramenta|b|169|-1414|-48475|40835
+Saco dos Limões|b|4398|-27606|-48533|17665
+Sacramento|b|3247|-22838|-42957|11191
+Saco Grande|b|4398|-27542|-48504|9313
+Saci|b|882|-5138|-42803|6556
+Vila Sacadura Cabral|b|3801|-23656|-46557|6615
+Sacramento II|b|3247|-22831|-42946|2113
+Saco da Ribeira (Praia do Lambert)|b|3888|-23503|-45127|355
+Saco do Funil|b|3478|-23958|-46230|3
+Sacomã|d|3829|-23614|-46602
+Saco do Belém|d|1050|-4458|-39801
+Saco Verde|d|1639|-7666|-40295
+Sacra Família do Tinguá|d|3200|-22491|-43606
+Sacramento|d|969|-4918|-40614
+Sacopã|q|3242|-22967|-43201
+Saco Verde|p|978|-3579|-39480
+Sacambú|p|109|-3273|-60939
+Nova Sacuri|p|234|-1744|-55939
+Sacaitaua|p|662|-3167|-44949
+Lagoa do Saco|p|2086|-10536|-39282
+Saco Fundo|p|2086|-10211|-39412
+Saco|p|999|-7356|-38743
+Saco da Canoa|p|1944|-8697|-39684
+Saco|p|1888|-12530|-38890
+Sacramento|p|2844|-19592|-44979
+Saco dos Campos|p|1449|-6772|-35753
+Saco do Juazeiro|p|974|-3819|-39927
+Sacai|p|141|-748|-61864
+Saco do Camisa|p|1805|-10765|-38055
+Saco Encantado|p|1812|-10967|-37506
+Saco de Areia|p|1753|-10310|-37102
+Saco|p|675|-6286|-42818
+Saco|p|982|-5680|-38672
+Saco de Fogo|p|1978|-13028|-42355
+Saco Torto|p|1788|-10684|-37305
+Saco do Vento|p|1022|-4166|-38832
+Saco do Correio|p|2055|-11758|-38968
+Novo Sacre|i|5309|-14310|-58533
+Sacre Zero|i|5309|-14406|-58576
+Saco das Varas|p|1792|-10361|-36964
+Saco do Tigre|q|1784|-10971|-37792
+Saco da Pedra Branca|p|1370|-7409|-38063
+Sacambu 1|i|129|-4127|-69449
+Sacambu 2|i|129|-4149|-69486
+Saco Grande|p|1768|-10393|-37185
+Sacre 2|i|5203|-13028|-58192
+Sacre II|i|5203|-13250|-58149
+Saco do Mari 1|q|1609|-8757|-39697
+Saco do Mari 2|q|1609|-8764|-39699
+Saco do Mari 3|q|1609|-8767|-39698
+Saco Grande|q|1520|-8061|-37685
+Saco Trigo|q|2040|-10297|-38457
+Saco das Almas|q|486|-3691|-42759
+Saco Barreiro|q|2850|-19371|-44934
+Saco|n|1043|-4242|-38826
+Saco Grande|q|1985|-12102|-43255
+Saco Grande de Tixinha|q|1985|-12058|-43274
+Saco Curtume|q|861|-8321|-42270
+Saco dos Mirandas|q|1703|-9126|-37680
+Saco dos Mirandas 2|q|1703|-9147|-37686
+Saco dos Mirandas 3|q|1703|-9129|-37686
+Saco dos Mirandas 5|q|1703|-9127|-37669
+Saco dos Mirandas 4|q|1703|-9147|-37693
+Sacaima IV|i|92|-3432|-59408
+Saco|q|1958|-10745|-40132
+Sítio Saco|i|1572|-8031|-38760
+Jardim Saco do Tingui|q|2205|-10317|-38161
+Saco dos Barros|i|1555|-9129|-38209
+Saco Grande|i|1507|-8283|-38808
+Sítio Saco do Pereira|q|1075|-6435|-36646
+Sacado|i|60|-9319|-72063
+Saco dos Mulatos|q|2172|-12063|-38861
+Saco da Várzea|n|864|-6864|-41498
+Saco do Barbosa|a|1770|-11172|-37405
+Saco Dantas|a|541|-3536|-44237
+Saco do Capitão|o|1957|-12061|-39009
+Saco Danta|a|497|-3543|-44239
+Saco Verde|a|974|-3711|-39725
+Saco do Juazeiro|a|870|-5567|-40992
+Saco da Vida|o|3033|-19384|-44151
+Saco do Matias|l|1824|-10935|-38055
+Saco|o|653|-5124|-43046
+Saco I|o|653|-5131|-43040
+Saco da Lagoa|o|1834|-12209|-38354
+Sítio Saco|o|1531|-8939|-36545
+Saco|a|718|-9242|-43238
+Saco|o|978|-3634|-39661
+Comunidade Sacado|l|90|-4884|-66895
+Saco Encantado|o|1784|-10961|-37508
+Saco Grande|o|1784|-10992|-37625
+Saco da Roça|o|1622|-8031|-38208
+Lagoa do Saco|l|1405|-6816|-34927
+Saco Grande|o|1039|-4851|-39090
+Saco Grande I|o|1039|-4853|-39092
+Saco do Canto|o|826|-7158|-41590
+Saco do Correio|o|2201|-11756|-38968
+Saco do Moura|o|2201|-11737|-38940
+Saco do Moura 1|o|2201|-11739|-38937
+Saco Novo|o|2475|-18888|-44270
+Saco|o|1483|-8190|-36439
+Sítio Saco|o|913|-7367|-39395
+Sítio Saco I|o|913|-7361|-39402
+Sítio Saco II|o|913|-7368|-39388
+Sítio Saco III|o|913|-7369|-39385
+Sítio Saco IV|o|913|-7363|-39373
+Sítio Saco V|o|913|-7366|-39373
+Saco da Raiz|o|1770|-11203|-37371
+Saco de São Pedro I|o|966|-6582|-38827
+Sítio Saco|o|966|-6437|-39056
+Sítio Saco I|o|966|-6436|-39060
+Saco do Jacó|o|1074|-3383|-41124
+Saco|o|1700|-9687|-35916
+Saco da Lama|o|1722|-10320|-36553
+Fazenda Saco|o|1860|-10587|-42680
+Sítio Saco|o|1494|-8588|-37035
+Saco Redondo|o|2194|-12580|-41811
+Saco do Mamanguá|o|3227|-23283|-44631
+Sítio Saco|o|999|-7358|-38746
+Saco das Carnaúbas|o|958|-4308|-40887
+Saco Grande|o|1821|-10755|-37845
+Saco do Capim|o|1821|-10831|-37792
+Sítio Sacão do Garcia|o|1470|-8982|-36968
+Saco da Errada|o|2064|-12999|-42894
+Fazenda Saco|o|2189|-12571|-38466
+Saco da Rainha|o|1779|-11255|-37909
+Saco|o|510|-6109|-44267
+Sítio Saco|o|998|-3445|-40492
+Saco do Barbosa|o|1004|-7341|-39188
+Saco do Barbosa I|o|1004|-7334|-39186
+Saco|o|2125|-9440|-43600
+Saco da Candeia|o|2158|-11477|-38027
+Saco do Sombrio|o|3499|-23902|-45244
+Saco|o|1781|-10937|-37436
+Saco do Juá|o|1486|-7627|-39951
+Saco de Santana|o|1938|-13454|-44570
+Saco do Leitão|o|1763|-10523|-37053
+Sítio Saco Verde|o|1059|-5255|-38030
+Fazenda Sacramento|o|1740|-9261|-35575
+Fazenda Saco do Capim|o|1999|-12085|-38818
+Saco|o|1999|-11985|-38753
+Saco Velho|o|1999|-12064|-38775
+Saco do Capim|o|1999|-12092|-38829
+Saco|o|723|-3399|-41488
+Saco|o|2946|-20010|-45149
+Sítio Saco dos Campos|o|1449|-6777|-35762
+Saco da Serra|o|1806|-9885|-37502
+Povoado Saco|o|652|-4223|-43753
+Saco Verde I|o|974|-3734|-39724
+Comunidade Sacambu Grande|o|94|-3910|-62241
+Comunidade Sacambu Pequeno|o|94|-3897|-62169
+Sacatinga de Baixo 1|o|1581|-8670|-36049
+Sacatinga de Baixo 2|o|1581|-8667|-36048
+Assentamento Saci|o|861|-8436|-42286
+Saco da Serra|o|567|-6194|-44705
+Saco do Fogo|o|2111|-12479|-42812
+Saco dos Bois|o|2116|-13581|-42079
+Sítio Saco do Romão|o|1527|-7928|-37978
+Saco da Pequara|o|1941|-11577|-38194
+Saco das Carnaíbas|o|1730|-10172|-36775
+Sítio Saco|o|1016|-6297|-38940
+Sítio Saco II|o|1016|-6296|-38937
+Sítio Saco dos Pambus|o|1650|-9261|-37807
+Saca|o|1044|-4076|-40643
+Saca I|o|1044|-4078|-40651
+Saco da Ingazeira|o|1301|-7507|-38575
+Saco|o|1035|-7501|-39173
+Saco do Engenho|o|930|-4148|-41019
+Saco dos Melos|o|675|-6475|-42726
+Saco|o|1554|-8189|-36657
+Saco|o|761|-6694|-41789
+Saco Fundo|o|550|-4005|-44998
+Saco|o|2710|-19484|-45217
+Saco Fechado|o|2529|-18718|-44870
+Saco Alegre|o|2123|-10034|-37830
+Saco dos Veras|o|1577|-8584|-39555
+Sacramento|o|1720|-9256|-35575
+Assentamento Saco|o|814|-6032|-42896
+Sacatinga|o|1971|-10711|-38265
+Saco Grande|o|1971|-10654|-38354
+Saco do Ramalho|o|1727|-9280|-37329
+Saco da Penha|o|1507|-8296|-38744
+Saco da Onça|o|2059|-14743|-42557
+Saco|o|803|-5432|-42876
+Assentamento Saco do Pinga|o|764|-7384|-41597
+Saco Grande|o|933|-4675|-40305
+Saco do Pequi|o|792|-3727|-42514
+Saco dos Vida|o|551|-5991|-43451
+Saco Longo|o|2157|-13117|-42312
+Saco|o|1818|-10824|-37539
+Saco|o|1459|-6624|-38556
+Saco 1|o|1459|-6613|-38575
+Saco do Moura|o|2055|-11748|-38940
+Saco do Moura 2|o|2055|-11742|-38917
+Lagoa do Saco|o|1036|-7072|-40029
+Saco dos Polidórios|o|701|-4147|-41417
+Saco do Monte|o|1436|-6844|-37094
+Saco da Pedra|o|2451|-19162|-44323
+Saco|o|806|-6462|-41970
+Saco do Gerimum|o|1037|-5681|-38206
+Saco do Gerimum II|o|1037|-5677|-38208
+Sítio Saco|o|1370|-7500|-38035
+Sítio Saco dos Bois|o|911|-6705|-38766
+Saco da Serra|o|819|-7748|-41432
+Saco da Vida|o|2549|-19384|-44143
+Saco da Margarida|o|736|-5662|-42957
+Saco Grande|o|783|-6446|-41469
+Sacão|o|1712|-10052|-36750
+Sítio Saco de Nova Olinda|o|1379|-7504|-38039
+Sítio Saco do Raimundo|o|1316|-6727|-37552
+Sítio Saco dos Caçulas|o|1431|-7761|-38087
+Sítio Saco da Sinhazinha|o|1415|-6458|-38457

@@ -1,0 +1,28 @@
+Vila do Reinado|b|1620|-7990|-35044|3987
+Reis Veloso|b|817|-2906|-41740|3211
+Reino|b|3499|-23829|-45352|2835
+Reis Magos|b|3166|-20056|-40198|811
+Reino de França|b|971|-4323|-40715|383
+Vila Reis|d|3928|-23612|-51405
+Reianópolis|d|4273|-24016|-49565
+Santo Rei|d|4142|-24670|-52455
+Sítio Santo Rei|p|1051|-3995|-40897
+Comunidade Rei Cristo|p|92|-3135|-59593
+Vila Rei do Peixe|p|36|-9418|-63119
+Rei Zumbi da Comunidade Bosque|q|223|-1805|-48579
+Rei Zumbi do Sítio Bosque|q|223|-1805|-48582
+Reino|n|4052|-23159|-51026
+Balneário Reino dos Lagos|n|2850|-19204|-45033
+Reino da Estrela|i|60|-9510|-72133
+Rei da Floresta|i|68|-9141|-70120
+Comunidade Rei Davi|l|109|-3272|-60577
+Reinado 1|o|1509|-8088|-36095
+Reinado 2|o|1509|-8091|-36092
+Reinado 3|o|1509|-8085|-36107
+Reis|a|371|-5770|-47700
+Reis (Bacuri)|a|371|-5793|-47723
+Reis|o|4205|-25815|-49503
+Sítio Reis 1|o|1512|-7757|-39132
+Sítio Reis 2|o|1512|-7761|-39132
+Sítio Reis 3|o|1512|-7763|-39126
+Sítio Reino Encantado|o|1746|-9544|-36460

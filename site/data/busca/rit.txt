@@ -1,0 +1,251 @@
+Santa Rita|b|3224|-22692|-43467|25812
+Rita Vieira|b|5122|-20506|-54574|23819
+Santa Rita|b|2558|-18902|-41981|16375
+Santa Rita|b|4793|-30093|-51326|19504
+Santa Rita|b|303|36|-51076|9568
+Santa Rita de Cássia|b|2309|-19954|-43941|4966
+Santa Rita de Cássia|b|2663|-21736|-43340|5443
+Jardim Santa Rita de Cássia|b|3870|-23382|-47847|7192
+Santa Rita|b|2309|-20009|-44030|2573
+Santa Rita|b|3173|-20347|-40333|4344
+Santa Rita do Zarur|b|3266|-22469|-44103|4975
+Santa Rita|b|5180|-20801|-51700|5674
+Santa Rita|b|4358|-27085|-48903|5494
+Santa Rita|b|1539|-7840|-34897|4925
+Santa Rita|b|4864|-29696|-51498|4590
+Santa Rita|b|1824|-11181|-38005|4326
+Santa Rita do Bracuí|b|3175|-22936|-44405|2497
+Santa Rita|b|2176|-12982|-39255|2781
+Santa Rita|b|3700|-22756|-47589|1548
+Santa Rita|b|1532|-7993|-35300|3829
+Santa Rita de Cássia|b|4949|-32071|-52189|1913
+Santa Rita|b|4451|-27827|-50333|1972
+Santa Rita|b|2606|-20256|-43817|2485
+Santa Rita|b|96|-7450|-70028|3646
+Santa Rita|b|4648|-29185|-51515|1829
+Santa Rita|b|2287|-19581|-46930|1870
+Santa Rita|b|119|-2629|-56723|1922
+Santa Rita|b|3475|-22813|-45183|1709
+Santa Rita|b|3182|-22557|-44108|1449
+Jardim Santa Rita|b|3434|-23683|-46804|1272
+Santa Rita de Cássia|b|3182|-22489|-44164|1187
+Santa Rita de Cassia|b|3166|-20130|-40248|787
+Santa Rita|b|4566|-26765|-53508|1737
+Santa Rita|b|4528|-27179|-49604|1387
+Santa Rita|b|923|-7085|-40374|1333
+Santa Rita|b|2456|-19494|-42622|647
+Santa Rita|b|4379|-27246|-52056|672
+Santa Rita|b|4730|-28659|-53595|752
+Santa Rita|b|713|-4818|-42190|811
+Santa Rita|b|5061|-29446|-49913|1183
+Santa Rita|b|4786|-28037|-54356|882
+Santa Rita|b|5209|-11140|-58604|776
+Santa Rita|b|4984|-27855|-53774|582
+Santa Rita de Cássia|b|1101|-6559|-36601|604
+Santa Rita de Cássia|b|35|-10613|-62736|554
+Santa Rita|b|749|-6790|-43022|259
+Santa Rita|b|4663|-30124|-51956|339
+Santa Rita|b|4768|-29204|-51339|191
+Santa Rita|b|3121|-18365|-40850|254
+Santa Rita|b|3162|-19013|-40543|142
+Santa Rita|b|5087|-28938|-51572|117
+Santa Rita|b|3888|-23493|-45102|42
+Santa Rita|b|458|-9108|-45954|80
+Santa Rita|b|4959|-30238|-54933|44
+Santa Rita|d|1622|-7810|-38423
+Santa Rita do Cedro|d|2475|-18808|-44154
+Santa Rita de Ouro Preto|d|2782|-20532|-43558
+Santa Rita Durão|d|2704|-20190|-43416
+Santa Rita|d|126|-3558|-69368
+Santa Rita do Mutum|d|2751|-19955|-41563
+Santa Rita de Cássia|d|2232|-11358|-39586
+Santa Rita da Floresta|d|3192|-21880|-42457
+Santa Rita d'Oeste|d|4287|-24367|-54015
+Santa Rita do Ribeira|d|3603|-24151|-47319
+Santa Rita de Brejetuba|d|3111|-20133|-41244
+Santa Rita|d|937|-4829|-39096
+Santa Rita do Rio do Peixe|d|2531|-19141|-43151
+Santa Rita do Araçuaí|d|2420|-17068|-42620
+Santa Rita|d|1642|-7730|-37239
+Santa Rita da Estrela|d|2520|-18728|-47700
+Santa Rita do Sul|d|4623|-31056|-51511
+Santa Rita|d|4871|-28347|-51298
+Santa Rita|p|882|-5035|-42667
+Santa Rita|p|3260|-22337|-42977
+Santa Rita|p|978|-3529|-39602
+Santa Rita dos Moisés|p|508|-4590|-44023
+Rita Cacete|p|1817|-11007|-37262
+Santa Rita|p|4974|-30514|-55128
+Santa Rita de Cássia|p|3435|-23939|-46905
+Santa Rita|p|1578|-7812|-40171
+Santa Rita|p|512|-4333|-44163
+Santa Rita|p|1994|-12184|-39707
+Santa Rita|p|5437|-16114|-49876
+Santa Rita|p|3245|-21473|-41143
+Santa Rita|p|465|-3035|-41953
+Santa Rita|p|657|-1578|-45572
+Santa Rita|p|1048|-3433|-40081
+Santa Rita|p|2151|-13442|-43017
+Santa Rita|p|1740|-9336|-35598
+Santa Rita|p|2700|-18551|-41033
+Santa Rita|p|2144|-10759|-39022
+Santa Rita|p|1998|-12347|-41585
+Santa Rita|p|2971|-15951|-44076
+Vila Santa Rita|p|140|2234|-60678
+Santa Rita|p|5124|-19151|-51662
+Santa Rita|p|1038|-5824|-40752
+Santa Rita do Planalto|p|2016|-17005|-40389
+Santa Rita de Cássia|p|2810|-18643|-42681
+Santa Rita|p|585|-2800|-42599
+Santa Rita|p|1559|-8713|-36371
+Santa Rita|p|3046|-19268|-41765
+Rita|p|537|-3569|-45111
+Santa Rita|p|578|-2959|-44975
+Santa Rita II|p|578|-2949|-44973
+Santa Rita do Bracuí 2|q|3175|-22936|-44382
+Santa Rita|p|1034|-4828|-40955
+Santa Rita|p|1499|-8711|-36369
+Santa Rita do Prata|p|3264|-20856|-41744
+Santa Rita|n|3077|-21589|-45409
+Santa Rita|p|549|-4575|-44998
+Santa Rita|p|1490|-9015|-36510
+Santa Rita|p|2879|-15829|-43038
+Parque Santa Rita|n|1817|-10961|-37230
+Santa Rita do Pontal|p|3442|-22561|-52686
+Comunidade Santa Rita|n|2750|-21119|-42394
+Chácaras Santa Rita|n|3363|-23150|-45737
+Santa Rita|n|3318|-23257|-48995
+Santa Rita|p|176|-5620|-48336
+Chácara Santa Rita|n|3612|-22463|-46942
+Santa Rita|i|533|-5962|-45639
+Santa Rita|q|234|-1337|-55932
+Santa Rita / Farroupilha|i|4768|-29201|-51329
+Santa Rita|p|5220|-15685|-57853
+Santa Rita|q|1874|-12951|-43322
+Santa Rita|q|476|-2779|-42875
+Santa Rita|p|2708|-19762|-42646
+Santa Rita|i|1588|-8337|-36705
+Santa Rita dos Gouveias|q|541|-3392|-44134
+Santa Rita|p|2338|-18960|-42720
+Santa Rita de Barreira 3|q|276|-1604|-47388
+Santa Rita de Barreiras|q|276|-1616|-47392
+Santa Rita|p|2658|-16902|-42730
+Jardim Santa Rita de Cássia|n|3386|-22991|-47394
+Santa Rita|i|108|-7391|-65188
+Santa Rita|p|5363|-14374|-46217
+Santa Rita|i|83|-4387|-69977
+Loteamento Santa Rita|n|3248|-21684|-41054
+Santa Rita do Vale|q|616|-3056|-44284
+Santa Rita|i|460|-5251|-46557
+Santa Rita|p|1415|-6488|-38490
+Santa Rita 1 / Terra da Lontra|i|95|-6656|-69437
+Santa Rita 2|i|95|-6640|-69439
+Santa Rita|q|589|-3175|-45232
+Santa Rita|q|207|-1957|-47438
+Santa Rita|q|513|-1829|-44871
+Santa Rita do Antero|q|570|-3454|-45247
+Santa Rita|q|570|-3456|-45247
+Santa Rita do Badejo|i|97|-2532|-65852
+Santa Rita|q|2098|-13039|-39026
+Santa Rita|q|179|-1594|-48052
+Santa Rita|i|84|-4691|-62517
+Santa Rita|q|563|-3052|-45062
+Santa Rita|q|480|-2345|-44787
+Santa Rita|q|628|-2938|-44966
+Santa Rita 1|q|628|-2936|-44958
+Santa Rita|q|453|-2439|-44536
+Santa Rita|q|602|-2496|-45301
+Santa Rita|n|2954|-19998|-42886
+Santa Rita|i|5200|-11109|-58344
+Santa Rita de Cássia|i|5202|-14342|-52902
+Santa Rita|q|3090|-16803|-42339
+Santa Rita/Beiradão|i|106|-2856|-65847
+Santa Rita|q|647|-1925|-44924
+Povoado Santa Rita|q|534|-2161|-44733
+Santa Rita dos Cardosos|q|534|-2167|-44737
+Santa Rita|i|1261|-6667|-35004
+Santa Rita da Valeria|a|119|-2478|-56443
+Santa Rita|q|2835|-15987|-45097
+Santa Rita|n|2375|-20534|-41928
+Santa Rita|q|2413|-15332|-43176
+Santa Rita|i|5254|-14160|-51884
+Santa Rita|a|673|-4929|-42449
+Santa Rita|o|3823|-20761|-49332
+Comunidade Santa Rita|o|2743|-16917|-43871
+Santa Rita|o|2239|-14846|-41105
+Fazenda Santa Rita|o|4046|-25413|-51654
+Santa Rita 2|o|3260|-22329|-42976
+Santa Rita|o|501|-5176|-43531
+Santa Rita|o|508|-4746|-43793
+Santa Rita|o|2630|-19022|-49233
+Santa Rita de Cássia|o|2630|-18846|-49604
+Nova Santa Rita|o|4974|-30555|-55079
+Santa Rita|o|2201|-11640|-38950
+Santa Rita|o|1916|-9439|-40785
+Fazenda Santa Rita|o|3543|-21217|-48210
+Fazenda Santa Rita|o|3569|-22528|-48836
+Santa Rita|o|2012|-16939|-39647
+Santa Rita|a|335|-8901|-48026
+Santa Rita|o|2956|-15986|-44625
+Santa Rita|o|3586|-23603|-47198
+Santa Rita|o|883|-4658|-42916
+Santa Rita 2|o|3245|-21492|-41142
+Santa Rita do Norte|o|599|-5235|-44545
+Santa Rita|o|2060|-13800|-41982
+Santa Rita|o|899|-3372|-39859
+Santa Rita I|o|899|-3361|-39853
+Santa Rita|o|1795|-10160|-37459
+Santa Rita|o|971|-4354|-40685
+Santa Rita|o|1779|-11220|-37720
+Sítio Santa Rita|o|1027|-5404|-39711
+Sítio Santa Rita I|o|1027|-5406|-39715
+Sítio Santa Rita II|o|1027|-5408|-39714
+Santa Rita dos Coqueiros|l|2521|-20945|-42171
+Santa Rita|o|1520|-8226|-37746
+Santa Rita II|o|657|-1745|-45433
+Fazenda Santa Rita|o|2693|-21596|-45879
+Sítio Santa Rita|o|1005|-5757|-39927
+Santa Rita|l|4499|-27953|-48687
+Santa Rita|o|2158|-11519|-37922
+Santa Rita|o|1762|-9731|-37901
+Assentamento Santa Rita|o|1698|-8915|-35225
+Fazenda Santa Rita|o|3418|-21974|-47707
+Santa Rita|o|1898|-14137|-39287
+Santa Rita|o|4264|-25349|-54322
+Santa Rita|o|535|-2825|-43591
+Fazenda Santa Rita|o|2232|-11376|-39353
+Santa Rita (Paraíso)|o|2514|-20544|-41814
+Santa Rita|o|499|-7375|-47204
+Santa Rita II|o|2971|-15936|-44162
+Os Ritas|o|1331|-7285|-35407
+Sítio Santa Rita|o|935|-6553|-38925
+Sítio Santa Rita I|o|935|-6555|-38928
+Vila Santa Rita|o|2634|-19423|-43713
+Fazenda Santa Rita do Araguaia|o|5454|-15434|-51605
+Santa Rita I|o|628|-2927|-44937
+Santa Rita|o|3603|-24008|-47187
+Fazenda Santa Rita|o|1691|-9021|-35799
+Santa Rita 2|o|1691|-9008|-35798
+Assentamento Santa Rita|o|3884|-21423|-51660
+Santa Rita|o|550|-3901|-44782
+Santa Rita|o|3188|-21598|-41975
+Santa Rita|o|1555|-9221|-38265
+Sítio Santa Rita|o|1605|-8351|-40372
+Povoado Santa Rita|o|578|-2965|-44975
+Fazenda Santa Rita|o|2156|-14196|-42021
+Santa Rita|o|310|-889|-51869
+Santa Rita|o|907|-4385|-39019
+Comunidade Santa Rita|o|3985|-25178|-53917
+Santa Rita|o|796|-5570|-42707
+Fazenda Santa Rita|o|1854|-15233|-39351
+Santa Rita|o|1794|-10345|-37504
+Fazenda Santa Rita|o|2248|-19013|-42286
+Santa Rita|o|482|-1753|-46223
+Santa Rita|o|2048|-13589|-41512
+Santa Rita|o|4964|-29469|-51489
+Santa Rita|o|451|-4158|-43344
+Santa Rita|o|1864|-13935|-39565
+Sítio Santa Rita de Baixo|o|1304|-7754|-36679
+Fazenda Santa Rita|o|403|-7526|-49215
+Santa Rita do Cabaçal|o|2374|-18477|-42670
+Santa Rita do Gunga|o|3021|-18871|-43008

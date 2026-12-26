@@ -1,0 +1,18 @@
+Jardim Jupiá|b|3700|-22713|-47687|4832
+Juparanã|b|3139|-19381|-40073|3314
+Jupiara|b|5204|-15566|-55170|4612
+Juparanã|b|239|-2981|-47382|2659
+Júpiter|b|4032|-26042|-53052|1359
+Jupiá|b|5180|-20755|-51674|1181
+Jupaguá|d|1939|-11815|-44337
+Vila Jupuuba|p|223|-2116|-48852
+Jupati do Afuá|p|154|-544|-50675
+Comunidade Jupindá|p|248|-2472|-54072
+Jupuuba|q|223|-1886|-48755
+Jupati|i|125|-262|-66699
+Juperi|i|297|1127|-52648
+Residencial Parque Jupiazinho|n|3676|-21141|-51785
+Jupati|o|303|739|-50346
+Jupariquara I|o|151|-1775|-49000
+Jupariquara II|o|151|-1786|-48995
+Jupira|o|3720|-23248|-47583

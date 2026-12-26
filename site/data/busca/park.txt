@@ -1,0 +1,11 @@
+Park Amazonas|b|11|-10852|-61972|768
+Park Way|r|5569|-15868|-47960
+Residencial Park 2|n|3492|-23631|-47226
+Residencial Park Boa Vista|n|3495|-22514|-48586
+Parkatejê|i|172|-5164|-48897
+Condomínio Park Brasília|o|5569|-16024|-47769
+Park Sul|n|2715|-21837|-43379
+Loteamento Residencial Park Borá|n|3598|-21209|-49529
+Park Mirante do Bonito|n|3462|-21262|-50152
+Condomínio Park Green Ville|o|3570|-22551|-47357
+Condomínio Park Aquático|o|1573|-8114|-35146

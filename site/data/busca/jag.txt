@@ -1,0 +1,68 @@
+Jaguaribe|b|3654|-23559|-46788|23679
+Jaguari|b|3353|-22917|-46535|26553
+Jaguaribe|b|1337|-7133|-34877|12010
+Jaguaripe I|b|2162|-12910|-38405|8028
+Jaguaribe|b|1586|-7922|-34877|10532
+Jaguarana|b|1586|-7906|-34854|5660
+Jaguari|b|3531|-23487|-46308|4219
+Jaguaribe|b|1522|-8373|-35240|2734
+Jaguara|d|3829|-23520|-46753
+Jaguaré|d|3829|-23543|-46744
+Jaguara|d|1957|-12125|-39109
+Jaguarema|b|633|-2579|-44113
+Jaguaretê|d|4753|-27511|-52258
+Jaguarari|d|153|-1816|-48377
+Jaguarão|d|904|-4470|-38754
+Jaguarembé|d|3206|-21725|-41992
+Jaguaritira|d|2695|-17823|-42228
+Jaguarão|d|2635|-16388|-40255
+Jaguarão Grande|d|4682|-31564|-53796
+Jaguaraí|d|2874|-20203|-41898
+Jaguarão Chico|d|4755|-32013|-53598
+Jaguara de Minas|d|2777|-19734|-44668
+Jaguari|p|3570|-22561|-47259
+Residencial Jaguari|n|3375|-22874|-46976
+Bairro de Jaguari|n|3824|-23159|-45945
+Jaguari|p|664|-3419|-44872
+Jaguapiru|i|5134|-22182|-54815
+Loteamento Recanto Jaguari|n|3790|-23334|-46281
+Jaguatirica|n|3967|-25111|-48835
+Jaguari|i|5105|-23053|-54916
+Jaguary|i|5105|-23086|-55240
+Jaguara|n|2904|-20033|-47404
+Jaguariúna|n|3803|-22674|-46933
+Jagunço II|i|120|-8173|-67272
+Jaguapiré|i|5177|-23717|-54947
+Recanto Jaguari|n|3898|-22896|-46402
+Jaguara|q|2758|-21278|-44508
+Jaguari Velho|n|5146|-20142|-54398
+Jaguarema|q|472|-2787|-44700
+Jaguara Barra|o|1957|-11991|-39280
+Jaguari do Meio|l|2357|-22824|-46096
+Jaguaribe|o|1074|-3610|-41064
+Jaguaribe I|o|1074|-3606|-41060
+Jaguaribe II|o|1074|-3607|-41054
+Jaguaribe III|o|1074|-3634|-41049
+Sítio Jaguaribe|o|1074|-3627|-41054
+Sítio Jaguaribe I|o|1074|-3632|-41054
+Sítio Jaguaribe II|o|1074|-3628|-41052
+Sítio Jaguaribe III|o|1074|-3631|-41049
+Sítio Jaguaribe IV|o|1074|-3634|-41049
+Jaguarapuaba|o|954|-3039|-40895
+Jaguari|o|3790|-23313|-46309
+Jaguaré|o|1625|-8551|-35192
+Jaguaçu|o|984|-5859|-38609
+Jaguaribe|o|1014|-5570|-40679
+Jaguarinha|o|2904|-20032|-47286
+Jaguari de Baixo|o|2357|-22835|-46161
+Jaguari de Cima|o|2357|-22823|-46105
+Jagarajo|o|245|-1307|-48797
+Jaguarembe 2|o|3206|-21736|-42044
+Jaguara 1|o|3251|-22194|-42985
+Jaguara 2|o|3251|-22198|-42986
+Comunidade Jaguarão|o|164|-3861|-55776
+Jaguaraci|o|2184|-10897|-41581
+Jaguarau|o|2563|-20635|-43000
+Jaguará|o|3051|-18663|-45795
+Jaguari|o|3805|-22089|-46730
+Jaguaripe|o|1761|-10096|-36945

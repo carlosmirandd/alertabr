@@ -1,0 +1,50 @@
+Anil|b|3242|-22957|-43339|31895
+Anita Garibaldi|b|4447|-26318|-48856|12220
+Anísio Amâncio de Oliveira|b|1778|-10695|-37415|6157
+Praia do Anil|b|3175|-23005|-44310|240
+Anita Garibaldi|b|4611|-29809|-55806|238
+Anita Pacheco|b|3989|-26402|-52356|377
+Aningas|d|961|-4109|-38397
+Anita Garibaldi|d|4603|-26895|-52606
+Anil|d|1000|-3537|-40499
+Aningas|p|1103|-5596|-35411
+Aningalzinho|i|264|-2565|-55249
+Anil|p|927|-4046|-40447
+Sítio Aningas 1|p|1357|-7192|-35743
+Anibal|p|2226|-10740|-41380
+Santa Aninha|q|3164|-18580|-40127
+Anilzinho|q|166|-3227|-49750
+Santa Aninha dos Pretos|q|662|-3081|-45187
+Santa Aninha do Aguiar|q|662|-3068|-45184
+Anipiri Terra Preta / Terra Preta do Inipiri|i|210|-7715|-57748
+Nova Anipiri|i|210|-7624|-57877
+Aningas|q|643|-2878|-44812
+Aningal|q|643|-2907|-44831
+Anipasae|i|297|1198|-52896
+Aningas|q|1803|-10670|-36785
+Anil|o|2490|-20198|-44974
+Aningas|o|1817|-10961|-37250
+Anísio de Moraes|o|3345|-23219|-47700
+Aningas|o|992|-5079|-38088
+Anil|o|1052|-3657|-38905
+Aningas|o|899|-3118|-39636
+Aningas|o|1795|-10188|-37701
+Santa Aninha Grande|o|658|-2343|-45557
+Santa Aninha dos Crentes|o|658|-2333|-45564
+Aningas|o|1763|-10581|-36991
+Anil|o|1528|-8481|-38534
+Comunidade do Aninga|o|85|-3017|-57479
+Povoado Aninga|o|456|-4256|-44444
+Aniceto|o|968|-5192|-40047
+Aningas I|o|643|-2907|-44822
+Anita Garibaldi|o|4339|-29187|-49664
+Chácaras Fazenda Anicuns|o|5324|-16164|-48908
+Lagoa de Aninha 1|o|1518|-8039|-35723
+Lagoa de Aninha 2|o|1518|-8040|-35727
+Sítio Aningas|o|1357|-7203|-35740
+Aninga|o|772|-3424|-42167
+Aninga|o|558|-3226|-42219
+Aningas|o|907|-4396|-39029
+Centro do Aniceto|o|530|-3467|-46128
+Anícios|o|2531|-19303|-42829
+Anil|o|2957|-20788|-45062

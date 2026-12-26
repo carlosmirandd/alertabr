@@ -1,0 +1,33 @@
+Sanga da Toca|b|4329|-29023|-49600|1386
+Sangão|b|4385|-28739|-49400|908
+Sanga da Toca 1ª|b|4329|-29008|-49570|903
+Sanga da Areia|b|4329|-28995|-49552|662
+Sanga Puitã|d|5164|-22622|-55619
+Sangradouro|d|1050|-4216|-40433
+Sanga Funda|d|4692|-29749|-51318
+Sanga Funda|d|5052|-29616|-50109
+Sanguessuga|p|1968|-14622|-41913
+Sanga da Cohab|i|4979|-28288|-54276
+Sangradouro 1|q|1900|-10216|-41008
+Sangradouro 2|q|1900|-10206|-41007
+Sangrador Grande|q|2642|-15599|-44430
+Sanga do Café|n|4400|-28780|-49535
+Sanga do Engenho|n|4400|-28801|-49545
+Sangue / Guegues|i|884|-7428|-44435
+Sanguam|i|120|-7788|-66981
+Sangrador|q|5302|-15803|-55777
+Lagoa de Sanguessuga|n|5121|-19588|-54037
+Sangradouro|q|600|-3113|-44061
+Sangrador|q|600|-3115|-44061
+Sangradouro|i|444|-9524|-47933
+Sangradouro|i|5227|-15648|-53905
+Sangrada|o|978|-3276|-39526
+Sanga do Marco|o|4329|-28896|-49496
+Sangradouro Grande|o|2642|-15470|-44297
+Sangrador|o|1908|-10644|-39721
+Sanga Funda|o|4930|-29767|-51295
+Sítio Sangradouro|o|1305|-7074|-37977
+Sangradouro|o|953|-4027|-40802
+Sanga da Areia|o|4542|-29093|-49771
+Sangradouro|o|855|-6013|-42730
+Sanga Funda|o|5038|-27355|-52093

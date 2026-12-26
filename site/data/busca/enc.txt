@@ -1,0 +1,90 @@
+Encantado|b|3242|-22897|-43304|12405
+Encruzilhada|b|1596|-8036|-34891|15249
+Encruzilhada|b|3809|-23954|-46326|14077
+Jardim Novo Encontro|b|2044|-9424|-40493|4052
+Encruzilhada de São João|b|1485|-8247|-35764|4617
+Encano Baixo|b|4424|-26896|-49190|4259
+Encano do Norte|b|4424|-26868|-49206|4051
+Encantada|b|946|-3848|-38451|3681
+Encruzo da Enseada|b|3175|-22985|-44308|2607
+Encosta do Sol|b|4762|-29670|-51179|3573
+Encanto Verde|b|1110|-5876|-35273|1691
+Encanto Igarassu|b|1539|-7854|-34903|2225
+Encosta do Sol|b|4563|-28338|-49178|2377
+Encosta da Serra|b|5062|-29510|-50795|1401
+Distrito de Encantado do Oeste|b|3936|-24414|-53653|1121
+Encosta da Serra|b|4897|-29883|-50272|426
+Chácaras Encosta do Sol|b|2558|-18861|-41933|28
+Encantado|d|1041|-5503|-39309
+Encruzilhada|d|4367|-27530|-51388
+Encruzilhada|d|1488|-7834|-35605
+Encantado d'Oeste|d|3936|-24414|-53654
+Encruzilhada|d|4844|-29005|-55509
+Encruzilhada São Sebastião|d|4871|-28269|-51346
+Encruzilhada Bela Vista|d|4948|-27236|-52928
+Lagoa Encantada|p|1990|-14621|-39141
+Encantado|p|1834|-12034|-38356
+Encantadas|p|4164|-25569|-48314
+Encosta|p|904|-4377|-38792
+Encruzilhada ou São João|p|2232|-11452|-39402
+Bairro Encapoeirado|p|3296|-24465|-48934
+Encantado|p|1975|-13302|-41342
+Condomínio Encanto da Natureza|n|3570|-22691|-47471
+Encruzo|p|1967|-12589|-39097
+Vila Encruzinho|p|180|-1955|-46431
+Encruzilhada|p|636|-4384|-44634
+Encachoeirado|p|2785|-17066|-41602
+Encruzilhada|p|1782|-10484|-36881
+Lagoa do Encontro|p|540|-5049|-45396
+Loteamento Encosta do Sol|n|3534|-23053|-46871
+Encruzilhada|p|644|-4007|-45262
+Encosta do Lago|n|2534|-20584|-45585
+Lagoa do Encanto|q|872|-9242|-42768
+Novo Encantado|i|5304|-13290|-58466
+Encruzo|i|305|3949|-51453
+Lagoa Encantada|i|5280|-15364|-53942
+Encontro das Águas|i|445|-6138|-47489
+Loteamento Encanto das Águas|n|2363|-19757|-50082
+Encrenca|i|45|-12345|-62751
+Encruzo|n|4557|-29238|-49795
+Novo Encanto|n|1111|-6113|-38313
+Encontro das Águas|n|3885|-20992|-50059
+Enche Concha|a|180|-2008|-46464
+Encantadas|o|4362|-27071|-48740
+Encruzilhada da Taboca|o|469|-4102|-44706
+Encruzilhada|a|1180|-5254|-36362
+Encruzilhada|o|4346|-27466|-48670
+Lagoa dos Encantos|o|903|-4548|-37903
+Encruzilhada|o|1578|-8164|-40015
+Encruzilhada|o|4987|-28998|-55500
+Encruzilhada dos Grilos|o|4684|-31521|-52692
+Encruzilhada do Angico|o|548|-4725|-45176
+Povoado Encruzilhada|o|548|-4460|-45066
+Encruzilhada|o|1466|-7805|-37666
+Encante|o|745|-3764|-42160
+Encruzilhada|o|872|-8935|-42954
+Encruzilhada|o|2075|-12753|-38961
+Fazenda Encruzilhada|o|1496|-8191|-39332
+Vila da Encoberta|o|2751|-19830|-41414
+Encanto do Bom Jardim|o|1060|-4753|-40310
+Sítio Enchudia|o|1695|-9694|-36488
+Encruza Nova|o|588|-3077|-45304
+Encruzilhada|o|4748|-30950|-52611
+Encruzilhada|o|3417|-23111|-44949
+Encantada|o|1975|-13307|-41339
+Condomínio Encontro das Águas|o|3630|-23176|-46408
+Encantada|o|929|-6548|-39336
+Encruzilhada|o|1526|-7482|-35199
+Encharco|o|1942|-12280|-44431
+Fazenda Lagoa Encantada|o|1841|-12610|-41312
+Encruzilhada|o|485|-4350|-45001
+Encruzilhada|o|1832|-13498|-42082
+Encruzo do Barro Vermelho|o|4466|-28887|-49445
+Encruzilhada Gaúcha|o|4614|-27211|-53077
+Encruzilhada da Várzea|o|4625|-27375|-52217
+Encantado de Cima|o|481|-4676|-44748
+Encruzilhada|o|2893|-21983|-43970
+Encruzilhada|o|850|-8980|-42979
+Encantado|o|2977|-16514|-44496
+Encosto|o|2709|-22448|-45170
+Encruzilhada Ribeiro|o|4789|-27447|-52887

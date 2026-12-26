@@ -1,0 +1,28 @@
+Corumbá|b|3224|-22707|-43474|12813
+Nova Corumbá|b|5128|-19048|-57653|8242
+Corumbá|b|3519|-24190|-46820|4183
+Corumbiara|b|2309|-20009|-44014|1123
+Coruja|b|909|-6865|-39864|1300
+Vila Corumbá|p|5370|-17937|-48563
+Coruripe da Cal|p|1716|-9480|-36574
+Corumbaú|p|2139|-16896|-39116
+Corumbajuba|p|5491|-17099|-48071
+Corumbá|n|3587|-23263|-46566
+Corumbauzinho|i|2139|-16892|-39295
+Corumbaú II Craveiro|i|2139|-16936|-39240
+Corumbá|n|2426|-20400|-44687
+Corumbá|n|5330|-16180|-48510
+Corumbá IV - Área Sul|n|5324|-16281|-48478
+Corumbazul - Lago das Brisas|n|5361|-18254|-48861
+Corujas|o|1969|-14254|-42787
+Coruripe da Cal 2|o|1716|-9477|-36579
+Corumbá|o|3507|-23371|-47623
+Fazenda Corumbá|o|1653|-9477|-36159
+Alto da Coruja|o|1781|-10943|-37400
+Corubas|o|1511|-8763|-35770
+Lagoa de Corumbá|o|2426|-20399|-44678
+Coruja|o|2116|-13526|-42247
+Bairro das Corujas|o|3562|-24129|-47629
+Corujas|o|3562|-24117|-47627
+Corumba|o|2787|-20332|-45610
+Corujinha|o|1775|-10186|-37208

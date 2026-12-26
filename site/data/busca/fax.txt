@@ -1,0 +1,44 @@
+Faxinal Menino de Deus|b|4969|-29744|-52438|5189
+Faxinal|b|4463|-26159|-49834|2958
+Faxinal|b|4864|-29660|-51459|412
+Faxinal Vila Nova|b|4440|-27441|-49605|496
+Faxinal dos Carvalhos|b|4401|-27094|-50868|443
+Faxinal|d|5005|-31172|-52332
+Faxinal do Céu|d|4179|-25907|-51597
+Faxinal da Boa Vista|d|4296|-24936|-51381
+Faxinal Preto|d|5003|-28538|-49882
+Faxinal|d|5092|-28452|-52618
+Faxinal Grande|d|4770|-27326|-52679
+Faxinal|d|4651|-28495|-53777
+Faxinal dos Mendes|p|4288|-24626|-50657
+Faxinal São Pedro|p|4456|-26859|-50835
+Faxinal|q|4684|-31158|-52741
+Faxina|q|611|-2185|-45260
+Faxinal|i|3973|-24625|-51275
+Faxinal|n|4364|-26173|-49293
+Bairro do Faxinal|n|3564|-23110|-45228
+Faxina|o|4261|-25764|-49193
+Faxinal dos Rosas|o|4377|-27072|-52685
+Faxinal|o|3933|-25711|-49379
+Faxinal de Cima|o|3523|-24037|-48946
+Faxinal da Guardinha|o|4666|-29867|-53091
+Faxina|o|3245|-21306|-41050
+Faxinal dos Elias|o|4263|-25837|-50568
+Faxinal dos Domingues|o|4401|-27057|-50742
+Faxinal dos Domingues II|o|4401|-27062|-50765
+Faxinal dos Almeidas 1|o|3828|-23773|-48068
+Faxinal dos Almeidas 2|o|3828|-23762|-48050
+Faxinal dos Avilas|o|4057|-25183|-50590
+Faxinal dos França|o|4179|-25842|-51599
+Faxinal Fino|o|4212|-24554|-50881
+Faxinal|o|3291|-23547|-48285
+Faxinal 2|o|3291|-23533|-48277
+Faxinal dos Vidal|o|4296|-25011|-51532
+Faxinal dos Rodrigues|o|4255|-25723|-50247
+Faxinal dos Seixas|o|4255|-25570|-50383
+Faxinal do Silva Jorge|o|4657|-29659|-51926
+Faxinal|o|3837|-23703|-47836
+Faxinal dos Santos|o|4034|-26327|-51573
+Faxinal de Dentro|o|5082|-29689|-52632
+Faxinal dos Mineiros|o|4283|-25524|-50394
+Faxinal dos Mineiros|o|4022|-25522|-50396

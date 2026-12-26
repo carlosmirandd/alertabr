@@ -1,0 +1,245 @@
+Tanque|b|3242|-22913|-43359|36217
+Tancredo Neves|b|111|-3055|-59940|47815
+Tancredo Neves|b|4970|-29700|-53882|9494
+Tancredo Neves|b|16|-8761|-63838|7616
+Tancredo Neves|b|138|2826|-60725|7595
+Tanque|b|3314|-23048|-46567|9158
+Tancredo Neves|b|1622|-7979|-38275|9067
+Tancredo Neves|b|882|-5114|-42771|2766
+Parque Tangará|b|5309|-14626|-57509|3663
+Jardim Tanaka|b|5309|-14611|-57490|3349
+Tanque Caio|b|3753|-23652|-46360|3102
+Tancredo Neves|b|4807|-28369|-53916|2723
+Tancredo Neves|b|2044|-9444|-40490|1214
+Tancredo Neves|b|106|-3471|-66057|3238
+Tancredo Neves|b|189|-8292|-49273|1667
+Tancredo Neves|b|21|-12750|-60115|914
+Tancredo Neves|b|121|-2047|-60020|1371
+Tangueira|b|995|-3901|-38664|878
+Tancredo Neves|b|129|-4230|-69930|822
+Tancredo Neves|b|5230|-16344|-53778|1249
+TANQUE GRANDE|b|3479|-23368|-46465|149
+Tanac|b|4864|-29702|-51469|360
+Tangará|b|4643|-30303|-51300|617
+Tancredo Neves|b|4611|-29783|-55782|250
+Tancredo Neves|b|1474|-8378|-35449|384
+Tancredo Neves|b|4494|-27072|-53164|275
+Tanguá|b|3175|-23015|-44357|83
+Tancredo Neves|b|4550|-27087|-53013|129
+Tanques|d|995|-4082|-38791
+Tangente|d|998|-3418|-40387
+Tanque de Porteirinha|d|2854|-15587|-42923
+Tanquinho do Poço|d|1842|-10371|-40024
+Tancredópolis|d|24|-11188|-62175
+Tancredo Neves|d|2272|-15871|-41431
+Tanque|d|5001|-27696|-51560
+Tanques|p|1057|-3670|-40497
+Tanque|p|1784|-10994|-37722
+Sítio Tanques|p|967|-6417|-39346
+Tanque|p|1929|-11650|-39276
+Lagoa do Tanque|p|1953|-10613|-39035
+Tanques|p|966|-6397|-38589
+Tancredo Neves|p|270|-6509|-51937
+Tanque de Senzala|p|2175|-12383|-38817
+Tanquinho|p|1892|-14092|-42669
+Tanque|p|1494|-8672|-37068
+Tanque Cavado|p|1852|-11088|-39024
+Tanquinhos|q|1957|-12288|-38896
+Tanque da Gameleira|p|1908|-10689|-39391
+Tanque do Marques|p|2158|-11427|-38003
+Tancredo Neves|p|197|-5911|-49213
+Tanquinho|p|2173|-10889|-44390
+Tanque|p|2143|-10803|-39634
+Tanque do Rumo|p|2144|-10728|-38915
+Tanques|p|1405|-6811|-34935
+Tanquinho|p|2232|-11446|-39421
+Tangil|p|1751|-9414|-36317
+Sítio Tanque|p|1581|-8688|-36129
+Tanque Velho|p|3297|-23394|-47072
+Sítio Tanques de Baixo 1|p|1576|-7706|-35585
+Parque Residencial Tancredi / Jardim Iate Clube Campinas|n|3285|-22731|-47264
+Tanque Novo|p|1921|-11065|-42056
+Tanque|p|546|-5073|-44762
+Tanque|p|2126|-14390|-42686
+Tanque|p|491|-5598|-47046
+Tanque Novo|p|1971|-10775|-38346
+Tan Xingu|i|158|-5291|-52847
+Tangara|i|3519|-24167|-46873
+Tanques|p|676|-6068|-42749
+Tanque Grande|n|2201|-11679|-39089
+Chácaras Tangará|n|2259|-21310|-45979
+Tanquinho|q|2196|-10560|-40136
+Tanquinho|n|3525|-22429|-46793
+Taniguá|i|3690|-24246|-46914
+Tancuanzinho|q|153|-1543|-48490
+Tanque Velho|p|850|-9053|-42942
+Tancredo Neves|p|334|-7969|-49154
+Comunidade Tancredo Neves|i|125|-139|-66917
+Tanque Novo|p|825|-8174|-42012
+Tanques|p|1390|-6394|-38590
+Tanquinhos|q|1470|-9252|-37151
+Tanajura|i|9|-11047|-65175
+Tanqua|n|3830|-22646|-48035
+Tanque da Rodagem|q|564|-5529|-43307
+Tanai|i|8|-11412|-60598
+Tanguro|i|5282|-12596|-52923
+Tanque do Quina|q|5272|-16017|-56539
+Tanguro|i|5207|-13547|-51871
+Tanquinho|n|2056|-11400|-41887
+Tanque|q|2076|-14011|-38982
+Tanque de Valência|q|563|-3003|-45088
+Tanque|q|563|-2983|-45093
+Tanque Bonito|q|2100|-10850|-39456
+Tanquinhos|q|3080|-15700|-44018
+Tanque Preto|n|3630|-23152|-46409
+Tanque Novo|n|1808|-11100|-37821
+Tanque|q|562|-3596|-43303
+Tankalame|i|79|-4806|-70370
+Fazenda do Tanque|l|2663|-21700|-43517
+Tanque|i|1718|-9298|-38034
+Alto do Tanque|q|2172|-12048|-38858
+Tanque da Onça|q|2071|-14269|-41971
+Tanquã|l|3700|-22671|-48011
+Tanque|q|2528|-16518|-40768
+Tanque de Cima 2|q|667|-8494|-41112
+Tanque de Cima|q|667|-8496|-41101
+Tanquinhos|a|1041|-5463|-39404
+Tangará da Serra|i|5254|-14565|-52336
+Vila Tancredo Neves|a|2242|-13682|-39613
+Tanque|a|1309|-6506|-35990
+Fazenda Tanque Novo|o|2044|-9507|-39960
+Tanques I|o|1057|-3673|-40503
+Tanques|o|978|-3278|-39577
+Tanques I|o|995|-4088|-38771
+Tanques II|o|995|-4071|-38802
+Tanques III|o|995|-4069|-38803
+Tanques IV|o|995|-4056|-38790
+Tanque da Vaca|o|1607|-7860|-36306
+Tanque|o|826|-7038|-41484
+Tanques I|o|902|-4068|-38422
+Tanques II|o|902|-4065|-38438
+Tanques III|o|902|-4035|-38476
+Tanques IV|o|902|-4061|-38474
+Tanque do Meio|o|2201|-11740|-38957
+Sítio Tanques|o|1483|-8187|-36262
+Tanques|o|961|-4073|-38439
+Tanque Salgado|o|903|-4628|-37705
+Tanque Salgado I|o|903|-4624|-37720
+Tanque Salgado II|o|903|-4622|-37734
+Tanque do Lima|o|903|-4805|-37392
+Lagoa do Tanque|o|2196|-10570|-40152
+Fazenda Tanque|o|1900|-10393|-40948
+Tanque Novo|o|1900|-10567|-40498
+Tanque|o|533|-5875|-46203
+Fazenda Tanque Novo|o|1929|-11603|-39295
+Fazenda Tanque da Laje|o|1929|-11601|-39264
+Tanque da Laje|o|1929|-11607|-39263
+Lagoa dos Tanques|o|893|-2844|-40225
+Tanque Novo|o|1578|-7788|-40220
+Tanquinhos|o|992|-5024|-38179
+Tanquinho|a|777|-9074|-43184
+Tanque Furado|o|3409|-22686|-47143
+Tananduba|o|1325|-6823|-35436
+Tanque Seco|o|3720|-23302|-47523
+Tanque da Senzala|o|2175|-12394|-38814
+Fazenda Tanque Novo|o|2153|-10878|-38460
+Tanque Novo|o|2153|-10801|-38515
+Lagoa dos Tanques|o|918|-4310|-38026
+Lagoa dos Tanques I|o|918|-4306|-38016
+Tanque|o|954|-3387|-41009
+Tanque|o|1824|-11040|-37978
+Tanque Grande|o|1824|-11109|-37844
+Assentamento Tangara|o|713|-5071|-41989
+Tanque Novo|o|1795|-10198|-37395
+Tanque de Pedra|o|1795|-10140|-37439
+Tanque Verde|o|1779|-11314|-37725
+Tanque Novo|o|872|-9028|-42886
+Tanga|o|1073|-6859|-39418
+Tanque do Simão|o|2168|-11287|-39352
+Sítio Tanques|o|1005|-5684|-39884
+Tanque do Ribeiro|o|2158|-11547|-37911
+Tanque do Barreiro|o|2075|-12749|-38925
+Tanquinho|o|1991|-11641|-38401
+Tanque de Terra|o|2036|-10213|-40204
+Sítio Tanques|o|1365|-8021|-37144
+Tanque do Rosa|o|564|-5531|-43332
+Tanque|o|2781|-22325|-46385
+Tanquinho|o|1899|-9445|-43370
+Tanque|o|488|-3754|-43024
+Tanque de Vieira|o|1584|-8054|-35574
+Tanque do Governo|o|1804|-10013|-37708
+Sítio Tanque|o|1629|-7543|-37455
+Tanque|o|2173|-10747|-44477
+Tanque de Cima|o|2173|-10706|-44455
+Vila Tanac|o|5068|-29762|-51586
+Tanques|o|2143|-10800|-39634
+Tanques|o|2056|-11476|-41874
+Tanque|o|1840|-14402|-40859
+Tanque do Meio|o|1796|-10302|-37236
+Tanque Novo|o|2082|-11497|-40646
+Sítio Tanque Velho|o|1695|-9684|-36460
+Tanque Furado|o|1902|-11742|-41811
+Tanque|o|1565|-8938|-40145
+Tanoia|o|974|-3811|-39683
+Tanque Novo|o|2106|-11389|-38515
+Tanque|o|2971|-15917|-44054
+Tanque Velho|o|1678|-9900|-36608
+Tanquinho|o|1678|-9827|-36677
+Sítio Tanques de Baixo 2|o|1576|-7712|-35594
+Sítio Tanques de Cima|o|1576|-7711|-35611
+Tanque Novo|o|1805|-10772|-38102
+Tanque Novo|o|1764|-10334|-37637
+Tanque 1|o|1309|-6587|-36003
+Sítio Tanquinho|o|906|-7160|-40234
+Sítio Tanquinho I|o|906|-7158|-40243
+Sítio Tanquinho II|o|906|-7160|-40248
+Tanque da Capoeira|o|715|-8116|-42888
+Sítio Tanque|o|1058|-5969|-38949
+Sítio Tanque I|o|1058|-5984|-38951
+Fazenda Tanque Velho|o|1858|-11892|-40190
+Sítio Tanque|o|1398|-6912|-35794
+Tanques|o|1389|-7165|-36038
+Tanque do Funil|o|870|-5568|-41168
+Tanque Grande|o|2210|-13508|-42438
+Tanquinho|o|2210|-13497|-42547
+Tanque do Batista|o|767|-7386|-41213
+Tanquinho|o|912|-5213|-38913
+Tanque Novo I|o|1047|-7203|-40434
+Sítio Tananduba de Cima|o|1253|-6810|-35431
+Lagoa do Tanquinho|o|2025|-12798|-39764
+Tanque da Laje|o|2025|-12697|-39671
+Tanque Bonito|o|1867|-11546|-39107
+Tanquinho dos Bois|o|1867|-11483|-39097
+Tanque Grande|o|2217|-13546|-39399
+Dos Tanques|o|1839|-11414|-41503
+Tanque Dantas|o|1335|-6540|-35368
+Tanque de Antas|o|1610|-7820|-35845
+Tancredo|o|576|-2927|-45822
+Chácara Tanque Velho|o|3624|-22875|-46737
+Tanque|o|462|-3736|-43018
+Tanque Novo|o|2226|-10631|-41279
+Tanquinho|o|2121|-11754|-39689
+Fazenda Tanque Novo|o|1895|-11034|-40294
+Comunidade Tanjante|o|1880|-13117|-39841
+Tanjante|o|1880|-13117|-39842
+Tanquinho|o|1971|-10752|-38257
+Sítio Tanques|o|1378|-6719|-37589
+Tanque de Dentro|o|1825|-11310|-37857
+Sítio Tanques|o|1438|-7099|-35846
+Tanque de Pedra|o|1773|-9952|-37152
+Tanque Novo|o|2109|-10437|-38416
+Tanque da Laje|o|2174|-12699|-39646
+Tanque Novo|o|2055|-11724|-38896
+Tanque do Meio|o|2055|-11752|-38946
+Tanque dos Bois|o|2055|-11786|-38851
+Tanquinho|o|3739|-23099|-47531
+Faz Tanque|o|1904|-11821|-39220
+Tanquinhos|o|1380|-6780|-36391
+Assentamento Tanque Nacional|o|802|-7023|-42808
+Fazenda Tanque|o|2430|-16217|-41683
+Sítio Tanques|o|1291|-7132|-35353
+Tanque Novo dos Rosas|o|710|-8229|-41890
+Lagoa do Tanque|o|1712|-10088|-36814
+Tanque do Meio|o|1768|-10301|-37236
+Assentamento Tanque|o|881|-6613|-42269
+Tanque Raso|o|1403|-7757|-36143

@@ -1,0 +1,84 @@
+Kubitschek|b|3125|-20682|-40512|1715
+Kurtz|b|4359|-26768|-51009|1787
+Kurtz|b|5018|-30159|-53571|1708
+Kuhn|b|4902|-28282|-53489|858
+Kuaray Qua|i|3829|-23909|-46642
+Kuanã|i|111|-2790|-60451
+Kuaray Rexakã|i|3811|-23846|-46629
+Kuiko|i|240|-6392|-50547
+Parque Residencial Kurumin|n|3539|-23414|-47307
+Kuataquara|i|158|-3866|-52601
+Kuataquara II|i|158|-3866|-52594
+Kubenkokre|i|158|-8727|-53387
+Kuruatxê|i|158|-5552|-54518
+Kuruatuba|i|208|-3962|-56978
+Kuentumpa|i|234|2102|-55890
+Kumuime|i|234|2193|-55951
+Kuritaraimé|i|234|2231|-55964
+Kuxaré|i|234|1701|-56069
+Comunidade Kuadur|i|125|2|-67197
+Kuituno|i|125|-318|-66641
+Kumuime|i|232|2195|-55950
+Kuritaraimo|i|232|2193|-55947
+Kurupy|i|5155|-23017|-54302
+Kurity|i|4683|-29332|-50691
+Kuaray Rese (Sol Nascente)|i|4897|-29870|-50152
+Kupa'y|i|302|732|-52678
+Kurani'yty|i|302|1258|-53192
+Kurarakwerã|i|302|1390|-53155
+Kurawary|i|302|1179|-53154
+Kupuimene|i|157|1196|-54621
+Kurumurihpano|i|157|644|-54344
+Kurupopano|i|157|981|-54603
+Kubenkrânkrein|i|236|-8135|-52125
+Kupli|i|4515|-26462|-50983
+Kunumi Verá|i|5120|-22619|-54986
+Kurumim|i|5282|-12426|-52739
+Kuahí|i|305|3711|-51769
+Kubahí|i|305|3783|-51592
+Kumenê|i|305|3489|-51483
+Kunanã|i|305|4020|-51618
+Kuaikuai|i|305|3992|-51696
+Kulumbú do Patuazinho|q|305|3839|-51805
+Kuiakaware|i|5267|-14270|-54636
+Kururuzinho|i|210|-8883|-57326
+Morro do Kurap|i|210|-7484|-57852
+Kuisi|i|137|2821|-62227
+Kumatha|i|137|2993|-63758
+Kuxoneti Pokeé|i|5248|-9734|-53782
+Kukui|i|164|-3574|-56832
+Kuruatuba|i|164|-3774|-56807
+Kuriala|i|363|-11683|-50662
+Kutaria M|i|363|-11704|-50672
+Kutariam|i|363|-11716|-50668
+Kuntamana|i|63|-9050|-72275
+Kuaray Haxa|i|3926|-25295|-48610
+Kulina do Macapá|i|96|-7689|-70619
+Kurirapi|i|81|1956|-63833
+Kurumim Wahy|i|544|-5493|-45527
+Kuriwa|i|376|-11362|-50689
+Kurapa|i|145|4083|-60382
+Kumapai|i|150|4607|-60116
+Kudaatannha|i|136|3765|-63988
+Kudaya|i|79|-5965|-71059
+Kumaru|i|79|-6404|-70786
+Kurussu Amba|i|5127|-23261|-55346
+Kurussu Amba 2|i|5127|-23282|-55322
+Kurussu Amba 3|i|5127|-23299|-55305
+Kumarú|i|576|-3033|-45939
+Kumaka|i|297|1192|-52922
+Kurawary|i|297|1188|-52895
+Kurity|i|297|1184|-52485
+Kuruaty|i|297|1148|-52663
+Kurumuripopy|i|297|982|-52672
+Kurumuriwyry|i|297|1162|-52780
+Kumarú|i|464|-3118|-45912
+Kuniamari|i|143|2522|-63668
+Kurema|i|143|1882|-62300
+Kurema II|i|143|1879|-62295
+Kumari|i|5224|-11615|-53577
+Kurure|i|5224|-12063|-53746
+Kuikuro|i|5226|-12355|-53211
+Kuriaru|i|410|-10525|-50502
+Kutaria Wyhyna|i|410|-10392|-50442
+Bairro Vila Kuntz|o|4971|-29501|-50952

@@ -1,0 +1,32 @@
+Vila Operária|b|3224|-22741|-43432|11093
+Operário|b|138|2780|-60743|4319
+Vila Operária|b|4436|-26911|-48672|4655
+Operário|b|4892|-29667|-51137|4554
+Vila Operária|b|882|-5075|-42818|2639
+Vila Operária|b|633|-2560|-44184|3342
+Operário|b|3113|-20340|-40414|2921
+Operária Nova|b|4385|-28677|-49386|2817
+Vila Operária|b|4290|-24735|-53722|2746
+Vila Operária|b|5158|-22256|-53343|2983
+Operário|b|3115|-19541|-40626|2109
+Vila Operária|b|3346|-23146|-46471|2513
+Operária|b|4329|-28951|-49524|1447
+Operário|b|5183|-14058|-52167|1771
+Vila Operária|b|5140|-23693|-54566|1662
+Operário|b|4418|-27036|-49508|939
+Operário|b|4836|-28227|-51515|710
+Vila Operária|b|2754|-17836|-40355|589
+Operário|b|5066|-27446|-53929|553
+Vila Operária|b|3989|-26400|-52344|504
+Operário|b|4700|-28244|-54016|586
+Operário|b|5001|-27778|-51591|618
+Operário|b|2363|-19541|-49480|420
+Operário|b|4637|-29379|-51500|585
+Operário|b|4640|-27677|-51452|614
+Vila Operária|b|935|-6600|-39063|250
+Vila Operária|d|5295|-16440|-54623
+Vila Operária Renato Ribeiro|p|1416|-7141|-35013
+Vila Operária|p|3913|-24680|-48920
+Vila Operadores|n|2904|-20039|-47430
+Vila dos Operários|n|3392|-20768|-51595
+Vila Operária - Usina Sinimbu|u|1690|-9884|-36151

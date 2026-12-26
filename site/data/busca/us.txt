@@ -1,0 +1,122 @@
+Usina|b|3314|-23096|-46641|1649
+Usina Aliança|b|2044|-9445|-40494|467
+Usina|b|3353|-22874|-46635|191
+Usina Velha|b|998|-3525|-40344|200
+Usina|b|3236|-22108|-41488|83
+Usipa|b|2600|-19499|-42591|4
+Usiminas|b|2600|-19491|-42547
+Usina Nuclear|b|3175|-23004|-44461
+Usina Santa Maria|d|3185|-21240|-41491
+Usina Santa Lúcia|p|3304|-22335|-47411
+Usina Mussurepe|p|1585|-7907|-35116
+Usina|p|5155|-23132|-54197
+Usina Sapucaia|n|3191|-21654|-41406
+Usina Roçadinho|p|1511|-8656|-35740
+Usina Giasa|p|1381|-7353|-35025
+Usina Água Branca|p|1594|-8866|-36079
+Bairro da Usina|n|3353|-22879|-46636
+Usina Salgado|q|1543|-8405|-35035
+Usina Mourão|n|3972|-24111|-52340
+Usina Pureza|n|3246|-21596|-41847
+Usina|n|1625|-8581|-35130
+Núcleo Residencial Usina Junqueira|n|3496|-19994|-47798
+Usina Tamoio|u|3303|-21911|-48116
+Usina Santana|o|882|-5141|-42685
+Usina Bom Jesus 1|u|1495|-8241|-35050
+Usina Agroval|u|1416|-7086|-34981
+Usina São João|u|1416|-7130|-35008
+Núcleo da Usina São João|u|3304|-22423|-47357
+Usina Ipojuca 1|u|1543|-8392|-35088
+Usina Central Utinga Leão|u|1732|-9531|-35855
+Usina Santa Clotilde|u|1732|-9449|-35854
+Usina Nossa Senhora das Maravilhas|u|1533|-7533|-34998
+Usina Santa Teresa|u|1533|-7591|-35003
+Usina Santa Maria|a|1256|-6923|-35641
+Usina Santa Adélia|u|3543|-21336|-48301
+Fazenda da Usina|o|2490|-20079|-45068
+Usina Sumaúma|u|1700|-9731|-35943
+Usina Massauassu|u|1522|-8308|-35255
+Usina Lajinha|u|1750|-9186|-36041
+Usina Bom Jesus 2|o|1495|-8219|-35161
+Usina Serro Azul 1|u|1579|-8588|-35664
+Usina Roçadinho|u|1741|-9794|-36048
+Usina Guaxuma|u|1673|-9961|-36283
+Usina Açucareira Furlan|o|3780|-22758|-47479
+Usina Cruangi 1|u|1636|-7553|-35279
+Usina Miriri|o|1416|-6950|-35134
+Usina São João 1|o|1416|-7134|-35008
+Usina Passa Tempo|u|5167|-21509|-54715
+Usina Ouricuri|u|1653|-9544|-36177
+Usina Aliança 1|u|1472|-7596|-35211
+Usina Terra Nova|u|1724|-9592|-36002
+Usina Albertina|o|3843|-21083|-47971
+Usina Santa Elisa|o|3843|-21112|-48081
+Usina São Francisco|o|3843|-21174|-48117
+Usina Estreliana|u|1598|-8533|-35385
+Usina Porto Rico|u|1664|-9810|-36208
+Usina Ipojuca 2|o|1543|-8399|-35055
+Usina Santa Lúcia|o|3568|-22245|-47393
+Usina Barra|u|1647|-7651|-35263
+Usina Laranjeiras|u|1647|-7657|-35367
+Usina Santana|u|1728|-9010|-35432
+Usina São José do Pinheiro|u|1785|-10770|-37215
+Usina Maravilhas|o|1533|-7541|-34984
+Usina Tabu|u|1281|-7512|-34880
+Usina Serra Grande|u|1738|-8973|-36063
+Usina da Fumaça|o|3492|-24004|-47266
+Usina Petribu|u|1562|-7889|-35250
+Usina São Carlos|o|3543|-21285|-48176
+Usina|o|1953|-10565|-39144
+Usina Sumaúma 2|o|1700|-9741|-35913
+Usina Liberdade 1|o|1522|-8287|-35164
+Usina Liberdade 2|o|1522|-8281|-35152
+Usina Capricho|u|1662|-9379|-36163
+Usina Mussurepe 2|o|1585|-7906|-35107
+Vila da Usina Olho d'Água|u|1526|-7426|-35257
+Usina do Pontal|o|2851|-20348|-42900
+Usina Taquara|u|1671|-8915|-35760
+Usina Santa Rosa|o|3720|-23239|-47611
+Usina Serro Azul|o|1579|-8582|-35666
+Usina João de Deus|u|1667|-9392|-36086
+Usina Maurício|o|2683|-21493|-42843
+Usina Guaxuma 2|o|1673|-9987|-36225
+Usina Capivari|o|3386|-22945|-47477
+Usina Santana|u|1783|-10537|-36767
+Usina Estivas|u|1086|-6231|-35210
+Usina Monte Alegre|u|2739|-21386|-46250
+Usina Pumaty|u|1557|-8640|-35547
+Usina Cruangi 2|o|1636|-7575|-35291
+Usina Cruangi 3|o|1636|-7544|-35275
+Usina|o|2950|-21470|-43492
+Usina Pedrosa|u|1517|-8502|-35515
+Usina Bazan|o|3715|-21011|-47994
+Usina Bela Vista|o|3715|-20941|-48081
+Usina Aliança 2|o|1472|-7611|-35205
+Usina Franca Amaral|o|3185|-21081|-41726
+Sítio Usina|o|1618|-7782|-38870
+Usina Conceição do Peixe|u|1680|-9285|-35694
+Usina Porto Rico|u|1690|-9806|-36207
+Usina Cucaú|o|1598|-8613|-35287
+Usina Junco Novo|o|1763|-10562|-37040
+Vila da Usina Central Olho d'Água|u|1503|-7420|-35259
+Usina Quatiarra|o|3740|-21955|-50927
+Usina de Vera Cruz|o|3218|-22479|-43399
+Usina Santa Tereza|o|1469|-8842|-35583
+Usina Tanques|o|1244|-6998|-35623
+Usina Londra|o|3516|-23521|-48950
+Usina São Simeão|o|1708|-9288|-35964
+Usina Itapetingui|o|1838|-12479|-38709
+Usina Camaragibe|o|1704|-9130|-35549
+Usina|o|2512|-20894|-42662
+Fazenda Usina|o|2362|-21650|-46110
+Bairro Usina|o|3748|-24157|-48721
+Usina Salto do Iporanga|o|3562|-24109|-47691
+Usina Serraria|o|3562|-24158|-47551
+Usina Cerradinho|o|5386|-18491|-52576
+Usina Adrianópolis|o|2366|-21130|-45890
+Bairro da Usina|o|3898|-22912|-46403
+Usina Monti|o|2816|-22237|-45471
+Vila da Usina Danfi|o|2371|-18649|-49239
+Usina Mendonça|o|2444|-20027|-47624
+Usina|o|3402|-20240|-48648
+Usina da Cemig|o|2828|-21505|-43372

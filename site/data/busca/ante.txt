@@ -1,0 +1,8 @@
+Vila Antena|b|2309|-19949|-43962|1857
+Antenor Viana|b|501|-4823|-43348|4641
+Alto das Antenas|b|2309|-19997|-43989|632
+Antena Montanhês|b|2309|-19896|-43986|529
+Antenor Miranda Rocha|b|4959|-30251|-54927|1824
+Morro da Antena|b|4584|-28548|-49145|103
+Loteamento Antes da CESPE|n|3491|-21751|-48976
+Centro do Antero|i|662|-3130|-45086

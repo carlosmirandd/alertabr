@@ -1,0 +1,162 @@
+Cacimbas|b|1652|-9761|-36665|4848
+Cacimbas|b|978|-3492|-39595|5401
+Cacimbas|b|941|-7230|-39427|2999
+Cacimbas|d|1005|-5772|-39872
+Cacimbinha|d|948|-3806|-40205
+Cacimbas|d|927|-3862|-40679
+Cacimba Nova|d|993|-4811|-39396
+Cacimba Velha|p|882|-4948|-42695
+Sítio Cacimba 4|p|1648|-8068|-35256
+Cacimbão (Umarizeiras)|p|995|-3998|-38727
+Cacimba de Baixo 1|p|1607|-7914|-36289
+Cacimba Funda 2|p|903|-4876|-37450
+Cacimbão|p|1588|-8468|-36593
+Cacique|p|613|-4215|-46187
+Cacimba de Pedro|p|1492|-8126|-36368
+Cacimba de Pedro de Cima|p|1492|-8107|-36367
+Cacimbas|p|894|-6166|-39779
+Cacimba do Meio|p|958|-4136|-40807
+Cacimbas 1|p|1637|-7998|-36018
+Cacimbinha|p|998|-3462|-40396
+Cacimbas|p|1908|-10719|-39451
+Cacimba Nova|p|1486|-7600|-40109
+Cacimbas|p|2027|-10769|-39773
+Sítio Cacimba|p|1523|-7474|-39813
+Cacimba Nova|p|1528|-8313|-38292
+Cacimbas|p|986|-7495|-39367
+Cacimbas II|p|689|-3783|-42010
+Cacimbas|p|1060|-4598|-40313
+Cacimbinhas|p|1695|-9677|-36466
+Cacimbas de Cima|p|1747|-9670|-36463
+Cacimbas|p|1793|-10288|-36791
+Cacimbão|p|528|-5395|-44055
+Cacimba de Cima|p|901|-4027|-39306
+Cacimba Doce|p|1322|-7434|-35812
+Cacimba do Jatobá|p|718|-9324|-43206
+Cacimba e São Domingos|q|3164|-18556|-40104
+Cacimba|p|677|-9131|-43094
+Cacimbas|p|2746|-18864|-45448
+Cacimba de Dentro|p|779|-4411|-42508
+Cacique Barreirinha|i|239|-3283|-48406
+Cacimba de Pedra|p|682|-5868|-41140
+Sítio Cacimbas|p|1189|-6177|-38172
+Cacique Silverio|i|533|-5850|-45970
+Cacique Sereia|i|234|2299|-55949
+Cacimbinha|p|1425|-7994|-36653
+Cacimba da Areia|p|717|-8531|-41939
+Cacimba Nova 1|q|1520|-8072|-37622
+Cacimba Nova 2|q|1520|-8069|-37618
+Sítio Cacimba Limpa|q|1520|-8125|-37752
+Cacimba de Negras|q|1546|-8988|-37489
+Cacimba de Barro|q|1739|-9570|-37516
+Cacimbinha|q|1584|-8059|-35460
+Sítio Cacimbinha|q|1584|-8062|-35466
+Sítio Cacimba do Gato|n|1710|-9544|-37278
+Cacimba Velha|i|544|-5417|-45707
+Nova Cacique Horácio|i|544|-5545|-45620
+Cacique Prododo|i|150|4655|-60203
+Cacimbinha|q|3155|-21171|-40972
+Cacimba do Padre|i|1859|-10644|-38671
+Cacimba|q|2172|-12051|-38830
+Cacique Doble|i|4668|-27806|-51674
+Cacique Doble 2|i|4668|-27768|-51658
+do Cacique Miguel Brisuela|i|4951|-29620|-50409
+Cacimbona|q|866|-9282|-42651
+Cacimba Nova|q|1425|-8031|-36687
+Assentamento Cacimba dos Sonhos|o|1590|-9183|-40608
+Cacimbinha|o|1509|-8182|-36039
+Cacimba dos Pandus|o|2044|-9583|-40318
+Cacimbas|o|3139|-19466|-39776
+Cacimbas 3|l|1637|-8003|-36027
+Sítio Cacimba Velha de Baixo|l|998|-3468|-40410
+Sítio Cacimba Velha de Baixo 1|l|998|-3466|-40414
+Sítio Cacimba|o|1648|-8071|-35243
+Sítio Cacimba 2|o|1648|-8059|-35257
+Sítio Cacimba 3|o|1648|-8072|-35273
+Cacimba de Areia|o|508|-4253|-43464
+Cacimba|o|2176|-12975|-39176
+Cacimbão|o|995|-3982|-38726
+Cacimbão I|o|995|-3992|-38727
+Cacimbão II|o|995|-3986|-38726
+Cacimba de Baixo 2|o|1607|-7921|-36277
+Cacimba de Baixo 3|o|1607|-7906|-36285
+Cacimba Nova|l|1805|-10735|-38063
+Sítio Cacimbas|o|1916|-9530|-41442
+Cacimbinha|o|1900|-9911|-40685
+Cacimba|o|1929|-11635|-39277
+Sítio Cacimbas|o|966|-6362|-38714
+Sítio Cacimbas II|o|966|-6363|-38712
+Sítio Cacimbas III|o|966|-6360|-38726
+Cacimbinha I|o|1074|-3625|-41088
+Cacimbão|o|1074|-3611|-41092
+Cacimbão I|o|1074|-3614|-41090
+Cacimbão II|o|1074|-3619|-41090
+Cacimbão III|o|1074|-3617|-41088
+Sítio Cacimbinha|o|1074|-3627|-41090
+Cacimba de Pedro de Cima 2|o|1492|-8103|-36367
+Cacimbas|o|3245|-21652|-41105
+Cacimba|o|958|-4297|-40873
+Cacimba do Meio I|o|958|-4141|-40802
+Cacimbas|o|899|-3082|-39613
+Cacimbas 2|o|1637|-8005|-36036
+Cacimba|o|872|-9008|-42862
+Cacimba de Baixo|o|998|-3451|-40389
+Cacimba de Baixo I|o|998|-3458|-40388
+Cacimbão|o|972|-4643|-40905
+Cacimba da Torre|o|1944|-9289|-39815
+Sítio Cacimbas|o|984|-5802|-38530
+Cacimba da Furna|o|1546|-9116|-37275
+Cacimbão dos Tabosas I|o|1024|-3422|-39174
+Sítio Cacimbinha|o|1365|-7840|-37156
+Sítio Cacimbinha 1|o|1365|-7831|-37160
+Cacimba Nova|o|1899|-9667|-43040
+Cacimba Velha|o|1899|-9471|-43430
+Cacimba Nova|o|1299|-6415|-37742
+Cacimba Nova 2|o|1299|-6416|-37736
+Cacique|o|2426|-20442|-44859
+Cacimba Nova|o|1013|-4804|-40510
+Cacimba Nova I|o|1013|-4793|-40507
+Cacimba Nova II|o|1013|-4812|-40512
+Cacimba Nova III|o|1013|-4793|-40506
+Cacimba Cercada|o|1739|-9518|-37502
+Cacimba do Boi|o|488|-4042|-42990
+Cacimbas|o|928|-7000|-39380
+Assentamento Cacimbas I|o|689|-4215|-41954
+Cacimbas I|o|689|-4211|-41959
+Sítio Cacimbas|o|1695|-9689|-36467
+Assentamento Cacimba Nova|o|1587|-8821|-36855
+Cacimbas|o|2116|-13435|-42317
+Cacimbinha|l|755|-7191|-41317
+Cacimba|o|1941|-11573|-38209
+Cacimbas|o|1747|-9675|-36471
+Cacimbas de Cima 2|o|1747|-9672|-36459
+Cacimba Nova|o|1250|-6694|-38376
+Cacimba Nova 1|o|1250|-6702|-38415
+Cacimba|o|828|-6846|-40456
+Cacimbas|o|929|-6631|-39657
+Sítio Cacimbas|o|929|-6621|-39656
+Sítio Cacimbas I|o|929|-6620|-39654
+Sítio Cacimbas II|o|929|-6618|-39649
+Cacimba|o|1887|-12643|-39211
+Cacimbas|o|1003|-3488|-39992
+Sítio Cacimbina|o|1456|-7645|-37771
+Fazenda Cacimba|o|1992|-12340|-39287
+Cacimbas|o|2226|-10464|-40993
+Sítio Cacimba Nova|o|969|-4946|-40839
+Cacimba Nova|o|1026|-4128|-39276
+Cacimba Nova 1|o|1459|-6634|-38605
+Cacimba Nova 2|o|1459|-6627|-38607
+Cacimba Cercada|o|1367|-7569|-35530
+Cacimba Cercada 1|o|1367|-7558|-35535
+Cacimba do Cipo|o|779|-4505|-42649
+Cacimbas|o|1324|-7608|-35786
+Sítio Cacimbas|o|1061|-6784|-39742
+Sítio Cacimbas 1|o|1061|-6788|-39748
+Assentamento Cacimbão|o|704|-5318|-40971
+Sítio Cacimba|o|1595|-7714|-37829
+Cacimba Nova|o|1272|-7265|-36116
+Cacimba Nova 1|o|1272|-7272|-36129
+Cacimbas|o|711|-7163|-41040
+Assentamento Cacimbinha|o|755|-7195|-41314
+Sítio Cacimbinha|o|1542|-7678|-37483
+Sítio Cacimba de Dentro|o|1431|-7693|-38077

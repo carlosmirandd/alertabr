@@ -1,0 +1,61 @@
+Granja Lisboa|b|949|-3788|-38619|63420
+Grajaú|b|3242|-22929|-43270|32816
+Gramame|b|1337|-7205|-34878|64890
+Fazenda Grande do Retiro|b|2162|-12943|-38480|41056
+Granja Portugal|b|949|-3782|-38600|36619
+Gramacho|b|3199|-22754|-43277|49207
+Fazenda Grande II|b|2162|-12895|-38398|17158
+Graças|b|1596|-8046|-34900|19694
+Graça|b|2162|-12999|-38522|14996
+Fazenda Grande I|b|2162|-12893|-38404|11167
+Gruta de Lourdes|b|1696|-9619|-35735|15160
+Granja Werneck|b|2309|-19814|-43914|10460
+Grageru|b|1754|-10941|-37063|15721
+Granada|b|3067|-18947|-48244|13835
+Fazenda Grande III|b|2162|-12904|-38395|8749
+Gradim|b|3247|-22827|-43088|11870
+Fazenda Grande IV|b|2162|-12910|-38393|7921
+Grama|b|3224|-22699|-43428|10506
+Gralha Azul|b|4020|-25675|-49307|18362
+Fazenda Grande|b|3560|-23164|-46978|12837
+Granja de Freitas|b|2309|-19909|-43884|6780
+Grande Cervezão|b|3759|-22371|-47574|15766
+Nova Granada|b|2309|-19942|-43969|6628
+Grajaú|b|2309|-19939|-43965|6181
+Praia Grande|b|2162|-12873|-38476|5780
+Grande Horizonte|b|3066|-19739|-47969|11341
+das Graças|b|3183|-22759|-43395|9787
+Lagoa Grande|b|1957|-12248|-38940|8738
+Graça|b|2309|-19900|-43931|4866
+de Gravatá|b|4479|-26833|-48635|14276
+Granbery|b|2663|-21768|-43344|7714
+Grã-Duquesa|b|2558|-18847|-41957|8328
+Senhora das Graças|b|2315|-19941|-44192|6964
+Parque Fazenda Grande|b|3191|-21778|-41313|6372
+Grajaú|b|2663|-21748|-43344|5760
+Grotão|b|1337|-7188|-34883|4776
+Granjas Rurais Presidente Vargas|b|2162|-12921|-38460|2951
+Granja Verde|b|2315|-19932|-44103|5169
+Parque das Grevíleas|b|4120|-23382|-51931|5025
+Jardim Gramado|b|5219|-15640|-56058|4132
+Gramadão|b|3560|-23196|-46925|4755
+Graúna|b|3113|-20304|-40385|4941
+Granjas Bethânia|b|2663|-21712|-43363|3940
+Grande Terceiro|b|5219|-15628|-56082|3446
+Grande Vitória|b|3174|-20290|-40341|4180
+Grande Rio|b|3203|-22725|-42930|4695
+Grand Ville|b|3067|-18904|-48219|2996
+das Graças|b|3990|-25339|-49172|4449
+Grogotó|b|2304|-21201|-43781|5252
+Grilo|b|934|-3724|-38663|3409
+Jardim Praia Grande|b|3615|-24101|-46674|6079
+Graminha|b|2663|-21796|-43316|2663
+Granja Marileusa|b|3067|-18866|-48242|2366
+Residencial Gramado|b|3067|-18874|-48291|2294
+Morro Grande|b|3368|-23378|-46695|4578
+Jardim Gramado|b|5172|-19380|-54584|5776
+Residencial Gramado|b|2804|-18617|-46500|2676
+Granjas Cabuçu|b|3203|-22796|-42914|2351
+Granja dos Cavaleiros|b|3211|-22395|-41819|2242
+Gravatá|b|4501|-26818|-48621|4202
+Gr Chaves Ibicaraí|o|1974|-14795|-39584

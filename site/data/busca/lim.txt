@@ -1,0 +1,220 @@
+Nova Lima|b|5122|-20386|-54566|41131
+Jardim Limoeiro|b|3166|-20210|-40249|15677
+Limoeiro|b|989|-7223|-39303|10362
+Limoeiro|b|2600|-19453|-42592|8066
+Limeira|b|4358|-27088|-48852|7431
+Limoeiro|b|1957|-12309|-38907|3531
+Limoeiro|b|2389|-19799|-42140|6294
+Alto do Limoeiro|b|2804|-18566|-46479|4579
+Limoeiro|b|3049|-19544|-42592|2057
+Cidade Limeira|b|4299|-26267|-51103|2065
+Limão|b|3105|-19813|-40279|1494
+Limoeirinho|b|992|-5154|-38111|1035
+Limeira|b|4920|-29337|-53340|1450
+Vila Lima|b|3056|-21686|-45254|476
+Limberger|b|4630|-29341|-53076|327
+Limão|d|3829|-23507|-46674
+Vila Lima|b|5260|-14781|-57286|6
+Limoeiro|b|731|-10448|-45164|3
+Lima Campos|d|966|-6404|-38953
+Limoeiro|d|3114|-20487|-41165
+Limeira de Mantena|d|2700|-18577|-41146
+Limoeiro|d|1717|-9812|-37317
+Limeira de Minas|d|2672|-18770|-46144
+Nova Limeira|d|2809|-17468|-41130
+Limão do Curuá|p|303|763|-50170
+Limoeiro|p|223|-2388|-48978
+Limoeiro|p|1017|-4168|-38426
+Limoeiro 2|p|1017|-4163|-38422
+Limoeiro|p|1900|-10545|-40376
+Limoeiro|p|958|-4177|-40831
+Limoeiro I|p|2198|-9803|-42059
+Limoeiro II|p|2198|-10047|-41339
+Limeira|p|2168|-11234|-39568
+Limeira|p|2139|-17243|-39584
+Lagoa Limpa|p|1165|-6433|-35447
+Limões|p|1952|-11796|-38087
+Limoeiro|p|3103|-20694|-40679
+Limoeiro|p|658|-2284|-45449
+Limoeiro|p|2021|-11259|-38009
+Sítio Limoeirinho|p|1743|-9850|-36539
+Limaotuba I|i|264|-2814|-55264
+Limaotuba II|i|264|-2811|-55266
+Limoal|p|588|-2957|-45268
+Sítio Limão|p|963|-3907|-40904
+Limão|p|559|-2219|-46147
+Limoeiro|n|4436|-27040|-48854
+Limer-Cart|n|3570|-22695|-47399
+Limoeiro|p|1927|-12525|-38990
+Sítio Limãozinho|p|1497|-8510|-36248
+Vila Limão|p|235|-1474|-47150
+Limoeiro|p|1760|-10756|-37553
+Limpeza|p|521|-6506|-46318
+Limão|p|505|-2227|-46150
+Lagoa do Limoeiro|p|2205|-10268|-38137
+Vila Limão|p|228|-4744|-49294
+Limeira 2|p|1988|-13878|-39137
+Limão|p|504|-2228|-46148
+Centro dos Lima|p|485|-4479|-45046
+Limão|p|1649|-8817|-35695
+Lagoa Limpa|p|1187|-6105|-35607
+Limão|p|526|-4923|-44299
+Limeira|p|3001|-18141|-42498
+Lima Campo Jatayvary|i|5164|-22370|-55273
+Centro do Lima|p|655|-3772|-45587
+Lima|p|1053|-5248|-38222
+Limitão|q|3981|-24919|-49681
+Nova Lima|i|533|-5333|-46208
+Limo Verde|p|3118|-20546|-41729
+Limeira|i|129|-4290|-69917
+Bairro dos Limas|n|3525|-22493|-46820
+Limão|n|225|-1617|-53961
+Limondeua|n|292|-1174|-46206
+Limão Verde|i|5111|-20326|-55687
+Limão|i|80|-4246|-59941
+Limite Quirimiri|i|80|-3533|-59235
+Limão|i|9|-11172|-64214
+Limoal|q|611|-2476|-45453
+Limão Verde|i|5105|-23176|-55206
+Limoeiro / Residencial Terra das Águas|n|3830|-22635|-47844
+Limoeiro|q|1951|-12279|-37888
+Limão|i|460|-5233|-46746
+Limoeiro|i|59|-9290|-70948
+Limão Bravo - Agrovila do PA 4 - Bloco 3|i|1589|-8927|-38400
+Limão Bravo - Agrovila do PA 6 - Bloco 3|i|1589|-8896|-38403
+Limão|i|87|-4248|-59939
+Limoal|i|82|-3471|-56908
+Limoeiro|n|5480|-14394|-48167
+Limão|i|23|-10461|-65293
+Limoeiro II|i|107|-2852|-67060
+Limoeiro|n|3282|-22100|-51484
+Limão|i|146|3972|-60476
+Limoeiro|i|130|-6388|-65248
+Limão|q|643|-2862|-44947
+Limão 2|q|643|-2855|-44951
+Limoal|i|164|-3521|-56865
+Limpo do Feijão|q|1536|-9294|-36942
+Lima Verde|i|5202|-14403|-53313
+Limoeiro|q|4899|-30488|-50492
+Limas|n|2586|-19891|-44800
+Limoeiro de Santo Antônio|n|3133|-19956|-40823
+Limoeiro do Caravágio|n|3133|-19915|-40823
+Limoeiro|n|2095|-12199|-43676
+Limeira|q|3082|-15751|-43722
+Limoeiro|o|882|-5191|-42629
+Limeira|q|2658|-16937|-42577
+Limoeiro|a|686|-4273|-42335
+Limoeiro|o|4102|-23361|-51058
+Limeira|l|168|-1643|-48481
+Bairro do Limoeiro|n|3678|-22575|-49349
+Bairro Limpo Grande|o|5316|-15747|-56182
+Sítio Limoeiro|o|2044|-9574|-40658
+Limoeiro|a|1988|-13932|-39255
+Lagoa do Limão|o|3139|-19564|-40378
+Limoeiro|o|2039|-13773|-39941
+Povoado Limoeiro|o|501|-4664|-43346
+Limeira|o|2857|-22338|-45896
+Fazenda Limão da Bahia|o|1954|-16269|-39492
+Sítio do Limão|o|3393|-21219|-49001
+Limas|o|2794|-19799|-44635
+Limeira|o|1535|-8257|-35529
+Sítio Lima dos Marcelinos|o|1041|-5455|-39483
+Sítio Lima dos Marcelinos I|o|1041|-5458|-39484
+Limoeiro III|o|1017|-4156|-38409
+Limoeiro IV|o|1017|-4159|-38413
+Limoeiro V|o|1017|-4160|-38419
+Limoeiro|l|2599|-19771|-41681
+Limões|o|2002|-12554|-40004
+Limão|o|1062|-5821|-40127
+Fazenda Limoeiro|o|1953|-10584|-39111
+Lagoa do Limoeiro|o|1953|-10553|-39098
+Limão|o|512|-4186|-44056
+Limoeiro|o|954|-3400|-40899
+Limoeiro|o|1892|-14167|-42390
+Bairro Limal|o|3692|-23664|-47398
+Limoeiro|o|1860|-10576|-43047
+Limeira 3|l|1988|-13890|-39138
+Comunidade Limeira|o|108|-7721|-66708
+Limeira|o|4048|-25702|-48751
+Limoeiro|o|899|-3124|-39675
+Limpeza|o|745|-3864|-42319
+Limas|o|2271|-22165|-46547
+Limão|o|637|-4091|-44471
+Lagoa Limpa 1|o|1614|-8373|-36172
+Lagoa Limpa 2|o|1614|-8383|-36173
+Limão|o|657|-2029|-45341
+Limeira|o|2693|-21738|-45915
+Limoeiro|o|2125|-10140|-42914
+Lima|o|2158|-11520|-37896
+Limão Bravo|o|1589|-8863|-38451
+Limpos|o|2027|-10665|-39777
+Lagoa Limoeiro|o|1991|-11891|-38329
+Limoeiro|o|486|-3645|-42845
+Limeira|o|4182|-24726|-51743
+Limeira|o|589|-3331|-45311
+Limoeiro|o|564|-5452|-43141
+Bairro do Limas|o|2781|-22187|-46381
+Limeira|o|2781|-22258|-46340
+Sítio Limoeiro|o|991|-6787|-39090
+Limoeiro Verde|o|1059|-5221|-38226
+Limoeiro|o|2515|-15083|-42792
+Limpo dos Bois|o|2143|-11256|-39812
+Sítio Lima|o|1031|-4059|-38326
+Sítio Lima I|o|1031|-4055|-38331
+Sítio Lima II|o|1031|-4050|-38330
+Limoeiro|o|2232|-11376|-39452
+Limoeiro|o|2514|-20639|-41901
+Limoeiro|o|1826|-11342|-37677
+Limeira|o|1693|-9849|-36506
+Limeira|o|1576|-7667|-35534
+Assentamento Limoeiro|o|861|-8383|-42285
+Limeira|o|2216|-11515|-38908
+Limeira de Baixo|o|2216|-11532|-38903
+Fazenda Limoeiro|o|1927|-12534|-38946
+Fazenda Limeira|o|2742|-21220|-46917
+Sítio Lima|o|1738|-8926|-35978
+Limoeiro|o|3080|-15670|-44022
+Limeira|o|2136|-10842|-40226
+Limão II|o|620|-3454|-43653
+Chácara dos Limas|o|2400|-20568|-44586
+Limoeiro da Mata|o|577|-4073|-45135
+Limoeiro|o|3926|-25320|-48708
+Limão|o|565|-3741|-44508
+Limeira|o|602|-2623|-45368
+Povoado Limoal|o|602|-2478|-45450
+Limão|o|544|-5074|-45479
+Limão I|o|1255|-6554|-35796
+Limão II|o|1255|-6552|-35813
+Sítio Limão|o|1255|-6563|-35788
+Bairro dos Limas|o|4273|-24412|-49459
+Limpo|o|1848|-11694|-38156
+Limoeiro|o|2217|-13527|-39542
+Limeira|o|1871|-11683|-38785
+Limeira|o|2891|-19889|-43110
+Limão Doce|o|1791|-10025|-37663
+Limoeiro|o|1942|-12209|-44340
+Limoeiro|o|1829|-11705|-38005
+Sítio Limoeirinho|o|1651|-9604|-36388
+Fazenda Limeira|o|1992|-12345|-39301
+Limoeiro|o|2005|-12997|-40975
+Limeira I|o|1988|-13865|-39135
+Limeira II|o|1988|-13884|-39140
+Sítio Limpo Grande|o|1254|-6854|-35761
+Limoeiro|o|1964|-11523|-42667
+Limoeiro|o|2341|-22583|-46425
+Limeira|o|2816|-22247|-45536
+Limoeiro|o|1755|-11339|-37675
+Fazenda Limeira|o|1709|-8906|-35591
+Limeira|o|2563|-20596|-42986
+Limoeiro|o|1949|-12975|-39519
+Limoeiro|o|763|-7475|-41725
+Limeira|o|2048|-13419|-41624
+Limoeiro de Baixo|o|1801|-11180|-37689
+Limeira|o|2013|-13739|-39659
+Bairro do Lima Rico|o|3882|-22789|-46678
+Lima Rico|o|3882|-22776|-46662
+Limeira|o|2103|-13848|-39563
+Assentamento Limeira|o|3059|-18981|-41673
+Limeira|o|2887|-20308|-44299
+Centro dos Limas|o|655|-3771|-45582
+Limoeiro / Ponte Estrelita|o|5397|-18416|-48066

@@ -1,0 +1,31 @@
+Vila Nova II|b|4648|-29157|-51485|4115
+Centro II - Alto de Mafra|b|4463|-26123|-49809|2346
+Centro II|b|5183|-14051|-52159|1055
+Jardim II|b|5259|-13806|-56077|800
+Cidade Nova II|b|80|-3581|-59121|753
+Lagoa II|b|5280|-15822|-54397|379
+Jardim II|p|5569|-16016|-47381
+Jardim II|p|1045|-5010|-38044
+Vila Nova II|i|114|-3741|-57176
+Residencial II (Residencial dos Ipês)|n|3713|-22104|-50229
+Núcleo II-150|n|1909|-9877|-38998
+Vila Nova II|i|113|-2410|-65090
+II|a|3515|-24007|-49052
+III COPAVA|a|3515|-24016|-49081
+Lagoa Nova II|a|1125|-5748|-35610
+Alto Novo II|o|508|-4701|-43786
+Lagoa Nova II|a|1193|-5766|-35787
+Lagoa Nova III|a|1193|-5788|-35828
+Sítio Novo II|o|1039|-5076|-39065
+Sítio Novo III|o|1039|-5075|-39067
+Fazenda Jardim II|o|1041|-5350|-39587
+Fazenda Jardim III|o|1041|-5352|-39586
+Jardim II|o|686|-4303|-42496
+Recanto II|o|899|-3269|-39784
+Jardim II|o|1779|-11307|-37766
+Vila Nova II|o|657|-1698|-45527
+Assentamento Recanto II|o|497|-3547|-44174
+Sítio Cidade II|o|1030|-6114|-38463
+Povoado II|o|629|-3541|-46307
+Povoado III|o|629|-3541|-46270
+Sítio Recanto II|o|1336|-6533|-37854

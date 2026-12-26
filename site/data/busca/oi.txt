@@ -1,0 +1,148 @@
+Oitizeiro|b|1337|-7157|-34898|25818
+Oito|b|3310|-22578|-47159|1982
+Oitenta|b|1501|-7975|-34968|663
+Oiteiro da Cruz|b|564|-5510|-43212|1072
+Oito de Maio|b|5045|-28624|-52867|518
+Oiteiro|d|1798|-10888|-37156
+Oiticica|d|940|-5045|-41082
+Oiticica|d|1025|-6151|-40711
+Oiticica|d|962|-4804|-38748
+Oitis|d|891|-7295|-39038
+Vila Oito de Agosto|d|5031|-27980|-54590
+Oiteiro|p|1648|-8068|-35303
+Oiteiros|p|1784|-10903|-37844
+Oitis|p|1492|-8090|-36387
+Oiticica|p|917|-4383|-38898
+Oiticica|p|1138|-5422|-35919
+Oitizeiro|p|1164|-6114|-35151
+Oiticica|p|1903|-15399|-38998
+Fazenda Oiteiro|q|2239|-14840|-40886
+Oiteiro|q|2239|-14774|-40951
+Oiticica|p|904|-4353|-38792
+Sítio Oiti|p|1695|-9759|-36469
+Fazenda Oitizeiro|p|1838|-12378|-38785
+Oiticica dos Agapitos|p|1044|-4182|-40663
+Oitizeiro|p|1044|-4127|-40639
+Oiticica|p|1069|-3696|-39371
+Oiticica|p|951|-3723|-40787
+Oiteiro|p|2191|-11636|-38619
+Oiteiros|p|1789|-10695|-37089
+Fazenda Oiteiro|q|1834|-12177|-38511
+Oiti|p|827|-6274|-41530
+Oiticica|p|1019|-4167|-38924
+Oitizeiro|p|1759|-10475|-36484
+Oimotawara|i|288|-3642|-49768
+Oiticica|q|830|-4421|-41720
+Oiteiro dos Nogueiras|q|541|-3339|-44456
+Povoado Oiteiro dos Nogueira|q|541|-3336|-44450
+Oiteiro|q|1722|-10293|-36575
+Oiteiro dos Nogueiras|q|1722|-10295|-36582
+Oiteiro dos Pretos|q|1722|-10290|-36558
+Oiticicas|n|977|-3726|-39564
+Oiteiro de Maria Justina|q|621|-2862|-45033
+Oiteiro dos Regios|q|621|-2750|-44965
+Oiteiro Grande|q|611|-2173|-45125
+Oite|q|1520|-8038|-37524
+Oitis|q|1520|-8035|-37524
+Oiteiro|q|589|-3281|-45230
+Oiteiro|q|513|-1891|-44909
+Oiteiro de Mateus|q|513|-1825|-44873
+Oiteiro|q|1556|-7819|-35506
+Oiteiro 1|n|1043|-4215|-38732
+Oiti|n|1678|-9906|-36653
+Oiteiro de Maria Justina|q|643|-2864|-45034
+Oitiua|q|453|-2436|-44646
+Oiteiro|q|602|-2470|-45277
+Oitis Mirim|i|1006|-4753|-40108
+Oiti|i|1507|-8413|-38708
+Oiticica|i|1507|-8258|-38797
+Oiticica 1|i|1507|-8265|-38811
+Oiticica Velho|i|1507|-8268|-38799
+Oiticica 2|i|1507|-8263|-38804
+Fazenda Oiticica|i|1507|-8292|-38654
+Sítio Oiticica|i|1507|-8309|-38645
+Oiteiros|n|1773|-9960|-37094
+Oitizeiro de Baixo|n|1670|-9617|-36598
+Oitis|q|728|-7240|-42250
+Oiteiros dos Pires I e II|l|541|-3209|-44418
+Oito de Julho|a|1793|-10284|-36683
+Oiteiro de Miranda|a|1349|-6913|-34906
+Oiteiro do Capim|o|1778|-10583|-37471
+Oiticica|l|1043|-4240|-38758
+Oiticica|o|1039|-5004|-39077
+Oiteirinho de Pedra|o|593|-2462|-45168
+Oitis|o|826|-7078|-41565
+Oiticica I|o|1041|-5411|-39480
+Oiteiro|o|2201|-11688|-39043
+Oiticica|o|924|-4402|-39589
+Sítio Oiticica 2|o|1602|-8109|-39154
+Lagoa do Oiteiro|o|1953|-10392|-39076
+Oiteiro|o|1953|-10382|-39081
+Oitis|o|966|-6420|-38549
+Sítio Oitis|o|966|-6420|-38549
+Oitizeiro|o|749|-7321|-42912
+Oiticica I|o|1065|-3305|-39238
+Oitizeiro|o|921|-7429|-39028
+Oitizeiro I|o|921|-7432|-39021
+Oitis 2|o|1492|-8101|-36373
+Oitis 3|o|1492|-8099|-36376
+Assentamento Oitis|o|999|-7428|-38655
+Oiteiro|o|958|-4129|-40741
+Sítio Oitis|o|1466|-7707|-37599
+Oiticica|o|1027|-5574|-39869
+Oiteiro|o|616|-3208|-44416
+Oiticica dos Rosários|o|972|-4596|-40793
+Oiticica dos Rosários I|o|972|-4594|-40790
+Oiticica dos Rosários II|o|972|-4595|-40784
+Oiticica dos Rosários III|o|972|-4593|-40782
+Oitizeiro|o|2075|-12782|-38980
+Oiteiro|o|2036|-10270|-40154
+Oitis|o|1952|-12169|-37811
+Oito Mil|o|658|-2251|-45487
+Oiteiro|o|1763|-10387|-37076
+Oiti|o|1763|-10417|-37041
+Sítio Oitis|o|991|-6813|-39108
+Sítio Oiti|o|1345|-7167|-35827
+Sítio Oitis|o|1629|-7612|-37558
+Oiticica I|o|1043|-4238|-38754
+Oitis|o|1001|-7276|-38871
+Sítio Oiticica|o|923|-6981|-40089
+Oiti|o|1633|-7959|-36066
+Oitenta|o|1015|-4423|-38464
+Oitenta e Um|o|1015|-4616|-38535
+Oiteira Roda|o|2106|-11262|-38433
+Oitis|o|990|-6544|-39642
+Oitis I|o|990|-6529|-39644
+Oiticica|o|885|-6242|-41884
+Oiteiro|o|1684|-10067|-36513
+Oiteiro|o|2051|-13100|-39279
+Fazenda Oiti|o|981|-4515|-39512
+Oiticica|o|981|-4682|-39688
+Sítio Oiti|o|1527|-7792|-37896
+Oiteiro|o|1753|-10275|-37028
+Oiteiro Alto|o|1753|-10211|-37083
+Oitis|o|2222|-13206|-39784
+Oiticica|o|1044|-4178|-40660
+Oiticica|o|1756|-10822|-37326
+Sítio Oiti|o|947|-6873|-39513
+Oitizeiro|o|950|-4445|-37820
+Oiteiro do Capim|o|1810|-10576|-37468
+Sítio Oiticica|o|951|-3724|-40779
+Oiteiro|o|1701|-9605|-36333
+Oiti|o|1880|-13179|-39796
+Oitizeiro|o|1799|-10533|-36547
+Oiteiro|o|1825|-11353|-37851
+Oitis|o|907|-4374|-39042
+Oiteiro|o|716|-4494|-41834
+Oiteiros|o|1790|-10621|-37344
+Oiti|o|1773|-9986|-36987
+Oiteiro|o|1856|-14381|-39369
+Oiteiro|o|2218|-12362|-38626
+Sítio Oiti|o|1334|-7358|-35648
+Oititica|o|1644|-7899|-39000
+Oiticica|o|701|-4108|-41776
+Sítio Oitis|o|1061|-6705|-39788
+Sítio Oitis 1|o|1061|-6700|-39780
+Oiteiro Alto|o|1780|-10089|-37168
+Oiticica dos Timotios|o|1274|-6453|-38004
+Oiteiro Alto|o|1712|-10022|-36805

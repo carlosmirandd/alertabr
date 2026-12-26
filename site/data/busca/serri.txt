@@ -1,0 +1,128 @@
+Serrinha|b|949|-3785|-38541|27889
+Serrinha|b|4158|-26494|-52005|1079
+Serrinha|b|1065|-3283|-39258|886
+Serrinha|b|1588|-8356|-36704|485
+Serrinha|b|3990|-25257|-49223|294
+Serrinha|b|839|-7556|-45234|978
+Fazenda Serrinha|b|2315|-20023|-44197|166
+Serrinha|b|1073|-6800|-39289|94
+Serrinha|b|999|-7381|-38779|71
+Serrinha|b|3353|-22985|-46433|42
+Serrinha|d|3191|-22023|-41690
+Serrinha|d|3185|-21268|-41560
+Serrinha|d|5183|-13872|-52756
+Serrinha Velha|d|5029|-29362|-52851
+Serrinha|d|955|-6926|-39250
+Serrinha|d|4972|-30456|-54002
+Serrinha do Rosário|d|4954|-28340|-54840
+Serrinha|p|4377|-27226|-52681
+Serrinha do Meio|p|1205|-5737|-35433
+Serrinha|p|1681|-9827|-36806
+Serrinha|p|5420|-18052|-49269
+Sítio Serrinha 1|p|1523|-7403|-39764
+Serrinha|p|1598|-8508|-35445
+Serrinha|p|2676|-21928|-45278
+Serrinha|p|1810|-10566|-37383
+Serrinha|p|546|-4929|-44681
+Serrinha|p|1610|-7794|-35902
+Serrinha da Prata|p|1603|-9049|-36780
+Serrinha|p|1790|-10640|-37342
+Serrinha|p|798|-9735|-45281
+Serrinha|p|718|-9205|-43332
+Serrinha|n|978|-3505|-39558
+Serrinha do Alambari|n|3237|-22392|-44549
+Serrinha de Cima|n|1205|-5745|-35445
+Serrinha do Major|p|1083|-6254|-37865
+Serrinha|q|2034|-11186|-40512
+Serrinha|p|853|-7099|-42559
+Serrinha|q|234|-1504|-56029
+Serrinha|p|1274|-6507|-37965
+Serrinha|q|2548|-19861|-49082
+Serrinha|i|125|-374|-66509
+Sítio Serrinha|i|125|625|-69319
+Serrinha|q|232|-1898|-55332
+Serrinha|i|466|-5204|-46213
+Serrinha|q|2043|-11202|-41672
+Serrinha|i|1631|-9106|-38203
+Serrinha|i|445|-6254|-47559
+Serrinha|i|144|2501|-61763
+Bairro Serrinha|n|3669|-23457|-48823
+Serrinha|q|1047|-7291|-40459
+Serrinha|i|145|4070|-60423
+Serrinha|i|5202|-14480|-53195
+Serrinha|i|1555|-9111|-38208
+Jardim Serrinha|n|3939|-25453|-49605
+Serrinha|i|123|-482|-64828
+Serrinho|i|123|3|-65069
+Serrinha|q|1745|-9416|-37356
+Serrinha 2|q|1745|-9420|-37341
+Serrinha|n|3853|-20905|-48963
+Serrinha|i|444|-9599|-48251
+Serrinha 2|i|444|-9595|-48254
+Serrinha do Cristal|q|4728|-30948|-52257
+Serrinha|i|370|-8572|-47467
+Serril|n|4356|-27384|-49948
+Serrinha|o|4102|-23476|-51135
+Serrinha (Km-116)|o|3191|-22003|-41662
+Serrinha|o|941|-7188|-39435
+Sítio Serrinha|o|941|-7200|-39437
+Serrinha|o|3907|-23558|-47403
+Serrinha|l|1739|-9531|-37383
+Serrinha|o|2680|-21295|-45010
+Serrinha|o|2626|-20166|-44602
+Serrinha|o|3363|-23216|-45688
+Serrinha|o|1622|-8254|-38529
+Serrinha|o|830|-4261|-41635
+Sítio Serrinha|o|1289|-6810|-38496
+Sítio Serrinha|o|1325|-6927|-35471
+Serrinha|o|1494|-8686|-37249
+Serrinha 1|o|1494|-8678|-37242
+Serrinha|o|2194|-12237|-42047
+Serrinha|o|1795|-10210|-37509
+Serrinha|o|2693|-21602|-46050
+Serrinha 2|o|1681|-9830|-36815
+Serrinha|o|2088|-11553|-40864
+Sítio Serrinha 2|o|1523|-7429|-39783
+Sítio Serrinha 3|o|1523|-7432|-39789
+Serrinha|o|2515|-14865|-42822
+Serrinha|o|1532|-8029|-35274
+Serrinha|o|2144|-10738|-38889
+Serrinha dos Crentes|o|2144|-10767|-39055
+Serrinha|o|2397|-20280|-44619
+Sítio Serrinha|o|1703|-8972|-37586
+Serrinha|o|715|-8099|-42937
+Serrinha|o|1870|-14841|-41242
+Serrinha|o|3748|-24272|-48780
+Bairro Serrinha|o|3515|-23881|-49159
+Bairro Serrinha da Conceição|o|3467|-24104|-48614
+Serrinha|o|2219|-15240|-41443
+Sítio Serrinha dos Marinheiros|o|1030|-6181|-38577
+Serrinha|o|1640|-7850|-38076
+Serrinha|o|1983|-12715|-42038
+Sítio Serrinha|o|1246|-6937|-35474
+Fazenda Serrinha|o|1992|-12374|-39247
+Serrinha|o|3430|-24616|-48191
+Serrinha|o|4643|-30261|-51491
+Serrinha|o|969|-4918|-40782
+Serrinha|o|3686|-24268|-47274
+Povoado Serrinha|o|555|-4656|-44408
+Fazenda Serrinha|o|907|-4479|-39003
+Serrinha de Cima|o|3719|-23195|-48082
+Serrinha|o|2816|-22288|-45412
+Serrinha|o|1818|-10784|-37572
+Serrinha|o|538|-4693|-44915
+Serrinha|o|2840|-22350|-45589
+Serrinha de Cima|o|2840|-22434|-45542
+Serrinha|o|1642|-7681|-37335
+Serrinha|o|176|-5601|-48412
+Sítio Serrinha|o|1595|-7688|-37878
+Serrinha|o|2103|-13852|-39597
+Serrinha|o|4525|-26959|-50138
+Serrinha|o|2325|-19761|-43529
+Serrinha de Cima|o|2325|-19757|-43529
+Serrinha|o|3279|-21660|-50176
+Serrinha|o|3347|-24304|-49104
+Serrinha|o|2498|-22210|-45135
+Serrinha de Cima|o|1458|-6951|-36640
+Sítio Serrinha de Baixo|o|1458|-6957|-36640
+Serrinha|o|3004|-19309|-43154

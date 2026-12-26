@@ -1,0 +1,42 @@
+Caatinga do Moura|d|2034|-10974|-40766
+Caatinga|d|2655|-17148|-45886
+Caatinga Grande|d|1521|-8581|-40692
+Caatinga|p|1957|-12066|-38941
+Caatinga de Cima|p|2021|-11298|-38052
+Sítio Caatinguinha|p|985|-4817|-37779
+Caatinga|p|1016|-6152|-38867
+Caatinga Redonda|p|1760|-10702|-37548
+Caatingueira|p|1797|-10083|-36986
+Caatinga|q|2642|-15674|-44572
+Sítio Caa Igarapé|i|125|-132|-67118
+Caatinga Grande|i|1496|-8538|-39314
+Caatinga Grande 2|i|1496|-8528|-39299
+Caatinguinha 1|i|1496|-8518|-39338
+Caatinguinha 2|i|1496|-8517|-39343
+Caatinguinha 3|i|1496|-8510|-39349
+Fazenda Caatinguinha|q|1496|-8550|-39475
+Caatinga Seca|q|2096|-12602|-39121
+Fazenda Caatinguinha 1|q|1577|-8547|-39485
+Fazenda Caatinguinha 2|q|1577|-8550|-39482
+Caatinguinha|q|1577|-8550|-39482
+Caatinga do Egídio|q|2092|-11925|-41504
+Caatinguinha|i|2972|-14898|-44241
+Caatinga|i|339|-6044|-47768
+Caatinguinha|o|2177|-12461|-39196
+Caatinguinha|o|1852|-11407|-38819
+Lagoa da Caatinga|o|2125|-9982|-42557
+Lagoa da Caatinga|o|1753|-10315|-37025
+Sítio Caatinguinha|o|1887|-12610|-39231
+Assentamento Caatinga Alta|o|761|-6794|-41663
+Caatinga|o|2152|-10957|-38399
+Fazenda Caatinga|o|2152|-10967|-38405
+Caatinga do Vieira|o|2055|-11727|-38905
+Caatinga Grande|o|2071|-14434|-41846
+Caatinga dos Andrade|o|1404|-6481|-37669
+Caatinga dos Andrade 2|o|1404|-6476|-37671
+Caatinga dos Andrade 3|o|1404|-6481|-37675
+Caatinga de Alecrim|o|1426|-6972|-38208
+Caatinga de Alecrim 1|o|1426|-6974|-38197
+Caatinga Redonda|o|1786|-10695|-37542
+Caatinga Grande|o|1037|-5675|-38114
+Caatinga|o|2484|-20538|-43242

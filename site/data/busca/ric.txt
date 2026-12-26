@@ -1,0 +1,45 @@
+Ricardo de Albuquerque|b|3242|-22837|-43393|27779
+Vila Rica|b|1552|-8125|-35028|29049
+Vila Rica|b|3112|-20839|-41129|6117
+Vila Rica|b|3266|-22512|-44045|4916
+Vila Rica|b|2802|-20731|-46589|5683
+Vila Rica|b|2558|-18879|-41964|2832
+Vila Rica|b|3105|-19819|-40280|3365
+Jardim Vila Rica|b|3801|-23713|-46503|1557
+Vila Rica|b|4385|-28674|-49329|1871
+Vila Rica|b|4978|-29168|-54876|2747
+Vila Rica|b|4377|-27039|-52616|1099
+Vila Rica|b|3203|-22714|-42842|785
+Vila Rica|b|78|-7193|-59878|1582
+Vila Rica|b|4415|-27180|-51496|1499
+Vila Rica|b|2287|-19586|-46937|722
+Vila Rica|b|2309|-19856|-43954|229
+Vila Rica|b|5194|-14456|-56851|1088
+Vila Rica|b|4712|-33687|-53451|688
+Vila Rica|d|5417|-16463|-49207
+Vila Rica|d|4708|-28004|-53046
+Vila Rica do Ivaí|d|4053|-23292|-53553
+Vila Rica|d|5181|-22539|-54452
+Vila Rica|p|1|-9787|-63547
+Ricoa|p|662|-3168|-45174
+Ricoa|p|589|-3170|-45174
+Richmond|p|3168|-20668|-40960
+Ricardo Franco|p|5246|-14344|-60232
+Vila Rica|p|2584|-16228|-44974
+Vila Rica|n|3523|-24042|-48854
+Vila Rica|n|4768|-29238|-51478
+Ricardo Franco|i|9|-12016|-64825
+Loteamento Ricardo Garcia|n|3443|-23398|-49559
+Vila Rica|i|5202|-14463|-53111
+Rick Charles|a|1303|-7282|-34874
+Vila Rica|o|1039|-4931|-38774
+Vila Rica I|o|1039|-4932|-38772
+Vila Rica II|o|1039|-4935|-38762
+Vila Rica|o|2261|-16218|-40964
+Comunidade Vila Rica|o|82|-2820|-57363
+Ricardo|o|1299|-6426|-37745
+Vila Rica|o|1605|-8401|-40340
+Condomínio Praia Rica|o|5561|-15482|-49683
+Vila Rica do Cajá|o|1334|-7440|-35627
+Vila Rica|o|4239|-24939|-51899
+Ricardo|o|1404|-6430|-37732

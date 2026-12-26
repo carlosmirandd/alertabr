@@ -1,0 +1,438 @@
+Cajuru|b|4005|-25460|-49207|90002
+Cajueiro Seco|b|1552|-8175|-34933|56966
+Caju|b|3242|-22879|-43221|24116
+Cajazeiras XI|b|2162|-12882|-38407|15774
+Cajazeiras|b|949|-3804|-38509|13852
+Cajazeiras VIII|b|2162|-12902|-38415|13678
+Caji|b|2057|-12877|-38344|23332
+Jardim Cajazeiras|b|2162|-12917|-38450|8385
+Cajazeiras VI|b|2162|-12895|-38429|7266
+Cajazeiras X|b|2162|-12893|-38411|7231
+Cajazeiras V|b|2162|-12894|-38420|5488
+Cajueiro|b|1596|-8011|-34885|5062
+Cajá|b|1648|-8104|-35288|11637
+Cajazeiras VII|b|2162|-12889|-38428|3800
+Cajupiranga|b|1110|-5948|-35253|7656
+Cajazeiras IV|b|2162|-12897|-38424|3262
+Cajueiro|b|2176|-12975|-39256|9279
+Cajazeiras II|b|2162|-12888|-38421|2275
+Caju|b|3191|-21745|-41339|3422
+Cajueiro|b|2044|-9414|-40492|3425
+Cajueiro|b|967|-6349|-39318|3905
+Cajuri|b|3209|-22675|-43600|3145
+Cajueiros|b|3211|-22383|-41778|1849
+Cajuína São Geraldo|b|989|-7222|-39332|1635
+Cajueiro|b|3182|-22542|-44128|1958
+Cajueiro|b|1648|-8133|-35327|1668
+Cajueiro|b|1550|-7771|-34898|2708
+Alto dos Cajueiros|b|3211|-22387|-41777|1171
+Cajazeiras|b|967|-6394|-39269|1555
+Cajueiro II|b|749|-6795|-42989|1623
+Cajueiro|b|171|-1331|-48228|1440
+Cajueiro|b|653|-5125|-42819|777
+Cajás|b|940|-5162|-40657|988
+Cajú|b|256|-744|-48528|1309
+Centro - Cajazeiras dos Simiões|b|909|-6928|-39647|344
+Vila Cajueiro|b|3113|-20259|-40355|97
+Cajari|b|303|39|-51110|66
+Cajazeiras|d|1152|-5926|-35539
+Caju|d|276|-1552|-47788
+Cajuí|d|2198|-10042|-42212
+Cajueiro|d|3248|-21760|-41063
+Cajazeiras dos Simiões|d|909|-6929|-39646
+Cajueiro|d|2146|-12577|-39414
+Cajazeiras|d|993|-4810|-39607
+Cajás dos Jorges|d|969|-4951|-40821
+Cajazeiras 5|p|1509|-8264|-36067
+Fazenda Cajazeira|p|1897|-12507|-38100
+Sítio Cajarana|p|1652|-9831|-36598
+Cajueiro|p|174|-953|-46825
+Cajazeira|p|508|-5012|-43905
+Cajuru do Cervo|p|2680|-21277|-45146
+Cajaíba|p|1778|-10805|-37437
+Cajueiro|p|995|-4053|-38824
+Cajueiro Vila Castanhola|p|995|-4046|-38829
+Caju|p|223|-2897|-49450
+Cajaíbas|p|2231|-13417|-39077
+Cajazeira BR|p|475|-5386|-44987
+Cajazeiras Dois|p|475|-5130|-45214
+Cajazeira dos Albinos|p|1152|-5927|-35539
+Sítio Cajarana|p|1152|-5966|-35406
+Cajueiro|p|2201|-11604|-39017
+Cajazeiras|p|903|-4869|-37500
+Cajueiro|p|903|-4592|-37740
+Vila de Cajazeiras 2|p|903|-4865|-37514
+Cajual|q|635|-2534|-44275
+As Cajás|p|2002|-12504|-40050
+Cajazal|p|476|-2818|-42979
+Novo Cajueiro|p|1588|-8398|-36846
+Cajazeiras|p|1485|-8144|-35725
+Cajueiro do Coutinho|p|954|-3235|-41215
+Cajazeiras|p|659|-2843|-42208
+Condomínio Cajuru 2|n|3824|-23225|-45792
+Residencial Cajuru 1|n|3824|-23228|-45790
+Residencial Cajuru 3|n|3824|-23229|-45792
+Cajueiro|p|2220|-10832|-38864
+Cajueiro|p|1051|-3987|-40866
+Cajueiro do Coité|p|999|-7390|-38638
+Comunidade Cajussara|p|80|-3605|-59566
+Cajazeira|p|548|-4877|-45149
+Caju|p|195|-757|-47788
+Cajazeiras|p|1005|-5845|-39835
+Cajazeiras dos Ivos|p|1005|-5907|-39600
+Cajalândia|p|1991|-11793|-38488
+Cajueirinho|p|919|-3077|-40468
+Cajueiro|p|1067|-3888|-40956
+Cajazeiras|p|660|-3437|-43299
+Cajueiro|p|660|-3246|-43310
+Cajueiro Grande|p|2021|-11255|-38039
+Cajueirinho|p|943|-2910|-40322
+Cajazeirinha|p|1299|-6416|-37747
+Cajueiro|p|582|-5789|-43392
+Cajaíba|p|1898|-13960|-39032
+Cajueiro Boa Esperança|p|285|-1221|-46966
+Cajazinho|p|467|-3582|-44653
+Cajueiro|p|1804|-9685|-37660
+Cajueiro Foz|p|206|-2372|-47813
+Cajazeiras|p|466|-4945|-45941
+Cajueirinho|p|996|-3091|-40120
+Cajueiro|p|245|-1370|-48825
+Cajueiro|p|1796|-10358|-37257
+Cajuuna|p|280|-628|-48484
+Cajueiro|p|1695|-9708|-36448
+Caju|p|500|-1402|-46034
+Caju|p|2650|-16362|-41315
+Cajá|p|515|-5045|-44481
+Cajueiro|p|914|-4264|-38625
+Sítio Cajazeiras|p|1331|-7319|-35407
+Cajazeiras de Abrantes|n|1897|-12805|-38275
+Sítio Cajarana|p|1678|-9844|-36602
+Cajueiro|p|1684|-10256|-36656
+Novo Cajueiro|p|1974|-14875|-39485
+Cajueiro|p|559|-1961|-46016
+Cajueiro 1|p|1597|-8173|-35931
+Cajueiro|p|1753|-10265|-36996
+Cajueiro dos Potes|p|1753|-10308|-37136
+Cajueiro 1|p|1616|-8412|-35845
+Cajazeira|p|1950|-15515|-41240
+Cajuíta|p|1970|-16721|-39849
+Cajueiro|p|1756|-10845|-37394
+Cajuais de Baixo|p|979|-4505|-38950
+Cajuais de Cima|p|979|-4494|-38950
+Cajueirinho|p|1777|-11527|-37535
+Caju|p|646|-5397|-47215
+Cajazeiras|p|275|-5408|-48800
+Cajueiro|p|1564|-8650|-35815
+Cajazeira|p|1971|-10729|-38258
+Cajueiro|p|962|-4665|-38710
+Alto da Cajazeira|p|1847|-10590|-40275
+Cajá|p|1334|-7435|-35626
+Cajazeiras|p|1054|-3693|-39262
+Cajuí|p|1459|-6609|-38612
+Cajueiro Tembé|i|239|-2744|-46696
+Sítio Cajá dos Martins|p|1645|-7772|-35821
+Cajazeiras do Jiló|p|1061|-6722|-39758
+Nova Cajazeiras|n|967|-6375|-39275
+Nova Cajazeiras I|n|967|-6375|-39273
+Vila Cajual|i|119|-2947|-56786
+Vila Cajual 2|i|119|-2940|-56781
+Bairro Caju|n|3568|-22175|-47198
+Cajazeiras|p|610|-5548|-44536
+Cajaíba|q|2231|-13439|-39079
+Cajueiro|i|475|-5711|-45301
+Cajueiro do Mearin|i|475|-5702|-45549
+Cajueiro|q|961|-4131|-38486
+Cajazeiras|p|693|-7551|-43897
+Cajazeiras de Baixo|p|722|-3367|-41938
+Cajazeira|i|533|-5588|-45712
+Cajueirinho|i|533|-5985|-45762
+Cajueiro|i|533|-5861|-45952
+Cajazeira|p|844|-8910|-44247
+Cajari 1|i|129|-3810|-69429
+Cajari 2|i|129|-3849|-69423
+Cajueri|i|93|-3932|-63331
+Cajuhiri|i|93|-3929|-63318
+Cajuhiri 3|i|93|-3930|-63347
+Cajuhiri 4|i|93|-4042|-63386
+Cajuhiri Atravessado|i|93|-3930|-63358
+Cajuerinho|i|830|-4357|-41836
+Condomínio Cajazeiras|n|1289|-6866|-38584
+Cajueiro|i|1588|-8358|-36830
+Cajueiro|q|292|-1224|-46265
+Cajueiro|p|758|-9236|-43595
+Cajueiro Claro / Chã Alegre|n|1585|-7934|-35142
+Comunidade Cajuri|i|125|-347|-66546
+Lagoa do Cajueiro|p|696|-6841|-41227
+Cajuerinho|q|662|-3007|-45145
+Cajueiro|q|662|-3202|-45009
+Cajazeiras|n|209|-4966|-49443
+Cajazeirinhas|p|1270|-6488|-38566
+Cajual|i|108|-9333|-67279
+Vila Cajado|n|3527|-21520|-48771
+Cajueiro dos Borrachas|q|616|-3215|-44126
+Cajueiro|q|616|-3224|-44319
+Caju Janeiro|i|460|-4985|-46067
+Cajueiro|i|460|-5382|-46527
+Cajuir|i|460|-5446|-46627
+Cajá|i|460|-5329|-46655
+Cajá - Juçaral|i|460|-5039|-46702
+Cajueiro|i|1944|-8552|-39423
+Cajual|i|87|-4231|-59277
+Cajueiro|n|1233|-5152|-35517
+Cajueiro|i|518|-6857|-47222
+Cajual 2|i|82|-3486|-56897
+Caju|q|589|-3280|-45116
+Cajueiro|q|658|-2302|-45548
+Cajueiro|i|1496|-8529|-39436
+Cajual|i|107|-2778|-66825
+Cajueiro|i|466|-5280|-46196
+Cajual|i|210|-7611|-57638
+Cajueiro|q|497|-3546|-44138
+Cajual|q|588|-3049|-45318
+Cajazeira|i|1683|-9546|-36586
+Caju|i|137|2751|-62183
+Caju|i|141|1072|-62175
+Caju (Rio Jufari)|i|141|-792|-62486
+Cajazeiras|q|1200|-6312|-35451
+Cajá 01|q|563|-3135|-44962
+Cajá I|q|563|-3142|-44971
+Cajueiro Velho|n|1974|-14880|-39475
+Cajueiro dos Liras|q|1038|-5888|-40853
+Cajuí / São Bento|i|120|-7834|-67046
+Cajueiro|q|1926|-14829|-45309
+Cajual|i|164|-3778|-56833
+Caja|q|1958|-10740|-40127
+Cajapari|q|453|-2376|-44633
+Cajiba|q|453|-2467|-44576
+Cajueiro|q|453|-2380|-44463
+Cajazeiras e Prata|q|1894|-13487|-39049
+Cajarana|q|602|-2556|-45295
+Caju|i|81|-793|-62486
+Cajueiro|i|5200|-11377|-58336
+Cajazeiras|q|2207|-12015|-41656
+Cajazeiras|i|1006|-4758|-39968
+Cajuí|i|45|-12348|-62796
+Cajuí 2|i|45|-12350|-62786
+Cajueiro Br|i|544|-5581|-45695
+Cajazeira 1|i|544|-5656|-45507
+Cajazeiras II|n|993|-4803|-39612
+Cajá dos Negros 2|q|1656|-9738|-37066
+Cajá dos Negros|q|1656|-9753|-37094
+Cajazeiras|q|1777|-11431|-37413
+Cajarizinho 1|q|494|-3363|-45157
+Cajarizinho|q|494|-3359|-45156
+Cajual|i|110|-3804|-60713
+Cajueiro|q|1572|-8166|-38716
+Cajazeira|i|540|-5387|-45866
+Cajueiro|q|2009|-11067|-42309
+Cajueiro|i|1034|-4875|-41122
+Cajueiro|a|817|-3030|-41811
+Cajazeiras|i|1859|-10642|-38598
+Cajazeiras|q|1851|-12224|-38308
+Jardim Caju|n|3686|-24296|-47239
+Alto Cajazeira|q|1847|-10586|-40274
+Cajazal|q|603|-3476|-44018
+Cajamunum|q|2420|-17028|-42476
+Cajuipe|q|1776|-10439|-36499
+Cajueiro|n|1083|-6221|-37895
+Cajueiro|n|819|-7721|-41357
+Cajazeira|o|882|-4910|-42831
+Cajaíba|o|882|-4933|-42707
+Nova Cajaibinha|o|882|-4917|-42697
+Nova Cajaíba|o|882|-4918|-42688
+Cajazeiras|o|1293|-7233|-36005
+Cajueiro|l|1817|-10928|-37185
+Cajazeiras 2|o|1509|-8273|-36064
+Cajazeiras 3|o|1509|-8264|-36055
+Cajazeiras 4|o|1509|-8270|-36067
+Sítio Cajás|l|967|-6354|-39206
+Cajú|a|588|-3089|-45523
+Cajueiro|a|2106|-11181|-38500
+Cajuapara|a|542|-4564|-47491
+Cajá|o|2044|-9165|-40012
+Cajueiro da Boiada|l|613|-4729|-45988
+Cajazeiras|o|501|-5088|-43314
+Cajazeiras II|o|501|-5086|-43314
+Cajueiro|o|501|-5151|-43450
+Cajuru|o|2857|-22289|-45979
+Cajazeiras|l|1614|-8369|-36123
+Cajueiro|o|1778|-10647|-37370
+Cajazeiras|o|995|-3999|-38707
+Cajazeiras I|o|995|-3990|-38707
+Cajazeiras|o|1784|-10999|-37667
+Sítio Cajás I|o|967|-6360|-39201
+Sítio Cajás II|o|967|-6359|-39199
+Sítio Cajás III|o|967|-6370|-39203
+Sítio Cajás IV|o|967|-6369|-39201
+Sítio Cajuí|o|1622|-7951|-38253
+Sítio Cajueiro 1|o|1477|-7534|-40553
+Sítio Cajueiro 2|o|1477|-7540|-40542
+Sítio Cajueiro 3|o|1477|-7543|-40545
+Sítio Cajueiro 4|o|1477|-7545|-40542
+Cajazeiro|o|593|-2371|-44986
+Sítio Cajueiro|o|1064|-3764|-40910
+Cajazeira|o|826|-7163|-41612
+Cajueiro|o|1483|-8190|-36395
+Cajueiro|o|940|-5472|-40853
+Cajueiro dos Bales|o|940|-5276|-40839
+Cajueiro dos Bales I|o|940|-5271|-40841
+Vila Cajueiro|o|903|-4585|-37740
+Fazenda Cajazeiras|o|1946|-12609|-38264
+Cajazeira|o|1045|-4758|-38168
+Vila Cajueiro do Boi|o|893|-2982|-40043
+Vila Cajueiro do Boi I|o|893|-2969|-40033
+Cajá 1|o|1628|-7877|-35797
+Cajá 2|o|1628|-7878|-35799
+Cajá 3|o|1628|-7881|-35802
+Cajá 4|o|1628|-7881|-35799
+Cajazeiras|o|830|-4301|-41833
+Cajueiro|o|2642|-14836|-45306
+Sítio Cajazeiras Velha|o|1289|-6942|-38438
+Cajazeiras|o|966|-6446|-38799
+Cajueiro do Neco|o|1074|-3426|-41034
+Cajueiro do Neco I|o|1074|-3430|-41038
+Cajueiro do Neco II|o|1074|-3432|-41039
+Cajupi|a|783|-6392|-41547
+Sítio Cajueiros|o|992|-5209|-37892
+Cajazeira dos Baés|o|1065|-3415|-39385
+Cajueiro Ferrado|o|1065|-3235|-39407
+Cajá|o|613|-3877|-45685
+Vila Caju|o|613|-4207|-45801
+Cajueiro|o|490|-4496|-46454
+Fazenda Cajarana|o|2153|-10850|-38441
+Cajueirinho|o|954|-3248|-41056
+Cajazeira|o|1852|-11078|-39054
+Cajueirinho|o|1852|-11098|-39049
+Cajazeiras|o|686|-4253|-42485
+Cajú Nordeste|a|1201|-5113|-35965
+Cajueiro|o|999|-7386|-38642
+Sítio Cajazeira|o|1352|-6649|-35140
+Cajueiro|o|958|-4204|-40775
+Cajueiro|o|1795|-10181|-37394
+Cajueiro|o|509|-4177|-43103
+Cajueiro|o|2185|-12432|-38913
+Cajazeiras|o|1027|-5385|-39761
+Cajazeiras|o|1073|-6859|-39467
+Cajueiro|o|637|-4048|-44420
+Cajazal|o|608|-2886|-44156
+Cajueiro|o|608|-2933|-44228
+Sítio Cajazeira|o|1614|-8368|-36118
+Cajazeira|o|1004|-7400|-39192
+Cajazeira I|o|1004|-7403|-39179
+Comunidade Cajueiro|o|86|-8790|-67487
+Cajazeira|o|1005|-5761|-39679
+Cajazeira dos Ivos II|o|1005|-5913|-39600
+Cajazeiras dos Ivos I|o|1005|-5916|-39600
+Cajá|o|1930|-12366|-38698
+Cajá|o|1991|-11786|-38489
+Cajazeiras|o|984|-6131|-38865
+Cajuru|o|4159|-25377|-49940
+Cajazeiras|o|564|-5375|-43221
+Cajazeiras III|o|564|-5286|-43628
+Cajueirinho I|o|943|-2911|-40342
+Cajueirinho II|o|943|-2909|-40347
+Cajueirinho III|o|943|-2914|-40350
+Cajueirinho IV|o|943|-2915|-40354
+Cajueirinho V|o|943|-2911|-40351
+Cajazeirinha 2|o|1299|-6409|-37747
+Sítio Cajazeirinha|o|1299|-6411|-37752
+Sítio Cajueiro|o|1299|-6356|-37721
+Cajueiros|o|1059|-5307|-38175
+Fazenda Cajazeira|o|2151|-13719|-42816
+Cajueiro|o|488|-3930|-42914
+Cajueiro|o|723|-3585|-41591
+Sítio Cajá de Franca|l|1645|-7769|-35833
+Povoado Cajueiro|o|570|-3301|-45494
+Cajueiro|o|622|-3318|-42450
+Cajueiro|o|2118|-10677|-37889
+Alto do Caju|o|1985|-11912|-43293
+Cajueiro|o|1985|-12255|-43209
+Cajueirinho I|o|996|-3099|-40120
+Cajueiro|o|457|-3745|-45703
+Cajazeiras|o|786|-3696|-42397
+Sítio Cajueiro|o|1695|-9721|-36454
+Assentamento Povoado Caju|o|588|-3089|-45520
+Povoado Cajueiro|o|614|-2580|-45843
+Cajueirinho|o|2106|-11368|-38581
+Cajuru Velho|o|2397|-20137|-44778
+Cajazeiras|o|615|-3400|-42606
+Fazenda Cajueiro Rio das Pedras|o|1931|-11902|-37673
+Sítio Cajuí|o|910|-7061|-39073
+Cajazeiras|o|2133|-14610|-40577
+Cajueiro|o|454|-4529|-43509
+Cajazeiras|o|914|-4292|-38604
+Cajazeiras|o|1331|-7340|-35403
+Sítio Cajá|o|1646|-7968|-36009
+Cajueiro Novo|o|1974|-14860|-39514
+Cajueiro 2|o|1597|-8169|-35927
+Cajueiro 3|o|1597|-8181|-35929
+Cajueiro 4|o|1597|-8180|-35938
+Sítio Cajueiro|o|2111|-12058|-43081
+Sítio Cajueiro|o|1738|-8969|-36035
+Cajueiro|o|586|-4431|-45176
+Sítio Cajá 1|o|1527|-7852|-37900
+Sítio Cajá 2|o|1527|-7836|-37912
+Cajueiro 2|o|1616|-8409|-35870
+Sítio Cajazeira|l|1500|-7934|-38109
+Cajueiro|o|2127|-10695|-40303
+Comunidade do Cajutuba|o|170|-2684|-54999
+Cajazeira|o|2190|-12762|-39212
+Cajazeira I|o|1958|-10708|-40158
+Fazenda Cajazeira 2|o|2037|-13124|-38946
+Cajueiro dos Correias|o|636|-4430|-44611
+Cajazeiras|o|828|-6895|-40634
+Cajueiro|o|1937|-10224|-37949
+Sítio Novo Cajueiro|o|1049|-7240|-39648
+Cajueiro|o|1047|-7115|-40246
+Sítio Cajá|o|1621|-7541|-35506
+Cajueiro|o|2230|-11982|-41058
+Cajueiro do Rancho|o|2191|-11712|-38538
+Cajueiro|o|1782|-10575|-36914
+Cajazeira|o|1928|-12901|-39224
+Cajazeiras|o|1928|-12897|-39234
+Sítio Cajueiro|o|1335|-6560|-35283
+Sítio Cajueiro 2|o|1335|-6552|-35279
+Sítio Cajueiro 3|o|1335|-6561|-35276
+Cajazeiras|o|1003|-3593|-39811
+Cajueirinho|o|1831|-11749|-38556
+Cajazeiras|o|2169|-15376|-39318
+Cajueiro|o|1857|-12695|-44487
+Cajazeiras|o|1872|-14279|-40179
+Cajá|o|491|-5529|-47065
+Cajá Branca|o|491|-5498|-47209
+Cajueiro I|o|1034|-4916|-41149
+Cajueiro|o|478|-3702|-45315
+Fazenda Cajazeiras|o|1851|-12225|-38321
+Cajuru|o|2875|-20779|-44354
+Caju Norte|o|827|-6460|-40983
+Cajueiro|o|907|-4414|-39009
+Cajueiro|o|764|-7285|-41417
+Sítio Cajueiro|o|1591|-8213|-36742
+Cajueiro|o|326|-13016|-46830
+Cajueiro|o|705|-4549|-42282
+Cajazeira|o|1854|-15340|-39347
+Cajuí 1|o|1459|-6605|-38607
+Sítio Cajueiro|o|1676|-9428|-37139
+Cajueirinho|o|1021|-4689|-38063
+Cajazeira|o|549|-4518|-45008
+Cajueirinho|o|2038|-11747|-37526
+Assentamento Cajueiro 3|o|1147|-6201|-35536
+Cajueiro|o|1008|-3425|-40673
+Cajazeira|o|1665|-10014|-36757
+Cajueiro|o|1792|-10328|-36997
+Sítio Cajá de Batista|o|1645|-7764|-35819
+Cajazeira|o|1061|-6632|-39753
+Cajazeira I|o|1061|-6633|-39756
+Fazenda Cajueiro|o|3513|-21265|-49343
+Assentamento Cajueiro|o|795|-4658|-41366
+Cajarana|o|1797|-10102|-37012
+Lagoa dos Cajus|o|699|-9142|-42928
+Cajazeira|o|782|-5478|-42499
+Cajueiro|o|735|-8784|-44404
+Sítio Cajueiro|o|1427|-7255|-38289
+Sítio Cajazeiras|o|1260|-7059|-36727
+Cajunorte|o|744|-8131|-43506
+Cajazeiras|o|856|-6653|-41353
+Cajazeiras|o|890|-7211|-41915
+Cajazeira|o|1428|-6851|-37405
+Assentamento Cajás|o|812|-7996|-42992

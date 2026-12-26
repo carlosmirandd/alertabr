@@ -1,0 +1,91 @@
+Silveira|b|3331|-23532|-46887|57284
+Silveira|b|2309|-19892|-43930|5371
+Jardim Silvia|b|3434|-23644|-46852|4709
+Silveira|b|3801|-23668|-46514|3006
+Jardim São Silvestre|b|4120|-23455|-51908|2515
+Parque São Silvestre|b|3191|-21712|-41301|2243
+Silvio Romero|b|1784|-10911|-37667|3502
+São Silvano|b|3115|-19520|-40641|2903
+Silvio Pereira I|b|2456|-19495|-42626|3010
+Silvio Pereira II|b|2456|-19499|-42618|2908
+Silvéria|b|2287|-19625|-46942|2563
+Parque Silvana|b|1057|-3673|-40355|2022
+Sílvio Bezerra|b|1108|-6277|-36546|3384
+Silop|b|3888|-23438|-45084|2032
+Silos|b|1795|-10221|-37415|2530
+Jardim Silvana|b|4419|-28704|-49295|1691
+São Silvestre|b|3182|-22543|-44185|696
+Silva Bezerra|b|908|-6320|-40155|432
+Silveira|b|5018|-30171|-53574|199
+Silva|b|4700|-28259|-54011|211
+Silvio Citrine Pereira|b|4925|-31442|-53089|23
+Santa Silvana|d|4916|-31441|-52310
+Jardim Silveira|d|3331|-23536|-46886
+São Silvestre de Jacareí|d|3544|-23364|-46016
+Silva Xavier|d|3033|-19341|-44240
+São Silvestre|d|3970|-25105|-49651
+Silvano|d|2805|-18845|-47192
+Silvestre|d|3087|-20730|-42866
+Silva Campos|d|2850|-19086|-44947
+São Silvestre|d|4001|-23533|-53086
+Silva Jardim|d|5033|-28627|-52041
+Silveira Carvalho|d|2303|-21297|-42267
+Silveira|d|5003|-28626|-49932
+Jardim Silveira|n|3829|-23850|-46712
+Lagoa do Silvano|p|958|-4202|-40781
+Silvolândia|p|5540|-16378|-50294
+Silvânia|p|1938|-13356|-44534
+Vila Silva|p|218|-931|-47746
+Silva de Baixo|p|1633|-7904|-36073
+São Silvestre|p|137|2748|-61190
+Silvestre|p|1456|-7662|-37761
+Sítio Silva|p|896|-3594|-40586
+Silvestre|p|295|936|-51934
+Silêncio|q|232|-1966|-55298
+Silêncio 2|q|232|-1969|-55303
+Silêncio 3|q|232|-1967|-55307
+Silveira Lobo|p|2926|-21936|-43197
+Fazenda Silvério|q|3532|-23937|-49285
+Silveirópolis|n|3936|-24293|-53573
+Alto do Silva|q|2125|-10549|-42610
+Silva|q|2125|-10556|-42623
+Silvolândia|q|2280|-17163|-42167
+Sítio da Silva Matos|i|87|-3951|-58926
+São Silvério|q|262|-1435|-47619
+Silva da Estrada|i|1405|-6703|-35031
+Silva de Belém|i|1405|-6689|-35086
+Silvino|q|821|-8079|-40868
+Nova Silvino|i|544|-5505|-45553
+Siloé|i|544|-5610|-45485
+Silipi|i|136|3873|-64260
+Silagem Milho|o|5569|-16037|-48073
+Silêncio do Matá|q|194|-1891|-55128
+Silviolândia|n|4171|-24009|-52232
+Silvério|q|1964|-11676|-42593
+Silva da Estrada|i|1261|-6705|-35027
+Silvino|q|694|-8148|-40795
+Sílvio Viana|a|1740|-9278|-35650
+Silvio Jungmann|a|1616|-8506|-35838
+São Silvestre|a|327|-5475|-47995
+Silvo Queiroz|a|676|-6088|-42725
+Silva|o|1039|-5096|-38669
+Silverio|o|1900|-9920|-40627
+Silvestre|o|4611|-29454|-56429
+Alto do Silva|o|2035|-13525|-39909
+Lagoa dos Silvanos|o|958|-4199|-40777
+Silva|o|2358|-22609|-46086
+Silveira|o|488|-4035|-42963
+Silva de Baixo 2|o|1633|-7903|-36066
+Comunidade São Silvestre|o|2595|-19563|-42155
+Comunidade Silêncio|o|67|-7857|-72957
+Siloé|o|550|-4021|-44930
+Bairro dos Silvas|o|3528|-23756|-49519
+Alto Silveira|o|3111|-20203|-41388
+Vila Silmara|o|3810|-22721|-45629
+Silva|o|907|-4364|-39038
+Silva|o|1922|-9133|-39126
+Vila Silva Jardim|o|4163|-22861|-52086
+Silva|o|712|-3774|-42595
+Silva|o|1391|-6540|-38523
+Silva 1|o|1391|-6548|-38518
+Loteamento da Silvana|o|3909|-21060|-50087

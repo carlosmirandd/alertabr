@@ -1,0 +1,5 @@
+Partenon|b|4931|-30063|-51188|43587
+Partidária|n|2631|-21189|-44856
+Fazenda Partezam|o|3066|-19358|-48086
+Partidário|o|2622|-20375|-45052
+Bairro Parte Norte|o|3323|-23504|-49589

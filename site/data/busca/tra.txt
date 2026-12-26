@@ -1,0 +1,209 @@
+Trapiche da Barra|b|1696|-9672|-35760|23041
+Tranquilidade|b|3479|-23467|-46554|5223
+Tranqueira|b|673|-5031|-42475|4000
+Nova Tramandaí Plano A|b|5058|-30038|-50155|3108
+Traviú|b|3560|-23121|-46970|1363
+Nova Tramandaí Zona Norte|b|5058|-30027|-50161|1689
+Nova Tramandaí Plano B|b|5058|-30047|-50159|1328
+Trajano Nogueira|b|915|-7170|-38776|1915
+dos Trabalhadores|b|118|-5105|-60353|1475
+Tramandaí Beira-Mar|b|5058|-30025|-50145|551
+Tranquilão|b|2456|-19488|-42633|407
+Tramandaí Sul|b|5058|-30031|-50147|350
+Tranquilo Guzzi|b|4507|-27050|-51228|476
+Trapiá|b|1037|-5719|-38152|237
+Nova Tramandaí Zona Sul|b|5058|-30079|-50167|99
+Travessão|d|3191|-21627|-41312
+Trancoso|d|2137|-16593|-39103
+Tracajá|d|119|-2804|-56729
+Traíras|d|1152|-5983|-35481
+Nova Tramandaí|d|5058|-30045|-50159
+Travessão de Minas|d|2956|-15822|-44696
+Trapiá|d|1050|-4191|-40322
+Trajanópolis|d|5494|-15256|-48265
+Travessão|d|1898|-14150|-39330
+Trapiá|d|948|-3892|-40259
+Tranqueiras|d|968|-5600|-40560
+Trapiá|d|1597|-8012|-35907
+Tranqueiras|d|2029|-13760|-41543
+Trairi|d|1228|-6252|-35829
+Tracajatuba I|p|303|723|-50708
+Comunidade Vila Transacreana 2|p|66|-10009|-67905
+Vila Transacreana|p|66|-9982|-68032
+Trapiá|p|1057|-3732|-40498
+Travessa do Cinco I|p|184|-1352|-47165
+Travessa Quarta (Freitas)|n|3824|-23115|-45943
+Travessão|p|1779|-11281|-37759
+Traíras|p|1681|-9903|-36767
+Transamazônica Rural|p|161|-3499|-51206
+Traqueira|p|624|-5764|-44441
+Traíra do Catedral|p|483|-3535|-46073
+Transaraguaia|p|324|-5719|-48148
+Travessão da 17|p|175|-3432|-52613
+Traquateua|p|217|-705|-47507
+Comunidade Tracuá|p|122|-2120|-59996
+Traviú|n|3502|-23048|-47233
+Trapiche ou Vila Paraíso|n|3211|-22232|-42020
+Sítio Travessia|p|1697|-9574|-36927
+Comunidade Tradicional de Fecho de Pasto Pocinho|p|2207|-12056|-41759
+Trajano Marques|p|471|-1686|-45148
+Traíras|p|1921|-11243|-42168
+Vila do Trairão|p|136|3634|-61859
+Travessão|p|1782|-10529|-36932
+Travosa|p|618|-2380|-43279
+Tranqueira|p|814|-5760|-42960
+Travessa do L|p|173|-1311|-47220
+Transcametá|q|182|-2270|-49638
+Tranqueira|n|3915|-25250|-49302
+Vila Traquateua|q|223|-1963|-48540
+Travessia|i|475|-5743|-45331
+Travessia Dois|i|475|-5865|-45372
+Vila Travessão|q|259|-1376|-48118
+Travessa F|n|3376|-23212|-46744
+Tranqueira|p|850|-9074|-42983
+Sítio Traquina|p|1106|-6256|-38424
+Trakua|i|112|-7997|-62000
+Traíra|i|112|-6073|-62022
+Tracupá|n|2220|-11117|-38828
+Travessão da Barra|n|3245|-21315|-41031
+Tracoa|i|83|-6310|-70680
+Tranqueira|q|2040|-10212|-38423
+Travessão|n|4355|-28319|-49087
+Tracoa|i|95|-6654|-69595
+Trairas|q|5480|-14465|-48456
+Travessão do Ouro|i|1528|-8579|-37935
+Tracuateua da Ponta|n|266|-1084|-48225
+Comunidade Trara do Meio|i|107|-2439|-66486
+Tranqueira|q|570|-3495|-45129
+Traíra / Trairão|i|210|-6494|-58280
+Loteamento Travessa Grande|n|3688|-20675|-51188
+Tranqueira|q|885|-6269|-41762
+Tracuateua|i|260|-1820|-46926
+Travessão do Caroá 1|q|1506|-7926|-37684
+Travessão do Caroá 2|q|1506|-7922|-37693
+Travessão do Caroá 3|q|1506|-7935|-37698
+Travessão do Caroá 4|q|1506|-7927|-37698
+Travessão do Caroá 5|q|1506|-7919|-37710
+Trajano|q|453|-2370|-44433
+Trânsito|q|636|-4350|-44409
+Travessão|i|145|4118|-60049
+Travesão Boa Vista|i|293|-3017|-52133
+Tramauba|q|494|-3344|-45107
+Recanto Tranquilo|n|3696|-22734|-46549
+Travessa de Pedra|i|1507|-8463|-38696
+Trabalhosa|a|501|-5187|-43516
+Tracoeira|i|1261|-6666|-35025
+Tramataia|i|1354|-6762|-34955
+Traíra|i|444|-9469|-48156
+Vila Transacreana 1|l|66|-9959|-68117
+Comunidade Travessão Ferreira|n|5212|-14974|-51311
+Trapiá|a|1076|-5411|-37095
+Tracajatuba II|o|303|670|-50685
+Tracajatuba III|o|303|644|-50671
+Travessa das Roseiras|o|3560|-23137|-46813
+Travessa Aragão|o|1293|-7286|-36015
+Traçadal|o|2743|-16821|-43941
+Tranqueira / Pará de Cima|l|1074|-3559|-41121
+Trapiá I|o|1057|-3741|-40497
+Tracutinga|a|4390|-26278|-53363
+Trapiá|o|978|-3436|-39518
+Trapiá I|o|978|-3419|-39517
+Traíras|o|2902|-19749|-43756
+Trapiá|l|984|-5936|-38652
+Trapiá|o|995|-3952|-38775
+Trapiá I|o|995|-3958|-38772
+Trapiá II|o|995|-3964|-38768
+Travessão da 9|l|175|-3489|-52414
+Travessão da Dezesseis|l|175|-3263|-52608
+Traqueira|o|612|-3864|-45385
+Transval|o|924|-4387|-39186
+Travessa do Nove BR 306|o|184|-1235|-47114
+Sítio Travessia Assentamento Dom Hélder|o|1485|-8245|-35822
+Trapiá|o|966|-6342|-38975
+Tranqueira|o|1074|-3574|-41124
+Trapiá|o|2177|-12481|-39173
+Trapite|o|1824|-11136|-37988
+Trapiá dos Lobos|o|920|-5160|-39864
+Trapiá dos Martins|o|920|-5146|-39855
+Trapiá dos Martins I|o|920|-5154|-39869
+Trapiá dos Martins II|o|920|-5152|-39867
+Trapago|o|2086|-10353|-39360
+Travessão|l|4409|-28316|-49084
+Travessia Santa Rita|o|5437|-16025|-49836
+Trapiá|o|599|-5419|-44496
+Trapiá|o|1027|-5504|-39741
+Trapiá I|o|1027|-5509|-39751
+Trapiá|o|998|-3449|-40300
+Travessão|l|1755|-11190|-37575
+Trapiá|o|1005|-5650|-39822
+Trapiá I|o|984|-5929|-38651
+Trapiá II|o|984|-5944|-38657
+Traíra|o|1025|-6114|-40552
+Trapiá|o|1013|-4591|-40585
+Trapiá I|o|1013|-4587|-40583
+Trapiá de Cima|o|1013|-4598|-40586
+Transval|o|829|-3721|-41866
+Traíras|o|2890|-15714|-42317
+Fazenda Trapiche|o|2098|-13001|-38963
+Travessa Becker|o|5086|-29751|-52515
+Travessão da Dezenove I|o|175|-3431|-52654
+Travessão da Dezenove II|o|175|-3411|-52664
+Travessão da Quinze|o|175|-3391|-52577
+Sítio Traíra 1|o|1631|-8996|-37853
+Sítio Traíra 2|o|1631|-9012|-37878
+Travessão|o|1683|-9588|-36653
+Fazenda Transval|o|1738|-8988|-36094
+Sítio Travessão|o|1710|-9577|-37221
+Traíras|o|2097|-13215|-39527
+Comunidade Trairinha|o|164|-3866|-55641
+Trapiá|o|915|-7227|-38782
+Trapiá|o|1259|-7536|-35681
+Trapiá 1|o|1259|-7535|-35677
+Trapiá 2|o|1259|-7529|-35666
+Trapiá de Cima|o|1259|-7522|-35672
+Travessa Serra do Diolino|o|517|-4885|-44933
+Travessia|o|979|-4642|-38794
+Tranqueira|o|1521|-8470|-40440
+Povoado Traqueira|o|544|-5172|-45614
+Travessão|o|1032|-5867|-39522
+Recanto das Traíras|o|3562|-24334|-47655
+Trapiá|o|1040|-6208|-39200
+Transamazônica|o|293|-3126|-51737
+Travessia|o|1335|-6572|-35239
+Traíras|o|1002|-5587|-39205
+Travessão|o|1246|-6925|-35484
+Travessão|o|1577|-8588|-39564
+Trapiá|o|1010|-3856|-40688
+Travessa Usina|o|2856|-17774|-41764
+Trampowsky|o|2739|-21318|-46285
+Fazenda Trapalha|o|1971|-10717|-38292
+Trapiá I|o|962|-4839|-38731
+Travessia|o|962|-4655|-38777
+Travessia III|o|962|-4655|-38777
+Travessia IV|o|962|-4655|-38778
+Trapiá|o|969|-4872|-40825
+Tranqueira Velha|o|556|-6971|-45077
+Trapiche|o|1322|-7350|-35816
+Trapiá|o|1011|-4357|-38987
+Trapiá|o|764|-7374|-41461
+Travessia dos Bastião|o|1353|-7688|-38239
+Vila da Travessia|o|1353|-7691|-38239
+Traspassas|o|2817|-15641|-44124
+Traçadal|o|2996|-16221|-45072
+Travessão|o|718|-9264|-43286
+Traquejada|o|2563|-20615|-42987
+Traçadal|o|2746|-18402|-45430
+Traíra I|o|2055|-11766|-38916
+Traíra II|o|2055|-11766|-38890
+Trapiá 1|o|2172|-11982|-38852
+Transmatos|o|2809|-17422|-41097
+Tranqueira I|o|704|-5317|-41198
+Sítio Trapiá de Cima|o|1368|-6957|-38263
+Trapiá|o|1368|-6967|-38257
+Sítio Trapiá|o|1068|-6580|-38676
+Traçadal|o|2334|-16697|-43161
+Transval|o|719|-3712|-41870
+Transval|o|862|-3722|-41866
+Travessão|o|1706|-9289|-36883
+Traituba|o|2402|-21587|-44715
+Travessão|o|771|-8512|-42415

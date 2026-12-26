@@ -1,0 +1,80 @@
+Parque Dois Irmãos|b|949|-3811|-38548|32065
+Dois Unidos|b|1596|-7998|-34913|31437
+Dois Carneiros|b|1552|-8115|-34967|16261
+Dois Córregos|b|3700|-22744|-47601|11119
+Dois de Julho|b|2162|-12981|-38517|3583
+Dois Irmãos|b|1596|-8006|-34948|3026
+Dois|b|3310|-22563|-47167|5364
+Dois de Agosto|b|1007|-5108|-38365|4095
+Dois de Abril|b|11|-10866|-61962|2070
+Dois de Julho|b|2160|-12288|-40500|1899
+Dois Pinheiros|b|4598|-27006|-51135|1070
+Dois|b|4529|-28142|-49114|342
+Dois Rios|b|3175|-23183|-44194|91
+Dois Irmãos|d|4290|-24620|-53931
+Dois Leões|d|1592|-8163|-35353
+Dois Irmãos|d|4252|-25827|-52792
+Dois Riachos|d|1407|-7368|-35489
+Dois de Abril|d|2791|-16843|-40318
+Dois Riachos|p|1509|-8136|-36102
+Fazenda Dois Rios|p|1954|-16340|-39670
+Dois Riachos|p|921|-7458|-38957
+Dois Riachos|p|971|-4399|-40762
+Dois Irmãos|p|272|-6057|-48710
+Dois Irmãos|p|5510|-17482|-49328
+Dois Buritis|p|648|-5999|-46475
+Dois Irmãos|p|629|-3469|-46270
+Vila Dois Rios|i|475|-5779|-45326
+Dois Córregos|n|3832|-23615|-47204
+Dois Corações|i|533|-5347|-46204
+Dois Mil|q|541|-3305|-44100
+Loteamento Dois Irmãos|n|1207|-6052|-35238
+Dois Irmãos (TI Katukina/Kaxinawa)|i|59|-8145|-70457
+Dois Irmãos|i|2139|-17132|-39214
+Dois Irmãos|p|5458|-17480|-49326
+Dois Riachos|n|1826|-11396|-37674
+Dois Irmãos|i|544|-5482|-45553
+Dois Riachos de Cima|q|1851|-12199|-38191
+Dois Riachos|i|520|-6128|-45205
+Dois Irmãos|n|4442|-29044|-49795
+Sítio Dois Umbuzeiros|q|1287|-7203|-37148
+Dois Irmãos|i|68|-9137|-70142
+Dois Galhos|i|5254|-14579|-52077
+Dois Irmãos|i|41|-12314|-61461
+Dois Irmãos|a|1494|-8498|-37139
+Dois Irmãos|o|303|697|-50701
+Vila Dois Mil|o|989|-7108|-39288
+Fazenda Dois Irmãos|u|5466|-17773|-52796
+Sítio Dois Irmãos|o|2039|-13869|-40223
+Dois Irmãos|o|2201|-11573|-38978
+Dois de Janeiro|a|389|-6579|-47766
+Dois Irmãos|o|966|-6206|-38667
+Dois Irmãos II|o|966|-6204|-38666
+Fazenda Dois Irmãos|o|1700|-9663|-35945
+Sítio Dois Córregos|o|3310|-22547|-47204
+Dois Riachos|o|920|-5193|-39696
+Dois Córregos|o|3586|-23612|-47209
+Dois Riachos|o|1919|-12350|-38341
+Dois Rios|o|3246|-21600|-41788
+Dois Rios - Engenho|o|1548|-7478|-35017
+Dois Rios 1|o|1548|-7487|-35038
+Dois Rios 2|o|1548|-7472|-35037
+Fazenda Dois Estados|o|3107|-19249|-40910
+Fazenda Dois Caminhos|o|1934|-12189|-38828
+Dois Irmãos da Mata|o|1980|-14161|-39472
+Dois Braços|o|1469|-8571|-35512
+Dois Paus|o|2369|-21310|-45756
+Dois de Maio|o|1060|-4786|-40263
+Dois Riachos|o|1693|-9863|-36401
+Dois Irmãos - GO-215|o|5510|-17506|-49305
+Dois Riachos|o|929|-6634|-39515
+Dois Irmãos da Mata|o|2224|-14152|-39502
+Dois Galhos|o|1667|-9373|-36012
+Dois Irmãos|o|964|-4884|-38487
+Dois Barreiros|o|2644|-15962|-44352
+Dois Córregos|o|2323|-21888|-44161
+Dois Irmãos|o|2520|-18584|-47755
+Dois Oitis|o|2103|-13791|-39552
+Fazenda Dois Irmãos|o|1687|-8842|-35441
+Dois Córregos|o|1274|-6451|-37901
+Sítio Dois Riachos|o|1423|-6661|-38031

@@ -1,0 +1,410 @@
+Jardim América|b|3242|-22810|-43323|20244
+Santo Amaro|b|1596|-8048|-34880|27103
+Santa Amélia|b|2309|-19840|-43978|20449
+Santo Amaro|b|5122|-20435|-54656|21699
+Jardim das Américas|b|4005|-25459|-49229|15059
+Jardim América|b|949|-3753|-38542|10286
+Jardim América|b|2309|-19946|-43973|10163
+Nova América|b|3224|-22725|-43438|14623
+Amadeu Furtado|b|949|-3744|-38559|9681
+Santa Amélia|b|1696|-9596|-35771|12847
+Amendoeira|b|3247|-22832|-42984|11485
+América|b|4447|-26289|-48854|12360
+Santa Amélia|b|3183|-22748|-43388|13367
+América|b|1754|-10919|-37080|12444
+Parque Ambaí|b|3224|-22703|-43440|10448
+Parque das Américas|b|3066|-19775|-47958|13854
+Ampliação|b|3203|-22759|-42859|15084
+Amapá|b|3199|-22684|-43353|8100
+Amoroso Costa|b|3066|-19728|-47892|10979
+Jardim Amália|b|3266|-22514|-44076|10997
+Jardim América|b|303|48|-51111|8314
+Amambaí|b|5122|-20467|-54628|5912
+Nova América|b|3700|-22740|-47634|7290
+Ambaí|b|3224|-22715|-43448|5812
+Jardim Amélia|b|4176|-25424|-49162|10394
+Jardim América|b|3113|-20338|-40362|6983
+Amaralina|b|2162|-13013|-38474|3506
+Jardim América|b|4701|-29157|-51171|5967
+Vila América|b|3801|-23668|-46508|4776
+Amizade|b|4444|-26458|-49101|7630
+Jardim América|b|4690|-31764|-52426|14636
+Amarante|b|1205|-5776|-35270|8156
+Novo Amarante|b|1205|-5776|-35279|8112
+Amazonas|b|2315|-19946|-44102|5003
+América|b|4030|-25525|-54593|5306
+Parque Santo Amaro|b|3191|-21768|-41340|4321
+Amparo|b|264|-2460|-54742|4657
+Jardim América|b|3759|-22386|-47555|5287
+Amaro Lanari|b|2456|-19528|-42576|6629
+Jardim Amazonas|b|1590|-9381|-40529|3913
+Jardim América|b|5004|-29781|-51130|4741
+Amaro Branco|b|1575|-8010|-34847|3977
+Jardim América|b|4377|-27102|-52633|4277
+Jardim das Américas|b|4046|-25388|-51513|4841
+Vila Americana|b|3266|-22498|-44075|3899
+Jardim América|b|4120|-23422|-51891|3312
+Amaral Ribeiro|b|5024|-29635|-50975|5980
+Jardim das Américas|b|5219|-15608|-56070|2640
+Amazonas|b|303|91|-51117|2896
+Santo Amaro|b|1416|-7120|-34939|4158
+Amarante|b|2315|-19946|-44138|2718
+Nova América|b|1953|-10520|-39009|4988
+Parque das Américas|b|5244|-13103|-55907|3879
+Jardim Amazônia|b|5244|-13088|-55901|3685
+Amaral|b|3112|-20858|-41107|2828
+América|b|5122|-20487|-54618|1605
+Centro-América|b|5128|-19013|-57635|3594
+Jardim América|b|3936|-24399|-53512|4904
+Amparo|b|2176|-12970|-39277|3382
+Jardim américa|b|3182|-22562|-44174|2731
+Vila Santo Amaro|b|3237|-22482|-44450|2809
+Santo Amaro|b|1696|-9609|-35742|1383
+Jardim América|b|4463|-26126|-49783|3672
+Ampliação|b|3259|-22724|-42717|4225
+Alto Amarelo|b|3112|-20860|-41113|2220
+Jardim América|b|5080|-28503|-50953|3251
+Americano|b|4837|-29456|-51965|2840
+Jardim América|b|208|-4240|-56014|2507
+Jardim América|b|3677|-22779|-47148|2558
+Jardim Amazônia|b|5307|-12562|-55735|2421
+Amarelo|b|3112|-20858|-41117|2072
+Amizade|b|4412|-26467|-48991|3298
+Jardim América|b|4528|-27210|-49639|2821
+Amparo|b|1575|-8013|-34855|1607
+Nova América|b|3173|-20345|-40355|1398
+Amarante|b|4598|-27004|-51182|2934
+Jardim Amendoeira|b|3247|-22837|-42979|1109
+Santo Amaro|b|1485|-8244|-35762|2754
+América|b|3353|-22961|-46551|1863
+Amazonas|b|2287|-19575|-46965|2157
+América|b|4768|-29236|-51328|2519
+América|b|4949|-32054|-52138|1766
+Jardim América|b|21|-12735|-60138|2163
+Vila Amélia|b|3115|-19519|-40650|1972
+Jardim Amêndola|b|3393|-21146|-48982|1833
+Vila Amélia|b|3833|-23801|-45406|2067
+Ambrosina|b|2309|-19936|-43983|632
+Jardim América|b|3112|-20850|-41146|1393
+Vila Amizade|b|189|-8252|-49265|2232
+Fazenda Americana|b|3209|-22649|-43634|1602
+Vila Amazonas|b|308|-54|-51155|1411
+Amazônia Park|b|1283|-7055|-34854|1666
+Santa Amelia|b|3209|-22663|-43591|1424
+Amador|b|946|-3868|-38464|1453
+Jardim América|b|1283|-7074|-34848|1504
+Vila Santo Amaro|b|2433|-19918|-48374|1981
+Jardim América|b|4401|-27017|-50916|1850
+Jardim das Américas|b|5307|-12559|-55724|1030
+Jardim América|b|3352|-22893|-48503|948
+Vila da Amizade|b|2309|-19924|-43981|353
+Parque América|b|3801|-23777|-46407|520
+Jardim América|b|4164|-25548|-48544|917
+Jardim América|b|3345|-23292|-47678|1181
+Amábile Maffissoni|b|5172|-19387|-54579|1447
+Jardim América|b|4440|-27408|-49603|1373
+Jardim América|b|3393|-21151|-48968|821
+Jardim América|b|2804|-18583|-46522|697
+Jardim América|b|3870|-23353|-47831|736
+Bairro de Americana|b|3870|-23319|-47783|731
+Amir Amaral|b|2805|-18928|-47014|795
+Amazonas|b|2245|-19156|-45434|1288
+Jardim América|b|3056|-21674|-45268|790
+Amendoeira|b|2388|-20722|-42033|1058
+Jardim América|b|4730|-28642|-53590|821
+Jardim América|b|1|-9898|-63051|656
+Ambrozina|b|1221|-6665|-37400|1401
+Amazonas|b|2398|-19002|-46298|860
+Amaro Ferreira de Albuquerque|b|1479|-8423|-35675|1151
+Vila Amorelli|b|3056|-21693|-45255|552
+Amadeu Miguel|b|3056|-21683|-45330|528
+Ambrósio Setor Industrial|b|23|-10402|-65335|728
+Amadorí|b|4168|-26234|-52681|464
+Recanto Da Amizade|b|3352|-22944|-48425|390
+Nova América|b|2309|-19796|-43989|147
+Jardim das Américas|b|4168|-26230|-52681|414
+Amizade|b|4730|-28652|-53623|490
+Santo Amaro|b|1474|-8381|-35450|697
+Jardim América|b|1060|-4940|-40528|549
+Vila Amazonas|b|4747|-29227|-51879|547
+AM|b|3345|-23293|-47691|384
+Santo Amaro|b|1136|-6375|-37352|639
+Amélio|b|5202|-14545|-52800|590
+Jardim das Américas|b|46|-11774|-63030|588
+América|b|5045|-28617|-52874|367
+Jardim América|b|4471|-28828|-49624|378
+Santo Amaro|b|3478|-23937|-46215|95
+Jardim das Américas|b|5280|-15828|-54400|207
+Nova América|b|3535|-23098|-48623|191
+Amizade|b|4753|-27647|-52227|95
+América|b|4535|-26974|-50008|167
+Vila da Amizade|b|3111|-20125|-41295|71
+Vila América|b|4712|-33680|-53442|81
+Santo Amaro|d|3829|-23654|-46706
+Santo Amaro de Campos|d|3191|-21952|-41138
+Amadeu Amaral|d|3593|-22348|-50047
+Ameliópolis|d|3731|-21803|-51300
+Amparo|d|3223|-22256|-42459
+Amanhece|d|2281|-18533|-48196
+Amatari|d|102|-3275|-58881
+Amanari|d|995|-4025|-38869
+Vila Amazônia|d|119|-2613|-56658
+Santo Amaro de Minas|d|2698|-20273|-42186
+Amolar|d|5128|-18039|-57490
+Americano|d|259|-1305|-48058
+Amarantina|d|2782|-20306|-43711
+Amarelas|d|922|-2937|-41041
+Amado Bahia|d|2079|-12568|-38299
+Nova América|d|3527|-21517|-48690
+Amaniú|d|2198|-10324|-41831
+Américo Alves|d|2198|-9831|-41547
+América|d|972|-4444|-40800
+Nova América|d|5120|-22498|-54865
+Amaniutuba|d|991|-6676|-38886
+Amandina|d|5144|-22384|-53592
+Amorinha|d|4050|-23912|-50255
+Amandaba|d|3605|-21102|-51159
+Amoras|d|5048|-29701|-51856
+Amaro|d|909|-6894|-39705
+Alto do Amparo|d|4288|-24743|-50542
+Amanaiara|d|1044|-4065|-40526
+Ameixas|d|1518|-8104|-35774
+Santa América|d|3461|-21796|-50053
+Nova Amoreira|d|4117|-23838|-51320
+Santo Amaro do Sul|d|4783|-29938|-51898
+Amanda|d|2298|-19355|-43872
+Amparo do Sítio|d|2900|-16344|-42006
+Amparo|p|882|-4938|-42664
+Chácaras Santo Amaro - Colônia Zona Sul|n|3829|-23822|-46671
+Nova América|n|3829|-23869|-46676
+Morro do Amaral|p|4447|-26301|-48765
+Amapá|p|264|-2652|-54817
+Amadeu Lacerda|p|2490|-20075|-45109
+Amêndoa|q|2162|-12751|-38524
+Santo Amaro|q|2162|-12950|-38441
+Santa Amélia|p|653|-4918|-42894
+Amparo|p|4164|-25471|-48507
+Recanto dos Amigos / Granville / Vale Verde|p|5446|-18357|-49071
+Recanto (Amanari)|p|995|-4043|-38860
+Bairro Amarela Velha|p|3523|-23671|-48936
+Amolar|p|749|-7284|-42923
+Vila Amadeus|p|292|-1170|-46357
+Amparo|p|1994|-12196|-40027
+Santa Amália|p|5432|-16268|-49545
+Amaro|p|1494|-8771|-37040
+Santo Ambrósio|p|1908|-10998|-39227
+Amparo/Rua Nova|p|3248|-21739|-41129
+Amargoso|p|2854|-15684|-43147
+Ambé|q|303|310|-50936
+Santo Amaro|p|919|-3100|-40102
+Jardim do Amor|i|934|-3733|-38711
+Americano|i|264|-2556|-55128
+Aminã|i|264|-2564|-55238
+Amorim II|i|264|-2796|-55186
+Amparador|i|264|-2626|-54527
+Santo Amaro|i|264|-2978|-55232
+Vila Amorim|i|264|-2748|-55172
+Santo Amaro|p|179|-1620|-48173
+Amparo|p|1838|-12367|-38760
+Amaro Coelho|n|989|-7176|-39226
+Condomínio Amoreiras|n|3570|-22703|-47453
+Amapá|p|170|-2649|-54819
+Ametista|p|199|-7610|-49397
+Amari|p|1924|-11115|-38450
+Jardim América|n|3285|-22750|-47258
+Amparo|p|1873|-12453|-40627
+Americanos|n|5457|-16349|-47917
+Vila Amazonas|p|1220|-5010|-36943
+Amargoso|p|1182|-5224|-36563
+Alto Amor|q|2039|-13853|-40091
+América|p|716|-4510|-42029
+Amarolândia|p|5460|-14117|-49293
+Nova América|q|182|-2256|-49516
+Amarante|q|168|-1576|-48603
+Ambla|q|168|-1573|-48609
+Santo Amaro|q|978|-3547|-39583
+Americana do Norte|p|5308|-11640|-56143
+América|q|174|-991|-46768
+Amargoso|p|3082|-15480|-43654
+Amarelo|i|3105|-19902|-40157
+Amaral|p|2094|-13015|-39091
+Amaros|q|2793|-17214|-46895
+Amarrador|q|1622|-8050|-38485
+Amaral|i|3|-11194|-61300
+Amadeu|n|3056|-21680|-45330
+Amaro|i|1716|-9377|-36649
+Amaná|i|234|2232|-55965
+Nova América|i|114|-3749|-57222
+Vila Americana|n|3345|-23321|-47736
+Amora|p|2270|-20527|-42843
+Amazonas|p|2049|-13635|-40397
+Santo Amaro|q|2175|-12548|-38703
+Ambaúba|i|125|1293|-67906
+Amium|i|125|525|-67273
+América|i|125|1478|-68842
+Sitio Amanauê|i|125|80|-67284
+Vila Amazônino (Estrada de Camanaus)|i|125|-148|-67014
+AMST 18 de Fevereiro|l|5569|-15781|-48145
+Santo Amaro|q|276|-1616|-47420
+Amaná|i|232|2210|-55947
+Amparo|i|71|-8177|-71639
+Amola Faca|q|2060|-13661|-41810
+Vila do Amor|p|1285|-7138|-37150
+Amargoso|q|1487|-9287|-36699
+Sítio Amargoso|q|1487|-9273|-36697
+Parque América|n|3761|-23766|-46412
+Povoado Ambrózio|q|1609|-8767|-39755
+Ambrósio|q|1609|-8808|-39820
+Amambai|i|5105|-23067|-55196
+Amendoim|p|5486|-13916|-46987
+Santo Amaro|n|1625|-8617|-35111
+Nova América|q|233|-2554|-49782
+Nova Amazônia - Núcleo A|a|138|3108|-60867
+Nova Amazônia - Núcleo B|a|138|3081|-60919
+Amarelão|i|1138|-5513|-35903
+Amargosa 3|i|87|-4420|-60086
+Nova América|i|82|-3493|-56902
+Amimaaj|i|8|-11382|-60706
+Amaralinas|p|397|-11716|-46742
+Amomi|i|305|3509|-51478
+Santo Amaro|q|2004|-14278|-38999
+Amarandubinha|i|107|-2550|-66411
+Vila do Amor|n|206|-2392|-47542
+Condomínio Nova América e Chácara Córrego 3 Pontes|n|5388|-15772|-48471
+Amanaye|i|201|-3690|-48828
+Ambuba|q|2076|-14190|-39052
+Ambrósio|q|2577|-19456|-46320
+Amba Porã|i|3603|-24155|-47338
+Vila Amélia|n|3667|-23410|-45627
+Amahik|i|81|1957|-63732
+Amuriti|i|110|-3459|-60524
+Amador|i|133|-2993|-65547
+Chácara Amanhecer|o|5569|-15781|-48213
+Amparo|q|876|-7542|-40929
+Amapá dos Catarinos|q|573|-3390|-43804
+Amapá dos Lucindos|q|573|-3311|-43828
+Amarra Negro|q|877|-7863|-41911
+Amba|q|1988|-13898|-39039
+Santo Amaro|i|62|-9154|-69838
+Ambrósio|q|2368|-19467|-46292
+Santa Amália|q|555|-4599|-44508
+Americaninha|n|2770|-17120|-41189
+Amanhecer|i|5226|-12923|-53153
+Amary|i|5226|-12147|-53342
+Amaro Timóteo|q|864|-6851|-41460
+Santa Amélia|a|475|-5883|-45374
+Amaxux|i|2916|-16878|-40603
+Amapá Jacamim|o|635|-2715|-44381
+Lagoa do Amaro|q|746|-9443|-42729
+Amor à Vida|i|2313|-16879|-40564
+Amarra Negro|q|690|-7922|-41938
+Amazonas|a|2220|-11238|-38852
+Santo Amaro (RJ-208)|o|3191|-21973|-41238
+Amigos do Campo|a|12|-9464|-62257
+Sítio Amorim|o|1293|-7301|-35732
+Fazenda Amor|a|1740|-9281|-35666
+Lagoa Amarela|o|934|-3595|-38810
+Lagoa Amarela I|o|934|-3598|-38800
+Lagoa Amarela II|o|934|-3601|-38796
+Fazenda Amapá|o|3452|-20457|-47372
+VIla Amadeu|a|180|-1752|-46399
+Amargosa|l|1953|-10595|-38830
+Américo Ventura|a|34|-9478|-63009
+Jardim América|u|5216|-10674|-51417
+Ameixeiras|o|1648|-8097|-35343
+Ambrósios|o|2626|-20061|-44702
+Amapá|o|967|-6446|-39322
+Amapá I|o|967|-6448|-39320
+Amaro|o|1041|-5097|-39208
+Assentamento Amanaju|o|1041|-5519|-39372
+Amigos da Terra|a|354|-6671|-47868
+Amparo|o|2201|-11618|-39047
+Fazenda Amparo|o|2201|-11706|-39054
+Ambrósio|a|755|-7244|-41299
+Fazenda Amorosa|o|1929|-11546|-39191
+Nova América|o|1929|-11501|-39304
+Santo Amaro|o|1074|-3649|-41046
+Santo Amaro I|o|1074|-3643|-41045
+Sítio Amolar|o|1750|-9200|-36164
+Santa Amelia|o|1722|-10295|-36519
+Amaro|o|1492|-8156|-36403
+Amolar|a|849|-7373|-41955
+Morro da Ameixa|o|3245|-21498|-41220
+Santo Amaro|o|3245|-21266|-41117
+Amoreira|o|2060|-13942|-41969
+Amargosa|o|2064|-12953|-42511
+Amargosa|o|745|-3867|-42309
+Amparo|o|1779|-11133|-37785
+Santo Amaro|o|1027|-5450|-39803
+Amaniu Brejo da Brazida|o|2198|-10234|-41731
+Santo Amaro|o|998|-3523|-40417
+Comunidade Amparo Velho|o|86|-9005|-68514
+Comunidade Novo Amparo|o|86|-9076|-68452
+Comunidade Santa Amélia|o|86|-9088|-68177
+Amparo do Taí|o|3248|-21731|-41130
+Fazenda Santa Amelia|o|3477|-21402|-48214
+Amparo|o|1930|-12357|-38758
+Sítio Amargoso|o|1618|-7679|-38702
+Amazônia Agropecuária|o|483|-4233|-46603
+Amorim|o|2561|-18900|-42765
+Centro do Amaro|o|665|-4203|-45291
+Sítio Amaragi|o|1345|-7134|-35804
+Amigos do Bem|o|1541|-8914|-37907
+América Dourada|o|2056|-11532|-41651
+Vila América|o|535|-2739|-43543
+Comunidade Amorim|o|118|-5458|-60409
+Fazenda Nova América|o|2232|-11321|-39504
+América|o|1902|-11858|-41661
+América Nova|o|1998|-12355|-41624
+Amoras|o|2397|-20141|-44723
+Fazenda Amargoso|o|1889|-14491|-42167
+Amargosa II|o|1805|-10770|-38154
+Amorosa|o|3196|-22079|-41962
+Amargosa|o|1710|-9568|-37263
+Assentamento Amaraji 1|o|1599|-8711|-35113
+Assentamento Amaraji 2|o|1599|-8695|-35136
+América de Baixo 1|o|4136|-25502|-48867
+América de Baixo 2|o|4136|-25496|-48861
+América de Cima 1|o|4136|-25493|-48870
+América de Cima 2|o|4136|-25480|-48864
+Sítio Amarelinha|o|1259|-7489|-35724
+Amescla|o|1623|-7621|-39375
+Amelia|o|3603|-24250|-47442
+Amorinha|o|1474|-8324|-35493
+Américo II|o|930|-4178|-41010
+Amoras|o|2954|-19960|-42917
+Amador|o|3884|-21430|-51610
+Santa Amália|o|3884|-21387|-51616
+Amoras|o|1928|-12898|-39241
+Bairro Amendoim|o|2355|-21851|-46436
+Amargoso|o|892|-4218|-38603
+Amargosa|o|1978|-12841|-42478
+Sítio Ambo|o|1549|-7393|-37269
+Amaralina|o|2652|-16675|-41005
+Vila dos Ambrósios|o|2736|-14346|-44295
+Amarante|o|2202|-11392|-40356
+Amargo|o|2823|-19991|-44984
+Recanto dos Amores|o|2359|-21833|-45299
+Amparo|o|2099|-13689|-39446
+Sítio Amoras|o|1736|-9158|-36253
+Amarelo|o|1964|-11640|-42817
+Amargosa|o|2760|-15313|-41787
+Lagoa do Amaro|o|2760|-15296|-41717
+Sítio Ameixa|o|1512|-7743|-39132
+Santa Amélia|o|2724|-21233|-43362
+Fazenda Amapá|o|1709|-8874|-35614
+Recanto dos Amigos|o|2746|-18628|-45526
+Fazenda América|o|2367|-19792|-48785
+Santo Amaro|o|701|-4173|-41804
+Amazonas|o|2105|-12862|-41032
+Amao|o|2048|-13657|-41458
+Da Amesca|o|2679|-18067|-44485
+Condomínio das Ameixas|o|2323|-22019|-44180
+Amargosos|o|725|-3645|-41407
+Loteamento Fazenda Amburana - Rodovia GO-441|o|5523|-16555|-49685
+Sítio Amador|o|1247|-7708|-36004
+Sítio Ameixa|o|911|-6729|-38687
+Sítio Amarelinha de Baixo|o|1386|-6844|-35556
+Amola Faca|o|4579|-28812|-49812
+Américos|o|2372|-21071|-45225
+Santo Amaro|o|1423|-6648|-38078

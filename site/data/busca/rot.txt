@@ -1,0 +1,11 @@
+Rotary Club|b|1778|-10688|-37436|6958
+Rota do Sol|b|1|-9891|-63022|2108
+Rotary Internacional|b|5211|-11500|-54871|1176
+Rothmann|b|4806|-29544|-50771|561
+Rota do Sol|b|4780|-29272|-51507|171
+Loteamento Rota Norte|n|1103|-5715|-35366
+Rota do Peixe|o|5295|-16527|-54734
+Rota da Praia|o|3139|-19495|-40042
+Condomínio Rota do Sol|o|4990|-29081|-50898
+Fazenda Rota da Luz 2|o|1974|-14870|-39531
+Rotulo|o|2298|-19271|-43787

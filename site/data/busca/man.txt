@@ -1,0 +1,662 @@
+Mangabeira|b|1337|-7175|-34833|70903
+Manguinhos|b|3242|-22881|-43244|28855
+Mangueirão|b|169|-1386|-48445|34605
+Mangueira|b|3242|-22905|-43235|18247
+Mantiqueira|b|2309|-19794|-43983|19901
+Manaíra|b|1337|-7105|-34835|26464
+Mangabeira|b|1957|-12214|-38933|28350
+Manoel Sátiro|b|949|-3798|-38580|16073
+Manacás|b|2309|-19897|-43996|10560
+Mangueira|b|2162|-12924|-38499|9897
+Mantiquira|b|3199|-22604|-43299|13877
+Mansour|b|3067|-18930|-48337|12040
+Manuel Dias Branco|b|949|-3760|-38459|7762
+Mandacarú|b|1337|-7105|-34862|9884
+Manoel Reis|b|3221|-22815|-43426|18308
+Mangueira|b|1596|-8077|-34921|7664
+Parque Manibura|b|949|-3792|-38486|5938
+Mangabeira|b|1596|-8024|-34903|6397
+Manilha|b|3203|-22772|-42920|9124
+Mantiba|b|1957|-12171|-38937|6095
+Alto do Mandu|b|1596|-8022|-34928|4221
+Mangueiras|b|2309|-20014|-44036|3624
+Mangabeiras|b|1696|-9647|-35714|4555
+Manoel Honório|b|2663|-21742|-43353|5423
+São Manoel|b|3809|-23929|-46383|5322
+Manoel Teles|b|1652|-9756|-36669|5503
+Alto da Mangueira|b|994|-3887|-38630|5357
+Mangueiras|b|169|-1155|-48457|2933
+Mangabinha|b|2003|-14799|-39285|5414
+Mangabeira|b|1798|-10859|-37075|4776
+Mangueira|b|3247|-22831|-43070|2772
+Manoel Pimenta|b|3048|-17873|-41501|5140
+Manoel Reis II|b|3221|-22818|-43422|4685
+Vila Mangueiras|b|2309|-20016|-44037|1747
+Mangabeiras|b|2309|-19955|-43915|1714
+Nova Manacá|b|109|-3283|-60649|4774
+MANOEL BEZERRA LOPES (NEZINHO DA CIPAN)|b|1509|-8302|-35951|2993
+São Manoel|b|3475|-22775|-45209|4411
+Vila Manaus|b|4385|-28697|-49424|3502
+Manguinhos|b|3166|-20198|-40201|2489
+Manassu|b|1552|-8080|-35038|2139
+Mangabeira|b|1550|-7799|-34915|6081
+Mandi|b|3531|-23480|-46324|2183
+Manoel Alves Mota|b|1062|-6016|-40286|3964
+Manoel Plaza|b|3166|-20234|-40269|1749
+Mangueiras|b|2456|-19533|-42595|3127
+Mangabeira|b|946|-3847|-38427|3259
+Mangueira|b|3182|-22543|-44124|2471
+Manoel Tomaz de Araújo|b|1108|-6262|-36514|4038
+Mangal|b|653|-5079|-42838|2055
+Mangueira|b|653|-5105|-42820|1991
+Mangueira|b|1648|-8130|-35308|2140
+Manguinha|b|749|-6775|-43027|2700
+Manhosa|b|1607|-7930|-36209|2258
+Parque Mansões|b|5309|-14613|-57496|1655
+Jardim Manguinhos|b|1283|-6994|-34832|1947
+Manoela Valadares|b|1466|-7759|-37632|2172
+Manicorezinho|b|112|-5804|-61292|1881
+Manoel Leão|b|2003|-14801|-39299|1159
+Manoel Maia|b|2456|-19482|-42635|1392
+Manoel Chéu|b|1531|-8892|-36510|1179
+Manuel Nunes|b|2805|-18944|-47016|1328
+Vila Mantiqueira|b|2309|-19788|-43980|419
+Manga|b|917|-4343|-38879|1791
+Mangueira|b|1522|-8367|-35230|1489
+Residencial Mantovani|b|3870|-23363|-47867|1126
+Manoel Vidal|b|1556|-7865|-35586|1875
+Mangabeiras|b|2455|-18475|-47192|1839
+Manoel Costa|b|130|-5620|-63184|1904
+Mangueira|b|564|-5526|-43190|1558
+São Manoel|b|3100|-20773|-41536|1506
+Jardim Mandacaru|b|4120|-23415|-51958|508
+Jardim Manoel de Abreu|b|3870|-23347|-47822|673
+Manoel de Souza Leal|b|1646|-7906|-35992|778
+São Manoel|b|1128|-5647|-36868|1114
+Mangueira|b|514|-5531|-47394|875
+Recanto das Mangueiras|b|2287|-19603|-46923|417
+Mangueiras|b|3259|-22748|-42714|600
+Manjahy|b|2762|-19766|-43041|696
+Manoel Gomes|b|67|-7741|-72648|707
+Mangueirinha|b|3259|-22738|-42704|482
+Manejo|b|3237|-22471|-44457|269
+Vila Manenti|b|4589|-28920|-49682|507
+Residencial das Mangueiras ou Simplesmente R das Mangueiras|b|5184|-9911|-56102|283
+Mandacaru|b|1453|-7683|-36882|437
+Manoel Machado|b|4843|-27568|-51664|596
+Maniçoba|b|897|-7004|-39738|503
+Manoel Domingos|b|2456|-19526|-42634|184
+Maninho|b|821|-8129|-41156|289
+Manoel Vieira da Fonseca|b|4836|-28204|-51533|262
+Manoel Dantas de Almeida|b|1037|-5728|-38159|406
+Cidade Jardim Mansões|b|2842|-17363|-44912|62
+Praia Mansa|b|3499|-23865|-45291|44
+Mandaqui|d|3829|-23479|-46632
+Maniçoba|d|2044|-9325|-40294
+Distrito de Mandacaru|d|2044
+Mantiqueira do Palmital|d|2304|-21278|-43683
+Manoel Guedes|d|995|-4073|-38894
+Mandacaru|d|1535|-8270|-35635
+Mangabeira|d|1152|-5840|-35294
+Manituba|d|1041|-5232|-39574
+Manhoso|d|1074|-3495|-41012
+Maniaçu|d|1892|-13844|-42390
+Mandaçaia|d|1492|-8094|-36224
+Maniva|d|3245|-21306|-41115
+Mantiqueira|d|2950|-21438|-43644
+Maniçoba|d|1614|-8252|-36080
+Manoel Correia|d|1005|-5683|-39956
+Mangueiras|d|4959|-30152|-54776
+São Manoel do Norte|d|1938|-13435|-44497
+Mangueira|d|1639|-7707|-40325
+Mangabeira|d|991|-6760|-39123
+Manchinha|d|5063|-27694|-54228
+Mandacaru do Paraíso|d|2978|-15487|-41827
+Manibú|d|965|-4810|-37275
+Mangaratu|d|3639|-20432|-49333
+Manejo|d|2685|-21811|-43732
+Mangaraí|d|3158|-20164|-40491
+São Manoel|d|4239|-24899|-51964
+Mandiroba|d|2195|-14492|-43035
+Mangue Seco|d|2038|-11463|-37367
+Manuel Duarte|d|3240|-22087|-43559
+Manducas|d|2590|-19721|-42009
+São Manoel do Guaiaçu|d|2499|-21347|-42832
+Chácaras das Mansões|p|5122|-20675|-54575
+Jardim Manacá da Serra|n|3829|-23796|-46708
+Vila Manoel Marques da Cunha|p|66|-10031|-67954
+Chácara dos Manacás|p|3411|-23716|-46916
+Manga II|p|2044|-9788|-40593
+Condomínio Mansões Bouganville|n|5569|-15720|-47778
+Manuel Ribeiro|p|3215|-22882|-42701
+Manzo Ngunzo Kaiango|q|2309|-19928|-43908
+Comunidade Maniquara|p|109|-3183|-60417
+Mangabeira|p|1778|-10788|-37391
+Mangueira|p|1778|-10808|-37421
+Manipuca|p|903|-4684|-37763
+Mangabeira|p|1017|-4153|-38417
+Manoel Geraldo|p|284|-2444|-48347
+Mandacaru|p|476|-2594|-42707
+Mangas|p|476|-2957|-43076
+Manibu|p|1722|-10219|-36503
+Manteiga|p|2153|-10955|-38542
+Vila Mangueira|p|209|-5069|-49890
+Mangabeira|p|1673|-10060|-36426
+Maniçoba|p|1613|-8627|-36546
+Mandassaia|p|2220|-11066|-38673
+Lagoa do Mandacaru|p|2086|-10443|-39410
+Mandassaia|p|2086|-10511|-39204
+Manduzinho|p|2194|-12580|-41674
+Vila Manoel Baiano|p|237|-3536|-51135
+Mangabeira|p|611|-2272|-45265
+Mandantes|p|1589|-8824|-38404
+Mansinho|p|486|-3713|-42776
+Mangueira|p|660|-3198|-43153
+Manoel Simão|p|1952|-11748|-38086
+Manoel Ferreira|n|3610|-23682|-46102
+Mandacaru|p|1923|-10593|-38286
+Praia de Mangue Seco|p|605|-2451|-44159
+São Manoel do Boi|p|2388|-20690|-42097
+Morro da Mantiqueira|n|3809|-23857|-46367
+Manoel dos Santos|p|285|-1176|-47000
+Mangueiral|p|1043|-4287|-38735
+Manoel Dias|p|1043|-4186|-38724
+Mangabeira|i|934|-3690|-38746
+Vila Manaus|p|85|-2903|-57540
+Mandacaru|p|1907|-15500|-41156
+Mandacaru|p|2144|-10976|-39081
+Mangabeira|p|245|-1364|-48804
+Mangas|p|1633|-7997|-36095
+Mangueirão|p|497|-3609|-44368
+Mangue Grande|p|1758|-11016|-37551
+Manoeis|p|1749|-9915|-36892
+Mandiocal|p|594|-3908|-45189
+Mandacaru|p|2163|-11911|-38994
+Mandacaru|p|2146|-12533|-39388
+Manoel Barbosa|q|4791|-29948|-50883
+Manga|p|474|-6782|-43264
+Maniçoba|p|1505|-8627|-36546
+Manilha de Baixo|p|1756|-10774|-37283
+Manga de Baixo|p|1482|-8745|-38859
+Mandacaru|p|1858|-11878|-40056
+Vila Mandacaru II|n|2044|-9455|-40418
+Manibu|p|1231|-6222|-35124
+Manguinha|p|2069|-11609|-40296
+Manoel Joaquim|p|2207|-11972|-41843
+Mandaçaia de Cima|p|1932|-15054|-42002
+Mangabeira|n|1652|-9709|-36646
+Mandi da Bárbara|p|596|-4763|-44681
+Manteiga|p|1656|-9725|-37131
+Mangabeira|p|1848|-11717|-38155
+Mangabeira|p|2084|-10875|-40647
+Maniratuba|n|5457|-16816|-48029
+Manoel Cosme|p|1610|-7859|-35873
+Mangueira|p|619|-4857|-44539
+Mangueira|p|573|-3439|-43739
+Mandápolis|p|2148|-11519|-39413
+Mandacaru|p|1857|-12667|-44439
+Mandu|n|3694|-22893|-45523
+Mantiqueira|p|2868|-19487|-44138
+Manoel da Nóbrega|p|3686|-24225|-47287
+Mangueira|p|438|-5661|-47673
+Mangerona|p|1773|-10019|-37013
+Mandacaru 2|p|983|-5437|-38460
+Manchão do Meio|p|449|-6410|-48504
+Manoel de Morais|p|3243|-22025|-42135
+Sítio das Mangueiras|i|158|-4250|-53662
+Praia do Mangue|i|208|-4259|-55972
+Loteamento Jardim Manacá|n|3304|-22334|-47346
+São Manoel|p|549|-4489|-44919
+São Manoel de Cima|p|2032|-13473|-44497
+Jardim dos Manacás|n|3677|-22783|-47103
+Manene|i|5309|-14170|-58413
+Morro da Mantiqueira|n|3416|-23856|-46368
+Mangueira|i|239|-2852|-46641
+Residencial Manacapuru|n|109|-3252|-60650
+Mandu|p|1144|-6216|-35470
+Manaus|p|557|-1522|-46009
+Conjunto Residencial Mantiqueira|n|3587|-23371|-46573
+Manuíno|p|1786|-10614|-37646
+Mandiocaba|n|4166|-23014|-52607
+São Manoel|q|223|-1834|-48522
+Manancial|i|475|-5669|-45500
+Mangueira|i|475|-5751|-45339
+Conjunto Manoel Dias|n|1152|-5859|-35321
+Bairro Mangueirinha|p|4259|-24014|-49653
+Manguenza|p|1370|-7485|-37993
+Mangabeiras|p|2931|-19202|-43737
+Manoel Scalfi|n|3572|-21701|-49731
+Mangueira|i|533|-5961|-45684
+Mangueira II BR|i|533|-5482|-45740
+Nova Mangueira|i|533|-5870|-45971
+Mangueirão|n|2534|-20554|-45633
+Manoel João|q|414|-10794|-48619
+Residencial Nova Manaus|n|101|-3207|-60143
+Mangal e Barro Vermelho|q|1874|-13275|-43406
+Manoelzinho|q|476|-2832|-43020
+Manga|n|5393|-16195|-47338
+Manga|q|749|-6787|-43262
+Mansinha|p|422|-9460|-47329
+Mangal|q|541|-3353|-44150
+Mandioca|q|541|-3289|-44292
+Maniçoba|p|1769|-10650|-37099
+Mancal|q|512|-4339|-44078
+Mandaçaia|p|2682|-16994|-42746
+Mangueira|i|613|-4842|-46090
+Comunidade Manete|i|125|-238|-66730
+Manguari|i|125|718|-67240
+Loteamento Mantovani|n|3822|-21607|-46859
+São Manoel|q|662|-3007|-45175
+Manoel do Rêgo/rincão|q|4684|-31329|-52608
+Manhê|i|108|-9269|-67296
+Manhê 1 (KM 137)|i|108|-9244|-67285
+Manhê 2|i|108|-9247|-67285
+Manhê 3|i|108|-9249|-67284
+Manhê 4|i|108|-9250|-67284
+Manhê 5|i|108|-9252|-67285
+Manhê 9|i|108|-9239|-67284
+Mangal|q|621|-2796|-44950
+Manival|q|621|-2875|-45123
+Manguinhos|n|3245|-21455|-41037
+Mangue Alto|i|980|-2950|-39805
+Mangueira|i|9|-11616|-65158
+Manga 1|q|1609|-8731|-39699
+Manga 2|q|1609|-8736|-39699
+Mangueira|q|608|-3039|-44148
+Manuíno|p|1800|-10617|-37650
+Mandioca|q|616|-3287|-44291
+São Manoel|q|616|-3205|-44205
+Lagoa do Manezinho|i|460|-5183|-46580
+Mangal 1|i|460|-5254|-46738
+Mangal II|i|460|-5154|-46759
+Manau|i|157|1586|-54920
+Manduca|i|95|-6890|-70227
+Mangueira|i|126|-3532|-69107
+São Manoel|q|589|-3232|-45233
+Mandacaru|q|564|-5243|-43390
+Manelão|n|5480|-14390|-48209
+Manoel Ciríaco dos Santos|q|4039|-24214|-54185
+Mano Santo|q|513|-1824|-44686
+Fazenda Manguinha|i|1496|-8494|-39403
+Mandacaru|p|867|-6742|-41277
+Manau|i|305|3325|-51342
+Manga|i|305|3725|-51720
+Mangue I|i|305|3487|-51467
+Manacapuru|i|124|-2959|-68323
+Manacapuru 2|i|124|-2966|-68303
+Mangueira do Jacurapá|i|124|-3287|-69156
+Mangal e Barro Vermelho|q|2117|-12695|-43184
+Manoel João|q|467|-3507|-44698
+Mandacaru|a|1590|-9270|-40596
+Mandinópolis|p|5425|-14539|-49755
+Fazenda Mangueira|q|1999|-12011|-38777
+Mangabeira|q|1999|-12054|-38753
+Mandi|n|263|-9540|-50860
+Mangabeira|q|222|-2596|-49508
+Manguari|i|97|-2315|-66722
+Mangueira 1 / Mangueira 2|i|466|-5229|-46204
+Manga|q|689|-3880|-41997
+Mangal|i|210|-6743|-57425
+Mangueira|i|210|-6433|-58033
+Mangueirinha do Rio das Tropas|i|210|-6419|-57471
+Mandacaru|q|1840|-14592|-40775
+Mangueiras|q|256|-729|-48649
+de Mangabal|q|256|-866|-48657
+Mangal|i|445|-6336|-47571
+Condomínio Balneário Mangaba|n|2245|-18996|-45350
+Mandembo|n|2399|-20931|-46249
+Mandacaru|q|2114|-14260|-43159
+Manasa|i|120|-7821|-66832
+Mandacaru|q|2184|-11006|-41578
+Manga Velha|q|2697|-14756|-43942
+Mandacaru|q|1870|-15097|-41099
+Manival|q|628|-2959|-44907
+Manival|q|453|-2375|-44491
+Mangueira|q|453|-2392|-44408
+Mangueiral|q|453|-2388|-44407
+Manairisu Central|i|5215|-13779|-60106
+Manairisu Trevoa|i|5215|-13794|-60099
+Mangueira|q|636|-4459|-44453
+Manoel Correia|q|2210|-13579|-42455
+Manacauaca|i|81|-1091|-62736
+Manapana|i|81|-1888|-62464
+Manga e Casalvasco|q|5246|-15012|-59970
+São Manoel|q|4925|-31354|-52963
+Manaá|i|544|-5638|-45500
+Nova Manoel Braga|i|544|-5490|-45544
+Manguari|i|145|3826|-60315
+Mandacaru|q|1921|-11200|-41954
+Mandacaru dos Pilões|q|1921|-11189|-41944
+Manalai|i|150|5082|-60379
+Manaparu|i|150|4548|-60407
+Manyka|i|117|-1932|-61199
+Manoa|i|139|3353|-59850
+Manancial|i|79|-7132|-72339
+Mâncio Lima|i|79|-6742|-72003
+Maniçoba|q|1572|-8202|-38746
+Mandacaru|q|1572|-8145|-38769
+Mangal|q|2204|-12707|-43409
+Manilha|i|297|1159|-52736
+Mandacaru|q|1866|-11795|-41881
+Mandu|n|2623|-22761|-46210
+Manacapwey|i|123|830|-65062
+Mangueira|i|123|-529|-65040
+Mankraré|i|366|-8175|-47193
+Manoel Alves Pequeno|i|366|-8417|-47735
+do Mandira|q|3379|-24996|-48036
+Mandira - Porto Cubatão|q|3379|-24974|-47950
+Mandacaru|q|1851|-12175|-38117
+Lagoa da Manga|q|3090|-16697|-42404
+Mangabeira|q|1846|-12327|-39232
+Mangabeira|q|1847|-10590|-40318
+Manakasipi|i|143|2371|-62997
+Mandus|q|2331|-15325|-44759
+Mangorreira|q|2276|-19683|-42908
+Manteiga|n|2298|-19232|-43766
+Manoel Achure|i|425|-7105|-49186
+Parque da Mantiqueira|n|3806|-22824|-45749
+Manimbu|a|1732|-9413|-35840
+Mangabeira|i|370|-8553|-47600
+Mandacaru|n|865|-7121|-40821
+Morro da Manteiga|n|5073|-29446|-51420
+Manoel Mendes Pequito|n|3608|-20608|-49457
+Vila Mantenha|a|253|-4513|-48681
+Manduri|i|4393|-26727|-52535
+Conjunto Manoel Ferreira Pires|n|1096|-5756|-35995
+São Manoel|n|4674|-28785|-51015
+Manisopal|a|872|-8928|-42571
+Mangabeira|o|303|386|-50903
+Mandaguari / Lajeado|n|3648|-22937|-49433
+Mangibura 2|a|1698|-8927|-35265
+Mangibura 3|a|1698|-8932|-35256
+Mandu-Landino|a|793|-4051|-42833
+Mandacaru|o|2743|-16807|-43715
+Condomínio Mansões do Lago|o|5338|-16323|-49028
+Manga Nova|o|1590|-8968|-40366
+Mangue Seco|a|988|-2845|-40561
+Mangueira|a|1469|-8747|-35502
+Fazenda São Manuel|o|3452|-20640|-47368
+Manuino|a|1570|-8838|-37422
+Mangabeira|a|1826|-11394|-37613
+Mangalo|o|3871|-23117|-45480
+Manoel Martinho|a|1764|-10399|-37748
+Mandacaru|l|1716|-9455|-36719
+Comunidade Manairão|l|101|-3095|-60813
+Mandacaru|o|2044|-9419|-40422
+Maniçoba 1|o|2044|-9297|-40273
+Maniçoba Velha|o|2044|-9212|-40292
+Manoel Domingos|a|1146|-6112|-36588
+São Manoel II|a|1236|-5555|-37359
+Mangabeira dos Queiros|o|653|-5251|-43125
+Povoado Manga|o|653|-5313|-42991
+São Manoel|o|501|-4947|-43240
+Mangabeira|o|1416|-7062|-34958
+Mangabeira de Cima|o|1416|-7068|-34966
+Mangueira|o|1834|-12035|-38296
+Manivas Romualdo|a|1731|-9341|-36480
+Fazenda Mandaguari|o|5555|-16681|-49686
+Mangueira|o|3048|-17569|-41340
+Mangueira|o|978|-3513|-39434
+Mangueira I|o|978|-3512|-39439
+Mangabeira II|o|1778|-10783|-37384
+Mangueira II|o|1778|-10811|-37397
+Maniçoba|o|1778|-10706|-37367
+Mansões Pirapitinga|o|5370|-17652|-48574
+Manoel Guedes I|o|995|-4071|-38857
+Mangabeira|o|1784|-11027|-37573
+Fazenda Mandante|o|1622|-7943|-38491
+Manhuaçuzinho|o|2698|-20162|-42138
+Manuel Dias|o|3612|-22534|-47046
+Mandacaru 1|o|1535|-8269|-35602
+Manga|o|1039|-5008|-39101
+Mandiocal|o|612|-3731|-45357
+Centro das Mangas|o|593|-2432|-45164
+Mangaia|o|1041|-5486|-39236
+Manituba I|o|1041|-5232|-39590
+Mancambira|o|2201|-11643|-38915
+Mandacaru|o|2201|-11586|-38985
+Mandacaru 1|o|2201|-11611|-38981
+Mandacaru 2|o|2201|-11593|-38985
+Mangabeira|o|506|-3820|-43406
+Mangueira|o|506|-4050|-43333
+Fazenda Mangueira|o|5418|-16497|-49570
+Manipuca I|o|903|-4677|-37764
+Mangueira|o|1916|-9425|-40815
+Mangabeira I|o|1017|-4156|-38425
+Mangabeira II|o|1017|-4157|-38396
+Mangabeira III|o|1017|-4154|-38387
+Mangabeira IV|o|1017|-4153|-38417
+Lagoa da Mangabeira|o|893|-2977|-40011
+Maniçoba|l|1604|-8356|-36528
+Manchete|a|382|-9745|-49973
+Sítio Manticoba|o|1602|-8031|-39184
+Mangueirinha|o|153|-1899|-48419
+Manguinhos|o|1065|-3286|-39215
+Manguinhos I|o|1065|-3286|-39218
+Manguinhos II|o|1065|-3284|-39221
+Mangueira|o|512|-4172|-44161
+Mantinga|o|512|-4038|-44224
+Manoel Lucas|o|2851|-20555|-42879
+Assentamento Mangaba da Terra|o|1994|-12332|-39994
+Mangaba da Terra|o|1994|-12331|-39993
+Mandacaru 2|l|1677|-9452|-36720
+Manoel Vicente|o|1892|-14290|-42498
+Manduri|l|1610|-7857|-35825
+Sítio Manduri 10|l|1610|-7855|-35838
+Sítio Manduri 11|l|1610|-7860|-35841
+Sítio Manduri 3|l|1610|-7845|-35835
+Mangabeira 2|o|1673|-10051|-36436
+Manduri|o|4197|-25192|-50915
+Mangueira II|o|686|-4368|-42241
+Sítio Mandassaia|o|999|-7436|-38777
+Sítio Mandassaia II|o|999|-7434|-38778
+Manoel Dionízio|a|1819|-10348|-36870
+Mangueiras|o|894|-6021|-39492
+Mandacaru|o|1795|-10136|-37642
+Mandu|o|2147|-9723|-42238
+Manteiga|o|2147|-9593|-42109
+Manga|o|1609|-8726|-39690
+Mangueira|o|745|-3863|-42254
+Sítio Manoel José|o|1027|-5511|-39634
+Mangaba|o|510|-5939|-44594
+Manejo|o|666|-3235|-46304
+Mangueira|o|637|-3951|-44432
+Manga|o|465|-2917|-41887
+Fazenda Mandacaru|o|1908|-10776|-39640
+Mangueiral|o|2854|-15803|-43014
+São Manoel|o|587|-4569|-44572
+Mansões Morumbi|o|5354|-16813|-49091
+Mangueiro|o|302|-589|-52177
+Mandarino|o|2125|-9841|-43294
+Mandiaçu|o|2197|-13533|-43742
+Mangabeira|o|1781|-11108|-37260
+Mangabeira I|o|1781|-11107|-37258
+Mandaçaia|o|2027|-10579|-39777
+Mangabeira|o|2027|-10848|-39775
+Sítio Maniçoba|o|984|-6111|-38643
+Sítio Maniçoba II|o|984|-6109|-38642
+Sítio Maniçoba III|o|984|-6110|-38644
+Manoelzinho|o|2178|-12740|-44763
+Mandigueiro|o|2612|-17639|-42678
+Maniçoba|o|1624|-8284|-37229
+Mangabeirinha|o|660|-3296|-43232
+Manga|o|1419|-6481|-37467
+Assentamento Mandacaru 2|o|1762|-9610|-37950
+Manco|o|2021|-11271|-38301
+Manga|o|2021|-11106|-38114
+Mangabeira|o|2021|-11254|-38153
+Mangueira|o|793|-4074|-42816
+Sítio Mandacaru|o|1899|-9583|-43328
+Sítio Mandacaru 1|o|1639|-7723|-40272
+Sítio Mandacaru 2|o|1639|-7727|-40277
+Sítio Mandacaru 3|o|1639|-7734|-40254
+Sítio Mandacaru 4|o|1639|-7727|-40251
+Assentamento Manoel Rodrigues|o|1496|-8468|-39288
+Mana|o|1999|-12106|-38783
+Manoel Gomes|o|3371|-24752|-48172
+Sítio Manoel Mulato|o|1592|-8116|-35413
+Mangue Seco I|o|988|-2857|-40567
+Mangue Seco II|o|988|-2844|-40551
+Mangue Seco III|o|988|-2839|-40553
+Fazenda Mangueira|o|1934|-12131|-38780
+Mangueira|o|1934|-12131|-38791
+Povoado Manoel Inocenco|o|570|-3554|-45390
+Manuel Dias|o|1043|-4180|-38725
+Loteamento dos Manacás|o|3563|-23911|-47015
+Sítio Mandacaru|o|2206|-9516|-40799
+Mancambira|o|2056|-11491|-41785
+Manoel Alves|o|1001|-7361|-38949
+Fazenda Mandacaru|o|1907|-15478|-41156
+Alto do Mandacaru|o|2144|-10713|-39044
+Vila Manancial|o|2144|-10943|-39184
+Manelão|o|457|-3734|-45952
+Mangueirinha|o|786|-3642|-42480
+Mandacaru|o|2450|-16459|-44006
+Mangueira|o|536|-2803|-43843
+Mangue Grande II|o|1758|-11063|-37557
+São Manoel|o|5106|-20709|-55693
+Chácaras Fazenda Mandongo|o|2397|-20105|-44799
+Mangonga|o|2397|-20124|-44743
+Povoado Mangueira|o|456|-4275|-44497
+Sítio Manitu I|o|1262|-6780|-35587
+Sítio Manitu II|o|1262|-6785|-35595
+Sítio Manoeis|o|1749|-9910|-36894
+Mangabeira da Lagoa|o|2726|-17400|-42568
+Manoel de Matos dos Felipes|o|1331|-7413|-35352
+Mandaú|o|1256|-6964|-35665
+Mangerona|o|2063|-15552|-40447
+Mandacaru|o|2110|-11450|-38291
+Manibu I|o|965|-4829|-37269
+Manibu II|o|965|-4831|-37275
+Sítio Manoel Alexandre|o|935|-6486|-39049
+Fazenda Mangueira|o|2149|-11670|-44956
+Mangabeira|o|1927|-12474|-38977
+Mangueira|o|2114|-14348|-43178
+Sítio Mangueira|o|1038|-5781|-40760
+Mangabeira|o|1941|-11470|-38178
+Fazenda Mandacaru|o|1885|-10359|-43452
+Mangueira|o|721|-5346|-41510
+Manoel dos Santos|o|721|-5237|-41821
+Mangação|o|1430|-7018|-38373
+Manguinhos|o|1617|-8870|-35160
+Comunidade São Manoel|o|164|-3893|-56039
+Mangerona|o|1950|-15659|-40651
+Manga|o|2184|-10833|-41659
+Sítio Mangabinha|o|1259|-7524|-35655
+Sítio Mangabinha 1|o|1259|-7524|-35652
+Sítio Mangabinha 2|o|1259|-7524|-35649
+Fazenda Mandinga|o|2136|-10877|-40115
+Sítio Mandaçaia|o|1623|-7901|-39263
+Mangalô|o|2392|-17709|-41036
+Lagoa do Mandu|o|1858|-11919|-40030
+Manuíno|o|960|-4485|-40579
+Manuíno I|o|960|-4490|-40579
+Mandacaru|o|565|-3706|-44407
+Assentamento Mandacaru 1|o|1453|-7772|-36820
+Assentamento Mandacaru 2|o|1453|-7777|-36828
+Assentamento Mandacaru 3|o|1453|-7786|-36841
+Manga|o|925|-4423|-38905
+Manga I|o|925|-4423|-38905
+Manga II|o|925|-4425|-38908
+Maniçoba|o|2131|-11775|-40632
+Mandaçaia de Baixo|o|1932|-15061|-41987
+Maniçoba|o|1984|-11603|-41907
+Manoel Lopes|o|1032|-5891|-39358
+Manja Léguas|o|2838|-20590|-43401
+Manoel José|o|2838|-20705|-43180
+Manguinha I|o|929|-6670|-39512
+Manguinha II|o|929|-6666|-39513
+Manga|o|993|-4823|-39570
+Mangabeira|o|1777|-11401|-37594
+Maniçoba|o|1921|-11194|-42038
+Mandacaru|o|1965|-9138|-38403
+Fazenda São Manoel|o|4079|-23147|-51461
+Mandrião|o|1789|-10690|-37088
+Sítio Manaia|o|1671|-8962|-35792
+Manacabi|o|113|-2849|-64886
+Mandacaru|o|1677|-9457|-36728
+Povoado Mandiocal|o|511|-3815|-44853
+Mangabas|o|761|-6607|-41806
+Mangueira|o|550|-3920|-44977
+Manoel Ferreira 1|o|1610|-7842|-35906
+Manoel Ferreira 2|o|1610|-7838|-35901
+Manoel Ferreira 3|o|1610|-7837|-35903
+Sítio Manduri 4|o|1610|-7851|-35840
+Sítio Manduri 5|o|1610|-7861|-35837
+Sítio Manduri 6|o|1610|-7851|-35832
+Sítio Manduri 7|o|1610|-7841|-35835
+Sítio Manduri 8|o|1610|-7848|-35839
+Sítio Manduri 9|o|1610|-7859|-35830
+Sítio Manipeba|o|1362|-7232|-35509
+São Manoel|o|2317|-21743|-43103
+São Manoel|o|4061|-24979|-50561
+Fazenda Manopla|o|1549|-7365|-37110
+Mandacaru|o|1843|-11883|-44747
+Mandim|o|1843|-12037|-44706
+Sítio Manecos|o|1326|-7132|-35363
+Sítio Manecos 1|o|1326|-7132|-35355
+Sítio Manecos 2|o|1326|-7134|-35372
+Sítio Manecos 6|o|1326|-7131|-35371
+Mandai|o|540|-5002|-45613
+Sítio Manoel Ferreira|o|1603|-9015|-36692
+Mangabeira|o|1813|-11391|-37592
+Mangabeira III|o|1813|-11391|-37591
+Mangal I|o|2204|-12707|-43409
+Mangal II|o|2204|-12727|-43445
+Mandacaru|o|2225|-11253|-42094
+Mangueira|o|672|-5337|-42321
+Mandacaru|o|2092|-11919|-41640
+Fazenda Mandacaru|o|2156|-14356|-41978
+Mandembo|o|2823|-19985|-45036
+Manuê|o|1727|-9252|-37214
+Manteiga|o|3006|-21057|-44580
+Manoel Pereira|o|827|-6466|-41057
+Sítio Manguape|o|1438|-7086|-35873
+Sítio Manguape 1|o|1438|-7082|-35884
+Mangueiral|o|590|-2580|-44818
+Manoel Gomes|o|1670|-9669|-36593
+Mangueiro|o|2760|-15220|-41720
+Mangueira|o|764|-7490|-41445
+Mangueira|o|1832|-13393|-42127
+Maniçoba dos Nunes|o|1054|-3643|-39249
+Maniçoba dos Ribeiros|o|1054|-3671|-39253
+Alto das Mangueiras|o|1718|-9260|-37980
+Comunidade da Mangueira|o|2817|-15615|-44424
+Mangabeira|o|1818|-10809|-37581
+Mangabeira IV|o|1818|-10806|-37577
+Fazenda Manguaba|o|1709|-9004|-35644
+Mandacaru|o|1875|-14356|-40546
+Manoel Rodrigues|o|2045|-16874|-39913
+Manoel Dias|o|2563|-20579|-43052
+Manga|o|762|-6858|-41777
+Mangueiro|o|2840|-22378|-45577
+Fazenda Mandiroba|o|2195|-14576|-43198
+Fazenda Mandu|o|2195|-14455|-43198
+Fazenda Mangabeira|o|2195|-14650|-42881
+Manuel Antônio|o|2859|-21199|-44105
+Fazenda Mangueira|o|2272|-15906|-41406
+São Manoel|o|2288|-21317|-46897
+Fazenda Manjerona|o|1742|-9232|-35401
+Santa Manoela|o|4912|-29533|-51702
+São Manoel|o|3017|-20828|-43074
+Manduri|o|4041|-25186|-50884
+Manga|o|2048|-13372|-41675
+Mangueira|o|3250|-21351|-41982
+Maniçoba|o|1538|-8561|-36193
+Mangabeira|o|695|-4291|-42175
+Mangueirinha|o|4905|-29759|-53080
+Sítio Manguape|o|1363|-7091|-35898
+Manoel Velho|o|1775|-10191|-37314
+Vila Manoel Dias Branco|o|674|-8524|-43924
+Vila Mangabeira|o|574|-7102|-46272
+Mandaçaia|o|3011|-18798|-42398
+São Manuel|o|724|-4662|-42027
+Sítio Manecos 4|o|1402|-7163|-35261
+Sítio Mandu|o|1243|-7101|-38240
+Mangal|o|2296|-18082|-44136
+Mandembo|o|2251|-20928|-45388
+Mangabeira|o|768|-6150|-42649
+Condomínio Mangueira|o|3756|-20020|-47447
+Comunidade Mangueira|o|5498|-16692|-50154
+Mangueiras|o|2713|-18497|-43015
+Mangabeiras|o|2734|-18538|-44035

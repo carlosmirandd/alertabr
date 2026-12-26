@@ -1,0 +1,173 @@
+Chapada do Rio Vermelho|b|2162|-13005|-38480|20106
+Chatuba|b|3217|-22803|-43438|30512
+Chapada|b|4186|-25076|-50219|21341
+Chã da Jaqueira|b|1696|-9617|-35748|13964
+Chácaras Arcampo|b|3199|-22661|-43272|14352
+Chapada|b|111|-3094|-60031|9668
+Chácaras Rio-Petrópolis|b|3199|-22650|-43308|13583
+Charqueadas|b|4701|-29188|-51220|16310
+Chácaras Tubalina e Quartel|b|3067|-18927|-48319|13756
+Chã de Bebedouro|b|1696|-9619|-35757|8632
+Charitas|b|3222|-22934|-43098|10509
+Chácara Cachoeira|b|5122|-20463|-54578|6869
+Charneca|b|1495|-8292|-35055|10989
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Champagnat|b|4102|-23308|-51187|7584
+Chapéu do Sol|b|4931|-30177|-51160|5547
+Chapadinha|b|882|-4973|-42836|6351
+Charnequinha|b|1495|-8296|-35044|8208
+Chacrinha|b|3224|-22752|-43457|4114
+Chácara do Paraíso|b|3223|-22266|-42514|6150
+Chame-Chame|b|2162|-13004|-38521|2187
+Chã de Tábua|b|1620|-7991|-35032|6009
+Chã do Marinheiro|b|1628|-7846|-35775|7110
+Chácara São Cosme|b|1957|-12265|-38968|2961
+Chácara das Flores|b|4970|-29664|-53822|3915
+Chácara João Ferreira|b|3191|-21766|-41316|3098
+Parque das Chácaras|b|3434|-23668|-46812|3831
+Chácara|b|2315|-19963|-44184|3029
+Chácaras Caxingui|b|3434|-23665|-46808|3496
+Chácara Urbana|b|3560|-23182|-46899|2784
+Champirra|b|3560|-23095|-46866|2437
+Chagas Aguiar|b|93|-4085|-63136|4418
+Chácara São Domingos|b|3609|-21454|-47009|4355
+Chacrinha|b|3209|-22643|-43647|3475
+Chapéu Virado|b|169|-1137|-48453|1309
+Chácaras Madalena|b|2600|-19444|-42579|2040
+Chácara Leonina|b|2309|-19956|-43960|848
+Chácara|b|4819|-29147|-56552|3483
+Chácara dos Pinheiros|b|5219|-15621|-56052|1184
+Chácara dos Poderes|b|5122|-20430|-54523|975
+Chácaras Oliveira|b|2600|-19428|-42573|1546
+Jardim Chácara Dos Pinheiros|b|3352|-22859|-48450|1748
+Chácara Parreiral|b|3166|-20206|-40247|1011
+Chácaras|b|4780|-29256|-51546|2665
+Chácara|b|4746|-29987|-51310|2470
+Chácaras Canaã|b|2558|-18845|-41877|1230
+Chaparral|b|1957|-12280|-38885|887
+Chácara Farani|b|3181|-22464|-43823|1431
+Chác Mandacarú/ Jardim Imperador/Pilar e Ícaro|b|4120|-23377|-51964|851
+Chácara Barros|b|3352|-22868|-48445|1209
+Chácaras Ana Lúcia|b|3434|-23649|-46872|924
+Charneca|b|2315|-20018|-44246|751
+Chácara Imperial|b|5180|-20808|-51744|1101
+Chacrinha|b|3263|-22252|-43726|1308
+Champanhe|b|4780|-29260|-51520|1655
+Chácara Quitão|b|2626|-20084|-44596|1106
+Charrua|b|4663|-30138|-51981|1895
+Chácara Tozzi|b|3352|-22917|-48427|904
+Chalet|b|3181|-22534|-43812|1007
+Chácara do Conde|b|3173|-20331|-40345|550
+Chã do Rocha|d|1576|-7657|-35566
+Chã de Marinho|p|1293|-7197|-35838
+Chã do Meio 1|p|1508|-7870|-35237
+Chã Alegre|p|1585|-7942|-35167
+Chã do Conselho 1|p|1585|-7844|-35128
+Chã do Camará|p|1472|-7626|-35184
+Chã do Esconço I|p|1472|-7617|-35157
+Chã do Esconço II|p|1472|-7597|-35156
+Chã da Prata|p|1743|-9865|-36509
+Chã dos Gatos|p|1584|-7979|-35457
+Chã dos Macacos|p|1345|-7184|-35825
+Chã do Jenipapo|p|1695|-9765|-36532
+Chã do Miranda|p|1695|-9762|-36458
+Chã do Relógio|p|1568|-7519|-35436
+Chã de Panelas 1|p|1519|-8610|-35875
+Chã do Meio|p|1693|-9849|-36517
+Sítio Chã da Pia|p|1256|-6916|-35784
+Sítio Chã do Fojo|p|1747|-9625|-36409
+Chã de Ventena|p|1561|-7877|-35318
+Chã dos Pereira|p|1330|-7209|-35628
+Chã do Esquecido 1|p|1621|-7580|-35525
+Chã de Areia|p|1362|-7299|-35500
+Chá do Brejo|p|1651|-9656|-36328
+Chã Grande 1|p|1529|-7970|-35843
+Chã do Carmo|p|1529|-7976|-35894
+Chã de Areia|p|1384|-7297|-35246
+Chã do Hilário|p|1569|-7706|-35516
+Chã dos Tavares|p|1569|-7661|-35510
+Chã do Rocha|p|1367|-7657|-35566
+Chã do Vento|p|1367|-7565|-35531
+Chã do Beleu|p|1324|-7581|-35762
+Chã do Pavão|p|1645|-7802|-35780
+Chã de Cruz|n|1465|-7900|-35061
+Chã do Damião|p|1314|-6621|-35905
+Chã de Cruz|n|1585|-7905|-35067
+Chã da Imbira|n|1664|-9804|-36275
+Chã dos Negros|q|1584|-8019|-35500
+Chã dos Galdinos|q|1584|-8074|-35448
+Chã da Ponte|n|1693|-9885|-36488
+Chã do Junco|n|1646|-7870|-35944
+Chã de Sapê|n|1551|-7687|-35046
+Sítio Chã|i|1685|-9198|-37757
+Chã 1|q|1287|-7212|-37160
+Chã 2|q|1287|-7218|-37159
+Chã|q|1287|-7218|-37153
+Chã|q|2215|-12274|-38615
+Chã da Jaqueira da Floresta|a|1653|-9562|-36044
+Chã dos Tavares|o|1293|-7322|-35757
+Chá|o|989|-7187|-39359
+Chã de Camila|l|1585|-7931|-35185
+Chã dos Espinhosa|o|1539|-7873|-34940
+Chã do Conselho|o|1465|-7851|-35122
+Chã do Meio 2|o|1508|-7877|-35237
+Chã dos Leões|l|1659|-9660|-36124
+Chá Ribeira|o|3744|-24552|-47847
+Chá de Pitombeira 1|o|1567|-7781|-35423
+Chá de Pitombeira 2|o|1567|-7779|-35427
+Chá de Pitombeira 3|o|1567|-7778|-35423
+Chã / Amaro|o|1492|-8149|-36405
+Chã de Caboclo|o|1488|-7772|-35543
+Chã do Remígio|o|1748|-10016|-36483
+Chá do Lambedor|o|823|-4470|-41475
+Chá do Rodrigo|o|823|-4480|-41483
+Chá dos Barrosos|o|823|-4465|-41500
+Chã do Pai Gonçalo|o|1681|-9695|-36834
+Chã dos Barros|o|1681|-9772|-36873
+Chã de Camara|o|1472|-7622|-35173
+Fazenda Chã da Paula|o|1724|-9599|-36035
+Chã da Erva|o|1698|-8907|-35229
+Sítio Cha de Pedra|o|1532|-8040|-35290
+Chá da Pimenta|o|1584|-7949|-35617
+Chá dos Cocos|o|1584|-8027|-35626
+Sítio Chã do Fogo|o|1647|-7688|-35320
+Chã do Miranda 2|o|1695|-9755|-36455
+Sítio Chã do Arame|o|1695|-9716|-36446
+Sítio Chã do Miranda|o|1695|-9776|-36467
+Chã de Panelas 2|o|1519|-8611|-35886
+Chã de Panelas 3|o|1519|-8612|-35891
+Chá do Brejo|o|1693|-9921|-36442
+Chã da Ponte 2|o|1693|-9889|-36489
+Chã de Pia|o|1256|-6918|-35790
+Sítio Chá de Lima|o|1576|-7671|-35522
+Chã do Cabral|o|1812|-11076|-37517
+Chã de Barra|o|1259|-7589|-35617
+Chã de Barra 2|o|1259|-7602|-35606
+Chã de Castelo|o|1561|-7859|-35287
+Chã de Santana|o|1561|-7874|-35305
+Chã de Pia|o|1398|-6912|-35791
+Sítio Chã dos Pereiras de Baixo|o|1330|-7209|-35620
+Chã do Esquecido 2|o|1621|-7589|-35530
+Lagoa da Chã|o|1518|-8097|-35755
+Sítio Chã de Farias 1|o|1518|-8012|-35674
+Sítio Chã de Farias 2|o|1518|-8013|-35670
+Chá|o|3771|-23526|-45766
+Chã de Lajedo|o|1564|-8642|-35897
+Chã de Panelas 1|o|1564|-8612|-35894
+Chã de Panelas 2|o|1564|-8611|-35880
+Chã de Panelas 3|o|1564|-8613|-35866
+Sítio Chá do Brejo|o|1651|-9657|-36324
+Chã Grande 2|o|1529|-7971|-35851
+Chã Grande de Baixo|o|1529|-7966|-35838
+Chã das Mulatas 1|o|1493|-7712|-35376
+Chã das Mulatas 2|o|1493|-7718|-35378
+Chã de Aldeia|o|1513|-8029|-35250
+Chã de Areia 2|o|1384|-7295|-35238
+Sítio Chã dos Cordeiros|o|1254|-6877|-35669
+Chã de Ingá|o|1341|-7380|-35194
+Sítio Chá de Estiva|o|1461|-7740|-35825
+Bairro do Chá|o|3862|-24032|-47605
+Sítio Chá do Chupadouro|o|1445|-7139|-35662
+Chã dos Bringel|o|781|-4400|-41621
+Chã da Palha|o|1746|-9615|-36391
+Chá do Arroz|o|1601|-7941|-35543

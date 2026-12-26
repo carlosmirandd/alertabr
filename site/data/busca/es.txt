@@ -1,0 +1,60 @@
+Estácio|b|3242|-22917|-43204|23260
+Nova Esperança|b|111|-3084|-60058|19326
+Nova Esperança|b|2162|-12845|-38375|16376
+Estância Velha|b|4685|-29917|-51144|30519
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Conjunto Esperança|b|949|-3814|-38591|12729
+Cidade da Esperança|b|1163|-5826|-35235|18059
+Espírito Santo|b|2239|-14921|-40819|20456
+Nova Esperança|b|1110|-5947|-35278|22993
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Esplanada|b|4701|-29197|-51200|17400
+Estados|b|4020|-25678|-49331|24847
+Espinheiro|b|1596|-8044|-34891|10741
+Estados Unidos|b|3066|-19748|-47915|17594
+Esmeralda|b|3726|-24028|-46522|15184
+Esplanada|b|2309|-19906|-43905|7847
+Esperança|b|3203|-22713|-42827|17328
+Escola Agrícola|b|4347|-26897|-49104|14423
+Estados|b|1337|-7114|-34856|10326
+Esperança|b|2600|-19466|-42575|16414
+Espinheiros|b|4447|-26283|-48779|10579
+Esmeralda|b|3980|-24971|-53510|12734
+Estrela do Oriente|b|2309|-19966|-43988|6595
+Estância|b|1596|-8084|-34930|7408
+Vila Esperança|b|3416|-23901|-46448|16740
+Espinheiros|b|4436|-26903|-48750|11803
+Estreito|b|4398|-27592|-48577|9290
+Estoril|b|2309|-19962|-43961|5577
+Estiva|b|3871|-23019|-45573|11253
+Esperança|b|1990|-14788|-39059|12237
+Jardim dos Estados|b|5316|-15633|-56179|9929
+Estrela Dalva|b|5122|-20425|-54554|6630
+Esplanada|b|882|-5191|-42754|6593
+Estrela|b|4186|-25112|-50172|8566
+Esplanada dos Barreiros|b|3836|-23964|-46404|8644
+Nova Esperança|b|2309|-19900|-43960|4087
+Nova Esperança|b|3211|-22356|-41779|8857
+Espírito Santo|b|4931|-30149|-51217|4953
+Nova Esperança|b|16|-8725|-63887|6606
+Esplanada|b|4377|-27119|-52596|7542
+Nova Esperança|b|5219|-15644|-55964|5246
+Esplanada|b|3434|-23626|-46814|7016
+Estrela do Norte|b|3247|-22821|-43037|4432
+Jardim dos Estados|b|5122|-20459|-54599|4299
+Estuário|b|3809|-23972|-46299|5643
+Estrada Nova|b|4444|-26471|-49127|6759
+Estufa II|b|3888|-23454|-45081|8687
+Parque Estuário|b|3478|-23941|-46293|5787
+Nova Esperança|b|4337|-27030|-48612|7220
+dos Estados|b|138|2842|-60676|4524
+Estrada das Areias|b|4424|-26927|-49234|8501
+Esperança|b|4102|-23349|-51209|4153
+Esperança|b|264|-2448|-54729|4800
+Nova Esperança|b|5079|-29768|-57093|7063
+Escola de Polícia|b|16|-8752|-63840|4235
+Parque Esplanada|b|3191|-21747|-41363|4032
+Nova Esperança|b|3113|-20262|-40394|4452
+Vila Esperança|b|3525|-22422|-46832|7864
+Jardim Esmeralda|b|5309|-14637|-57523|6663
+Bairro dos Estados|b|1501|-8026|-34975|5964

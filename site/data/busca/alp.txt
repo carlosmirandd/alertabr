@@ -1,0 +1,52 @@
+Alphaville|b|3331|-23492|-46855|24597
+Alpes|b|4102|-23284|-51164|10163
+Alpes|b|2309|-19954|-43964|2334
+Vila Alpina|b|3801|-23652|-46543|1997
+Alphaville Graciosa|b|4176|-25401|-49162|2805
+Alpes do Vale|b|4892|-29652|-51127|2142
+Alphaville|b|3049|-19564|-42601|1778
+Alphaville|b|3|-11425|-61423|1602
+Alpino|b|4548|-26238|-49447|1659
+Residencial Alphaville|b|5307|-12533|-55739|869
+Alphaville|b|1757|-10926|-37028|1135
+Alpes de Caieiras|b|3368|-23373|-46677|836
+Alpes Verdes|b|4683|-29381|-50813|941
+Vila Alpina|b|2315|-19975|-44170|381
+Alpha Parque|b|3|-11432|-61426|515
+Jardim Alpino|b|3393|-21162|-48977|380
+Alpes de Bom Jesus|b|3346|-23156|-46440|222
+Alpes|q|4931|-30092|-51194
+Alphaville Dom Pedro|n|3375|-22854|-47018
+Alphaville Dom Pedro 2 e 3|n|3375|-22853|-47011
+Alpargatas|p|893|-3079|-40052
+Alphaville Ribeirão Preto I|n|3754|-21268|-47833
+Alphaville Ribeirão Preto II|n|3754|-21270|-47841
+Alphaville Ribeirão Preto III|n|3754|-21276|-47834
+Alpes Suíços|n|3700|-22757|-47739
+Condomínio Alphaville Bauru|n|3334|-22372|-49048
+Residencial Alphaville|n|3266|-22539|-44041
+Residencial Alphaville Araçatuba|n|3298|-21244|-50408
+Alpes da Castelo|n|3539|-23393|-47219
+Chácaras Alpinas|n|3896|-22974|-46952
+Alpes Residencial|n|3534|-23002|-46803
+Alpes do Cruzeiro/Vista da Mata|n|3534|-23000|-46859
+Alphaville - Lagoa dos Ingleses|n|2763|-20168|-43950
+Alphaville Lagoa dos Ingleses - Residencial Costa Laguna|n|2763|-20185|-43955
+Alphaville|n|2626|-20116|-44601
+Condomínio Alpes de Caieiras|n|3368|-23373|-46677
+Alpes da Cantareira|n|3587|-23416|-46654
+Chácaras Alpes do Tietê|n|3362|-23368|-47130
+Recanto Alpino|n|3761|-23733|-46390
+Alpes de Guararema|n|3474|-23424|-46001
+Alpes do Bom Jesus|n|3346|-23155|-46441
+Condomínio Alpes d'Ouro|n|3346|-23168|-46457
+Condomínio Alpha Residence|o|5569|-15983|-48049
+Parque Alpina|n|3497|-23178|-46110
+Alpes da Castelo I|n|3344|-23246|-48305
+Alpes da Castelo II|n|3344|-23224|-48320
+Condomínio Alphaville|n|4054|-23262|-51880
+Alphaville Santa Rita II|o|2322|-19777|-45303
+Condomínio Nova Alphaville|o|2742|-21220|-46956
+Loteamento Alpina|o|2090|-12975|-41332
+Fazenda Alpina|o|3272|-22934|-49252
+Alpargatas|o|795|-4668|-41674

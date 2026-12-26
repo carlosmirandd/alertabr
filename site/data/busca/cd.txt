@@ -1,0 +1,9 @@
+CDI Jatobá|b|2309|-19999|-44040|1054
+CDHU Engenheiro Orlando Lisboa de Almeida|b|3870|-23347|-47869|1614
+CDHU Oswaldo Del Fiol|b|3870|-23383|-47851|917
+CDHU Dilermando Marques Camargo|b|3532|-24096|-49310|708
+CDHU Alberto Bandoni|b|3532|-24122|-49330|602
+CDHU Ângelo Augusto Ghizzi|b|3532|-24114|-49312|333
+Cdl|b|4451|-27747|-50337|49
+CDHU Osvaldo Del Fiol|n|3870|-23383|-47851
+CDHU Bairro do Cachoeira|n|3790|-23370|-46221

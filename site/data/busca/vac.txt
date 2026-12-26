@@ -1,0 +1,46 @@
+Nova Vacaria|b|5215|-13660|-59798|1947
+Vacacaí|d|4991|-30507|-54308
+Lagoa da Vaca|p|1628|-7860|-35808
+Vacas Mortas|p|1845|-10443|-38269
+Vaca Brava|p|2187|-11445|-40063
+Vacaria|q|182|-2295|-49519
+Vacaria|q|2243|-10676|-42630
+Vacas|p|714|-7560|-43660
+Sítio Vaca Morta|q|1520|-7977|-37610
+Vaca Morta|q|616|-3204|-44397
+Vaca Morta|q|5197|-15113|-56858
+Vaca Morta|i|1507|-8430|-38800
+Vaca Morta|q|1317|-7489|-38271
+Vaca Brava|q|709|-7598|-41797
+Vaca Morta|o|2743|-16396|-43939
+Vacas|o|501|-4874|-43053
+Vacas II|o|501|-4870|-43055
+Vaca Serrada|l|1806|-9987|-37567
+Vaca Morta|o|940|-5025|-40714
+Lagoa da Vaca|o|1929|-11487|-39250
+Sítio Vaca Morta 1|o|1289|-6908|-38461
+Vaca Morta|o|1289|-6915|-38466
+Vaca Morta|o|966|-6221|-38745
+Lagoa da Vaca|o|921|-7501|-38861
+Fazenda Vaca Branca|o|5155|-23069|-53815
+Sítio Vaca|o|894|-6168|-39410
+Vacaria|o|1073|-6824|-39451
+Assentamento Vaca Brava II|l|705|-4381|-42378
+Vacaiquá|o|4742|-31056|-55007
+Lagoa da Vaca|o|2118|-10681|-37966
+Alto das Vacas|o|1806|-9904|-37450
+Vaca Brava|o|1001|-7342|-38865
+Vaca Morta|o|1332|-7353|-38150
+Vaca Morta|o|935|-6590|-38950
+Vaca Morta I|o|935|-6586|-38957
+Vaca Preta|o|1753|-10211|-37120
+Vaca Brava|o|960|-4478|-40582
+Vacas Gordas|o|4591|-28116|-49649
+Vaca Seca|o|2157|-13097|-42309
+Sítio Vaca dos Frades|o|1441|-6954|-36442
+Vaca Morta|o|1901|-13027|-44248
+Vaca Brava I|o|705|-4384|-42364
+Vaca Brava|o|801|-3446|-42082
+Vacaria|o|2784|-16195|-42587
+Vaca Selada|o|2296|-18186|-44369
+Bairro do Vacari|o|3455|-21505|-50570

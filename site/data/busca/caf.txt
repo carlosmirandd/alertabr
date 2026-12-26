@@ -1,0 +1,123 @@
+Cafezal|b|4102|-23368|-51153|12242
+Cafubá|b|3222|-22927|-43073|4538
+Cafifas|b|4819|-29146|-56543|3122
+Cafezinho|b|11|-10897|-61913|1874
+Vila Cafeteira|b|633|-2562|-44194|957
+Cafezal|b|70|-9062|-68662|1287
+Cafezal|b|134|-2529|-57764|1121
+Cafezinho|b|3056|-21697|-45250|596
+Cafelândios|b|5514|-14081|-46371|600
+Cafute|b|971|-4328|-40714|550
+Parque do Café|b|3066|-19774|-47843|101
+Sítio Cafezal|b|3416|-23873|-46420|30
+Café|d|3100|-20870|-41572
+Café da Linha|d|1001|-7294|-39036
+Cafeeiros|d|4001|-23774|-53138
+Vila do Cafe|d|1950|-15627|-40721
+Cafesópolis|d|3366|-21883|-49757
+Café-Mirim|d|3046|-19321|-42007
+Cafezal|d|215|-744|-47674
+Café sem Troco|p|5569|-15934|-47593
+Cafundá Astrogilda|q|3242|-22958|-43487
+Cafundá Astrogilda / Loreto|q|3242|-22971|-43507
+Cafundá Astrogilda / Morro Redondo|q|3242|-22961|-43500
+Café Campestre|p|1039|-4958|-38899
+Cafelândia|p|5416|-15173|-49236
+Cafundão de Baixo|p|2704|-20406|-43285
+Café Torrado|p|212|-2292|-56076
+Cafezinho|p|162|-1111|-46528
+Café Norte|p|5213|-10620|-55423
+Cafelândia|p|2614|-17948|-41759
+Café sem Troco|p|2114|-14253|-43230
+Cafundó|p|2022|-14534|-39597
+Café da Roça|p|410|-10049|-49640
+Cafelândia|q|2034|-11023|-40534
+Cafezais VI|n|3540|-23170|-47091
+Cafezal I|n|3540|-23170|-47081
+Cafezal II|n|3540|-23164|-47080
+Parque dos Cafezais II|n|3540|-23179|-47087
+Parque dos Cafezais IV|n|3540|-23163|-47089
+Parque dos Cafezais VI|n|3540|-23176|-47095
+Cafundó 1|p|1601|-7936|-35565
+Cafurna de Baixo|i|1716|-9389|-36627
+Cafurna de Baixo 2|i|1716|-9401|-36642
+Cafezal|i|5240|-11060|-59244
+Sítio Cafundó 1|q|1487|-9247|-36608
+Sítio Cafundó 2|q|1487|-9258|-36608
+Cafundó|q|3775|-23671|-47657
+Cafarnaum|p|2525|-20774|-42107
+Cafarnaum|i|70|-10363|-69595
+Café da Pedra|p|752|-7301|-40812
+Cafundó dos Crioulos|q|2170|-13272|-44393
+Cafezal|n|1862|-14895|-40653
+Cafeteira|i|460|-5090|-46732
+Café do Vento|p|1376|-7119|-37067
+Cafezal|i|87|-4188|-59189
+Cafarnaum|i|466|-5009|-46077
+Cafezal|i|115|-1428|-57860
+Cafuza|q|643|-2870|-44872
+Cafuzal|q|628|-2977|-44921
+Café Pipira|q|636|-4359|-44652
+Cafarnaum|i|544|-5558|-45655
+Cafelândia|n|3099|-18661|-41000
+Cafundó|q|3090|-16771|-42383
+Cafezal|i|198|-1429|-57885
+dos Cafuzos|q|4448|-26880|-49581
+Vila Cafe|l|216|-5466|-49133
+Vila Cafezal|a|457|-4049|-46193
+Cafarnaunzinho|a|1893|-11692|-41462
+Cafuringa|o|2626|-20029|-44521
+Café Campestre I|o|1039|-4957|-38928
+Café Campestre II|o|1039|-4949|-38877
+Cafundó de dentro|o|1716|-9439|-36532
+Cafundó|o|893|-3115|-40064
+Caffaro|o|3692|-23792|-47440
+Cafundó|o|1494|-8464|-37123
+Cafundó|o|894|-6085|-39527
+Café Gostoso|o|510|-6282|-43985
+Cafe da Rosa|o|2198|-9694|-41195
+Cafusa|o|465|-3058|-41967
+Cafundó|o|1681|-9786|-36779
+Cafelândia|o|2088|-11859|-41221
+Sítio do Café|o|1598|-8462|-35357
+Cafezal|o|570|-3577|-45331
+Cafe Palheta|o|2014|-15263|-40842
+Cafofo de Baixo|o|2622|-20432|-45185
+Cafofo de Cima|o|2622|-20448|-45161
+Assentamento Cafeeira|o|3392|-20911|-51556
+Bairro Cafezal Novo|o|3515|-23913|-49053
+Cafezinho|o|3884|-21412|-51596
+Sítio Cafundó|o|1460|-6464|-38427
+Chácaras Cafezinho|o|2380|-18699|-49578
+Sítio Cafula|o|1357|-7229|-35709
+Cafundó|o|2703|-22324|-45345
+Cafundó I|o|2703|-22325|-45341
+Cafundó II|o|2703|-22325|-45340
+Sítio Cafundó|o|1630|-8384|-36349
+Cafundó do Henrique|o|1564|-8688|-35943
+Cafelândia|o|1866|-11713|-41862
+Cafundó|o|2155|-13710|-41651
+Cafundó|o|814|-5848|-43023
+Cafundó|o|2671|-20872|-43985
+Cafundó|o|936|-3116|-41239
+Café Nacional|o|2965|-19850|-43292
+Café Campinho|o|2366|-21083|-45872
+Cafundó|o|2341|-22520|-46425
+Cafarnaum|o|2816|-22240|-45401
+Cafundó|o|1591|-8202|-36674
+Cafundó|o|1901|-13144|-44269
+Cafundó|o|1022|-4121|-38892
+Cafundó I|o|1022|-4120|-38891
+Cafundó II|o|1022|-4118|-38890
+Cafundó III|o|1022|-4131|-38863
+Café|o|2563|-20627|-42980
+Café dos Motoristas|o|3002|-20233|-45056
+Vila Café|o|1061|-6649|-39715
+Sítio Café do Vento|o|1437|-7196|-35227
+Cafundó|o|2391|-22147|-45646
+Cafundó|o|4637|-29400|-51608
+Cafula e Macedo|o|1399|-6661|-35259
+Cafundó 2|o|1601|-7938|-35559
+Cafundó|o|2296|-18204|-44171
+Alto do Café|o|2721|-20107|-46293
+Cafundó|o|2870|-20734|-43960

@@ -1,0 +1,60 @@
+Cachambi|b|3242|-22890|-43274|39022
+Cachoeirinha|b|111|-3127|-60006|16242
+Cacuia|b|3242|-22822|-43184|10392
+Cachoeira|b|4005|-25354|-49259|11462
+Cachoeirinha|b|2309|-19887|-43947|7580
+Caçote|b|1596|-8101|-34931|8738
+Cachoeira|b|3478|-23980|-46256|14396
+Chácara Cachoeira|b|5122|-20463|-54578|6869
+Cacuia|b|3224|-22733|-43501|7020
+Nova Cachoeirinha|b|2309|-19884|-43955|4057
+Cachoeira do Bom Jesus Leste|b|4398|-27429|-48424|5020
+Caçari|b|138|2851|-60649|4889
+Cachoeira|b|3933|-25588|-49389|7099
+Cacimbas|b|1652|-9761|-36665|4848
+Vila Cachoeira do Vale|b|3049|-19538|-42668|6515
+Cacimbas|b|978|-3492|-39595|5401
+Vila Nova Cachoeirinha I|b|2309|-19884|-43953|1795
+Cachoeira|b|3222|-22910|-43079|2998
+Cachoeira do Bom Jesus|b|4398|-27433|-48438|2732
+Novo Cacoal|b|3|-11425|-61459|3699
+Cachoeira|b|4261|-25593|-49232|2266
+Cachoeira|b|2315|-19964|-44227|2088
+Cacimbas|b|941|-7230|-39427|2999
+Cachoeira dos Mendes|b|3543|-21259|-48299|3672
+Caçador|b|4371|-28444|-48948|4838
+Cacupé|b|4398|-27534|-48524|1494
+Caçaroca|b|3166|-20127|-40303|1333
+Vila Nova Cachoeirinha IV|b|2309|-19884|-43947|514
+Vila Cachoeira|b|1990|-14802|-39141|1080
+Cachimbo|b|1025|-6220|-40705|1724
+Cachoeira da Onça|b|3162|-19041|-40541|1574
+Cachoeira|b|3314|-23081|-46482|519
+Cachoeirinha|b|2810|-18539|-42559|1040
+Cachoeirinha|b|78|-7197|-59876|961
+Caçaroca|b|3113|-20396|-40372|324
+Cachoeira|b|1622|-7980|-38320|494
+Vila Nova Cachoeirinha II|b|2309|-19889|-43956|112
+Caça e Tiro|b|4451|-27840|-50319|250
+Caçador|b|4454|-27235|-49733|705
+Cachoeira|b|1051|-4048|-40870|372
+Caçador|b|4683|-29323|-50789|288
+Cachoeira das Garças|b|5219|-15623|-56042|106
+Cachoeira|b|3903|-23038|-46959|221
+Cachoeira|b|4535|-26980|-50011|492
+Praia da Caçandoca (Pulso e Raposa)|b|3888|-23565|-45222|176
+Caçu|b|3066|-19710|-48001|48
+Cachoeirinha|b|2757|-22117|-45525|216
+Morro Cachoeira|b|3809|-23948|-46360|43
+Cachoeirinha|d|3829|-23474|-46667
+Cachoeiros de Macaé|d|3211|-22376|-42125
+Cachoeira do Mato|d|2214|-17311|-39970
+Cachoeira da Serra|d|158|-8623|-55052
+Cachoeira|d|995|-4070|-38759
+Nova Cáceres|d|5201|-16089|-57286
+Cachoeira do Vale|d|3049|-19532|-42666
+Cachoeira de Santa Cruz|d|3087|-20749|-42781
+Cachoeira do Campo|d|2782|-20348|-43672
+Cachoeira de Emas|d|3706|-21928|-47369
+Cacau Pirêra|d|101|-3167|-60086
+Cachoeira do Brumado|d|2704|-20399|-43277

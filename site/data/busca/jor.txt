@@ -1,0 +1,135 @@
+Jorge Teixeira|b|111|-3028|-59925|133742
+São Jorge|b|111|-3105|-60039|21623
+São Jorge|b|3067|-18959|-48224|29578
+Jordão|b|1596|-8136|-34937|20449
+Jardim Jordão|b|1552|-8146|-34933|27337
+Jordanópolis|b|3811|-23682|-46573|14568
+Cidade São Jorge|b|3801|-23679|-46485|13149
+São Jorge|b|1696|-9617|-35704|12080
+São Jorge|b|4892|-29663|-51098|9802
+Vila São Jorge|b|3836|-23955|-46372|7427
+São Jorge|b|3809|-23949|-46368|6327
+São Jorge II|b|2309|-19943|-43961|3363
+São Jorge|b|3700|-22751|-47693|5659
+São Jorge III|b|2309|-19947|-43964|2661
+São Jorge|b|2315|-20024|-44233|3433
+São Jorge I|b|2309|-19946|-43965|1680
+Jorge Amado|b|2003|-14813|-39312|3223
+São Jorge|b|1770|-11272|-37431|3862
+São Jorge|b|4566|-26746|-53513|3723
+Jorge Teixeira|b|1|-9924|-63043|2147
+São Jorge|b|3209|-22665|-43617|2068
+São Jorge|b|4601|-26869|-52389|2509
+São Jorge|b|102|-3141|-58435|1746
+São Jorge|b|4950|-29991|-52372|2473
+Jordão|b|4046|-25435|-51461|1321
+Jorge Teixeira de Oliveira|b|8|-11538|-61005|2102
+São Jorge|b|4978|-29183|-54852|1594
+São Jorge|b|3230|-22505|-44011|1980
+Jorge Vas Curvo|b|3237|-22466|-44458|997
+São Jorge|b|4415|-27173|-51485|1872
+São Jorge|b|4902|-28307|-53512|1400
+Vila Jorge|b|3393|-21123|-48970|943
+São Jorge|b|4730|-28644|-53627|1196
+Jorge Alves Júnior|b|70|-9073|-68665|1285
+Jorge Arigoni|b|4959|-30262|-54931|1288
+São Jorge|b|4760|-28722|-52843|1222
+Jorge Assis de Oliveira (Asa Branca)|b|3185|-21143|-41667|747
+Jorge de Paula Gouveia|b|2371|-18729|-49197|957
+São Jorge|b|5201|-16076|-57656|404
+Jorge Teixeira|b|5|-13123|-60535|687
+São Jorge|b|4151|-25635|-53341|715
+São Jorge|b|5072|-29090|-53842|617
+São Jorge|b|134|-2536|-57756|609
+São Jorge|b|3263|-22226|-44062|225
+São Jorge|b|4657|-29605|-51934|373
+Alto do Jorge|b|1453|-7675|-36880|258
+Jordão|d|1057|-3668|-40485
+São Jorge|d|5309|-14662|-57945
+Jordanésia|d|3370|-23335|-46836
+São Jorge|d|4264|-25396|-54204
+São Jorge de Tiradentes|d|3156|-19122|-40361
+Jorge Lacerda|d|4390|-26347|-53661
+São Jorge da Barra Seca|d|3172|-18850|-40341
+São Jorge de Oliveira|d|3111|-19980|-41283
+São Jorge|d|5333|-14177|-47813
+Jorge de Baixo|p|1293|-7274|-35809
+Vila Jorge Kalume|p|66|-9941|-67919
+Comunidade São Jorge|p|264|-2640|-54590
+São Jorge|p|5090|-30159|-51037
+Comunidade São Jorge|p|109|-3133|-61129
+Jorrinho|p|2220|-11062|-38838
+Jorge|p|977|-3711|-39624
+São Jorge|p|666|-3271|-46254
+São Jorge|p|2091|-17785|-40162
+São Jorge do Jaboti|p|203|-1280|-47591
+Jordão|p|917|-4352|-38903
+Comunidade São Jorge do Uatumã|p|121|-2068|-59372
+Vila Jorin|p|592|-3652|-45433
+Vila São Jorge|p|1619|-7594|-37319
+São Jorge|p|1861|-13763|-41034
+São Jorge|p|170|-3127|-54974
+São Jorge|q|151|-1707|-48619
+Chácara São Jorge|n|3521|-23698|-46809
+Joroca Grande|q|182|-2095|-49422
+São Jorge|q|3164|-18639|-39922
+São Jorge|q|223|-1885|-48765
+Nova Jordânia|i|129|-4052|-69539
+Residencial São Jorge / Bairro dos Pinheiros|n|3525|-22459|-46825
+São Jorge|i|114|-3722|-57121
+Bairro São Jorge|i|125|-131|-67076
+São Jorge|i|125|-215|-66845
+Jorge|q|1735|-9334|-37264
+Jorokma / Joloimé / Jorokomã|i|157|700|-54540
+Vila Nova Jordânia|i|126|-3461|-68929
+Sítio Jornal|i|5282|-11523|-53475
+Nova Jordânia|i|124|-3364|-69229
+São Jorge|q|3116|-18438|-39930
+Vila São Jorge|i|116|-3688|-58233
+São Jorge|n|3466|-20770|-49232
+São Jorge|i|63|-9478|-72429
+São Jorge|i|5202|-14517|-53061
+Jorge|q|1727|-9332|-37267
+São Jorge|i|5226|-12346|-53330
+Jordão|q|2329|-20269|-44144
+São Jorge|n|4534|-26713|-53379
+Vila São Jorge|a|613|-4086|-45968
+São Jorge da Mulada|o|4701|-28863|-50912
+São Jorge|a|1804|-9693|-37733
+Vila Jorge Bueno da Silva|a|220|-3388|-52720
+São Jorge|a|531|-2053|-45791
+Jordão Lagoa Seca|o|1897|-12540|-38124
+Jordão|l|1062|-6041|-40326
+São Jorge / Vila I|a|507|-5073|-47806
+Comunidade São Jorge|o|5309|-14327|-57959
+Jordão|o|961|-4112|-38521
+Jordão|l|2212|-13573|-39106
+São Jorge|o|1860|-11245|-43209
+Jorge de Cima|o|977|-3700|-39617
+Jorge|o|621|-2729|-44895
+Sítio Novo Jordão|o|1073|-6622|-39229
+Sítio Novo Jordão I|o|1073|-6624|-39229
+Sítio Novo Jordão II|o|1073|-6618|-39229
+Sítio Novo Jordão III|o|1073|-6617|-39227
+Sítio Jorge 1|o|1537|-8520|-37557
+Sítio Jorge 2|o|1537|-8515|-37554
+Sítio Jordão|o|923|-6950|-40366
+Jorge|o|1760|-10795|-37468
+Chácaras São Jorge|o|5324|-16207|-48919
+São Jorge|o|4229|-25772|-53272
+São Jorge|o|1564|-8739|-35928
+Jorge II|o|1788|-10622|-37307
+Jorge|o|3006|-20890|-44451
+Sítio São Jorge|o|2605|-18507|-41241
+Jordão|o|1008|-3401|-40687
+Assentamento Jordão|o|779|-4490|-42573
+Assentamento Jordão II|o|802|-6928|-42774
+Vila do Jorge|o|2542|-18067|-41501
+Jorge de Cima|o|766|-7816|-40978
+Jorge do Simplício|o|2556|-18892|-42521
+Assentamento Jorge de Baixo|o|720|-7808|-40988
+Jorge do Meio|o|720|-7814|-40962
+Fazenda Jorge|o|736|-5642|-42790
+Núcleo Jorge Tibiriçá|o|3408|-22325|-47656
+Vila São Jorge|o|5298|-15151|-57967
+Jorge|o|2884|-20214|-42941

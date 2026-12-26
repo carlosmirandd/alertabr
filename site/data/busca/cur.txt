@@ -1,0 +1,422 @@
+Curicica|b|3242|-22952|-43387|29038
+Curado|b|1552|-8072|-35005|45767
+Curió-Utinga|b|169|-1433|-48420|17413
+Curado|b|1596|-8072|-34959|16559
+Curuzu|b|2162|-12946|-38487|11393
+Vila Curuçá|b|3801|-23644|-46516|13216
+Curió|b|949|-3823|-38477|6517
+Currupira|b|3560|-23116|-46925|6311
+Curicaca|b|934|-3715|-38659|4669
+Curucuto|b|3811|-23872|-46605|1711
+Curador|b|749|-6777|-43017|1848
+Curaxi|b|225|-2001|-54066|1684
+Curujal|b|686|-4242|-42284|996
+Curtume|b|749|-6791|-43008|802
+Curitibanos|b|3353|-22891|-46541|446
+Curicaca|b|1039|-4986|-39033|263
+Curuá Velho|b|194|-1894|-55111|454
+Curral|b|3499|-23869|-45428|293
+Curuzu|b|3203|-22841|-42861|124
+Cursino|d|3829|-23638|-46624
+Vila Curuçá|d|3829|-23494|-46417
+Curral Queimado|d|1590|-9324|-40619
+Curuai|d|264|-2280|-55477
+Curuçambaba|d|182|-2131|-49316
+Curumu|d|178|-876|-50947
+Curral Velho|d|940|-5051|-40710
+Curumim|d|4688|-29626|-49939
+Curral Novo|d|1470|-9024|-37052
+Curva Grande|d|611|-2621|-45460
+Curral Alto|d|4977|-32939|-52768
+Curupira|d|1015|-4533|-38545
+Curatis|d|1060|-4988|-40158
+Curupá|d|3854|-21723|-48581
+Curupá|d|458|-9905|-45935
+Curral Novo de Minas|d|2275|-21411|-43773
+Curimataí|d|2342|-17872|-43958
+Comunidade Curupere Grande|p|151|-1843|-48882
+Vila Curupere|p|223|-2045|-48714
+Curralinho I|p|826|-7016|-41528
+Curral do Meio|p|940|-5008|-40632
+Curimatá|p|1017|-4187|-38533
+Curral Velho|p|1900|-9915|-40651
+Curral da Ponte|p|1900|-10451|-40317
+Sítio Curralinho|p|1452|-6634|-38214
+Curral Velho de Baixo|p|893|-2850|-40084
+Curral Velho de Cima|p|893|-2852|-40076
+Curral Velho|p|1602|-8167|-39197
+Curral Grande|p|1052|-3543|-39168
+Curral Falso|p|2153|-10694|-38576
+Curralinho|p|659|-2985|-42417
+Curucazinho|p|291|-892|-48129
+Curtume|p|1824|-10864|-38118
+Lagoa do Curral|p|1852|-11261|-38970
+Currais|p|686|-4189|-42502
+Curral Falso|p|2086|-10642|-39248
+Curral Velho|p|2086|-10473|-39397
+Curtume|p|999|-7307|-38643
+Curral do Meio|p|1735|-9393|-37237
+Curuperê|p|195|-704|-47851
+Curralinho|p|2079|-12406|-37949
+Curral dos Bois|p|1821|-10859|-37922
+Curralinho de Cima|p|2064|-13301|-42691
+Curralinho|p|2189|-12538|-38506
+Curral Novo|p|1609|-8865|-39928
+Curralinho|p|2905|-16110|-42073
+Lagoa do Curral|p|1908|-10622|-39448
+Curi|p|203|-1238|-47602
+Curralinho|q|303|123|-51113
+do Curiaú|q|303|114|-51057
+Curiaú|q|303|49|-51059
+Curralinho do Pontal|q|303|103|-51096
+Currais|p|1164|-6127|-35199
+Curralinho|p|1743|-9988|-36636
+Curralinho|p|1619|-7505|-37193
+Curral Velho|p|785|-2966|-41593
+Curralinho|p|1804|-9722|-37605
+Curva|p|570|-3552|-45369
+Currais|p|1043|-4354|-38709
+Currais|p|622|-3385|-42504
+Currais|p|689|-4112|-41929
+Curucambaba|p|217|-688|-47430
+Curral do Meio|p|535|-2642|-43695
+Curi|i|264|-2592|-55528
+Curralinho|p|1015|-4647|-38459
+Vila da Curva|p|179|-1733|-48068
+Curral Novo|p|2106|-11170|-38452
+Curato de Santa Catarina|p|3196|-22124|-41816
+Curitiba|p|580|-2555|-45035
+Curralinho|p|2634|-19377|-43789
+Curuçá|p|235|-1512|-47120
+Morro do Curral|p|2200|-12018|-39371
+Curral Novo|q|2044|-9526|-40644
+Curtume|p|927|-4008|-40431
+Curralinho|p|2210|-13509|-42647
+Curicaca|p|1212|-5909|-35792
+Currais Novos|p|1040|-6290|-39164
+Curralinho|p|1909|-10288|-38645
+Curral dos Bois|p|1782|-10507|-36920
+Curralinho|p|1867|-11608|-39143
+Curralinho|p|2140|-11275|-42004
+Curral|p|646|-5470|-47279
+Curimãs|p|916|-2893|-41187
+Curralinho|p|876|-7695|-40735
+Curralinho|p|558|-3339|-42178
+Lagoa do Curral|p|2121|-11839|-39666
+Vila Curral|p|243|-6354|-49204
+Curimataú|p|1384|-7217|-35302
+Curupere|q|151|-1844|-48835
+Curvinha|p|452|-2935|-42182
+Curralinho|p|1882|-12171|-42220
+Curva da Mata do Boi|p|478|-3775|-45305
+Currais|p|964|-5005|-38557
+Currais Novos|p|1137|-6617|-36717
+Cururuquara|n|3795|-23492|-47000
+Curuçá 3|n|3522|-23613|-48159
+Curral de Pedra|p|827|-6125|-40906
+Curralinho|p|827|-6635|-41268
+Curral do Mato|p|2089|-14983|-42355
+Curva da Linha|p|464|-2919|-45650
+Curiquinha dos Negros|q|1531|-8923|-36511
+Curupaiti Irrigação|p|983|-5558|-38490
+Curupati|p|983|-5524|-38474
+Curvelândia|p|663|-5209|-47938
+Curupere|q|168|-1528|-48685
+Curuá / Kuruaya|i|158|-5650|-54520
+Curral Falso|p|1665|-9946|-36711
+Curral|i|21|-11671|-60189
+Curtisal|p|459|-1623|-45994
+Curicaca|p|301|578|-50802
+Lagoa do Curralinho|q|2201|-11725|-38946
+Curral de Baixo|p|766|-7981|-41151
+Curralinhos|p|1300|-7416|-36039
+Curralinho|q|1900|-10207|-40618
+Nova Curanã|i|129|-3735|-69446
+Curuçá Mirim|q|234|-1447|-56632
+Curralinho do Pontal|q|414|-10790|-48577
+Curral de Varas|p|2784|-16280|-42593
+Curuanha|q|1770|-11211|-37506
+Curral Velho|i|1588|-8274|-36777
+Curral de Boi|i|1588|-8323|-36769
+Curupaiti|n|292|-1431|-46474
+Curitiba|q|541|-3402|-44100
+Curupati|q|541|-3196|-44068
+Curupati 2|q|541|-3258|-44103
+Curara|i|112|-5755|-60942
+Curaci / Heerikanani|i|125|1628|-69072
+Curupira Ponta|i|125|-170|-66844
+Curral de Pedra|p|878|-7779|-42449
+Curralinho|q|2153|-10846|-38534
+Curumu|n|232|-1839|-55643
+Curralinho|q|1860|-11221|-43198
+Curva da Formiga|i|662|-3117|-45105
+Curral de Vara 2|q|662|-2966|-45139
+Curral de Vara 3|q|662|-2973|-45129
+Curtume|q|662|-3287|-44982
+Currral de Vara|q|662|-2975|-45139
+Curriã|i|108|-7774|-65690
+Curralinho - Capivara|n|5449|-15753|-49300
+Curralzinho|q|611|-2251|-45100
+Curralinho 2|q|745|-3859|-42228
+Curralinho|q|745|-3850|-42217
+Curimatá|q|608|-2959|-44207
+Curralinho|q|1944|-8819|-39777
+Curupaiti|i|126|-3421|-68992
+Curituba|q|1762|-9641|-37919
+Curralinho|q|1299|-6285|-37611
+Fazenda Curralinho|i|1528|-8554|-38042
+Curralinho|q|5272|-15862|-56668
+Curipi|i|305|3501|-51740
+Curupere|q|190|-1808|-48015
+Curupere II|q|190|-1794|-47973
+Cururu|i|466|-5225|-46207
+Cururu Grande|q|256|-835|-48517
+Cururuzinho|q|256|-844|-48513
+Curralinho|q|1009|-3271|-40124
+Curralinho 1|q|1009|-3260|-40128
+Curralinho 2|q|1009|-3265|-40123
+Curralinho 3|q|1009|-3269|-40125
+Curralinho 4|q|1009|-3271|-40128
+Curralinho 5|q|1009|-3267|-40128
+Curralinho|q|2726|-17125|-42618
+Curral Velho|q|861|-8358|-42257
+Curisco|q|2124|-13144|-41781
+Curral de Varas|q|2124|-13147|-41781
+Curral Novo|q|1885|-10613|-43568
+Curralinho|q|2184|-10872|-41620
+Curuçá|q|453|-2449|-44548
+Curralinha|i|1828|-8675|-39331
+Curral da Pedra|q|1828|-8780|-39257
+Fazenda Curral da Pedra|q|1828|-8632|-39248
+Curralinho|q|1893|-11604|-41538
+Curva|i|5200|-11318|-58331
+Curral de Varas|q|494|-3344|-45049
+Curuca|i|133|-3065|-65186
+Curral de Fora|q|1831|-11703|-38690
+Curva de Ascencio|q|578|-2956|-45025
+Curva da Mangueira|q|578|-3010|-45006
+Curuá|i|123|-213|-65077
+Curva|n|229|-1067|-47373
+Curtume|i|1507|-8292|-38860
+Curral Novo|q|3090|-16797|-42338
+Curva Brilhante|i|75|-3383|-68308
+Curralinho dos Paulas|q|2875|-20917|-44238
+Curva 1|q|590|-2550|-45006
+Curva 2|q|590|-2547|-45002
+Curral Velho|i|1591|-8265|-36779
+Novo Curumim|n|5052|-29621|-49941
+Curva da Galinha|n|3470|-20505|-48916
+Curtume|q|3013|-17663|-42199
+Comunidade Curimatã|i|105|-2058|-66327
+Curralinho|q|2420|-17117|-42606
+Curiquinha|q|1490|-8999|-36506
+Sítio Curica|q|1490|-9002|-36501
+Curiquinha dos Negros|q|1490|-9027|-36568
+Curuá-Una|u|264|-2814|-54297
+dos Currais|a|475|-5487|-45329
+Curtume|q|2646|-17159|-42303
+Lagoa do Curral|q|886|-9294|-42816
+Curral das Vargens|a|1874|-13652|-43336
+Curral Queimado|l|3033|-19333|-44213
+Curuquete|a|108|-9307|-65490
+Cururui I|a|237|-3436|-50338
+Cururui II|a|237|-3445|-50314
+Cururui III|a|237|-3476|-50300
+Cururui IV|a|237|-3476|-50325
+Cururui V|a|237|-3522|-50299
+Curitiba|a|460|-5721|-46624
+Curva da Capelinha|o|3191|-21880|-41272
+Currais Velho|o|1293|-7310|-36037
+Assentamento Curimatã|o|1590|-8893|-40723
+Curral Queimado 1|o|1590|-9250|-40676
+Curral Queimado 2|o|1590|-9262|-40664
+Curral Queimado 3|o|1590|-9262|-40649
+Curral Queimado 4|o|1590|-9241|-40645
+Curral Queimado 5|o|1590|-9228|-40678
+Curral Queimado 6|o|1590|-9199|-40661
+Curral Queimado 7|o|1590|-9141|-40652
+Curralinho|l|1817|-10921|-37291
+Curralinho|o|4261|-25577|-49049
+Curuperé Miri|o|151|-1849|-48838
+Curupezinho|o|151|-1843|-48880
+Fazenda Curitiba|o|2848|-21710|-46518
+Curraleiro|o|2804|-18509|-46628
+Curuçá 1|o|3522|-23611|-48136
+Curuçá 2|o|3522|-23615|-48134
+Curralinho|o|2857|-22283|-45960
+Curralinho|l|1779|-11320|-37796
+Curitibana|o|5555|-16548|-49442
+Currais|o|941|-7280|-39405
+Currais 1|o|941|-7281|-39411
+Cura|o|978|-3309|-39643
+Cura I|o|978|-3303|-39652
+Curralinho|o|978|-3281|-39634
+Curralinho dos Patos|l|985|-4822|-37873
+Curralinho|o|1784|-11003|-37708
+Curral de Varas|o|1969|-14167|-42620
+Curral do Meio|o|1535|-8208|-35508
+Sítio Curuá|o|1477|-7572|-40546
+Curral|o|2231|-13366|-38973
+Curralinho II|o|826|-7041|-41509
+Currais|o|2475|-18477|-44281
+Curralinho|o|506|-3803|-43511
+Currais|o|1483|-8272|-36482
+Curralinho|o|931|-4147|-38364
+Curralinho I|o|931|-4143|-38364
+Curralinho II|o|931|-4139|-38364
+Curralinho III|o|931|-4137|-38372
+Curicaca I|o|156|-2001|-54551
+Curicaca II|o|156|-1993|-54550
+Curimatã I|o|1017|-4181|-38541
+Fazenda Curralinho|o|1883|-14059|-41395
+Curalino|a|853|-7332|-42511
+Curral Velho|o|1452|-6663|-38325
+Curral Velho|o|893|-2833|-40085
+Curral Velho de Cima I|o|893|-2859|-40082
+Curral Velho de Cima II|o|893|-2857|-40083
+Curral Velho de Cima III|o|893|-2861|-40070
+Lagoa do Curral|o|2002|-12632|-40387
+Currais Novos|o|830|-4206|-41891
+Curimã|o|1770|-11233|-37337
+Curimã de Baixo|o|1770|-11234|-37337
+Curimã de Cima|o|1770|-11229|-37356
+Curuanha 1|o|1770|-11223|-37500
+Curral Velho 2|o|1602|-8170|-39200
+Curral Novo|o|1007|-5040|-38472
+Curral Novo II|o|1007|-5052|-38472
+Curral Novo III|o|1007|-5031|-38481
+Curral Velho|o|1007|-5043|-38387
+Assentamento Curralinho|o|1065|-3250|-39390
+Curimã|o|1065|-3264|-39230
+Curralinho|o|1065|-3250|-39390
+Fazenda Curralinho|o|2153|-10879|-38483
+Curralinho da Miriri|o|1440|-6992|-35158
+Curral de Varas|o|2321|-17019|-43782
+Curralinho|o|2585|-20024|-44299
+Curvão|o|621|-2805|-44966
+Currupira|o|3227|-23286|-44652
+Sítio Curral do Meio|o|1735|-9394|-37209
+Alto do Curralinho|o|2243|-10871|-42862
+Currais|o|2243|-10792|-42509
+Curral Novo|o|2243|-10960|-42722
+Curral do Meio|o|2060|-13806|-42019
+Curralinho|o|958|-4161|-40843
+Sítio Curralinho|o|958|-4169|-40846
+Sítio Curralinho I|o|958|-4172|-40844
+Curralinho|o|1795|-10125|-37484
+Curral Velho|o|2064|-13297|-42730
+Curralinho|o|2064|-13292|-42690
+Curralinho de Baixo|o|2064|-13273|-42684
+Curral Velho|o|611|-2222|-45157
+Curral Velho|o|1466|-7694|-37689
+Curral Velho dos Pedros|o|1466|-7707|-37684
+Curral Velho dos Ramos|o|1466|-7731|-37687
+Fazenda Curral Novo|o|1609|-8873|-39925
+Currais|o|872|-9143|-42753
+Currais|o|2170|-13312|-44409
+Curva|o|637|-4064|-44485
+Curral Velho Nacional|o|808|-7093|-42354
+Curralinho|o|2125|-10494|-42602
+Curralinho I|o|1781|-11265|-37271
+Fazenda Curralinho|o|1944|-8663|-39663
+Comunidade Curimatã de Baixo|l|105|-2028|-66295
+Curral Novo|o|984|-6039|-38839
+Curral Novo II|o|984|-6031|-38837
+Currais|o|2178|-13019|-44933
+Curva do Leão|o|1903|-15576|-38981
+Curralzinho|o|2336|-16048|-44397
+Curral Velho|o|2021|-11236|-38234
+Curralinho da Barra|o|985|-4865|-37770
+Curralinho dos Patos I|o|985|-4826|-37874
+Curralinho 2|o|1743|-9986|-36629
+Curicaca I|o|991|-6679|-39056
+Sítio Curralinho|o|991|-6701|-39024
+Currais|o|488|-3770|-43015
+Curral da Igreja|o|467|-3376|-44799
+Vila Curuquer|o|466|-5060|-46154
+Curral Velho|o|2144|-10777|-39108
+Lagoa do Curral|o|1796|-10510|-37337
+Comunidade Curuai|o|118|-5088|-59857
+Curupira Foveira|o|1015|-4572|-38468
+Curupira Foveira I|o|1015|-4567|-38456
+Curupira I|o|1015|-4572|-38468
+Curupira II|o|1015|-4593|-38516
+Curupira III|o|1015|-4530|-38577
+Curupira IV|o|1015|-4522|-38571
+Curupira V|o|1015|-4519|-38566
+Curupira de Baixo|o|1015|-4549|-38514
+Curral Velho|o|2082|-11280|-40619
+Curica|o|1931|-11853|-37633
+Fazenda Curitiba|o|1704|-9064|-35583
+Lagoa do Curimataú|o|1262|-6662|-35529
+Curralinho de Dentro|o|2453|-18411|-44580
+Curralinhos|o|1009|-3263|-40131
+Curicaca|o|935|-6681|-39059
+Curral do Meio|o|1684|-10131|-36607
+Povoado Curitiba|o|580|-2550|-45038
+Curral Velho|o|2116|-13584|-42104
+Sítio Curralinho|o|938|-4316|-38502
+Comunidade Curupati|o|130|-5594|-63314
+Curralinho|o|1753|-10308|-37059
+Curral Novo|o|1941|-11466|-38154
+Curral do Meio|o|1309|-6581|-36075
+Curisco|o|703|-3314|-41913
+Fazenda Cururu|o|2100|-10793|-39427
+Cury Teca|o|164|-4029|-55683
+Cury Timbó|o|164|-4002|-55644
+Curtume|o|1982|-14085|-39640
+Sítio Curral Grande|o|1333|-6770|-35244
+Curralinho|o|1583|-8227|-39737
+Curralinho|o|1808|-11015|-37706
+Curvelo da Conceição|o|2016|-17114|-40219
+Assentamento Currais Novos|o|870|-5654|-42147
+Curralinho das Lages|o|5324|-16149|-48650
+Sítio Curral Novo|o|1697|-9554|-37028
+Curicas|o|525|-5139|-44020
+Sítio Curral Velho|o|1382|-7169|-38062
+Curral de Vara|o|494|-3341|-45050
+Curralinho II|o|1867|-11616|-39152
+Curupira|o|113|-2038|-65199
+Curral Velho|o|761|-6679|-41662
+Curitiba|o|3188|-21519|-42012
+Fazenda Curral|o|1572|-8107|-38869
+Curiaca|o|2559|-16364|-42920
+Curral Falso|o|1992|-12349|-39321
+Curtume|o|2624|-20169|-44412
+Currais|o|1783|-10429|-36790
+Curral Falso|o|2241|-12071|-44004
+Curral Velho|o|2156|-14332|-41999
+Curral Velho|o|627|-6277|-42895
+Curral|o|2964|-19953|-44852
+Curimatã|o|962|-4705|-38773
+Currais I|o|964|-5003|-38563
+Currais II|o|964|-5003|-38563
+Curral do Meio|o|1816|-10712|-36913
+Currupião|o|530|-3434|-46130
+Curralinho|o|2584|-16279|-45037
+Curral Queimado|o|2157|-13045|-42331
+Curralinho|o|2157|-13262|-42035
+Curralinhos|o|2157|-13262|-42035
+Curral Queimado|o|754|-7077|-40576
+Curralinho|o|1794|-10347|-37529
+Curtume|o|1729|-9169|-35311
+Curralinho|o|2879|-15912|-43086
+Curralinho|o|1827|-13308|-41751
+Curral Velho|o|1426|-6939|-38201
+Curral Velho 1|o|1426|-6944|-38193
+Curralinho|o|2925|-18999|-43888
+Curralinho|o|455|-4145|-45374
+Currupira|o|3010|-22782|-45828
+Curral Velho|o|810|-7437|-40861
+Curral Queimado|o|2931|-19228|-43687
+Curral de Baixo|o|1282|-7412|-36373
+Curralinho|o|3564|-23034|-45268
+Assentamento Curral Velho|o|791|-7563|-41213
+Curral Novo|o|710|-8395|-41800
+Curral Velho|o|710|-8357|-41699
+Curralinho|o|3045|-19619|-43682
+Lagoa dos Currais|o|696|-6884|-41324
+Sítio Curimatãs|o|1295|-7844|-36513
+Curralinho|o|1373|-6995|-36280
+Curral Velho|o|1320|-7069|-37796
+Curral|o|2356|-20577|-45142

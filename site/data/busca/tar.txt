@@ -1,0 +1,62 @@
+Tarumã|b|111|-3022|-60054|57733
+Tarumã-Açu|b|111|-2971|-60064|28501
+Tarumã|b|4005|-25427|-49223|7073
+Tarumã|b|5122|-20546|-54675|7420
+Tarumã|b|5090|-30067|-51016|11194
+Alto Tarumã|b|4176|-25412|-49176|12450
+Jardim Tarumã|b|5309|-14601|-57496|9982
+Tarumã|b|3560|-23166|-46869|4852
+Jardim Tarumã (PQ E RES.)|b|4120|-23468|-51928|3760
+Parque Tarcísio Miranda|b|3191|-21782|-41304|2584
+Jardim Tarraf II|b|3393|-21112|-48965|805
+São Tarcísio|b|2558|-18857|-41937|482
+Jardim Tarumã|b|5155|-23054|-54209|624
+Jardim Tarumã|b|4601|-26878|-52428|585
+Tarauacá|b|124|-3106|-67943|586
+Tarumã|b|4760|-28737|-52856|441
+Targino|b|4486|-27504|-50119|204
+Targinos|d|924|-4637|-39244
+Tarilândia|d|10|-10858|-62800
+Tarituba|d|3227|-23043|-44597
+Taruaçu|d|2980|-21604|-42927
+Taruaçu de Minas|d|3046|-19312|-42072
+Tartaruga|d|2083|-12957|-39689
+Sítio do Tará|p|2120|-9604|-38091
+Tareco|p|2088|-11408|-41373
+Jardim Tarantela|n|3560|-23154|-46809
+Tará Velho|p|1643|-8674|-36809
+Tararanga|p|2129|-13737|-39393
+Taratarafo|i|234|2279|-55953
+Taracuá|i|112|-5608|-60785
+Comunidade Tarumã|i|125|1300|-68611
+Taracuá|i|125|127|-68544
+Tarakware|i|232|-204|-55817
+Tarumã|i|4328|-26467|-48745
+Tarumã Mirim|i|4328|-26445|-48705
+do Taruá|i|108|-7234|-64731
+Tarumã|i|460|-5338|-46652
+Tartaruguinha|i|87|-4191|-59233
+Tarrafa|i|466|-4968|-46052
+Tartarugueiro|q|245|-1199|-48746
+Tarauparú|i|146|4512|-61187
+Tarame|i|145|3831|-59985
+Tarionabi|i|136|3315|-62930
+Taraykary|i|297|1336|-52834
+Taraykaypykwerã|i|297|834|-52608
+Taracuá|i|123|-71|-65127
+Tarumã|n|4509|-27036|-52883
+Tarrafas|o|1535|-8091|-35510
+Tarimba Orobo|o|2231|-13368|-39137
+Tarumã|a|320|-8742|-49370
+Tara|o|883|-4752|-42807
+Tarrachil|o|2040|-9919|-38768
+Tararanga|o|1962|-13737|-39393
+Tararanga|o|1898|-13958|-39307
+Tarumã|o|3515|-23937|-49123
+Fazenda Tartaruga|o|960|-4341|-40460
+Sítio Tarama|o|1335|-6683|-35234
+Tarumam|o|537|-3712|-45049
+Tartarugal Grande|o|309|1397|-50924
+Tarama|o|3463|-21542|-49725
+Tarumã|o|3914|-26093|-49347
+Tarimba|o|2331|-15461|-44728

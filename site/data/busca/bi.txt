@@ -1,0 +1,145 @@
+Bigorrilho|b|4005|-25432|-49298|25590
+Parque Bitaru|b|3836|-23970|-46396|14351
+Bianchi|b|3353|-22935|-46527|8857
+Bivar Olinto|b|1377|-7037|-37303|5790
+Biquinhas|b|2309|-19840|-43942|1688
+Bicanga|b|3166|-20211|-40214|2166
+Biribiri|b|109|-3299|-60614|2666
+Biquinha|b|3263|-22233|-43686|2316
+Bicuíba|b|3255|-22865|-42413|1273
+Biriçá|b|3353|-22976|-46665|754
+Bico da Arara|b|928|-7044|-39273|1343
+Birica do Campo Novo|b|3353|-22940|-46632|551
+Biscaia|b|3175|-23030|-44230|291
+Parque da Bica|b|4925|-31455|-53109|354
+Cidade da Bíblia|b|3175|-23033|-44171|144
+Bica|b|1022|-4148|-38841|357
+Biritiba-Ussu|d|3610|-23639|-46122
+Bilheira|d|1057|-4011|-40042
+Bita|d|1798|-10881|-37183
+Bixopá|d|992|-4988|-38206
+Bizarra|d|1488|-7758|-35484
+Biriricas|d|3119|-20315|-40581
+Bicuíba|d|2872|-20086|-42356
+Bitupitá|d|916|-2894|-41273
+Vila Bitencourt|d|105|-1395|-69426
+Bielândia|d|362|-7485|-47862
+Bituri|d|2645|-20538|-44086
+Biguatinga|d|2993|-21144|-46697
+Nova Bilac|d|4024|-23294|-52398
+Biscaia|p|4186|-25066|-49882
+Bicuda Grande|p|3211|-22374|-42075
+Biquinha|p|3260|-22334|-42941
+Lagoa dos Bitonhos|p|1064|-3656|-41006
+Biribinha|p|1770|-11232|-37409
+Biteua|p|292|-1220|-46215
+Biritiba Ussu 2|n|3610|-23622|-46118
+Birindibinha|p|723|-3556|-41556
+Bitu|p|2890|-15900|-42399
+Bicuíba|p|622|-3286|-42333
+Centro dos Bidórios|p|457|-3864|-45906
+Bica|p|1587|-8527|-36924
+Bispador|p|1910|-11628|-39914
+Biguá|p|2477|-22435|-45327
+Birigui|p|1454|-6549|-35553
+Bituva dos Lúcios|p|4022|-25605|-50500
+Bituva dos Machados|p|4022|-25602|-50447
+Biribeira|n|1946|-12627|-38209
+Bicas|q|1900|-10027|-40896
+Condomínio Bica d'Água|n|3525|-22387|-46845
+Loteamento Bico da Pedra|n|2641|-15877|-43219
+Birrus|q|1673|-10202|-36335
+Bisa Vicente|q|4684|-31443|-52658
+Birrus|q|1748|-9925|-36402
+Bico Torto|i|1084|-5676|-37787
+Bibiano do Assacaia|i|126|-3997|-69255
+Biscot|i|305|3323|-51332
+Biriba|i|210|-6813|-57625
+Big Valley|n|3373|-21249|-47309
+Bica D'água|q|3032|-18320|-43357
+Bica D’água de Cima|q|3032|-18386|-43363
+Bituba|q|453|-2498|-44658
+Biguá / São José|n|3603|-24309|-47509
+Biguazinho|q|3603|-24234|-47535
+Bica|q|595|-3818|-44175
+Bitiuá|q|463|-1628|-45145
+Bito|i|544|-5550|-45629
+Bitiua|q|471|-1727|-45144
+Bica do DER - Chácara 17|o|5569|-15644|-47687
+Bica do DER- Gleba E|o|5569|-15647|-47691
+Chácara Bicuíba|o|5569|-15648|-48092
+Bichu Açu|i|123|-314|-65118
+Biriba|i|7|-12422|-64262
+Biriba|q|1851|-12139|-38159
+Biquinha|q|3090|-16776|-42371
+Biodiesel|n|329|-5604|-47782
+São Bicudo|q|647|-1980|-45142
+Fazenda Bica|q|2112|-12050|-38607
+Bino|q|4953|-27407|-53168
+Biboca|n|2988|-20006|-42712
+Bicuíba|n|2959|-20772|-42300
+Billings Park|o|3811|-23887|-46600
+Bilhar de Tabocas 1|o|1509|-8030|-36133
+Bilhar de Tabocas 2|o|1509|-8023|-36139
+Biribeira|o|1897|-12608|-38146
+Bicuda 2|o|3211|-22381|-42079
+Biriçá do Valado|o|3353|-22991|-46660
+Biscoito Duro|o|3522|-23835|-48208
+Bicudos|o|2857|-22185|-45954
+Bicudos/ Polvilho Três Irmãos|o|2857|-22182|-45948
+Biriricas|o|3105|-19998|-40258
+Bica 2|l|1587|-8517|-36927
+Sítio Bituri 1|o|1483|-8277|-36434
+Sítio Bituri 2|o|1483|-8269|-36435
+Comunidade Bibiana|o|131|-3542|-64366
+Biriricas|o|3170|-20312|-40581
+Bico de Pedra|o|2782|-20456|-43611
+Vila Bico de Pedra|o|2782|-20456|-43611
+Biriba 1|o|1770|-11233|-37409
+Bico Peba|o|1585|-7959|-35106
+Bicas|o|2851|-20512|-42951
+Biribiri|o|2483|-18144|-43620
+Biriricas de Baixo|o|3119|-20374|-40592
+Biriba|o|2135|-12345|-38211
+Bica|o|488|-3969|-43159
+Lagoa dos Bichos|o|1804|-9992|-37693
+Bilheira|o|963|-3925|-40852
+Bicuíba|o|2310|-19298|-42506
+Bica de Cima|o|1587|-8510|-36934
+Bico de Ferro|o|563|-3142|-44980
+Bico Duro|o|2114|-14365|-43201
+Biquinha|o|2722|-16334|-41398
+Bico da Arara|o|979|-4630|-38921
+Bico da Arara I|o|979|-4631|-38929
+Bico da Arara II|o|979|-4623|-38919
+Bico de Arara|o|979|-4628|-38930
+Centro dos Bispos|o|596|-4780|-44870
+Biriba|o|1782|-10548|-36818
+Bica|o|2217|-13546|-39459
+Biquinha|o|2050|-14165|-42032
+Binga|o|1992|-12383|-39244
+Bittencurt|o|2155|-13442|-41839
+Alto dos Bidas|o|485|-4350|-44953
+Alto dos Bilocas|o|485|-4339|-44946
+Vila Biuca|o|3064|-16286|-44730
+Bicho|o|1832|-13334|-41945
+Bico|o|649|-6336|-44190
+Fazenda Biofabrica|o|1854|-15254|-39379
+Birreira|o|2236|-12970|-39435
+Vila Bicudo|o|4366|-26407|-53155
+Bicas|o|2477|-22551|-45314
+Biguá 2|o|2477|-22447|-45344
+Bicaro|o|2104|-13020|-40090
+Bicho de Baixo|o|2048|-13533|-41621
+Bicho de Cima|o|2048|-13505|-41651
+Bicho do Meio|o|2048|-13511|-41647
+Povoado Bie|o|610|-5539|-44500
+Biribeira|o|2103|-13884|-39520
+Bituva das Campinas|o|4022|-25561|-50508
+Bituva dos Lúcio|o|4022|-25586|-50489
+Bittencourt|o|2957|-20779|-44978
+Bica da Serra|o|1886|-14979|-40497
+Lagoa dos Bichos|o|1780|-10074|-37092
+Loteamento do Bigode|o|5403|-17386|-49652
+Bica Grande|o|2852|-16707|-45002
+Bicuíba|o|2615|-19485|-43349

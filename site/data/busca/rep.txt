@@ -1,0 +1,50 @@
+Represa|b|3823|-20803|-49311|46995
+Jardim Nova República|b|3416|-23920|-46427|14053
+Jardim Nova República|b|3247|-22851|-43005|6563
+Nova República|b|264|-2468|-54719|7042
+Represa|b|3753|-23751|-46439|7249
+República|b|3174|-20270|-40293|3205
+Parque Represa Billings III|b|3801|-23772|-46466|1432
+Parque da Represa|b|3677|-22770|-47194|2242
+Represa|b|2663|-21631|-43381|876
+Nova República|b|90|-4869|-66897|2189
+Parque Represa Billings II|b|3801|-23757|-46464|443
+Represa|b|3181|-22470|-43814|741
+República|d|3829|-23543|-46642
+Repartimento|d|114|-3898|-57504
+Nova Represa|d|2136
+Repartição|d|942|-4396|-40802
+Jardim Represa|n|3829|-23867|-46664
+Comunidade Repartimento|p|112|-5510|-60992
+Repartimento|p|232|-1645|-55609
+Repartimento|p|163|-2236|-47534
+Bairro da Represa|p|3630|-23145|-46358
+Represa Usina|n|3314|-23079|-46638
+Represa|p|1901|-13074|-44141
+Núcleo Represa|n|3684|-22818|-46865
+Represa Laranja Doce|n|3595|-22240|-51154
+Represa do Broa|n|3357|-22185|-47917
+Represa|i|445|-6209|-47453
+República|i|61|-7428|-73466
+Represa|q|2136|-11005|-40099
+Repouso|i|145|3938|-60366
+Novo Repouso|i|68|-9114|-69854
+Loteamento Represa Azul|n|3741|-23310|-45584
+República BIN|l|4010|-25705|-53099
+Represa dos Moinhos|o|2973|-21232|-44273
+Represa|o|1883|-14075|-41993
+Fazenda Represa|o|1496|-8247|-39339
+Represa|o|1496|-8242|-39334
+Represa|o|2254|-19494|-41122
+Comunidade Repartimento|o|118|-5823|-60537
+Nova República|o|588|-2981|-45346
+Sítio Republicano|o|1474|-8324|-35535
+Repartição I|o|942|-4379|-40780
+Repartição II|o|942|-4361|-40774
+Vila Represa|o|3667|-23548|-45515
+Represo|o|2210|-13493|-42519
+Represa do Sobradinho|o|4273|-24212|-49483
+Repartição|o|1559|-8699|-36373
+Repartição|o|1490|-8961|-36516
+Repartição do Meio|o|1490|-8971|-36486
+Represa de Miranda|o|2593|-18924|-47997

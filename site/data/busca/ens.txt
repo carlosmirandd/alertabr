@@ -1,0 +1,56 @@
+Enseada|b|3478|-23981|-46239|17372
+Enseada dos Corais|b|1495|-8317|-34958|6608
+Enseada do Suá|b|3174|-20313|-40292|3465
+Enseada de Jacaraípe|b|3166|-20111|-40182|2390
+Enseada De Serrambi|b|1543|-8562|-35026|3429
+Enseada|b|3833|-23727|-45422|2206
+da Enseada|b|4553|-26227|-48505|2453
+Enseada|b|3888|-23491|-45091|748
+Enseada|b|3175|-22987|-44315|486
+Enseada das Estrelas|b|3175|-23115|-44207|481
+Enseada Azul|b|3125|-20730|-40530|421
+Enseada das Palmas|b|3175|-23148|-44137|119
+Enseada do Sítio Forte|b|3175|-23130|-44279|100
+Enseadinha|b|1543|-8548|-35009|99
+Enseada de Brito|d|4491|-27779|-48634
+Enseada do Amorim|i|264|-2801|-55203
+Enseada do Amorim I|i|264|-2806|-55199
+Comunidade Enseada|p|104|-2766|-58070
+Enseada Paraguaçu|q|2075|-12867|-38827
+Enseada Piraju|n|3701|-23129|-49445
+Enseada|n|3498|-24693|-47530
+Enseada das Garças|n|3231|-22580|-43845
+Enseada Santa Madalena - Gleba I|n|3516|-23279|-49022
+Enseada Santa Madalena - Gleba II e III|n|3516|-23289|-49011
+Enseada Grande|q|563|-3130|-44957
+Enseada dos Nogueiras|q|580|-2658|-44887
+Enseada Azul|n|3669|-23315|-48982
+Enseada de Freitas|q|643|-2911|-44853
+Enseada de Sodré|q|643|-2900|-44869
+Enseada dos Melônios|q|643|-2873|-44880
+Enseada dos Pintos|q|643|-2857|-44874
+Enseada de Freitas 1|q|643|-2913|-44851
+Enseada dos Bezerras|q|628|-2918|-44779
+Enseada dos Silva|q|628|-3001|-44826
+Enseada Grande 1|q|494|-3355|-45251
+Enseada Grande 2|q|494|-3362|-45246
+Enseada Azul|n|2545|-20288|-49177
+Enseada Azul II|n|2545|-20287|-49168
+Jardim Enseada|n|3783|-22132|-47470
+Condomínio Enseada da Fronteira|n|3756|-20059|-47447
+Enseada Três Rios|l|5110|-20018|-51042
+Enseada da Mata|o|2683|-21483|-42676
+Enseada|o|255|-685|-47331
+Enseada dos Lagos|o|2426|-20336|-44701
+Enseada do Engenho 1|o|467|-3535|-44705
+Enseada do Engenho 2|o|467|-3538|-44702
+Enseada do Jacareí|o|3699|-23009|-46370
+Enseada Grande|o|461|-3205|-44566
+Enseada da Mata|o|563|-3116|-45024
+Enseada dos Bezerras II|o|628|-2919|-44782
+Enseada dos Bezerros|o|628|-2919|-44789
+Enseada Azul III|o|2545|-20286|-49163
+Enseada|o|756|-9934|-45104
+Enseada Funda|o|493|-2872|-44787
+Enseada da Mata|o|4196|-22922|-50968
+Loteamento Enseada dos Coqueiros|o|3598|-21256|-49561

@@ -1,0 +1,148 @@
+Rocinha|b|3242|-22989|-43249|72154
+Rocha Miranda|b|3242|-22850|-43347|36360
+Rocha|b|3242|-22900|-43249|14627
+Rochdale|b|3654|-23514|-46779|25259
+Rocha|b|3247|-22834|-43041|19529
+Roça Grande|b|3990|-25340|-49225|18799
+Rocas|b|1163|-5774|-35200|8367
+Rocha Sobrinho|b|3217|-22783|-43407|9230
+Roçado|b|4559|-27594|-48624|6056
+Rocio Grande|b|4553|-26277|-48643|4269
+Rocio Pequeno|b|4553|-26243|-48623|3405
+Roça Grande|b|4422|-28316|-48724|1833
+Rocinha|b|112|-5801|-61296|1466
+Rocha|b|4730|-28629|-53605|985
+Roça do Povo|b|2003|-14830|-39364|440
+Rocio|b|4164|-25506|-48533|192
+Rochedinho|d|5122|-20242|-54790
+Rocha Cavalcante|d|1750|-9099|-36076
+Roças Novas|d|2352|-19761|-43634
+Roça Grande|d|2980|-21578|-42982
+Roçado|d|584|-6631|-44272
+Roças Novas dos Bandeirantes|d|2311|-20429|-44113
+Roça da Estância|d|4845|-29246|-50018
+Roça do Brejo|p|2475|-18338|-44314
+Roçadinho|p|1588|-8310|-36641
+Roça de Cima|p|1953|-10580|-39011
+Roça Grande|p|613|-3941|-45701
+Roça de Dentro|p|1852|-11127|-39230
+Roça Comprida|p|177|-3521|-49555
+Roçado|n|1590|-9455|-40588
+Roça Grande|p|457|-3880|-46200
+Roça Velha|p|615|-3408|-42759
+Roça de Dentro|p|1506|-7738|-37722
+Roça Grande|p|1250|-6923|-38393
+Rocinha|p|2207|-12041|-41635
+Roçadinho|p|1921|-11140|-42068
+Sítio Rocha Velha|p|951|-3736|-40874
+Lagoa do Roçado|p|1791|-10078|-37469
+Roçadinho|p|1682|-8950|-35953
+Roçadinho|p|2202|-11374|-40318
+Rocha Leão|n|3241|-22426|-42007
+Roçadinho|p|1690|-9963|-36048
+Rocinha|n|3475|-22922|-45084
+Rochedinho|p|5146|-20225|-54590
+Roça Grande|n|1905|-12720|-38523
+Roça Velhas|p|1500|-8081|-38039
+Lagoa da Rocha|q|1892|-14058|-42482
+Roçado de Boa Vista|q|2243|-10489|-42560
+Rocinha|q|2060|-13587|-41942
+Lagoa da Roça|q|1908|-10761|-39510
+Dos Rochas|p|2524|-21474|-45831
+Roça de Baixo|q|513|-1834|-44677
+Rochedinho|n|5505|-17386|-49231
+Roçado - Koiupanká|i|1685|-9216|-37757
+Lagoa do Rocha|q|2050|-14040|-42283
+Roça Grande|q|1863|-12227|-42006
+Roçado|i|123|-1270|-66190
+Fazenda Roca Velha|i|1507|-8391|-38827
+Roça Grande|q|2312|-16937|-42419
+Roça Grande 2|q|2312|-16934|-42459
+Roça Grande 3|q|2312|-16922|-42404
+Lagoa Roçada 1|l|1509|-8051|-35990
+Roça|i|444|-9483|-48283
+Roça Nova|q|1317|-7398|-38298
+Roça Velha|q|1292|-7926|-36777
+Roça Velha e Rua Preta|q|1292|-7924|-36776
+Vila Rocha|n|5094|-28123|-52089
+Lagoa Roçada 2|o|1509|-8046|-35992
+Rocadinho|o|2239|-14837|-41022
+Rocinha|o|264|-2471|-54824
+Roça Velha|o|4261|-25702|-49104
+Rocas Velha|o|1495|-8224|-35041
+Roca Velha|o|3933|-25505|-49424
+Roça Nova|o|4181|-25469|-49038
+Roça Grande|o|2698|-20216|-42017
+Rocha Eterna|o|1946|-12539|-38351
+Lagoa da Roca|o|1900|-10494|-40428
+Roca de Baixo|o|1953|-10574|-39013
+Roca de Dentro|o|1953|-10579|-38972
+Rocado do Rio Verde|o|2243|-10388|-42356
+Roça Grande|o|1821|-10718|-37895
+Rochela|o|2271|-22116|-46590
+Fazenda Rocheira|o|1748|-9947|-36322
+Roça dos Pereiras|o|823|-4442|-41529
+Rochelândia|o|5420|-18056|-49607
+Rocinha|o|1991|-11881|-38341
+Rochedo|o|793|-4360|-42800
+Rocadinho|o|1511|-8656|-35758
+Morro dos Rochas|o|1048|-3318|-40164
+Sítio do Rocha|o|1059|-5363|-38099
+Rocinha|o|2426|-20416|-44716
+Rocinha|o|1496|-8224|-39355
+Roça Velha|o|2515|-14679|-43292
+Roca Velha|o|1999|-12113|-38693
+Rocinha|o|1999|-11969|-38806
+Lagoa da Roça|o|1804|-9999|-37708
+Fazenda Rocado|o|1934|-12207|-38732
+Roca Nova|o|2118|-10659|-37909
+Roca de Dentro|o|2118|-10703|-37900
+Roca de Dentro da Lagoa Preta|o|2118|-10648|-37907
+Lagoa do Rocha|o|1907|-15385|-41448
+Rocadinho|o|1998|-12343|-41594
+Roça de Dentro|o|2978|-15204|-41868
+Rocadinho|o|3251|-22183|-42936
+Assentamento Rocha Eterna|o|861|-8459|-42208
+Rocinha|o|2163|-11888|-38972
+Roca de Baixo|o|2216|-11446|-38900
+Rocinha|o|2216|-11499|-38993
+Rochedo|o|2722|-16423|-41489
+Roçado|o|2738|-15240|-43105
+Roça Grande|o|2599|-19792|-41721
+Roça de Dentro 2|o|1506|-7735|-37717
+Sítio Rocha|o|3562|-24154|-47753
+Rocinha|o|1909|-9913|-39076
+Rocha|o|3984|-24708|-49138
+Bairro da Rocinha|o|3476|-23432|-48090
+Rocha Lima|o|546|-5078|-44772
+Comunidade Roca|o|88|-2875|-61847
+Bairro da Roça|o|2339|-22508|-45675
+Roca Velha|o|1857|-12423|-44590
+Lagoa da Roca|o|1880|-13114|-39861
+Rocinha|o|2349|-22422|-45876
+Rocas Velha|o|1882|-12133|-42277
+Rochas|o|2438|-22422|-45814
+Rocinha|o|2816|-22214|-45455
+Roca Grande|o|1973|-14340|-42381
+Rochedo|o|1022|-4155|-38875
+Rocinha|o|1644|-7903|-38956
+Roças Nova de Cima|o|2311|-20431|-44135
+Roças Novas de Baixo|o|2311|-20436|-44119
+Rochedo|o|2779|-20549|-42208
+Fazenda Roca de Cima|o|2048|-13507|-41567
+Roçado|o|2048|-13665|-41449
+Sítio Rocinha|o|900|-6779|-40009
+Roça do Mato|o|2745|-15325|-42474
+Rocão|o|3681|-22747|-46491
+Roca Nova|o|667|-8196|-41070
+Rocinha|o|2574|-22037|-45485
+Roçado|o|840|-7745|-43156
+Rocinha|o|2305|-20303|-43125
+Rocinha|o|4579|-28808|-49901
+Rochedo|o|2556|-18839|-42484
+Rocinha|o|2269|-18746|-43445
+Roça de Milho|o|811|-7889|-42236
+Roça Velha|o|878|-7884|-42466
+Sítio Roça Nova|o|1346|-6551|-38185
+Rocinha|o|1819|-10293|-36837
+Roça Velha|o|680|-7240|-41482

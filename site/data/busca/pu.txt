@@ -1,0 +1,110 @@
+Puraquequara|b|111|-3047|-59856|9182
+Putiú|b|1039|-4982|-39021|2523
+Putiú|b|917|-4334|-38867|2154
+Pura Amaral|b|4925|-31456|-53115|530
+Vila PUC|b|2309|-19920|-43995|72
+Praia do Puruba|b|3888|-23360|-44950|86
+Puruba|b|3888|-23344|-44929|86
+Putiri|b|3105|-19904|-40100|82
+Pulador|d|4910|-28289|-52566
+Pureza|d|3246|-21589|-41843
+Pulinópolis|d|4108|-23299|-52021
+Purupuru|d|91|-3389|-59717
+Purilândia|d|3232|-20930|-41956
+Pulador|d|5077|-28796|-52038
+Putiri|p|3166|-20050|-40306
+Pururuca|p|1784|-10875|-37781
+Puxadeira|p|1900|-10409|-40339
+Puba|p|2158|-11561|-37943
+Pukatiokrai|i|240|-6500|-50498
+Comunidade Punã|p|133|-3030|-65047
+Puraqueu|p|537|-3588|-45033
+Punaú|p|1172|-5407|-35454
+Puca|p|534|-2059|-44528
+Puris|i|2304|-21291|-43982
+Puraquê|q|508|-4688|-43971
+Pulga|p|543|-5815|-44203
+Praia do Pulso|n|3888|-23557|-45222
+Puris|n|3492|-23682|-47176
+Puranguete|i|284|-2298|-48339
+Purho Miti / Pirho Miti|i|234|-582|-56798
+Pulgão|q|541|-3326|-44301
+Sitio Puranga|i|125|-39|-67180
+Pupruruni Hemba|i|232|-222|-56015
+Pururuty|i|232|-110|-55984
+Pumas|n|3377|-22676|-45594
+Pução|q|661|-3513|-43994
+Pupunha|i|15|-11531|-60446
+Pupunha|i|59|-8099|-70355
+Pução|q|233|-2762|-49810
+Pururé|i|157|587|-54208
+Alto Pucuruí|q|202|-1410|-51645
+Balneário Público Municipal|n|3740|-22320|-50972
+Puris|q|2700|-18577|-41147
+Pueira|i|100|-6820|-70796
+Pukamei|i|279|-3849|-51684
+Purupuru|i|141|1747|-62287
+Comunidade do Pupunha|i|130|-5269|-62911
+Puris / Calindó|q|2697|-14589|-44113
+Puraquequarinha|q|235|-1481|-47179
+Purificação|q|2810|-18548|-42451
+Puxinana|q|1697|-9459|-37016
+Puxinana 2|q|1697|-9470|-36998
+Putirí|i|113|-2784|-64866
+Pukima Beira|i|123|741|-65093
+Pukima Cachoeira|i|123|786|-65247
+Balneário Público Municipal|n|3735|-22186|-50574
+Puraque II|i|143|2042|-62355
+Puraque I|i|143|2088|-62358
+Pução|q|603|-3502|-43992
+Pukanu|i|5245|-10984|-51244
+Comunidade do Pupuaí|a|90|-5056|-67151
+Comunidade Pumpunha II|a|84|-3725|-61228
+Purus Comunidade Santa Maria|a|84|-3726|-61243
+Purus Paricatuba|a|84|-4414|-61903
+Purpurema|o|1057|-3750|-40369
+Sítio Pulgas|o|941|-7123|-39536
+Purga|o|1817|-11055|-37180
+Pulador|o|2805|-18842|-46873
+Purão|o|1065|-3379|-39453
+Purão Caras|o|1065|-3359|-39469
+Purão I|o|1065|-3383|-39456
+Purão II|o|1065|-3390|-39448
+Purão III|o|1065|-3383|-39444
+Purão IV|o|1065|-3382|-39461
+Purão IX|o|1065|-3374|-39460
+Purão V|o|1065|-3375|-39446
+Purão VI|o|1065|-3381|-39461
+Purão VII|o|1065|-3377|-39459
+Purão VIII|o|1065|-3376|-39456
+Purão X|o|1065|-3371|-39464
+Comunidade Pupuri|o|108|-7481|-65340
+Pulga de Leite|o|1050|-4730|-39838
+Assentamento Pulsar|o|808|-7015|-42269
+Putiu dos Almeidas|o|917|-4347|-38898
+Puba|o|2178|-13039|-44732
+Pulgas|o|4159|-25446|-49962
+Pua Doia|o|1523|-7365|-39883
+Pucunzal|o|665|-4036|-45358
+Fazenda Purrão|o|1934|-12215|-38722
+Puiu|o|1537|-8614|-37471
+Vila dos Pubas|o|457|-3946|-46195
+Pulgas|o|1764|-10433|-37714
+Pulo do Gato|o|2037|-13172|-39220
+Putiu de Cima|o|925|-4384|-38962
+Putiu do Meio|o|925|-4383|-38954
+Puba|o|2210|-13622|-42483
+Punhadinho|o|3188|-21405|-41901
+Puxi|o|916|-2925|-41202
+Bairro Putenchein|o|3528|-23676|-49527
+Purunã|o|3939|-25454|-49715
+Purrão|o|1880|-13089|-39758
+Purão|o|716|-4440|-41972
+Pulsazeiro|o|803|-5419|-42912
+Puba|o|1901|-13047|-44266
+Pula Pau|o|2412|-17330|-41526
+Puca|o|728|-7302|-42074
+Putumuju|o|2103|-13869|-39549
+Pulga de Leite|o|1370|-7478|-38009
+Assentamento Putinga|o|4361|-26653|-51229
+Putumuju|o|1774|-10703|-36959

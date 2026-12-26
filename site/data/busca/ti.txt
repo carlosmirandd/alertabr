@@ -1,0 +1,474 @@
+Tijuca|b|3242|-22933|-43239|142909
+Tiradentes|b|5122|-20481|-54569|26885
+Tirol|b|1163|-5801|-35200|19566
+Tirol|b|2309|-19989|-44041|11603
+Tijuca|b|5122|-20512|-54663|15443
+Tinguí|b|4005|-25387|-49221|12203
+Tibery|b|3067|-18906|-48245|15213
+Tibiri|b|1416|-7153|-34968|24064
+Vila Tiradentes|b|3249|-22796|-43385|15758
+Tipóia|b|3531|-23482|-46361|16417
+Tinguazinho|b|3224|-22711|-43496|11299
+Tijucal|b|5219|-15633|-56014|12048
+Tiradentes|b|989|-7235|-39293|14193
+Conjunto Timbó|b|994|-3878|-38603|14499
+Timbi|b|1501|-8019|-34992|15240
+Timbaúba|b|989|-7215|-39303|10538
+Tiuma|b|1620|-7983|-35068|12285
+Tifa Martins|b|4444|-26491|-49119|8752
+Tinguá|b|3224|-22626|-43437|4094
+Tiradentes|b|2558|-18889|-41995|6081
+Tindiquera|b|3933|-25576|-49362|4682
+Tiradentes|b|16|-8758|-63847|3091
+Tiro|b|4987|-28649|-55996|6487
+Vila Tibiriçá|b|3801|-23690|-46505|2599
+Tijuca|b|3260|-22418|-42956|3993
+Timbaúva|b|4975|-27855|-54488|5108
+Timbó|b|1465|-7914|-34903|4619
+Tijuquinha|b|1817|-10932|-37131|4313
+Timbu|b|946|-3862|-38435|4689
+Tiradentes|b|3247|-22829|-42974|1981
+Tijuca|b|994|-3840|-38627|3151
+Vila Tiradentes|b|2309|-19898|-43941|1346
+Tião Mineiro|b|239|-2999|-47332|3636
+Timbaubinha|b|1636|-7497|-35321|4269
+Timbaúva|b|4864|-29702|-51480|3587
+Nova Tiuma|b|1620|-7992|-35053|2923
+Tiradentes|b|102|-3138|-58429|2478
+Tijupá Queimado|b|633|-2558|-44175|1759
+Alto da Tijuca|b|4369|-26159|-50394|2691
+Tiradentes|b|3060|-18600|-48687|3177
+Timirim|b|3049|-19551|-42643|2003
+Tibiquari|b|920|-5121|-39722|2215
+Tiberão|b|749|-6782|-43010|2032
+Tiroleza|b|5058|-29993|-50147|2007
+Tiradentes|b|3113|-20353|-40399|968
+Tiradentes|b|2287|-19570|-46936|1441
+Tijuco Preto|b|3560|-23259|-46851|872
+Timbaúba|b|1013|-4724|-40566|1885
+Tiarajú|b|4807|-28403|-53919|1289
+Alto Tiradentes|b|1007|-5106|-38356|1372
+Timotinho|b|3049|-19547|-42654|1201
+Vila Tiradentes|b|2044|-9449|-40496|747
+Lagoa do Tigre Norte|b|1014|-5529|-40786|1273
+Tifa Monos|b|4444|-26463|-49152|544
+Tibolo|b|898|-5523|-38256|1276
+Tinguely|b|3223|-22277|-42520|480
+Lagoa do Tigre Sul|b|1014|-5537|-40789|793
+Tiradentes|b|4966|-28381|-53246|1031
+Vila Tirol|b|2309|-19984|-44035|125
+Timbará|b|4902|-28292|-53483|434
+Nova Tijuca|b|2456|-19511|-42619|313
+Alto Timbó|b|4581|-26627|-50665|697
+Tingidor|b|3434|-23653|-46850|192
+Tinguis|b|669|-5900|-42641|332
+Vila Tietbohl|b|4654|-28672|-50437|364
+Tirol|b|4788|-29392|-50883|178
+Tiradentes|b|4984|-27832|-53777|246
+Tingui|b|3255|-22827|-42598|43
+Tiradentes|b|2630|-18950|-49457|5
+Cidade Tiradentes|d|3829|-23594|-46406
+Tiquaruçu|d|1957|-12080|-38901
+Tibiriçá|d|3334|-22236|-49221
+Tijoca|d|174|-1066|-46743
+Tijuaçu|d|2196|-10624|-40134
+Timbaúba de Nossa Senhora das Dores|d|1045|-4987|-37979
+Tiaraju|d|4991|-30246|-54368
+Tiarajú|b|5058|-30074|-50185
+Timonha|d|954|-3259|-41136
+São Timóteo|d|2060|-13844|-42162
+Tijipió|d|4555|-27365|-48893
+Timorante|d|1523|-7679|-39801
+São Tiago|d|3124|-20723|-41683
+Tibiriçá do Paranapanema|d|3701|-23182|-49382
+Tipi|d|910|-6968|-38826
+Timbaúba dos Marinheiros|d|938|-4354|-38461
+Timbuí|d|3122|-20005|-40412
+Timbó|d|1335|-6664|-35244
+Tipiti|d|2295|-18419|-41234
+Timboteua|d|229|-1036|-47352
+Timbaúva|d|4659|-28550|-55126
+Tiradentes|d|4227|-26126|-53434
+Tipizal|p|264|-2612|-54615
+Tiririca|p|1897|-12535|-38078
+Tijuaçu|q|2162|-12949|-38452
+Tiúba|p|653|-5153|-42874
+Tigre|p|2120|-9483|-38248
+Vila do Timbó|p|109|-3704|-61103
+Timbó|p|1817|-10926|-37211
+Tinharé|p|1817|-11044|-37191
+Tiquireiro|p|593|-2574|-45218
+Tiririca|p|1916|-8772|-41156
+Tia Eva|q|5122|-20425|-54617
+Timbozal|p|292|-1956|-46647
+Tingidor|p|541|-3276|-44064
+Timbó|p|1750|-9190|-36130
+Vila Timborana|p|185|-2318|-47395
+Timbé|p|4578|-27339|-48699
+Tiririca|p|2220|-11013|-38742
+Tijoca|p|162|-1061|-46639
+Tipis|p|894|-6192|-39341
+Tipis I|p|894|-6196|-39332
+TISAC|i|4398|-27612|-48531
+Tinguá|p|3265|-22406|-43612
+Timbó|p|1164|-6082|-35159
+Tirirical|p|483|-3609|-45529
+Timbaúba|p|1299|-6467|-37740
+Vila do Tilheiro|p|91|-3429|-60270
+Tirirical|p|664|-3555|-44920
+Tiriri|p|1898|-13927|-39115
+Tibiri|p|1888|-12537|-38912
+Tigipió|p|904|-4407|-38616
+Lagoa do Timóteo|p|1907|-15212|-41245
+Timbira do Bogea|p|457|-3825|-45933
+Tiningu|q|264|-2598|-54489
+Timbó de Baixo|p|1695|-9774|-36504
+Timbó de Cima|p|1695|-9791|-36502
+Timbaúba|p|1160|-6087|-35362
+Tirol|p|4886|-29392|-51225
+Timbaúba|p|1200|-6375|-35467
+Tigre|p|821|-8191|-41377
+Sítio Tipim|p|1514|-8210|-35486
+Tiros|p|1878|-12791|-42747
+Tinguí|p|1650|-9344|-37892
+Tibaia de São Fernando|n|3813|-21935|-47887
+Timbaúba|p|1250|-6880|-38402
+Tiquara|p|595|-3843|-44290
+Timóteo|p|1937|-10319|-37941
+Tiririca|p|1937|-10246|-37990
+Bairro Tigres|p|3467|-24189|-48626
+Timbaúba|p|1656|-9730|-37135
+Timborinha|p|1887|-12559|-39299
+Tigre|p|3984|-25063|-49123
+Timbaubinha|p|1136|-6360|-37341
+Timbuca|p|1988|-13810|-39056
+Tijuco Preto|n|3353|-22934|-46656
+Tijuco|p|1971|-10642|-38369
+Timbó|p|1799|-10521|-36697
+Titaras|p|831|-3990|-42743
+Tigre 1|q|1531|-8952|-36447
+Timbó|q|1531|-9008|-36391
+Tigre|p|1611|-7465|-37408
+Tiarawete|i|158|-4371|-52651
+Timorante|p|644|-4098|-45279
+Vila de Tibicanga|p|4047|-25341|-48270
+Tijuco Preto|n|3363|-23157|-45711
+Tiririca|p|5347|-15249|-50504
+Tikan - Linha 11|i|3|-11246|-61295
+Tibuna de Baixo|p|2925|-19062|-43964
+Tibiri|p|1737|-10147|-36854
+Tingidor|q|593|-2458|-45212
+Tingidor 2|q|593|-2480|-45222
+Titiu|i|475|-5804|-45380
+Lagoa do Timbó|q|2034|-11259|-40464
+Tijucussu|n|931|-4098|-38222
+Tiririca|q|1017|-4148|-38510
+Tiririca 2|q|1017|-4156|-38505
+Tijuaçu|q|1900|-10495|-40318
+Tiquara|q|1900|-10464|-40547
+Tiririca|i|533|-5862|-45950
+Tiryw|i|533|-5926|-45947
+Tibian|i|93|-4342|-63360
+Tinguins|p|650|-6405|-43458
+Chácara Tia Emília|n|3569|-22553|-48851
+Timorante|p|2300|-15938|-40507
+Sítio Tiago|i|1588|-8236|-36839
+Tiago Montalvo|i|125|-119|-67098
+Assentamento Tiradentes|l|5569|-15913|-47715
+Tiarajú Piraí|i|4328|-26446|-48823
+Tiradentes|p|815|-7020|-41732
+Timbó|q|662|-3076|-45221
+Tico Lipu|i|5111|-20444|-55759
+Tibúrcio|i|71|-8346|-71725
+Timbaúba|i|71|-8277|-71666
+Residencial Timbaubinha|n|1636|-7499|-35327
+Tiririca|i|80|-4037|-59739
+Condomínio Tiradentes|n|2340|-20184|-44132
+Tijuco|n|2340|-20120|-44181
+Timbaúba de Baixo|p|1323|-6414|-36479
+Timbaúba de Cima|p|1323|-6421|-36485
+Loteamento Jardim Timboré|n|3653|-20741|-47874
+Tijuco Preto|n|3119|-20251|-40902
+Tiririca 1 / Tiririca 2|i|460|-4909|-46027
+Tijela|i|59|-9475|-71321
+Tibá|i|2139|-17107|-39228
+Tikuna Campo Alegre|i|126|-3583|-69386
+Tikuna Maguta Santa Ines|i|126|-3630|-69397
+Tikuna Nupune / Vendaval|i|126|-3678|-69441
+Tikuna Otawari|i|126|-3780|-69257
+Tikuna Santa Isabel / Estrada do Santa Inês|i|126|-3612|-69373
+Tikuna Santa Terezinha|i|126|-3466|-69382
+Tikuna São Domingos 2|i|126|-3639|-69410
+Tikuna São Fernandes|i|126|-4140|-69393
+Timbó|q|1952|-11785|-37956
+Tiracambu|i|483|-3871|-46209
+Tibiri|q|589|-3211|-45131
+Tipoca|i|305|3613|-51371
+São Tiago do Iguape|q|1888|-12609|-38959
+Tiquara|i|100|-6997|-71175
+Timbó|q|536|-2703|-43964
+Timbotiua|q|536|-2618|-43847
+São Tiago|n|2978|-15276|-42020
+Timbó|q|1931|-11757|-37770
+Tihiu|i|137|2661|-63717
+Tipolei|i|137|3316|-62963
+Tirei|i|137|2586|-63826
+Tigre|i|146|3545|-60583
+São Tiago|q|2726|-17553|-42307
+Tingui-Botó|i|1678|-9898|-36706
+Tingui-Botó - Local do Oração|i|1678|-9901|-36710
+Novo Tigrão|n|3297|-23433|-47100
+Timbaúba|q|939|-3535|-40590
+Tipitinga|q|260|-1308|-46942
+Tijuco|q|2124|-13125|-41776
+Timbaúba|i|61|-7394|-73346
+Tira Barro|q|2738|-15213|-43112
+Nova Titemã|i|363|-11860|-50663
+Tijuaçu|q|2136|-10864|-40130
+Tiquara|q|453|-2500|-44607
+Timbira|q|453|-2476|-44544
+Ticoça|i|150|4417|-60119
+São Tiago|i|5202|-14425|-52986
+Tireripa|i|5202|-14396|-53039
+Tia Graça|o|5569|-15931|-48232
+Tiririca de Cima|q|1983|-12512|-42066
+Tia Zala|q|1572|-8125|-38733
+Tinguí|n|2205|-10345|-38112
+Timóteo|q|1612|-8827|-35935
+Bairro Tibiriçá|n|3844|-24365|-47936
+Tiririca|i|1507|-8455|-38796
+Tiririca dos Crioulos|q|1507|-8377|-38663
+Tijuca 2|q|590|-2519|-44964
+Tijuca|q|590|-2524|-44971
+Tihinaki 2|i|143|2663|-63153
+Tingui Lunga 2|q|1670|-9581|-36574
+Tingui Lunga|q|1670|-9577|-36582
+Tinga|q|2068|-15662|-40349
+Timbaúba|q|1008|-3529|-40563
+Tira Barro|q|2679|-17789|-44586
+Tio Dô|q|4973|-30958|-53145
+Timbaúva|q|4776|-29946|-53610
+Timbaúva 2|q|4776|-29970|-53594
+Timbaúva 3|q|4776|-29982|-53586
+Timbauba|q|1269|-6069|-37255
+Tinaí|o|635|-2668|-44230
+Tintino Ii|q|746|-9444|-42795
+Tinguá / Garrão|o|3199|-22556|-43281
+Tinguá / Oscar Vidal|o|3199|-22599|-43370
+Tiago Soares|a|1824|-10824|-38043
+Tipity|a|3245|-21290|-41016
+Tibiri|a|1480|-8815|-35220
+Timbaúba|a|637|-4100|-44469
+Tijuco Preto|i|4855|-28304|-52132
+Tiririca|o|2743|-16330|-43860
+Vila Tiradentes|a|220|-3491|-52788
+Tigre|o|2239|-14744|-40833
+Tiradentes/Pico Estreito|a|1089|-4975|-37623
+Morro do Tiagão|l|3888|-23390|-45007
+Tiradentes|a|1355|-7036|-35294
+Fazenda Timbaúba|o|1057|-3775|-40038
+Fazenda Timbaúba Dois|o|1057|-3775|-40038
+Tingui e Gonçalves|a|2205|-10289|-38255
+Tibina|o|1990|-14529|-39072
+Tijucaquara|o|151|-1771|-48846
+Tijuquinha|l|917|-4317|-38897
+Timbaúba|o|978|-3204|-39562
+Timbaúba I|o|978|-3199|-39556
+Tiririca|o|508|-4511|-43857
+Tijuca|o|1817|-10932|-37137
+Timbó I|o|1817|-10942|-37208
+Timbó II|o|1817|-10930|-37224
+Tijuca|o|995|-4001|-38687
+Tijuca I|o|995|-3996|-38687
+Tijuca II|o|995|-3992|-38689
+Sítio Timbaúba|o|967|-6259|-39085
+Timorante|o|1622|-7867|-38457
+Sítio Tipi|l|1695|-9728|-36526
+Titara|o|1535|-8248|-35540
+Sítio Timbaúba|o|1064|-3671|-40984
+Sítio Timbaúba I|o|1064|-3673|-40980
+Tipizal|o|1064|-3721|-40886
+Tigre|o|1041|-4957|-39453
+Tira Barro|o|2201|-11646|-39150
+Sítio Tigre|o|1478|-8437|-36999
+Timbaúba|o|903|-4617|-37754
+Timbaúba I|o|903|-4618|-37751
+Timbaúba II|o|903|-4622|-37749
+Tijuco Preto|o|3706|-21968|-47515
+Timbituba 2|o|1946|-12592|-38187
+Sítio Timbaúba dos Simplícios|o|1045|-4976|-37963
+Timbaúba das Dores|o|1045|-4985|-37967
+Timbaúba das Dores II|o|1045|-4984|-37961
+Timbaúba dos Simplícios|o|1045|-4974|-37947
+Timbaúba dos Simplícios II|o|1045|-4968|-37941
+Fazenda Tibiraba|o|1883|-14354|-41565
+Fazenda Tiririca|o|1929|-11522|-39312
+Timbure|o|2534|-20599|-45441
+Tiburcio|o|1770|-11294|-37382
+Sítio Timbaúba|o|1602|-7803|-39139
+Timbaúba|o|922|-3046|-41069
+Tigre|o|1007|-5073|-38349
+Tigre|o|1062|-5948|-40554
+Tigre|l|993|-4769|-39495
+Tiririca|o|1943|-12665|-39191
+Timbaúba dos Manos|o|1074|-3386|-41108
+Tigipió|o|1065|-3231|-39429
+Tigipió I|o|1065|-3234|-39431
+Tigipió II|o|1065|-3233|-39436
+Tigipió III|o|1065|-3235|-39423
+Timbaúba|o|1065|-3234|-39317
+Timbaúba I|o|1065|-3231|-39319
+Timboré|o|3290|-20689|-51399
+Fazenda Timbó|o|1750|-9187|-36122
+Recanto do Tiago|o|954|-3341|-41057
+Tiaia de Cima|o|954|-3062|-40569
+Tinguis|o|673|-4998|-42466
+Fazenda Tigre|o|2086|-10204|-39461
+Timbaúba|o|1735|-9355|-37233
+Lagoa do Tigre|o|2060|-13937|-42006
+Tingui|o|2060|-13610|-41906
+Tinguis|o|774|-4828|-42476
+Timbaúba|o|958|-4217|-40753
+Timbaúba I|o|958|-4214|-40753
+Timbaúba|o|899|-3139|-39641
+Timbaúba II|o|899|-3136|-39645
+Fazenda Timbó|o|2189|-12432|-38399
+Tinguis|o|745|-3863|-42009
+Povoado Tirirical|o|666|-3253|-45724
+Fazenda Timbó|o|1951|-11969|-38249
+Tingidor|o|608|-3121|-44189
+Timbotiba|o|616|-3073|-44260
+Alto Tijuco Preto|o|3119|-20220|-40941
+Tigre|o|1005|-5878|-39747
+Fazenda Tingui|o|1681|-9735|-36851
+Tingá|o|1781|-10934|-37385
+Tifa do Perreira|o|4555|-27312|-48804
+Tijuco|o|1991|-11917|-38403
+Timbó|o|2178|-12717|-44968
+Timbaúba|o|1024|-3480|-39248
+Titara|o|1743|-9999|-36522
+Sítio Timbaúba|o|1321|-7029|-35886
+Tita|o|513|-1772|-44799
+Sítio Timbaubinha|o|1299|-6394|-37795
+Tiú|o|1059|-5206|-38174
+Timbauna|o|785|-3040|-41568
+Tico Tico|o|3057|-18528|-45202
+Timbuva|o|3371|-24810|-48189
+Fazenda Tijuca|o|2098|-12978|-38970
+Timburuna|o|1541|-8728|-37678
+Tijuco|o|2844|-19558|-44866
+Timbiras II|o|652|-4105|-43801
+Timbiras IV|o|652|-4237|-43765
+Timbira do Eduardo|o|457|-3770|-45923
+Tinguis|o|786|-3660|-42320
+Sítio Tigre|o|923|-6967|-40404
+Sítio Tigre I|o|923|-6965|-40403
+Sítio Tigre II|o|923|-6967|-40400
+Povoado Timbaúba|o|948|-3823|-40195
+Timbiras|o|588|-3120|-45326
+Timbotiua|o|500|-1266|-46082
+Tingui|o|2106|-11279|-38500
+Tiosque|o|2106|-11364|-38536
+Tibau|o|1728|-9090|-35335
+Titara|o|615|-3539|-42586
+Tigres|o|1931|-11942|-37723
+São Tiago|o|1683|-9546|-36671
+Sítio Tipi de Cima|o|910|-6970|-38787
+Fazenda Tigre|o|2971|-15948|-44023
+Timbó|o|304|-689|-51985
+Recanto do Tietê|o|3495|-22513|-48597
+Timbó|o|1581|-8730|-36016
+Tingui|o|2110|-11454|-38468
+Tingui 1|o|2110|-11448|-38468
+Tingui 2|o|2110|-11456|-38469
+Timbaúba|o|1070|-3621|-39448
+Timbaúba dos Monteiros|o|935|-6666|-39035
+Timbó|o|1684|-10086|-36550
+Tigre|o|2163|-11888|-39014
+Tipim 1|o|1514|-8204|-35483
+Tipim 2|o|1514|-8201|-35477
+Timbó|o|1812|-11017|-37412
+Timbaúba|o|1038|-5881|-40770
+Timbaúba I|o|1038|-5889|-40771
+Sítio Tiririca|o|1599|-8652|-35207
+Timbaúba|o|1730|-9995|-36647
+Tiririca|o|2190|-12680|-39193
+Timbaúba|o|947|-6832|-39608
+Timbaúba I|o|947|-6834|-39604
+Timbaúba II|o|947|-6828|-39607
+Centro do Timóteo|o|577|-3974|-45200
+Tibúrcio|o|3431|-23014|-47415
+Tingidor|o|636|-4387|-44607
+Sítio Tigre|o|1453|-7638|-36934
+Tira Teima|o|1006|-5121|-40104
+Tiúba|o|585|-2963|-42604
+Tiririca|o|2199|-12776|-43991
+Tinguir|o|631|-4950|-43557
+Tinede|o|1921|-11182|-42057
+Timbaúba|o|1066|-3645|-39428
+Timbaúba I|o|1066|-3639|-39426
+Morro do Tigre|o|2025|-12717|-39744
+Tiririca|o|1793|-10349|-36603
+Tigre|o|1867|-11603|-39107
+Tigre|o|1460|-6561|-38393
+Sítio Tigre|o|1357|-7174|-35714
+Sítio Tigre 1|o|1357|-7180|-35711
+Tigre|o|1572|-8065|-38773
+Tingui|o|1830|-10673|-38011
+Tipis II|o|772|-3566|-42092
+Tiririca|o|1866|-11911|-41764
+Fazenda Tigre|o|2156|-14294|-42123
+São Tiago|l|1823|-10206|-36870
+Tigre|o|1799|-10598|-36677
+Tijupari|o|1799|-10571|-36646
+Povoado São Tiago|o|485|-4375|-45049
+Timbaúba|o|962|-4898|-38778
+Tião Pereira|o|2841|-21710|-42331
+Timbaúba|o|1019|-4194|-38861
+Timbaúba I|o|1019|-4196|-38861
+Fazenda Tiberina|o|458|-9014|-46215
+Tijuco|o|1773|-9994|-36975
+Timbaúba|o|1773|-10020|-37077
+Tiririca|o|1964|-11489|-42559
+Sítio Timbaúba|o|1713|-9480|-37172
+Timbaúba|o|1033|-4265|-40680
+Centro do Tide|o|530|-3480|-46126
+Tigre|o|402|-12162|-48056
+Tiririca|o|2855|-20700|-43045
+Timbaúba|o|1054|-3650|-39273
+Tinguis|o|551|-6086|-43490
+Sítio Timbó 1|o|1481|-8597|-35833
+Sítio Timbó 2|o|1481|-8597|-35839
+Chácara Tia Eliana|o|2920|-19454|-43109
+Sítio Timbaúba|o|1661|-9442|-37003
+Tira Lixo|o|2901|-16397|-40552
+Tinguis|o|765|-7606|-42942
+Timirim|o|3001|-18066|-42577
+Tiririca|o|2563|-20655|-42990
+Tigre|o|1699|-9240|-37442
+Tira Chapéu|o|3002|-20260|-45107
+Tigre|o|566|-3545|-42638
+Lagoa da Titara|o|805|-4044|-42624
+Morro do Tigre|o|4787|-29843|-50850
+Timbotiua|o|482|-1740|-46234
+Timóteo|o|2298|-19344|-43988
+Sítio Timbaubinha|o|1061|-6637|-39762
+Timbaúbas|o|1061|-6727|-39826
+Timbaúbas 1|o|1061|-6725|-39822
+Timbaúbas 2|o|1061|-6725|-39821
+Timbaúbas 3|o|1061|-6734|-39832
+Timbaúba|o|1368|-6973|-38310
+Tibuna|o|2925|-19086|-43880
+Tiúba|o|711|-7103|-41053
+Tiririca|o|2649|-19142|-43881
+Tigre|o|1409|-6569|-38102
+Timbaúba|o|1409|-6590|-38107
+Tingui|o|775|-5127|-41727
+Tira Couro|o|2951|-21621|-45063
+Assentamento Tição|o|736|-5559|-42790
+Alto do Tingui|o|575|-6601|-43907
+Timirim|o|2705|-18487|-42059
+Tiririca|o|1918|-12350|-44852
+Timbó|o|4754|-28456|-52524
+Tingui|o|680|-7263|-41536
+Vila Tiradentes|o|2350|-18500|-49502

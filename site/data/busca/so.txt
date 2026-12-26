@@ -1,0 +1,583 @@
+Setor Socioeconômico 15|b|3824|-23248|-45901|62190
+Setor Socioeconômico 12|b|3824|-23282|-45888|56532
+Setor Socioeconômico 27|b|3824|-23176|-45785|47193
+Setor Socioeconômico 01|b|3824|-23151|-45912|40909
+Setor Socioeconômico 05|b|3824|-23174|-45844|39506
+Setor Socioeconômico 16|b|3824|-23249|-45919|38549
+Setor Socioeconômico 29|b|3824|-23244|-45827|35828
+Setor Socioeconômico 13|b|3824|-23251|-45886|33184
+Setor Socioeconômico 07|b|3824|-23190|-45812|32782
+Setor Socioeconômico 14|b|3824|-23226|-45887|27804
+Setor Socioeconômico 19|b|3824|-23221|-45934|25467
+Setor Socioeconômico 17|b|3824|-23237|-45928|23647
+Vila Sônia|b|3700|-22666|-47700|27291
+Setor Socioeconômico 04|b|3824|-23190|-45875|21916
+Setor Socioeconômico 09|b|3824|-23212|-45845|21086
+Setor Socioeconômico 06|b|3824|-23147|-45789|20613
+Vila Sônia|b|3726|-23994|-46444|24064
+Setor Socioeconômico 20|b|3824|-23202|-45892|18671
+Setor Socioeconômico 30|b|3824|-23208|-45759|17627
+Setor Socioeconômico 26|b|3824|-23196|-45913|16856
+Setor Socioeconômico 02|b|3824|-23165|-45892|16012
+Setor Socioeconômico 03|b|3824|-23182|-45883|15544
+Setor Socioeconômico 08|b|3824|-23188|-45852|14260
+Setor Socioeconômico 11|b|3824|-23264|-45857|13866
+Souza|b|169|-1416|-48453|11032
+Setor Socioeconômico 18|b|3824|-23187|-45943|13453
+Soledade|b|1754|-10879|-37094|13931
+Setor Socioeconômico 31|b|3824|-23226|-45806|11763
+Sobrinho|b|5122|-20446|-54640|9929
+Parque Soledade|b|934|-3727|-38635|12145
+Solar do Barreiro|b|2309|-20011|-44009|5778
+Soteco|b|3173|-20349|-40306|7770
+Jardim Social|b|4005|-25419|-49235|4902
+Socorro|b|1552|-8109|-34987|5943
+Sol Levante|b|2044|-9435|-40483|8356
+Jardim Sofia|b|4447|-26240|-48841|5739
+Setor Socioeconômico 28|b|3824|-23233|-45875|5447
+Santa Sofia|b|2309|-19950|-43967|2828
+Sobrado|b|1798|-10899|-37113|6249
+Setor Socioeconômico 25|b|3824|-23121|-45872|3718
+Sol Y Mar|b|3211|-22390|-41786|4911
+Residencial Sorriso|b|2804|-18569|-46541|5712
+Sobradinho|b|1957|-12239|-38973|3404
+Soledade|b|1596|-8057|-34890|2081
+Socopó|b|882|-5012|-42759|2427
+Setor Socioeconômico 10|b|3824|-23222|-45865|2560
+Sonho Verde|b|1716|-9431|-36643|5520
+Sossego|b|3203|-22735|-42860|3585
+Sol Nascente|b|4762|-29661|-51159|5658
+Sorocabano|b|3543|-21265|-48324|4426
+Sol Nascente|b|5219|-15586|-56046|2007
+Solemar|b|3726|-24082|-46596|2444
+Solo Sagrado|b|3393|-21141|-48946|3586
+Solimões|b|2309|-19822|-43926|1165
+Vila Social Contra Mocambo|b|1495|-8280|-35026|2670
+Jardim Soto|b|3393|-21151|-48973|3288
+Sobradinho|b|2176|-12972|-39267|3295
+Souza Cruz|b|4358|-27112|-48925|2853
+Parque do Sol|b|3475|-22786|-45187|3012
+Alto do Sol Nascente|b|1575|-7981|-34906|2040
+Sotelândia|b|3113|-20356|-40362|1963
+Residencial Souza Lima|b|3335|-20924|-48463|3318
+Sobreira|b|1466|-7758|-37642|4043
+Souza|b|3607|-20814|-49499|3176
+Setor Socioeconômico 21|b|3824|-22934|-45940|1348
+Solar de Anchieta|b|3166|-20196|-40280|1367
+Socorro|b|989|-7203|-39323|1663
+Vila do Sol|b|2558|-18906|-41963|1609
+Praia dos Sonhos|b|3519|-24193|-46801|2036
+Solon Borges|b|3174|-20261|-40295|1332
+do Sol|b|4424|-26890|-49222|2166
+Sotema|b|3113|-20325|-40366|1253
+Sol Nascente|b|3125|-20655|-40506|1756
+Residencial Sol Nascente|b|5155|-23070|-54190|2435
+Solidariedade|b|3048|-17887|-41509|1710
+Sol Nascente|b|2967|-19323|-46037|2540
+Sossego|b|941|-7245|-39424|1652
+Setor Socioeconômico 17A|b|3824|-23243|-45944|839
+Soma|b|3753|-23709|-46356|1578
+Parque do Sol|b|4974|-30891|-55504|1756
+Recanto do Sol|b|3252|-22810|-42101|1534
+Jardim Soledade|b|3252|-22822|-42088|1398
+Setor Socioeconômico 03A|b|3824|-23183|-45902|696
+Parque do Som|b|4168|-26234|-52652|1396
+Sorgatto|b|4359|-26784|-51029|1475
+Sopotó|b|3202|-22836|-42230|1887
+Vila Sônia|b|3352|-22895|-48455|1045
+Sol Nascente|b|303|98|-51066|680
+Parque do Sol|b|5259|-13837|-56090|1357
+do Sol|b|4730|-28630|-53580|1319
+Sol Nascente|b|4807|-28391|-53899|1131
+Setor Socioeconômico 05A|b|3824|-23156|-45851|536
+Sol Nascente|b|2630|-18982|-49489|1044
+Sobradinho|b|2804|-18587|-46522|877
+Sossêgo|b|4369|-26173|-50401|1234
+Sol Nascente|b|1035|-7534|-39111|1778
+Jardim Social|b|4161|-24269|-53827|1242
+Souzas|b|3353|-22927|-46473|704
+Sol Nascente|b|921|-7485|-38974|1011
+Sociedade Bela Vista|b|3|-11415|-61474|799
+Centro Social Urbano|b|70|-9072|-68661|957
+Sol Nascente|b|121|-2049|-60019|1048
+Sol Nascente|b|1|-9897|-63029|679
+Setor Socioeconômico 01A|b|3824|-23179|-45966|342
+Conjunto Residencial Souza Santos|b|3352|-22896|-48438|557
+Souza Mattos|b|2317|-21721|-43072|1261
+Socorro|b|992|-5164|-38104|728
+Soledade|b|876|-7592|-40813|1177
+Sol Nascente|b|4746|-30015|-51307|783
+Setor Socioeconômico 06A|b|3824|-23127|-45800|262
+Vila do Sol|b|4788|-29425|-50862|693
+Jardim do Sonho|b|3335|-20939|-48483|538
+Da Vila Sônia|b|107|-2745|-66774|707
+Setor Socioeconômico 25A|b|3824|-23126|-45849|219
+Jardim Alto Sol|b|2433|-19931|-48385|655
+Soberbo|b|3260|-22456|-42987|353
+Soledade|b|3989|-26412|-52348|672
+Setor Socioeconômico 02A|b|3824|-23172|-45903|167
+Sol Nascente|b|12|-9421|-61981|468
+Sopasta|b|4576|-27105|-51240|762
+Sol Nascente|b|3988|-23377|-52936|664
+Sobradinho|b|934|-3752|-38639|183
+Sociedade Hípica De Botucatu|b|3352|-22936|-48478|253
+Jardim Solares|b|3202|-22830|-42238|435
+Sol Nascente|b|5234|-11005|-55238|743
+Sol Vermelho|b|2470|-20400|-44337|610
+Solano|b|4873|-28450|-52812|393
+Sóque|b|4576|-27094|-51245|522
+Vila Sônia|b|2449|-21191|-45436|421
+Sol Nascente|b|237|-3836|-50643|232
+Parque do Sol|b|4897|-29898|-50276|199
+Sol Nascente|b|4252|-25829|-52722|197
+Soledade|b|2470|-20395|-44328|114
+Jardim Soletti|b|5260|-14779|-57288|75
+Sobradinho|r|5569|-15650|-47794
+Sobradinho II|r|5569|-15642|-47822
+Sol Nascente/Pôr do Sol|r|5569|-15826|-48138
+Solar|b|2577|-19476|-46547|51
+Sombrio|b|3499|-23892|-45276|20
+Socorro|d|3829|-23666|-46712
+Vila Sônia|d|3829|-23595|-46731
+Souzas|d|3375|-22878|-46965
+Fazenda Souza|d|4701|-29125|-51016
+Souzânia|d|5338|-16183|-49077
+Novo Sobradinho|d|4290|-24627|-53760
+Sorocaba do Sul|d|4346|-27367|-48728
+Sossego|d|4979|-28217|-54229
+Sobrado|d|1916|-9296|-40821
+Socavão|d|3981|-24774|-49702
+Sopa|d|2483|-18224|-43697
+Soledade|d|977|-3642|-39572
+Sodrélia|d|3786|-22958|-49537
+Solidão|d|894|-6056|-39582
+Sonho Azul|d|5249|-15771|-58120
+Senhora do Socorro|d|2435|-19137|-43152
+Souza Ramos|d|4785|-27928|-52124
+Soledade|d|3258|-22181|-42715
+Soares|d|1839|-11308|-41471
+Sobral Pinto|d|2294|-21267|-42901
+Lagoa do Souza|d|1564|-8678|-35957
+Vila Soares|d|901|-3867|-39350
+Socorro|d|1608|-8093|-40507
+Sobreiro|d|3138|-19825|-41111
+Sodrelândia|d|3261|-22137|-42072
+Sossego|d|3243|-21898|-41802
+Sobradinho de Minas|d|3008|-21649|-44898
+Vila Souza|d|5001|-27884|-51588
+Socorro|d|1372|-7350|-37836
+Souza|d|2887|-20189|-44321
+Sobragi|d|2308|-21966|-43375
+Souto Neto|d|4929|-27638|-52537
+Sobradinho dos Melo|p|5569|-15790|-47699
+Fazenda Soares|p|882|-4918|-42812
+Socorro|p|1957|-12064|-38923
+Socorro|p|264|-2270|-55154
+Vila Sororó (ou Lajedo)|p|216|-5623|-49219
+Sororô do Meio|p|978|-3447|-39648
+Condomínio Sol Nascente|p|2281|-18441|-48582
+Sobrado|p|1778|-10652|-37516
+Vila Socorro|n|5417|-16718|-49436
+Soteco|p|5201|-16125|-58451
+Lagoa do Socorro|p|475|-5180|-45196
+Loteamento Solar de Campinas|n|3375|-22792|-47097
+Soares|p|2782|-20260|-43661
+Vila Socorro|p|284|-2291|-48288
+Sobradinho|p|476|-2855|-42907
+Soinho|n|882|-4996|-42732
+Soares|p|1953|-10471|-38814
+Sohidral|p|966|-6370|-38796
+Sozinho|p|512|-4075|-44171
+Sorocaba|n|3811|-23773|-46503
+Condomínio Solar do Bosque|n|3848|-23556|-47531
+Sítio Sossego|p|3790|-23372|-46229
+Sotero|p|1824|-10952|-38112
+Residencial Solar das Pitangueiras|n|3824|-23246|-45825
+Sonhém|p|2194|-12674|-41884
+Praia do Sono|p|3227|-23332|-44634
+Sítio Socorro|p|998|-3512|-40442
+Soledade|p|1084|-5598|-37831
+Sossego|q|3191|-21972|-41523
+Centro Socioeducativo Homero de Souza Cruz Filho|n|138|2880|-60685
+Sobradinho|p|785|-2942|-41524
+Vila Socorro|p|285|-1244|-47059
+Sogo|p|3341|-23593|-46083
+Soledade|p|1153|-5095|-36519
+Centro dos Sobrinhos|p|466|-4920|-45798
+Soares|p|996|-3232|-40241
+Sol Nascente|p|1001|-7370|-38948
+Nova Sociedade|i|264|-2468|-55168
+Solimões|i|264|-2603|-55143
+Condomínio Residencial Solar das Paineras|n|2880|-19717|-44135
+Sonhem|p|1998|-12159|-41786
+Sobrado I|p|1160|-6119|-35442
+Sobrado II|p|1160|-6122|-35436
+Comunidade Souza Lima|n|5316|-15719|-56124
+Sol Nascente / São José do Alvoredo|n|3570|-22584|-47317
+Vila Sororó|n|216|-5638|-49106
+Sobrado|p|1730|-10237|-36735
+Comunidade Sol Nascente|p|134|-2373|-57570
+Recanto dos Sonhos|n|2558|-18856|-41805
+Soara|p|521|-6724|-46362
+Sozinho|p|565|-3619|-44479
+Sobrado|p|828|-6942|-40478
+Souza|p|2685|-21802|-44083
+Sobrado|p|1887|-12545|-39128
+Solar do Andrequicé|n|2918|-19634|-43780
+Soldeiro|p|1793|-10280|-36742
+Solta|p|546|-4974|-44853
+Socorro|p|528|-5346|-44150
+Sossego|p|2148|-11442|-39372
+Sobreira|p|2225|-11285|-42145
+Vila Solidão|p|4869|-30679|-50551
+Vila do Sossego|n|3933|-25680|-49450
+Soledade|q|501|-4870|-43416
+Sodrelândia|p|1995|-11862|-42699
+Soledade|i|158|-4225|-53423
+Sobara 2|q|3177|-22644|-42189
+Sobara 3|q|3177|-22645|-42183
+Sobradinho|n|3177|-22689|-42195
+Sobara|q|3177|-22634|-42206
+Somma|n|3753|-23707|-46360
+Conjunto Sol Nascente|n|508|-4498|-43901
+Souza Peixoto|p|1949|-13007|-39534
+Sowainte|i|21|-12340|-60254
+Sodoma|p|2094|-12983|-39058
+Sobradinho|p|1707|-9600|-37308
+Parque Residencial Sossego|n|3587|-23362|-46569
+Residencial Socimar|n|3587|-23316|-46594
+Loteamento Solar Iris Beach|n|3318|-23259|-48980
+Sossego|p|1380|-6778|-36268
+Chácaras Sol Nascente|n|3612|-22495|-46967
+Soledade|q|223|-1897|-48772
+Santa Sofia|q|593|-2325|-44939
+Sorocabuçu|n|3492|-23727|-47172
+Sorocamirim|n|3492|-23735|-47091
+Sol Nascente|i|533|-5828|-45974
+Sodrelândia ou Quatro bocas|p|547|-1819|-46125
+Sozinha|i|1588|-8365|-36883
+Sozinha / Aldeia Indígena Indígena Retiro|i|1588|-8370|-36884
+Sororoca|i|1588|-8389|-36763
+Chácara Recanto Solar|n|3644|-22811|-47352
+Residencial Solaris|n|3345|-23345|-47672
+Residencial Sol Nascente II|n|231|-4234|-49927
+Sobradinho|q|541|-3398|-44353
+Bairro dos Souzas|p|3621|-22893|-45839
+Só Frango - Filial 8150|u|5569|-15879|-48156
+Sol|p|3718|-19992|-50460
+Sororoca|p|419|-6484|-48090
+Recanto do Sol|n|3310|-22557|-47194
+Sorriso|i|5203|-13629|-58273
+Sossego|p|2926|-21901|-43168
+Fazenda Sobradinho (Guaxatuba)|n|3362|-23331|-47111
+Sororoca|q|621|-2868|-45202
+Condomínio Sobre As Nuvens|n|3377|-22737|-45605
+Sossego|n|3245|-21501|-41075
+Residencial Sol Nascente|n|3426|-21503|-51550
+Residencial Sol Nascente II|n|3426|-21501|-51548
+Souza Aguiar|p|3036|-22010|-43236
+Soares|n|2340|-20170|-44216
+Socorro|n|2183|-12682|-38584
+Recanto do Sol|n|3552|-23162|-46750
+Souza|q|1004|-7490|-39194
+Soído|n|3119|-20370|-40687
+Sol Nascente|i|460|-5386|-46579
+Sonda|i|59|-9343|-71004
+Sossego|i|95|-6915|-70557
+Sorval|i|87|-3954|-58887
+Souza 1|q|1233|-5218|-35504
+Sossego|q|589|-3208|-45187
+Soledade|q|513|-1829|-44881
+Sol Nascente|i|5282|-11432|-53392
+Sobrado|q|1898|-14015|-39202
+Sorakasa / Sokorasa|i|5229|-9584|-54198
+Sororoca|i|107|-4323|-67352
+Assentamento de Sobradinho|n|2206|-9504|-40800
+Socorro|n|1633|-7964|-36114
+Sororó|i|272|-5933|-48639
+Sorocaima I|i|146|4422|-61162
+Sõkwe|i|5248|-9577|-54054
+Sombrio|q|821|-8016|-40892
+Sol de Verão|n|2634|-19404|-43815
+Sossego|q|591|-4392|-44188
+Sol Brilhante - Vila II|a|539|-5165|-47683
+Socó Velho|q|2738|-15206|-43087
+Soares|q|643|-2863|-44963
+Sol e Vida|q|1958|-10763|-40149
+Só Assim|q|453|-2353|-44478
+Souza|q|1035|-7535|-39120
+Souza 1|q|1035|-7481|-39158
+Souza 2|q|1035|-7484|-39156
+Souza 3|q|1035|-7487|-39157
+Souza 4|q|1035|-7486|-39161
+Souza 5|q|1035|-7486|-39166
+Souza 6|q|1035|-7487|-39166
+Souza 7|q|1035|-7475|-39175
+Sitio do Sousa|i|1006|-4847|-40112
+Sossego|q|1932|-14679|-42013
+Sobradinho|i|544|-5546|-45614
+Sol Nascente|i|150|4493|-60315
+Solidade|q|2084|-10972|-40517
+Soles|i|79|-5271|-72860
+Solar Primavera|n|3707|-22386|-49129
+Chácara Solar Maresias|o|5569|-15746|-47667
+Chácara do Sossego|o|5569|-15732|-47720
+Sobradinho dos Melo_Fazenda Encontro das Águas|o|5569|-15786|-47708
+Sobradinho dos Melos|o|5569|-15746|-47706
+Solar Primavera / Piteira|o|5569|-15926|-48200
+Chácaras Sol Nascente|n|2355|-21837|-46446
+Sovae|i|297|1113|-52582
+Condomínio Sombra da Mata|n|4151|-25533|-53382
+Sol|i|366|-7954|-47325
+Sol Nascente|n|4160|-24889|-52180
+Sossego|i|1507|-8439|-38741
+Praia da Solidão|n|4869|-30702|-50483
+Soma|i|142|686|-59292
+Sombrerito|i|5173|-23848|-54742
+Souzalândia|n|5353|-15127|-48934
+Sororoca|q|603|-3467|-44014
+Sorepre|i|5285|-13422|-51773
+Soledade|q|647|-1920|-44967
+Sobradinho|i|5224|-11254|-53758
+Sosenasa|i|5224|-11629|-53576
+Sol Nascente|a|158|-3414|-52091
+Soturno Mata|q|3013|-17696|-42031
+Soturno da Mata|q|3013|-17691|-42019
+Condomínio Recanto Sonhado II|n|5534|-16455|-49220
+Sobradinho|q|2428|-18274|-42798
+Sítio Sobrado|q|1185|-6060|-37999
+Alto do Sossego|n|1707|-9539|-37305
+Sobral|i|68|-9250|-70325
+Recanto do Sol|n|3301|-23230|-49112
+Sobralada|n|2574|-22014|-45499
+Sorisso|i|5227|-15585|-53905
+Sociedade Esportiva de Pesca Salto do Avanhandava|n|3324|-21238|-49944
+Sossego|q|746|-9410|-42864
+Lagoa do Soares|q|886|-9356|-42844
+Soturno|o|882|-5044|-42620
+Condomínio Sobradinho|n|3268|-21304|-49693
+Recanto do Sol Nascente|n|3462|-21291|-50146
+Sol Nascente|n|4000|-25567|-53140
+Solidão|a|686|-4261|-42530
+Sol Nascente|a|518|-6888|-46996
+Solidário|a|324|-5511|-48002
+Morro do Soares|n|4394|-29004|-49632
+Sol Nascente|a|5213|-10428|-55588
+Soledade|o|1509|-8095|-36043
+Solidão|q|4913|-31734|-53587
+Sossego|o|2239|-15161|-40938
+Socimbra|n|3636|-20367|-50895
+Condomínio Sol Nascente|o|3452|-20517|-47239
+Sonho de Viver|a|1931|-11930|-37672
+Sol Nascente|o|443|-10137|-48300
+Condomínio Sol Nascente|o|3570|-22569|-47337
+Fazenda Sobradinho|o|2044|-9721|-40579
+Condomínio Sol Nascente|o|3544|-23267|-46122
+Sombreiro|a|1236|-5554|-37397
+Fazenda Sobrado|u|3386|-23020|-47456
+Sossego|l|686|-4317|-42527
+Sol Brilhante - Vila I|a|507|-5192|-47704
+Souza|o|2039|-13987|-39760
+Sobra de Terra|o|501|-4776|-43076
+Sossego|o|501|-5091|-43278
+Soledade|o|3048|-17718|-41457
+Santa Sofia|o|3204|-22807|-43811
+Santa Sofia - Mazomba|o|3204|-22857|-43850
+Socorro|l|2302|-19981|-43589
+Centro do Sozinho|o|469|-4258|-44515
+Sobradinho|o|469|-4015|-44653
+Sobrado|o|1784|-10960|-37612
+Souza Queiroz|o|3568|-22106|-47405
+Soledade|o|2698|-20080|-42186
+Soropo|o|2034|-11149|-40621
+Sorocaba de Fora|o|4346|-27378|-48697
+Sorocaba|o|2201|-11656|-38921
+Sobradinho|o|506|-3751|-43519
+Lagoa de Sousa|o|931|-4172|-38353
+Lagoa de Sousa II|o|931|-4171|-38368
+Lagoa de Sousa III|o|931|-4170|-38356
+Lagoa de Sousa IV|o|931|-4174|-38357
+Socavão 1|o|3981|-24769|-49676
+Socavão 2|o|3981|-24789|-49704
+Sobradinho|o|533|-5940|-45615
+Sossego|o|1929|-11587|-39311
+Solidão|o|893|-3194|-40000
+Solidão I|o|893|-3198|-40000
+Recanto do Sol Nascente|o|1874|-13200|-43347
+Fazenda Solta|o|1578|-7911|-40049
+Sítio Solta|o|1602|-7997|-39171
+Sobem|o|1953|-10524|-39052
+Jardim do Sol|o|3409|-22616|-47194
+Sodré|o|4991|-30236|-54664
+Comunidade Souza|o|212|-2275|-55772
+Vila Souza|o|212|-2164|-55992
+Bairro dos Soares|o|3692|-23792|-47362
+Sol Nascente|o|3310|-22604|-47188
+Souza|o|1440|-7014|-35165
+Socorro|o|2683|-21657|-42727
+Sítio Soares|o|1396|-7417|-35887
+Sítio Soares 1|o|1396|-7461|-35870
+Sítio Soares 2|o|1396|-7462|-35859
+Soledade|o|673|-4914|-42488
+Soturno|o|673|-4975|-42479
+Sol Nascente|l|3395|-20947|-49312
+Soledade|o|2086|-10239|-39323
+Soares|o|883|-4705|-42821
+Solidão|o|883|-4787|-42870
+Souza|o|3227|-23204|-44805
+Soledade|o|999|-7446|-38828
+Soboco|o|2035|-13598|-39884
+Sítio Sossego|o|1636|-7524|-35263
+Solidão II|l|4869|-30700|-50562
+Sossego|o|894|-6271|-39451
+Sol Nascente|o|774|-4722|-42600
+Soledade|o|2950|-21416|-43593
+Sovis|o|2271|-22118|-46586
+Soares|o|2377|-17715|-42367
+Residencial Solar das Águas|o|3847|-22612|-46504
+Soledade|o|1050|-4724|-39900
+Sítio Socorro|o|1073|-6686|-39244
+Sítio Socorro I|o|1073|-6689|-39246
+Sítio Socorro II|o|1073|-6691|-39246
+Sítio Sossego|o|2091|-18012|-39639
+Soares|o|808|-7019|-41998
+Sossego|o|1862|-14886|-40486
+Socorro|o|2075|-12836|-38998
+Nova Sorte|o|95|-6576|-69369
+Sobral Colonia|o|95|-7177|-69870
+Condomínio Residencial Solar das Palmeiras|o|4108|-23330|-52716
+Sítio Sossego|o|984|-6081|-38699
+Condomínio Solares|o|2561|-18753|-42916
+Povoado Solidade|o|564|-5379|-43478
+Lagoa do Soares|o|2021|-10955|-38195
+Sítio Solidão|o|1511|-8710|-35738
+Solidão|o|943|-2946|-40418
+Sítio Sossego|o|991|-6810|-39006
+Souza|o|2426|-20349|-44717
+Soledade|o|2151|-13519|-43158
+Sobrado|o|2117|-12722|-42909
+Assentamento Nova Sociedade|o|4890|-29794|-51248
+Sobradinho|o|1999|-12045|-38786
+Soares|o|1804|-10000|-37731
+Sobradinho|o|986|-7569|-39166
+Santa Sofia|o|2098|-12955|-38962
+Bairro dos Soares|o|3563|-23885|-47075
+Sobradinho|o|2143|-10957|-39604
+Socorro|o|2242|-13654|-39706
+Sossego|o|1835|-17294|-39563
+Sobradinho|o|1055|-5598|-39525
+Sítio Socão|o|1615|-8978|-36347
+Condomínio Sossego do Sena|o|2397|-20301|-44707
+Sítio Soledade|o|910|-6932|-38773
+Sítio Soledade I|o|910|-6930|-38777
+Soldado|o|304|-493|-51472
+Sobradinho|o|1249|-7384|-34910
+Sombreiro|o|445|-6313|-47470
+Centro da Solta|o|489|-5666|-43632
+Sobradinho|o|1070|-3610|-39554
+Sobradinho I|o|1070|-3609|-39556
+Sorocaba|o|1805|-10751|-38142
+Sossego|o|3257|-22677|-42480
+Sobradinho|o|2051|-13112|-39301
+Solta|o|580|-2732|-45043
+Sobradinho|o|2116|-13461|-42320
+Sossego|o|3037|-20093|-42063
+Souza Lima|o|2722|-16069|-41448
+Sítio Sobrado|o|1016|-6348|-39012
+Sítio Sossego|o|1430|-7097|-38549
+Sobrado|o|1950|-15576|-41202
+Sobradinho|o|2222|-13475|-39665
+Sobradinho|o|1870|-15083|-41259
+Soledade|o|1044|-4083|-40498
+Soraia|o|2200|-12205|-39375
+Soledade|o|2190|-12722|-39225
+Sobradinho I|o|1035|-7567|-39159
+Sozinho|o|1035|-7487|-39088
+Sobradinho|o|2810|-18478|-42506
+Condomínio Sombra da Mata|o|5324|-16266|-48491
+Sobradinho|o|767|-7420|-41149
+Sobradinho|o|1049|-7092|-39875
+Sobradinho 1|o|1049|-7087|-39875
+Sozinho|o|1012|-7140|-39663
+Sozinho I|o|1012|-7146|-39674
+Sossego|o|1867|-11477|-39072
+Soledade I|o|3258|-22198|-42738
+Soledade II 1|o|3258|-22179|-42740
+Soledade II 2|o|3258|-22175|-42736
+Soledade II 3|o|3258|-22168|-42731
+Condomínio do Sossego|o|2294|-21309|-42915
+Lagoa do Soldado|o|1863|-11785|-42004
+Soinho|o|2233|-11569|-40176
+Souvenir|o|772|-3539|-42016
+Sossego|o|1719|-9406|-35562
+Sousas|o|2373|-20814|-45092
+Sobreiro|o|3131|-19743|-40901
+Sossego|o|743|-5981|-42280
+Sítio Souta|o|1513|-7983|-35178
+Soledade|o|2894|-18162|-42929
+Souzas|o|2466|-20811|-45505
+Fazenda Sol Nascente|o|1479|-8479|-35657
+Sobrado|o|2108|-12887|-42172
+Loteamento Sol Nascente|o|3853|-20951|-49048
+Sousa|o|1011|-4356|-39042
+Sousa I|o|1011|-4359|-39037
+Souza|o|1011|-4359|-39037
+Soinho|o|1832|-13370|-42099
+Lagoa dos Souzas 1|o|3914|-26022|-49362
+Lagoa dos Souzas 2|o|3914|-26022|-49362
+Lagoa dos Souzas 3|o|3914|-26014|-49366
+Sossego|o|733|-8720|-44139
+Soares|o|2920|-19484|-43115
+Assentamento Sossego Contendas|o|983|-5696|-38494
+Assentamento Sossego Contendas II|o|983|-5688|-38503
+Fazenda Sobradinho|o|2187|-11348|-39856
+Soares|o|538|-4602|-44824
+Sítio Sossego|o|1459|-6544|-38577
+Sítio Souza|o|1709|-8996|-35575
+Condomínio Sonho Dourado|o|4196|-22801|-51147
+Soares|o|2563|-20587|-43093
+Sobradinho|o|2563|-20595|-42976
+Fazenda Soares|o|1660|-9210|-36118
+Soledade|o|1680|-9161|-35814
+Soleira|o|2055|-11772|-38977
+Sobreira|o|3017|-20923|-43096
+Condomínio Sol Nascente|o|5067|-27566|-52746
+Sobradinho|o|1935|-15054|-41955
+Solidão|o|4847|-29655|-50186
+Soutinho|o|3752|-24108|-48337
+Sobradinho|o|2997|-20309|-46306
+Sobradinho|o|2570|-21141|-42850
+Sobrado|o|1786|-10661|-37533
+Vila Some Homem|o|176|-5883|-48616
+Sossego|o|2836|-20501|-44451
+Sousa|o|2836|-20451|-44416
+Sossego|o|781|-4349|-41528
+Sobradinho|o|2839|-22501|-45498
+Sobradinho|o|2462|-20404|-45557
+Solta|o|727|-8224|-43569
+Loteamento Sol Nascente|o|3486|-21824|-50696
+Sítio Soledade 1|o|847|-6671|-41150
+Sítio Soledade 2|o|847|-6671|-41192
+Sítio Soledade 3|o|847|-6680|-41191
+Condomínio Sol Nascente|o|2958|-19916|-49765
+Sítio Sobradinho|o|1601|-7906|-35609
+Sossego 1|o|1413|-7682|-38437
+Sossego 2|o|1413|-7680|-38438
+Soveno|o|2725|-19329|-42681
+Sobrado|o|859|-6963|-41829
+Sozinha|o|5371|-16703|-49042
+Sobradinho|o|850|-9047|-42918
+Sol Nascente|o|3526|-24572|-49164
+Sozinho|o|1364|-7208|-38538
+Soledade|o|2822|-19625|-44582
+Sobrado|o|2814|-20244|-45150
+Sobradinho|o|825|-8137|-42124
+Assentamento Sossego|o|838|-8081|-42592
+Assentamento do Sobrado|o|4920|-29305|-53440
+Sobradinho|o|3347|-24301|-49173
+Sobradinho|o|2484|-20496|-43161
+Sossego de Baixo|o|2961|-18887|-42298
+Sossego de Cima|o|2961|-18894|-42312
+Comunidade do Souto|o|2761|-18485|-41161
+Sobradinho|o|771|-8477|-42405
+Sítio Sossego|o|1422|-6792|-37941

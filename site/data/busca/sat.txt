@@ -1,0 +1,23 @@
+Cidade Satélite|b|138|2851|-60743|17831
+Satélite|b|882|-5049|-42757|10090
+Saturno|b|4400|-28748|-49459|2229
+Satélite Andradina|b|2630|-18960|-49480|1384
+Satélite|b|31|-8795|-63712|2283
+Satélite|b|2309|-19813|-43949|437
+Satélite|b|3519|-24176|-46775|868
+Vila Satélite|b|2309|-19817|-43950|280
+Satel|b|58|-11023|-68750|1374
+Satão|b|4586|-27323|-49797|97
+Satisfeito II|p|1467|-8697|-40838
+Satanawá|i|57|-7773|-72188
+Satubinha|q|541|-3424|-44071
+Nova Sateré|i|82|-3341|-56984
+Satuba|q|580|-2744|-44993
+Satuba 1|q|580|-2747|-44991
+Saturnino|i|133|-2984|-65535
+Satelite Kri Ra|i|444|-9691|-48220
+Satisfeito|o|1590|-8736|-40854
+Satisfeito|o|830|-4197|-41893
+Saturno|o|899|-3093|-39612
+Satuba|o|637|-3965|-44452
+Assentamento Satisfeito|o|705|-4423|-42296

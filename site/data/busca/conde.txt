@@ -1,0 +1,13 @@
+Conde Vila Verde|b|4362|-27005|-48673|8478
+Chácara do Conde|b|3173|-20331|-40345|550
+Conde D'Eu|b|4485|-28364|-49284|736
+Condeixa|d|256|-900|-48594
+Conde de Araruama|p|3236|-22073|-41605
+Sítio Condessa|p|1212|-5897|-35820
+Vila do Conde|n|168|-1518|-48714
+Vila Conde|n|3761|-23745|-46379
+Sítio do Conde|n|1931|-11854|-37568
+Vila do Conde|q|1931|-11792|-37621
+Conde Sítio|o|1931|-11830|-37595
+Condessa|o|2347|-21466|-46447
+Condé|o|2836|-20466|-44499

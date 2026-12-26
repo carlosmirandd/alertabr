@@ -1,0 +1,13 @@
+Praia das Gaivotas|b|3173|-20376|-40313|8219
+Gaibu|b|1495|-8337|-34964|8240
+Parque das Gaivotas|b|3166|-20042|-40197|5421
+Gaivota - Praia|b|3519|-24241|-46895|5280
+Gaivota - Interior|b|3519|-24222|-46920|2239
+Gaioso Nunes|b|1064|-3746|-41025|394
+Parque das Gaivotas|n|3754|-21166|-47713
+Vila Gaivotas|n|3888|-23319|-44894
+Gaita|i|302|1047|-52903
+Gaioso|q|1851|-12180|-38184
+Gaiola Grande|q|600|-3248|-44042
+Gaim|q|2439|-15317|-44460
+Fazenda Gaibu|o|3493|-20410|-49213

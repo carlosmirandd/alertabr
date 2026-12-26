@@ -1,0 +1,638 @@
+Guaratiba|b|3242|-22984|-43585|159888
+Guamá|b|169|-1466|-48464|81227
+Guadalupe|b|3242|-22839|-43375|40820
+Jardim Guanabara|b|3242|-22813|-43202|27084
+Parque Guajará|b|169|-1324|-48459|28220
+Guajuviras|b|4685|-29896|-51125|41282
+Guararapes|b|1552|-8157|-34933|32909
+Gutierrez|b|2309|-19937|-43958|16168
+Jardim Guandu|b|3224|-22824|-43612|22143
+Guaíra|b|4005|-25470|-49274|14791
+Guilhermina|b|3726|-24010|-46427|25798
+Jardim Guanabara|b|949|-3724|-38590|12299
+Jardim Guanabara|b|2309|-19827|-43936|12134
+Guarapés|b|1163|-5837|-35270|17761
+Gurupi|b|882|-5085|-42740|16115
+Guaraituba|b|3990|-25351|-49169|24024
+Guatupê|b|4261|-25489|-49146|20081
+Vila Guimarães|b|3224|-22709|-43531|14285
+Guabirotuba|b|4005|-25464|-49243|10650
+Guabiraba|b|1596|-7958|-34953|11095
+Parque Guarani|b|4447|-26361|-48808|14256
+Vila Guiomar|b|3801|-23657|-46544|11867
+Guararapes|b|949|-3763|-38489|7642
+Guanabara|b|4447|-26323|-48828|11388
+Guarani|b|2309|-19844|-43924|7176
+Guanandi|b|5122|-20500|-54646|9354
+Guajeru|b|949|-3832|-38479|6432
+Guanabara|b|4102|-23335|-51174|10785
+Parque Guarus|b|3191|-21720|-41323|11170
+Guarani|b|3990|-25374|-49183|13930
+Parque Guadalajara|b|934|-3764|-38619|11687
+Guarani|b|3067|-18890|-48328|7764
+Guarujá|b|4931|-30158|-51217|6145
+Guarujá|b|4451|-27781|-50286|11926
+Guarani|b|2239|-14839|-40840|7832
+Guanabara|b|2315|-19971|-44138|7487
+Vila Guaraciaba|b|3801|-23686|-46493|5664
+Jardim Guarará|b|3801|-23705|-46512|5486
+Guaxindiba|b|3247|-22767|-42977|4582
+Guarujá|b|3980|-24986|-53496|6032
+Guatós|b|5128|-19047|-57639|8496
+Guaxuma|b|1696|-9587|-35680|3606
+Gurigica|b|3174|-20307|-40306|5210
+Guagiru|b|934|-3701|-38642|4666
+Alto Guaramiranga|b|924|-4357|-39305|8139
+Conjunto Residencial Guaiapó|b|4120|-23411|-51871|4379
+Guadalupe|b|1575|-8006|-34856|4519
+Guarani|b|3247|-22818|-42958|3162
+Jardim Guanabara|b|3759|-22440|-47578|5172
+Vila Guarani|b|3801|-23673|-46498|3261
+Guarani|b|4892|-29673|-51127|4954
+Guaranhuns|b|3173|-20380|-40321|3459
+Jardim Guarus|b|3191|-21730|-41326|3230
+Guarani|b|4358|-27109|-48948|4595
+Jardim Guassu|b|3836|-23952|-46379|3454
+Jardim Guaraituba|b|4164|-25549|-48536|4273
+Jardim Guadalajara|b|3173|-20354|-40313|2525
+Guanabara|b|5180|-20813|-51723|3891
+Guaribas|b|946|-3873|-38454|4452
+Guajará|b|1798|-10899|-37159|3093
+Nova Guará|b|3475|-22808|-45182|3708
+Guamiranga|b|4412|-26469|-48928|4838
+Guanabara|b|169|-1402|-48417|1439
+Guaraciaba|b|3166|-20202|-40245|1923
+Jardim Gutierrez|b|3972|-24048|-52361|3388
+Jardim Guaranhuns|b|3173|-20383|-40322|1904
+Guarujá|b|2315|-19962|-44212|1932
+Jardim Guairaçá|b|4120|-23386|-51971|1715
+Guamium|b|3700|-22672|-47638|1697
+Guaribas|b|1652|-9788|-36660|2062
+Vila Guaranhuns|b|3173|-20381|-40325|1569
+Guilherme Reich|b|4379|-27249|-52017|2889
+Guanabara|b|4032|-26063|-53054|2712
+Guabiraba|b|995|-3900|-38694|2446
+Guaxindiba|b|3105|-19805|-40276|2230
+Guaripocaba|b|3353|-22939|-46497|1793
+Guanabara|b|3105|-19807|-40279|2188
+Guaraná|b|3105|-19679|-40262|2147
+Vila Guarani|b|4164|-25516|-48542|1878
+Nova Guarapari|b|3125|-20726|-40535|1899
+Guapiranga|b|3519|-24178|-46807|1968
+Guaratã|b|2309|-19936|-43984|667
+Guajiru|b|1205|-5756|-35320|1872
+Guapituba|b|3753|-23706|-46443|1899
+Guaxinduva|b|3314|-23103|-46504|1678
+Guaiúba|b|3478|-24024|-46287|1355
+Guadalupe|b|4451|-27806|-50324|1627
+Guarujá|b|5183|-14052|-52167|2781
+Guarani|b|5128|-19039|-57655|1889
+Guandu|b|3209|-22688|-43641|1806
+Guarani|b|3255|-22911|-42464|1779
+Guaiuba|b|4422|-28297|-48712|2099
+Jardim Guanabara|b|3166|-20122|-40299|924
+Guiraí|b|5144|-22312|-53824|2601
+Gutierrez|b|2606|-20267|-43812|2083
+Guarani|b|923|-7073|-40385|2699
+Jardim Guaraná|b|5184|-9839|-56071|1908
+Guarany|b|4603|-26969|-52535|2331
+Guararu|b|3478|-23894|-46165|1090
+Guanandi|b|5111|-20481|-55778|1984
+Vila Guaporé|b|5275|-15224|-59349|1863
+Guarapiranga|b|2851|-20405|-42890|1661
+Guanabara|b|2804|-18582|-46526|1111
+Jardim Guanabara|b|5201|-16090|-57670|1355
+Guilherme Granemann Rauen|b|4539|-26971|-50431|2511
+Guarujá - Expansão|b|5183|-14044|-52166|1902
+Guiomar Soares Andrade|b|5158|-22242|-53349|1569
+Setor Guarani|b|5514|-14079|-46354|1727
+Gustavo Sampaio|b|917|-4328|-38871|1665
+Guanabara|b|3134|-20355|-41531|1775
+Guerino|b|4950|-29975|-52375|1681
+Jardim Guarani|b|1636|-7503|-35318|1483
+Vila Guimarães|b|3352|-22911|-48444|977
+Guabiroba|b|4978|-29162|-54891|1436
+Guarani|b|829|-3942|-41711|1665
+Guararema|b|3100|-20759|-41542|1642
+Guandú|b|3112|-20845|-41122|849
+Guarda Civil|b|3519|-24174|-46769|968
+Gustavo Boone|b|3162|-19028|-40534|1398
+Guarani-Mirim|b|4469|-26611|-48983|1680
+Guarujá Mansões|b|2315|-19955|-44220|508
+Jardim Guanabara|b|5508|-17302|-48268|1098
+Guimarães|b|2630|-18985|-49481|732
+Jardim Guanabara|b|3182|-22552|-44110|567
+Guararapes|b|3187|-22611|-42742|796
+Guanabara|b|1045|-4933|-37978|711
+Guimarães|b|2287|-19594|-46930|540
+Alto da Guia|b|749|-6791|-43017|599
+Guarda Margem Direita|b|4587|-28437|-49088|471
+Parque Residencial Guedes|b|3870|-23359|-47839|432
+Guadalupe|b|5209|-11144|-58607|1049
+Nova Guajará|b|98|-7544|-72597|781
+Centro de Guatá|b|4455|-28384|-49439|775
+Vila Guzzo|b|3393|-21128|-48983|345
+Guindaste|b|1513|-8001|-35213|704
+Guarapiranga|b|633|-2678|-44141|237
+Guaxinduva|b|3346|-23129|-46465|510
+Guaecá|b|3833|-23819|-45460|298
+Guanabara|b|4525|-26940|-50139|609
+Guarita|b|821|-8142|-41144|398
+Guanabara|b|2309|-19861|-43898|73
+Guanabara|b|4378|-28602|-49319|405
+Guaribas|b|1036|-7092|-40022|449
+Guaraú|b|3519|-24183|-46794|166
+Vila Guanabara|b|5230|-16338|-53768|390
+Jardim Guaranorte|b|5229|-9956|-54903|248
+Guabiraba|b|1511|-8672|-35723|241
+Guaporé|b|4870|-29162|-51885|427
+Guarani|b|4780|-29242|-51538|202
+Jardim Guaripocaba|b|3801|-23771|-46434|47
+Guaxuma|b|3175|-23098|-44207|48
+Guará-Vermelho|b|3416|-23897|-46412|54
+Vila Guadalupe|b|4164|-25507|-48524|37
+Vila Guarany|b|5109|-22192|-55962|97
+Guará|r|5569|-15825|-47976
+Guarapá|b|3809|-23886|-46305|18
+Guaratuba|b|3338|-23770|-45951|34
+Guanxumas|b|3499|-23830|-45245|12
+Guaianases|d|3829|-23543|-46415
+Vila Guilherme|d|3829|-23508|-46601
+Guia|d|5219|-15357|-56232
+Guaravera|d|4102|-23610|-51186
+Guararu|d|934|-3711|-38824
+Guaragi|d|4186|-25274|-50237
+Guaçu|d|5134|-22140|-54488
+Guia de Pacobaíba|d|3213|-22687|-43169
+Guairacá|d|4046|-25157|-51335
+Guará|d|4046|-25376|-51285
+Guajuvira|d|3933|-25599|-49510
+Guadalupe do Alto Paraná|d|5180|-20646|-51798
+Guarizinho|d|3523|-23713|-48852
+Guaibim|d|2231|-13287|-38965
+Guerém|d|2231|-13323|-39241
+Guaporanga|d|4346|-27393|-48632
+Guanacés|d|931|-4144|-38331
+Guapiranga|d|3572|-21519|-49643
+Guardinha|d|3003|-20915|-47157
+Guriú|d|922|-2849|-40587
+Guajará-Miri|d|153|-1513|-48418
+Gualdrapas|d|1065|-3406|-39295
+Guamirim|d|4064|-25569|-50848
+Guanumbi|d|1494|-8651|-37030
+Guariroba|d|3865|-21475|-48626
+Guararema|d|3149|-18832|-40716
+Guia|d|920|-4913|-39805
+Guinda|d|2483|-18254|-43681
+Guaianás|d|3680|-22311|-48891
+Guarda dos Ferreiros|d|2967|-19366|-46121
+Guarani|d|4367|-27404|-51448
+Guapira|d|2075|-12787|-39036
+Guaí|d|2075|-12851|-38932
+Guaicuí|d|3079|-17202|-44818
+Fazenda Guandu|d|3097|-20214|-41104
+Nova Guarita|d|4573|-29075|-49627
+Vila Guay|d|4050|-23703|-50228
+Guassi|d|1043|-4242|-38838
+Guariba|d|5214|-9244|-60330
+Guachos|d|3595|-21996|-51026
+Guajará-Açu|d|179|-1698|-48137
+Guarapuã|d|3423|-22246|-48388
+Guaranilândia|d|2650|-16299|-40806
+Guarita|d|1331|-7338|-35381
+Guaipava|d|2795|-21663|-45725
+Guarataia|d|2614|-18276|-41880
+Guassussê|d|1016|-6339|-38982
+Guajiru|d|950|-4412|-37847
+Guará|d|5102|-29775|-50038
+Guassupi|d|5016|-29505|-54189
+Guirapá|d|2126|-14402|-42618
+Guatá|d|4455|-28380|-49440
+Guaporé|d|4045|-24917|-52938
+Guiné|d|2090|-12772|-41538
+Guaraí|d|4146|-25219|-52468
+Guarani|d|4146|-25213|-52652
+Guarapiranga|d|3747|-21976|-48251
+Guaçulândia|d|5138|-22493|-54160
+Gurupá Mirim|d|2138|-15698|-39624
+Guaraúna|d|4283|-25325|-50357
+Guarani|d|1635|-8078|-39390
+Guaxima|d|2444|-19857|-47583
+Guaiporã|d|3960|-23943|-53585
+Guterrez|d|4642|-30095|-57354
+Guaricanga|d|3728|-22053|-49334
+Gurupa de Baixo|p|882|-4966|-42769
+Guarani do Krukutu|i|3829|-23865|-46621
+Guaianás|q|3829|-23551|-46416
+Guairacá|p|4102|-23571|-50970
+Guandu|p|3191|-21556|-41325
+Guriri|p|3191|-21893|-41464
+Guarana I|p|264|-2764|-54390
+Guanhães|p|2044|-9114|-40130
+Condomínio Guarapari|n|5569|-15940|-48238
+Guajará de Beja|p|151|-1655|-48836
+Comunidade do Guajaraúna|p|168|-1668|-48559
+Guarani|p|978|-3487|-39533
+Sítio Guandu|p|978|-3564|-39625
+Guerreiro|p|2203|-12749|-38357
+Guarani Anhetenguá|i|4931|-30142|-51091
+Guarani Pindo Poty Acampamento Lami|i|4931|-30219|-51100
+Guarani|q|4931|-30125|-51108
+Guaribas|p|1041|-5280|-39614
+Sítio Guarda|p|902|-4030|-38431
+Recanto do Guará|n|3375|-22784|-47064
+Guaribas|p|2002|-12352|-40276
+Guaribinha|p|476|-3073|-43080
+Guarima Grande|p|476|-3171|-42855
+Guaribas|p|1062|-5900|-39917
+Lagoa do Guedes|p|1953|-10519|-38869
+Guajiru|p|1065|-3274|-39201
+Guanaré|p|541|-3418|-44397
+Guyrapaju|i|3811|-23858|-46610
+Sítio Guritiba 4|p|1396|-7355|-35919
+Guarixima|p|3245|-21333|-40999
+Guarirama|p|611|-2362|-45545
+Gurupizinho|p|289|-4111|-47545
+Gulandim|p|1748|-9949|-36394
+Guarda|p|919|-2955|-40189
+Chácara Guanabara|n|3610|-23359|-46161
+Gulandim|p|1743|-9985|-36574
+Guajetutiva|p|513|-1485|-44847
+Guaiu|p|2165|-16143|-38961
+Guajará|p|159|-618|-49926
+Guaraú II|p|3371|-24725|-48062
+Guariba|p|1121|-6289|-35234
+Guarajubal|p|218|-733|-47714
+Guaicurus|p|5118|-20932|-56860
+Guajará-Miri|p|179|-1530|-48221
+Guabiroba|p|4277|-23629|-49781
+Guarajuba|n|1897|-12635|-38086
+Comunidade Guarabi Sagrado|p|115|-2258|-56797
+Recanto do Guarapari|n|3850|-22827|-47332
+Guaviraty Porã|i|4970|-29663|-53881
+Guarani|p|2184|-11148|-41838
+Vila Guarani|p|4287|-24083|-54163
+Gurguri|p|950|-4504|-37809
+Chácara Guararema/Condomínio Lago Dourado|n|3544|-23335|-46050
+Guajará|p|267|-952|-47998
+Guaraú|p|3546|-24784|-48089
+Vila Guameri|p|3205|-21392|-41657
+Guarani Palma|i|4949|-31998|-52308
+Vila Guanabara|p|1220|-5263|-37131
+Guajará|p|188|-885|-48165
+Guaxe|n|3139|-19233|-40145
+Guaxuma|i|2137|-16764|-39468
+Guiomar|i|2137|-16358|-39025
+de Guaxuma|i|2137|-16781|-39470
+Guajiru|p|452|-2839|-42150
+Guatemala|p|3127|-19865|-40390
+Guabiraba|q|1834|-12203|-38497
+Guaribas|p|1844|-12200|-39237
+Jardim Guarany|n|3970|-25431|-49405
+Vila Guaporé|p|33|-12231|-60688
+Vila Guilherme|n|941|-7167|-39396
+Guaxingu|n|3870|-23358|-47751
+Guatambu|n|3340|-21253|-50386
+Guarda Margem Esquerda|n|4587|-28439|-49075
+Alto Guarajus|p|6|-12963|-60885
+Guaraciaba|q|469|-4206|-44597
+Guedes|p|2329|-20376|-44274
+Vila Guarujá|n|3972|-24078|-52379
+de Guaxindiba|i|3105|-19862|-40128
+Guarilândia|p|5453|-17740|-49652
+Guadalupe|n|3363|-23164|-45679
+Guamirim|n|3363|-23183|-45734
+Guavirutuva|n|3587|-23278|-46454
+Guaribal|q|593|-2525|-45221
+Guachos|p|2989|-18321|-42674
+Guarani do Rio Pequeno|i|3833|-23731|-45811
+Guarani do São Silverio|i|3833|-23738|-45816
+Guedes|p|1775|-10192|-37157
+Guarani Mbya|i|4666|-30261|-52835
+Sítio Guadalupe|n|3540|-23141|-47097
+Guapymirim|i|533|-5971|-45727
+Nova Gurupá|i|284|-2304|-48347
+Guaraú|n|3690|-24365|-47022
+Guarani do Ribeirão Silverio|i|3338|-23723|-45814
+Condomínio Guaratuba|n|3338|-23771|-45951
+Guaretá|p|4104|-24045|-51706
+Gurupora|p|299|898|-50785
+Guarda 1|i|1588|-8367|-36813
+Guarda 2|i|1588|-8362|-36814
+Guarda 3|i|1588|-8367|-36817
+Guarani do Aguapeú|i|3615|-24088|-46656
+Sítio Guaribas de Baixo|q|1485|-8361|-35903
+Recanto do Guarapari|n|3644|-22827|-47329
+Guavira Poty (Mbyá-Guarani)|i|4671|-30878|-52041
+Guarumã|n|153|-1960|-48349
+Vila Guaxinim|q|1943|-12652|-39084
+Guampará|p|4124|-25032|-52160
+Guaipaba|p|799|-9792|-43988
+Guarajuba|p|273|-818|-48004
+Guadalajara|n|1585|-7940|-35122
+Residencial Guadalajara|n|1585|-7946|-35111
+Guaribas|n|1052|-3555|-38902
+Guariba II|i|112|-6069|-61979
+Guadalupe|i|125|98|-69848
+Guia|i|125|484|-67317
+Guarani (Kariwassu)|i|253|-4746|-48963
+Guajanaíra|i|209|-4927|-49994
+Guajayvi-Poty|i|4684|-31251|-52715
+Guarapiranga 3|q|621|-2793|-44924
+Guarapiranga 5|q|621|-2796|-44941
+Guarapiranga 6|q|621|-2811|-44939
+Povoado Guarapiranga|q|621|-2771|-44901
+Guarapiranga|q|621|-2778|-44917
+Guarapiranga 2|q|621|-2768|-44912
+Guarapiranga 4|q|621|-2802|-44933
+Guiti|q|3227|-23274|-44695
+Guaxindiba|n|3245|-21478|-41060
+Guriri|n|3245|-21362|-40966
+Guapenu|i|80|-3518|-59166
+do Guapenu 2|i|80|-3504|-59170
+Guajiru|i|980|-2881|-39925
+Guajará|i|70|-10335|-69578
+Guanabara 3|i|83|-4404|-69926
+Guanabara II|i|83|-4407|-69909
+Gurita|q|657|-1669|-45365
+Guarapiranga|n|3507|-23380|-47724
+Guaruhú|i|460|-5229|-46556
+Guaruvu|i|460|-5221|-46563
+Gurita|i|2139|-17088|-39228
+Balneário Guaratiba|n|2139|-17420|-39204
+Guarani|n|2139|-17108|-39447
+Guerém|q|2075|-12884|-38940
+Guaruçú|q|2075|-12869|-38950
+Guerém Baixão do Guaí, Quizanga, Tabatinga, Guaruçú, Giral|q|2075|-12887|-38936
+Guarani Guajayvi|i|4709|-30004|-51524
+Guaribas|q|1546|-8867|-37347
+Gurupá 1|q|202|-1549|-51607
+Gurupá 2|q|202|-1549|-51612
+Gurupá Mirim|q|202|-1455|-51701
+Guaranatuba / Nova Vida 2|i|82|-3255|-57100
+Guaviraty|i|4187|-25607|-48443
+Guaranta|i|5304|-13345|-58458
+Guajará|q|658|-2153|-45357
+Guyra-Roká|i|5120|-22489|-54653
+Chácara Guanabara|n|3474|-23353|-46150
+Guerreiro|q|582|-5656|-43293
+Guavira-Ty|i|3498|-24805|-47764
+Guaribas|q|222|-2599|-49508
+Guariba|i|107|-2706|-67070
+Guaí|q|2098|-12890|-38961
+Guajará|q|245|-1217|-48792
+Gurupá 1|q|181|-1147|-48787
+Gurupá 2|q|181|-1157|-48782
+Gurupá 3|q|181|-1172|-48769
+Gurupá 4|q|181|-1154|-48801
+Gurupá|q|181|-1202|-48806
+Guary-Duan|i|279|-3514|-51740
+Guaribas|q|497|-3565|-44230
+Guanani|q|588|-2909|-45242
+Guararema|n|1826|-11404|-37660
+Gurgumba|q|1751|-9378|-36208
+Guariba|i|146|4423|-61177
+Guarani|q|1710|-9535|-37247
+Guaraciaba / Brejinho|q|1473|-8441|-36089
+Guaraciaba / Brejinho 2|q|1473|-8436|-36089
+Guaraciaba / Cabileira 1|q|1473|-8431|-36092
+Guaraciaba / Cabileira 2|q|1473|-8417|-36085
+Guaraciaba / Cabileira 3|q|1473|-8437|-36095
+Guaraciaba|q|1473|-8429|-36089
+Guajahã|i|120|-7700|-66883
+Comunidade Gutierrez|n|92|-3193|-59870
+Guará|q|643|-2843|-44886
+Guaribal|q|628|-2939|-44829
+Guarimã|q|620|-3428|-43575
+Guarita / Aparecida do Oeste|n|2941|-21023|-44984
+Guadalupe|q|562|-3551|-43260
+Guadalupe 2|q|562|-3544|-43256
+Guariba|q|1932|-14685|-42032
+Guarani|q|1877|-11903|-41293
+Gurupiwna|i|505|-2586|-46428
+Gurunga|q|1987|-13966|-42660
+Guaraçú|i|110|-3763|-60585
+Guarda dos Ferreiros|n|2889|-19367|-46128
+Gurutil|q|569|-1980|-44766
+Guajuvira|q|4006|-24018|-50481
+Guapo'y (Mbyá-Guarani)|i|4643|-30475|-51494
+Guapiriba|q|468|-2826|-44074
+Guarani|i|75|-3376|-68411
+Residencial Guarantã / Jardim Santo Expedito|n|3343|-22170|-48512
+Guarani Kaiowá|i|5112|-22940|-55626
+Guassuty|i|5112|-23068|-55495
+Guataparema|n|4411|-26541|-53520
+Guaraiuva|n|3898|-22900|-46381
+Guaxinim|q|1661|-9394|-36981
+Guarani da Sanga do Leonardo|i|4926|-27318|-52982
+Guarani do Passo Feio|i|4926|-27364|-52968
+Guarujá|i|5224|-11475|-53514
+de Guarimandiua|q|502|-2045|-44655
+Povoado Guadalupe|q|534|-2178|-44692
+Guajerutiua|q|534|-2082|-44559
+Guarimandiua|q|534|-2135|-44611
+Guaribas|q|2130|-14895|-41715
+Guyra Nhendu|i|4847|-29651|-50150
+Guanabara|n|3881|-20287|-50925
+Guaimbé|i|5151|-22848|-55200
+Gurutuba|q|2766|-15715|-43262
+Guabiroba|n|4228|-23628|-49782
+Guedes|q|2808|-18411|-42846
+Guarani Passo da Mina|i|4606|-31906|-54088
+Guwã Puxurej / José|i|5294|-10891|-60811
+Gurutubinha|q|3520|-24645|-48824
+Guacho|n|4674|-28718|-51088
+Guerreiro|i|384|-6042|-47506
+Vila Nova - Guarataia|o|3191|-21467|-41382
+Guaribas - Serra dos Pintos|o|1509|-8249|-35891
+Guaribas 1|o|1509|-8231|-35883
+Guaribas 2|o|1509|-8238|-35874
+Guaita|a|1970|-16564|-39679
+Guarani 2|a|1877|-11927|-41269
+Guajará|o|151|-1692|-48794
+Sítio Guarani|l|958|-4237|-40802
+Guabiraba|o|501|-4425|-43003
+Guaxinim|o|1416|-7077|-34952
+Comunidade Guanabara|l|83|-4407|-69904
+Guaraguaçu|o|4164|-25661|-48519
+Alto dos Guardas|o|2794|-19779|-44686
+Guavirutuva II|o|3587|-23290|-46447
+Guararapes|a|1131|-5333|-36184
+Vila Guaraja Açu|l|179|-1728|-48131
+Guarizinho de Cima|o|3523|-23726|-48844
+Fazenda Guaribas|o|3069|-16582|-47093
+Guarujá|o|1039|-5025|-38850
+Guabiraba|o|2034|-11245|-40328
+Guarujá|o|1041|-5333|-39204
+Sítio Guarda I|o|902|-4028|-38429
+Sítio Guarda II|o|902|-4030|-38433
+Sítio Guarda III|o|902|-4039|-38418
+Sítio Guarda IV|o|902|-4039|-38421
+Sítio Guarda V|o|902|-4039|-38416
+Guanabara|o|2201|-11683|-38951
+Guarani|o|2201|-11641|-39025
+Gustavo da Silveira|o|2475|-18829|-44449
+Guariman|o|506|-4036|-43436
+Sítio Guados|o|1483|-8228|-36493
+Sítio Guia|o|1508|-7822|-35394
+Gutierrez|o|2259|-21435|-46020
+Guaritas|l|1597|-8116|-35961
+Guaxiru|o|3690|-24262|-46994
+Guardinha|o|3609|-21361|-47018
+Guajiru|o|476|-2777|-42811
+Gurunga|o|1943|-12717|-39137
+Gurguri|o|1065|-3340|-39315
+Gurguri I|o|1065|-3343|-39314
+Guaviruva|o|3744|-24499|-47693
+Fazenda Guanabara|o|3290|-20812|-51259
+Guatemozim|o|3409|-22718|-47190
+Guabirabinha 1|o|1567|-7806|-35445
+Guabirabinha 2|o|1567|-7814|-35444
+Guerobal|o|294|-6958|-49413
+Gurjaú de Baixo|o|1573|-8190|-35111
+Guarani|a|825|-7959|-42091
+Guamiranga|o|4328|-26528|-48878
+Gurupi|o|920|-4853|-39818
+Sítio Guritiba|o|1396|-7347|-35911
+Sítio Guritiba 1|o|1396|-7353|-35927
+Sítio Guritiba 2|o|1396|-7355|-35915
+Sítio Guritiba 3|o|1396|-7356|-35927
+Fazenda Guanabara|o|2220|-10832|-38812
+Guerra|o|1852|-11068|-38956
+Guarabiçu|o|977|-3712|-39515
+Loteamento Chácara Guanabara|o|5111|-20477|-55676
+Santa Guilhermina|o|5152|-21095|-55573
+Povoado Gurgueia|o|621|-2762|-44947
+Praia do Guerra|o|3227|-23188|-44649
+Guaxinim|o|2243|-10794|-42725
+Guabirabas|o|980|-2903|-39939
+Guajiru I|o|980|-2883|-39923
+Guajiru II|o|980|-2879|-39931
+Guaxinduva|o|3775|-23625|-47649
+Guarani|o|958|-4241|-40804
+Guarani I|o|958|-4250|-40815
+Guarani II|o|958|-4250|-40821
+Guarani III|o|958|-4253|-40823
+Guarani IV|o|958|-4255|-40821
+Guarani dos Gerônimos|o|958|-4235|-40808
+Guarani dos Gerônimos I|o|958|-4239|-40811
+Guloso|o|1993|-14031|-39680
+Guajiru|o|1023|-3515|-39047
+Guajiru I|o|1023|-3503|-39045
+Guajiru II|o|1023|-3503|-39043
+Guajiru III|o|1023|-3504|-39048
+Guajiru IV|o|1023|-3503|-39048
+Guajiru VI|o|1023|-3516|-39049
+Sítio Guarani|o|1073|-6787|-39477
+Fazenda Guairacá|o|3438|-22100|-46822
+Gulandin|o|1748|-9948|-36411
+Guarani|o|657|-1824|-45609
+Guará|o|2854|-15723|-43068
+Guarani|o|1005|-6005|-39776
+Guarani Corumbau|o|2139|-17079|-39400
+Guanxumas dos Búzios|o|3499|-23798|-45138
+Guaíba City|o|4709|-30019|-51466
+Guarima|o|486|-3574|-42972
+Vila Guimarães|o|2150|-11787|-39295
+Fazenda Guarani 2|o|2178|-12903|-46194
+Guara|o|2178|-13009|-44638
+Guarauninha|o|4159|-25443|-50298
+Guaraúna dos Borges|o|4159|-25398|-50268
+Guarda I|o|919|-2951|-40187
+Guarda II|o|919|-2955|-40178
+Guarda III|o|919|-2959|-40180
+Guarda IV|o|919|-2961|-40191
+Guaribas II|o|660|-3153|-43228
+Guaribas III|o|660|-3096|-43159
+Guaité|o|1762|-9663|-38012
+Guaraguaçu|o|4187|-25652|-48531
+Guerreiro|o|2135|-12290|-38249
+Guararema 2|o|3828|-23995|-48017
+Guarapira|o|582|-5814|-43286
+Sítio Gume|o|1381|-7306|-35083
+Guaribu|o|3228|-22327|-43460
+Guanabara|o|4264|-25470|-54326
+Guarapuavinha|o|4179|-25635|-51676
+Guapiara|o|4110|-25872|-49343
+Guaçuzal|o|3693|-23839|-47730
+Gumercindo Pinho|o|3693|-23799|-47704
+Comunidade Guedes|o|97|-2385|-65478
+Gurguri|o|1043|-4170|-38769
+Comunidade do Guajara|o|116|-3878|-58621
+Guardinha|o|2744|-22470|-46498
+Guardinha de Cima|o|2744|-22470|-46498
+Guine|o|2744|-22365|-46442
+Sítio Gulandim|o|1695|-9701|-36539
+Guariba|o|497|-3538|-44196
+Guareí Velho|o|3291|-23495|-48499
+Guareí Velho 2|o|3291|-23500|-48500
+Fazenda Guaribas|o|1728|-9018|-35475
+Guaribas|o|1683|-9610|-36675
+Guarapiranga|o|3385|-23450|-47722
+Guaribuna|o|1070|-3579|-39541
+Guaritas 2|o|1597|-8121|-35965
+Guabiraba|o|567|-6230|-44372
+Sítio Alto Guzera|o|1738|-9005|-35959
+Comunidade Guajara|o|130|-5494|-63374
+Fazenda Gurgueia|o|1885|-10585|-44042
+Sítio Guia|o|1561|-7830|-35398
+Guarani|o|3147|-20301|-41379
+Guabiri|o|577|-4196|-45148
+Guajiru|o|585|-2825|-42582
+Sítio Guritiba|o|1049|-7209|-39651
+Sítio Guritiba 1|o|1049|-7209|-39643
+Sítio Guritiba 2|o|1049|-7206|-39643
+Sítio Guritiba 3|o|1049|-7209|-39658
+Sítio Guritiba 4|o|1049|-7220|-39658
+Fazenda Guaná|o|3763|-22313|-52658
+Sítio Guandu|o|1253|-6797|-35363
+Guindaste|o|1654|-9361|-35581
+Fazenda Guardiana|o|1662|-9354|-36145
+Guaraciaba|o|3884|-21386|-51665
+Guaraú 2|o|3546|-24850|-48094
+Guiomar Dias|o|1789|-10756|-37137
+Guaraipos|o|3984|-24940|-49295
+Guedes|o|1564|-8666|-35929
+Guabiraba|o|2041|-13215|-39540
+Guerem|o|2101|-14772|-40222
+Fazenda Guaíba|o|5140|-23239|-54537
+Guaiaca|o|4255|-25620|-50202
+Guaiaca dos Pretos|o|4255|-25626|-50195
+Guapiruvu|o|3430|-24280|-48105
+Guapiruvu|o|3844|-24294|-48094
+Guajiru|l|1201|-5080|-35927
+Guiomar|o|4325|-27503|-48766
+Guiné de Baixo|o|2090|-12742|-41558
+Guabiroba|o|4160|-24915|-52222
+Guabiraba de Baixo|o|831|-3861|-42686
+Guabiraba de Cima|o|831|-3865|-42682
+Sítio Guia|o|937|-4665|-39203
+Sítio Guia I|o|937|-4660|-39232
+Sítio Guia II|o|937|-4662|-39234
+Guaricanga|o|2441|-22086|-46042
+Guidos|o|2441|-22147|-46017
+Guido|o|2619|-19212|-41750
+Guabiroba|o|2341|-22436|-46323
+Gude|o|2045|-16797|-40106
+Guarita|o|3002|-20328|-45105
+Sítio Guari|o|1729|-9222|-35333
+Fazenda Guarany|o|2019|-15906|-39557
+Guarda Fernandes|o|3240|-22073|-43482
+Guaribas de Baixo|o|1324|-7557|-35801
+Sítio Guaribas|o|1061|-6743|-39718
+Guripa|o|2603|-19096|-47492
+Guapicu|o|4047|-25374|-48316
+Guedes|o|2215|-12279|-38635
+Gurucaia|o|4258|-23712|-53904
+Guará|o|2649|-19143|-43958
+Vila Guedes|o|1410|-6712|-38603
+Guarda|o|2501|-19065|-42946
+Guariroba|o|3750|-22698|-49909
+Guaraxaim da Serra|o|4713|-30742|-51993
+Guabiroba|o|4498|-26852|-52077
+Guritas|o|3025|-18330|-43230
+Gurita|o|372|-8228|-48085
+Guaraná|o|3734|-23330|-48048
+Comunidade dos Guarins|o|2987|-18515|-41393
+Sítio Guimarães|o|3036|-21999|-43320
+Fazenda Guanabara|o|4165|-22662|-52134

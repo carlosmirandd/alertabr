@@ -1,0 +1,677 @@
+Portão|b|4005|-25473|-49301|49180
+Portuguesa|b|3242|-22800|-43207|19831
+Porto da Rosa|b|3247|-22792|-43050|20756
+Porto Meira|b|4030|-25579|-54571|25449
+Porto Dantas|b|1754|-10876|-37052|18742
+Porto Novo|b|3247|-22823|-43074|13697
+Portal do Sol|b|1337|-7152|-34813|11292
+Porto da Pedra|b|3247|-22821|-43066|10642
+Portão|b|2057|-12865|-38309|17315
+Porto Velho|b|3247|-22838|-43091|9981
+Portal D'Oeste|b|3654|-23492|-46800|10162
+Porto do Centro|b|882|-5042|-42757|9294
+Porto|b|5219|-15614|-56113|9490
+Porto da Madeira|b|1596|-8007|-34890|6495
+Porto Belo|b|4030|-25468|-54600|10005
+Nova Porto Velho|b|16|-8766|-63879|8187
+Portal da Alegria|b|882|-5192|-42743|6503
+Porto da Madame|b|3247|-22834|-43085|6346
+Portal|b|4030|-25504|-54528|9066
+Porto de Guarujá|b|3478|-23970|-46285|8434
+Porto Novo|b|3113|-20298|-40368|7057
+Porto Dourado|b|3166|-20142|-40222|5593
+Novo Porto Canoa|b|3166|-20144|-40253|5219
+Porto Santana|b|3113|-20310|-40367|5963
+Portal de Tibiri|b|1416|-7150|-34979|7143
+Porto de Cariacica|b|3113|-20274|-40397|5286
+Portão|b|3314|-23212|-46594|5527
+Porto Canoa|b|3166|-20153|-40250|3500
+Porto do Carro|b|3252|-22839|-42045|6005
+Jardim Porto Alegre|b|4290|-24716|-53719|5239
+Porto da Aldeia|b|3252|-22850|-42101|5723
+Portes|b|4030|-25509|-54593|3964
+Poranga|b|102|-3111|-58463|4968
+Porto dos Padres|b|4164|-25522|-48539|4521
+Porto|b|1778|-10668|-37441|4782
+Portal do Poço|b|1283|-7034|-34846|4868
+Porto das Laranjeiras|b|3933|-25588|-49422|3611
+Por Enquanto|b|882|-5076|-42804|1841
+Portinho|b|4452|-28458|-48792|5276
+Porto das Caixas|b|3203|-22701|-42878|2790
+Por do Sol|b|4701|-29134|-51190|2061
+Pôr-do-Sol|b|4161|-24271|-53846|4995
+Porto da Lagoa|b|4398|-27631|-48471|1856
+Portal|b|3125|-20629|-40481|3053
+Portal do Vale|b|3067|-18898|-48201|1659
+Porto da Roça I|b|3255|-22912|-42475|3043
+Portal|b|3607|-20808|-49498|2541
+Portal de Jacaraípe|b|3166|-20168|-40199|1152
+Porto grande|b|4328|-26411|-48749|2575
+Porto da Roça II|b|3255|-22904|-42474|2091
+Portal das Colinas|b|3475|-22797|-45188|1842
+Portobrás|b|129|-4237|-69943|2166
+Porto D’Areia|b|1770|-11277|-37434|2159
+Portal do Parque|b|5158|-22236|-53329|2313
+Porto Lacustre|b|4897|-29891|-50257|2036
+Porto Quinze|b|4747|-29230|-51862|2500
+Residencial Portal dos Ipês|b|2630|-18980|-49440|1410
+Porto Novo|b|3255|-22924|-42481|1427
+Pôr do Sol|b|1478|-8424|-37069|1452
+Porto Grande|b|1798|-10840|-37130|1034
+Porto Grande|b|3833|-23792|-45402|1404
+Vila Portuária|b|4164|-25509|-48537|1016
+Portal dos Pássaros|b|3345|-23294|-47652|1335
+Por do Sol|b|3115|-19537|-40626|1001
+Residencial Portal|b|5155|-23075|-54190|1237
+Portogalo|b|3175|-23039|-44208|723
+Portal dos Buritis|b|1051|-4042|-40871|1074
+Novo Portugal|b|946|-3881|-38428|790
+Portinho|b|817|-2922|-41679|586
+Porto Arthur|b|169|-1127|-48449|277
+Pôr do Sol|b|4475|-27214|-50981|1585
+Pôr-do-Sol|b|4805|-28633|-53103|1089
+Portal|b|4401|-27042|-50909|927
+Pôr-do-Sol|b|4680|-29670|-52800|935
+Portal da Serra|b|4737|-29584|-51102|898
+Vila Do Porto|b|1543|-8508|-35004|584
+Portão|b|4962|-29095|-53227|1282
+Residencial Portinari|b|5155|-23049|-54194|677
+Porto de Cima|b|198|-2170|-56749|1205
+Portal|b|3066|-19735|-47875|326
+Porcínio Pinto|b|5080|-28493|-50936|577
+Pôr do Sol|b|5200|-12113|-58009|842
+Porto Feliz|b|12|-9418|-62015|665
+Porfírio Marques|b|1122|-5454|-37516|902
+Por do Sol|b|58|-11033|-68723|708
+Porto da Vila|b|4422|-28270|-48704|468
+Pôr do Sol|b|4585|-27012|-51409|867
+Portal das Videiras|b|4598|-26997|-51125|457
+Pórtico|b|4788|-29392|-50895|488
+Porto Pindorama|b|4977|-33508|-53412|508
+Condomínio Portal de Tatuí|b|3870|-23333|-47861|303
+Portinho|b|3499|-23846|-45399|456
+Porto Frade|b|3175|-22976|-44446|261
+Por do Sol|b|5087|-28947|-51562|504
+Porto Said / Retiro Do Rio Bonito / Barra Do Capivara|b|3352|-22700|-48352|247
+Portelinha|b|300|848|-51179|578
+Porto dos Pereiras|b|4864|-29665|-51438|265
+Lagoa dos Porcos|b|934|-3763|-38698|139
+Portal|b|4585|-27005|-51395|496
+Residencial Pôr do Sol|b|5250|-14723|-56313|308
+Porto Seco Pirajá|b|2162|-12910|-38454|48
+Porto dos Aguateiros|b|4611|-29791|-55792|162
+Porto da Igreja|b|3479|-23482|-46530|45
+Pôr-do-Sol|b|4925|-31438|-53109|161
+Porto do Itaperiú|b|4556|-26568|-48748|161
+Porto de Vacas|b|1655|-9838|-35890|108
+Portal D'Leste|b|2433|-19925|-48366|67
+Portal de Santana|b|987|-7677|-39015|93
+Portal do Éden|b|5058|-30074|-50165|46
+Portal das Flores|b|4461|-27127|-51456|89
+Praia da Porta (Lag, Fig, Galheta)|b|3888|-23582|-45259|8
+Pôr do Sol|b|3230|-22497|-44018|13
+Pôr do Sol|b|2883|-20241|-42618|11
+Porto Valongo|b|3809|-23930|-46333
+Porto Paquetá|b|3809|-23934|-46316
+Porto Saboó|b|3809|-23927|-46343
+Porto Alamoa|b|3809|-23922|-46365
+Porto Macuco|b|3809|-23965|-46302
+Porto Ponta da Praia|b|3809|-23981|-46293
+Porto Velho|d|5316|-15644|-56106
+Porto das Cachoeiras|d|2558|-18734|-42167
+Porto Novo|d|3387|-23698|-45439
+Porto Esperança|d|5128|-19605|-57446
+Porto Mendes|d|4114|-24485|-54305
+Porto Salvo|d|291|-935|-48164
+Porto dos Mendes|d|2365|-21051|-45319
+Poranga|d|3108|-18584|-40862
+Porfírio Sampaio|d|1029|-3765|-39075
+Alto Porã|d|4074|-24353|-51692
+Porto Batista|d|5068|-29903|-51518
+Porto Rico|d|210|-6106|-57380
+Porto das Gabarras|d|461|-3110|-44565
+Porto Novo|d|2171|-13295|-43907
+Porto XV de Novembro|d|5114|-21727|-52262
+Porto|d|3385|-23533|-47763
+Portela|d|3206|-21630|-41982
+Porto de Cima|d|4136|-25437|-48877
+Porto Velho do Cunha|d|3194|-21826|-42551
+Porto Murtinho|d|45|-12294|-63396
+Porto Feliz|d|2131|-11757|-40713
+Alto Porã|d|3683|-20073|-47485
+Porto Real|d|404|-9307|-47930
+Porto Vilma|d|5131|-22076|-54192
+Portão Ocoí|d|4134|-25178|-54182
+Porto Brasílio|d|4203|-22894|-53524
+Porto Camargo|d|4053|-23369|-53749
+Porto São Carlos|d|4250|-23365|-52517
+Porto Agrário|d|2666|-14374|-43819
+Porto Soberbo|d|5055|-27298|-54190
+Porteira Preta|d|4021|-23898|-52044
+Porto das Flores|d|2308|-22082|-43559
+Porto São José|d|4267|-22721|-53178
+Porto Colônia|d|4741|-29396|-49851
+Portinho|p|635|-2724|-44366
+Porto da Palha|p|1590|-9341|-40349
+Sítio Porteiras|p|1590|-9265|-40595
+Porto de Pedra|p|2044|-9370|-40429
+Pôr do Sol|p|3033|-19432|-44349
+Porto dos Cavalos|q|2162|-12744|-38533
+Chácaras Por do Sol|p|2804|-18619|-46548
+Portões|p|1834|-12196|-38420
+Porto Barreiro|p|2281|-18390|-48485
+Comunidade Portelinha|p|102|-2915|-59043
+Porteiras|p|1607|-7921|-36299
+Porteira|p|1152|-5993|-35510
+Condomínio Portal da Mata|n|3375|-23021|-47182
+Portal Girassol|n|3375|-22887|-46919
+Lagoa do Porco|p|1900|-10337|-40620
+Porto Garibaldi|p|4864|-29826|-51374
+Porto do Piató|p|1076|-5539|-36943
+Poré|p|1076|-5399|-36880
+Lagoa das Porteiras|p|918|-4383|-37936
+Porto Novo|p|2177|-12504|-39187
+Porto Alegre de Baixo|p|1860|-10869|-42960
+Porto de Palha|p|1860|-10850|-42943
+Porto Caiuá|p|5155|-23258|-53713
+Residencial Portal dos Pássaros|n|3824|-23224|-45850
+Lagoa da Porta|p|2220|-11064|-38663
+Porto do Campo|p|162|-1062|-46407
+Porto do Barco|p|980|-2907|-39885
+Portal JK / Lunda|p|2079|-12498|-38249
+Porteiras|p|465|-3130|-42186
+Porto Santo|p|657|-1517|-45524
+Porangaba|p|1653|-9498|-36202
+Porto Seguro|p|203|-1006|-47418
+Assentamento Portal da Chapada|p|1084|-5566|-37972
+Porto do Abacate|q|303|270|-50898
+Porto Alegre|p|624|-5468|-44215
+Porteiras|p|3079|-17211|-44794
+Portal Terra Nova|n|3560|-23131|-47005
+Porto Alegre|p|218|-658|-47665
+Porto Formoso|p|622|-3450|-42371
+Porto das Melancias|p|622|-3435|-42279
+Porteiras|q|934|-3738|-38761
+Porteiras 1|q|934|-3741|-38763
+Porteiras 2|q|934|-3743|-38765
+Porto da Roça|p|535|-2544|-43690
+Recanto Portal das Minas - Paraíso dos Pássaros|n|3452|-20531|-47313
+Residencial Porto dos Sonhos|n|3452|-20539|-47332
+Porto Novo ou Mulato|p|201|-4418|-49390
+Portelinha|p|224|-2613|-54703
+Porto dos Mendes|p|2759|-21061|-45313
+Porto Taquari|p|3866|-23479|-49160
+Portela 3|p|3206|-21667|-42000
+Loteamento Portal das Praias|p|1249|-7364|-34951
+Pororoca|p|1597|-8158|-35869
+Porteiras|p|1473|-8503|-36142
+Portal do Santa Paula|n|3411|-23649|-46972
+Porto Santa Cruz|p|1950|-15510|-41323
+Portal do Vale|n|3813|-21909|-47886
+Porto Cambira/Passo Piraju|i|5134|-22421|-54689
+Porto Novo|p|170|-2625|-54979
+Portão Belterra|p|170|-2676|-54845
+Portal Alvorada|n|3544|-23290|-46034
+Porto Velho|n|3544|-23326|-45984
+Portal dos Nobres|n|3285|-22764|-47265
+Portugal|p|471|-1630|-45237
+Porteira|p|1782|-10606|-36880
+Porto da Serra|p|1965|-9300|-38270
+Condomínio Pôr do Sol|n|5457|-16739|-47948
+Comunidade Porto Braga|p|133|-2738|-65355
+Condomínio Porto Seguro|n|3298|-21100|-50544
+Centro do Porfiro|p|528|-5354|-44267
+Lagoa dos Porcos|p|2123|-10115|-37996
+Porto Alegre|p|2123|-10132|-37977
+Porto do Boi|i|2137|-16836|-39165
+Portal do Éden|n|3539|-23430|-47339
+Portal das Hortências|n|3314|-23056|-46637
+Portal das Rosas|n|3314|-23071|-46627
+Portal dos Nobres|n|3314|-23123|-46500
+Porto Atibaia|n|3314|-23099|-46491
+Residencial Portofino Atibaia|n|3314|-23077|-46562
+Novo Porto João André|p|5119|-21182|-51986
+Fazenda Porta do Céu|p|4027|-22926|-51434
+Lagoa do Porco|p|1773|-9979|-37195
+Porteira|p|1832|-13306|-42150
+Porto Said|n|3352|-22683|-48327
+Porto Felício|p|4203|-23261|-53695
+Porto Grande|q|182|-2319|-49380
+Porto Alegre|q|182|-2437|-49727
+Porto do Campo|q|182|-2281|-49636
+Portim|i|11|-10664|-61768
+Porto Seguro|i|158|-4364|-53515
+Novo Porto|p|60|-9231|-71650
+Parque Portugal|n|3896|-22924|-46971
+Porteira Grande|p|2276|-19562|-42878
+Portela|p|1981|-17778|-39977
+Portal das Nogueiras|n|3870|-23378|-47927
+Condomínio Porto Alegre|n|3677|-22787|-47114
+Porto do Sol|n|3677|-22786|-47109
+Poranga Ii|q|102|-3110|-58461
+Condomínio Portal da Mata|n|3363|-23109|-45695
+Portal Canaã|n|3363|-23142|-45680
+Porto Alegre|p|529|-5467|-44209
+Portal da Serra|n|1622|-7999|-38395
+Porto do Caititu|p|560|-4783|-45465
+Porto dos Escalvado|n|4479|-26826|-48738
+Portal das Colinas|n|3587|-23288|-46531
+Porto das Balsas|p|238|-5706|-48177
+Loteamento Porto Miramar|n|3318|-23231|-48969
+Porta Florada|n|1535|-8210|-35522
+Portelinha|n|2389|-19784|-42164
+Porão Grande|q|593|-2706|-45243
+Porão dos Pirros|q|593|-2660|-45252
+Portal de Goiana Residence|n|1533|-7581|-35051
+Condomínio Porta do Sol|n|3832|-23427|-47186
+Porto Praia|i|131|-3410|-64547
+Porto Canoa|n|903|-4538|-37686
+Portal das Águas|n|3492|-23714|-47118
+Portal de Ibiúna|n|3492|-23677|-47164
+Portal das Mangas|n|3540|-23145|-47083
+Porto Bom Socorro|i|129|-4026|-69492
+Porto Trombetas|n|234|-1471|-56378
+Comunidade Portelinha|n|101|-3114|-60321
+Porto Plácido|p|2913|-20296|-42889
+Portal dos Nobres|n|3644|-22766|-47270
+Porto Vitória|n|3491|-21811|-48905
+Porto Grande|p|273|-782|-48005
+Recanto Portela|n|3720|-23258|-47486
+Porto Comunitário|p|5389|-14148|-48118
+Porto de Camanaus|i|125|-148|-66936
+Porvenir|i|125|1032|-66802
+Porenquanto|p|685|-6534|-42147
+Jardim de Portugal|n|3790|-23303|-46208
+Porto das Piranhas|n|2322|-19506|-45420
+Porto Velho|q|2956|-15956|-44885
+Porção Grande|q|662|-3043|-45172
+Condomínio Porta do Sol|n|3586|-23447|-47197
+Poranga|i|80|-3525|-59248
+Poronga|i|80|-3579|-59125
+Loteamento Portal de Pirapora|n|3775|-23664|-47674
+Porto Figueira|p|4306|-23403|-53809
+Porto Santana|p|4190|-25652|-52467
+Porto de Dom João|q|2183|-12611|-38662
+Novo Porto Lima|i|83|-4372|-69728
+Porto Cordeirinho|i|83|-4385|-69998
+Porto Espiritual|i|83|-4406|-69864
+Portal das Garças|n|3730|-21545|-51972
+Porto Sauípe|n|1951|-12390|-37884
+Fazenda Porteiras|q|1951|-11943|-38053
+Residencial Por do Sol|q|608|-2929|-44259
+Porto Alegre|q|616|-3166|-44276
+Condomínio Portal do Cerrado|n|5354|-16856|-49018
+Porto Alegre|i|59|-9100|-70742
+Porto Brasil|i|59|-8934|-71384
+Porto da Pedra|q|2075|-12847|-38912
+Condomínio Porto Belo|n|1781|-11243|-37299
+Fazenda Porto da Vila|i|1944|-8544|-39411
+Porto Velho|i|95|-6911|-70348
+Porto Velho II|i|95|-6908|-70342
+Porto das Mesas|n|4950|-29934|-52320
+Porto Alegre|i|126|-4249|-69439
+Porto Franco|i|126|-3573|-69371
+Porto Lutador / Porto da Redenção|i|126|-3403|-68684
+Porteiras|q|486|-3771|-42816
+Porcao|i|8|-11082|-60745
+Portinho|q|513|-1825|-44870
+Portões / Portão|i|1496|-8519|-39328
+Porto do Campo 1|q|1898|-13962|-39052
+Porto do Campo 2|q|1898|-13968|-39052
+Porto do Campo|q|1898|-13965|-39052
+Comunidade Porto Limoeiro|i|124|-2997|-68938
+Porto Gama|i|124|-3315|-67927
+Porto Novo 1|i|124|-3013|-68143
+Porto Velho|i|124|-3410|-69345
+Portal Ecológico do Salto do Paranapanema|n|3701|-23166|-49372
+Porteira|q|1641|-8704|-37391
+Condomínio Portal das Águas|n|3381|-22906|-50537
+Porto de Trás|q|2004|-14276|-38998
+Porto do Oitizeiro|q|2004|-14311|-39105
+Porto Alegre|n|2074|-13843|-40621
+Porto Grande|q|222|-2639|-49678
+Porto Grande|q|3116|-18594|-39763
+Porto Alegre|i|107|-2637|-67126
+Porto Antunes|i|107|-2891|-66947
+Porto Aves|i|97|-2165|-66501
+Porto|i|210|-6842|-57636
+Condomínio Porto Laranjeiras|n|3699|-23001|-46394
+Porto do Campo|q|2076|-13917|-38983
+Comunidade Porto Alegre|n|100|-7058|-71692
+Porto do Campo|q|1835|-17518|-39258
+Porto Santo|q|245|-1216|-48810
+Portal dos Gregórios|n|1744|-9596|-35867
+Porteirão|i|1631|-9092|-38159
+Portal do Anhembi / Recanto Feliz / Parque Bela Vista|n|3423|-22594|-48306
+Nova Porto XV|n|5114|-21720|-52261
+Porakasi|i|137|2628|-63887
+Porapi|i|137|3045|-63781
+Portal do Sol|n|3466|-20776|-49220
+Poreboo / Poreby|i|5248|-9727|-53770
+Porto Camélia|n|2825|-21089|-45183
+Portal da Serra|n|2634|-19527|-43881
+Porto do Conde|n|4992|-29967|-51795
+Porteira|i|115|-1373|-57977
+Porto Independência|n|3392|-20972|-51697
+Porto Nascimento|i|132|-2803|-67694
+Residencial Portal do Lago|n|3437|-22501|-47179
+Portal do Paranapanema|n|3669|-23337|-48905
+Condomínio Portal do Rio Grande|n|3601|-20110|-47977
+Sítio Porteiras|n|1747|-9635|-36502
+Porto de Baixo|q|453|-2498|-44543
+Portugal|q|453|-2461|-44658
+Condomínio Porto do Lago/Vaca Brava|n|5324|-16302|-48499
+Porto Carvalho|q|5246|-15008|-59942
+Porto Estaleiro|i|45|-12347|-62768
+Portal do Bosque|n|3517|-21300|-49079
+Porco|i|544|-5420|-45625
+Porto Alegre|i|544|-5423|-45628
+Porto Velho|i|544|-5630|-45494
+Portal do Sol|n|4438|-27154|-53726
+Porto Velho|i|136|4007|-64495
+Portal dos Pássaros|n|3533|-24304|-47051
+Novo Porto Alegre|i|5202|-14571|-53189
+Chácaras Portal do Itaqueri|n|3399|-22547|-47743
+Porto Praia|i|133|-2898|-65154
+Portal de Piratininga|n|3707|-22397|-49114
+Portal da Cachoeira|n|3696|-22794|-46572
+Portal do Pinhal|n|3696|-22777|-46565
+Sítio Pôr do Sol (Gama)|o|5569|-15981|-48107
+Pôr do Sol|i|404|-9446|-48163
+Chácaras Portal da Serra|n|2355|-21933|-46373
+Porto do Nascimento|q|569|-1974|-44736
+Jardim Pôr do Sol|n|2623|-22778|-46236
+Portelinha|i|123|-404|-65016
+Porções|q|1895|-11100|-40213
+Porto Cubatão|n|3379|-24974|-47948
+Portal do Horizonte|n|2868|-19415|-44101
+Porto do Paiol|a|501|-5276|-43784
+Portal do Sabiá|n|3463|-21597|-49784
+Pôr do Sol Dourado|n|3463|-21480|-49688
+Porto Militão|n|3389|-19947|-49935
+Porquinhos|i|520|-6090|-45565
+Povoado Porteira|i|520|-6095|-44997
+Condomínio Porto das Águas|n|4188|-22695|-51351
+Pora|i|143|1824|-62263
+Pora III|i|143|1811|-62254
+Pora IV|i|143|1830|-62242
+Pora II|i|143|1816|-62250
+Condomínio Portal de Igaratá|n|3497|-23214|-46122
+Portal das Colinas|n|3344|-23104|-48281
+Portal Bela Vista|n|2469|-22190|-45320
+Porto Querência|n|4203|-22973|-53602
+Portinho|q|647|-1678|-44977
+Balneário Porto Seguro|n|3920|-22752|-51194
+Porto Alvorada|n|3920|-22745|-51204
+Porto das Cabeceiras|q|534|-2138|-44685
+Porto de Baixo|q|534|-2228|-44661
+Porto Servano|q|2420|-17021|-42562
+Porto dos Alves|q|2420|-17029|-42575
+Porto Cobrinco|n|4053|-23353|-53718
+Portelinha|n|242|-1184|-47197
+Porto da Rua|n|1742|-9241|-35354
+Porto do Rio Prado|n|3804|-21023|-50443
+Porto Lindo|i|5145|-23785|-54588
+Portal dos Dourados II|n|3676|-21225|-51834
+Portão de Ferro|n|3676|-21218|-51843
+Porteira|i|444|-9449|-48369
+Porto Alegre|i|68|-9162|-70238
+Porto Rico|i|68|-9183|-70249
+Portal do Catavento|n|3301|-23183|-49042
+Porteira|i|370|-8512|-47445
+Portal Esperança Garcia|n|802|-6958|-42684
+Loteamento Portal das Araras|n|3779|-19925|-50682
+Condomínio Portal dos Pássaros|n|3275|-23555|-47887
+Porto Velho|q|3913|-24688|-48785
+Porto Novo|q|3913|-24681|-48811
+Porto José Alves|a|903|-4531|-37800
+Porto Grande|o|635|-2659|-44354
+Lagoa do Porco|q|746|-9449|-42687
+Porto Leucádio|q|5541|-14973|-49304
+Portal Parnaíba|o|882|-4906|-42839
+Condomínio Portal da Serra|n|2486|-21013|-42984
+Porto Coris|q|2682|-17060|-42723
+Porto Velho|q|3510|-24677|-48792
+Porto Ubá|n|4098|-24045|-51627
+Porto Espanhol|n|4219|-24348|-51421
+Porto Velho|q|3520|-24664|-48785
+Porto Velho|i|5245|-10778|-51005
+Poraque|o|303|669|-50445
+Porto do Designo|a|793|-4304|-42936
+Vila Porto Alegre|u|178|-1005|-50881
+Porto de Palha 1|o|1590|-9336|-40345
+Porto de Palha 2|o|1590|-9339|-40346
+Portão|a|531|-1913|-45824
+Porto Feliz|a|2940|-19072|-50415
+Condomínio Pôr do Sol|o|3570|-22557|-47339
+Portal dos Eucaliptos|o|3570|-22649|-47415
+Porto Cunha Bueno|o|3813|-21699|-47814
+Porto Luiz I|a|52|-9991|-66937
+Portão de Ferro|o|3223|-22410|-42322
+Porto|a|1126|-5517|-36769
+Porteiras|a|2205|-10409|-37976
+Porteiras|l|2220|-11049|-38856
+Porcão|o|653|-5203|-42903
+Porto do Carão|a|1182|-5200|-36701
+Porto do Banco|o|501|-5140|-43247
+Vila Porfírio|o|941|-7127|-39453
+Condomínio Portal São José|o|3553|-22347|-48625
+Portal da Colina|o|2802|-20730|-46561
+Porto Velho|o|2802|-20663|-46518
+Porteira do Professor|o|21|-13093|-60300
+Porto Velho|a|5300|-10529|-50853
+Porto Izidoro|o|473|-8705|-46558
+Porteiras - Carrapicho Novo|o|1607|-7925|-36303
+Porteiras 2|o|1607|-7921|-36294
+Chácara Porto das Formigas|l|2844|-19502|-45000
+Vila Porto Buriti|o|2793|-17237|-46466
+Porto Arrepiado|l|3060|-18379|-48732
+Porto Morrinho|o|5128|-19464|-57416
+Porto da Manga|o|5128|-19258|-57236
+Porteira das Chaves|o|2513|-19663|-44412
+Comunidade Porto Limão|o|5201|-16144|-57998
+Porãozinho|o|593|-2772|-45273
+Porãozinho 2|o|593|-2677|-45190
+Porcos|o|475|-5915|-45299
+Porto Alegre|o|475|-5304|-45053
+Porto Carrapicho|o|1533|-7645|-34881
+Porteira|o|2201|-11657|-38888
+Comunidade Porto Nazaré|o|131|-3652|-64232
+Porto Isabel|l|5154|-23999|-54202
+Condomínio Porto do Rio Pardo|o|3609|-21620|-47060
+Porçãozinho|o|2642|-15488|-44878
+Porteirinha|o|1953|-10583|-38855
+Porto da Mandioca|o|2548|-20099|-49304
+Fazenda Porangaí|o|294|-6607|-49363
+Porto Seguro|o|2153|-10875|-38708
+Sítio Porcão|o|918|-4374|-37983
+Sítio Porcão I|o|918|-4371|-37987
+Porto Alegre de Cima|o|1860|-10874|-42964
+Porto Novo|o|1860|-11403|-43240
+Porto de Folha|o|1860|-11208|-43717
+Porto da Barra|o|1675|-9328|-38219
+Porteira Velha|o|2134|-14527|-40448
+Porterinha|o|673|-4983|-42407
+Comunidade Porongaba|o|108|-7604|-66318
+Lagoa da Porta|o|2194|-12409|-41594
+Porto Franco|o|2243|-10433|-42521
+Porteira|o|2060|-13688|-41924
+Porto dos Barcos|o|980|-2919|-39868
+Portal dos Nobres|o|3841|-21221|-47653
+Portal da Esperança|o|774|-4826|-42561
+Porteira da Cruz|o|1821|-10865|-37906
+Porto Alencastro|o|5161|-19676|-51047
+Porto do Sapucaí|o|2938|-22257|-45802
+Lagoa da Porca|o|1023|-3518|-39013
+Lagoa da Porca I|o|1023|-3517|-39019
+Loteamento dos Portugueses|o|2261|-16230|-40690
+Povoado Por do Sol|o|666|-3463|-45541
+Bairro do Porto|o|3847|-22550|-46579
+Porteira do Retiro|o|2319|-21081|-45474
+Porteira da Cruz|o|2340|-20231|-44003
+Portal Serra Azul|o|2714|-20063|-44394
+Porto Ferrolho|o|2183|-12696|-38632
+Porcos|o|2168|-11306|-39284
+Assentamento Porteira|o|1520|-8256|-37744
+Porto Ferrão|o|3645|-21540|-49156
+Porto Natal|l|4203|-23151|-53636
+Comunidade Porto Alegre|o|86|-8850|-67700
+Comunidade Porto Alto|o|86|-8746|-68997
+Porcos|o|972|-4635|-41035
+Porcos I|o|972|-4633|-41034
+Porto do Meio|o|3499|-23794|-45150
+Porteiras|o|1067|-3877|-41035
+Portão de Ferro|o|1903|-15724|-39038
+Porto Bonito Agrovila 2|o|1938|-13111|-44823
+Povoado Porto Seguro|o|483|-3598|-46090
+Porteiras|o|1743|-9951|-36495
+Porteiras 2|o|1743|-9958|-36488
+Vila Porteiras|o|943|-2874|-40172
+Vila Porteiras I|o|943|-2879|-40170
+Vila Porteiras II|o|943|-2873|-40176
+Porto do meio|o|513|-1285|-44948
+Porto de Pompéu|o|2850|-19163|-45103
+Porto Picapau|o|2426|-20333|-44669
+Portão|o|2358|-22589|-46098
+Vila Portes|o|4110|-25761|-49317
+Residencial Portal dos Nobres|o|3605|-21143|-51085
+Comunidade Porto Inhuma|o|97|-2280|-66441
+Porto da Formiga|o|2844|-19510|-44998
+Loteamento Pôr do Sol - Girassol|o|5388|-15730|-48355
+Porto Chico Periquito|o|2206|-9444|-40811
+Porto Velho|o|884|-7658|-44727
+Portal da APA do Pratigi|o|1980|-13901|-39461
+Porto Santa Maria|o|3699|-22975|-46351
+Portal dos Ouros|o|2369|-21397|-45816
+Porto Seguro|l|5171|-21685|-52491
+Porto Novo|o|535|-2689|-43681
+Porto Santa Cruz|o|1907|-15508|-41321
+Condomínio Porto do Gato|o|5465|-13790|-48394
+Porto|o|3501|-20411|-51371
+Porcão|o|632|-6502|-43767
+Porteira|o|1796|-10562|-37181
+Povoado Portinho|o|536|-2659|-43951
+Fazenda Porteira|o|2106|-11484|-38515
+Portal do Peixe|o|5106|-20480|-55681
+Porto da Mariquita|o|2299|-20338|-45974
+Porto Alegre|o|2345|-16920|-45378
+Portela 2|o|3206|-21657|-42001
+Sítio Porto Alegre|o|1646|-7927|-36015
+Porto São Vicente|o|2245|-18924|-45239
+Porto Biguá|l|4610|-27605|-54835
+Porto Frio|o|489|-5742|-43920
+Fazenda Porto Seguro|o|2229|-14558|-39175
+Condomínio Portal do Lago|o|2825|-21110|-45161
+Porto Faria|o|2825|-21109|-45161
+Porto da Mata|o|580|-2597|-45046
+Porão|o|580|-2764|-45058
+Pororoca 2|o|1597|-8162|-35867
+Fazenda Porto Belo|o|2399|-20927|-46107
+Fazenda Porto Carrito (AJP)|o|2399|-20953|-46081
+Porto Itaci|o|2399|-20999|-46023
+Porto Conde|o|4992|-30003|-51786
+Porto Moisés Lupion|o|3976|-25591|-53979
+Porteiras 2|o|1473|-8501|-36135
+Lagoa dos Porcos|o|2124|-12838|-41922
+Porteiras|o|2124|-13013|-41854
+Comunidade Porto Artur|o|130|-5731|-63652
+Porção do Damião|o|586|-4417|-45127
+Porto Rico|o|1599|-8721|-35125
+Porto Santo Antônio|o|5143|-23478|-54001
+Porteiras II|o|2146|-12554|-39395
+Sítio Pororoca|o|1383|-6478|-36227
+Porfírio|o|1694|-9753|-36746
+Porto do Utensílio|o|517|-4890|-44699
+Porto do Utensílio II|o|517|-4887|-44699
+Condomínio Portal do Sol|o|4289|-25786|-49140
+Porto Sibil|o|521|-6329|-46071
+Porto|o|3667|-23456|-45689
+Sítio Porteiras|o|1453|-7801|-36762
+Porto de Areia|o|3904|-20841|-48245
+Porto da Mata|o|585|-2839|-42699
+Porteiras|o|2199|-12832|-43875
+Porteira Nova|o|1984|-11691|-41852
+Portal do Itambé|o|2407|-20424|-46984
+Porto Seguro|o|2407|-20465|-46887
+Por Enquanto|o|836|-6326|-42646
+Porco Morto|o|523|-5742|-44171
+Portos das Pedras|o|523|-5758|-44018
+Povoado Porcos|o|631|-5000|-43646
+Porteira|o|494|-3332|-45034
+Porto Alves|o|4608|-29795|-53229
+Porto Alegre|o|113|-2180|-65226
+Lagoa dos Porcos|o|1677|-9376|-36719
+Lagoa dos Porcos 2|o|1677|-9376|-36739
+Condomínio Pôr do Sol|o|4286|-22624|-52656
+Por Enquanto|o|2073|-10754|-44059
+Sítio Porão|o|1564|-8659|-35885
+Pororoca|o|1783|-10484|-36833
+Portinho|o|1988|-13833|-39050
+Loteamento Portal das Ilhas|o|4214|-23183|-49691
+Portal das Águas|o|5517|-15183|-49547
+Porto de Santana|o|1799|-10571|-36684
+Porcos|o|1034|-4636|-41034
+Condomínio Portal da Prata|o|2964|-20065|-44828
+Porangaba|o|3770|-20898|-47894
+Porto de Pesca Rio Grande|o|2846|-20154|-48676
+Fazenda Porteira|o|1846|-12466|-39133
+Condomínio Portal dos Nobres|o|3389|-20039|-49859
+Portal Beija Flor|o|5333|-14161|-47598
+Condomínio Pôr do Sol|o|2395|-20562|-44838
+Porto das Redes|o|1816|-10812|-37036
+Porto Espírito Santo|o|402|-12622|-47887
+Porto de Areia da Cesp|o|3485|-21775|-48983
+Fazenda Porteiras|o|2193|-10882|-40280
+Porto Floresta|o|4203|-22830|-53415
+Porto de Baixo|o|502|-1964|-44539
+Porto do Capim|o|502|-1922|-44512
+Porto do Caratatiua|o|502|-2019|-44538
+Porcos|o|801|-3360|-42030
+Porto Chalana|o|4414|-27186|-52830
+Portugueses|o|3632|-20605|-50031
+Loteamento Pôr do Sol|o|2401|-19484|-50819
+Porto Novo|o|2746|-18537|-45230
+Porto Velho|o|2746|-18523|-45284
+Porteiras|o|5536|-13127|-46406
+Porções|o|2055|-11779|-38927
+Português|o|198|-1867|-57051
+Porto|o|3091|-22341|-45054
+Condomínio Pôr do Sol|o|5469|-15858|-51427
+Portal da Mata|o|2478|-20341|-46953
+Recanto do Porto|o|2478|-20409|-46860
+Porto da Balsa|o|2716|-14757|-43927
+Porto da Pedra|o|2248|-19153|-42504
+Porto Palmeira|o|4624|-29688|-50946
+Porto da Ilhota|o|644|-3852|-45220
+Sítio Pororoca|o|1408|-7720|-35893
+Porteira|o|1822|-10563|-37180
+Portão|o|682|-5957|-41013
+Porantava|o|2591|-22351|-46284
+Poruquara|o|4047|-25305|-48274
+Portal da Mantiqueira|o|3806|-22828|-45631
+Porteiras|o|2925|-19010|-43958
+Porto Feliz|o|3009|-21766|-44499
+Porto Felício|o|2444|-19982|-47522
+Lagoa dos Porcos|o|1771|-10243|-37380
+Porto de São Domingos|o|5444|-19227|-50747
+Porto Militão|o|2958|-19922|-49924
+Porangaba|o|959|-4248|-38970
+Porangaba I|o|959|-4241|-38967
+Porto Galvão|o|4068|-22951|-50516
+Porteirinhas|o|2576|-21449|-43871
+Porto Alegre|o|2732|-20351|-44032
+Porto do Cedro|o|2372|-21090|-45245
+Porto dos Índios|o|2893|-22081|-43714
+Porteira da Pedra|o|2424|-20317|-47243
+Porcos|o|747|-7752|-42918
+Porteiras|o|5413|-13127|-46406
+Porto Amaral|o|3718|-19806|-50524
+Porto Franco|o|307|1734|-50800
+Porto Velho|o|4189|-25546|-49921
+Portelândia|o|815|-7046|-41678
+Porto Alegre|o|1918|-12405|-44759
+Porto Velho|o|2709|-22438|-45142
+Portal Pedra Redonda|o|3627|-22700|-51217
+Portal de Ouro|o|5504|-14774|-49568
+Porto Brum|o|4852|-27322|-52127
+Porto|o|3004|-19301|-43196

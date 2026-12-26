@@ -1,0 +1,620 @@
+Paupina|b|949|-3861|-38492|26446
+Jardim São Paulo|b|1596|-8082|-34944|29996
+Pau da Lima|b|2162|-12920|-38443|20665
+Cidade Parque Paulista|b|3199|-22643|-43257|27210
+Pau Amarelo|b|1586|-7910|-34832|31393
+Pau Miúdo|b|2162|-12961|-38483|15793
+Paulicéia|b|3811|-23667|-46586|23237
+Pauline|b|3183|-22737|-43366|27085
+Jardim Paulista|b|1586|-7952|-34897|23119
+Paulo VI|b|2309|-19840|-43890|11915
+Santa Paula|b|3812|-23617|-46563|17622
+Paulicéia|b|3700|-22747|-47649|11304
+Parque São Paulo|b|3980|-24975|-53461|9523
+Jardim Paulistano|b|1293|-7250|-35895|8154
+Paulo Corrêa|b|119|-2645|-56736|13323
+Paulista|b|3700|-22739|-47659|7106
+Jardim São Paulo|b|1590|-9368|-40538|6557
+Conjunto Paulo VI|b|2309|-19832|-43886|3216
+Jardim São Paulo|b|1337|-7150|-34848|4455
+Jardim São Paulo|b|3759|-22408|-47580|7328
+São Paulo|b|2309|-19869|-43925|3062
+São Paulo|b|4479|-26877|-48660|8669
+Paul|b|3173|-20330|-40338|4644
+Jardim Paulista (I, II, III e IV)|b|4120|-23408|-51869|4674
+Vila Paulista|b|3759|-22434|-47547|5967
+São Paulo|b|2558|-18876|-41956|5313
+Paulo Camilo|b|2315|-19961|-44133|4395
+São Paulo|b|2176|-12962|-39243|6644
+Jardim Paulista|b|5122|-20488|-54610|2682
+Jardim São Paulo|b|3048|-17888|-41497|3990
+Jardim Paulista|b|5219|-15618|-56086|2245
+Vila São Paulo|b|2309|-19866|-43923|1443
+Santa Paula II|b|3173|-20418|-40337|2370
+Jardim São Paulo|b|3345|-23277|-47685|4805
+São Paulo|b|5044|-28058|-51994|6625
+Santa Paula|b|2558|-18833|-41996|2832
+São Paulo|b|4864|-29705|-51492|4017
+Paumirim|b|934|-3737|-38679|2138
+Parque São Paulo|b|21|-12748|-60105|3263
+Jardim São Paulo|b|5309|-14592|-57478|2926
+do Paulas|b|4553|-26229|-48607|3509
+Pau Serrado|b|994|-3868|-38653|2050
+Jardim Paulista|b|3972|-24024|-52352|2724
+Santa Paulina|b|4377|-27071|-52598|1691
+Santa Paula|b|3113|-20369|-40383|1380
+Pau Miúdo|b|1953|-10487|-39023|2465
+Alto Paulista|b|4677|-29664|-51055|2380
+Parque São Paulo|b|2057|-12871|-38353|1389
+São Paulo|b|4974|-30904|-55495|1775
+Vila Paulista|b|3352|-22868|-48467|1392
+Jardim Paulista|b|1|-9892|-63041|1490
+Pau Brasil|b|3827|-22750|-48561|2056
+Jardim Paulista|b|3789|-22446|-47543|2338
+Vila São Paulo|b|3519|-24178|-46783|1270
+Jardim Pauliceia|b|3532|-24116|-49309|1776
+Pau Ferrado|b|749|-6781|-43016|1480
+Jardim São Paulo|b|3532|-24120|-49348|1608
+Santa Paula I|b|3173|-20416|-40333|679
+São Paulo|b|1501|-8010|-34974|992
+Jardim Paulistano|b|2804|-18614|-46520|922
+Jardim Novo Paulista|b|4120|-23409|-51864|645
+São Paulo|b|4451|-27792|-50333|876
+São Paulo|b|4807|-28397|-53908|1093
+Paulo VI|b|713|-4838|-42164|1125
+Paulo Ximenes do Prado|b|956|-3923|-40385|1678
+Jardim São Paulo|b|2044|-9437|-40499|536
+Jardim Paulino|b|3972|-24060|-52413|734
+Residencial Santa Paula|b|3393|-21139|-49000|699
+Vila Paulista|b|3393|-21128|-48986|698
+Vila Paulista|b|3335|-20956|-48469|786
+Santa Paulina|b|4355|-28272|-49148|956
+Vila São Paulo|b|3615|-24091|-46612|735
+São Paulo|b|633|-2636|-44142|450
+Jardim São Paulo|b|3870|-23346|-47843|561
+Vila Paulina|b|3870|-23359|-47872|558
+Vila São Paulo|b|3870|-23348|-47859|544
+Nova Paulínia|b|3677|-22768|-47151|559
+Vila Paulo Gonçalves|b|910|-6938|-38956|751
+Jardim São Paulo|b|4|-13201|-60819|841
+Jardim Paulista|b|3870|-23337|-47838|406
+Paúba|b|3833|-23799|-45546|460
+Vila Paula|b|3335|-20957|-48488|429
+São Paulo|b|4379|-27193|-52033|327
+Pau-D'Óleo|b|2245|-19159|-45453|473
+Pau Ferro|b|1596|-7967|-34973|89
+Jardim Paulistana|b|821|-8127|-41137|320
+São Paulo|b|4696|-29319|-51498|211
+Paulista Grande|b|821|-8147|-41154|179
+Morro do Pau d' Óleo|b|2762|-19765|-43033|150
+Jardim Paulista|d|3829|-23562|-46657
+Pau a Pique|d|1916|-9620|-41622
+Pau Ferro|d|1602|-8183|-39213
+Paula Pereira|d|4369|-26048|-50522
+São Paulinho|d|894|-6175|-39661
+Paulista|d|3108|-18664|-40796
+Pau Terra|d|5560|-14087|-48969
+Paulópolis|d|3713|-22097|-50252
+Pau Ferro|d|1594|-8848|-36108
+Paus Branco|d|993|-4890|-39483
+São Paulo das Tunas|d|4786|-27897|-54328
+Pau D'Alho do Sul|d|3935|-23517|-50890
+Paulistânia|d|3919|-24155|-53376
+Vila São Paulo|d|4813|-28677|-51363
+Lagoa de Pau|d|2638|-19562|-42710
+Paulo Afonso|n|3829|-23786|-46727
+Pau Seco|p|1957|-12358|-38919
+Pau Ferro|p|1590|-8962|-40720
+Pau-Santo|p|1509|-8346|-35894
+Pau Branco|p|934|-3682|-38734
+Pau Branco|p|1162|-4910|-37411
+Morro do Paula|p|4892|-29811|-51067
+Morro do Paula|p|5004|-29810|-51071
+Pau d'Arco|p|1057|-3718|-40565
+Pau Cheiroso|p|508|-4658|-43845
+Comunidade São Paulo|p|109|-3273|-60952
+Pau d'Arco|p|469|-4279|-44851
+Pau Ferro|p|2034|-11167|-40628
+Paus Brancos|p|1041|-5422|-39450
+Paulicéia|p|1017|-4222|-38552
+Paulicéia 2|p|1017|-4208|-38569
+Pauzinho|p|1900|-10176|-40414
+Pau Ferrado|p|533|-5512|-45926
+Pau d'Arco|p|1045|-4917|-37909
+Pau de Cinza|n|882|-5088|-42646
+Pau d'Alho|p|2012|-16870|-39809
+São Paulino|p|2012|-16839|-39671
+Paula Pessoa|p|954|-3354|-40873
+Paulista|p|1860|-10787|-42767
+Pau d'Arco|p|1860|-11050|-43118
+Pau de Colher|p|1824|-11140|-37923
+Sítio Pau d'Arco|p|1051|-3994|-40910
+Pau d'Arco|p|958|-4209|-40942
+Pau de Colher|p|1821|-10774|-37872
+Pau-de-Leite|p|1821|-10827|-37831
+Paulica|p|661|-3519|-43982
+Pau-Ferro|p|1566|-8705|-36290
+São Paulo|p|465|-3118|-41957
+Pau Branco|p|998|-3481|-40456
+Pau Brasil|p|1862|-14973|-40603
+Pau d'Arco|p|972|-4560|-40677
+Pau d'Arco 1|p|972|-4562|-40679
+Paú|p|624|-5644|-44325
+Pau d'Arco|p|1365|-7914|-37143
+Pausada|p|483|-4323|-46740
+Pau Vermelho|p|665|-4376|-45338
+Pau d'Alhinho|n|3700|-22717|-47712
+Pau d'Arco II|p|570|-3385|-45314
+São Paulo I|p|928|-7039|-39339
+Pau de Rato|p|2144|-10735|-39053
+Centro dos Paulos|p|457|-3867|-45937
+Pau Ferro|p|1674|-9681|-36744
+São Paulo II|p|262|-1372|-47487
+São Paulo|p|2221|-10108|-39495
+Pau Bento|p|1693|-9874|-36434
+Pau Ferro|p|1693|-9900|-36413
+Pau Ferro|p|1581|-8631|-36015
+Paulistão|p|542|-4490|-47506
+São Paulo das Pedrinhas|p|257|-1156|-48272
+Vila Paulo Fonteles|n|240|-5914|-50230
+Pau Ferro Velho|p|1703|-9003|-37585
+Pau Ferrado|p|1975|-13346|-41320
+Chácara Santa Paula|n|3570|-22611|-47372
+Pau de Remo|p|260|-1780|-46871
+Chácaras Pau Pintado|n|3850|-22828|-47342
+Pau da Faceira|p|1730|-10015|-36673
+Pau do Descanso|p|1747|-9638|-36415
+Pau de Espinho|p|1870|-15105|-41208
+São Paulo|p|572|-3184|-43727
+Pau d'Arco|p|1694|-9781|-36750
+Pau de Colher|p|1955|-10630|-38174
+Paus Pretos|p|1955|-10627|-38201
+Pau-Ferro|p|828|-6941|-40467
+Pau Ferro|p|2207|-12138|-41611
+Pau Amarelo|p|1516|-9126|-36297
+Pau d'Arco|q|1652|-9820|-36617
+Pau Ferro dos Laranjeiros|n|1652|-9762|-36705
+Pau Ferrado|p|523|-5575|-43858
+São Paulo dos Pretos|p|631|-5234|-43868
+Pau Ferro|p|1656|-9707|-37070
+São Paulo|p|471|-1626|-45017
+Pau de Leite|p|2191|-11539|-38554
+Pau de Pilão|p|2213|-11793|-40835
+Pau de Cedro|p|1928|-12828|-39322
+Sítio São Paulo|p|1030|-6074|-38431
+Pau Roxo|p|511|-3822|-44930
+Paus Pretos|p|2126|-14528|-42779
+São Paulo|p|3155|-21035|-41074
+Pau d'Arco|p|619|-4747|-44568
+Pau Branco 2|p|892|-4216|-38666
+Pau-Ferro|p|1326|-7067|-35392
+Pau Santo|p|1603|-9002|-36714
+Pau Torto|p|1813|-11388|-37518
+Vila São Paulo|p|1220|-5263|-37086
+Pau Ferro|p|1880|-13142|-39851
+Vila Pau Amarelo|p|229|-972|-47314
+Pau Amarelo|p|173|-1452|-47366
+Pau d'Arco|p|2009|-11046|-42148
+Pau D'arco|q|151|-1734|-48770
+São Paulo Apóstolo|p|485|-4199|-45017
+Pau Ferro|q|2039|-13878|-40057
+Fazenda São Paulo|p|4421|-28245|-48780
+Pau Ferrado|p|553|-4960|-45579
+Sítio São Paulo|i|1531|-8802|-36487
+Paus|p|798|-9586|-44806
+Paulista|p|2193|-11010|-40430
+Pau de Colher|p|2187|-11468|-39858
+Pau de Rosa|q|182|-2250|-49516
+São Paulo dos Pretos|p|645|-5239|-43871
+Paudarco|i|208|-3869|-56945
+Pau Santo|p|549|-4482|-44998
+Pau Alto|p|1792|-10365|-36971
+Pau Brasil|i|3105|-19853|-40131
+Vila Paula|n|3587|-23338|-46650
+São Paulo|q|593|-2338|-45002
+Pau Mulato|p|301|442|-50589
+Pau Arcado|n|3376|-23223|-46724
+Pau Ferro I|q|1900|-10503|-40318
+Pau d'Arco|i|533|-5786|-45843
+Pau Ferro|p|1686|-9684|-37253
+Paulistinha|n|3435|-23870|-46835
+Jardim Paulista|n|3622|-22933|-47264
+Pau d'Óleo|q|2642|-15595|-44488
+Nova Pauliceia|p|3459|-21821|-48519
+Sítio Paus Brancos|i|1602|-8236|-38914
+Sítio Paula|q|1602|-8287|-38918
+Pau Ferro|i|1588|-8296|-36846
+Pau Nascido 2|q|541|-3394|-44185
+Pau Nascido|q|541|-3398|-44196
+Jardim Paulistano|n|3744|-24530|-47816
+Jardim São Paulo|n|3744|-24519|-47822
+Pau-Ferro|n|1994|-12198|-39689
+Sítio Paul|n|1052|-3561|-38862
+Pau Queimado|i|112|-6361|-61768
+Pau Queimado II|i|112|-6352|-61768
+Pau Ferro|q|1892|-13888|-42221
+Paulos|q|662|-2935|-45100
+Pau d'Óleo|p|2664|-16963|-43571
+Lagoa do Pau|n|1673|-10120|-36111
+Pau Lavrado|n|1919|-12307|-38373
+Pauzinho|i|108|-7379|-65382
+São Paulo|i|108|-7431|-65139
+Pauru|i|80|-3654|-59666
+do Pauru|i|80|-3655|-59680
+Chácara São Paulo|n|3761|-23735|-46370
+Pau Pombo|q|611|-2258|-45210
+Comunidade Nova Paulina|i|83|-4400|-69841
+Pau Ferro|q|1520|-7960|-37613
+São Paulino|i|86|-8941|-68608
+Comunidade São Paulo|n|86|-8752|-67406
+São Paulo|n|3119|-20441|-41031
+Pau Pombo|i|460|-5350|-46512
+Pau de Rosa|q|233|-2398|-49753
+Sítio Pau de Leite|i|1618|-8037|-38689
+Pau de Leite|q|1618|-8043|-38680
+Vila São Paulo|q|82|-2954|-57175
+São Paulo do Açú (3)|q|82|-2929|-57178
+São Paulo do Coraci|q|82|-2927|-57177
+São Paulinho|q|2021|-11393|-38110
+Pau Bruto|q|513|-1826|-44878
+Sítio Pau de Leite|q|1299|-6347|-37759
+Paus Pretos|q|2151|-13986|-43313
+Pau-Ferro Grosso|i|1641|-8598|-37296
+Pau da Letra|q|2142|-13484|-39544
+São Paulo|n|262|-1325|-47504
+Pau Furado|q|256|-780|-48584
+São Paulo do Sinésio|n|1633|-7885|-36241
+Pau Ferrado|q|1519|-8616|-35951
+Sítio São Paulo de Olivença|i|137|3188|-61260
+São Paulino|n|3803|-22559|-46881
+Pau D’óleo|q|2726|-17216|-42589
+Pau d'Arco|n|257|-1243|-48273
+Paulos|q|563|-3098|-45045
+Pau d'Arco|q|260|-1598|-46927
+Pau Branco|q|1753|-10210|-37115
+Pau de Pilão|q|1885|-10839|-43864
+Paulo Freire|a|1162|-5282|-37296
+Pau d'Arco|q|1467|-8532|-41069
+Pau d'Arco 2|q|1467|-8541|-41070
+Sítio Pau Amarelo|n|1747|-9658|-36456
+Pau Roxo|q|2212|-13487|-39162
+Pau de Colher|i|1828|-8715|-39258
+Paus Pretos|i|1828|-8562|-39348
+Pau Furado|i|63|-9429|-72711
+Pau Ferro|i|1006|-4922|-39941
+Paure|i|150|4732|-60586
+Paurê 2|i|150|4733|-60567
+Pau Branco|n|951|-3764|-40795
+Paulinho|i|79|-6873|-72226
+São Paulo|i|5202|-14280|-53066
+Pau d'Arco|q|2070|-13925|-43544
+Paus de Gamela|q|1983|-12483|-42065
+Pau de Leite|q|1572|-8118|-38729
+Pau Ferrado|q|1564|-8619|-35896
+Pau Ferrado|i|540|-5340|-45965
+Pau d'Arco|i|540|-5388|-45862
+Pau D'Arco|i|684|-8359|-44970
+Pau Torto 2|q|1813|-11393|-37494
+de Paulos|q|2295|-18412|-41306
+Pau de Colher|q|1841|-12594|-41325
+Pau Brasil (São Vidal)|i|366|-8362|-47674
+São Paulo Bagre|q|3379|-24957|-47891
+Pau Roxo|i|1034|-4754|-40955
+Pau-Ferro|i|1859|-10657|-38684
+Paus Altos|q|1846|-12346|-39162
+Paus Altos e Gavião|q|1846|-12380|-39155
+Pau de Colher|q|2058|-12564|-41386
+Pauipixuna|i|106|-2823|-65770
+Vila São Paulo|n|4088|-24523|-53392
+Pau Grande|q|2180|-12730|-39046
+Pau d'Arco|q|603|-3369|-43972
+Paulica|q|603|-3516|-43985
+Pau Escrito|i|4945|-27476|-53684
+Pau Preto|q|2716|-14850|-43917
+Pau Ferro|q|2112|-12065|-38594
+Paus Pretos|q|1707|-9631|-37302
+Paukalilajausu|i|5255|-14768|-59616
+Paus Pretos|q|1658|-9725|-37223
+Vila Paulista|n|3324|-21243|-49946
+Paulo Freire|a|1770|-11111|-37343
+Pau Escrito|i|4860|-27486|-53684
+Pau de Estopa|a|512|-3957|-44188
+Pau Pombo|l|501|-4717|-43419
+Paulo Freire|a|2091|-18096|-39660
+Comunidade Paulo Leal|o|16|-8911|-64005
+Pau Amarelo|a|1698|-8882|-35268
+Paus Brancos|o|1293|-7358|-36046
+Comunidade de Pau d'Óleo|o|2743|-16447|-44005
+Assentamento São Paulo|o|1590|-9397|-40586
+Lagoa do Paulista|o|1509|-8338|-36009
+Paulo Vinhas|a|3116|-18365|-39788
+Pau Ferro 1|o|2239|-14886|-41102
+Pau de Copa|o|2239|-15142|-40777
+Paulo Freire|a|1806|-9850|-37482
+Paulo Jackson|a|1980|-14150|-39351
+Vila Paulo Fonteles I|o|240|-5929|-50300
+Vila Paulo Fonteles II|o|240|-5981|-49971
+Vila Paulo Fonteles III|o|240|-5999|-49926
+Paulo Freire|a|2940|-19050|-50199
+Pau Brasil|a|140|1790|-60359
+Paulo Freire|a|1006|-4927|-40081
+Paulo Freire/Serrana|a|1691|-9105|-35853
+Pau Peba|a|2230|-11988|-41154
+Pau Santo|o|1495|-8238|-35078
+Pau Santo 1|o|1495|-8236|-35060
+Pau Santo 2|o|1495|-8237|-35093
+Pau d’Arquinho|o|1057|-3739|-40562
+Pau Brasil|a|2006|-14056|-39979
+Pau da isca|o|151|-1782|-48717
+Fazenda Santa Paula|o|1865|-12142|-45479
+Pau Pombo II|o|501|-4495|-42888
+Paulo Freire 3|a|1188|-5366|-35577
+Pau d'Arco|l|587|-4748|-44569
+Paus Preto|a|2195|-14760|-43501
+Paul de Graça Aranha|o|3115|-19296|-40588
+Paulista|o|5381|-17517|-47559
+Pau Brasil|o|508|-4406|-43844
+Pau Não Cessa|o|508|-4795|-44244
+Pau de Óleo|o|2680|-21276|-45051
+Pau Rachado|o|3252|-22764|-42135
+Pau do Besouro|o|2176|-13028|-39268
+Pau Grande|o|1784|-10966|-37523
+Paulas|o|2626|-19986|-44570
+Assentamento Paulista|o|1622|-8366|-38501
+Fazenda Pau de Colher|o|1969|-14237|-42820
+Pau de Alho|l|1998|-12345|-41544
+Pau Amarelo|l|1826|-11419|-37668
+Sítio São Paulo|o|1477|-7541|-40427
+Paus Branco|o|1041|-5414|-39446
+Paus Branco I|o|1041|-5416|-39446
+Paus Ferro|o|1041|-5426|-39242
+Pau Ferro|o|2201|-11695|-39048
+Paulo Freire|a|639|-6724|-46772
+Pau Ferro|o|940|-5129|-40758
+Bairro dos Paulos|o|3492|-23803|-47117
+Pauliceia I|o|1017|-4214|-38564
+Pau Branco|o|1045|-4880|-37913
+Pau Branco I|o|1045|-4905|-37935
+Pau Branco II|o|1045|-4887|-37924
+Pau Branco III|o|1045|-4891|-37927
+Fazenda Pau-Sangue|o|1716|-9363|-36548
+Fazenda Pau-Sangue 2|o|1716|-9368|-36542
+Sítio Pau Amarelo 2|l|1747|-9662|-36443
+Sítio Pau d'Arco|o|1289|-6929|-38615
+São Paulo (Destilaria)|a|389|-6626|-47775
+Pau Branco|o|922|-3006|-40769
+Pau d'Arco|l|1921|-11048|-42145
+Paulo Freire|a|1545|-8713|-38686
+São Paulinho|o|2012|-16887|-39617
+Pau Branco|o|1750|-9043|-35948
+Fazenda Pau Ferro|o|2153|-10658|-38380
+Pau Mocó|o|918|-4600|-38126
+Pau Mocó I|o|918|-4598|-38127
+Fazenda Paulista|o|2177|-12484|-39256
+Paulista|o|2177|-12500|-39245
+Pau Ferrado|o|921|-7429|-38997
+Comunidade Pau d'Arco|o|212|-2487|-56284
+Pau d'Óleo|o|2956|-15686|-45034
+São Paulo|o|1492|-8113|-36268
+Vila Paulin Capivari|o|3967|-25153|-48859
+Pau d'Alho|o|1852|-11065|-39186
+Pau de Rato|o|1852|-11266|-39027
+Pau d'Arco I|o|1051|-3996|-40902
+Pau d'Arco III|o|1051|-4064|-41030
+Lagoa dos Paus|o|3245|-21518|-41115
+São Paulino|o|3245|-21289|-41070
+Pau d'Arco|o|1352|-6765|-35138
+Paulista|o|2243|-10796|-42746
+Pau Ferro|o|2060|-13738|-42234
+Pau d'Arco|o|980|-2989|-39967
+Paus Brancos|o|894|-6063|-39298
+Paus Brancos I|o|894|-6066|-39295
+Pau Grande|o|2079|-12555|-38041
+Pau Seco|o|2289|-20198|-45550
+Pau d'Arco|o|2064|-12942|-42662
+Pau Seco|o|2185|-12358|-38927
+Pau Ferro|o|1027|-5381|-39760
+Pau d'Água|o|1027|-5504|-39813
+Pau Branco|o|1050|-4230|-40414
+Pau d'Arco|o|1073|-6826|-39421
+Pau d'Arco I|o|1073|-6828|-39420
+Fazenda São Paulo|o|2775|-20847|-44812
+Pau de Colher|o|2170|-13342|-44195
+Pau d'Alho|o|2198|-10109|-42370
+Pau de Colher|o|2198|-9792|-41085
+Pau de Colher|o|2168|-11151|-39327
+Paus Brancos I|o|998|-3477|-40461
+Paus Brancos II|o|998|-3493|-40463
+Sítio São Paulo|o|998|-3520|-40443
+Pau do Umbigo|o|1951|-11883|-38040
+Pau de Colher|o|1908|-10607|-39598
+Pau do Arco|o|1908|-10681|-39543
+Paulo Freire II|a|421|-9351|-48412
+Paulo Freire I|a|421|-9353|-48461
+Pau Preto|o|2854|-15699|-43080
+Pau Preto Suzana|o|2854|-15650|-42924
+São Paulo do Aracê|o|3119|-20411|-41051
+Pau d'Arco I|o|972|-4569|-40662
+Pau d'Arco II|o|972|-4560|-40677
+Paus Brancos|o|1005|-5863|-39716
+Sítio Pau D'Água|o|1681|-9812|-36784
+Pau Pombo|o|1781|-11080|-37247
+Pau Ferro|o|1991|-11703|-38339
+Pau Preto|o|486|-3663|-42943
+Pau Preto|o|2088|-11787|-41071
+Pau d'Arco|o|984|-6077|-38969
+Pau Branco|o|919|-3088|-40169
+Pau Branco I|o|919|-3084|-40173
+Sítio Pau Ferrado|o|1392|-6983|-37944
+Pau d'Arco|o|564|-5356|-43346
+São Paulo|o|564|-5323|-43594
+Lagoa do Paulo|o|2021|-11185|-38217
+Pau Preto I|o|1025|-6221|-40522
+Pau d'Arco|o|1763|-10338|-37017
+Pau Ferro|o|1321|-6997|-35872
+Fazenda Pau Santo|o|1923|-10514|-38301
+Paus Brancos|o|1048|-3400|-40206
+Fazenda Pau Sangue|o|2151|-13390|-43053
+Paulista|o|1528|-8380|-38513
+Paus Pretos|o|1528|-8656|-38601
+Paulinas|o|1584|-8062|-35555
+Paulistinha|o|4050|-23650|-50270
+Pau Ferro|o|1345|-7154|-35906
+Sítio Pau Santo 1|o|1556|-7885|-35532
+Sítio Pau Santo 2|o|1556|-7883|-35534
+Sítio Pau Santo 3|o|1556|-7857|-35650
+Pau Pombo|o|1934|-12148|-38849
+Comunidade Pau Rosa 1|o|116|-3594|-58313
+Comunidade Pau Rosa 2|o|116|-3583|-58342
+Pau Preto|o|2118|-10696|-37911
+Sítio São Paulo|o|928|-7039|-39343
+Sítio São Paulo I|o|928|-7046|-39345
+Sítio São Paulo II|o|928|-7048|-39351
+Pau de Colher|o|2143|-10792|-39630
+Pau das Marrecas|o|1807|-10263|-36791
+Pau d'Alho|o|2769|-17460|-42133
+Fazenda Pau Ferro|o|1840|-14651|-41176
+Pau Ferro 2|o|1674|-9629|-36856
+Fazenda São Paulo|o|3861|-20550|-49690
+Pau de Terra|l|676|-6077|-42773
+Pau Verde|o|923|-6962|-40114
+Alto Paulo Bispo|o|2242|-13612|-39550
+Alto de Paulo|o|2242|-13611|-39551
+Pau da Garrafa|o|1835|-17570|-39551
+Sítio Pau Ferro|o|1695|-9758|-36442
+Pau d'Alho|o|1998|-12338|-41551
+Sítio Pau Brasil|o|1332|-7288|-38111
+Pau Branco|o|2106|-11278|-38471
+Pau d'Arco 1|o|1568|-7480|-35491
+Pau d'Arco 2|o|1568|-7471|-35471
+São Paulo|o|456|-4268|-44337
+Pau Bento 2|o|1693|-9874|-36440
+Pau Ferro|o|1717|-9741|-37452
+Pau do Cedro|o|1749|-9856|-37079
+Paudolinho|o|2726|-17391|-42413
+Sítio Pau Santo|o|1646|-7988|-35961
+Pau Ferro|o|2110|-11496|-38420
+Lagoa do Pau Ferro|o|2209|-14296|-41181
+Alto do Paulino|o|2634|-19544|-43812
+Pau Ferro|o|1597|-8009|-35821
+Pau do Monjolo|o|2622|-20414|-45065
+Pau Preto|o|2111|-12235|-42909
+Sítio Pau d'Arco|o|1738|-9062|-36044
+Pau de Colher|o|2116|-13647|-42085
+Pau d'Arco|o|1038|-5942|-40796
+Pau d'Arco 3|o|1467|-8546|-41073
+Pau Amarelo|o|1747|-9655|-36443
+Pau Viola|o|1747|-9593|-36543
+Pau d'Alho|o|2385|-17120|-41497
+Pau d'Arco|o|1250|-6880|-38372
+Pau do Óleo|o|2824|-19181|-47341
+Pau Queimado|o|2227|-15225|-39289
+Assentamento Paulo Freire II|o|828|-6751|-40791
+Pau de Enxuí|o|767|-7433|-41275
+Lagoa dos Paulinos|o|1047|-7071|-40224
+Lagoa dos Paulinos I|o|1047|-7066|-40223
+Pau d'Arco|o|1047|-7204|-40281
+Assentamento Sítio Paul|o|1530|-8638|-35359
+Pau Ferro|o|993|-4995|-39484
+Pau Ferro I|o|993|-4990|-39490
+Paus de Leite|o|1040|-6178|-39200
+Paus de Leite I|o|1040|-6023|-39011
+Paus de Leite II|o|1040|-6020|-39009
+Pau Branco I|o|951|-3759|-40793
+Pau Ferro|o|1928|-12878|-39298
+São Paulinho|o|2217|-13620|-39359
+Pau do Oco|o|1871|-11690|-38822
+Pau d'Alho|o|1983|-12682|-42308
+Pau d'Arco|o|1983|-12688|-42311
+Bairro do Pau d'Alho|o|3729|-21910|-51536
+Pau Ferro|o|1831|-11747|-38745
+Pau Santo 1|o|1610|-7804|-35908
+Pau Santo 2|o|1610|-7802|-35906
+Fazenda Pau de Rato|o|2152|-10949|-38458
+Fazenda Paulista|o|2148|-11456|-39379
+Pau Fava|o|2148|-11427|-39350
+Pau de Candeia|o|1829|-11644|-37974
+Sítio Pau Cheiroso|o|1326|-7142|-35362
+Sítio Pau Ferro dos Nunes|o|1326|-7154|-35393
+Pau Ferro|o|1876|-12700|-41786
+Pau do Jegue|o|1813|-11326|-37549
+Povoado Os Paulos|o|578|-2927|-45098
+Pau Doleo|o|1988|-13848|-39085
+Pau Lavrado|o|2823|-19907|-45025
+Pau de Cedro|o|1880|-13109|-39879
+Vila dos Paulistas|o|3844|-24257|-48018
+Pau Sol|o|2099|-13724|-39315
+Pau Ferrado|o|485|-4420|-44945
+Pau Seco|o|485|-4397|-44921
+Vila São Paulo|o|962|-4786|-38788
+Pau d'Arco|o|1825|-11363|-37810
+Pau d'Arco|o|969|-4839|-40849
+Pau d'Arco I|o|969|-4836|-40852
+Pau d’Arco II|o|969|-4835|-40857
+Pau d'Arco|o|1407|-7476|-35495
+Paudarco|o|1407|-7469|-35472
+Pau d'Arco|o|756|-9590|-45532
+Sítio Pau Preto|o|1713|-9489|-37174
+Paulista|o|764|-7328|-41546
+Paulino Paixão|o|2816|-22306|-45489
+São Paulino|o|2167|-13260|-39884
+Fazenda Pau de Cangalhas|o|2080|-13943|-42853
+Pau d'Água|o|801|-3418|-42021
+Pau d'Alho|o|1853|-12075|-38562
+Pau Casado|o|2563|-20539|-43116
+São Paulo dos Apóstolos|o|4878|-28678|-51786
+Paulista|o|3002|-20223|-44960
+São Paulo|o|549|-4522|-44956
+Pau de Birro|o|677|-9229|-43042
+Pau Ferro|o|1794|-10452|-37529
+Pau Ferro|o|2119|-15544|-39614
+Pau Amarelo|o|1688|-9058|-35307
+Pau a Pique|o|2077|-13031|-40683
+Fazenda Pau Alto|o|2272|-15890|-41441
+Pau do Grito|o|1367|-7540|-35526
+Pau Ferrado|o|477|-3164|-43453
+Povoado Pau Ferrado I|o|477|-3158|-43454
+Povoado Pau Ferrado II|o|477|-3145|-43468
+Pau d'Arco|o|932|-6223|-39825
+Pau Grande|o|2533|-19782|-44435
+Pau Osso|o|2023|-13512|-39802
+Pau de Chapada|o|779|-4470|-42635
+Comunidade de Pau Preto|o|2644|-16009|-44291
+Pau do Angico|o|2234|-11577|-40278
+Sítio Paulo|o|1665|-10012|-36746
+Pau Ferro|o|682|-5884|-41127
+Pau d'Alho|o|3023|-20470|-42452
+Pau de Óleo|o|704|-5389|-40936
+Pau Arrancado|o|1538|-8644|-36185
+Paus Branco|o|1347|-7333|-37014
+Pau Ferro|o|728|-7256|-42126
+Pau Terra|o|2346|-16037|-46949
+Pau d'Alho|o|2103|-13807|-39565
+Pau a Pique|o|4905|-29785|-53162
+Pau Ferro|o|800|-3663|-42284
+Pau de Fruta|o|2648|-17227|-44380
+Paulista|o|2957|-20800|-44998
+Pau Ferro|o|699|-9138|-42959
+Pau d'Alho|o|2015|-12241|-38097
+Pau d'Arco de Baixo|o|1399|-6663|-35321
+Sítio Pau d'Arco|o|1399|-6686|-35304
+Sítio Pau d'Arco de Baixo 2|o|1399|-6658|-35304
+Sítio Pau d'Arco de Baixo 3|o|1399|-6667|-35316
+Sítio Pau d'Arco de Baixo 4|o|1399|-6666|-35319
+Fazenda São Paulo|o|5360|-15141|-51256
+São Paulo|o|804|-4636|-42074
+Pau de Cheiro|o|2549|-19352|-44027
+Pau a Pique 2|o|2413|-15280|-43120
+Pau d'Arco|o|747|-7600|-42735
+Pau d'Óleo|o|2607|-16964|-43564
+Pau d'Arco|o|1391|-6595|-38510
+Sítio Pau d'Arco|o|1391|-6591|-38520
+Pau Ferro|o|1815|-10602|-37256
+Sítio Pau d'Arco|o|1432|-7160|-37267
+Pau da Conoa|o|1819|-10305|-36874
+Paulista|o|2865|-18585|-43557
+Vila Paula|o|3436|-21828|-51535
+Loteamento Paulo Fonseca|o|3909|-21010|-50061
+Pau Ferro|o|1421|-7659|-36440
+São Paulo dos Pantas|o|824|-8245|-42230
+São Paulino|o|3014|-20060|-42848

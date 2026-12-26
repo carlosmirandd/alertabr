@@ -1,0 +1,60 @@
+Paripe|b|2162|-12835|-38468|52469
+Parque 10 de Novembro|b|111|-3078|-60006|45570
+Partenon|b|4931|-30063|-51188|43587
+Parque Verde|b|169|-1362|-48449|42541
+Parque Dois Irmãos|b|949|-3811|-38548|32065
+Parada de Lucas|b|3242|-22816|-43301|22069
+Parque Anchieta|b|3242|-22836|-43415|21552
+Parangaba|b|949|-3778|-38567|28060
+Nova Parnamirim|b|1110|-5887|-35208|60960
+Parque Duque|b|3199|-22796|-43288|39850
+Parque Guajará|b|169|-1324|-48459|28220
+Paranaguamirim|b|4447|-26347|-48777|33545
+Parque Fluminense|b|3199|-22732|-43318|29978
+Cidade Parque Paulista|b|3199|-22643|-43257|27210
+Parque Araruama|b|3249|-22794|-43337|30575
+Paratibe|b|1337|-7205|-34829|20920
+Jardim Paraíso|b|4447|-26213|-48823|23169
+Parque Potira|b|934|-3759|-38631|28186
+Parque Santa Maria|b|949|-3851|-38500|14420
+Parque da Fonte|b|4261|-25497|-49181|28614
+Parque Iracema|b|949|-3806|-38496|13669
+Parigot de Souza|b|4102|-23264|-51185|22624
+Paracuri|b|169|-1316|-48478|16220
+Parquelândia|b|949|-3737|-38560|12842
+Paraíso|b|3066|-19748|-47893|25587
+Paraíso|b|2309|-19922|-43905|12139
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Parque Brasil|b|882|-5007|-42838|16985
+Parque João Ramalho|b|3801|-23648|-46505|17735
+Parque das Nações|b|3801|-23637|-46521|17511
+Parque Colúmbia|b|3242|-22814|-43342|8222
+Parque do Lago|b|5316|-15671|-56085|23259
+Parada Angélica|b|3199|-22619|-43204|16259
+Paraíso|b|3224|-22829|-43591|16177
+Parque Presidente Vargas|b|949|-3826|-38600|10906
+Parque Novo Oratório|b|3801|-23633|-46499|16487
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Parque Ipê|b|1957|-12214|-38958|15568
+Parque Erasmo Assunção|b|3801|-23641|-46503|14131
+Parreão|b|949|-3760|-38538|9132
+Parque Guarani|b|4447|-26361|-48808|14256
+Parque Capuava|b|3801|-23644|-46491|13414
+Paraventi|b|3479|-23454|-46525|11071
+Parolin|b|4005|-25462|-49263|9925
+Parati|b|5122|-20511|-54629|11538
+Parque Oratório|b|3801|-23631|-46508|11886
+Parque São José|b|949|-3797|-38589|7645
+Parque Mambucaba|b|3175|-23006|-44533|18960
+Parque Ideal|b|882|-5100|-42749|10742
+Parque dos Ferreiras|b|3183|-22722|-43331|12575
+Parque Aeroporto|b|3211|-22341|-41754|15687
+Parque Ambaí|b|3224|-22703|-43440|10448
+Parque Bitaru|b|3836|-23970|-46396|14351
+Parque das Américas|b|3066|-19775|-47958|13854
+Parque Vitória|b|633|-2515|-44205|15383
+Paratibe|b|1586|-7929|-34967|13642
+Parque Continental|b|3836|-23955|-46458|13171
+Parque Guarus|b|3191|-21720|-41323|11170
+Parque Albano|b|934|-3752|-38613|12248
+Parque Soledade|b|934|-3727|-38635|12145

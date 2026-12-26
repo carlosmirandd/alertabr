@@ -1,0 +1,701 @@
+Vila Isabel|b|3242|-22916|-43248|65790
+Vila Velha|b|949|-3713|-38605|52881
+Vila Valqueire|b|3242|-22888|-43367|34024
+Vilar dos Teles|b|3249|-22772|-43361|86186
+Vila Rio|b|3479|-23436|-46535|49605
+Vila da Penha|b|3242|-22843|-43310|21950
+Vila Kennedy|b|3242|-22857|-43488|21749
+Vila Augusta|b|3479|-23478|-46541|35319
+Vila Galvão|b|3479|-23452|-46562|32853
+Vila Nova|b|4931|-30117|-51201|32217
+Vila São José|b|3199|-22746|-43321|32167
+Vila Kosmos|b|3242|-22854|-43304|14878
+Vila Nova|b|4447|-26284|-48907|32270
+Vila São José|b|4931|-30076|-51163|24011
+Vila Rica|b|1552|-8125|-35028|29049
+Vila Militar|b|3242|-22862|-43403|12956
+Vila Peri|b|949|-3788|-38581|17550
+Vila São Luís|b|3199|-22776|-43296|24813
+Vila Nogueira|b|3419|-23690|-46597|30746
+Vila Ruy Barbosa / Jardim Cruzeiro|b|2162|-12932|-38499|15351
+Vila Laura|b|2162|-12970|-38488|14831
+Vila Sônia|b|3700|-22666|-47700|27291
+Vila Metalúrgica|b|3801|-23622|-46539|22258
+Vila Barros|b|3479|-23447|-46504|18247
+Vila Ipiranga|b|4931|-30019|-51150|18041
+Vila Menck|b|3654|-23501|-46769|22240
+Vila Toninho|b|3823|-20846|-49342|25243
+Vila União|b|949|-3767|-38536|13275
+Vila Camilópolis|b|3801|-23621|-46528|19228
+Jardim Vila Galvão|b|3479|-23466|-46560|15804
+Vila Margarida|b|3836|-23970|-46408|25342
+Vila Sônia|b|3726|-23994|-46444|24064
+Vila Rosali|b|3249|-22792|-43376|21723
+Vila Izabel|b|4005|-25457|-49295|12859
+Vila de Cava|b|3224|-22680|-43452|16413
+Vila Assunção|b|3801|-23670|-46527|16433
+Vila Lage|b|3247|-22846|-43085|14933
+Vila Canária|b|2162|-12911|-38443|10430
+Vila da Prata|b|111|-3108|-60047|10635
+Vila Nova de Colares|b|3166|-20181|-40210|16721
+Vila Pires|b|3801|-23677|-46511|15049
+Vila Guimarães|b|3224|-22709|-43531|14285
+Vila Vista Alegre|b|2309|-19954|-43993|9867
+Vila Jardim|b|4931|-30034|-51153|11411
+Vila Curuçá|b|3801|-23644|-46516|13216
+Vila Tiradentes|b|3249|-22796|-43385|15758
+Vila Palmares|b|3801|-23650|-46560|12968
+Vila João Pessoa|b|4931|-30068|-51175|10431
+Vila Valparaíso|b|3801|-23668|-46547|12490
+Vila Yolanda|b|3654|-23547|-46795|12300
+Vila Osasco|b|3654|-23540|-46784|12126
+Vila Guiomar|b|3801|-23657|-46544|11867
+Vila Operária|b|3224|-22741|-43432|11093
+Vila Linda|b|3801|-23687|-46521|11291
+Vila Celeste|b|2600|-19448|-42566|17169
+Vila Cristina / C.H. Celso A. Pedra|b|2315|-19939|-44138|13694
+Vila Pioneiro|b|4290|-24754|-53715|18782
+Vila Cristina|b|3700|-22746|-47663|13096
+Vila Alzira|b|3801|-23675|-46522|10719
+Vila Pinho|b|2309|-20002|-44024|6984
+Vila Clóris|b|2309|-19824|-43948|6395
+Vila Bela|b|4046|-25402|-51496|15444
+Vila Helena|b|3801|-23681|-46517|9342
+Vila Nova|b|4347|-26906|-49089|11830
+Vila Nova|b|3224|-22764|-43425|8603
+Vila Virgínia|b|3531|-23491|-46355|11265
+Vila Áurea|b|3478|-23947|-46281|12291
+Vila Emil|b|3217|-22785|-43422|14522
+Vila Esperança|b|3416|-23901|-46448|16740
+Vila João Ramalho|b|3801|-23712|-46507|8485
+Vila Suíça|b|3801|-23697|-46500|8426
+Vila Floresta|b|3801|-23672|-46545|8338
+Vila Santa Lúcia|b|2309|-19955|-43944|5593
+Vila Praiana|b|2057|-12901|-38314|12586
+Vila das Flores|b|2315|-19931|-44182|9785
+Vila Rami|b|3560|-23215|-46879|9481
+Vila Matias|b|3809|-23946|-46327|9399
+Vila CEMIG|b|2309|-19995|-43992|5089
+Vila Yara|b|3654|-23550|-46763|7622
+Vila Zilda|b|3478|-23971|-46244|10432
+Vila Belmiro|b|3809|-23952|-46338|9049
+Vila Scarpelli|b|3801|-23679|-46545|7307
+Vila Lucinda|b|3801|-23627|-46514|7292
+Vila Nossa Senhora de Fátima|b|3836|-23952|-46404|9450
+Vila Humaitá|b|3801|-23674|-46504|6921
+Vila Maria|b|2309|-19852|-43886|4665
+Vila Garrido|b|3173|-20340|-40339|8011
+Vila Sacadura Cabral|b|3801|-23656|-46557|6615
+Vila Nova|b|5180|-20781|-51693|11765
+Vila Brasil|b|4102|-23328|-51150|7149
+Vila Brasília|b|3266|-22490|-44114|8776
+Vila Carli|b|4046|-25374|-51493|10014
+Vila Progresso|b|3560|-23206|-46872|7302
+Vila Rio Branco|b|3560|-23173|-46884|6996
+Vila Monteiro|b|3700|-22731|-47631|7047
+Vila Sinhá|b|174|-1051|-46782|10727
+Vila Gilda|b|3801|-23671|-46537|5753
+Vila Guaraciaba|b|3801|-23686|-46493|5664
+Vila Industrial|b|3700|-22683|-47673|6822
+Vila São Jorge|b|3836|-23955|-46372|7427
+Vila Arens|b|3560|-23199|-46875|6547
+Vila Ildemira|b|4186|-25046|-50240|7022
+Vila Mury|b|3266|-22499|-44103|7785
+Vila Lutécia|b|3801|-23693|-46503|5427
+Vila Novo São Lucas|b|2309|-19932|-43909|3657
+Vila Casoni|b|4102|-23301|-51150|5989
+Vila Eduardo|b|1590|-9386|-40486|6706
+Vila Homero Thon|b|3801|-23667|-46502|5396
+Vila Príncipe de Gales|b|3801|-23662|-46552|5389
+Vila Panorama|b|4290|-24762|-53732|9240
+Centro de Vila Velha|b|3173|-20332|-40291|6113
+Vila Independência|b|3700|-22721|-47629|6299
+Vila Nova|b|3416|-23896|-46426|10035
+Vila Primeiro de Maio|b|2309|-19862|-43931|3431
+Vila Bandeirante|b|653|-5123|-42875|8408
+Vila dos Pescadores|b|3416|-23924|-46404|9894
+Vila Ideal|b|2663|-21780|-43327|5632
+Vila Ligya|b|3478|-23995|-46290|7040
+Vila Paris|b|2309|-19951|-43950|3352
+Vila Assunção|b|4931|-30101|-51258|3974
+Vila São Francisco|b|882|-5032|-42822|4542
+Vila América|b|3801|-23668|-46508|4776
+Vila Industrial|b|3191|-21717|-41293|5507
+Vila Isaura|b|3525|-22419|-46816|10863
+Vila Luzita|b|3801|-23701|-46506|4621
+Vila Recreio|b|4102|-23300|-51158|5060
+Vila Três|b|3247|-22819|-42997|4221
+Vila Real|b|4337|-27009|-48630|7993
+Vila Jardim Alvorada|b|2309|-19893|-43987|3035
+Vila Industrial|b|4290|-24707|-53745|7788
+Vila Bastos|b|3801|-23660|-46534|4441
+Vila Aquilino|b|3801|-23655|-46552|4401
+Vila Nova|b|4102|-23298|-51167|4840
+Vila Califórnia|b|2309|-19919|-44008|2934
+Vila Nova|b|3182|-22521|-44184|7207
+Vila Progresso|b|3801|-23680|-46501|4288
+Vila Francisco Matarazzo|b|3801|-23633|-46517|4255
+Vila Valença|b|3836|-23965|-46376|5672
+Vila Monte Alegre|b|3677|-22775|-47168|8200
+Vila Independência|b|3113|-20336|-40407|5452
+Vila Ecológica|b|2309|-20012|-44019|2812
+Vila Melo|b|3836|-23957|-46380|5576
+Vila Natal|b|3416|-23900|-46434|8081
+Vila Nova|b|3759|-22394|-47546|6484
+Vila São Luís|b|633|-2566|-44185|5956
+Vila Resende|b|3700|-22709|-47657|4924
+Vila Yara|b|3247|-22823|-43052|3737
+Vila Nova|b|4463|-26139|-49833|9949
+Vila Brasil|b|3203|-22783|-42931|6022
+Vila Lenzi|b|4444|-26487|-49100|6366
+Vila Ema|b|3836|-23993|-46491|5310
+Vila São Vicente|b|4164|-25544|-48527|6998
+Vila Real|b|4377|-27064|-52608|5497
+Vila Mocó|b|1590|-9386|-40505|4752
+Vila Rica|b|3112|-20839|-41129|6117
+Vila Rosina|b|3368|-23389|-46733|7786
+Vila Paulista|b|3759|-22434|-47547|5967
+Vila Cabral|b|1293|-7244|-35867|4583
+Vila Buriti|b|111|-3145|-59969|2571
+Vila Coringa|b|3182|-22528|-44176|6268
+Vila Capixaba|b|3113|-20338|-40399|4853
+Vila Nova|b|4892|-29667|-51119|5564
+Vila Independência I|b|2309|-20017|-44026|2457
+Vila União|b|1057|-3681|-40371|5698
+Vila dos Comerciários|b|4164|-25570|-48566|6428
+Vila Nova|b|174|-1071|-46785|6621
+Vila Macarrão|b|281|-2930|-48936|8067
+Vila Paraíso|b|501|-4890|-43327|6129
+Vila Nova|b|4444|-26499|-49080|5674
+Vila Gaúcha|b|4114|-24560|-54076|8605
+Vila Popular|b|1575|-8014|-34863|4538
+Vila Isa|b|2558|-18887|-41948|5026
+Vila Esperança|b|3525|-22422|-46832|7864
+Vila|b|169|-1163|-48470|2808
+Vila Rica|b|3266|-22512|-44045|4916
+Vila Atlântica|b|3615|-24096|-46661|8073
+Vila São João Batista|b|2309|-19822|-43961|2270
+Vila Operária|b|4436|-26911|-48672|4655
+Vila Progresso|b|3222|-22900|-43039|3840
+Vila Sumaré|b|2309|-19888|-43965|2235
+Vila Guarani|b|3801|-23673|-46498|3261
+Vila Olavo Costa|b|2663|-21775|-43333|3599
+Vila Universal|b|2315|-19932|-44107|3912
+Vila Bretas|b|2558|-18872|-41961|4565
+Vila Maria|b|1716|-9422|-36645|7095
+Vila Prudêncio|b|3113|-20295|-40388|3962
+Vila Cachoeira do Vale|b|3049|-19538|-42668|6515
+Vila Lalau|b|4444|-26481|-49059|4747
+Vila Esperança II|b|4120|-23402|-51938|3625
+Vila Rica|b|2802|-20731|-46589|5683
+Vila Sarney Filho I|b|633|-2556|-44167|4259
+Vila Nova|b|3173|-20365|-40314|3366
+Vila Julieta|b|3237|-22474|-44464|5321
+Vila Vitória|b|3801|-23687|-46510|2891
+Vila Bethânia|b|3170|-20358|-40410|6377
+Vila Gabriela|b|3203|-22758|-42912|4248
+Vila Fátima|b|3700|-22689|-47660|3427
+Vila Operária|b|882|-5075|-42818|2639
+Vila Alta|b|941|-7226|-39409|5073
+Vila Real|b|989|-7235|-39341|3842
+Vila Júlia|b|5079|-29781|-57082|5326
+Vila Antena|b|2309|-19949|-43962|1857
+Vila Ivete|b|4463|-26104|-49820|6864
+Vila Olinda|b|3434|-23646|-46803|4017
+Vila Americana|b|3266|-22498|-44075|3899
+Vila Alice|b|3801|-23663|-46543|2692
+Vila Maria|b|3182|-22517|-44202|4492
+Vila Alonso Costa|b|633|-2494|-44205|3931
+Vila Santa Rosa|b|3609|-21466|-47019|6243
+Vila Nova Cachoeirinha I|b|2309|-19884|-43953|1795
+Vila Isis Cristina|b|3434|-23652|-46824|3844
+Vila Tibiriçá|b|3801|-23690|-46505|2599
+Vila Mangueiras|b|2309|-20016|-44037|1747
+Vila Campesina|b|3654|-23543|-46769|2607
+Vila Falcão|b|108|-7236|-64779|6748
+Vila Doutor Laurindo|b|3870|-23346|-47835|4817
+Vila Progresso|b|3809|-23940|-46349|3110
+Vila Norma|b|3217|-22788|-43411|4198
+Vila Nova|b|3809|-23941|-46322|3084
+Vila Merlo|b|3113|-20257|-40404|3193
+Vila Baependi|b|4444|-26481|-49073|3949
+Vila Piloto|b|5180|-20791|-51664|4419
+Vila Santa Cecília|b|3266|-22516|-44110|3445
+Vila Voturuá|b|3836|-23958|-46366|3200
+Vila Palestina|b|3113|-20343|-40395|3072
+Vila Bela|b|1622|-7995|-38324|4850
+Vila São José|b|3416|-23908|-46424|4554
+Vila da Fábrica|b|1501|-8012|-34981|4043
+Vila Nova|b|4032|-26078|-53040|4669
+Vila Santa Monica 1ª Seção|b|2309|-19818|-43994|1548
+Vila Brasil|b|3475|-22798|-45177|4386
+Vila Manaus|b|4385|-28697|-49424|3502
+Vila São João|b|4064|-25497|-50641|5555
+Vila Operária|b|633|-2560|-44184|3342
+Vila Nova Esperança|b|4385|-28708|-49435|3456
+Vila Haro|b|5180|-20807|-51728|3981
+Vila Nova II|b|4648|-29157|-51485|4115
+Vila Piratininga|b|2309|-19990|-44053|1464
+Vila Cruzeiro|b|4164|-25518|-48534|3856
+Vila Lobão|b|501|-4876|-43347|3719
+Vila Junqueira|b|3801|-23691|-46510|2143
+Vila São Paulo|b|2309|-19866|-43923|1443
+Vila Orlandélia|b|3182|-22536|-44160|3568
+Vila Nossa Senhora Aparecida|b|2309|-19824|-43968|1440
+Vila Mota|b|3393|-21121|-48978|4092
+Vila Kiola|b|633|-2554|-44182|3111
+Vila do Reinado|b|1620|-7990|-35044|3987
+Vila Flamengo|b|633|-2564|-44190|3027
+Vila Angélica|b|653|-5110|-42845|3394
+Vila da Luz|b|2309|-19856|-43895|1365
+Vila Nova|b|4451|-27829|-50326|3417
+Vila Itapuca|b|3237|-22473|-44480|3689
+Vila Átila de Paiva|b|2309|-19979|-44031|1351
+Vila Moema|b|4587|-28477|-48995|3884
+Vila Alpina|b|3801|-23652|-46543|1997
+Vila Tiradentes|b|2309|-19898|-43941|1346
+Vila Rosa|b|4892|-29680|-51135|3027
+Vila Paraíso|b|129|-4234|-69920|4479
+Vila Furtado de Menezes|b|2663|-21771|-43333|2192
+Vila Liberdade|b|3237|-22467|-44466|3580
+Vila Rica|b|2558|-18879|-41964|2832
+Vila Alecrim|b|501|-4873|-43353|3281
+Vila Lenira|b|3115|-19551|-40634|3517
+Vila Madre Gertrudes I|b|2309|-19951|-44004|1262
+Vila Mariana|b|2558|-18858|-41958|2729
+Vila Formosa|b|2309|-19999|-44030|1260
+Vila Anália|b|2003|-14819|-39276|2947
+Vila Nova|b|3105|-19814|-40270|3663
+Vila Angélica|b|3870|-23329|-47864|3342
+Vila Santa Isabel|b|4120|-23406|-51961|2174
+Vila Verde|b|129|-4230|-69912|3998
+Vila Oeste|b|2309|-19936|-44003|1167
+Vila Municipal|b|3560|-23178|-46893|2057
+Vila Nova|b|4419|-28756|-49266|4098
+Vila Social Contra Mocambo|b|1495|-8280|-35026|2670
+Vila Rica|b|3105|-19819|-40280|3365
+Residencial Vila Bela|b|5307|-12565|-55710|3069
+Vila Santa Rosa|b|2309|-19872|-43951|1092
+Vila dos Montes|b|2558|-18904|-41970|2353
+Vila Verde|b|3|-11433|-61485|3323
+Vila Esperança|b|4587|-28463|-49016|3108
+Vila Operária|b|4290|-24735|-53722|2746
+Vila Cortes|b|3259|-22730|-42719|4753
+Jardim Vila Rica|b|3801|-23713|-46503|1557
+Vila Itoupava|b|4347|-26730|-49067|1972
+Vila Regina|b|3434|-23649|-46801|2270
+Vila Zuque|b|5180|-20810|-51700|2773
+Vila Nova Gameleira II|b|2309|-19940|-43992|1034
+Vila Garcia|b|2804|-18578|-46505|2610
+Vila Santo Amaro|b|3237|-22482|-44450|2809
+Vila Irene|b|5201|-16052|-57671|3216
+Vila Paraíba|b|3475|-22806|-45191|2910
+Vila do Abraão|b|3175|-23138|-44170|2543
+Vila Independência|b|3182|-22560|-44180|2511
+Vila do Riacho|b|3105|-19749|-40044|3024
+Vila Nova|b|4422|-28262|-48687|3676
+Vila São José|b|4329|-28924|-49479|3317
+Vila Roseana Sarney|b|633|-2545|-44079|2165
+Vila Concórdia|b|5267|-14449|-54057|4546
+Vila Nova|b|4611|-29775|-55786|3275
+Vila Maria|b|3352|-22876|-48438|2522
+Vila Nossa Senhora Aparecida|b|4388|-27299|-50579|3899
+Vila Gonçalves|b|1045|-4944|-37965|3141
+Vila Aeroporto|b|2309|-19847|-43947|931
+Vila Sarney Filho II|b|633|-2564|-44166|2029
+Vila Real|b|5201|-16112|-57691|2916
+Vila Nova|b|4684|-31407|-52674|3577
+Vila Nova|b|3175|-22982|-44306|2269
+Vila Batista|b|3173|-20337|-40335|1571
+Vila Guaranhuns|b|3173|-20381|-40325|1569
+Vila Marumbi|b|4120|-23448|-51929|1659
+Vila Esplanada|b|2309|-19854|-43920|898
+Vila Ouro Minas|b|2309|-19846|-43911|886
+Vila Dr. Julinho|b|633|-2552|-44082|1869
+Vila São Lúcio|b|3352|-22880|-48450|2247
+Vila Boa Esperança|b|2315|-19951|-44103|1554
+Vila Visconde|b|3203|-22701|-42908|1897
+Vila Dias|b|2309|-19919|-43922|843
+Vila Nova Mariana|b|3836|-23954|-46449|1678
+Vila Isabel|b|3113|-20363|-40373|1614
+Vila Isabel|b|4385|-28673|-49426|1916
+Vila Nova|b|2754|-17854|-40331|3633
+Vila Nova|b|4530|-26246|-49511|3458
+Vila Rica|b|4385|-28674|-49329|1871
+Vila Zuleima|b|4385|-28670|-49399|1867
+Nova Vila Bretas|b|2558|-18869|-41968|1770
+Vila Independência II|b|2309|-20017|-44022|815
+Vila Cubatão|b|4447|-26218|-48800|1269
+Vila Nova Alvorada|b|4422|-28216|-48672|2980
+Vila Candosa|b|3247|-22846|-42980|1114
+Vila Conceição|b|4931|-30121|-51257|969
+Vila da Inabi|b|1501|-8016|-34970|2059
+Vila São Cristóvão|b|3870|-23337|-47862|2194
+Vila Jacob Biezus|b|4379|-27240|-51958|2486
+Vila Operária|b|5158|-22256|-53343|2983
+Vila Nova|b|4648|-29160|-51492|2150
+Vila Esperança|b|894|-6101|-39469|3060
+Vila França|b|686|-4223|-42288|2959
+Vila Boa Vista|b|2309|-19895|-43894|759
+Vila Osório|b|3532|-24107|-49329|3060
+Vila Nova Gameleira I|b|2309|-19941|-43997|752
+Vila Verde|b|2315|-19991|-44155|1371
+Parque Vila Tucuruí|b|231|-4251|-49941|2677
+Vila dos Anjos|b|2309|-19820|-43995|746
+Vila Ponta Porã|b|2309|-19920|-43919|744
+Vila do Sol|b|2558|-18906|-41963|1609
+Vila Perequê|b|3434|-23644|-46811|1617
+Vila Maria|b|4451|-27786|-50320|1854
+Vila São José|b|2802|-20705|-46644|2119
+Vila Verde|b|3203|-22814|-42885|1639
+Vila Iracema|b|1005|-5751|-39639|3071
+Vila Nova Liberdade|b|3237|-22463|-44463|1937
+Vila Guarani|b|4164|-25516|-48542|1878
+Vila Nova|b|4671|-30848|-51802|2531
+Vila Amélia|b|3115|-19519|-40650|1972
+Vila Rica|b|4978|-29168|-54876|2747
+Vila Nova Conquista|b|883|-4570|-42856|2787
+Vila Elmira|b|3182|-22539|-44139|1746
+Vila Cândida|b|3972|-24044|-52405|2107
+Vila Mariana|b|5201|-16078|-57684|2199
+Vila Paranaguá|b|4164|-25524|-48529|1823
+Vila Esperança|b|2754|-17848|-40357|3020
+Vila Minaslândia|b|2309|-19859|-43928|684
+Vila Matoso|b|1045|-4948|-37968|2292
+Vila Santo Antônio|b|967|-6370|-39298|2045
+Vila Itú|b|4978|-29186|-54880|2613
+Vila Ferroviária|b|3352|-22872|-48462|1773
+Vila Santo Antônio|b|3393|-21140|-48985|1923
+Vila Landinha|b|3108|-18758|-40885|2677
+Vila Izabel|b|4684|-31395|-52668|2536
+Vila Nova Paraíso|b|2309|-19978|-43986|647
+Vila de Carli|b|4598|-27019|-51146|2361
+Vila Couto|b|3416|-23886|-46426|1880
+Vila Ipanema|b|2600|-19486|-42512|1462
+Vila Nova|b|5267|-14426|-54060|3005
+Vila Amélia|b|3833|-23801|-45406|2067
+Vila Becker|b|4290|-24737|-53764|1643
+Vila São José|b|501|-4885|-43346|1615
+Vila Divinéia|b|4164|-25560|-48557|1663
+Vila Inestan|b|2309|-19875|-43949|626
+Vila Conselheiro Rodrigues Alves|b|3475|-22805|-45205|1776
+Vila Nova|b|4978|-29178|-54876|2415
+Vila Itiberê|b|4164|-25533|-48521|1645
+Vila Nova Botucatu|b|3352|-22867|-48457|1638
+Vila Pedrini|b|4446|-27165|-51533|2817
+Vila Parque Ibituruna|b|2558|-18884|-41943|1340
+Vila São Gabriel|b|2309|-19846|-43913|612
+Vila Rubim|b|3174|-20320|-40347|1210
+Vila São José|b|4385|-28657|-49427|1394
+Vila Gonçalo|b|2606|-20248|-43813|2271
+Vila São José|b|633|-2548|-44085|1325
+Vila Moura|b|967|-6371|-39286|1821
+Vila Sarnambi|b|633|-2545|-44062|1297
+Vila Nova|b|4806|-29573|-50813|2624
+Vila Militar/Vila Sumaia/Vila Nova Jardim Goiás|b|5508|-17312|-48277|2645
+Vila Mariza|b|4451|-27794|-50279|1488
+Vila De Vitoriana|b|3352|-22780|-48401|1551
+Vila Nova|b|189|-8283|-49270|2332
+Vila Rural|b|1539|-7813|-34927|1664
+Vila Ursulino|b|3182|-22530|-44206|1453
+Vila Nova|b|131|-3355|-64719|1925
+Vila Pinto|b|3077|-21557|-45444|1568
+Vila Nova|b|15|-11685|-61170|2468
+Vila Izabel|b|4168|-26215|-52665|1786
+Vila Calafate|b|2309|-19925|-43975|581
+Vila Coqueiros|b|967|-6388|-39309|1734
+Vila Maria|b|4385|-28836|-49363|1308
+Vila Suzana I|b|2309|-19862|-43933|573
+Vila Nova|b|4959|-30237|-54922|2448
+Vila Amizade|b|189|-8252|-49265|2232
+Vila Carioca|b|5180|-20814|-51713|1503
+Vila Centenário|b|967|-6370|-39307|1687
+Vila Real|b|3115|-19517|-40648|1554
+Vila Madre Gertrudes II|b|2309|-19951|-44006|557
+Vila Vitória|b|4452|-28495|-48783|2256
+Vila Alvorada|b|4422|-28221|-48666|2045
+Vila Esperança I|b|4120|-23407|-51932|1011
+Vila Francesa|b|4385|-28674|-49415|1250
+da Vila da Glória|b|4553|-26223|-48679|1995
+Vila Real|b|3434|-23632|-46856|1175
+Vila Macarini|b|4385|-28673|-49447|1225
+Parque Vila Nova|b|231|-4242|-49957|1890
+Vila Maloca|b|2309|-19880|-43953|528
+Vila Paulista|b|3352|-22868|-48467|1392
+Vila Muqui|b|3260|-22409|-42972|1318
+Vila Nossa Senhora do Rosário|b|2309|-19910|-43906|526
+Vila Paquetá|b|2309|-19866|-43993|526
+Vila Floresta II|b|4385|-28680|-49407|1200
+Vila Rica|b|4377|-27039|-52616|1099
+Vila Bandeirantes|b|3870|-23337|-47855|1453
+Vila Nova|b|4883|-29579|-50912|2759
+Vila Anápolis|b|1588|-8369|-36687|1828
+Vila Nova Cachoeirinha IV|b|2309|-19884|-43947|514
+Vila Auxiliadora|b|3352|-22889|-48433|1344
+Vila Azul|b|920|-5130|-39736|1931
+Vila Guaporé|b|5275|-15224|-59349|1863
+Vila da Paz|b|2309|-19881|-43946|498
+Vila Nova|b|2309|-19803|-43947|495
+Vila Nossa Senhora Das Graças|b|3352|-22898|-48500|1302
+Vila Irma|b|5024|-29648|-51024|1639
+Vila Amazonas|b|308|-54|-51155|1411
+Vila Operária|b|3346|-23146|-46471|2513
+Vila Nossa Senhora Aparecida|b|3345|-23284|-47663|1738
+Vila Santa Cecília|b|3237|-22468|-44460|1312
+Vila Santa Isabel|b|3237|-22475|-44471|1311
+Vila Bonfim|b|3434|-23640|-46844|1047
+Vila Fabril|b|3416|-23881|-46453|1392
+Vila Franca|b|4400|-28746|-49448|2090
+Vila Palmeira|b|894|-6092|-39448|1902
+Vila Celso Mauad|b|3393|-21146|-48968|1355
+Vila Lourdes|b|4400|-28731|-49473|2064
+Vila Jessé|b|3056|-21692|-45252|1549
+Vila Ilze|b|3525|-22429|-46814|1573
+Vila Hayden|b|3809|-23966|-46319|849
+Vila Ferroviária|b|4463|-26122|-49800|1705
+Vila Novo Horizonte|b|3532|-24117|-49355|1856
+Vila Ramalho|b|1045|-4928|-37958|1552
+Vila Lunardelli|b|3393|-21122|-48964|1316
+Vila Trindade|b|4991|-30334|-54336|1668
+Vila Alvarenga|b|2851|-20408|-42914|1669
+Vila São Luiz|b|3352|-22879|-48456|1204
+Vila Major Cícero de Carvalho|b|3335|-20955|-48475|1508
+Vila Santo Antônio|b|4422|-28259|-48695|1657
+Vila Nova|b|3121|-18390|-40826|2311
+Vila Nova|b|4440|-27437|-49592|2117
+Vila Nova|b|3202|-22812|-42226|2095
+Vila Nova dos Milionários|b|2309|-19982|-44001|443
+Vila Carvalho|b|3609|-21478|-46996|1536
+Vila São Paulo|b|3519|-24178|-46783|1270
+Vila Paz|b|5006|-28415|-54970|1934
+Vila Cachoeira|b|1990|-14802|-39141|1080
+Vila Cafeteira|b|633|-2562|-44194|957
+Vila Brasil|b|3870|-23347|-47864|1221
+Vila Pinheiro Machado|b|3352|-22864|-48451|1155
+Vila Nova|b|5184|-9834|-56084|1569
+Vila Antártica|b|3352|-22872|-48457|1152
+Vila Esperança|b|3870|-23342|-47857|1214
+Vila Santa Teresinha|b|633|-2560|-44195|949
+Vila Parque Santa Maria|b|3870|-23346|-47827|1212
+Vila Formosa|b|4463|-26129|-49816|1600
+Vila Nova|b|4696|-29291|-51510|1962
+Vila Santo Amaro|b|2433|-19918|-48374|1981
+Vila Nova|b|5062|-29528|-50782|2143
+Vila Aeroporto Jaraguá|b|2309|-19856|-43959|428
+Vila Vicente|b|3108|-18751|-40882|1715
+Vila Cidade Jardim|b|3352|-22899|-48438|1112
+Vila Floresta|b|5006|-28411|-54978|1839
+Vila Copacabana|b|2309|-19838|-43986|420
+Vila Mantiqueira|b|2309|-19788|-43980|419
+Vila São João|b|894|-6092|-39466|1680
+Vila Rosa|b|2804|-18612|-46526|1058
+Vila Nogueira|b|3352|-22895|-48448|1087
+Vila Rosa|b|4709|-29959|-51634|1794
+Vila Nova|b|5155|-23047|-54212|1560
+Vila Principal|b|3182|-22566|-44140|994
+Vila Flor|b|4371|-28425|-48948|1981
+Vila Vicente Correa|b|3870|-23359|-47854|1112
+Vila Formosa|b|4347|-26938|-49070|754
+Vila Bressani|b|3677|-22771|-47156|1148
+Vila Dos Lavradores|b|3352|-22871|-48448|1048
+Vila Sônia|b|3352|-22895|-48455|1045
+Vila Neuma|b|967|-6371|-39291|1194
+Vila Jardim Montanhês|b|2309|-19899|-43984|394
+Vila Beca|b|3532|-24114|-49322|1584
+Vila Brasília|b|967|-6348|-39294|1172
+Nova Vila Mozart|b|2626|-20084|-44567|1157
+Vila Portuária|b|4164|-25509|-48537|1016
+Vila Nova|b|5201|-16057|-57662|1197
+Vila Santa Therezinha Do Menino Jesus|b|3352|-22903|-48444|1004
+Vila Nova|b|4819|-29149|-56561|1648
+Vila Monte|b|4959|-30255|-54926|1617
+Vila Bandeirantes|b|2309|-19950|-43960|373
+Vila Guimarães|b|3352|-22911|-48444|977
+Vila Recreio|b|1005|-5737|-39623|1581
+Vila Progresso|b|3113|-20251|-40391|708
+Vila Rute|b|4164|-25514|-48532|965
+Vila Mário|b|5006|-28414|-54942|1550
+Vila São José|b|1005|-5738|-39629|1514
+Vila do Sul|b|3100|-20772|-41533|1634
+Vila Rezende|b|3056|-21724|-45268|1176
+Vila da Amizade|b|2309|-19924|-43981|353
+Vila São José|b|5514|-14093|-46379|1527
+Vila Militar|b|4415|-27170|-51488|1813
+Vila Rica|b|3203|-22714|-42842|785
+Vila Nova|b|4435|-26352|-49907|1782
+Vila Horizonte|b|4164|-25535|-48530|920
+Vila Santa Fé|b|2044|-9467|-40494|758
+Vila Tiradentes|b|2044|-9449|-40496|747
+Vila Floresta I|b|4385|-28673|-49406|776
+Vila Bela Vista|b|3056|-21689|-45244|1129
+Vila Isabel|b|3237|-22472|-44502|927
+Vila Helena|b|3181|-22454|-43803|1038
+Vila Bom Jesus|b|2456|-19510|-42629|993
+Vila Lenzi|b|4887|-28779|-51600|1622
+Vila Nova|b|4064|-25455|-50636|1212
+Vila Nova|b|3933|-25582|-49407|856
+Vila Nova Itatinga|b|3535|-23110|-48608|1804
+Vila José Paulino Nogueira|b|3677|-22768|-47164|952
+Vila das Flores|b|4463|-26094|-49813|1223
+Vila Moderna|b|3237|-22476|-44450|898
+Vila Jorge|b|3393|-21123|-48970|943
+Vila Remor|b|4446|-27178|-51545|1490
+Vila Viana|b|3056|-21702|-45265|1082
+Vila Rio Grande|b|3972|-24034|-52388|970
+Vila Paraíso|b|2309|-19919|-43904|322
+Vila Rodrigues|b|4977|-33527|-53379|1465
+Vila Luciene|b|3108|-18734|-40890|1291
+Vila Sésamo|b|4601|-26870|-52422|1201
+Vila Jurandir|b|3532|-24115|-49348|1287
+Vila Fonseca|b|4684|-31409|-52684|1233
+Vila Mariana|b|4575|-27116|-49983|1738
+Vila Nova Esperança|b|3870|-23343|-47853|884
+Vila|b|3499|-23784|-45355|1359
+Vila Carola|b|3972|-24060|-52385|937
+Vila SESC|b|2309|-19802|-43975|307
+Vila Maria|b|4991|-30348|-54313|1119
+Vila Jardim dos Eucaliptos|b|4978|-29174|-54865|1188
+Vila Comboni|b|3162|-19027|-40530|1356
+Vila Rica|b|78|-7193|-59878|1582
+Vila de Sá|b|2309|-19877|-43921|304
+Vila Petrópolis|b|2309|-20014|-44029|297
+Vila Bela|b|3393|-21119|-48967|849
+Vila Havaí|b|2309|-19962|-43971|294
+Vila Esperança|b|4422|-28194|-48672|1078
+Vila Nova|b|929|-6529|-39493|1649
+Vila Nobre|b|129|-4240|-69933|985
+Vila Rica|b|4415|-27180|-51496|1499
+Vila Mariana|b|3609|-21465|-47009|1003
+Vila Casa Branca|b|3352|-22874|-48450|760
+Vila Assunção / Vila Assunta|b|3352|-22902|-48449|757
+Vila Canaã|b|3535|-23101|-48605|1552
+Vila Gonçalves|b|3108|-18754|-40889|1152
+Vila Holanda|b|920|-5141|-39736|1099
+Vila Jardim Leblon|b|2309|-19822|-43990|285
+Vila Nova|b|5194|-14460|-56845|1895
+Vila Verde|b|4598|-27023|-51151|1038
+Vila Maria Jorge|b|3393|-21131|-48981|814
+Vila Nova|b|5183|-14063|-52173|1270
+Vila Satélite|b|2309|-19817|-43950|280
+Vila Rodrigues|b|3393|-21135|-48982|799
+Vila Harmonia|b|5006|-28394|-54969|1213
+Vila Jardim|b|4788|-29395|-50869|1146
+Vila Nildária|b|909|-6872|-39866|1425
+Vila Lambari|b|3609|-21467|-47012|955
+Vila Independência IV|b|2309|-20019|-44031|274
+Vila São José|b|4419|-28736|-49309|970
+Vila Operária|b|5140|-23693|-54566|1662
+Vila Beatriz|b|5158|-22238|-53345|1053
+Vila Industrial|b|4096|-25389|-52388|1208
+Nova Vila|b|5508|-17309|-48284|1198
+Vila Nova|b|5318|-10017|-51106|1453
+Vila Primavera|b|3870|-23355|-47842|747
+Vila Nova|b|4378|-28585|-49314|1483
+Vila Piratininga A|b|2309|-19811|-43993|265
+Vila Nova|b|4873|-28454|-52821|1464
+Vila São Francisco|b|2456|-19510|-42605|778
+Vila Penzo|b|5109|-22190|-55957|1806
+Vila Real|b|189|-8282|-49282|1040
+Vila Brígida|b|3182|-22527|-44185|639
+Vila Alboitt|b|4164|-25510|-48528|682
+Vila Nova|b|1025|-6213|-40706|1158
+Vila Carmelo|b|3352|-22867|-48448|676
+Vila Nova|b|4902|-28300|-53497|1028
+Vila Nossa Senhora de Fátima|b|3352|-22869|-48452|672
+Vila Nazaré|b|2626|-20083|-44589|765
+Vila São Domingos|b|2456|-19521|-42612|747
+Vila Rica|b|2287|-19586|-46937|722
+Vila Beta|b|926|-4098|-39060|1442
+Vila Salete|b|1005|-5748|-39630|1059
+Vila São Judas Thadeu / Jardim Dona Carolina|b|3352|-22891|-48451|653
+Vila João de Barro|b|5155|-23073|-54211|933
+Vila COPASA|b|2309|-19981|-44006|244
+Vila Feliz|b|1014|-5541|-40782|1148
+Vila Paulista|b|3393|-21128|-48986|698
+Vila Nova|b|78|-7194|-59885|1255
+Vila da Petrobrás|b|3175|-23004|-44231|598
+Vila Velha|b|3175|-23019|-44348|593
+Vila Santa Catarina|b|4654|-28684|-50431|1551
+Vila Nova|b|5109|-22184|-55950|1630
+Vila Paulista|b|3335|-20956|-48469|786
+Setor Vila Morena|b|5514|-14099|-46369|1023
+Vila Presidente Médici|b|3677|-22769|-47160|675
+Vila Franco|b|1051|-4044|-40870|909
+Vila Rosa|b|5140|-23666|-54565|1416
+da Vila Elizabeth|b|5072|-29084|-53822|1238
+Vila Rica|b|2309|-19856|-43954|229
+Vila Santo Antônio|b|5016|-29634|-54177|1331
+Vila Santa Adélia|b|3870|-23338|-47852|631
+Vila Pereira|b|3525|-22447|-46820|761
+Vila Machado|b|976|-3966|-38538|758
+Vila Mariana|b|3056|-21690|-45255|743
+Vila Batik|b|2309|-20001|-44041|223
+Vila Tonico Adolfo|b|3532|-24110|-49322|900
+Vila Miguel|b|4385|-28647|-49424|505
+Vila Elizabeth|b|3335|-20941|-48496|733
+Vila Madre Gertrudes V|b|2309|-19954|-44006|218
+Vila Poço Verde|b|1544|-7650|-40139|998
+Vila Progresso|b|2160|-12285|-40500|1004
+Vila Fernão Dias|b|3056|-21711|-45267|711
+Vila Aeroporto|b|3335|-20930|-48496|711
+Vila Nova|b|731|-10431|-45155|1010
+Vila Verde|b|3237|-22478|-44438|581
+Vila Vilaça|b|2626|-20065|-44565|633
+Vila Alpina|b|2315|-19975|-44170|381
+Vila Nova|b|3115|-19540|-40634|581
+Vila Militar|b|70|-9059|-68655|846
+Vila São Paulo|b|3615|-24091|-46612|735
+Vila Histórica de Mambucaba|b|3175|-23025|-44518|513
+Vila da Serra|b|4897|-29886|-50247|793
+Vila Jahu|b|3352|-22872|-48440|533
+Vila Bela Vista|b|3870|-23335|-47852|559
+Vila Trinta|b|5006|-28401|-54981|876
+Vila Paulina|b|3870|-23359|-47872|558
+Vila Comboni|b|4451|-27804|-50330|500
+Vila Do Porto|b|1543|-8508|-35004|584
+Vila Juca Pedro|b|3393|-21150|-48981|562
+Vila Betânia|b|1005|-5742|-39622|837
+Vila Francisco de Assis Soares|b|4452|-28450|-48806|794
+Vila São Paulo|b|3870|-23348|-47859|544
+Vila Melo|b|3056|-21693|-45241|648
+Vila Nova|b|4355|-28266|-49177|845
+Vila Engenho Nogueira|b|2309|-19890|-43985|193
+Vila José Lopes|b|2606|-20243|-43810|718
+Vila Sueli|b|3056|-21712|-45239|637
+Vila Bazani|b|3525|-22447|-46823|649
+Vila Jardim Aeroporto|b|5140|-23693|-54564|1161
+Vila Rodrigues Alves|b|3352|-22892|-48430|501
+Vila São Benedito|b|3352|-22902|-48452|497
+Vila Campos|b|1022|-4149|-38851|1280
+Vila Santana|b|3352|-22896|-48452|496
+Vila Bela II|b|3056|-21697|-45238|620
+Vila São José|b|3346|-23138|-46461|953
+Vila Maria Gonçalves da Silva|b|5115|-22298|-53257|1222
+Vila Santa Terezinha|b|3335|-20932|-48491|610
+Vila Militar|b|3654|-23528|-46808|274
+Vila Juca Menezes|b|3870|-23359|-47852|506
+Vila Esperança|b|4168|-26221|-52686|547
+Vila Nova|b|976|-3943|-38532|604
+Vila Tavares|b|2626|-20069|-44570|536
+Vila da Paz|b|4746|-29989|-51304|742
+Vila São Domingos|b|3535|-23111|-48613|961
+Vila Minghini|b|3870|-23352|-47840|490
+Vila Vera Cruz I|b|2309|-19907|-43897|175
+Vila Irmã Antonieta Farani|b|3335|-20934|-48457|583
+Vila Nossa Senhora de Fátima|b|3056|-21692|-45241|577
+Vila Santa Luzia|b|3870|-23354|-47837|479
+Vila Argentina|b|4463|-26122|-49795|634
+Vila Nova|b|4925|-31441|-53097|955
+Vila Alexandria|b|3393|-21135|-48956|489
+Vila Mestre Antônio|b|633|-2549|-44077|367
+Vila Conceição|b|4654|-28676|-50432|1097
+Vila Nova|b|4846|-29581|-55488|1306
+Vila Nova|b|917|-4324|-38887|723
+Vila Nova|b|4586|-27312|-49794|1258
+Vila do Sol|b|4788|-29425|-50862|693
+Vila União|b|3535|-23113|-48610|903
+Vila Santa Monica 2ª Seção|b|2309|-19813|-43995|166
+Vila Amorelli|b|3056|-21693|-45255|552
+Vila Nova|b|5140|-23680|-54567|1012
+Vila Rosa|b|4732|-29519|-51996|1042
+Vila Promorar|b|5045|-28630|-52849|1094

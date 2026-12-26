@@ -1,0 +1,85 @@
+Farolândia|b|1754|-10969|-37063|41143
+Farrapos|b|4931|-29979|-51197|17591
+Farol|b|1696|-9651|-35735|17789
+Farias Brito|b|949|-3732|-38542|10384
+Parque dos Faróis|b|1798|-10912|-37136|13724
+Farias Brito|b|903|-4572|-37778|2743
+Farol|b|169|-1137|-48464|986
+Farroupilha|b|4598|-26993|-51149|2404
+Farroupilha|b|4931|-30036|-51216|774
+Chácara Farani|b|3181|-22464|-43823|1431
+Farroupilha|b|4897|-29893|-50248|1469
+Farroupilha|b|4730|-28631|-53589|935
+Farroupilha|b|4823|-29593|-51166|1220
+Jardim Farias|b|1330|-7286|-35604|1117
+Farroupilha|b|5042|-28835|-52507|863
+Farroupilha|b|4925|-31439|-53103|868
+Fartura|b|3607|-20822|-49516|271
+Farias|d|3139|-19264|-40039
+Faria|d|2304|-21238|-43873
+Faria Lemos|d|4648|-29110|-51603
+Fartura|d|3162|-18901|-40446
+Farias|d|2561|-19011|-42824
+Alto Faraday|d|3976|-25585|-53647
+Farinhas|d|4614|-27187|-53148
+Farol|p|4164|-25543|-48301
+Farnaval|p|1770|-11259|-37323
+Centro dos Farias|p|490|-4115|-46403
+Farias|p|465|-2971|-41835
+Farol de São Tomé / Barra do Açu|n|3191|-22030|-41032
+Farol de São Tomé / Barra do Furado|n|3191|-22050|-41068
+Farinha Seca|p|595|-3809|-44071
+Farinópolis|p|5193|-15404|-58449
+Farmácia|p|1971|-10650|-38331
+Sítio Farias do Meio|p|1707|-9606|-37321
+Praia do Farol|p|5050|-31245|-50906
+Fari Cuoto Bateria|i|234|-18|-58101
+Sítio Farcola 1|q|1494|-8609|-37089
+Sítio Farcola 2|q|1494|-8617|-37077
+Sítio Farcola 3|q|1494|-8622|-37070
+Loteamento Fartura|n|3667|-23425|-45629
+Condomínio Farol de Itaipu|n|267|-744|-48036
+Fartura|n|4866|-29279|-49925
+Fazenda Farol|o|3759|-22464|-47652
+Farias|o|2680|-21353|-45084
+Centro dos Farias|o|469|-4257|-44542
+Povoado Farinha|o|475|-5390|-45420
+Farol de Itapajé I|o|893|-2894|-39956
+Farol de Itapajé II|o|893|-2891|-39954
+Farol de Itapajé III|o|893|-2871|-39945
+Bairro Fartura|o|3569|-22654|-48721
+Faraó de Baixo|o|3187|-22521|-42632
+Faraó de Cima|o|3187|-22512|-42613
+Fartura de Baixo I|o|4369|-26188|-50534
+Fartura de Baixo II|o|4369|-26191|-50524
+Sítio Farcola|o|1494|-8604|-37093
+Fartura|o|3822|-21661|-46865
+Farmácia Viva|o|977|-3812|-39492
+Farol de Itapajé|o|980|-2877|-39936
+Farol de Itapajé I|o|980|-2875|-39940
+Farol de Itapajé II|o|980|-2873|-39942
+Farofinha|o|2040|-10142|-38110
+Farofas|o|2981|-20100|-44257
+Farofão|o|2981|-20111|-44257
+Farias Preto|o|2561|-18918|-42811
+Farias|o|2781|-22343|-46436
+Faruza|o|665|-3967|-45328
+Farias|o|1739|-9608|-37359
+Farias 2|o|1739|-9608|-37362
+Fazenda Farinha Molhada|o|1861|-13587|-41361
+Farias|o|2744|-22446|-46542
+Fartura|o|4136|-25526|-48894
+Farroupilha|o|2620|-16540|-41498
+Farinha|o|1389|-7154|-36094
+Lagoa dos Farias|o|1791|-10061|-37450
+Farias|o|2339|-22483|-45675
+Fazenda Faria|o|1720|-9304|-35469
+Sítio Farol do Marceneiro|o|1720|-9293|-35400
+Povoado dos Farias|o|485|-4403|-45049
+Fartura|o|2129|-13793|-39373
+Farias|o|3002|-20240|-44976
+Fartura|o|677|-9150|-43031
+Farturão|o|330|-7364|-48007
+Fartura|o|2992|-20731|-42722
+Farturinha|o|4259|-23843|-49673
+Fartura|o|411|-12016|-46563

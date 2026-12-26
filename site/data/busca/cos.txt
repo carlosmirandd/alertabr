@@ -1,0 +1,117 @@
+Cosmos|b|3242|-22908|-43613|95484
+Costa Barros|b|3242|-22825|-43370|26272
+Cosme de Farias|b|2162|-12981|-38489|27832
+Praia da Costa|b|3173|-20333|-40280|38352
+Costa e Silva|b|4447|-26274|-48878|34028
+Costa Azul|b|2162|-12993|-38445|16842
+Costa e Silva|b|4931|-30009|-51118|13585
+Costa do Sol|b|1337|-7185|-34809|13926
+Cosme Velho|b|3242|-22942|-43202|6408
+Costa Teles|b|3066|-19767|-47913|14299
+Costeira do Pirajubaé|b|4398|-27640|-48520|10262
+Costeira|b|3933|-25601|-49365|15830
+Costa Verde|b|5316|-15678|-56119|10665
+Costa e Silva|b|1337|-7180|-34897|6935
+Costeira|b|4261|-25566|-49159|9484
+Cosmorama|b|3217|-22793|-43418|11030
+Costa Carvalho|b|2663|-21762|-43331|6651
+Cosme e Damião|b|1590|-9366|-40547|5165
+Costa e Silva|b|16|-8737|-63897|4294
+Chácara São Cosme|b|1957|-12265|-38968|2961
+Costa Dourada|b|3166|-20140|-40197|2690
+Costabela|b|3166|-20103|-40181|1513
+Costeira|b|4164|-25513|-48505|2435
+São Cosme e São Damião|b|3209|-22693|-43617|2643
+Costa do Sol|b|3211|-22388|-41779|1575
+Costeira|b|4338|-26453|-48633|3540
+Costa do Sol|b|3338|-23763|-45920|1792
+Costa|b|1466|-7743|-37636|1817
+Costeira do Ribeirão|b|4398|-27748|-48559|657
+Costa e Silva|b|5116|-22114|-56540|1943
+Costa Bela|b|3499|-23816|-45351|987
+Costa Paradiso|b|1757|-10919|-37024|621
+de Costa|b|4477|-28650|-49202|583
+Costa Norte|b|4680|-29649|-52792|369
+Vila Costa|b|128|-2833|-58213|307
+Conjunto Costa e Silva|b|1331|-7340|-35336|151
+Costas da Mantiqueira|d|2304|-21245|-43662
+Costa da Serra|d|4864|-29658|-51558
+Costão|d|4764|-29437|-51913
+Costa da Cadeia|d|5068|-29697|-51692
+Costa Sena|d|2435|-18667|-43663
+Costas|d|2796|-22658|-45917
+Costa do Sol|d|4714|-30212|-50219
+Costa Machado|d|3606|-22216|-51837
+Vila Costina|d|2787|-20384|-45805
+Costão|d|4866|-29266|-49919
+Costa da Lagoa|p|4398|-27543|-48461
+Costa do Taperá|p|264|-2287|-54563
+Costas|p|2490|-19973|-44926
+Lagoa do Costa|p|1953|-10601|-39022
+Costinha|n|3824|-23093|-45958
+Costa do Pau d'Arco|p|1781|-11086|-37227
+Costa|p|2100|-10819|-39458
+Comunidade Costa da Liberdade|p|77|-3761|-61581
+Residencial Costa Azul|n|3298|-21066|-50372
+Costa Maratauira|q|151|-1737|-48889
+Costeiro|q|182|-2249|-49519
+Vila Costeira|q|182|-2246|-49522
+Costa Verde Tabatinga|n|3387|-23572|-45283
+Costa Azul|p|2038|-11672|-37481
+Costa|p|1367|-7496|-35562
+Lagoa do Costa|q|508|-4845|-44064
+Costa|p|712|-3936|-42486
+Costa Verde Tabatinga|n|3888|-23573|-45271
+Costa Azul|n|3318|-23257|-48989
+Costa do Sauípe|n|2079|-12421|-37912
+Costa Dourada|n|2091|-18258|-39645
+Costeiro|q|233|-2510|-49782
+Costão|n|3371|-24718|-48160
+Costa do Sol|n|3301|-23181|-49007
+Costa|q|472|-2771|-44650
+Costaneira|q|4778|-28770|-53217
+Costa da Lagoa|q|4691|-30206|-50497
+Costa|q|2713|-18439|-43095
+Condomínio Costa da Serra|n|4523|-27706|-49106
+Costa Dourada|a|1698|-8923|-35280
+Costas da Lagoa|o|2490|-20089|-45014
+Costinha|o|2857|-22307|-45865
+Costerinha|o|4164|-25546|-48473
+Costaneira da Prata|o|3204|-22711|-43811
+Costas|o|2698|-20146|-42190
+Chácaras Costa Oeste|l|4244|-25364|-54452
+Cosmo Paes|o|1041|-5435|-39130
+Cosmo Paes I|o|1041|-5439|-39135
+Cosmo Paes II|o|1041|-5436|-39140
+Balneário Costa do Toropi|l|4832|-29274|-53946
+Lagoa do Costa Crauna|o|1953|-10605|-39031
+Vila Costina|o|3822|-21691|-46925
+Costa|o|611|-2355|-45424
+Costa do Atlântico|o|2107|-17976|-39475
+Comunidade São Cosme e Damião|o|3936|-24267|-53659
+Sítio Cosme 1|o|1419|-6430|-37399
+Sítio Cosme 2|o|1419|-6434|-37395
+Costa Lacerda|o|2907|-19989|-43367
+Costeira da Barra|o|3498|-24633|-47385
+Costão dos Engenhos|o|3498|-24657|-47528
+Comunidade Costa da Ilha|o|97|-2476|-65984
+Bairro dos Costas|o|3866|-23431|-49206
+Costa|o|974|-3740|-39877
+Comunidade Costa do Sucuriju|o|94|-3879|-62122
+Sítio Costa|o|1394|-7710|-37914
+Bairro dos Costas|o|3358|-23749|-48652
+Costas|o|2792|-19499|-44748
+Costela|o|2090|-12969|-41476
+Costão de Taquaracutuba|o|4421|-28332|-48796
+Sítio Costa 1|o|1512|-7711|-39179
+Sítio Costa 2|o|1512|-7717|-39168
+Fazenda Costa|o|1709|-8950|-35585
+Costa|o|492|-3040|-44043
+Costa Lima|o|1881|-12460|-43841
+Costas|o|2701|-19504|-44747
+Bairro Costa|o|3571|-22491|-46678
+Costas|o|2836|-20559|-44429
+Sítio Cosme da Rocha|o|1359|-7109|-35779
+Costas|o|2713|-18437|-43094
+Sítio Cosme de Brito|o|1270|-6467|-38556
+Costas|o|2356|-20593|-45097

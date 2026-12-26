@@ -1,0 +1,177 @@
+Imbiribeira|b|1596|-8105|-34912|52158
+Imbuí|b|2162|-12969|-38436|29664
+Imbariê|b|3199|-22640|-43223|29773
+Imbiruçu|b|2315|-19943|-44112|8601
+Jardim Imperial|b|5219|-15611|-56028|6010
+Imaculada Conceição|b|3871|-23040|-45548|6768
+Imovel Morro Alto|b|4046|-25355|-51442|7418
+Imaculada|b|1267|-7137|-34922|9123
+Jardim Imperial|b|5306|-11846|-55518|6018
+Jardim Imperial|b|3393|-21122|-49028|6658
+Imbetiba|b|3211|-22384|-41772|4839
+Imbaúbas|b|2600|-19515|-42563|4001
+Jardim Imperial|b|3203|-22741|-42853|3481
+Jardim Imperial II|b|4120|-23395|-51937|2761
+Imaculada Conceição|b|3077|-21597|-45450|3621
+Imbaúbas|b|2309|-19945|-43992|1338
+Imboassica|b|3211|-22400|-41868|2651
+Morro do Imperador|b|2663|-21762|-43364|1630
+Imperatriz|b|4385|-28689|-49417|2216
+Imperador|b|3726|-24045|-46547|1863
+Jardim Império do Sol|b|4120|-23381|-51953|1756
+Imperial|b|5080|-28492|-50929|3030
+Parque do Imbuí|b|3260|-22394|-43002|2090
+Imperial Marinheiro Marcílio Dias|b|4949|-32032|-52086|1831
+Jardim Imperial|b|5201|-16091|-57701|2323
+Imigrante|b|4768|-29233|-51354|2447
+Jardim Imperial I|b|4120|-23391|-51937|1296
+Jardim Imbuí|b|3222|-22947|-43100|1170
+Jardim Imperial|b|5244|-13089|-55905|1842
+Parque Imperial|b|3352|-22908|-48458|1548
+Imigrantes|b|4385|-28675|-49321|1330
+Imigrante|b|4648|-29174|-51503|1597
+dos Imigrantes|b|4379|-27235|-52014|1817
+Imigrantes|b|4764|-29505|-51951|2435
+Jardim Imperial|b|5184|-9847|-56077|1521
+Chácara Imperial|b|5180|-20808|-51744|1101
+Imperial|b|4379|-27238|-52029|1230
+Imigrantes|b|4883|-29581|-50879|1971
+Imaculada Conceição|b|924|-4349|-39315|1238
+Imaculada Conceição|b|4794|-28839|-51895|1795
+Parque dos Imigrantes|b|4753|-27647|-52280|1066
+Jardim Imperial|b|5259|-13841|-56091|1202
+Imigrantes|b|4981|-29814|-50499|1242
+Imbioca|b|1330|-7292|-35600|1585
+Imigrantes|b|4161|-24277|-53828|1124
+Imigrante|b|4837|-29416|-52012|755
+Imigrantes|b|4412|-26474|-49024|863
+Imigração|b|4864|-29659|-51450|789
+Imperatriz|b|4624|-29644|-50921|1508
+Imigrantes|b|4692|-29671|-51313|1250
+Imigrantes|b|4657|-29601|-51944|1078
+Imigrantes|b|5086|-29727|-52502|603
+Imigrantes|b|4585|-27005|-51410|727
+Imigrante|b|4622|-28853|-51268|527
+Imigrantes|b|4604|-27457|-51549|757
+Imbuial|b|3990|-25285|-49159|155
+Imaculada Conceição|b|1035|-7531|-39120|344
+Imigrantes|b|4471|-28825|-49633|475
+Imigrantes|b|4696|-29277|-51532|281
+Imperatriz|b|5314|-11530|-54366|561
+Imara|b|4809|-29889|-50086|281
+Imigrante|b|5083|-29414|-51274|332
+Imperial|b|5108|-22161|-53775|262
+Dos Imigrantes|b|3811|-23910|-46553|8
+Imbiruçu|d|2751|-20137|-41398
+Imburana|d|3121|-18284|-40707
+Imbuzeiro|p|1057|-3675|-40467
+Condomínio Residencial Imperial (INCRA 7)|n|5569|-15757|-48111
+Imbiú|p|3260|-22328|-42873
+Imbé|p|893|-2869|-40177
+Imbira 2|p|1722|-10093|-36419
+Fazenda Imperial|n|3848|-23570|-47496
+Imburi de Cacimbas|p|3245|-21498|-41183
+Imbiribeira|p|1352|-6665|-35144
+Imaculada|p|1566|-8681|-36288
+Imburi do Inácio|p|1748|-10010|-36391
+Sítio Imbaúba|p|1345|-7159|-35874
+Imbé|p|1043|-4270|-38771
+Imburanas|p|1153|-5113|-36714
+Imbirussú|p|2242|-13677|-39680
+Imbiruçu|p|2797|-19368|-44322
+Impueira|p|1717|-9657|-37371
+Impueiras de Baixo|p|1717|-9650|-37363
+Imbiú|p|3236|-22164|-41544
+Impueiras|p|1677|-9442|-36774
+Imbiral|p|433|-5477|-47549
+Parque Imperial|n|3447|-23562|-46357
+Imbiriba|i|2137|-16657|-39153
+Vila Imperial|p|553|-4931|-45354
+Impotpiri|i|234|-801|-57345
+Imaculada Conceição|i|125|271|-69901
+Imbirussu|i|5111|-20281|-56094
+Imbassaí|n|2079|-12489|-37964
+Imperial|q|611|-2389|-45439
+Impuera|q|2151|-13926|-43406
+Imbé|q|5272|-16033|-56891
+Imbiruçú|i|5153|-20265|-56374
+Recanto Imperial|n|2797|-19229|-44456
+Imbiral|q|588|-2806|-45420
+Imbiaçaba|p|4235|-22707|-51894
+Imotxi 1|i|363|-11585|-50223
+Imotxi 2|i|363|-11662|-49972
+Imbé 2|q|1505|-8634|-36639
+Imbé|q|1505|-8633|-36635
+Impoeira|q|636|-4339|-44692
+Imbauba|i|145|3685|-59840
+Jardim Imperatriz|n|4019|-23997|-51297
+Imbaúba|i|2972|-14858|-44229
+Imbiruçu de Dentro|a|2137|-16411|-39159
+Fazenda Imperial|a|508|-4636|-43872
+Santa Imaculada Conceição|i|5265|-15221|-53880
+Imaculada Conceição|i|5227|-15362|-52906
+Imburuçu-Pedra de Pau|a|533|-5991|-46063
+Imburo|l|3211|-22266|-41799
+Imbupeaxurej Chiquinho|i|5294|-10215|-60890
+Imbiruçu|i|2393|-19054|-43128
+Imburana|o|934|-3868|-38826
+Imburana I|o|934|-3876|-38819
+Imburo 2|o|3211|-22215|-41760
+Imbiú 2|o|3260|-22321|-42872
+Imbuia|o|2857|-22283|-46055
+Imburi do Matao 2|l|1748|-10034|-36404
+Imbaá|o|5079|-29723|-56940
+Imbuial|o|3981|-24767|-49582
+Vila Imbé|o|893|-2872|-40173
+Imbira 3|o|1722|-10091|-36410
+Fazenda Imaculada Conceição|o|1673|-10144|-36214
+Fazenda Imburi|o|1673|-10085|-36279
+Imburi do Militão|o|1673|-10048|-36407
+Sítio Imprensa|o|999|-7442|-38739
+Imburi|o|3141|-21141|-40940
+Imbiribas|o|899|-3126|-39568
+Imbiribas I|o|899|-3122|-39571
+Imbiribas II|o|899|-3126|-39566
+Imbiribas III|o|899|-3128|-39566
+Imbiribas IV|o|899|-3126|-39576
+Imbiribas V|o|899|-3124|-39566
+Fazenda Imbé|o|1951|-12059|-38033
+Imbiribeira|o|1489|-8477|-35790
+Imburi do Matão|o|1748|-10018|-36393
+Imbé|o|1681|-9896|-36803
+Fazenda Impueira|o|5514|-14171|-46666
+Imbé|o|1556|-7887|-35541
+Sítio Imbu|o|1647|-7626|-35385
+Imbu|o|4212|-24564|-50851
+Imbe|o|1931|-11857|-37608
+Impoeiras|o|1717|-9660|-37374
+Impoeiras de Cima|o|1717|-9666|-37381
+Imbiribeira|o|1249|-7270|-34994
+Impueira|o|1678|-9820|-36696
+Alto do Imigrantes|o|4883|-29597|-50858
+Imburana|o|1583|-8144|-39719
+Imbiara 2|o|2037|-13134|-39242
+Imburana|o|930|-4067|-41036
+Povoado Imbiribinha|o|1691|-9113|-35616
+Imbiruçu|o|1987|-13856|-42615
+Imbirussu - Imbirucu 1|o|1564|-8628|-35926
+Imbirussu - Imbirucu 2|o|1564|-8626|-35931
+Imbé|o|1813|-11367|-37623
+Imbores|o|2204|-12996|-43594
+Imbe|o|2167|-13334|-39795
+Impueira da Onça|o|875|-4706|-41747
+Fazenda Imaculada Conceição|o|1729|-9129|-35374
+Sítio Impueiras|o|1284|-6946|-38708
+Sítio Impueiras 1|o|1284|-6939|-38717
+Bairro do Imbé|o|3339|-21458|-50444
+Imbuial|o|3927|-25877|-50171
+Impueira da Onça|o|795|-4704|-41744
+Impueira|o|725|-3570|-41431
+Sítio Impueira|o|1429|-7229|-35364
+Imigração|o|3039|-22006|-44993
+Assentamento Imbaúba I|o|853|-7324|-42460
+Assentamento Imbaúba II|o|853|-7316|-42489
+Sítio Imaculada|o|1402|-7169|-35275
+Imbira|o|389|-6531|-47607
+Imbiruçu|o|1712|-10058|-36863
+Imbé 2|o|2374|-18548|-42628

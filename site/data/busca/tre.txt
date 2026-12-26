@@ -1,0 +1,340 @@
+Três Irmãs|b|1293|-7259|-35930|33251
+Três Lagoas|b|4030|-25479|-54510|27468
+Trevo|b|2309|-19835|-44009|9905
+Três Marias|b|16|-8780|-63848|12132
+Três Barras|b|5219|-15554|-56025|10424
+Treze de Setembro|b|138|2799|-60686|11415
+Três Andares|b|882|-5114|-42785|8490
+Treze de Maio|b|1337|-7112|-34866|7968
+Três Bandeiras|b|4030|-25495|-54536|10500
+Treze de Julho|b|1754|-10930|-37048|6615
+Três Poços|b|3266|-22494|-44055|8052
+Trem|b|303|26|-51061|6245
+Três Figueiras|b|4931|-30033|-51172|4016
+Vila Três|b|3247|-22819|-42997|4221
+Três Rios do Norte|b|4444|-26438|-49125|6866
+Três Fronteiras|b|4030|-25573|-54588|5911
+Três Rios do Sul|b|4444|-26455|-49127|5681
+Três Corações|b|3224|-22719|-43459|3235
+Jardim do Trevo|b|2558|-18841|-41994|4449
+Trezidela|b|501|-4868|-43370|4120
+Três Marias|b|4763|-29865|-51114|5289
+Três Vendas|b|4753|-27642|-52300|3758
+Três|b|3310|-22558|-47170|3961
+Três Montanhas|b|3654|-23481|-46788|1441
+Três Pontes|b|3203|-22773|-42900|2104
+Jardim Três Lagoas Maurílio Correia Pinho|b|4120|-23389|-51973|1601
+Três-Marias|b|989|-7176|-39316|1721
+Três Marias|b|2626|-20103|-44597|2509
+Nova Três Corações|b|3056|-21737|-45293|2699
+Três Marias|b|2309|-19855|-43900|728
+Três de Maio|b|4371|-28433|-48946|3372
+Trevo|b|4377|-27004|-52644|1344
+Três Barras|b|3139|-19372|-40074|1438
+Treze de Maio|b|5044|-28057|-52013|2801
+Três Lagoas|b|829|-3938|-41725|2549
+Trevo|b|2850|-19227|-44998|2167
+Jardim do Trevo|b|5201|-16093|-57677|1166
+Três Cocos|b|1636|-7507|-35315|1299
+Três Portos|b|4763|-29836|-51176|1017
+Três Vendas|b|4643|-30297|-51321|1584
+Três Botequins|b|54|-11003|-68743|1164
+Três Barras|b|4313|-27431|-49840|1488
+Treze De Maio (Treze)|b|3100|-20766|-41539|988
+Treze|b|3310|-22591|-47168|779
+Trevo Guarani|b|4168|-26220|-52681|570
+Setor Trevo|b|5184|-9894|-56092|596
+Três Poços|b|3230|-22499|-44025|817
+Três Lagoas|b|4780|-29264|-51510|682
+Jardim Três Marias|b|3335|-20961|-48490|473
+Trentini|b|4902|-28265|-53502|560
+Três Vilas (Machado, Reis e Viana)|b|3100|-20766|-41530|627
+Parque Três Marias|b|3870|-23345|-47824|375
+Trevo|b|4355|-28282|-49157|566
+Vila Trevo|b|4405|-26033|-48863|694
+Trevo|b|1|-9914|-63058|368
+Três Irmãos|b|4873|-28441|-52811|606
+Trevo|b|2449|-21185|-45446|731
+Três Bocas|b|926|-4096|-39054|518
+Três|b|4529|-28136|-49115|486
+Nova Trento|b|4773|-29032|-51202|205
+Vila Trevo|b|5016|-29640|-54190|218
+Três Palmeiras|b|4944|-28736|-53095|336
+Três Córregos|b|3066|-19753|-47861|12
+Tremembé|d|3829|-23461|-46622
+Três Divisas|b|3801|-23726|-46474
+Três Córregos|d|3970|-25234|-49641
+Treme|d|174|-993|-46674
+Três Ladeiras|d|1539|-7760|-35032
+Três Vendas|d|4666|-29896|-53003
+Três Pontes|d|3288|-22696|-46723
+Novo Três Passos|d|4114|-24476|-54014
+Três Irmãos|d|1014|-5589|-40830
+Três Alianças|d|3605|-21002|-51088
+Três Barras do Mato Dentro|d|2435|-19085|-43495
+Três Barras da Estrada Real|d|3032|-18519|-43459
+Três Mártires|d|4832|-29582|-53623
+Três Irmãos|d|3188|-21628|-41989
+Três Bicos|d|3973|-24697|-51186
+Três Pinheiros|d|4775|-29092|-52334
+Três Barras|d|4625|-27329|-52263
+Três Dias|d|2773|-17390|-43367
+Trentin|d|4824|-27676|-53290
+Três Ilhas|d|2308|-22033|-43485
+Treze de Maio|d|4615|-28811|-53035
+Trevo do Mineiro|p|2663|-21880|-43484
+Três Vendas|p|3191|-21615|-41413
+Vila do Trem|p|303|121|-51131
+Vila Três Poderes|p|216|-5449|-50001
+Três Barras|p|4491|-27900|-48656
+Três Vendas|p|5457|-16322|-48017
+Três Cachoeiras II|p|3223|-22241|-42648
+Três Unidos|i|111|-2821|-60503
+Trevo da Praia|p|368|-11439|-48639
+Três Satubas|p|612|-3916|-45432
+Três Lagoas do Manduca|p|475|-5235|-45328
+Três Potes|p|826|-7045|-41535
+Três Riachos|p|4346|-27453|-48759
+Três Estradas|p|2201|-11641|-38924
+Três Paus|p|1508|-7873|-35255
+Três Bodegas|p|966|-6332|-38735
+Três Lagos|p|548|-4740|-45360
+Trevo de São José|p|2107|-17892|-39814
+Três Lagoas|p|1837|-12973|-39638
+Três Irmãos|i|138|3477|-60562
+Três Olhos d'Água|p|483|-3524|-45871
+Trevo Ouro Verde|p|5213|-10578|-55401
+Três Voltas|p|4562|-26427|-52963
+Três Bocas|p|457|-3704|-46038
+Três Fronteiras|p|5214|-9122|-61493
+Três Palmeiras|p|588|-2996|-45254
+Três Irmãos|p|1758|-11141|-37594
+Três Irmãos|p|614|-2477|-45793
+Três Raízes|p|531|-2151|-45798
+Três Lagoas|p|489|-5847|-44011
+Tremembé|p|965|-4747|-37286
+Lagoa dos Três Irmãos 1|p|1597|-8031|-35918
+Trevo|p|2737|-18877|-49060
+Três Pedras|p|1650|-9241|-37914
+Trevo de Belterra|p|170|-2661|-54836
+Três Braços|p|2222|-13513|-39694
+Trecho do Grue|p|1955|-10645|-38235
+Três Veredas|p|5324|-16201|-48556
+Três Bueiras|p|286|-5315|-55950
+Trevo de Porto da Folha|p|1791|-10007|-37559
+Trevo de Santa Cruz|p|3130|-20303|-41707
+Trecho Seco|p|507|-5106|-47552
+Três Morros|p|2095|-12357|-43697
+Três Irmãos|i|158|-4408|-53662
+Três Barras|q|2445|-20617|-43820
+Três Ilhas|p|3240|-22062|-43437
+Trevo do Zé Rosário|p|5456|-16512|-48943
+Trecho Seco|p|626|-5108|-47547
+Três Poços|p|552|-4575|-44905
+Três Irmãos|q|508|-4276|-43452
+Três Furos|i|239|-2819|-46600
+Três Palmeiras|i|3105|-19946|-40165
+Três Irmãos|i|475|-5666|-45495
+Três Coqueiros|q|2034|-11177|-40525
+Três Irmãs|p|4131|-24443|-54248
+Trecho Seco|p|431|-6026|-48147
+Treme|p|2015|-12313|-38006
+Três Lagoas dos Piracas|p|641|-5089|-45296
+Três Rios|p|641|-5135|-44993
+Três Irmãos|i|533|-5835|-45974
+Três Irmãos II|i|533|-5835|-45970
+Três Pedras|i|533|-5875|-45910
+Três Umbuzeiros|p|1627|-7627|-37644
+Trevo do Parque|i|2012|-16910|-39516
+Três Coqueiros|n|3238|-22735|-42605
+Três Barras|n|2569|-21277|-46686
+Três Bocas|i|108|-7945|-65782
+Trevinho|q|162|-1133|-46465
+Tremembé (Lamarão)|i|980|-2968|-39822
+Tremembé de Almofala|i|980|-2937|-39829
+Tremembé de Almofala 1|i|980|-2980|-39808
+Tremembé de Almofala 2|i|980|-2977|-39808
+Tremembé de Almofala 3|i|980|-2977|-39805
+Tremembé de Almofala 4|i|980|-2965|-39815
+Tremembé de Almofala 5|i|980|-2957|-39813
+Tremembé de Almofala 6|i|980|-2961|-39826
+Tres Moradas|i|460|-5248|-46741
+Três Lagoas|i|460|-5325|-46632
+Três Passagens|i|460|-5296|-46725
+Três Pinheiros|p|4820|-29548|-50121
+Trevo de Capanema|q|2075|-12851|-38951
+Três Jacu|i|5304|-13279|-58461
+Condomínio Três Barras|n|5480|-14194|-48536
+Três Cachoeiras|i|8|-11120|-60750
+Três Buriti|i|5282|-11317|-53300
+Três Vizinhos|i|5282|-11334|-53317
+Três Barras|n|3842|-22569|-46670
+Três Bocas|i|107|-2847|-66999
+Recanto Três Lagos|n|3699|-23112|-46453
+Tremembé|q|2076|-14152|-39090
+Três Rios|i|5280|-15609|-53988
+Três Lagoas|q|1902|-11702|-41657
+Três Barras|q|2435|-19086|-43499
+Sítio Três Lagos|n|3297|-23443|-47080
+Três Voltas|q|260|-1345|-46933
+Trevo|i|130|-6227|-63387
+Chácaras Três Dias|n|3398|-23246|-47830
+Trecho Seco|q|636|-4448|-44538
+Três Irmãos|q|942|-4434|-41083
+Três Bocas|i|96|-7336|-69931
+Três Furos|n|602|-2598|-45433
+Três Manos|i|1691|-9041|-35708
+Vila Três Corações|i|136|3646|-60976
+Três José|i|79|-4416|-71022
+Três Reis Magos|i|5202|-14402|-52887
+Tremembé|n|3854|-21829|-48677
+Três Soitas|i|5051|-27402|-53727
+Vila Tremônia|n|4707|-28185|-54687
+Trevo|i|4146|-25291|-52579
+Três Barras|n|3686|-24309|-47260
+Três Barras|n|3421|-21672|-46679
+Três Marias|q|590|-2573|-44989
+Três Marias 2|q|590|-2570|-44991
+Três Patos|i|5224|-11125|-53597
+Três Fazendas|i|60|-9459|-72121
+Três Rios|i|1354|-6772|-35015
+Três Coqueiros|n|30|-10444|-63969
+Três Cachoeiras|i|53|-10925|-69868
+Três Marias|i|5190|-7568|-57965
+Três Marias 3|i|5190|-7650|-57945
+Vila Três Fontes|n|2861|-20821|-46828
+Três Estrelas|i|5265|-15234|-53860
+Três Canais|q|3913|-24823|-48560
+Três Lagoa|i|5227|-15502|-53891
+Três Lagoas ou Abelhinha|i|5227|-15536|-53876
+Três Marias|i|5227|-15649|-53860
+Três Rosa|i|5227|-15585|-53880
+Recanto do Trevo|n|2325|-19754|-43479
+Três Barras|q|4307|-24534|-49378
+Três Rios|q|5549|-14490|-46689
+Três Barras|n|2555|-22651|-45844
+Três Lagoas|i|5217|-14533|-59061
+Trevo Floresta|n|5515|-17181|-49208
+Três Córregos|l|3260|-22353|-42939
+Três Passos|n|4866|-29311|-49958
+Três Flechas|a|5216|-10366|-51917
+Três Irmãos|a|2139|-16926|-39295
+Três Rios|o|16|-9245|-64363
+Três Irmãos|a|327|-5590|-47891
+Fazenda Três Rios|o|5520|-17638|-51051
+Treze de Maio|a|67|-7810|-72640
+Três Cachoeiras|o|3223|-22226|-42643
+Três Voltas|a|1228|-6217|-35833
+Três Voltas II|a|1228|-6176|-35842
+Três Caminhos|l|686|-4239|-42416
+Fazenda Três Lagoas.|o|3139|-19292|-40169
+Três Marias|o|3139|-19477|-40249
+Três Marias|a|1122|-5348|-37596
+Três Corações|a|1187|-6118|-35749
+Três Corações 2|a|1187|-6160|-35689
+Três Marias|o|3340|-21328|-50361
+Três Ilhas|o|2802|-20647|-46579
+Três Barras|o|2680|-21234|-45134
+Três Barras 2|o|2680|-21232|-45138
+Três Vendas|o|3252|-22686|-42167
+Três Passagens|o|1622|-7843|-38464
+Comunidade Três Bocas|o|57|-8216|-72524
+Três Pontes|o|4168|-26266|-52649
+Três Satubal|o|612|-3928|-45435
+Sítio Três Paus|o|1508|-7887|-35255
+Três Barras|o|1900|-10460|-40320
+Fazenda Três Lagoas|o|1883|-14133|-41665
+Três Barras|o|3409|-22621|-47191
+Três Tiros|o|2851|-20477|-42999
+Trecho de S Luzia Ap do Gavião|o|613|-3992|-45699
+Três Olhos d'Água|o|977|-3642|-39696
+Três Carnaúbas|o|883|-4506|-42813
+Sítio Três Voltas|o|1487|-9245|-36626
+Povoado Trevinho|o|5560|-14078|-48891
+Três Capões|o|2967|-19456|-46030
+Três Palmeiras|o|661|-3603|-43685
+Trevo|o|1795|-10171|-37524
+Três Oiteiros|o|2064|-13024|-42481
+Três Pontes|o|2950|-21491|-43465
+Trevo Nuclebras|o|2271|-21936|-46579
+Três Barras|o|4220|-24923|-49458
+Bairro Três Fazendas|o|3438|-22108|-46788
+Trevo do D.E.R|o|2639|-15210|-43752
+Três Unidos|o|95|-6588|-69527
+Três Olho d'Água|o|483|-3528|-46029
+Trecho Seco|o|324|-5455|-48223
+Três Irmãos|o|1025|-6230|-40758
+Três Pontões|o|3097|-20060|-41049
+Trevo de Tapuia|o|1898|-14050|-39107
+Fazenda Três Marias|o|3230|-22522|-43962
+Três Conquistas|o|1565|-8947|-40159
+Sítio Treme|o|1615|-8844|-36445
+Três Barras|o|4485|-28216|-49457
+Trevo São Vicente da Estrela|o|2872|-20021|-42433
+Treze de Maio|o|2577|-19307|-46703
+Três Zequinhas|o|2216|-11542|-38991
+Lagoa de Três Irmãos 2|o|1597|-8020|-35915
+Três Barras|o|2362|-21623|-46196
+Comunidade Trevo|o|130|-6228|-63387
+Três Olhos d'Água|o|586|-4454|-45538
+Três Barras|o|3392|-20769|-51545
+Três Coqueiros|o|3037|-20088|-41983
+Três Lagoas|o|496|-1809|-45726
+Três Tanques|o|1764|-10433|-37775
+Três Barras I|o|4405|-26099|-48890
+Três Barras II|o|4405|-26122|-48858
+Três Barras|o|474|-6609|-43149
+Três Lagoas|o|2222|-13366|-39701
+Sítio Três Pedras|o|1301|-7398|-38443
+Três Outeiros|o|2190|-12718|-39216
+Trevo da Influência|o|3194|-21908|-42627
+Trecho|o|525|-5244|-44270
+Povoado Três Lagoas|o|544|-5344|-45665
+Três Lagoas|o|544|-5751|-45597
+Três Irmãos|o|1928|-12824|-39138
+Três Barras|o|3533|-24238|-47155
+Trevo|o|3696|-22782|-46560
+Três Vendas|o|4947|-29692|-53397
+Três Vendas|o|2380|-18789|-49655
+Trevo de Vaca Serrada|o|1791|-10003|-37562
+Três Ferros|o|2667|-17636|-41937
+Fazenda Três Irmãos|o|5140|-23382|-54585
+Três Barras|o|2327|-22481|-46162
+Três Ilhas|o|4727|-27407|-54260
+Três Vendas|o|4173|-23783|-53751
+Três Barras|l|2537|-19635|-44467
+Três Lagoas|o|1891|-14322|-40855
+Três Cruzes|o|2438|-22467|-45830
+Tremedal|o|590|-2612|-44916
+Três Barras|o|2266|-20964|-43523
+Vila do Trevo|o|2724|-21235|-43311
+Três Antas|o|492|-3172|-43847
+Três Barras|o|3002|-20240|-45113
+Sítio Três Riachos|o|1644|-7985|-38980
+Três Pontes|o|3616|-22675|-46708
+Três Barras|o|2933|-22145|-46392
+Trevo de Itapaci|o|5484|-15110|-49487
+Três Barrinha|o|3950|-25458|-53455
+Três Figueiras|o|4787|-29910|-50775
+Três Coqueiros|o|4619|-27337|-53216
+Vila Treze de Maio|o|482|-1796|-46212
+Três Vendas|o|2566|-21362|-43026
+Fazenda Três Pinheiros 1|o|3867|-23988|-48635
+Fazenda Três Pinheiros 2|o|3867|-23992|-48645
+Três Arvores|o|3867|-23980|-48605
+Três Onças|o|3867|-23929|-48668
+Três Riachos|o|1849|-13730|-39834
+Três Marias|o|2994|-20017|-42568
+Trevo Rodovia Transamazônica|o|176|-5685|-48377
+Três Pinheiros|o|4315|-26703|-51586
+Três Bocas|o|481|-4710|-44600
+Três Marcos|o|5407|-16020|-51146
+Três Córregos|o|2931|-19218|-43687
+Três Cruzeiros|o|1948|-12860|-39154
+Três Corações|o|2741|-16947|-41308
+Vila do Trevo para Carrasco|o|343|-5390|-48042
+Três Cruzes|o|2909|-21980|-43811
+Três Barras|o|4478|-28702|-49747
+Três Saltos Baixo|o|5059|-29277|-52118
+Três Barras|o|3018|-22141|-46134
+Treze de Maio|o|4341|-26707|-53426

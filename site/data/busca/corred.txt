@@ -1,0 +1,29 @@
+Corredor|b|3531|-23446|-46347|42671
+Corredor da Balança|b|4991|-30323|-54358|206
+Corredeira|d|3702|-22055|-49627
+Corredor|p|1652|-9688|-36733
+Corredores|p|940|-5355|-40781
+Corredeira|p|523|-5810|-44070
+Corredores|p|1718|-9301|-37990
+Corredeira|q|4367|-27500|-51127
+Corredor dos Munhós|q|4839|-30921|-53948
+Corredor do Bom Sucesso|l|5546|-16656|-49066
+Morro da Corredeira|o|3304|-22230|-47253
+Corredor do Ze Moreira|o|1900|-10403|-40330
+Corredor do Boião|o|4611|-29844|-55782
+Corredor dos Marcos|o|4684|-31356|-52653
+Corredor de Guedes|o|2185|-12357|-38929
+Corredor Vermelho 2|o|2118|-10644|-37860
+Corredor em Direcão a Serra|o|2118|-10632|-37886
+Corredeira|o|786|-3578|-42342
+Corredor Serrotinho|o|1674|-9587|-36724
+Corredor|o|1902|-11834|-41778
+Sítio Corredores|o|990|-6505|-39464
+Sítio Corredores I|o|990|-6508|-39463
+Corredores|o|939|-3511|-40760
+Corredores 2|o|1718|-9282|-37994
+Corredores de Baixo|o|1718|-9289|-37987
+Corredeira|o|3646|-20639|-47686
+Corredor Verde|o|1056|-3190|-40481
+Sítio Corredor|o|1437|-7234|-35236
+Corredeira|o|4893|-27495|-54595

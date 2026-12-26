@@ -1,0 +1,68 @@
+Madureira|b|3242|-22872|-43336|39888
+Madalena|b|1596|-8054|-34908|25832
+Madre Gertrudes|b|2309|-19950|-44005|3916
+Madre Paulina|b|1817|-10940|-37115|9972
+Madureira|b|4701|-29156|-51178|4909
+Madressilva|b|3255|-22888|-42501|3965
+Vila Madre Gertrudes I|b|2309|-19951|-44004|1262
+Madri|b|2309|-19815|-43937|978
+Chácaras Madalena|b|2600|-19444|-42579|2040
+Vila Madre Gertrudes II|b|2309|-19951|-44006|557
+Madre Teresa|b|171|-1371|-48240|1261
+Santa Madalena|b|2176|-12958|-39273|1020
+Madre de Deus|b|1532|-7998|-35289|1336
+Madalozzo|b|4467|-26776|-53188|1290
+Vila Madre Gertrudes V|b|2309|-19954|-44006|218
+Nova Madalena|b|993|-4847|-39579|1229
+Madre Teresa|b|4981|-29827|-50516|819
+Madalenas|b|978|-3489|-39567|447
+Madre Tereza|b|4563|-28329|-49167|959
+Vila Madre Gertrudes III|b|2309|-19950|-44009|128
+Vila Madalena|b|3111|-20130|-41294|248
+Madre Paulina|b|2720|-19226|-45977|227
+Vila Madrid|b|830|-4294|-41759|26
+Madeira|d|1905|-12778|-38477
+Santa Madalena|p|508|-4867|-44351
+Madeira|p|593|-2436|-45151
+Centro dos Madeiras|p|613|-4041|-45796
+Madeira Cortada|p|920|-4892|-39734
+Madeiro|p|998|-3483|-40280
+Madragoa|p|471|-1807|-45146
+Madalena|q|1784|-10979|-37822
+Madarabe|i|125|773|-67246
+Madiá|i|125|911|-67025
+Madeira|q|4827|-32220|-53329
+Madureira 2|q|643|-2869|-44874
+Madureira|q|643|-2869|-44880
+Madada|i|117|-2291|-61078
+Madre Laura|i|5202|-14435|-52904
+Madika|i|5247|-10986|-53339
+Madzabdze|i|5186|-11760|-51816
+Alto da Madeira|q|1686|-9707|-37240
+Madeireira Mil Madeiras Preciosas|u|102|-3052|-58728
+Madre Tereza de Calcutá|a|1804|-9845|-37700
+Madre Paulina|a|1565|-9051|-40078
+Madereira Ipê|u|10|-10421|-62500
+Madri|l|4452|-28536|-48899
+Vila Madalena|o|2445|-20638|-43729
+Fazenda Madeira|o|1905|-12745|-38474
+Madeira|o|1953|-10532|-38746
+Madeira|l|267|-722|-48079
+Madeiro|o|1824|-11017|-37985
+Madre de Deus|o|1492|-8090|-36405
+Madeira Cortada|o|1004|-7234|-39196
+Vila Madescan|o|484|-4702|-46667
+Condomínio Madrugada|o|3385|-23532|-47726
+Sítio Madeira|l|1372|-7310|-37844
+Madre de Deus|o|474|-6481|-43378
+Madeira Cortada|o|1040|-6154|-39158
+Madeira Cortada I|o|1040|-6160|-39166
+Madeira Cortada II|o|1040|-6151|-39188
+Madeira Cortada III|o|1040|-6144|-39191
+Madalena|o|1066|-3595|-39391
+Madalena I|o|1066|-3598|-39399
+Santa Madalena|o|1928|-12814|-39136
+Madureira|o|2489|-18773|-42549
+Sítio Madeira|o|1292|-7847|-36779
+Madaleno|o|641|-5042|-45240
+Sítio Madruga|o|1290|-6976|-37848

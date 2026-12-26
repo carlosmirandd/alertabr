@@ -1,0 +1,201 @@
+Vargem Pequena|b|3242|-22982|-43460|31307
+Vargem Grande|b|3242|-22972|-43492|21350
+Vargem Grande|b|4176|-25446|-49175|14157
+Vargem do Bom Jesus|b|4398|-27446|-48436|5380
+Vargem Grande|b|4398|-27460|-48449|4899
+Vargem das Flores / C. H. Jalila C. Pedrosa|b|2315|-19929|-44175|4964
+Varginha|b|3811|-23783|-46491|2778
+Vargem de Fora|b|4398|-27448|-48458|2428
+Varginha|b|3223|-22306|-42498|3397
+Vargem|b|3077|-21544|-45418|3290
+Vargem Grande|b|3223|-22319|-42563|2449
+Varginha|b|3263|-22260|-43731|2832
+Vargem Pequena|b|4398|-27474|-48461|1210
+Vargem Fria|b|1552|-8104|-35047|827
+Vargas|b|4991|-30335|-54329|1098
+Vargem Grande|b|3181|-22492|-43820|856
+Vargem Verde|b|2626|-20094|-44564|370
+Varginha|b|2388|-20715|-42030|541
+Vargas|b|4873|-28479|-52808|167
+Vargem Grande|b|3478|-23939|-46257|5
+Vila Vargas|d|5134|-22133|-54616
+Vargem Grande do Soturno|d|3112|-20768|-41061
+Varginha|d|3522|-23730|-48200
+Vargem Alegre|d|3181|-22502|-43929
+Vargem Alegre|d|3108|-18808|-40852
+Vargem Grande do Bom Jesus|d|2336|-16113|-44462
+Vargem Grande do Divino|d|2487
+Vargem Linda|d|2954|-19943|-42937
+Varginha|d|5302|-15814|-56101
+Varginha de Miradouro|d|2729|-20903|-42396
+Vargem Grande da Serra|d|2298|-19353|-43824
+Vargem Grande de Minas|d|2975|-18686|-41196
+Vargem do Amargoso|d|2877|-21040|-43679
+Vargem do Cedro|d|4564|-28105|-48919
+Vargem Grande|n|3829|-23856|-46705
+Vargem Alta 3|p|3223|-22296|-42396
+Varginha|p|2021|-11161|-38371
+Vargem Grande|p|1889|-14412|-42439
+Sítio Varginha|p|1678|-9866|-36668
+Vargem Grande|p|2146|-12527|-39456
+Vargem Grande|p|2866|-18403|-46546
+Vargem|p|2297|-22128|-44814
+Varginha do Barreiro|p|581|-6484|-43851
+Loteamento Vargem Bonita|n|3223|-22259|-42614
+Vargem|p|2148|-11454|-39365
+Vargem Grande|p|2792|-19501|-44800
+Chácaras Vargem Bonita|n|5546|-16757|-49140
+Chácaras Vargem Bonita 2|n|5546|-16760|-49086
+Vargem Grande|p|3198|-22118|-42583
+Varginha|p|2157|-13122|-42151
+Vargem Alegre|p|2469|-22138|-45316
+Vargem do Setúbal|p|2420|-17255|-42293
+Vargem Alegre|p|3091|-22425|-45104
+Vargem|p|2439|-15347|-44445
+Vargem Grande|p|3629|-23429|-45257
+Vargem Bento da Costa|n|2513|-19699|-44369
+Vargem Bonita|p|2649|-19238|-44121
+Vargem do Forno|q|506|-3962|-43447
+Vargem|n|3492|-23748|-47262
+Vargem|p|3526|-24493|-49225
+Varginha|q|166|-2802|-49667
+Vargem do Sal|q|1892|-13654|-42228
+Vargem do Inhaí|q|2483|-17859|-43588
+Vargem do Sal|q|2060|-13704|-42210
+de Varginha|q|2340|-20270|-44082
+Vargem Alegre|i|2197|-13399|-43768
+Vargem Redonda|n|5480|-14194|-48329
+Vargem Grande do Muquém|q|5480|-14549|-48166
+Vargem Grande|i|124|-3297|-67922
+Vargem Grande|n|4546|-27715|-48858
+Vargem Grande|i|466|-5176|-46265
+Vargem Limpa|i|466|-5182|-46280
+Vargem Grande|n|3169|-20391|-41167
+Vargem Alta|q|2114|-14083|-43269
+Vargem Comprida|q|2114|-14081|-43095
+Vargem|i|2972|-14910|-44297
+Vargem Alegre|n|2965|-19750|-43370
+Varginha|l|2663|-21539|-43469
+Vargem Grande|q|2331|-15218|-44731
+Vargem Grande|n|4169|-26115|-50866
+Vargem Formosa|n|3045|-19640|-43687
+Vargem Grande|o|3610|-23709|-46204
+Vargem Grande 3|o|3610|-23718|-46184
+Vargem Grande II|o|3610|-23708|-46200
+Vargem Grande|o|1897|-12516|-38187
+Vargem Grande|o|2490|-20078|-44922
+Varginha|o|3033|-19575|-44241
+Vargem Alta|o|3223|-22292|-42378
+Vargem Alta 2|o|3223|-22318|-42407
+Vargem Alta 4|o|3223|-22300|-42414
+Vargem Alta 5|o|3223|-22302|-42399
+Vargem Alta 6|o|3223|-22307|-42382
+Vargem Grande|o|3260|-22379|-42822
+Vargas|o|2445|-20716|-43740
+Vargem dos Crioulos|o|2902|-19770|-43786
+Condomínio Vargem Grande|o|2794|-19714|-44501
+Vargem Grande|o|3815|-21927|-46803
+Vargem de Cima|o|2475|-18521|-44215
+Vargem Grande|o|3170|-20380|-40535
+Vargem|o|1900|-10200|-40340
+Varginha|o|1929|-11636|-39307
+Vargem do Touro|a|2573|-18930|-49904
+Vargem|o|2704|-20231|-43220
+Fazenda Vargem|o|2175|-12409|-38814
+Vargem Comprida|o|2153|-10624|-38523
+Varginha|o|2177|-12427|-39307
+Vargem Redonda|o|2956|-16143|-45009
+Vargem Grande|o|673|-4987|-42383
+Vargem Grande|o|3108|-18841|-40890
+Vargem Grande|o|3132|-20939|-40886
+Vargedo|o|2938|-22202|-45614
+Varginha|o|2714|-20095|-44382
+Vargem Redonda|o|1029|-3710|-39228
+Varge Pequena|o|4555|-27351|-48837
+Varginha|o|1991|-11900|-38313
+Vargem da Mata|o|2426|-20466|-44774
+Vargem da Rocinha|o|2426|-20437|-44712
+Vargem Grande|o|3135|-18842|-40112
+Vargem|o|488|-3897|-42758
+Vargem Alta|o|3184|-22290|-42375
+Varginha|o|1592|-8194|-35362
+Vargem da Forquilha|o|2637|-22306|-46554
+Vargem da Forquilha 2|o|2637|-22321|-46562
+Vargem de Pedras|o|904|-4396|-38590
+Alto Vargem Grande|o|3169|-20373|-41165
+Varginha|o|1796|-10435|-37221
+Vargem Grande|o|2232|-11439|-39385
+Varginha|o|2232|-11314|-39487
+Vargem Alegre|o|2514|-20638|-41853
+Vargem do Carmo|o|2397|-20206|-44697
+Vargem dos Pereiras|o|2397|-20211|-44752
+Varginha|o|2971|-15983|-44054
+Vargem Alta|o|3160|-19913|-40636
+Vargem Dourada|o|2540|-16291|-43501
+Vargem Formosa|l|2649|-19203|-43903
+Vargem do Tanque|o|3417|-22939|-44916
+Fazenda Vargem Velha|o|2216|-11507|-38933
+Vargem Nova|o|2216|-11520|-38942
+Vargem de Baixo|o|2216|-11531|-38928
+Vargem Grande|o|2634|-19363|-43719
+Vargem Alta|o|2675|-20193|-41699
+Varginha|o|1927|-12491|-38954
+Varginha|l|2931|-19270|-43698
+Vargem Alegre|o|2512|-20865|-42662
+Vargem Pequena|o|2146|-12526|-39486
+Bairro Varginha|o|3748|-24183|-48841
+Sítio Varginia|o|1058|-5922|-39084
+Varginha|o|1482|-8699|-39206
+Vargem do Meio|o|1330|-7257|-35628
+Vargem Grande|o|2332|-22290|-46059
+Chácaras Varginha|o|5324|-16198|-48650
+Vargem do Curral|o|1932|-14952|-42192
+Comunidade Vargem Grande|o|2608|-14994|-44345
+Vargem Grande|o|1530|-8629|-35381
+Vargedinho|o|3546|-24617|-48104
+Vargem Grande|o|3696|-22766|-46634
+Vargem Alegre|o|2979|-18605|-42773
+Vargem Grande|o|2979|-18547|-42739
+Vargem Alegre|o|2617|-22243|-44856
+Varginha|o|2703|-22320|-45294
+Fazenda Vargem|o|2148|-11452|-39372
+Varginha|o|2148|-11479|-39439
+Vargem|o|2562|-20825|-45803
+Vargem Grande|o|3111|-20184|-41302
+Vargem Grande|o|2823|-19927|-45129
+Varginha|o|2894|-18290|-43035
+Vargem Grande|o|2647|-20374|-42529
+Vargem da Lua|o|2965|-19876|-43362
+Fazenda Vargedo|o|3863|-21388|-46662
+Vargem Grande|o|2341|-22461|-46348
+Varginha|o|2026|-13412|-40122
+Vargem Grande|o|3322|-22695|-44387
+Vargem Grande|o|4326|-27039|-49369
+Vargem de Santana|o|2311|-20380|-44082
+Vargem Grande|o|2933|-22116|-46399
+Vargem Bonita|o|519|-7015|-46501
+Vargem Alta|o|3253|-21868|-42109
+Vargem Grande|o|2997|-20195|-46353
+Vargem Grande|o|4318|-27705|-48819
+Vargem Alegre|o|2570|-21174|-42804
+Vargem das Pedras|o|2631|-21214|-44789
+Vargem Grande|o|2103|-13748|-39612
+Vargem dos Carmos|o|2489|-18733|-42484
+Vargem Alegre|o|2887|-20319|-44328
+Vargem da Escola|o|2931|-19271|-43715
+Vargem do Peiga|o|2931|-19233|-43745
+Vargem Grande|o|3327|-24506|-49088
+Vargem Alegre|o|2404|-22027|-44469
+Vargem|o|3030|-15953|-42898
+Vargem da Penha|o|2461|-22627|-46003
+Vargem Grande|o|2338|-19016|-42622
+Vargem da Traíra|o|3045|-19722|-43746
+Vargem do Rio|o|2269|-18783|-43438
+Vargem|o|2814|-20356|-45273
+Vargem Bonita|o|2814|-20322|-45177
+Vargem Grande|o|2607|-17032|-43277
+Vargem do Pombo 1|o|2658|-16995|-42641
+Vargem do Pombo 2|o|2658|-16982|-42633
+Varginha|o|1918|-12274|-44874
+Varginha de Cima|o|2864|-18635|-44182
+Vargem Fria|o|3021|-18851|-43036

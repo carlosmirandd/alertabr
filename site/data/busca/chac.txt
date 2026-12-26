@@ -1,0 +1,592 @@
+Chácaras Arcampo|b|3199|-22661|-43272|14352
+Chácaras Rio-Petrópolis|b|3199|-22650|-43308|13583
+Chácaras Tubalina e Quartel|b|3067|-18927|-48319|13756
+Chácara Cachoeira|b|5122|-20463|-54578|6869
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Chacrinha|b|3224|-22752|-43457|4114
+Chácara do Paraíso|b|3223|-22266|-42514|6150
+Chácara São Cosme|b|1957|-12265|-38968|2961
+Chácara das Flores|b|4970|-29664|-53822|3915
+Chácara João Ferreira|b|3191|-21766|-41316|3098
+Parque das Chácaras|b|3434|-23668|-46812|3831
+Chácara|b|2315|-19963|-44184|3029
+Chácaras Caxingui|b|3434|-23665|-46808|3496
+Chácara Urbana|b|3560|-23182|-46899|2784
+Chácara São Domingos|b|3609|-21454|-47009|4355
+Chacrinha|b|3209|-22643|-43647|3475
+Chácaras Madalena|b|2600|-19444|-42579|2040
+Chácara Leonina|b|2309|-19956|-43960|848
+Chácara|b|4819|-29147|-56552|3483
+Chácara dos Pinheiros|b|5219|-15621|-56052|1184
+Chácara dos Poderes|b|5122|-20430|-54523|975
+Chácaras Oliveira|b|2600|-19428|-42573|1546
+Jardim Chácara Dos Pinheiros|b|3352|-22859|-48450|1748
+Chácara Parreiral|b|3166|-20206|-40247|1011
+Chácaras|b|4780|-29256|-51546|2665
+Chácara|b|4746|-29987|-51310|2470
+Chácaras Canaã|b|2558|-18845|-41877|1230
+Chácara Farani|b|3181|-22464|-43823|1431
+Chác Mandacarú/ Jardim Imperador/Pilar e Ícaro|b|4120|-23377|-51964|851
+Chácara Barros|b|3352|-22868|-48445|1209
+Chácaras Ana Lúcia|b|3434|-23649|-46872|924
+Chácara Imperial|b|5180|-20808|-51744|1101
+Chacrinha|b|3263|-22252|-43726|1308
+Chácara Quitão|b|2626|-20084|-44596|1106
+Chácara Tozzi|b|3352|-22917|-48427|904
+Chácara do Conde|b|3173|-20331|-40345|550
+Chácara Boa Sorte|b|2558|-18838|-41890|662
+Chácara Recreio Jardim Alvorada|b|3352|-22973|-48397|749
+Chacara Ouro Verde|b|2456|-19481|-42642|692
+Chácara das Palmeiras|b|5080|-28518|-50969|765
+Chácara das Rosas|b|3056|-21694|-45263|690
+Chacrinha|b|2245|-19153|-45451|1036
+Praia da Chácara|b|3175|-23003|-44300|496
+Chacaras Bartira|b|3434|-23643|-46890|431
+Chácaras Braúnas|b|2558|-18835|-41915|373
+Chacareiro|b|23|-10416|-65340|618
+Chácara Recreio Parque Laguna|b|3352|-22958|-48432|306
+Chácara Calori|b|3352|-22872|-48453|288
+Chácara das Flores|b|2851|-20378|-42906|383
+Chácaras Lydia|b|3434|-23667|-46866|216
+Chácara Recreio Bandeirantes|b|5155|-23061|-54187|342
+das Chácaras|b|4807|-28393|-53893|281
+Chácaras São Sebastião|b|2315|-19903|-44171|153
+Chácaras Parati|b|3335|-20915|-48490|269
+Chacaras Aurora|b|3434|-23657|-46875|172
+Chácara|b|4805|-28628|-53077|374
+Chácara dos Pinhais|b|3345|-23309|-47636|248
+Chácaras Recanto da Cachoeira|b|2558|-18897|-41939|146
+Chácaras São Cristóvão|b|3434|-23635|-46884|145
+Chácara Bela Vista|b|3203|-22708|-42803|144
+Chácaras do Vale|b|3609|-21486|-46984|209
+Chácara Várzea das Flores|b|2315|-19916|-44183|93
+Chácara|b|3263|-22090|-43819|164
+Chácara Da Serra|b|3100|-20754|-41533|214
+Chacrinha|b|4764|-29510|-51976|188
+Chácaras União|b|3113|-20392|-40378|76
+Chácara Vasconcelos|b|2851|-20410|-42904|115
+Chácara Bela Vista|b|3609|-21485|-47012|97
+Chácaras Muniz|b|2842|-17348|-44896|103
+Chácara Horizonte|b|3535|-23098|-48622|74
+Chácaras Encosta do Sol|b|2558|-18861|-41933|28
+Fazenda da Chácara|b|2626|-20066|-44572|35
+Chacreamento Caladinho|b|2456|-19509|-42615|10
+Chácara de Recreio Recanto do Bosque|b|5155|-23058|-54172|6
+Chácara dos Cordeiros|d|2311|-20481|-44119
+Chácaras das Mansões|p|5122|-20675|-54575
+Chácara Falletti|n|3829|-23882|-46729
+Chácara Natali|n|3829|-23877|-46754
+Chácara Santo Humberto|n|3829|-23833|-46759
+Chácaras Santo Amaro - Colônia Zona Sul|n|3829|-23822|-46671
+Chácaras Copaíba|p|3067|-18955|-48376
+Chácaras Jockey Camping|p|3067|-18910|-48392
+Chácaras Oliveira|p|3067|-18946|-48381
+Chácara do Céu Dois Irmãos|q|3242|-22990|-43234
+Chácara Rio Gelado|p|240|-5964|-50063
+Chácara dos Manacás|p|3411|-23716|-46916
+Chácaras Martins|p|2804|-18639|-46342
+Chácaras Por do Sol|p|2804|-18619|-46548
+Condomínio Chácaras Buriti|p|2768|-19926|-44969
+Chácara Barreto|q|4931|-29972|-51223
+Condomínio Chácaras Havaí|p|2805|-19132|-47215
+Chácaras São Bartolomeu|p|5393|-16565|-47787
+Chácara Carreiras|n|3801|-23742|-46358
+Chácaras Andorinhas|n|3067|-18889|-48185
+Chácaras Parque Maravilha|n|3067|-18906|-48347
+Chácaras Val Paraíso|n|3067|-18840|-48319
+Chácaras Vale do Sol|n|3067|-18833|-48305
+Chácaras Ana Maria / Residencial Up Sorocaba|n|3848|-23581|-47504
+Chácaras da Planície|n|3848|-23564|-47542
+Chácaras Itapeti|p|3790|-23370|-46218
+Condomínio Chácaras Patrimonial Campestre|n|3754|-21157|-47692
+Chácara Boa Vista|n|3824|-23087|-45932
+Chácara dos Ferreiras|n|3824|-22916|-45968
+Chácaras Bonsucesso|n|3824|-23120|-45973
+Chácaras Buquirinha I|n|3824|-23097|-45909
+Chácaras Buquirinhas II|n|3824|-23100|-45897
+Chácaras Fazendão|n|3824|-23103|-45940
+Chácaras Pousadas do Vale|n|3824|-23217|-45791
+Chácaras Recanto do Buquirinha|n|3824|-23094|-45907
+Chácaras Vertentes do Jaguari|n|3824|-23153|-46003
+Chácaras Vista Alegre|n|3823|-20874|-49387
+Chácaras Vista Alegre II e III|n|3823|-20879|-49394
+Chácara Guanabara|n|3610|-23359|-46161
+Chácara Santo Ângelo|n|3610|-23584|-46243
+Chácara Maltoni|n|3560|-23128|-46872
+Chácaras Arco-Íris|n|3334|-22196|-49184
+Chácaras Cardoso/Panorama Parque|n|3334|-22382|-49077
+Chácaras Vale São Luiz e Outras|n|3334|-22241|-49052
+Chácaras Palestina|n|3452|-20528|-47339
+Chácara das Rosas|q|4685|-29918|-51168
+Chácaras Praia do Rio Claro|n|3066|-19554|-47716
+Chácara 03 - Loteamento Tiúba 1ª etapa|n|443|-10287|-48293
+Chácara Nossa Senhora Aparecida|n|3851|-23643|-46306
+Chácara Recreio Internacional|n|3851|-23645|-46265
+Chácaras Duchen|n|3851|-23622|-46268
+Chácara Monte Verde|n|3570|-22684|-47382
+Chácara Santa Paula|n|3570|-22611|-47372
+Chácaras Boa Esperança|n|3570|-22645|-47442
+Jardim Chácara Morro Alto|n|3570|-22707|-47433
+Chácaras Cruzeiro do Sul|n|3850|-22887|-47302
+Chácaras Pau Pintado|n|3850|-22828|-47342
+Chácaras Primavera|n|3850|-22902|-47279
+Chácara Bartira|n|3434|-23642|-46891
+Chácara Guararema/Condomínio Lago Dourado|n|3544|-23335|-46050
+Chácaras Reunidas Bela Vista I|n|3544|-23297|-46027
+Chácaras Reunidas Igarapés|n|3544|-23295|-46035
+Chácaras Planalto, Jardim Horizonte e Novo Horizonte|n|3484|-22880|-47256
+Chácara Rio Capivari 1|p|5324|-16106|-48877
+Chácaras Ribeirão Boa Vista|n|5520|-17687|-50864
+Chácaras Belo Horizonte|n|2490|-20185|-44804
+Chácaras Cachoeirinha|n|2490|-20087|-44943
+Chácaras São Domingos|n|2490|-20196|-44786
+Vila das Chácaras|n|3524|-23516|-46988
+Condomínio de Chácaras Laginha|n|5457|-16332|-48361
+Condomínio de Chácaras Mato Grande|n|5457|-16340|-48339
+Condomínio de Chácaras Pirapitinga|n|5457|-16358|-48303
+Chácara Bom Recreio|n|3759|-22347|-47600
+Chácaras Caserta|n|3298|-21241|-50517
+Chácaras Recreio Monteiro|n|3298|-21216|-50515
+Chácaras Recreio Tropical|n|3298|-21206|-50516
+Chácaras Água Limpa|n|3298|-21278|-50471
+Chácaras Hélico|n|3780|-22761|-47467
+Recanto Chácaras Paraíso|n|3780|-22740|-47469
+Chácaras Vargem Bonita|n|5546|-16757|-49140
+Chácaras Vargem Bonita 2|n|5546|-16760|-49086
+Chácaras Harmonia|n|3539|-23396|-47318
+Chácaras Monte Verde|n|3539|-23368|-47265
+Chácaras Santa Hortência|n|3539|-23416|-47180
+Chácara Alto da Boa Vista|n|2848|-21772|-46639
+Condomínio Chácara Santa Cruz I|n|2848|-21775|-46499
+Chácara Fernão Dias|n|3314|-23034|-46536
+Chácara das Garças|n|3795|-23426|-46931
+Chácaras Alvorada|n|3522|-23576|-47986
+Chácara São Jorge|n|3521|-23698|-46809
+Chácara Itaqui|n|3611|-22223|-46987
+Chácara Lago Azul|n|3611|-22320|-46890
+Chácaras Alvorada|n|3611|-22232|-46982
+Chácaras Horizonte Azul|n|3611|-22273|-46979
+Chácaras Ouro Preto|n|3611|-22304|-46915
+Chácaras Beira do Rio|n|3774|-23156|-47380
+Chácaras Alpinas|n|3896|-22974|-46952
+Chácaras Moenda|n|3534|-22972|-46767
+Chácaras San Martin I|n|3534|-23027|-46733
+Chácaras San Martin II|n|3534|-22969|-46802
+Condomínio de Chácaras Ribeirão|n|5381|-18092|-47989
+Condomínio Chácaras Villa Verde|n|3340|-21286|-50392
+Chácaras Piagui|n|3475|-22747|-45202
+Chacreamento Parque das Acácias|n|2287|-19514|-46959
+Chácara Ribeirão Paiva|n|5489|-16147|-48052
+Loteamento Chácara Santa Maria|n|3657|-23024|-49862
+Condomínio Chácara Alvorada|n|3313|-22619|-50396
+Chácara das Flores|n|2626|-20124|-44547
+Chácara Germana|n|3363|-23115|-45693
+Chácara Ipês/Condomínio Bom Jesus|n|3363|-23047|-45716
+Chácara Roseirinha|n|3363|-23078|-45727
+Chácaras Itamaraty I e II|n|3363|-23081|-45762
+Chácaras Santa Rita|n|3363|-23150|-45737
+Chácara Bela Vista|n|3587|-23348|-46658
+Chácara Belverde|n|3587|-23352|-46587
+Chácara Beraldes|n|3587|-23292|-46625
+Chácara Dom Bosco|n|3587|-23305|-46563
+Chácara Eucaliptos|n|3587|-23269|-46520
+Chácara Hortolândia|n|3587|-23356|-46536
+Chácara Mairiflores|n|3587|-23332|-46655
+Chácara Santa Rita|n|3612|-22463|-46942
+Chácara São Marcelo|n|3612|-22398|-46983
+Chácaras Sol Nascente|n|3612|-22495|-46967
+Chácaras São Francisco|n|3612|-22495|-46977
+Chacreamento São Judas Tadeu|p|2649|-19214|-44030
+Chácaras Esmeralda|n|2259|-21346|-45972
+Chácaras Tangará|n|2259|-21310|-45979
+Chácaras do Lazer|n|2259|-21452|-46056
+Chácara Campo Limpo Paulista|n|3376|-23191|-46757
+Chácara Ivoturucaia|n|3376|-23218|-46741
+Loteamento Chácaras do Lago|n|3903|-23026|-46921
+Condomínio Chácara das Águas|n|3492|-23725|-47161
+Chácara Colinas da Mantiqueira|n|3415|-22545|-45011
+Chácaras Villa Real|n|5535|-15971|-48327
+Chácara Belvedere|n|3540|-23183|-47028
+Chácara São Marcelo|n|3525|-22422|-46861
+Condomínio Chácara Duas Pontes|n|3525|-22389|-46805
+Chácaras Planalto do Bosque|n|3543|-21265|-48354
+Chácaras Ancona|n|3288|-22679|-46777
+Chácaras Estrada Mococa-Tambaú|n|3609|-21540|-47093
+Chácara Rancho|n|3435|-23792|-46800
+Chácara Santo Antônio|n|3569|-22579|-48790
+Chácara São Judas Tadeu|n|3569|-22617|-48840
+Chácara Tia Emília|n|3569|-22553|-48851
+Chácara Recanto do Mirim|n|3622|-22970|-47284
+Chácaras Campos de Monte Mór|n|3622|-22975|-47305
+Chácaras Casa Verde|n|3622|-22920|-47282
+Chácaras Estância das Águas|n|3622|-22918|-47262
+Chácaras Estância dos Reis|n|3622|-22954|-47235
+Chácaras Miracatu|n|3622|-22912|-47269
+Chácaras Pindorama|n|3622|-22968|-47344
+Chácaras Planalto|n|3622|-22979|-47384
+Chácaras Recanto do Bosque|n|3622|-22952|-47257
+Chácaras Recantos dos Palmares|n|3622|-22927|-47266
+Chácaras São Francisco|n|3622|-22990|-47209
+Chácaras|n|3338|-23798|-46080
+Condomínio de Chácaras Aeroporto|n|3883|-21894|-50499
+Chácara Recanto Solar|n|3644|-22811|-47352
+Chácara de Recreio Represa|n|3644|-22743|-47223
+Chácaras Central|n|3644|-22814|-47330
+Chácara Santo Antônio Bom Jardim|n|3547|-22683|-46935
+Chácaras Recreio Floresta|n|3547|-22685|-46956
+Chácaras Campos Sales|n|3409|-22614|-47158
+Chácaras Itália|n|3409|-22688|-47166
+Chácaras Morada de Carolinas|n|3409|-22680|-47235
+Chácaras Morada do Sol/Chácara Replan|n|3409|-22685|-47171
+Chácaras Recanto Feliz|n|3409|-22642|-47127
+Chácaras Recreio Cosmópolis|n|3409|-22673|-47147
+Chácaras Recreio Danúbio Azul|n|3409|-22690|-47105
+Chácaras Recreio Mirante do Jaguari|n|3409|-22691|-47130
+Chácaras Recreio Montreal|n|3409|-22591|-47226
+Chácaras Santo Olívio|n|3409|-22612|-47224
+Chácaras de Recreio San Remos|n|3409|-22602|-47225
+Chácaras das Araras|n|3333|-20901|-47560
+Chácara do Nilson|l|5569|-15613|-48126
+Chácaras Aquarius|n|3790|-23289|-46230
+Chácaras Boa Vista|n|3790|-23357|-46236
+Chácaras Eldorado|n|3790|-23249|-46221
+Chácaras Panorama|n|3790|-23247|-46196
+Chácaras Sinhá Isabel|n|3790|-23286|-46253
+Chácara do Carmo|n|3900|-23621|-47052
+Chácaras Alpes do Tietê|n|3362|-23368|-47130
+Chácaras Vale São Luiz e Outras|n|3680|-22240|-49044
+Chácaras Rio Pardo|n|3841|-21176|-47583
+Chácara São Paulo|n|3761|-23735|-46370
+Chácara Canaã - Parque UE - Yramaia - Recanto Campo Verde|n|3552|-23174|-46769
+Chácara JK e Terras de Dom Pedro|n|3552|-23063|-46705
+Chácara Laranjeiras|n|3552|-23077|-46725
+Chácara Santo Antônio|n|3552|-23184|-46687
+Chácaras Romano|n|3552|-23153|-46732
+Chácara Primavera|n|3830|-22623|-47834
+Chácaras Rio Verdão|n|5526|-17600|-50560
+Chácaras Nova Califórnia|n|3274|-22389|-49013
+Chácara Catâneo Ângelo|n|3827|-22797|-48541
+Chácara Vale do Moji|n|3708|-21037|-48187
+Chácaras São João|n|3488|-21944|-48015
+Chácara Guanabara|n|3474|-23353|-46150
+Chácaras Nirvana I e II|n|3341|-23539|-46024
+Chácaras Recreio Cobral|n|3282|-22097|-51464
+Chácaras Reunidas Pilar|n|3693|-23776|-47791
+Chácaras Califórnia|n|3169|-20386|-41082
+Chácaras Eldorado - Guarapuã|n|3423|-22264|-48392
+Chácaras de Recreio Ouro Verde|n|3423|-22344|-48316
+Chácaras Matinha|n|3688|-20637|-51155
+Chácaras do Nossa Senhora de Fátima|n|3688|-20764|-51054
+Chácara Santo Antônio|n|3803|-22629|-47003
+Chácaras Recreio Campestre|n|3803|-22586|-47002
+Chacrinha|q|3032|-18468|-43430
+Chácara Suzana - Bairro Memória|n|3742|-22172|-51335
+Chácara São Miguel II|n|3742|-22196|-51293
+Chácara das Paineiras|n|3742|-22232|-51338
+Chácara Aurora|n|3713|-22089|-50162
+Chácaras Três Dias|n|3398|-23246|-47830
+Chácaras Altos da Primavera|n|3431|-23040|-47300
+Chácaras Estrada Prainha|n|3365|-21571|-46619
+Chácaras Camanducaia|n|3483|-22657|-47031
+Chácaras de Recreio Danúbio Azul|n|3483|-22687|-47099
+Chácaras Portal do Itaqueri|n|3399|-22547|-47743
+Chácaras Ibituruna|n|3707|-22387|-49138
+Chácara 29 - BR-251 Km-32|o|5569|-15940|-47737
+Chácara 48|o|5569|-15673|-47760
+Chácara 50 - Núcleo Rural Vargem da Benção|o|5569|-15930|-48117
+Chácara Amanhecer|o|5569|-15781|-48213
+Chácara Araguaia|o|5569|-15710|-47854
+Chácara Aragão|o|5569|-15772|-48190
+Chácara Bela Vista - Targino|o|5569|-15669|-48120
+Chácara Belo Horizonte|o|5569|-15697|-47613
+Chácara Bicuíba|o|5569|-15648|-48092
+Chácara Cancun|o|5569|-16042|-48066
+Chácara Chaleira da Paz|o|5569|-15659|-47641
+Chácara Dom Philipe|o|5569|-16035|-48110
+Chácara JKS (INCRA 09)|o|5569|-15784|-48182
+Chácara Jardim dos Beija Flores|o|5569|-15641|-47696
+Chácara Nossa Senhora Aparecida|o|5569|-16011|-48181
+Chácara Oliveira Topado|o|5569|-15990|-48181
+Chácara Oásis|o|5569|-15654|-47642
+Chácara Peixoto (INCRA 09)|o|5569|-15784|-48222
+Chácara Próspera|o|5569|-15613|-48162
+Chácara Santa Luzia|o|5569|-15786|-48204
+Chácara Solar Maresias|o|5569|-15746|-47667
+Chácara São Carlos (Polo de Cinema)|o|5569|-15592|-47797
+Chácara São Cristóvão|o|5569|-15750|-47703
+Chácara do Sossego|o|5569|-15732|-47720
+Chácaras Nuc. Rural Ponte Alta|o|5569|-15987|-48083
+Setor de Chácaras Moinho Velho|o|5569|-15616|-47851
+Setor de Chácaras do Bananal|o|5569|-15599|-47856
+Chácara do Presidente / Fazenda Sozinha|n|5414|-16418|-48988
+Chácara da Cruz|q|5046|-30668|-51397
+Chácaras do Neguta|n|2380|-18708|-49578
+Chácaras Arco Íris|l|3067|-18987|-48426
+Chácara Aguiar|n|3729|-22055|-51530
+Chácaras Portal da Serra|n|2355|-21933|-46373
+Chácaras Sol Nascente|n|2355|-21837|-46446
+Sitio Chacal|i|1572|-8122|-38721
+Loteamento Chácaras Santa Branca "Santa Tereza"|n|3781|-23430|-45951
+Chácara Velha|n|2965|-19836|-43335
+Chácara de Santa Rita de Cássia|n|2964|-20063|-44820
+Chácara|q|3090|-16766|-42337
+Condomínio Chácaras Centenário|n|3983|-22699|-51570
+Chácara Tayná|n|3344|-23214|-48317
+Chácara Santa Ângela|n|3308|-22674|-48680
+Chácaras Próximas ao Cemitério|n|3662|-21076|-48807
+Chácaras e Ranchos do Rio Corumbá|n|5392|-18159|-48704
+Chácara|q|2420|-17096|-42542
+Chácaras - Rio Caldas / Córrego das Lajes|n|5456|-16542|-48910
+Condomínio de Chácaras|n|5456|-16596|-48941
+Chacrinha|q|2311|-20452|-44017
+Chácaras Santo Antônio|n|3689|-23091|-47981
+Chácara|q|2807|-20858|-42968
+Condomínio Chácaras São José|n|3804|-21009|-50443
+Chácara das Flores|n|3487|-22887|-49139
+Chácaras São Francisco|n|3306|-22033|-49008
+Chácaras Recanto d'Itália|n|5534|-16458|-49313
+Chácara Canaã|n|3301|-23228|-48997
+Chácaras Oásis|n|2262|-18939|-41999
+Chácara Lopes|n|3769|-21375|-49514
+Chácara Gavião Real|l|240|-5953|-50091
+Chacrinhas|n|3628|-22393|-51542
+Condomínio Chácaras do Bosque|n|5288|-11987|-55260
+Chácaras de Itapuã|n|4275|-22981|-50924
+Chácaras Cachoeira de Ripas|l|2490|-19950|-44878
+Chácara Paraíso|l|3731|-22063|-51342
+Chácaras Batalha|n|3316|-22134|-49275
+Chácara Quiozini|n|3766|-20176|-51011
+Chácaras Brejão|o|3067|-18777|-48195
+Chácaras Koinonia|o|3067|-19051|-48045
+Chácaras Paraíso II|o|3067|-18745|-48385
+Chácaras Recanto GM|o|3067|-18654|-48446
+Condomínio Chácaras Recanto das Árvores|o|3067|-19068|-48360
+Condomínio de Chácaras El Colorado|o|3067|-19007|-48445
+Condomínio de Chácaras Peroba|o|3067|-19032|-48520
+Chácaras da Pedreira Inderp|o|3754|-21261|-47785
+Bairro Chácara Santa Bárbara|o|3824|-22877|-45935
+Vila Chácara São Matheus|o|3824|-23153|-45975
+Condomínio Chácara Bejui|n|5373|-14032|-48552
+Chácara Santo Antônio / Ranchos|n|3782|-20087|-50981
+Chácaras de Recreio Felicidade|o|3823|-20749|-49345
+Chácaras de Lazer Rio das Antas|n|3577|-22431|-49511
+Condomínio de Chácaras Aldeia dos Pilões|n|5390|-16503|-50600
+Chacreamento Pau Ferro|o|2743|-16702|-43754
+Chacreamento Santa Cruz|o|2743|-16751|-43803
+Chácaras Santa Terezinha|o|2743|-16645|-43830
+Chacreamento do Penha|l|2794|-19809|-44689
+Chácara Morada do Sol|o|3452|-20538|-47467
+Chácara Ouro Verde|o|3452|-20532|-47463
+Chácaras Angico E Macaúba|o|3066|-19111|-47884
+Chácaras Rio Araguari (Fazenda Aroeiras)|o|3066|-19110|-47899
+Condomínio Chácaras Rio Claro|o|3066|-19113|-47849
+Chácara 51|o|443|-10318|-48259
+Chácara São Luís|o|240|-5994|-49957
+Chácara Frutal|o|3570|-22609|-47447
+Chácara Nossa Senhora de Aparecida|o|3570|-22563|-47271
+Chácara Santa Antônia|o|3570|-22654|-47485
+Chácaras Jatoba|o|3570|-22681|-47468
+Chácaras Jatobá II|o|3570|-22584|-47293
+Chácaras Jeová|o|3570|-22657|-47418
+Chácaras Lagoa Nova|o|3570|-22637|-47421
+Chácaras Primavera|o|3570|-22529|-47332
+Chácaras Santa Clara|o|3570|-22613|-47339
+Chácaras Santa Maria|o|3570|-22517|-47316
+Chácaras Santa Vitoria|o|3570|-22543|-47329
+Chácaras Schnoor|o|3570|-22574|-47339
+Chácaras Sergio Santarosa|o|3570|-22678|-47302
+Chácaras Sítio São Pedro|o|3570|-22580|-47299
+Chácaras do Bairro Jaguari|o|3570|-22671|-47299
+Residencial Chácara da Barra|o|3570|-22640|-47486
+Chácaras Aquário|o|3813|-21906|-47889
+Chácaras Valparaíso|o|3813|-21927|-47914
+Chácaras Valparaíso 2|o|3813|-21939|-47929
+Chacreamento Caramonhozinho|o|2558|-18978|-42106
+Chacreamento Cherokee|o|2558|-18724|-41991
+Chacreamento Fazendo Roseiras|o|2558|-19033|-42148
+Chacreamento Papai Noel|o|2558|-18894|-41905
+Chacreamento Pico da Ibituruna|o|2558|-18886|-41909
+Chacreamento Santo Antônio do Pontal|o|2558|-18806|-42063
+Chácaras Arizona|o|2558|-18868|-42019
+Chácara Santo Ângelo|o|3544|-23269|-46145
+Chacreamento Honorato|o|2490|-20204|-44788
+Chacreamento da Estiva|o|2490|-20112|-44986
+Chacreamento do Romeu|o|2490|-20231|-44808
+Chácara|o|2490|-20251|-44903
+Chácaras Beira Rio|o|2490|-20156|-44819
+Chácaras Cachoeira do Caixão|o|2490|-20081|-44882
+Chácaras Cachoeira do Tamboril|o|2490|-20112|-45007
+Chácaras Cachoeira dos Costas|o|2490|-19973|-44922
+Chácaras Campo Grande|o|2490|-20174|-44833
+Chácaras Córrego do Paiol|o|2490|-20203|-44854
+Chácaras Córrego do Pari|o|2490|-20195|-44889
+Chácaras Djalma Dutra|o|2490|-20062|-45020
+Chácaras El Shaday|o|2490|-20196|-44853
+Chácaras Fazenda Boa Vista|o|2490|-20159|-44982
+Chácaras Fazenda Cachoeirinha|o|2490|-20096|-44951
+Chácaras Fazenda Córrego Sujo e Barra|o|2490|-20096|-44888
+Chácaras Ferrador|o|2490|-20202|-44787
+Chácaras Lagoa|o|2490|-20074|-45016
+Chácaras Lajes|o|2490|-20095|-44997
+Chácaras Lavapés|o|2490|-20137|-44967
+Chácaras Mata dos Coqueiros|o|2490|-20023|-45018
+Chácaras Novo Horizonte|o|2490|-20186|-44814
+Chácaras Santa Mônica|o|2490|-20081|-44933
+Chácaras Tamboril|o|2490|-20109|-45004
+Chácaras da Barra|o|2490|-20095|-44886
+Chácaras dos Lopes|o|2490|-20088|-44972
+Condomínio de Chácaras Canto da Mata|o|5306|-11775|-55586
+Chácaras Br-040 Rib Carreiro|o|5457|-16363|-47838
+Chácaras São Luiz|l|3880|-22914|-45595
+Chacreamento Bela Vista|o|2804|-18571|-46426
+Chácara das Águas|o|2804|-18640|-46580
+Chácara Santa Clara|o|3611|-22290|-46899
+Chácaras Córrego Capoeira|o|5555|-16686|-49446
+Chácaras Córrego Taboca|o|5555|-16679|-49664
+Chácaras Vertente do Santa Maria|o|5555|-16747|-49580
+Chacreamento da Barra|o|3077|-21597|-45406
+Chácara Santa Rosa|o|3077|-21585|-45407
+Chácaras do Lago|o|3077|-21499|-45538
+Chácaras Floresta|o|3553|-22265|-48430
+Chácaras Franzin|o|3304|-22403|-47406
+Chácaras Forquilha|o|5381|-17889|-47683
+Chácaras São Marcos|o|5381|-17891|-47683
+Chácaras Mar de Minas|o|2281|-18856|-48080
+Chacreamento Boa Vista|o|2287|-19604|-46974
+Chácara Antunes / Sítio Vista Alegre|o|3393|-21097|-49002
+Setor Chacareiro de Vilhena|o|21|-12730|-60193
+Chácara São Pedro|o|3657|-22880|-49852
+Chácaras Fazenda Rio Turvo|o|3657|-22935|-49881
+Chácara Porto das Formigas|l|2844|-19502|-45000
+Chacreamento Três Lagoas|o|2794|-19773|-44642
+Chácaras Costa Oeste|l|4244|-25364|-54452
+Chácaras da Chapada|l|2397|-20088|-44817
+Chácaras JK|o|3069|-16368|-46945
+Condomínio Chácara Alvorada|o|3311|-23353|-46311
+Setor Chácaras Beira Rio Corda|o|475|-5561|-45254
+Chácaras Boava|o|3492|-23774|-47141
+Chácaras Estrada Manoel Barbosa|o|3609|-21490|-47040
+Condomínio Chácara Paraíso|o|3687|-21277|-50053
+Chácaras Eldorado e Jaguari|o|3409|-22693|-47150
+Chácaras de Recreio Ouro Verde|o|3333|-20864|-47604
+Chácaras do Lago|o|3058|-21496|-45537
+Chácara do Uruau|o|918|-4241|-38082
+Chácaras Jacaré|o|2669|-20015|-45460
+Chácaras Estrada Serrinha|o|5432|-16201|-49568
+Chacreamento do Moacir|l|2823|-19928|-45009
+Loteamento Chácara Guanabara|o|5111|-20477|-55676
+Chácaras Rio Uru - GO-156|o|5437|-15865|-49796
+Chácaras Floresta Azul|o|3786|-22878|-49657
+Chácaras Km-334|o|3551|-21090|-47756
+Chácaras do Entroncamento|o|3551|-21079|-47766
+Chácaras da Rodovia Ângelo Cavalheiro|o|3841|-21234|-47644
+Chácaras Lago Serra da Mesa 01|o|5560|-14520|-49053
+Chácaras Lago Serra da Mesa 02|o|5560|-14542|-49019
+Bairro das Chácaras|o|3457|-22238|-49687
+Chacreamento Águas Claras|o|2340|-20225|-44230
+Chácaras Passagem das Garças|o|3012|-20043|-44171
+Chácara São Matheus|o|3477|-21375|-48276
+Chácaras Barreiro|o|5354|-16875|-48983
+Chácaras Barreiro Vermelho|o|5354|-16896|-49000
+Chacreamento Retiro da Mata|o|2981|-20093|-44229
+Chácaras do Abel|l|2286|-19856|-45150
+Chácaras Santo Antônio|l|3002|-20212|-45002
+Chácaras dos Carmos|l|3002|-20228|-45011
+Chácara das Paineiras|o|3733|-21516|-49748
+Chácaras Rio Corumbá - Ferrovia Esplanada|o|5508|-17362|-48246
+Chacreamento Francelinos|o|2662|-19983|-44278
+Chácaras Canaã|o|2662|-19967|-44338
+Chácaras São Luís|o|3488|-21979|-47969
+Chácara|o|2302|-19964|-43497
+Chácaras Itamembé|o|2426|-20364|-44680
+Chácaras Sete Lagoas|o|2426|-20268|-44899
+Chácaras Jenipapo|l|5553|-16394|-49047
+Chácaras do Lago|o|2433|-20024|-48197
+Chácaras Rio Quitéria|o|5110|-20124|-51186
+Chácara Canaã|o|3740|-22274|-50938
+Chácaras Maria Preta|o|2904|-19434|-47604
+Chácara|l|2701|-19551|-44715
+Chácaras Córrego Três Pontes|o|5388|-15768|-48483
+Chácaras Córrego da Onça – GO-156|o|5443|-15604|-49855
+Chácaras da Região do Buracão|o|3356|-21016|-47647
+Chácaras Córrego dos Paios|o|5433|-17061|-47902
+Chácaras Garapa 1|o|5505|-17113|-48908
+Chácaras Garapa 2|o|5505|-17136|-48925
+Chácaras Floresta|o|3423|-22265|-48425
+Chácaras Bela Vista|o|2397|-20107|-44840
+Chácaras Elita|o|2397|-20066|-44781
+Chácaras Fazenda Mandongo|o|2397|-20105|-44799
+Chácaras Fazenda Água Sumida|o|2397|-20168|-44744
+Chácaras do Paredão|o|2397|-20236|-44748
+Chácaras do Carvoeiro|o|3495|-22528|-48579
+Chácaras Rio Vermelho|o|5548|-16690|-48889
+Chácaras Faveiro|o|3860|-21668|-47312
+Chácaras Boa Vista|o|2634|-19549|-43805
+Chácaras Lavrinha|o|2622|-20358|-44966
+Chácaras Ribeirão Salobro de Cima|o|5422|-17052|-49586
+Chácara|o|2512|-20878|-42622
+Chácara Mcc / Autovia|o|3561|-21487|-51442
+Chácara Rouxinol|o|3561|-21538|-51456
+Chácaras Serra do Futuro|o|3713|-22120|-50173
+Chácara Santo André|o|3669|-23396|-48757
+Chácaras Eldorado|o|2672|-18707|-46418
+Chácara dos Limas|o|2400|-20568|-44586
+Chácaras Teagem|o|3603|-24277|-47487
+Chácaras Córrego Poções|o|5324|-16239|-48750
+Chácaras Fazenda Anicuns|o|5324|-16164|-48908
+Chácaras São Jorge|o|5324|-16207|-48919
+Chácaras Varginha|o|5324|-16198|-48650
+Condomínio Chácaras Bom Jardim|o|2706|-20085|-44161
+Chácaras Araquém|o|293|-3143|-52154
+Chácara Estrada do Galante|o|3884|-21370|-51581
+Chácara Garbeline|o|3884|-21427|-51532
+Chácara Santa Maura|o|3884|-21437|-51537
+Chácaras Rio dos Bois|o|5565|-16928|-48589
+Condomínio Chácaras Habitat|o|5538|-14706|-47497
+Chácaras Cafezinho|o|2380|-18699|-49578
+Chacreamento Bútua|o|2609|-20409|-44490
+Chácaras Muzambo|o|2264|-21301|-46090
+Chácara Tanque Velho|o|3624|-22875|-46737
+Chacreamento Pinheiros|o|2624|-20151|-44354
+Chácaras Fazenda Alecrim|o|2823|-19921|-45117
+Chácaras do Retiro|o|2823|-19940|-45136
+Chacreamento Laércio|o|2964|-19880|-44861
+Chacreamento da Piranga|o|2964|-19886|-44857
+Chácaras Campo Alegre|o|2964|-19997|-44770
+Chácaras Fazenda Ibirisu|o|2964|-19956|-44879
+Chácaras Rio Pará|o|2964|-19888|-44871
+Chácaras Água Limpa|o|2964|-20038|-44802
+Chácaras Rio Turvo|o|5404|-17496|-50064
+Chácaras Estrada Poço de Água|o|5357|-16589|-48984
+Chácaras entre Córrego Mata da Foca e Córrego Bela Vista|o|5357|-16576|-49033
+Condomínio de Chácaras Ribeirão Sozinho|o|5357|-16562|-49007
+Chácara|o|2157|-13263|-41986
+Chácara|o|2920|-19494|-43132
+Chácara Tia Eliana|o|2920|-19454|-43109
+Chácara Alto da Colina|o|3902|-22198|-49844
+Chácaras Capim de Cheiro|o|2286|-19841|-45165
+Chácaras Córrego Barro Branco|o|2286|-19927|-45166
+Chácaras Mendonça|o|3002|-20234|-44930
+Chácaras dos Carmos II|o|3002|-20227|-44990
+Chácaras Goiavista - Córrego Paciência|o|5456|-16579|-48819
+Chácaras Lages|o|5456|-16545|-48933
+Chácara dos Cinco Alqueires|o|5469|-15719|-51535
+Chácaras Boa Vista|o|5385|-17105|-49701
+Chácaras Rio dos Bois - GO-217|o|5385|-17286|-49631
+Chacreamento Barreiras|o|2329|-20224|-44163
+Chácaras São Jerônimo|o|5444|-19155|-50741
+Chacreamento do Carioquinha|o|2410|-20116|-43380
+Chácaras Bela Vista|o|3406|-21316|-50299
+Chácaras Região Estreito|o|5336|-16299|-50000
+Chacreamento Santa Laura|o|2985|-19636|-44515
+Chácara Dourados|o|5515|-17289|-49233
+Chácaras Região Felicidade|o|5515|-17153|-49218
+Chácaras Ribeirão Grimpas|o|5515|-17158|-49218
+Chácaras Rio Dourados|o|5515|-17290|-49283
+Chacreamento Benevenote|o|2638|-19647|-42635
+Chácara|o|2748|-19220|-43339
+Chácara Água do Café|o|3710|-22558|-50324
+Chácaras Estância das Águas|o|5461|-17939|-48684
+Chácaras Rio Claro|o|5451|-16117|-51057
+Chácaras Rancho da Mata|o|2250|-20054|-48189
+Chácaras Recanto do Lago|o|2250|-20046|-48192

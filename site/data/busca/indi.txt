@@ -1,0 +1,60 @@
+Indianópolis|b|1509|-8292|-35956|8928
+Indianópolis|b|5058|-30011|-50174|4169
+Índio Esquerdo|b|4519|-27053|-49633|1046
+Índios|d|4451|-27775|-50198
+Indianópolis|d|5198|-15034|-52238
+Comunidade Indígena Nova Esperança|p|111|-2747|-60430
+Comunidade Indígena Semeiam|p|16|-8695|-63913
+Comunidade Indígena Anzol|p|138|3317|-60622
+Comunidade Indígena Campo Alegre|p|138|3228|-60544
+Comunidade Indígena Lago Grande|p|138|3435|-60353
+Comunidade Indígena Reino de Deus|p|138|3532|-60433
+Comunidade Indígena Serra da Moça|p|138|3230|-60692
+Comunidade Indígena Vista Alegre|p|138|3113|-60498
+Comunidade Indígena Vista Nova|p|138|3322|-60567
+Comunidade Indígena da Ilha|p|138|3247|-60566
+Comunidade Indígena do Milho|p|138|3387|-60412
+Comunidade Indígena do Morcego|p|138|3236|-60646
+Comunidade Indígena Lago de Praia|p|264|-2327|-55127
+Comunidade Indígena Santa Luzia|p|264|-2317|-55134
+Comunidade Indígena Santa Luzia II|p|264|-2326|-55138
+Comunidade Indígena São Miguel|p|264|-2431|-55187
+Comunidade Indígena Warao Coromoto|i|5569|-15887|-47611
+Comunidade Indígena Jurupari (Tarumã)|i|111|-2983|-60077
+Comunidade Indígena Kambeba|i|111|-2821|-60501
+Comunidade Indígena Loteamento Paraíso Tropical (Tarumã)|i|111|-3017|-60054
+Comunidade Indígena Nova Vida (Nova Cidade)|i|111|-2991|-59980
+Comunidade Indígena Parque das Tribos|i|111|-2991|-60072
+Comunidade Indígena Sol Nascente (Cidade Nova)|i|111|-3017|-59961
+Comunidade Indígena Tatulandia|i|111|-3044|-60325
+Comunidade Indígena Terra Preta|i|111|-2920|-60467
+Comunidade Indígena Yauwaritê Ipixuna|i|111|-3068|-59914
+Comunidade Indígena Warao Ajokonoco|i|169|-1264|-48470
+Comunidade Indígena Warao Prosperidade|i|169|-1270|-48473
+Comunidade Indígena Andiroba|p|131|-3474|-64685
+Comunidade Indígena da EMADE|p|131|-3478|-64632
+Comunidade Indígena Bonfim|p|131|-3603|-64292
+Comunidade Indígena Sahu Ape|p|101|-3129|-60368
+Comunidade Indígena Urbana Jardim Aeroporto|i|5122|-20444|-54689
+Comunidade Indígena Canto da Várzea|p|830|-4354|-41853
+Comunidade Indígena Colher de Pau|p|830|-4219|-41755
+Comunidade Indígena Cristo Bom Pastor|p|114|-3744|-57181
+Comunidade Indígena Terra Santa|p|114|-3917|-57155
+Comunidade Indígena Guajajara Ukair|i|882|-5067|-42798
+Comunidade Indígena Abrigo Warao|i|1337|-7129|-34878
+Comunidade Indígena Comi Wa Wan|p|9|-11182|-64818
+Comunidade Indígena Prosperidade|p|83|-4315|-69563
+Comunidade Indígena Nova Jerusalém do Maitê|p|126|-3748|-69263
+Comunidade Indígena Novo Paraíso|p|126|-3672|-69438
+Comunidade Indígena Novo Porto Jericó|p|126|-4106|-69480
+Comunidade Indígena Novo São José|p|126|-4083|-69492
+Comunidade Indígena Novo São João|p|126|-3643|-69414
+Comunidade Indígena São Domingos 1|p|126|-3654|-69431
+Lagoa dos Índios|q|303|10|-51121
+Comunidade Indígena Vila Batista|p|82|-2791|-57331
+Comunidade Indígena Barra do Correntinho|p|697|-9004|-45087
+Comunidade Indígena Katu|p|1099|-6359|-35187
+Comunidade Indígena Katu|p|1121|-6356|-35193
+Índios|p|5507|-16014|-49122
+Comunidade Indígena Campo Grande|i|934|-3770|-38683
+Comunidade Indígena Tapeba|i|934|-3757|-38647

@@ -1,0 +1,14 @@
+Schmitt|b|3823|-20876|-49311|18108
+Scharlau|b|5004|-29722|-51159|13146
+Vila Scarpelli|b|3801|-23679|-46545|7307
+Schramm|b|4548|-26257|-49367|4834
+Schulz|b|4969|-29724|-52446|2686
+Schettert|b|4730|-28632|-53609|1446
+Schreiber|b|4535|-26990|-50012|959
+Vila Schmidt|b|5016|-29612|-54179|368
+SCIA|r|5569|-15782|-47997
+Scalabrini|b|4794|-28873|-51894|37
+Residencial Scenic Alphaville|n|3795|-23448|-46891
+Alto do Schuenck|n|3184|-22238|-42449
+Bairro Scaramussa|n|3909|-21188|-50045
+Chácaras Schnoor|o|3570|-22574|-47339

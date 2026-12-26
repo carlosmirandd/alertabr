@@ -1,0 +1,54 @@
+Centro Histórico|b|4931|-30031|-51229|30569
+Hípica|b|4931|-30155|-51177|28643
+Higienópolis|b|3242|-22874|-43262|14227
+Centro Histórico|b|4102|-23312|-51162|29918
+Higienópolis|b|4931|-30016|-51184|10284
+Higienópolis|b|4102|-23324|-51167|3260
+Hipódromo|b|1596|-8032|-34888|2091
+Centro Histórico|b|2162|-12974|-38510|1692
+Higienópolis|b|4114|-24532|-54048|4235
+Hidráulica|b|4974|-30894|-55527|3382
+Higienópolis|b|3700|-22740|-47644|1856
+Centro Histórico|b|3475|-22818|-45193|2846
+Centro Histórico|b|1798|-10852|-37128|2144
+Higienópolis|b|4969|-29712|-52419|2413
+Higienópolis|b|3393|-21127|-48970|2001
+Hidráulica|b|4837|-29462|-51954|2131
+Centro Histórico|b|2851|-20417|-42908|1969
+Hípico|b|4671|-30842|-51812|1673
+Hípica|b|4158|-26467|-51994|1747
+Hildebrando Lopes|b|3263|-22237|-43711|1500
+Centro Histórico|b|4164|-25521|-48507|758
+Hilda|b|4730|-28658|-53591|1016
+Centro Histórico|b|1722|-10289|-36583|952
+Nova Hidrolândia|b|960|-4402|-40397|1301
+Vila Histórica de Mambucaba|b|3175|-23025|-44518|513
+Jardim Higienópolis|b|4120|-23448|-51946|350
+Centro Histórico|b|5280|-15839|-54386|600
+Hildebrando Carneiro|b|1476|-7785|-35094|653
+Parque Histórico|b|5058|-29989|-50216|333
+Hilda Strenger Ribeiro|b|5259|-13845|-56082|7
+Centro Histórico de São José|d|4559|-27616|-48628
+Hidráulica|d|4690|-31730|-52489
+Hidrolândia|d|2225|-11259|-42157
+Santo Hilário|d|2833|-20665|-45838
+Santo Hilário|p|659|-3156|-42689
+Hípico Residencial Caracol|n|2663|-21693|-43472
+Santo Hilário|p|723|-3359|-41459
+Santo Hilário|p|617|-3174|-42693
+Residencial Himalaia|n|3572|-21704|-49754
+Hilen|i|23|-10550|-65276
+Hikomau|i|141|1697|-62343
+Hipólito|a|1162|-5421|-37213
+Hilda Siqueira|i|63|-9004|-72848
+Nova História|i|110|-3468|-60463
+Hiulaya|i|5226|-12131|-53350
+Higinos|q|2995|-18305|-42541
+Santo Hilário|o|1057|-3678|-40546
+Santo Hilário I|o|1057|-3677|-40543
+Hilários|o|3828|-23890|-48156
+Condomínio Hípica da Lagoa|o|2426|-20331|-44673
+Morro de Higino|o|2046|-11003|-42011
+Morro do Higino|o|2046|-11140|-41988
+Hilário|o|2042|-13958|-39887
+Higinos / Rosas|o|2995|-18304|-42538

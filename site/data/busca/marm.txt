@@ -1,0 +1,32 @@
+Marmeleiro|b|3314|-23128|-46524|5202
+Marmiteiros|b|2309|-19920|-43984|721
+Marmeleiros|b|2315|-19956|-44231|497
+Marmelada|b|2245|-19166|-45446|443
+Marmelândia|d|4209|-25567|-53572
+Marmeleiro|d|5001|-27830|-51507
+Vila Marmelo|p|16|-9686|-65945
+Marmelinho|i|16|-9503|-66110
+Marmorana|p|550|-4019|-44952
+Dos Marmelos|n|3587|-23356|-46460
+Marmorana|p|455|-4239|-45434
+Marmelos III|i|99|-7958|-62051
+Marmelos|i|112|-7961|-62049
+Marmeleiros do Caí|n|3362|-23285|-47090
+Marmorana|q|456|-4233|-44362
+Marmorana|q|636|-4317|-44665
+Marmelada|q|756|-9805|-45521
+Marmeleiro|o|3915|-25326|-49344
+Mármore do Cumbe|o|2782|-20410|-43689
+Marmelada|o|2534|-20588|-45648
+Marmelo|o|1486|-7802|-39915
+Povoado Marmorana|o|457|-3658|-45686
+Marmeleiro|o|3417|-22951|-44809
+Marmoral|o|580|-2724|-44975
+Marmorana I|o|636|-4316|-44665
+Marmorana|o|631|-4982|-43756
+Sítio Marmarau|o|1253|-6791|-35337
+Marmeleiro de Baixo|o|4210|-25673|-50555
+Marmeleiro dos Beltrão|o|4210|-25690|-50562
+Marmeleiro|o|2703|-22301|-45347
+Marmelada|o|2529|-18615|-44924
+Bairro da Marmelada|o|3629|-23326|-45455

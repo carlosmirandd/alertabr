@@ -1,0 +1,45 @@
+Gruta de Lourdes|b|1696|-9619|-35735|15160
+da Gruta|b|4379|-27234|-52051|3023
+Gruta|b|5006|-28405|-54971|1446
+Grumari|b|3242|-23046|-43531|184
+da Gruta|b|4440|-27416|-49609|855
+Gruta|d|3112|-20842|-41038
+Grussaí|d|3248|-21705|-41034
+Grupelândia|p|5511|-13116|-49034
+Gruvia|p|483|-3607|-45892
+Sítio Grujau|p|1693|-9831|-36422
+Gruta da Mangabeira|p|2029|-13839|-41313
+Grupo Novo|p|648|-6601|-46657
+Gruta Funda 2|p|1665|-9921|-36734
+Gruta dos Brejões|q|2088|-11013|-41433
+Gruta dos Brejões|q|2043|-11342|-41667
+Grupiuna dos Cândido|i|1405|-6716|-35069
+Grupo Indígena Santos Dumont|i|4185|-25720|-53746
+Grupiuna|i|1354|-6713|-35035
+Sitio Gruta Funda|i|1665|-9928|-36715
+Gruta Funda|o|1509|-8129|-35981
+Grupo AMFFI - Itamarati|o|5164|-22251|-55414
+Grupo MST - Itamarati|o|5164|-22232|-55430
+Gruna|o|2642|-15172|-44462
+Grumixama|o|3786|-22925|-49701
+Gruta Chuva - Linha São Roque|o|1488|-7780|-35512
+Gruta Funda|o|1488|-7807|-35535
+Gruta Funda|o|1345|-7138|-35864
+Grujau|o|1693|-9828|-36421
+Sítio Gruta de Cobra|o|1256|-6984|-35764
+Gruta da Liberdade|o|2487|-20651|-42146
+Grue|o|1955|-10651|-38231
+Grupo Chaves|o|2169|-15418|-39067
+Povoado Gruta|o|578|-2936|-45060
+Gruna|o|2226|-10684|-41540
+Gruta Funda - Boi - Bengalas|o|1510|-7719|-35682
+Gruta Funda 1|o|1510|-7729|-35689
+Gruta Funda 2|o|1510|-7726|-35685
+Gruta Funda 3|o|1510|-7725|-35683
+Gruta Funda 4|o|1510|-7731|-35690
+Gruta Funda 5|o|1510|-7727|-35682
+Grupiara|o|2531|-19225|-43092
+Assentamento Grupo dos 20|o|1809|-10708|-37261
+Gruta Funda|o|1665|-9927|-36727
+Grutas|o|1797|-10093|-37039
+Gruta Encantada|o|2047|-15126|-39412

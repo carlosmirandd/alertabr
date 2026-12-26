@@ -1,0 +1,13 @@
+Condá|b|4130|-25281|-54100|3348
+Condados|b|3125|-20722|-40561|2069
+Condado de Bacaxá|b|3255|-22890|-42460|519
+Condado do Norte|d|2971|-15793|-44050
+Condado Pereira|o|4032|-26110|-53011
+Condado|o|1005|-5702|-39810
+Condado|o|3032|-18527|-43385
+Condado|o|1016|-6170|-38855
+Condado II|o|1016|-6168|-38857
+Condomínio Condado do Canjicas|o|2823|-19941|-44992
+Assentamento Condave|o|875|-5176|-41904
+Sítio Condado|o|1427|-7299|-38390
+Condado|o|2256|-22188|-44616

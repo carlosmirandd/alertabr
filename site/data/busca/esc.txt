@@ -1,0 +1,96 @@
+Escola Agrícola|b|4347|-26897|-49104|14423
+Escola de Polícia|b|16|-8752|-63840|4235
+Nova Escada|b|1522|-8373|-35228|6109
+Escolinha|b|4412|-26469|-48953|1568
+Escondido|b|971|-4322|-40689|951
+Escolar|b|4537|-26903|-51404|886
+Escalvados|p|4479|-26789|-48766
+Escalvados IV|p|4479|-26803|-48752
+Lagoa Escura|p|2168|-11196|-39246
+Lagoa Escondida|p|2040|-10085|-38161
+Sítio Escondido|p|1004|-7273|-39161
+Escondido|p|467|-3622|-44692
+Escócio|p|1054|-3580|-39304
+Escola Floresta|i|3048|-17905|-41392
+Escurial|p|1797|-10027|-36960
+Escola Brasil|n|414|-10684|-48538
+Escondido|i|108|-7568|-65310
+Sítio Escorrego 1|q|1487|-9261|-36593
+Sítio Escorrego 2|q|1487|-9258|-36600
+Escorrego|q|1487|-9270|-36614
+Sítio Escorrego|q|1487|-9274|-36617
+Escondido|q|661|-3549|-44045
+Escalvado|q|486|-3752|-42716
+Escondido|i|87|-4423|-59950
+do Escondido 2|i|87|-4420|-59946
+Escondido|i|210|-6646|-58431
+Esconso|q|1998|-12300|-41553
+Escrivão|i|164|-3436|-55356
+Escrivão II|i|164|-3520|-55441
+Escolinha|i|5200|-11470|-58158
+Escola Classe Jardim dos Ipês|o|5569|-15655|-47626
+Escola Classe Rajadinha|o|5569|-15753|-47650
+Sítio Escondido|i|123|-541|-65067
+Escondido|q|600|-3009|-44112
+Escalvado|i|520|-6079|-45148
+Morro Escuro|q|2920|-19425|-43124
+Escondido|q|667|-8290|-41105
+Escalvados III|l|4479|-26813|-48759
+Sítio Escuro|l|894|-6124|-39529
+Escalvado|o|978|-3553|-39603
+Escola Agrotécnica|o|3115|-19497|-40753
+Escada|l|483|-3613|-46053
+Escadinha|o|2176|-12998|-39144
+Escalvado|o|4479|-26754|-48816
+Escalvados I|o|4479|-26786|-48753
+Escalvados II|o|4479|-26832|-48763
+Escondido|a|802|-6899|-42628
+Escondido|o|475|-5677|-44992
+Sítio Escuro|o|940|-5450|-40687
+Lagoa Escura|o|1045|-4836|-37992
+Escondido|o|893|-2995|-40120
+Escorregadeira|o|1074|-3561|-41243
+Escorregadeira I|o|1074|-3567|-41239
+Escrivão|o|1325|-6865|-35454
+Escondido|o|954|-3263|-41102
+Escalvado|o|4342|-26598|-48726
+Lagoa Escura|o|1919|-12305|-38441
+Lagoa Escondida|o|2060|-13688|-41869
+Escolado|o|548|-4596|-45142
+Sítio Escuro I|o|894|-6120|-39524
+Sítio Escuro II|o|894|-6118|-39521
+Sítio Escuro III|o|894|-6118|-39520
+Sítio Escuro IV|o|894|-6117|-39515
+Sítio Escuro V|o|894|-6116|-39513
+Sítio Escuro VI|o|894|-6115|-39511
+Escorrega|o|2168|-11238|-39476
+Sítio Lagoa Escondida|o|1392|-6655|-37852
+Escorrega|o|589|-3216|-45456
+Escolinha|o|2781|-22265|-46466
+Escalvado|o|697|-9151|-44631
+Fazenda Santa Escolástica|o|3785|-21855|-47230
+Sítio Escuro II|o|1014|-5453|-40672
+Escurial|o|1985|-12299|-43132
+Sítio Escondido|o|963|-3908|-40911
+Fazenda Escurial|o|1728|-9033|-35460
+Escola da Agrovila Rio Bonito|o|3873|-22485|-52386
+Escaramurça|o|2795|-21614|-45694
+Escurinho|o|1250|-6867|-38416
+Assentamento Escuminha|o|982|-5473|-38858
+Escurinha|o|1339|-7071|-36605
+Escurinha 1|o|1339|-7087|-36602
+Lagoa Escondida|o|1529|-7876|-35828
+Escadinhas|o|4772|-29504|-51317
+Lagoa Escondida 1|o|1510|-7769|-35766
+Lagoa Escondida 2|o|1510|-7770|-35764
+Lagoa Escondida 3|o|1510|-7776|-35764
+Lagoa da Escola|o|1947|-13841|-41715
+Escadinha das Rosas ou dos Aleixos|o|2454|-18675|-42203
+Escarpas Indaiá|o|2746|-18554|-45451
+Nova Escuta|o|1809|-10734|-37213
+Escondido|o|1036|-7076|-39901
+Escondido|o|879|-7033|-41315
+Lagoa Escondida|o|2573|-18826|-49925
+Escondido|o|846|-6775|-42315
+Escalvado|o|685|-6560|-42157
+Escrivão|o|2484|-20490|-43226

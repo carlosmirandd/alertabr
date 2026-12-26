@@ -1,0 +1,60 @@
+Copacabana|b|3242|-22971|-43188|128919
+Cosmos|b|3242|-22908|-43613|95484
+Complexo do Alemão|b|3242|-22861|-43274|54202
+Compensa|b|111|-3105|-60059|73111
+Colônia Terra Nova|b|111|-3010|-60017|71513
+Cohab|b|1596|-8123|-34951|62632
+Coroado|b|111|-3090|-59968|53002
+Cordovil|b|3242|-22820|-43294|34668
+Coqueiro|b|169|-1345|-48440|49790
+Coelho Neto|b|3242|-22832|-43351|26780
+Colégio|b|3242|-22840|-43336|26358
+Costa Barros|b|3242|-22825|-43370|26272
+Cordeiro|b|1596|-8050|-34927|37660
+Conjunto Palmeiras|b|949|-3850|-38531|28223
+Condor|b|169|-1473|-48479|34605
+Cosme de Farias|b|2162|-12981|-38489|27832
+Jardim Conceição|b|3654|-23578|-46801|40738
+Conceição|b|1957|-12228|-38925|39832
+Conceição|b|3419|-23696|-46617|45436
+Cordeiros|b|4436|-26886|-48702|49769
+Cocó|b|949|-3749|-38480|23005
+Corredor|b|3531|-23446|-46347|42671
+Praia da Costa|b|3173|-20333|-40280|38352
+Conjunto Ceará II|b|949|-3772|-38611|21582
+Costa e Silva|b|4447|-26274|-48878|34028
+Colônia Santo Antônio|b|111|-3037|-60013|21387
+Contorno|b|4186|-25104|-50204|40173
+Cooperativa|b|3811|-23727|-46596|30073
+Coelho da Rocha|b|3249|-22776|-43385|36955
+Cocaia|b|3479|-23440|-46521|25426
+Fazenda Coutos|b|2162|-12848|-38462|20328
+Colubandê|b|3247|-22839|-43018|27997
+Colônia Antônio Aleixo|b|111|-3102|-59904|20178
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Conjunto Ceará I|b|949|-3765|-38606|17594
+São Conrado|b|5122|-20496|-54688|24697
+Coutos|b|2162|-12854|-38469|17363
+Costa Azul|b|2162|-12993|-38445|16842
+São Conrado|b|1754|-10966|-37084|26323
+Comendador Soares|b|3224|-22744|-43487|23431
+Coronel Aparício Borges|b|4931|-30077|-51177|18966
+Coronel Antonino|b|5122|-20420|-54589|20457
+Copacabana|b|2309|-19835|-43988|14650
+Cohab-São Francisco|b|1590|-9405|-40561|26692
+Conjunto Taquaril|b|2309|-19917|-43878|14019
+São Conrado|b|3242|-22992|-43268|9739
+Comasa|b|4447|-26279|-48803|20526
+Conjunto Esperança|b|949|-3814|-38591|12729
+Coroa do Meio|b|1754|-10966|-37044|20579
+Parque Colúmbia|b|3242|-22814|-43342|8222
+Colina de Laranjeiras|b|3166|-20188|-40261|18487
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Costa e Silva|b|4931|-30009|-51118|13585
+Coelho|b|3247|-22839|-42992|15451
+Congós|b|303|17|-51098|17777
+Costa do Sol|b|1337|-7185|-34809|13926
+Colônia Dona Luíza|b|4186|-25137|-50177|18518
+Nova Constituinte|b|2162|-12862|-38463|9368
+Colônia Oliveira Machado|b|111|-3151|-60000|9330
+Cosme Velho|b|3242|-22942|-43202|6408

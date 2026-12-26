@@ -1,0 +1,665 @@
+Ramos|b|3242|-22852|-43256|34453
+São Rafael|b|2162|-12934|-38426|21019
+Raiz|b|111|-3127|-59997|12567
+São Raimundo|b|111|-3124|-60041|12258
+Rádio Clube|b|3809|-23940|-46384|17414
+Rancho Novo|b|3224|-22747|-43441|7972
+Vila Rami|b|3560|-23215|-46879|9481
+Rancho Fundo|b|3224|-22696|-43451|6849
+Raiar do Sol|b|138|2778|-60722|7763
+Raul Veiga|b|3247|-22826|-42995|5639
+São Raimundo|b|2558|-18898|-41953|5800
+Ramadinha|b|1293|-7218|-35928|4678
+Rau|b|4444|-26464|-49113|6046
+Raul Veiga II|b|3247|-22823|-42994|2756
+São Raimundo|b|633|-2556|-44068|3939
+Raul Bacelar|b|817|-2919|-41699|4099
+Raimundo Marinho|b|1722|-10276|-36546|5411
+São Rafael|b|1485|-8243|-35737|4802
+Ramalho Júnior|b|114|-3386|-57719|3875
+Ratones|b|4398|-27509|-48487|1673
+Radir Pereira|b|1108|-6246|-36505|4049
+São Rafael|b|2309|-19913|-43907|919
+São Rafael|b|4530|-26273|-49531|3855
+Raichaski|b|4419|-28707|-49310|2803
+Ramiz Galvão|b|4950|-29953|-52363|3431
+Rancho Fundo|b|4359|-26778|-50982|2584
+São Raimundo|b|131|-3360|-64719|2161
+Jardim Rachel|b|3525|-22429|-46803|1847
+São Raimundo|b|882|-5100|-42772|703
+Rauber|b|4969|-29768|-52428|1350
+Raia|b|3255|-22899|-42463|1459
+Vila Ramalho|b|1045|-4928|-37958|1552
+Raul Soares|b|1556|-7861|-35600|2160
+Jardim Raphael|b|3338|-23815|-46090|1481
+Raia|b|4164|-25521|-48519|1111
+Raiz|b|501|-4829|-43360|1061
+Rainha|b|4328|-26448|-48790|1483
+Raposo Tavares|b|3654|-23595|-46811|580
+Rainha|b|4528|-27173|-49582|1222
+Raposo|b|3187|-22556|-42691|1331
+Raimundo Fernandes|b|921|-7482|-39008|1324
+Residencial Rassim Dibe|b|3335|-20916|-48494|1127
+Raimundo Mesquita Sobrinho|b|1050|-4320|-40157|1307
+São Rafael|b|4683|-29343|-50794|1212
+Ramalhão|b|90|-4886|-66907|1370
+Rasgo|b|3187|-22456|-42645|1086
+Jardim Raimundo Inácio|b|915|-7181|-38777|1556
+Raimundo Muniz|b|119|-2633|-56735|798
+Raio de Luz|b|1|-9930|-63017|717
+Rasa|b|2851|-20381|-42907|870
+São Raimundo|b|5197|-15060|-57179|1114
+Raimundo H. de Melo|b|72|-10656|-68498|1240
+Raimundo Gomes Neto|b|5006|-28401|-54949|982
+Raimundo Jovino|b|996|-3132|-40154|941
+Raizeira|b|4573|-29121|-49643|865
+Rancho do Rio Grande II|b|4730|-28654|-53633|666
+Raimundo Chaar|b|54|-11010|-68742|789
+Rancho Verde|b|1032|-5802|-39414|703
+Rancho do Rio Grande I|b|4730|-28648|-53629|424
+Raimundo Linhares|b|963|-3920|-40897|552
+Rancho Jane|b|4683|-29346|-50771|412
+São Raimundo|b|876|-7595|-40808|564
+Rancho Novo|b|3263|-22306|-43834|261
+Raimunda Emilia|b|962|-4825|-38827|430
+Rancho Alegre|b|2737|-18877|-48884|349
+São Rafael|b|4732|-29507|-52048|376
+Raminho|b|3519|-24113|-46742|162
+Raimunda Gabriel de Sousa|b|1423|-6618|-38092|478
+Raul Giuberti|b|3115|-19558|-40622|91
+Raimundo Gomes de Freitas|b|70|-9074|-68675|114
+Raiz da Serra|b|3187|-22562|-42675|53
+Rancho dos Arcos|b|3345|-23288|-47721|45
+Raio de Luz|b|5286|-16487|-52697|111
+Raiz da Serra|b|3416|-23834|-46376|14
+Raia|b|3263|-22288|-43912|16
+Raposo Tavares|d|3829|-23600|-46789
+São Rafael|d|3829|-23626|-46472
+Rajada|d|1590|-8811|-40831
+Rafael Arruda|d|1057|-3835|-40666
+São Rafael|d|3139|-19370|-40445
+Ravena|d|2902|-19798|-43757
+São Raimundo de Codó|d|508|-4422|-43650
+Raposo|d|3207|-21099|-42111
+Ranchão|d|5259|-13826|-55703
+Rainha Isabel|d|1487|-9276|-36614
+Raimundo|d|5161|-19428|-51373
+Raimundo Martins|d|1050|-4648|-40069
+Rancho Novo|d|2352|-19922|-43615
+São Raimundo de Borralhos|d|266|-1024|-48242
+São Raimundo|d|1014|-5703|-40746
+Rancho das Mães|d|2114|-14236|-43046
+Rainha do Mar|d|5102|-29851|-50072
+Rancharia e Tenda|d|2972|-14945|-44067
+Ramadinha|d|905|-4800|-40747
+Raizama|d|2331|-15473|-44746
+São Raimundo do Araguaia|d|176|-5584|-48201
+São Raimundo da Pedra Menina|d|3120|-20552|-41824
+Ramalho|d|1956|-13998|-44196
+Rancho Velho|d|4691|-30156|-50404
+Ranchinho|d|4862|-28659|-50729
+Vila São Raimundo|p|216|-5549|-50041
+Rancho da Caça|p|1162|-5117|-37436
+Ramal do Bacuri|p|186|-1347|-47823
+Ramal Antigo de Beja|p|151|-1698|-48754
+Rancharia|p|817|-2985|-41796
+Rancho Novo|p|2445|-20617|-43745
+Lagoa do Rancho|p|2120|-9548|-38407
+Vila Rajada|p|223|-3328|-49053
+Centro dos Ramos|p|475|-5409|-45256
+Raiz|p|1483|-8330|-36357
+Lagoa Rasa|p|1900|-10512|-40450
+Lagoa do Rancho|p|1716|-9449|-36691
+Comunidade do Ramal do 13|p|101|-3164|-60180
+Ramal do Barro Vermelho|p|185|-1903|-47154
+São Raimundo da Piaba|p|613|-3889|-45805
+São Raimundo|p|490|-4721|-46414
+Rancho Alegre|p|5472|-17631|-49177
+Ramal Pereira|p|291|-916|-48141
+Ranchos Bom Jardim|p|2365|-21007|-45223
+Rabeca|p|1675|-9417|-38036
+São Raimundo|p|1735|-9288|-37064
+Ramada|p|958|-4255|-40798
+São Raimundo|p|637|-3932|-44484
+Rancho Papouco|p|616|-3060|-44319
+Raspa Canela|p|972|-4701|-40773
+São Raimundo|p|587|-4702|-44578
+Ramal Gideão|n|16|-8707|-63914
+Rancho|p|1681|-9807|-36802
+São Rafael|p|2088|-11446|-41381
+Ramal de Barreiras|p|1903|-15533|-39139
+São Raimundo do Taracuá|p|82|-2869|-57470
+Raposa|p|1419|-6431|-37409
+Rapadurinha|p|483|-3585|-45955
+Rainha dos Anjos|p|2021|-11016|-38144
+São Raimundo|p|207|-1708|-47504
+Rancho Fundo|p|269|-1878|-47687
+São Raimundo|p|592|-3656|-45420
+Rancho do Povo|p|1299|-6323|-37723
+Raso dos Santos|p|1923|-10491|-38297
+Rafael|n|1293|-7247|-35850
+Rafael|n|1509|-8178|-35970
+Radiolândia|p|5507|-16074|-49114
+Comunidade Ramal do Polo|p|54|-10967|-68763
+São Raimundo|p|622|-3308|-42395
+Lagoa do Rancho|p|1806|-9980|-37432
+Rampa|p|535|-2655|-43600
+Ramal do Irussu|i|264|-2619|-54449
+São Raimundo da Palestina|q|264|-2579|-54595
+São Raimundo do Ituqui|q|264|-2531|-54472
+São Raimundo|p|545|-5431|-47336
+Raposa Nova|p|2232|-11392|-39440
+Ramal Curucambaba|p|179|-1553|-48188
+Raso|p|2106|-11454|-38540
+Lagoa Rasa|p|1646|-7882|-35926
+Ranchos Casas das Bombas|p|2940|-19003|-50386
+Ranchos Ribeirão dos Patos|p|2940|-18985|-50371
+Ranchos dos Patos|p|2940|-19006|-50326
+Vila São Raimundo|p|140|2469|-60529
+Ramada do Trapiá|p|1597|-8049|-35902
+Rangel|p|1597|-8096|-35876
+São Raimundo ou Sem Terra|p|164|-3969|-55803
+São Raimundo|p|172|-5131|-48807
+Raso Pintado|p|1955|-10595|-38244
+São Raimundo|p|1521|-8379|-40467
+Ramal do Abould|p|470|-3059|-44335
+São Raimundo dos Flores|p|596|-4723|-44852
+Comunidade Ramal Novo Horizonte|p|64|-10183|-67254
+Rasa|q|3186|-22739|-41983
+Ramal do Macapazinho|q|186|-1378|-47974
+Ramal do Macapazinho 2|q|186|-1376|-47980
+Ramal do Pintimandeu|q|186|-1363|-47849
+Ramal do Pitimandeua 2|q|186|-1356|-47846
+Rangel|p|2205|-10310|-38314
+Rasinho|p|2205|-10415|-38170
+Raimundo Pinoco|p|537|-3648|-45109
+Bairro da Raposa 2|p|3844|-24457|-47948
+Rancho|p|1799|-10449|-36687
+Ramal do Bacuri|q|151|-1803|-48854
+Ramal do Piratuba|q|151|-1825|-48780
+Ramal Piratuba|q|151|-1732|-48893
+São Raimundo do Caru|p|629|-3580|-46158
+Condomínio Rancho Maringá II|n|3314|-23212|-46618
+Raízes|p|3064|-16298|-44733
+Lagoa Rasa|p|1773|-10040|-37349
+São Raimundo|p|530|-3398|-46093
+São Raimundo|p|551|-5919|-43555
+São Raimundo|p|316|-6405|-48095
+Raspador|p|2128|-11961|-39859
+Ramal|p|1098|-6216|-36176
+Ratxoprti|i|158|-7006|-55001
+Ramaulândia|p|2145|-11351|-40088
+São Raimundo da Pirativa|q|308|38|-51251
+São Raimundo do Maruanum|q|308|233|-51331
+São Raimundo dos Lucas|q|508|-4679|-44203
+Rajada|p|1101|-6541|-36647
+Ramal Jerico|i|102|-2929|-59324
+Raízes do Congo|q|5446|-18412|-49254
+Rancho Grande|n|3587|-23323|-46612
+São Raimundo|p|455|-4186|-45500
+Residencial Raquel de Queiroz|n|1039|-4963|-39058
+São Raimundo|q|593|-2346|-44950
+Raposo do Sol|i|475|-5630|-45487
+Lagoa do Ramo|q|902|-4026|-38464
+Rabeca|p|598|-1940|-44641
+Ramal da Fabrica do Tijolo|i|131|-3420|-64721
+Ramal do Bacuri|i|131|-3412|-64747
+Raul Marinho|p|4068|-22951|-50374
+Raja|p|1802|-10569|-37759
+Rancharia|q|2196|-10443|-40086
+Residencial Raposo Tavares|n|3492|-23646|-47180
+Raimundo Hambe|i|5198|-15465|-52835
+Rainha da Paz|i|5198|-15361|-52821
+Ramal do Binteua|i|284|-2318|-48281
+Ramal Serra Baixa|i|101|-3113|-60332
+Chácara Rancho|n|3435|-23792|-46800
+Parque São Rafael|n|3622|-22950|-47281
+Rancharia|q|2642|-15659|-44647
+São Raimundo|p|299|826|-50754
+São Raimundo|i|99|-6364|-61803
+Ravache|n|3345|-23315|-47600
+Ramal Baltazar|q|153|-1557|-48352
+Ranchos Cambuí|p|2251|-20950|-45518
+Rancho dos Pescadores|n|3491|-21762|-49007
+São Raimundo|i|112|-6163|-62201
+Raias|i|125|318|-69841
+Sitio Rafa|i|125|-319|-65978
+Rancho das Flores (Área Isolada Guariroba)|l|5569|-15891|-48177
+Raimundona|q|276|-1503|-47591
+São Raimundo|q|662|-3147|-45191
+Ranchos Lago Dourado 1 - Rio Preto - Córrego do Mariano|n|5516|-18662|-50381
+Rancho Morais|p|1150|-6091|-37808
+São Raimundo|q|621|-2801|-45026
+Ranchos|n|3551|-21060|-47787
+Ramal do Camuti|i|80|-3446|-59252
+do Ramal 32|i|80|-3671|-59741
+São Raimundo Taperu|q|247|-1865|-52193
+Rasa|q|3179|-22741|-41973
+Ramada|p|1423|-6634|-38071
+São Raimundo|q|611|-2183|-45210
+Povoado Raia Sol|q|657|-1722|-45443
+Rampa|q|616|-3077|-44290
+São Raimundo|q|616|-3227|-44289
+São Raimundo da Felicidade|q|616|-3190|-44149
+Raposa|i|460|-5467|-46641
+São Raimundo|q|193|-1675|-50225
+Rapko|i|161|-5120|-51232
+São Raimundo|i|126|-3470|-69009
+São Raimundo do Universo|i|126|-3459|-68887
+Rancho Cigano Lago do Tucunaré|i|87|-3990|-59072
+São Raimundo|q|202|-1404|-51641
+Comunidade São Raimundo|i|82|-3155|-57367
+Condomínio de Ranchos - Tupiraçaba|n|5480|-14412|-48963
+Rafael Machado|q|5480|-14439|-48975
+Sítio Lagoa Rasa|q|1299|-6313|-37656
+Alto Ramalho|i|5267|-14292|-54736
+Rancho das Corvinas|n|3740|-22666|-50944
+São Raimundo|i|107|-2838|-67096
+São Raimundo de Servalho|i|107|-2707|-66895
+São Raimundo do Curupira|i|107|-2796|-66825
+Raposo|q|570|-3494|-45252
+São Raimundo|q|570|-3507|-45180
+São Raimundo|i|97|-2504|-65744
+Rancho dos Ipês / Portal do Lago|n|5330|-16282|-48396
+Ramal do Camilo|q|190|-1736|-47933
+São Raimundo|q|190|-1769|-47978
+Ranchos da Jaguara|n|2904|-20060|-47407
+Ranchinho|q|1806|-9809|-37441
+Ramal do Palmares|i|210|-5986|-57670
+São Raimundo|q|2076|-14250|-39150
+Conjunto Residencial Raimundo Nonato Lopes|n|1708|-9257|-35993
+do Ramal do ZF9|i|122|-2665|-59456
+Rampa|q|497|-3689|-44045
+São Raimundo|q|497|-3712|-44203
+Ramal Bom Intento|q|179|-1530|-48048
+Vila São Raimundo|q|179|-1582|-48255
+Raxau|i|137|2973|-63892
+do Ramal do César|q|163|-2087|-47741
+São Raimundo|i|445|-6199|-47477
+Rakopii|i|141|1715|-62321
+São Raimundo Nonato do Aimin|i|84|-4802|-62451
+São Raimundo do Lago Genipapo|i|84|-4927|-62472
+São Raimundo|q|563|-3087|-44997
+São Raimundo 2|q|563|-3089|-44997
+Ranchos Lagoa do Lago - Rio Crixás|n|5542|-13364|-50588
+Rancho Alegre|n|1913|-17728|-39769
+São Raimundo|i|120|-7959|-67303
+Povoado Ramal de Quindiua|q|480|-2349|-44789
+Ramal de Quindiua|q|480|-2362|-44796
+Ramal do Quindiua|q|480|-2362|-44798
+Rancho Tibiriçá|n|3669|-23473|-48772
+São Raimundo|i|164|-3733|-56791
+Raposa|q|1958|-10741|-40141
+Raimundo Su|q|453|-2501|-44681
+São Raimundo|q|453|-2489|-44614
+Raimundo Sul|q|453|-2503|-44685
+Rampa|q|595|-3721|-44232
+Raharabi|i|81|1748|-63929
+Raxasi|i|81|1725|-63596
+Raulino Lessa|q|4925|-31440|-53107
+Rajado|i|1006|-4741|-40025
+Rajado 1|i|1006|-4785|-40050
+Rajado 2|i|1006|-4795|-40055
+São Raimundo|q|675|-6656|-42895
+Raimundão|i|544|-5405|-45678
+Raposa 2|i|145|3791|-60082
+Ramal do Bacuri|q|494|-3385|-45117
+Ramal do Manel Jamal|i|117|-2640|-60963
+São Raimundo|i|79|-4213|-70571
+Raposo Tavares|n|3533|-24296|-47137
+Ramal do Tucano|i|133|-2959|-65248
+Ramos|q|2140|-11299|-41993
+Raso Veloso|q|1845|-10421|-38369
+Ranchos Matias Barbosa e Granjas Lagoa Bonita|n|2715|-21863|-43374
+Raspador|n|2152|-10833|-38294
+Ranchinho|n|1936|-13746|-44488
+Ranchos Córregos Ilha / Rio Verde|n|5368|-18712|-51265
+Ranchos Toledo|n|2621|-19957|-49256
+Ramal de Ludigerio|q|578|-3013|-44993
+Raita Centro|i|123|802|-65158
+Raitá Beira|i|123|803|-65130
+Rancharia do Meio|q|2155|-13579|-41673
+Raposa|q|1895|-11081|-40229
+Rancharia|i|2972|-14933|-44068
+Ranchos dos Rio Pardo|n|3840|-21246|-47496
+São Raimundo|n|229|-1296|-47366
+Raposo|q|1851|-12195|-38072
+Rancho Novo|n|3911|-22244|-46974
+São Raimundo|i|75|-3406|-68509
+São Raimundo|q|600|-2980|-44093
+Raimundo do Vale|i|65|-8447|-72533
+São Raimundo|q|590|-2577|-44900
+Ranchos Riviera I|n|3470|-20458|-48908
+Ranchos Riviera II|n|3470|-20459|-48906
+Loteamento Rancho Branco|n|4956|-27760|-52784
+Conjunto Residencial Raimundo Nonato Lopes|n|1660|-9254|-35996
+Rancho Alegre|i|2119|-15479|-39688
+Rancharia|n|340|-8208|-46949
+Condomínio Rancho Amigos do Rio|n|3804|-21027|-50450
+Ranchos Rio dos Bois|n|5385|-17152|-49665
+Rajada 6|l|1590|-9154|-40622
+São Raimundo|q|712|-3873|-42496
+Raiz|i|554|-6070|-46851
+Rancharia|n|1534|-7676|-39743
+Rancho Jacaré|i|5151|-22847|-55112
+Ranchos da Melancia|l|3066|-20021|-47986
+Ranchos do Rio Grande|n|3652|-20141|-49305
+Lagoa Rasa|q|886|-9316|-42803
+Lagoa do Raimundo|q|886|-9329|-42838
+Sítio Raspadinha|q|1401|-7214|-35663
+Raízes|q|428|-11299|-47909
+Vila São Raimundo ou Babilônia|a|490|-4318|-46341
+Rancho do Piripau I|o|3754|-21127|-47681
+São Raimundo|a|666|-3369|-45571
+Ranchos do Sucuriú|l|5180|-20655|-51759
+Ramal Cachoeirinha|o|16|-8689|-63879
+Ramal Maravilha|o|16|-8707|-63928
+Ramal do Brito|o|16|-9496|-64763
+Raquel|o|3823|-20710|-49322
+São Raimundo|o|303|630|-50674
+São Raimundo do Maruanum|o|303|234|-51329
+Rajada 1|o|1590|-9173|-40633
+Rajada 2|o|1590|-9166|-40632
+Rajada 4|o|1590|-9006|-40634
+Rajada 5|o|1590|-8781|-40812
+Vila São Raimundo|a|484|-4696|-46795
+Rancho Alegre|o|2239|-14967|-40986
+Rancho do Jonas|o|3066|-20051|-47931
+Lagoa do Ramo|l|1508|-7805|-35267
+Santa Rafaela|a|2149|-11726|-44729
+Ramal Santa Joana|l|259|-1292|-48096
+Ramal Monte Orebe|l|153|-1863|-48300
+Raimundo Monteiro|a|1791|-10085|-37720
+São Raimundo|a|1791|-10057|-37746
+Ramal Abaetezinho|o|151|-1767|-48836
+Ramal Ernani|o|151|-1825|-48877
+Ramal do Curuperé|o|151|-1822|-48873
+Ramal do Mangueira|o|151|-1760|-48765
+Ramal do Tucão|o|151|-1778|-48826
+São Raimundo|o|501|-5112|-43424
+Lagoa Rasa|o|941|-7076|-39444
+Assentamento Rajada|o|978|-3555|-39485
+Raposa|o|978|-3500|-39677
+Rancho de Telha|o|3164|-18781|-39871
+Rancho Nevada|a|2077|-13326|-40811
+Rancharia|o|2604|-19576|-43299
+Raposa|o|508|-4734|-43840
+Raposa II|o|508|-4744|-43839
+Ranchos Lagoa Formosa 1|o|5509|-15385|-47522
+Ranchos Lagoa Formosa 2|o|5509|-15379|-47501
+Ranchos Lagoa Formosa 3|o|5509|-15447|-47534
+Ranchos Lagoa Formosa 4|o|5509|-15397|-47525
+Ranchos Lagoa Formosa 5|o|5509|-15410|-47532
+Raposa|o|967|-6386|-39436
+Rancho Grande|o|2611|-22377|-45473
+Ramalhete - Morais|o|1477|-7665|-40375
+Ramalhete 1|o|1477|-7664|-40397
+Ramalhete 2|o|1477|-7668|-40388
+Rancho Grande|o|1477|-7398|-40465
+Rapatição|o|2231|-13330|-39428
+Lagoa Rasa|o|1039|-5023|-38740
+Lagoa Rasa I|o|1039|-5022|-38741
+Lagoa Rasa II|o|1039|-5025|-38741
+Sítio São Raimundo|o|1064|-3780|-40906
+Fazenda Rancho Alegre|o|2034|-11128|-40569
+Raiz|o|1041|-5051|-39557
+Ranchos Condomínio Tijucano|l|2940|-18722|-50062
+Rancharia|o|2782|-20429|-43556
+Ramal Samambaia|o|184|-1089|-47011
+Rancho dos Padres|o|1900|-10372|-41038
+Comunidade do Ramal Canaã|o|101|-3220|-60127
+Comunidade do Ramal Nova Luiz|o|101|-3144|-60294
+Comunidade do Ramal São José|o|101|-3229|-60137
+Comunidade do Ramal do Caminhoneiro II|o|101|-3222|-60126
+Comunidade do Ramal do Uga Uga|o|101|-3073|-60750
+Ramal do Mineiro|o|101|-3049|-60783
+Raiz|o|476|-2870|-42895
+São Raimundo|o|476|-3034|-42761
+Comunidade São Raimundo do Mutuca|o|114|-3391|-57796
+Rancho Cigano - Sítio Quixaba 1|o|1602|-8059|-39296
+Rancho Cigano - Sítio Quixaba 2|o|1602|-8071|-39290
+Condomínio de Ranchos São José|o|3491|-21768|-49043
+Condomínio de Ranchos (Ranchos Bedori)|o|2548|-20322|-48934
+Ranchos Queixada|o|2548|-20316|-48934
+Rancho Novo|o|2851|-20390|-42962
+Raposa|o|1052|-3538|-39193
+Ramal dos Três|o|232|-1255|-55790
+São Raimundo I|o|232|-1996|-55470
+São Raimundo II|o|232|-1999|-55467
+Raposa|o|659|-2791|-42374
+Ranchos Tijuqueiro|o|5472|-17872|-49460
+Comunidade Raifran|o|212|-2332|-56280
+Rancho Alegre|o|2365|-20906|-45184
+Assentamento Rainha dos Anjos|o|1440|-7094|-35174
+Alto do Raposo 1|o|1492|-8100|-36339
+Alto do Raposo 2|o|1492|-8097|-36332
+Raízen Bom Retiro|o|3386|-22876|-47451
+Raspador|o|2220|-11037|-38741
+Ranchos Lago Dourado 2 - Rio Preto - Córrego do Virador|o|5516|-18634|-50390
+Ranchos Lago Dourado 3 - Rio Preto - Ranchos Gameleira|o|5516|-18614|-50396
+Raposa|o|2194|-12452|-41745
+Vila Rafael Figueiredo|o|599|-5290|-44445
+Ranchos / BTC|o|3680|-22299|-48743
+Ranchos|l|3910|-23130|-49702
+Rapira|o|980|-3153|-39971
+Ranchos Córrego Garampo / Fazenda Bethania|o|5560|-14113|-48778
+Ranchos Córrego João Cardoso|o|5560|-14245|-48996
+Ranchos Córrego Macaco|o|5560|-14329|-49027
+Rancho do Povo|o|958|-4318|-40824
+Rancho do Povo I|o|958|-4321|-40824
+Rancho do Povo II|o|958|-4324|-40822
+Raposa|o|899|-3063|-39680
+Lagoa do Rancho|o|1795|-10186|-37475
+Rainha dos Anjos|o|2189|-12465|-38576
+Raposa|o|1050|-4084|-40142
+Fazenda Rancho Grande|o|3438|-22238|-46880
+Comunidade do Ramal do Loriano|o|86|-9050|-68631
+Rafael|o|657|-1701|-45542
+Ramais|o|3936|-24440|-53514
+Raiz|o|660|-3274|-43352
+São Raimundo|o|660|-3217|-43093
+Rapadura Velho|o|483|-3570|-45785
+Sítio São Raimundo|o|1523|-7650|-39685
+Ranchos à Margem do Ribeirão da Onça|o|3330|-21284|-48019
+Ranchos Lago Serra da Mesa|o|5480|-14217|-48556
+Ranchos Pires - Lagoa Serra da Mesa 1|o|5480|-14188|-48304
+Ranchos Pires - Lagoa Serra da Mesa 2|o|5480|-14201|-48304
+Ranchos Ribeirão Acaba Saco|o|5480|-14473|-49003
+Raso|o|2021|-11226|-38089
+Ramalho|o|1899|-9523|-43279
+Sítio Rajada|o|1299|-6333|-37841
+Sítio Rancho do Povo|o|1299|-6319|-37727
+Rabo da Gata|o|665|-4385|-45145
+Fazenda Raiz|o|1740|-9310|-35663
+Ramalhada|o|3842|-22559|-46649
+Ramalho|o|488|-3958|-42846
+Rancho dos Doze (Varal)|o|2433|-20027|-48533
+Ranchos Córregos da Prata|o|2433|-20015|-48193
+Rabela BR-222|o|467|-3458|-44797
+Rancho da Lua|o|829|-3991|-41717
+Rato|o|1999|-12100|-38733
+Rapatição|o|2142|-13330|-39427
+São Raimundo I|o|1014|-5683|-40822
+São Raimundo II|o|1014|-5669|-40739
+São Raimundo III|o|1014|-5679|-40753
+São Raimundo IV|o|1014|-5672|-40737
+Raposos|o|2946|-20199|-45188
+Comunidade São Raimundo|o|97|-2505|-65743
+Ranchos Segunda Ponte|o|2904|-19940|-47385
+Ranchos do Cafundó|o|2904|-20079|-47366
+Rabelos|o|2357|-22789|-46168
+Comunidade Raimundo|o|116|-3680|-58832
+Raso|o|2118|-10671|-37944
+Raso do Saco|o|2118|-10724|-37951
+Ramada|o|1449|-6784|-35773
+São Raimundo|o|689|-4043|-41897
+Ramal dos Gatos|o|1980|-13945|-39442
+Ranchos da Estrada João Pinheiro BR-413|o|3060|-18382|-48801
+Rancharia|o|3496|-20002|-47682
+Rapador|o|1244|-7010|-35585
+Ranchos Rio Uru - Fazenda Capim Puba|o|5443|-15717|-49868
+Ranchos Rio Uru 4|o|5443|-15731|-49896
+Ranchos Rio Uru 5|o|5443|-15708|-49853
+Ranchos Rio Uru 6|o|5443|-15720|-49850
+Ranchos Rio Uru 7|o|5443|-15710|-49818
+São Raimundo|o|786|-3480|-42293
+Rasteira|o|948|-3859|-40232
+Fazenda Ramalhete|o|1060|-4917|-40470
+Raivosa|o|1504|-8930|-36179
+Rancho Estoril|o|3797|-21783|-47568
+Fazenda Rancho Frio|o|1704|-9038|-35652
+Raposa|o|910|-6945|-39072
+Vila São Rafael|o|2872|-19967|-42235
+Ranchada|o|515|-5054|-44451
+Assentamento Ramalhete|o|885|-6375|-41829
+Raso|o|2110|-11490|-38377
+Povoado São Raimundo|o|594|-4013|-45212
+Rancho Pontal|o|3396|-23214|-49220
+Ramal Km-15 - Estrada Guanabara|o|1896|-15533|-39451
+Ramal Saída na Via Bago|o|1896|-15455|-39505
+Ranchos Córrego da Invernada|o|2940|-18731|-50121
+Ranchos Córrego do Lopes|o|2940|-18998|-50380
+Ranchos Lagoa do Lago - Rio Crixás-Açu 2|o|5542|-13383|-50580
+Sítio Rajada|l|1219|-6422|-35734
+Lagoa do Ramo|o|2216|-11547|-38974
+Sítio Rasteira|o|1042|-5071|-37933
+Sítio Rasteira II|o|1042|-5065|-37933
+Rampa|o|2051|-13156|-39423
+Rafael|o|1597|-8152|-35964
+Ramada|o|1597|-8046|-35908
+Ranchos de Pescadores|l|3292|-22677|-48243
+Raiz|o|2622|-20598|-45262
+São Raimundo|o|1812|-10986|-37511
+Sítio Raimundo|o|1527|-7956|-37794
+Ramalhudo|o|2738|-15319|-42971
+Raso|o|1941|-11589|-38113
+Ramal de Bequimão|o|480|-2482|-44792
+Lagoa Rasa|o|1878|-12883|-42673
+Rancho do Vale|o|3673|-24597|-47796
+Raspador|o|474|-6570|-43074
+Raposa|o|915|-7169|-38842
+Ramal Itararanga|o|2011|-14646|-39393
+Ramal dos Cravos|o|2011|-14718|-39481
+São Raimundo do Jiquiri|o|517|-4850|-44949
+Sítio Lagoa Rasa|o|1301|-7370|-38440
+Ranchos Rio Araguaia|o|5345|-15966|-52280
+Raiz|o|581|-6431|-43891
+Ramada|o|1276|-7469|-36081
+Sítio Raspadinha|o|1330|-7209|-35664
+Raiz de Dentro|o|1474|-8427|-35445
+Ranchos Córrego Dantas|o|2824|-19527|-47088
+Ranchos Lago Azul|o|2824|-19167|-47186
+Ranchos Ribeirão Tamanduá|o|2824|-19445|-46963
+Ranchos Rio Galheiros|o|2824|-19458|-47179
+Ranchos Rio Quebra Anzol|o|2824|-19169|-47181
+Ranchos Rio Quebra Anzol 2|o|2824|-19171|-47202
+Ranchos Rio Quebra Anzol 3|o|2824|-19275|-46898
+Rancharia|o|2685|-21755|-43954
+Rapadura|o|2210|-13583|-42483
+São Raimundo|o|583|-6038|-43682
+Ramal do Abude|o|470|-3052|-44327
+Raposa|o|648|-5816|-46700
+São Raimundo|o|648|-6030|-46633
+Ranhetas|o|1040|-6288|-39171
+Ranchos Lagoa Rica|l|2251|-20977|-45506
+Fazenda Raso|o|1909|-10139|-38991
+Ramal dos Cocos|o|293|-3164|-52126
+Raposa|o|2025|-12632|-39767
+Ranchos Ilha Bela|o|3683|-20221|-47263
+Ranchos Águas Quentes|o|3683|-20226|-47275
+Fazenda Rancho Alegre|o|1705|-9386|-35821
+Rancho Novo|o|2979|-18620|-42753
+Rabujo|o|1871|-11680|-38704
+Ramal Mariana 2|o|67|-7690|-72808
+Ramal da Bananeira|o|67|-7757|-72852
+Ranchos Pier 99|o|2765|-19226|-47665
+Ramal da Fazenda Boa Vista - Santana|o|1884|-14992|-39235
+Ramal da Fazenda Federal|o|1884|-14992|-39235
+Ranchos Chico Guerra|o|2380|-18563|-49650
+Assentamento Raimundo Monterio|o|1791|-10085|-37719
+São Raimundo|o|619|-4709|-44572
+Rasgão|o|2710|-19266|-45232
+Ramal Dp Chaves|o|2169|-15374|-39058
+Ramalhete|o|895|-6765|-40278
+Ranchos Rio Uru / Córrego Mosquitos 1|o|5561|-15645|-49735
+Ranchos Rio Uru / Córrego Mosquitos 2|o|5561|-15645|-49740
+Ranchos Rio Uru / Ribeirão Curral Queimando|o|5561|-15608|-49700
+Ranchão|o|5561|-15581|-49618
+Fazenda São Raimundo|o|485|-4385|-44980
+Rampa|o|962|-4848|-38860
+Rancho|o|5365|-18618|-51072
+Ranchos Recanto do Lago|o|5365|-18426|-51208
+Rabo Seco|o|896|-3557|-40522
+São Raimundo|o|734|-10158|-44212
+Ranchos Águas do Bagagem|o|2846|-20154|-48659
+Ramadinha II|o|905|-4804|-40747
+Rancho Grande|o|2586|-19902|-44809
+Ramada da Quixabeira|o|1540|-7927|-37347
+Sítio Ramada|o|1322|-7427|-35759
+Ranchos Colorado|o|2479|-19985|-47830
+Raposa|o|5061|-29410|-49911
+Raposa|o|1997|-13443|-41185
+Lagoa do Rancho|o|2062|-12121|-40277
+Rancho Velho Chico|o|2817|-15779|-44673
+Ramada|o|4034|-26442|-51281
+Fazenda Rainha|o|3834|-21803|-46676
+Ranchos 3 R's|o|5379|-15457|-49689
+Rato|o|2563|-20547|-43066
+Sítio Ramos|o|1660|-9219|-36181
+Assentamento São Raimundo|o|875|-5010|-41885
+Ramalho|o|2312|-16924|-42417
+Sítio Rajada|o|1342|-7519|-37885
+Sítio Ramada|o|1342|-7478|-37812
+Rancharia|o|1635|-8183|-39386
+Ranchos Córrego das Cangas|o|5349|-14609|-50990
+Condomínio Rancho|o|2533|-19836|-44399
+Raspa Canela|o|860|-3769|-42416
+Rangel|o|1904|-11896|-39142
+Rancharia|o|5375|-17719|-47630
+Ramos|o|2274|-17711|-42265
+Rancho do Povo|o|975|-4748|-37829
+Ramos|o|2329|-20287|-44233
+Ranchos do Mateira|o|5500|-18886|-50470
+São Raimundo do Araguaí|o|176|-5664|-48287
+Rancho Fundo|o|3769|-21232|-49517
+Rancho Alegre|o|2596|-19462|-44520
+Ranchos Bairro do Cedro|o|3490|-22922|-50102
+Ranchos do Rio Pardo|o|3542|-20695|-48340
+Ramalho|o|1996|-13200|-40108
+Raiz|o|2649|-19181|-43902
+Lagoa do Rancho|o|1775|-10173|-37189
+Sítio Raposa|o|1247|-7666|-35987
+Ramalhete|o|722|-3473|-41874
+Ramada|o|1300|-7449|-36085
+Sítio Rancinho|o|1271|-7405|-38167
+Ramos|o|2895|-20976|-44272
+Ranchos Pratinha|o|2573|-18819|-49949
+Ranchos São Domingos|o|2573|-18814|-49955
+Ranchos Rio Vermelho - Bom Jardim do Cruzeiro|o|5371|-16690|-48892
+Raposa|o|2551|-14856|-43138
+Ramal Longuinópolis|o|3956|-24746|-53018
+São Raimundo|o|423|-5403|-47914
+Ranchos Rio São Francisco|o|5421|-18615|-50246
+Condomínio Ranchos Rifaina-Igarapava|o|3756|-19999|-47439
+Rancho Fundo|o|3756|-20023|-47453
+Raspador|o|696|-6924|-41357
+São Rafael|o|815|-7106|-41653
+Rancho Grande Família|o|2601|-18631|-49928
+Rancho da Vovó|o|2601|-18632|-49933
+Raiz|o|2864|-18764|-43990
+Ranchos Baía Blanca|o|2818|-19154|-47458
+Ranchos Baía Blanca 2|o|2818|-19151|-47450
+Ranchos Região Fundão|o|2818|-19224|-47405
+Ranchos da Região da Balsa|o|2818|-19142|-47469
+Vila São Raimundo|o|706|-6769|-42340
+Ranchos Rio dos Bois|o|5380|-18129|-50189
+Rancho do Padre|o|3909|-21065|-50099
+Ranchos no Rio Paraná|o|3782|-20096|-50978
+Ranchos Rio dos Pilões|o|5390|-16504|-50618
+Ranchos Fazenda Quebra Coco|o|2350|-18650|-49379
+Ranchos Fazenda São José I|o|2350|-18568|-49488
+Ranchos Fazenda São José II|o|2350|-18561|-49495
+Ranchos Fazenda São José III|o|2350|-18553|-49494
+Chácaras Rancho da Mata|o|2250|-20054|-48189
+Ranchos Morada Bela|o|2250|-20050|-48191
+Ranchos do Rio Pardo|o|3784|-21291|-47479

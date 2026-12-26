@@ -1,0 +1,619 @@
+Montanhão|b|3811|-23743|-46521|99075
+Mondubim|b|949|-3817|-38569|62440
+Monte das Oliveiras|b|111|-3005|-59995|54103
+Montese (Terra Firme)|b|169|-1455|-48451|46750
+Santa Mônica|b|3067|-18920|-48246|37665
+Montese|b|949|-3765|-38551|21794
+Santa Mônica|b|2309|-19826|-43976|21971
+Novo Mondubim|b|949|-3808|-38585|18537
+Monte Castelo|b|949|-3725|-38553|11267
+Monte Belo|b|3531|-23483|-46371|21005
+Mont’Serrat|b|4931|-30027|-51190|10357
+Moneró|b|3242|-22797|-43198|5723
+Monte Castelo|b|5122|-20427|-54608|11220
+Monjolo|b|3247|-22818|-42939|9949
+Monte castelo|b|882|-5106|-42796|9815
+Monte Cristo|b|4398|-27590|-48601|11219
+Santa Mônica|b|1957|-12266|-38935|10303
+Monte Líbano|b|3700|-22755|-47655|10953
+Monte Serrat|b|2162|-12927|-38514|5893
+Monteiro|b|1596|-8026|-34929|6738
+Monte Carmelo|b|3479|-23444|-46511|5911
+Jardim Montanhês|b|2309|-19906|-43982|4820
+Santa Mônica|b|2162|-12950|-38484|4677
+Monte Verde|b|4398|-27560|-48497|7525
+Monção|b|3871|-23017|-45561|9174
+Monsenhor Messias|b|2309|-19911|-43977|3964
+Vila Monteiro|b|3700|-22731|-47631|7047
+Monte Alegre|b|4362|-27000|-48662|10995
+Monte Castelo|b|1293|-7223|-35865|6750
+Santa Mônica|b|1501|-8031|-35005|9678
+Monte Castelo|b|2663|-21747|-43383|5839
+Monte|b|1575|-8005|-34851|6649
+Monte Castelo|b|1110|-5908|-35266|7236
+Monza|b|3990|-25355|-49191|7517
+Monjope|b|1539|-7859|-34920|8548
+Vila Monte Alegre|b|3677|-22775|-47168|8200
+Monte Santo|b|1293|-7212|-35899|5017
+Monte Azul|b|2309|-19816|-43892|2754
+Santa Mônica Popular|b|3173|-20363|-40311|4437
+Monte Castelo|b|1377|-7041|-37273|7514
+Montevidéu|b|3224|-22632|-43401|3303
+Monsuaba|b|3175|-23013|-44218|5611
+Jardim Monumento|b|3700|-22709|-47667|4003
+Monte Verde|b|3203|-22760|-42930|4713
+Jardim Monte Rei|b|4120|-23377|-51954|3509
+Jardim Monte Mor|b|3352|-22848|-48454|4921
+Monte Castelo|b|3266|-22521|-44090|3906
+Monjolo|b|4030|-25521|-54580|3503
+Santa Mônica|b|3125|-20619|-40460|4452
+Vila Santa Monica 1ª Seção|b|2309|-19818|-43994|1548
+Monte Cristo|b|2003|-14772|-39272|3598
+Montanha|b|4837|-29449|-51986|4374
+Santa Mônica|b|3173|-20365|-40308|2441
+Nossa Senhora Montserrat|b|817|-2916|-41725|3371
+Monte Líbano|b|5122|-20477|-54609|1710
+Santa Mônica|b|4451|-27799|-50373|3091
+Monte Mário|b|2304|-21224|-43803|3104
+Vila dos Montes|b|2558|-18904|-41970|2353
+Monte São José|b|2309|-19943|-43953|1013
+Monte Belo|b|3174|-20315|-40314|1919
+Monte Belo|b|3112|-20876|-41103|2292
+Monsenhor Francisco de Sá Barreto|b|989|-7245|-39265|1962
+Monte Cristo|b|3112|-20850|-41154|2279
+Monte Castelo|b|4385|-28667|-49410|2132
+Monte Castelo|b|4587|-28507|-49029|2556
+Jardim Monte Carlo|b|4120|-23411|-51960|1589
+Santa Mônica|b|4398|-27590|-48510|1372
+Monte Castelo|b|2044|-9431|-40491|1839
+Monte Verde|b|2315|-19980|-44172|1511
+Monte Pasqual|b|4768|-29220|-51317|2766
+Jardim Monte Líbano|b|3393|-21159|-48968|2230
+Cidade Monções e Subdivisões do L. 245A (Jardim Bela Vista)|b|4120|-23445|-51948|1355
+Jardim Monte Líbano|b|5309|-14635|-57512|2098
+Monte Serrat|b|3809|-23940|-46330|1324
+Alto Monte Cristo|b|3112|-20849|-41151|1707
+Monte Claro|b|5080|-28501|-50915|2277
+Monsenhor Mário Quintão|b|2304|-21225|-43788|1771
+Monte Alegre|b|1511|-8663|-35715|2853
+Monsenhor Otávio|b|992|-5150|-38088|2252
+Monte das Oliveiras|b|308|-50|-51152|1684
+Monte Castelo|b|131|-3350|-64715|1891
+Monte Verde|b|882|-4993|-42821|791
+Monte Sinai|b|2606|-20260|-43804|2070
+Monte Sião|b|85|-2983|-57579|2618
+Monte Castelo|b|1283|-6976|-34830|1767
+Monte Cristo|b|3182|-22559|-44169|1255
+Monte Alegre|b|999|-7373|-38770|1996
+Monte D'Ouro|b|3263|-22240|-43709|1671
+Monte Bérico|b|4701|-29133|-51243|841
+Monte Alegre|b|3700|-22700|-47587|828
+Monte Castelo|b|1060|-4840|-40338|2197
+Residencial Monjolo|b|2804|-18582|-46486|1080
+Monte Verde|b|4768|-29248|-51354|1425
+Vila Jardim Montanhês|b|2309|-19899|-43984|394
+Monsenhor Jonas|b|1556|-7863|-35595|1831
+Vila Monte|b|4959|-30255|-54926|1617
+Monte Verde|b|4969|-29730|-52414|947
+Residencial Montserrat|b|2315|-19949|-44246|610
+Monte Carlo|b|5158|-22269|-53353|1280
+Jardim Montevidéu|b|4385|-28691|-49455|742
+Monte Cabrão|b|3809|-23915|-46283|593
+Monte Azul|b|1060|-4838|-40316|1588
+Montese|b|3237|-22466|-44441|865
+Santa Mônica|b|3922|-25917|-53468|1681
+Santa Mônica|b|3115|-19516|-40637|850
+Monte Verde|b|5201|-16077|-57677|846
+Jardim Monte Alegre|b|1|-9892|-63051|768
+Monte Castelo|b|4601|-26893|-52391|952
+Monsenhor Assis|b|4978|-29174|-54848|974
+Jardim dos Monólitos|b|1039|-4952|-39008|786
+Monte Alegre|b|1039|-5014|-39028|756
+Jardim Monte Verde|b|3056|-21711|-45272|784
+Monsenhor Wolski|b|5006|-28420|-54962|1021
+Monsenhor Otalício|b|1051|-4035|-40862|854
+Monte Castelo|b|3175|-23003|-44293|479
+Santa Mônica|b|2626|-20060|-44561|562
+Loteamento Monte Verde|b|3870|-23337|-47846|520
+Monte Alegre|b|3056|-21691|-45258|612
+Monte Cristo|b|1|-9913|-63063|543
+Monte Carlo|b|4785|-27890|-52239|993
+Jardim Mônaco|b|3936|-24417|-53511|733
+Vila Santa Monica 2ª Seção|b|2309|-19813|-43995|166
+Monte Verde|b|4477|-28659|-49215|821
+Monte Valério|b|3888|-23451|-45105|466
+Santa Mônica|b|3121|-18356|-40832|770
+Monte Castelo|b|4252|-25819|-52723|913
+Monte Carlos|b|4378|-28597|-49313|750
+Montevidéu|b|935|-6597|-39063|638
+Santa Mônica|b|4401|-27019|-50931|544
+Monjolo|b|5296|-14842|-56432|690
+Monsenhor Holanda|b|1060|-4829|-40323|553
+Mondego|b|917|-4319|-38875|477
+Monte Alegre|b|5151|-22559|-55152|750
+Monte Alegre|b|4333|-26950|-49372|680
+Jardim Monte Verde II|b|3056|-21717|-45276|251
+Montanha|b|684|-7866|-45225|455
+Monte Belo|b|3263|-22257|-43715|251
+Montes Claros|b|5262|-14648|-52359|349
+Santa Mônica|b|2287|-19571|-46953|195
+Santa Mônica|b|5262|-14669|-52356|253
+Jardim D' Monet|b|4120|-23358|-52014|91
+Monsenhor Francisco Ferreira de Moraes|b|971|-4320|-40710|183
+Monte Belo|b|4377|-27114|-52589|92
+Montese II|b|3237|-22465|-44438|86
+Residencial Monte Verde|b|2630|-18972|-49487|57
+Monte Verde de Minas|d|2663|-21918|-43518
+Jardim Monte Sião e Sinai|b|4120|-23377|-51975
+Monte Bonito|d|4916|-31631|-52436
+Monte Gordo|d|1897|-12647|-38079
+Novo Mondubim|b|994|-3853|-38555
+Montalvão|d|3731|-22054|-51347
+Monte Branco|d|2039|-13843|-40371
+Monte Alverne|d|941|-7123|-39523
+Monte Alverne|d|4969|-29566|-52335
+Monguba|d|1018|-3929|-38610
+Montenebo|d|940|-5433|-40855
+Monte Alegre|d|924|-4445|-39387
+Monsenhor Horta|d|2704|-20344|-43295
+Monte Coelhos|d|1824|-10983|-38164
+Monte Real|d|4245|-23231|-50140
+Monte Senir|d|3108|-18837|-40781
+Monte Sinai|d|3108|-18588|-40889
+Monte Alegre|d|3244|-21468|-42037
+Monte Recôncavo|d|2183|-12645|-38619
+Monte Pio|d|3114|-20603|-41138
+Monte Alto|d|5494|-15613|-48217
+Monte Dourado|d|157|-866|-52535
+Monte Sion|d|1025|-6262|-40733
+Monsenhor João Alexandre|d|2426|-20365|-44687
+Monumento|d|3231|-22718|-43848
+Monte Alegre do Maú|d|218|-885|-47799
+Monte Verde|d|2357|-22856|-46029
+Monte Castelo|d|923|-6902|-40421
+Monsarás|d|256|-937|-48569
+Montese|d|5142|-22035|-54745
+Monjolinho|d|4154|-24362|-50880
+Monte Sinai|d|968|-5455|-40499
+Monjolinho de Minas|d|2672|-18777|-46257
+Monte Alegre|d|915|-7007|-38752
+Montevidéo|d|1301|-7353|-38414
+Monte Orebe|d|1521|-8337|-40796
+Monte Verde|d|3188|-21470|-41910
+Monte Grave|d|1002|-5733|-39245
+Monte Castelo|d|937|-4813|-39306
+Monnerat|d|3198|-22079|-42406
+Monte Celeste|d|2960|-20892|-42882
+Monte Castelo|d|4903|-30314|-52364
+Monte Verde Paulista|d|3372|-20844|-48790
+Monte Belo de Carbonita|d|2390|-17513|-42889
+Monte Cruzeiro|d|1949|-12884|-39485
+Monte Carmelo do Rio Novo|d|3102|-19069|-40969
+Monte Rei|d|2666|-14487|-44217
+Monsenhor Isidro|d|2627|-20610|-43636
+Monte Castelo D'Oeste|d|5228|-15811|-58342
+Monte Belo|d|5028|-27607|-53990
+Montes Carpatos|d|4980|-28495|-51957
+Comunidade Monte Sinai|p|111|-2735|-60572
+Monte Sinai|p|216|-5696|-49120
+Condomínio Monte Verde|n|5569|-15807|-48217
+Condomínio Montes Claros|n|5569|-15901|-48007
+Condomínio Santa Mônica|n|5569|-15990|-47825
+Montevidéo|p|508|-4505|-43900
+Comunidade Monte Sinai|p|102|-3076|-59329
+Jardim Monte Belo|n|3375|-22760|-46982
+Montevidéu|p|1602|-7832|-39059
+Montividel|p|922|-2957|-41039
+Monte Alegre|p|1953|-10409|-38852
+Monte Alegre II|p|292|-1325|-46515
+Vila Monterrey|n|3824|-23226|-45794
+Montanha|p|673|-5096|-42510
+Monte Castelo|p|5449|-15542|-49480
+Comunidade Monte Sinai|p|80|-3598|-59519
+Monte Oliveira|p|2060|-13684|-41936
+Monteiro|p|2060|-13727|-41979
+Monte Alegre|p|509|-4143|-43162
+Montesclarinhos|p|2905|-15970|-42142
+Condomínio Fazenda Monte Alegre|n|2663|-21779|-43269
+Monte Alegre|p|2040|-9914|-38172
+Montevidéu 1|p|1488|-7708|-35436
+Comunidade Monte Verde|p|86|-8685|-67405
+Monte Alegre|p|657|-1628|-45605
+Monte Carlo/Estância São Paulo / Estância São Carlos|n|3823|-20794|-49275
+Assentamento Residencial Monte Cristo|n|138|2876|-60711
+Mônica|p|2088|-11320|-40968
+Santa Mônica|p|2088|-11313|-40961
+Monte Alegre|p|1233|-5129|-35606
+Residencial Monterey Ville|n|3610|-23417|-46230
+Lagoa do Monteiro|p|943|-2916|-40374
+Monte de Ouro|p|269|-1765|-47769
+Monte Alegre|p|513|-1765|-44792
+Residencial Montes Claros|n|2743|-16789|-43887
+Monte Alto|q|2743|-16477|-43834
+Monte Sinai|p|159|-1012|-49549
+Monjolinho|p|2860|-19558|-49254
+Montinho|p|2001|-16838|-39490
+Monte Alegre|p|1014|-5658|-40732
+Monte Alegre 2|p|1014|-5650|-40735
+Monte Alegre dos Cardoso|p|2173|-11338|-44940
+Montevidéu|p|466|-4882|-45630
+Mont-Serrat|p|928|-6940|-39278
+Monte Cruzeiro|p|2144|-10958|-39101
+Jardim Monte Carlo/Recanto Fortuna|n|3452|-20486|-47366
+Vila Monte Verde/Parque do Mirante|n|3452|-20472|-47349
+Monte Alegre|p|2106|-11269|-38536
+Monte Negro|p|990|-6560|-39640
+Chácara Monte Verde|n|3570|-22684|-47382
+Condomínio Santa Mônica|n|3570|-22708|-47470
+Monte Alegre|p|1616|-8403|-35904
+Condomínio Monte Athos|n|3813|-21968|-47928
+Condomínio Monte Berlim|n|3813|-21968|-47928
+Monte Negro|p|1955|-10556|-38229
+Monte Pio|p|947|-6991|-39496
+Bairro Monte Verde|n|3285|-22686|-47236
+Monte Carmelo|p|1063|-3825|-39614
+Fazenda Santa Mônica|p|3763|-22503|-52875
+Monte Alegre|p|267|-759|-48101
+Bairro Monjolada|p|3467|-24183|-48593
+Monte Alegre|p|1671|-8970|-35813
+Monte Alegre|p|2181|-13610|-44101
+Monte Santo|p|876|-7847|-40645
+Monsenhor Bastos|p|2050|-14094|-42304
+Monte Alegre|p|3205|-21374|-41644
+Monte Alegre|p|576|-2629|-45755
+de Monte Alegre|q|3112|-20732|-41269
+Montevidéo|p|528|-5402|-43880
+Fazenda Monte Cristo|i|1990|-14982|-39106
+Monteiro|q|653|-5229|-43079
+Monte Alverne|p|901|-3876|-39380
+Monte Belo|p|3129|-20749|-40851
+Chácaras Monte Verde|n|3539|-23368|-47265
+Monte|p|1859|-10680|-38579
+Sítio Monte Alegre|p|1122|-5392|-37485
+Jardim Monte Santo|n|3522|-23588|-47981
+Monte|p|716|-4524|-41882
+Monte Lírio|p|464|-3040|-45641
+Monguba|i|978|-3182|-39431
+Monte Belo|p|2038|-11644|-37515
+Jardim Monte Verde|n|3534|-22997|-46803
+Montabarri|q|508|-4281|-43485
+Monte Cristo|q|508|-4677|-44131
+Monte Betel|i|119|-3151|-56856
+Monte Carmelo|i|119|-3187|-56845
+Comunidade Monte Horebe|i|119|-3104|-56826
+Monte Alto|n|3370|-23321|-46848
+Jardim Mon Chateau|n|3587|-23304|-46498
+Jardim da Montanha|n|3587|-23406|-46624
+Mont Blanc|n|3587|-23284|-46609
+Monjolo|q|5201|-15802|-57114
+Monte Pio|q|593|-2370|-45008
+Monte Nebo|n|940|-5434|-40854
+Monte Castelo|p|641|-5159|-45004
+Monte Alegre Ii|q|2196|-10443|-40192
+Residencial Montes Claros|n|3540|-23187|-47075
+Monte Sinai|i|129|-4172|-69611
+Comunidade Monte Sinai|i|129|-4232|-69860
+Monte Alto 1|q|2641|-15717|-43324
+Monte Alegre|i|1716|-9358|-36622
+Monte Sião|i|93|-4430|-63168
+Monte Sião II|i|93|-4444|-63172
+Monte das Oliveiras|q|234|-1298|-55990
+Residencial Monterrey|n|3622|-22919|-47256
+Monte Ararate|i|114|-3933|-57142
+Monte Carmelo|i|114|-3666|-57438
+Monte Horebe|i|114|-3749|-57246
+Monte Salém|i|114|-3874|-57154
+Monte Sinai|i|114|-3853|-57170
+Monte da Benção|i|114|-3904|-57152
+Comunidade Monte Salem|i|114|-3516|-57629
+Monte Alegre|q|153|-1546|-48313
+Monte Santo|p|751|-6700|-42702
+Monge Belo|q|541|-3230|-44438
+Monte Alegre|q|541|-3459|-44254
+Monte Alegre 1|q|541|-3427|-44250
+Monte Lindo|q|541|-3449|-44557
+Monte Alegre|p|273|-898|-47944
+Residencial Monte Castelo|n|3409|-22626|-47179
+Monte Castelo|p|2546|-16885|-40760
+Monte Sião|i|112|-5824|-61619
+Montes Claros|i|112|-6027|-61891
+Comunidade Monte Cristo|i|125|80|-67369
+Monte Sinai|i|125|742|-67514
+Monjolinho|l|5569|-15854|-48195
+Mondongo|q|232|-2026|-55600
+Monterrey|n|3575|-23086|-46882
+Condomínio Monte Clair|n|3790|-23256|-46234
+Monte Negro|n|3790|-23304|-46183
+Monjolo|n|4981|-29765|-50517
+Monjolo|q|5005|-31194|-52351
+Montevidinha|q|2170|-13321|-44421
+Monjolinho|n|3527|-21480|-48842
+Monge Belo|q|616|-3146|-44332
+Monte Alegre|i|460|-5494|-46692
+Monte Dourado|i|2139|-17006|-39375
+Monte Santo|i|126|-3470|-68990
+Monte Sinai do Camatiã|i|126|-3695|-69274
+Monte Verde do Jandiatuba|i|126|-3559|-68846
+Monte Moriá|i|82|-3463|-56909
+Monte Cristo|q|589|-3259|-45130
+Monte Cristo|q|513|-1827|-44882
+Monte Sankhya|n|3842|-22613|-46744
+Monte Judeia|i|124|-3080|-68965
+Monte Tabor|i|124|-2891|-68368
+Monte das Oliveiras|i|124|-2970|-68229
+Vila Monte Sião|i|124|-2960|-69142
+Monte Pascoal|n|2001|-16721|-39437
+Monte Carlos|i|97|-2583|-65713
+Monte Muriá|i|97|-2234|-66884
+Monte Orebe|i|116|-3750|-58843
+Monte Alegre|i|210|-6362|-57775
+Monte Sinai|i|210|-6412|-57998
+Monge Belo|q|461|-3230|-44452
+Monte-Mor|i|1405|-6793|-35068
+Monte Alegre|q|536|-2595|-43907
+Monte Cristal|i|146|4013|-60587
+Condomínio Monte Belo|n|3803|-22596|-46942
+Monte Cristo|i|0|-12123|-62584
+Monte Carlo|n|3466|-20788|-49273
+Monte Cristo|q|563|-3085|-44969
+Monte Verde|n|2634|-19482|-43920
+Vila Mônica|n|2487|-20616|-42230
+Monte Moria|i|130|-5643|-63174
+Monte Sinai|i|92|-3357|-59318
+Monte Palmas|q|480|-2441|-44853
+Monte Alegre|q|480|-2481|-44859
+Monte Aires|q|643|-2881|-44967
+Monte Alegre|i|164|-3608|-56829
+Monte Alegre|n|1970|-16456|-39989
+Vila de Monte Alegre|q|1894|-13612|-38920
+Monte Sião|i|89|-6734|-64608
+Monte Alegre III|a|3303|-21592|-48246
+Monte Cristo|q|636|-4349|-44654
+Monte Real|q|602|-2427|-45321
+Monopi|i|81|1150|-64811
+Montanha|i|544|-5390|-45649
+Monte Moriah|i|544|-5536|-45601
+Monte Sinai|i|145|4007|-60052
+Monte Sião|i|145|3860|-59837
+Monte Moria 1|i|150|4666|-60216
+Monte Moriá 2|i|150|4669|-60226
+Monte Pacoal/Serra Verde|i|5202|-14573|-53047
+Monjolinho - Chácara Shalon|o|5569|-15856|-48202
+Monjolo - Recanto das Emas.|o|5569|-15924|-48082
+Monjolinhos|n|2710|-19511|-45110
+Mondego|q|569|-2092|-44751
+Monsenhor Amantino|q|2903|-18659|-43073
+Condomínio A Montanha|n|3624|-22920|-46768
+Monte Alegre|i|123|-490|-64998
+Monjolinho|i|4146|-25340|-52657
+Monte Alegre|q|468|-2838|-44073
+Condomínio Monte Carlo / Água Viva|n|4026|-23676|-52124
+Monte Valeriano|a|501|-5305|-43718
+Monte Castelo|n|1600|-8233|-35671
+Monteiro|q|1890|-11141|-40446
+Monteiro, Bom Jardim e Pau Seco|q|1890|-11095|-40436
+Monte Alegre|q|534|-2211|-44665
+Mondego|q|534|-2129|-44600
+Monte Azul|n|2045|-16712|-40209
+Fazenda Monte Alegre|i|2119|-15507|-39730
+Assentamento Monte Branco|l|3700|-22819|-47796
+Monte Sião|i|444|-9636|-48110
+Montes Belos|i|444|-9496|-48270
+Monte Alegre|n|4584|-28617|-49180
+Monjolinho|n|2591|-22326|-46307
+Monte Alegre|n|4638|-27582|-52475
+Monte Sião|i|68|-9171|-70198
+Monte Carmo|q|503|-2284|-44859
+Monte Cristo|q|503|-2282|-44892
+Monte Casero|q|503|-2313|-44905
+Vila Jardim Monte Carlo|n|4012|-23525|-52201
+Monipa|i|5186|-11697|-51466
+Monte Alegre|q|3083|-17501|-42621
+Montes Claros|q|886|-9351|-42866
+Santa Mônica|o|882|-4954|-42763
+Comunidade Monte Sinai|o|5219|-15517|-56021
+Monte|a|108|-8750|-66706
+Vila Monte Sinai|a|290|-3797|-53910
+Monte Alegre|n|5081|-29953|-52032
+Monte Grande|o|2663|-21858|-43510
+Monte Alegre|l|941|-7204|-39411
+Monte das Oliveiras|o|303|170|-51217
+Mongibura|a|1698|-8926|-35273
+Sítio Monte Alegre|o|1293|-7201|-36056
+Monte Sião|o|2743|-16958|-43991
+Monte Branco|o|2239|-14808|-40957
+Monte das Oliveiras|o|2239|-15429|-40983
+Monsenhor Luigi Pescarmona|a|1244|-7008|-35570
+Monjolinho|o|3871|-23060|-45461
+Chácaras Santa Mônica|o|2490|-20081|-44933
+Monte Videu|o|3203|-22839|-42797
+Monte Sinai|l|212|-2418|-56178
+Monte Alegre|a|1236|-5593|-37438
+Lagoa Monsaraz|o|3139|-19539|-39766
+Fazenda Monte Alegre|o|817|-3064|-41828
+Condomínio Monteville|o|2445|-20622|-43771
+Monte Alegre 1|o|941|-7201|-39412
+Monte Alegre|o|978|-3579|-39686
+Residencial Parque Monterrey|o|3929|-23426|-51481
+Montes Claros|o|2604|-19547|-43501
+Monte Alto|a|5233|-12178|-56779
+Monjolinho|o|2513|-19788|-44347
+Montes Claros|o|593|-2350|-45103
+Montividéu|o|475|-5326|-45184
+Lagoa do Monte|o|1483|-8264|-36422
+Monte Alegre|a|2646|-17129|-42245
+Condomínio Monjolinho|o|2259|-21373|-45849
+Sítio Monteiro Cariri|o|913|-7276|-39357
+Monte Santo|a|1658|-9851|-37180
+Monte Alegre|o|940|-5427|-40807
+Fazenda Monte Blanco|o|3335|-20987|-48593
+Condomínio Monte Serrat|o|3492|-23769|-47108
+Fazenda Monte Sião|l|2737|-18743|-48886
+Monte Alto 2|o|2641|-15729|-43326
+Monte Tabor|u|306|495|-51131
+Monteiro|o|893|-2821|-40178
+Monte Vídeo|o|830|-4483|-41826
+Comunidade Monte Sinai|o|114|-3609|-58128
+Sítio Monte Alegre|o|1602|-8033|-39103
+Sítio Montevidéu 1|o|1602|-7827|-39048
+Sítio Montevidéu 2|o|1602|-7827|-39054
+Assentamento Monte Moria|o|1062|-5659|-40121
+Monte Horebe|o|153|-1838|-48325
+Monte Cristo|o|541|-3367|-44085
+Santa Mônica|o|512|-4242|-44276
+Monte Alegre 1|a|3625|-21559|-48225
+Monte Alegre 4|a|3625|-21575|-48190
+Monte Alegre II|a|3625|-21599|-48198
+Comunidade Monte Muriá|o|232|-1654|-55673
+Comunidade Monte Moriá|o|212|-2364|-56219
+Comunidade Nova Monte Sinai|o|212|-2342|-56289
+Fazenda Monte Alto|o|2569|-21236|-46668
+Fazenda Monte Alegre|o|3386|-22926|-47405
+Monte Castelo|o|883|-4746|-42857
+Monte Alegre|a|394|-10414|-49024
+Monte Sinai|l|2351|-19356|-44354
+Montenegro|o|4981|-29863|-50437
+Monte Alegre (BR-393)|o|3244|-21454|-42013
+Monte Belo|o|509|-4366|-43008
+Monte Belo|o|2938|-22292|-45566
+Monte Alegre|o|1027|-5508|-39827
+Monte Socorro|o|1027|-5555|-39605
+Monte Alto|o|3899|-21815|-46866
+Monte Alegre|o|1073|-6885|-39446
+Monte Alegre I|o|1073|-6884|-39444
+Monteiro de Cima|o|1908|-10774|-39586
+Monte Alegre|o|1488|-7750|-35590
+Montevidéu 2|o|1488|-7712|-35445
+Montevidéu – Espada|o|1488|-7715|-35451
+Monte Alegre|o|2981|-20098|-44261
+Monte Alegre|o|1991|-11722|-38367
+Monte Alegre 2|o|1991|-11763|-38503
+Monte Azul|o|2088|-10857|-41458
+Montevideo|o|2088|-11580|-40920
+Monte Alegre|o|1962|-13846|-39453
+Monte Alegre|o|1392|-6774|-37747
+Sítio Monte Sombrio|o|1523|-7543|-39705
+Monteiros|o|943|-2930|-40385
+Monteiros I|o|943|-2926|-40381
+Fazenda Mont'Alverne|o|3418|-22001|-47685
+Monte|o|1299|-6238|-37709
+Monjolinho|o|2426|-20393|-44710
+Fazenda Santa Mônica|o|1740|-9252|-35589
+Comunidade Monte Carmelo|o|90|-5735|-67774
+Monte Alegre|o|2117|-12548|-42891
+Mone|o|2074|-13858|-40526
+Sítio Montanha|o|986|-7681|-39191
+Condomínio Monte Verde|o|2946|-20066|-45292
+Montevidéu|o|2946|-20057|-45358
+Monte Verde|o|570|-3499|-45303
+Comunidade Monte Cristo|o|97|-2314|-66279
+Comunidade Monte Orebe|o|97|-2464|-66199
+Comunidade Monte Horebe|o|116|-3778|-58825
+Comunidade Monte das Oliveira|o|116|-3704|-58811
+Comunidade Monte das Oliveiras|o|116|-3601|-58279
+Sítio Monte|o|928|-7028|-39316
+Sítio Monte I|o|928|-7028|-39319
+Monte Alegre|o|689|-4050|-42227
+Monteiro 1|o|1633|-7803|-36108
+Monteiro 2|o|1633|-7815|-36101
+Comunidade Monte Avante|o|118|-5392|-60404
+Monte Videl|o|588|-3105|-45415
+Monte Verde|o|2514|-20649|-41826
+Monjolinho|o|5106|-20827|-55665
+Condomínio Monte Verde|o|2397|-20172|-44771
+Monte Santo|o|2397|-20233|-44643
+Monte Bérico|o|5087|-28999|-51559
+Monte Gordo Baixo|o|1931|-11756|-37627
+Monte Alegre|o|910|-6915|-38809
+Fazenda Santa Mônica|o|2971|-16005|-43748
+Monte Sinai|o|304|-747|-51703
+Assentamento Monte Alegre|o|542|-4052|-47077
+Monjolo|o|3417|-23101|-44882
+Assentamento Monte Orebe|o|861|-8335|-42365
+Monte Orebe|o|861|-8322|-42346
+Montevidéu|o|1245|-7040|-35755
+Assentamento Monte Sinai|l|4310|-23815|-53594
+Monjolinho|o|2414|-21957|-44915
+Comunidade Monte Muriá|o|130|-5884|-64936
+Monteiro|o|1038|-5720|-40704
+Monteiro I|o|1038|-5722|-40702
+Monte Belo|o|906|-7154|-40120
+Monteiro|o|2100|-10813|-39576
+Bairro do Mono|o|3603|-24041|-47226
+Sítio Montepio|o|947|-6996|-39499
+Sítio Montepio I|o|947|-6996|-39501
+Santa Mônica|o|5179|-20662|-54884
+Monte Horebe|o|96|-7305|-69604
+Monde dos Cabrais 1|o|1502|-8339|-35774
+Monde dos Cabrais 2|o|1502|-8334|-35775
+Monde dos Cabrais 3|o|1502|-8330|-35774
+Monjolinho|o|5324|-16152|-48793
+Monte Alegre|o|1006|-4919|-40143
+Fazenda Monte Cristo|o|2695|-17823|-42093
+Monte das Oliveiras|o|648|-5805|-46532
+Monte Alegre|o|1928|-12819|-39166
+Monte Santo 2|o|1791|-10097|-37788
+Monte Belo|o|1002|-5699|-39235
+Monte Belo I|o|1002|-5698|-39242
+Monte Alto|o|2625|-20780|-46746
+Monte Alegre|o|1651|-9684|-36251
+Monte Alegre|o|540|-5044|-45605
+Fazenda Monte Verde|o|2396|-21983|-45171
+Fazenda Montani|o|684|-8022|-44904
+Monteiros|o|2562|-20787|-45756
+Monte Alto|o|2041|-13350|-39604
+Monjolinho|o|2623|-22794|-46223
+Montado 1|o|1510|-7770|-35748
+Montado 2|o|1510|-7764|-35755
+Montado 3|o|1510|-7762|-35753
+Montado 4|o|1510|-7771|-35753
+Montado 5|o|1510|-7761|-35747
+Montado de Baixo 1|o|1510|-7772|-35736
+Montado de Baixo 2|o|1510|-7769|-35743
+Monjolos|o|2466|-20767|-45477
+Monte Seco|o|3127|-19777|-40371
+Sítio Monguba|o|1019|-4243|-38906
+Monte Alegre|o|1540|-7774|-37243
+Monteiros|o|2395|-20621|-44953
+Monte Alegre|o|1773|-10049|-37102
+Monte|o|1054|-3600|-39298
+Monte Orebe|o|796|-5686|-42642
+Monjolos|o|3092|-18813|-42658
+Monoel Bravo|o|493|-2857|-44733
+Monte Claro|o|1022|-4130|-38819
+Monte Líbano|o|944|-5831|-39284
+Monte Alegre|o|3689|-23183|-47965
+Monte Belo|o|2933|-22118|-46252
+Santa Mônica|o|2758|-21284|-44632
+Fazenda Monte Carlo|o|48|-10093|-62096
+Monteiro|o|2477|-22506|-45311
+Santa Montanha|o|2572|-20964|-42645
+Monteiro|o|1287|-7220|-37124
+Monteiro 2|o|1287|-7227|-37127
+Montes Claros|o|704|-5297|-41095
+Monumento do Guido|o|2570|-21221|-42800
+Monte Belo|o|700|-4542|-42051
+Lagoa do Monte|o|1797|-10052|-36969
+Monte Sinai|o|2992|-20678|-42759
+Fazenda Monte Alto|o|2047|-15226|-39496
+Monteiros|o|2957|-20626|-44953
+Monte Alegre|o|2989|-18172|-42689
+Sítio Montadas|o|1363|-7092|-35977
+Monte Horeb|o|2661|-19738|-43550
+Montes Claros|o|679|-6109|-41918
+Sítio Monte Alegre|o|1500|-8040|-38072
+Monte Azul|o|775|-5130|-41717
+Monteiros|o|2375|-20533|-41953
+Monte Pio|o|2895|-20988|-44464
+Monte Alegre|o|782|-5526|-42673
+Monte Douro|o|1657|-9596|-36476
+Monte Alegre|o|1780|-10063|-37104
+Monte Alegre|o|1343|-6619|-37819
+Monte Alegre|o|2881|-21167|-45127
+Monteirópolis|o|374|-12939|-48572
+Monte Belo|o|2257|-22187|-46664
+Sítio Montanhas|o|1415|-6433|-38473
+Monte Alegre|o|824|-8093|-42224
+Vila da Monsanto|o|2350|-18617|-49438
+Montes Carpatos (Sede de Distrito)|o|4980|-28495|-51958
+Monjolos|o|2798|-19360|-43141

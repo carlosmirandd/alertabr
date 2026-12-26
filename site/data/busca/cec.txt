@@ -1,0 +1,54 @@
+Cecap|b|3560|-23143|-46926|18153
+Cecília|b|5090|-30071|-51094|21198
+Cecap|b|3479|-23455|-46496|10002
+Santa Cecília|b|4931|-30041|-51203|4640
+Santa Cecília|b|3066|-19823|-47910|6597
+Santa Cecília|b|2309|-20002|-44034|3143
+CECAP|b|3700|-22772|-47597|5414
+Santa Cecília|b|2663|-21782|-43353|3779
+Santa Cecília|b|1798|-10890|-37124|5113
+Santa Cecília|b|3700|-22725|-47618|3845
+Novo Santa Cecília|b|2309|-20005|-44017|2061
+Vila Santa Cecília|b|3266|-22516|-44110|3445
+Santa Cecilia|b|3113|-20332|-40396|2806
+Santa Cecília|b|3260|-22442|-42973|2771
+Santa Cecília|b|2304|-21223|-43792|1922
+Santa Cecília|b|3174|-20302|-40320|1311
+Santa Cecília|b|3677|-22764|-47158|1454
+Vila Santa Cecília|b|3237|-22468|-44460|1312
+Santa Cecília|b|3049|-19585|-42652|1448
+Sta. Cecília|b|3112|-20840|-41109|944
+Santa Cecília|b|3181|-22484|-43854|1186
+Santa Cecília|b|1377|-7058|-37277|1116
+Santa Cecília|b|3162|-19021|-40538|1632
+Santa Cecília|b|5508|-17293|-48273|1497
+Santa Cecilia|b|1136|-6380|-37343|1316
+Santa Cecília|b|3609|-21458|-47002|664
+Cecap|b|3609|-21460|-47011|635
+Cecília Alves Bezerra|b|908|-6316|-40162|649
+Cecap (Conjunto Habitacional José A. Borelli)|b|3393|-21157|-48975|213
+Santa Cecília|b|3115|-19535|-40626|205
+Cecap|b|3870|-23342|-47839|120
+Santa Cecília|d|3829|-23539|-46649
+Assentamento Ceci Cunha|p|1652|-9696|-36725
+Jardim Santa Cecília I|n|3824|-23223|-45801
+Jardim Santa Cecília II|n|3824|-23228|-45816
+Fazenda Santa Cecília|p|1023|-3525|-39078
+Santa Cecília|n|66|-10016|-67717
+Santa Cecília|p|572|-2789|-43711
+Santa Cecília|q|151|-1706|-48630
+Santa Cecília|n|2513|-19775|-44159
+Jardim Cecília|n|3971|-25381|-49365
+Santa Cecília|n|140|2800|-66628
+Nova Santa Cecília|i|145|3843|-59786
+Santa Cecilia|i|150|4425|-60177
+Santa Cecília|o|3525|-22500|-46832
+Santa Cecília|o|966|-6437|-38915
+Santa Cecilia|o|3822|-21654|-46939
+Santa Cecilia|o|2134|-14464|-40221
+Fazenda Santa Cecília|o|3819|-20518|-47973
+Cecília de Cima|l|1408|-7730|-35892
+Condomínio Santa Cecília|o|3630|-23190|-46397
+Santa Cecília|o|440|-12547|-46411
+Fazenda Santa Cecilia|o|3337|-23129|-49520
+Santa Cecília|o|736|-5613|-42783

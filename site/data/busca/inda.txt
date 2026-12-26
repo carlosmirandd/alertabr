@@ -1,0 +1,27 @@
+Indaiá|b|2309|-19866|-43953|2891
+Indaiá|b|3338|-23808|-46052|5707
+Jardim Residencial Indaiá|b|3789|-22451|-47547|2556
+Jardim Indaiá|b|3434|-23633|-46869|1044
+Jardim Indaiá I e Indaiá II|b|4120|-23409|-51967|816
+Residencial Indaiá|b|3352|-22938|-48467|186
+Indápolis|d|5134|-22207|-54652
+Indaiá do Sul|d|5124|-18993|-52368
+Indaí|d|2093|-12016|-40555
+Indaiá do Aguapeí|d|3450|-21410|-51157
+Indaianópolis|p|5480|-14271|-48563
+Indaiá ou Palmeiras|p|2242|-13717|-39558
+Indaiá|p|2726|-17324|-42326
+Indaiatuba|p|3358|-23666|-48750
+Indaial|p|4409|-28388|-48951
+Indaiá|p|3117|-20318|-41222
+Indaiatuba|p|3328|-24876|-48543
+Indaiá|p|2771|-15985|-42391
+Fazenda Indaiá|n|5480|-14238|-48552
+Indaiá|q|2276|-19458|-43052
+Indaiaúba|o|3499|-23909|-45301
+Indaiá de Baixo|o|2726|-17330|-42326
+Indaiá|o|2765|-19110|-47706
+Indaial de Cima|o|4409|-28368|-48944
+Indaiá|o|2454|-18680|-42354
+Indaiá de Cima|o|2746|-18562|-45453
+Indaiá|o|2809|-17476|-41170

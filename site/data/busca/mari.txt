@@ -1,0 +1,76 @@
+Mário Quintana|b|4931|-30035|-51102|44068
+Santa Maria|b|1754|-10998|-37108|36114
+Santa Maria|b|3654|-23578|-46812|29184
+Santa Maria|b|882|-4990|-42840|21923
+Parque Santa Maria|b|949|-3851|-38500|14420
+Maringá|b|3183|-22709|-43362|18337
+Maria Aparecida Pedrossian|b|5122|-20482|-54540|14495
+Maria da Graça|b|3242|-22883|-43264|7209
+Maria Paula|b|3247|-22876|-43017|12910
+Mário Dedini|b|3700|-22670|-47663|16542
+Maringá|b|3560|-23224|-46885|14714
+Maria Goretti|b|2309|-19863|-43910|8201
+Santa Maria|b|3812|-23634|-46553|18173
+Santa Maria|b|3066|-19759|-47957|13206
+Santa Maria|b|2309|-19935|-44013|6360
+Maria Ortiz|b|3174|-20258|-40299|12538
+Maria Helena|b|2309|-19800|-43994|5606
+Marivan|b|1754|-10978|-37090|8014
+Santa Maria|b|3183|-22727|-43382|8154
+Vila Maria|b|2309|-19852|-43886|4665
+Santa Maria|b|3759|-22377|-47586|10628
+Santa Maria|b|3801|-23648|-46551|5871
+Nova Marituba|b|219|-1383|-48315|11084
+Maria Antonieta|b|4176|-25442|-49160|10598
+Jardim Marilândia|b|3173|-20358|-40348|6545
+Maria Paula|b|3222|-22882|-43033|6427
+MARIA AUXILIADORA|b|1509|-8272|-35999|6742
+Maria Virgínia|b|2309|-19869|-43934|3518
+Maria Paula II|b|3247|-22870|-43031|4819
+Santa Maria|b|3478|-23988|-46280|7192
+Mariano de Abreu|b|2309|-19896|-43891|3208
+Santa Maria|b|3809|-23941|-46369|5795
+Marimbá|b|2315|-19921|-44278|5711
+Maria Tereza|b|3223|-22215|-42517|7432
+Mariquinhas|b|2309|-19814|-43940|2858
+Mário Andreazza|b|1267|-7143|-34927|8822
+Maria Luíza|b|3980|-24973|-53448|5179
+Santa Maria|b|4377|-27110|-52602|5448
+Santa Maria Goretti|b|4931|-30006|-51175|3035
+Alto Santa Maria|b|817|-2946|-41744|5886
+Maringá|b|2044|-9416|-40514|4863
+Maria Goretti|b|4377|-27100|-52603|4602
+Vila Maria|b|1716|-9422|-36645|7095
+Santa Marina|b|3726|-24009|-46492|3708
+Santa Maria|b|182|-2254|-49511|5132
+Maristela|b|5180|-20794|-51735|5014
+Vila Maria|b|3182|-22517|-44202|4492
+Marianga|b|1778|-10701|-37419|5235
+Maria Auxiliadora|b|1590|-9388|-40495|3185
+Jardim Mariana|b|5219|-15577|-56114|2551
+Conjunto Santa Maria|b|2309|-19952|-43958|1507
+Santa Maria|b|3049|-19546|-42623|4591
+Maria Goretti|b|4648|-29158|-51526|3875
+Morro Santa Maria|b|3809|-23938|-46358|2501
+Santa Maria|b|281|-2941|-48959|4533
+Marilândia|b|2309|-19997|-44048|1297
+Jardim Maringá|b|5306|-11858|-55521|2944
+Jardim Maria de Queiroz|b|3191|-21754|-41336|2192
+Maria Pinheiro|b|2003|-14811|-39264|3062
+Vila Mariana|b|2558|-18858|-41958|2729
+do Mari|i|86|-8561|-67563
+Mari Mari 1|i|97|-2419|-67182
+Mari Mari 2|i|97|-2474|-66970
+Mari Mari 3|i|97|-2372|-66996
+Mari Mari 4|i|97|-2308|-67037
+Mari-Mari|i|97|-2368|-67178
+Mari|q|304|-277|-51634
+Mari|q|2114|-13980|-43348
+Mari Mari|i|132|-2497|-67345
+Lagoa do Mari|o|2198|-10066|-41628
+Sítio Mari 2|o|1496|-8382|-39317
+Sítio Mari 3|o|1496|-8369|-39312
+Mari 1|o|1528|-8557|-38246
+Fazenda Mari|o|2143|-11110|-39541
+Lagoa do Mari|o|2143|-10840|-39625
+Sítio Mari Preto|o|1383|-6536|-36243

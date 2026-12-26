@@ -1,0 +1,29 @@
+Testo Salto|b|4347|-26853|-49156|8824
+Tessele Junior|b|5244|-13045|-55922|7721
+Teso Duro|b|501|-4828|-43338|6061
+Testo Central|b|4510|-26810|-49157|4601
+Testo Alto|b|4510|-26665|-49190|4047
+Testo Central Alto|b|4510|-26776|-49172|1298
+Testo Rega|b|4510|-26705|-49160|976
+Tesouras|d|4708|-28111|-53068
+Tessalônica|p|303|359|-51124
+Testa Branca|p|2002|-12391|-40246
+Tessalônica|p|207|-1803|-47325
+Tessalônica|p|306|358|-51126
+Teso|q|589|-3178|-45170
+Teso Grande|q|461|-3299|-44507
+Teso|q|461|-3277|-44624
+Teso da Tapera|q|461|-3263|-44485
+Teso do Bom Prazer|q|461|-3268|-44613
+Teso Alto 2|q|643|-2866|-44812
+Teso Vermelho|i|145|3762|-59793
+Teso do Cruzeiro|i|145|3613|-60325
+Teso do Gavião|i|145|4122|-60361
+Teso Alto|q|493|-2828|-44755
+Testa de Ferro|o|1074|-3373|-41117
+Tesoura|o|4263|-25893|-50332
+Tesoura de Baixo|o|4263|-25914|-50348
+Tesoura|o|2142|-13347|-39417
+Testa Branca|o|2221|-10003|-39539
+Tesourinhas|o|1982|-14105|-39654
+Tesouras|o|2007|-14369|-39864

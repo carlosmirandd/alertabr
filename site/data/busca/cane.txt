@@ -1,0 +1,34 @@
+Canelas|b|5316|-15667|-56152|22316
+Canela|b|2162|-12993|-38521|4813
+Caneleira|b|3809|-23944|-46364|4191
+Canelinha|b|4683|-29348|-50800|3906
+Morro Caneleira|b|3809|-23941|-46361|1627
+Canellas City|b|3202|-22845|-42235|1529
+Canedos|b|3314|-23067|-46448|720
+Canecão|b|4794|-28851|-51897|1070
+Canela|d|4211|-26148|-52852
+Canela de Ema|p|1588|-8363|-36915
+Canelinha|p|3967|-25249|-48925
+Canela dos Ferreiras|p|577|-4044|-45175
+Bairro Canelinha|n|3|-11411|-61373
+Canelinha|n|3|-11412|-61369
+Canela|q|2973|-21212|-44359
+Caneleiro|i|475|-5781|-45381
+Canela de Velho|p|711|-7180|-41091
+Caneleirinho|p|481|-4692|-44704
+Canela D'ema|q|2905|-16105|-42157
+Caneleiras|n|2781|-22277|-46502
+Canedos|n|3699|-23091|-46435
+Canelatiua|q|453|-2183|-44444
+Caneco ou Vila Brasil|o|2558|-18630|-41639
+Lagoa do Canema|l|893|-3007|-40129
+Lagoa do Canema I|o|893|-3009|-40132
+Lagoa do Canema II|o|893|-3009|-40137
+Canela|o|2704|-20340|-43441
+Canela de velho|o|749|-6864|-42875
+Canecão|o|548|-4734|-45276
+Canelão|o|4071|-25131|-49474
+Canela|o|2258|-21879|-42832
+Canela|o|2887|-20297|-44365
+Canela da Ema|o|1963|-11520|-39807
+Caneleiro|o|818|-6053|-42375

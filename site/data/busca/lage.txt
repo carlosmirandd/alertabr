@@ -1,0 +1,115 @@
+Lageado|b|5122|-20555|-54653|16653
+Vila Lage|b|3247|-22846|-43085|14933
+Lageado|b|4931|-30187|-51125|5676
+Alto Lage|b|3113|-20332|-40373|5866
+Lageado|b|3066|-19710|-47892|220
+Lages|d|995|-4016|-38713
+Lageado dos Vieiras|d|4221|-26139|-49517
+Lageado de Araçaíba|d|3296|-24382|-48913
+Lagedo|d|935|-6475|-39064
+Lageado Bonito|d|4725|-28957|-51664
+Lagoa da Lage|p|1852|-11053|-39182
+Lage|p|1908|-10992|-39235
+Lage Nova|p|1908|-10551|-39668
+Lages|p|689|-4051|-42011
+Lages|p|1055|-5457|-39516
+Lages|p|606|-7411|-47085
+Lagedo|p|1885|-10294|-43564
+Lage dos Negros|q|2044|-9436|-40521
+Lages do Batata|q|2034|-11053|-40782
+Sítio Lages 2|p|1399|-6685|-35293
+Lage|q|2196|-10553|-40176
+de Lage dos Negros|q|1900|-10181|-40961
+Lage|p|2372|-21049|-45259
+Sítio Lage Grande|i|1588|-8419|-36711
+Lages de Pedra|p|730|-9195|-42201
+Lage do Antônio|q|2086|-10462|-39607
+Lagedinho|q|2056|-11575|-41691
+Lages|n|5443|-15632|-49927
+Lagero|q|1749|-9977|-36863
+Sítio Lages 2|q|1726|-9471|-37697
+Sítio Lages 3|q|1726|-9480|-37701
+Sítio Lages|q|1726|-9480|-37694
+Lagoa da Lage|q|2029|-13969|-41422
+Residencial Lage Grande|n|1808|-11123|-37656
+Lagedinho|q|1977|-11703|-42127
+Lage|i|150|4634|-60144
+Lage da Cruz|q|2084|-10758|-40481
+Lageado|n|3508|-22410|-47688
+Lageado|n|3520|-24603|-48874
+Lagedinho|o|2239|-15105|-40804
+Lages|o|2044|-9531|-40386
+Lageado|o|3970|-25149|-49672
+Comunidade da Lage|o|2389|-19797|-42069
+Lage|o|2201|-11707|-39072
+Lage dos Caboclos|o|2201|-11589|-38955
+Lagedo Grande|o|2201|-11652|-39098
+Lage|o|1953|-10500|-38952
+Lage|o|2220|-11010|-38916
+Sítio Lage|o|1487|-9216|-36688
+Lageadinho|o|4263|-25902|-50268
+Lages|o|1779|-11370|-37762
+Lageado Cruzamento|o|2639|-15335|-43782
+Lage Grande|o|1908|-10760|-39437
+Lagedo|o|1908|-10547|-39645
+Lageadinho|o|4806|-29582|-50748
+Lagedo (Mirandópolis)|l|407|-8806|-48620
+Sítio Lages|o|1523|-7652|-39792
+Lage Grande|o|1511|-8623|-35765
+Lageiro Grande|o|1013|-4600|-40488
+Lageiro Grande I|o|1013|-4604|-40485
+Lageiro Grande II|o|1013|-4600|-40488
+Sítio Lages|o|928|-6932|-39211
+Lagedo|o|2143|-11258|-39868
+Lages|o|786|-3667|-42534
+Lagedo|o|2082|-11422|-40379
+Lagedo|o|588|-2976|-45312
+Sítio Lagedo Dantas|o|1581|-8578|-36020
+Lageado Grande|o|4990|-29095|-50624
+Sítio Lageiro Grande|o|909|-6901|-39777
+Lages|o|2634|-19503|-43709
+Lagedo|o|1710|-9567|-37253
+Lageado|o|3358|-23918|-48657
+Lageado do Gato|o|2738|-15071|-42854
+Bairro do Lageado|o|3667|-23486|-45637
+Fazenda Lage da Cruz|o|2084|-10759|-40481
+Lagedinho|o|1867|-11558|-39078
+Sítio Lageiro do Nicácio|o|1677|-9346|-36787
+Lageadinho|o|3984|-24807|-49406
+Lageado Grande|o|3984|-24814|-49357
+Lageado da Barra Bonita|o|3984|-24881|-49343
+Sítio Lagedo Bonito|o|1456|-7678|-37906
+Sítio Lages Grande|o|1456|-7589|-37844
+Fazenda Lage|o|1720|-9147|-35604
+Lagedo|o|1701|-9568|-36375
+Lageadinho|o|4073|-25038|-50815
+Lage de Pedra|o|1582|-8904|-36677
+Lagedo|o|962|-4801|-38726
+Fazenda Lageado|o|5132|-20292|-55443
+Sítio Lage dos Cadetes|o|1499|-8699|-36359
+Lages|o|1773|-10044|-37033
+Lage|o|1856|-14353|-39389
+Lages|o|5391|-15924|-48625
+Da Lage|o|2920|-19503|-43135
+Chácaras Lages|o|5456|-16545|-48933
+Lageiro|o|779|-4533|-42639
+Lagedo Alto|o|2132|-13246|-40246
+Lageado|o|3969|-26013|-49647
+Lageado Alto|o|3082|-15426|-43774
+Lageado Liso|o|4465|-26461|-50362
+Sítio Lages|o|1061|-6799|-39797
+Fazenda Lage|o|1827|-13332|-41612
+Lageado|o|3806|-22792|-45658
+Lages|o|700|-4585|-42084
+Lages|o|2596|-19498|-44376
+Fazenda Lageado|o|2666|-14433|-44314
+Sítio Lages|o|1399|-6688|-35292
+Lageado|o|2958|-19786|-50079
+Lageado Baixo|o|4354|-27166|-49117
+Lages|o|2296|-18023|-44212
+Lages|o|5389|-14066|-48006
+Lageado|o|3716|-20453|-50564
+Sítio Lages|o|1390|-6392|-38554
+Lages|o|1819|-10320|-36874
+Lages|o|1774|-10697|-36950
+Sítio Lages|o|1725|-9495|-36241

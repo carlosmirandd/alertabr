@@ -1,0 +1,46 @@
+Parque Albano|b|934|-3752|-38613|12248
+Albano Franco|b|1798|-10836|-37064|14141
+Jardim Santo Alberto|b|3801|-23633|-46494|6154
+Alberto Maia|b|1501|-8023|-35009|10459
+Albuquerque|b|3260|-22405|-42904|5446
+Alberto Silva|b|817|-2928|-41720|5009
+Parque Alberto Torres|b|3191|-21748|-41342|2340
+Alberto Soares|b|158|-3186|-52157|3161
+Jardim Albuquerque|b|3972|-24028|-52359|3427
+Albatróz|b|3338|-23831|-46134|2470
+Albatroz|b|4897|-29904|-50252|2600
+Alberto Castro|b|54|-10995|-68762|3007
+Albatroz|b|4809|-29909|-50097|1471
+Vila Alboitt|b|4164|-25510|-48528|682
+Albertina|b|4528|-27258|-49648|832
+Santa Albina|b|4859|-30139|-52045|1787
+Alberto Grande|b|4611|-29807|-55806|193
+Albertino Conrado Eller|b|3038|-19238|-42099|377
+Morro Albino|b|4385|-28795|-49392|32
+Alberto Moreira|d|3329|-20438|-48553
+Albuquerque|d|5128|-19398|-57412
+Albertos|d|2534|-20573|-45493
+Albardão|d|4950|-29834|-52587
+Albuquerque Né|d|1624|-8000|-37418
+Alberto Isaacson|d|2710|-19501|-45059
+Albuquerque|p|903|-4608|-37781
+Alberto Furtado|p|3263|-22088|-43749
+Albert Sampaio|n|66|-10017|-67698
+Conjunto Albano Franco|n|1770|-11299|-37452
+Alberto Ronconi - Flôr do Campo|n|3880|-22960|-45622
+Vila Albertina|n|3377|-22749|-45631
+Alberto Flores|n|2340|-20144|-44158
+Albanio|i|544|-5541|-45610
+Albuquerque|a|1472|-7631|-35200
+Albardão|o|4491|-27892|-48672
+Albino|o|510|-6228|-44011
+Morro do Albano|o|2639|-15506|-43981
+Vila Alberto|o|466|-5058|-46056
+Albinópolis|o|3797|-21750|-47535
+Alba|o|3707|-22445|-49169
+Albino|o|1666|-8989|-37510
+Albinos|o|2575|-19502|-42251
+Albertão|o|2349|-22315|-45784
+Albertão de Baixo|o|2349|-22315|-45784
+Albertão de Cima|o|2349|-22315|-45777
+Fazenda Santa Albertina|o|2367|-19800|-48697

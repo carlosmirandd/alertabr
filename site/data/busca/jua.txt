@@ -1,0 +1,143 @@
+Parque Residencial Juazeiro|b|2044|-9495|-40465|6201
+Novo Juazeiro|b|989|-7228|-39290|3331
+Juá|b|1567|-7881|-35436|4057
+Juá|b|749|-6759|-43004|383
+Alto do Juazeiro|b|1112|-6949|-36719|680
+Juazeiro|b|1057|-3701|-40387|18
+Juaba|d|182|-2395|-49553
+Juatama|d|1039|-5080|-39038
+Juá|d|1039|-4722|-38976
+Juazeiro de Baixo|d|1007|-5141|-38572
+Juá dos Vieiras|d|1074|-3509|-41286
+Juacema|d|2036|-10187|-40218
+Juá|d|974|-3891|-39866
+Juá|d|4990|-29156|-50804
+Juá|d|1028|-7758|-39083
+Juá|p|1509|-8068|-35970
+Juaseiro|p|2239|-14991|-41002
+Juá|p|1578|-7733|-40227
+Juazeiro|p|918|-4375|-37973
+Sítio Juazeirinho|p|1073|-6734|-39172
+Juari|i|16|-9192|-63947
+Juazeiro|p|1025|-6214|-40741
+Juazeirinho|p|1619|-7558|-37426
+Juá|p|1923|-10508|-38612
+Juazeiro|p|1999|-12114|-38751
+Juazeiro|p|1171|-6621|-36619
+Sítio Juazeiro 1|p|1747|-9627|-36516
+Juazeiro|p|870|-5552|-41145
+Juazeiro|p|1656|-9621|-37119
+Juacutinga|p|4067|-25177|-54293
+Juá|p|1407|-7397|-35532
+Juazeiro|p|1901|-13048|-44190
+Juá|n|941|-7135|-39422
+Juá|n|2120|-9442|-38423
+Juá|p|699|-9179|-42825
+Juazeiro Secundo|p|766|-7788|-41129
+Juazeiro|p|2436|-19776|-44808
+Juan Diego|i|5198|-15417|-52925
+Juá|q|1874|-12979|-43393
+Juazeiro Pau Ferro|q|1892|-14055|-42480
+Juá|q|1860|-11168|-43164
+Juari|i|80|-3398|-59048
+Comunidade Juari|i|80|-3417|-59060
+Juazeiro dos Capotes|q|2040|-10270|-38487
+Juari|i|236|-7314|-50841
+Juazeiro|n|1059|-5220|-38139
+Juazeiro|q|1913|-17733|-39861
+Juazeiro Grande|q|1913|-17761|-39857
+Vila Juazeiro|q|1913|-17721|-39880
+Juazeirinho|q|2114|-13989|-43106
+Juazeiro|i|145|3906|-60384
+Juares Pouso do Campo|o|5569|-16014|-48125
+Juazeiro Grande|q|1572|-8218|-38743
+Juaí|q|2073|-10627|-44092
+Juazeiro dos Capotes|q|2109|-10309|-38463
+Vila Juazeiro|q|1981|-17768|-39843
+Juazeiro Grande|q|1981|-17775|-39863
+Juá II|l|1509|-8060|-35973
+Comunidade Juá|a|1675|-9292|-38166
+Comunidade Juá 3|a|1675|-9287|-38166
+Juazeiro dos Bodes|a|1681|-9684|-36942
+Juá|o|2044|-9513|-40152
+Sítio Juá|o|941|-7146|-39414
+Sítio Juá 1|o|941|-7145|-39415
+Sítio Juá 2|o|941|-7148|-39415
+Lagoa do Juá|o|978|-3363|-39722
+Lagoa do Juá I|o|978|-3356|-39715
+Lagoa do Juá II|o|978|-3350|-39713
+Sítio Juazeirinho|o|967|-6342|-39266
+Fazenda Juazeiro|o|1622|-7992|-38186
+Juazeirinho 1|o|1622|-7974|-38212
+Juazeirinho 2|o|1622|-7968|-38217
+Juazeiro|o|1622|-7997|-38205
+Juazeiro|a|1356|-6797|-38326
+Juatama I|o|1039|-5159|-39008
+Juazeiro da Sombra|o|1041|-5209|-39442
+Lagoa do Juá|o|903|-4612|-37921
+Sítio Juazeiro 2|l|1747|-9639|-36522
+Juari|a|406|-8222|-48952
+Juazeiro|o|1874|-13194|-42947
+Juazeiro 1|o|1578|-7838|-40173
+Juazeiro 2|o|1578|-7849|-40175
+Juazeiro|o|2177|-12448|-39199
+Juazeiro|o|1892|-13865|-42228
+Comunidade Juá 2|o|1675|-9288|-38172
+Juá|o|977|-3682|-39681
+Juá|o|883|-4426|-42842
+Juá de Cima|o|2243|-11289|-43180
+Juazeiro|o|2060|-13970|-41812
+Sítio Juá|o|894|-6067|-39321
+Juazeiro|o|2064|-13219|-42627
+Fazenda Juá|o|1050|-3969|-40334
+Juá|o|1908|-10700|-39517
+Juá Mirim|o|917|-4520|-38818
+Juazeiro|o|1991|-11747|-38320
+Juá|o|2021|-11275|-38318
+Juazeiro|o|1923|-10503|-38607
+Juá|o|2151|-13443|-43157
+Juazeiro|o|723|-3530|-41516
+Juá dos Araújos|o|723|-3421|-41394
+Juazeiro|o|1804|-9890|-37797
+Juá|o|1537|-8392|-37684
+Juá Novo|o|1985|-11959|-43348
+Juacema|o|2206|-9436|-40853
+Juá|o|1633|-7936|-36059
+Juá de Baixo / Olho d'Água do Veado|o|1633|-7940|-36068
+Juá de Baixo 1|o|1633|-7933|-36058
+Juá de Baixo 2|o|1633|-7938|-36065
+Fazenda Juazeiro|o|948|-3887|-40179
+Juazeiro|o|1015|-4459|-38424
+Sítio Juá|o|1695|-9722|-36481
+Assentamento Juazeiro|o|968|-5250|-40247
+Juá|o|1581|-8611|-36073
+Juá|o|1764|-10363|-37720
+Juá do Meio|o|1259|-7539|-35771
+Sítio Juá dos Bens|o|1623|-7712|-39328
+Sítio Juá|o|947|-6957|-39622
+Juazeiro das Lagoas|o|979|-4628|-38824
+Vila do Juazeiro|o|1521|-8395|-40483
+Juamirim|o|982|-5372|-38719
+Sítio Juá|o|1049|-7147|-39766
+Juazeiro|o|2046|-10790|-41866
+Juá|o|1554|-8130|-36438
+Juá de Baixo 1|o|1529|-7914|-35831
+Juá de Baixo 2|o|1529|-7917|-35832
+Juá do Manso|o|1529|-7912|-35839
+Juazeirinho|o|1046|-6570|-39822
+Juazeirinho II|o|1046|-6568|-39817
+Juazeiro|o|2208|-12656|-44121
+Sítio Juá 2|o|1407|-7394|-35524
+Juazeiro|o|2841|-21704|-42324
+Fazenda Juá|o|956|-3963|-40340
+Sítio Juá|o|1540|-7765|-37483
+Juazeiro|o|1773|-9971|-37074
+Sítio Juá|o|1334|-7398|-35539
+Sítio Juazeiro|o|1644|-8054|-39077
+Juazeiro|o|1981|-17768|-39857
+Lagoa de Juá|o|1347|-7323|-36984
+Juazeiro|o|2766|-15783|-43300
+Juazeiro|o|698|-3225|-41581
+Juá|o|856|-6685|-41440
+Sítio Juá|o|1270|-6513|-38571
+Sítio Juá|o|1376|-7136|-37004

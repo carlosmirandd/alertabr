@@ -1,0 +1,16 @@
+DEPUTADO JOSÉ ANTÔNIO LIBERATO|b|1509|-8287|-35944|12544
+Deputado José Bonifácio (Ipanema)|b|2304|-21225|-43744|1516
+Deputado Nezinho|b|1652|-9731|-36630|730
+Deputado Ulisses Guimarães|b|1534|-7712|-39617|958
+Deputado Edgar Lins Cavalcante|b|1594|-8814|-36009|368
+Deputado José Afonso|d|4166|-23114|-52708
+Deputado Augusto Clementino|d|3032|-18706|-43448
+Depósito|d|4760|-28944|-52805
+Residencial Deputado José Zavaglia|n|3813|-22047|-47923
+Depósito|q|486|-3580|-42943
+Departamento Rio-Bahia|q|2025|-12706|-39724
+Departamento|n|2779|-20513|-42193
+Depósito Freitas|n|1183|-6276|-38052
+Depois do Centro da Madeira|o|613|-4070|-45843
+Departamento Placa|o|3100|-20718|-41507
+Depasa|o|326|-12600|-46747

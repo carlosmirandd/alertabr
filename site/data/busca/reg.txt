@@ -1,0 +1,99 @@
+Registro|b|1957|-12238|-38882|14003
+Região Urbana Homogênea XII|b|2848|-21837|-46568|20572
+Santa Regina|b|4362|-27055|-48641|15656
+Região Urbana Homogênea XXII|b|2848|-21798|-46528|12834
+Região Urbana Homogênea III|b|2848|-21790|-46598|12013
+Região Urbana Homogênea XIII|b|2848|-21853|-46567|10270
+Região Urbana Homogênea X|b|2848|-21799|-46566|10258
+Região do Lago|b|3980|-24959|-53436|7683
+Região Urbana Homogênea XVIII|b|2848|-21790|-46548|9966
+Região Urbana Homogênea VIII|b|2848|-21801|-46575|7700
+Região Urbana Homogênea IV|b|2848|-21780|-46591|7271
+Região Urbana Homogênea XV|b|2848|-21792|-46558|6859
+Regomoleiro|b|1205|-5787|-35291|7560
+Região Urbana Homogênea XIX|b|2848|-21799|-46548|6646
+Região Urbana Homogênea XVII|b|2848|-21784|-46546|5968
+Região Urbana Homogênea XXIV|b|2848|-21807|-46497|5680
+Região Administrativa 10|b|3644|-22783|-47295|7941
+Região Urbana Homogênea XI|b|2848|-21813|-46563|4838
+Região Administrativa 08|b|3644|-22802|-47301|6735
+Região Administrativa 06|b|3644|-22802|-47311|6312
+Região Administrativa 16|b|3644|-22778|-47283|5064
+Região Urbana Homogênea XX|b|2848|-21810|-46549|3493
+Região Urbana Homogênea IX|b|2848|-21787|-46566|3460
+Registro|b|4974|-30859|-55553|4253
+Rega|b|4510|-26680|-49145|5516
+Régis Diniz|b|1064|-3737|-41000|3968
+Região Urbana Homogênea XIV|b|2848|-21781|-46559|2835
+Região Urbana Homogênea XXV|b|2848|-21812|-46485|2831
+Região Administrativa 07|b|3644|-22809|-47305|3771
+Região Administrativa 15|b|3644|-22787|-47283|3726
+Região Urbana Homogênea V|b|2848|-21783|-46574|2620
+Vila Regina|b|3434|-23649|-46801|2270
+Região Urbana Homogênea XXIII|b|2848|-21799|-46505|2598
+Região Administrativa 05|b|3644|-22795|-47309|3469
+Região Administrativa 11|b|3644|-22793|-47298|3388
+Região Administrativa 03|b|3644|-22777|-47315|3296
+Região das Praias|b|4337|-27026|-48588|2144
+Região Urbana Homogênea XVI|b|2848|-21802|-46557|1814
+Região Urbana Homogênea XXI|b|2848|-21789|-46535|1738
+Região Urbana Homogênea VI|b|2848|-21789|-46582|1737
+Região Administrativa 09|b|3644|-22773|-47308|2181
+Região Administrativa 04|b|3644|-22788|-47308|2070
+Região Administrativa 14|b|3644|-22772|-47291|2020
+Região Administrativa 17|b|3644|-22763|-47225|1746
+Região Administrativa 12|b|3644|-22799|-47288|1525
+Região Urbana Homogênea I|b|2848|-21787|-46641|1050
+Região Urbana Homogênea II|b|2848|-21775|-46609|824
+Região Urbana Homogênea VII|b|2848|-21789|-46573|810
+Região Urbana Homogênea XXVII|b|2848|-21846|-46678|789
+Jardim Regina|b|3532|-24105|-49337|891
+Região Administrativa 01|b|3644|-22811|-47352|699
+Regilnei|b|4663|-30130|-51974|686
+Região Administrativa 02|b|3644|-22808|-47316|314
+Jardim Regiane|b|3532|-24118|-49347|324
+Regis|b|4314|-27284|-49738|304
+Região Administrativa 13|b|3644|-22772|-47298|130
+Região Urbana Homogênea XXVI|b|2848|-21806|-46486|16
+Regência|d|3139|-19648|-39825
+Registro do Araguaia|d|5469|-15739|-51826
+Bairro do Registro|n|3871|-23137|-45502
+Regô|p|511|-3746|-44886
+Jardim Regina|n|3694|-22941|-45376
+Regalo|p|798|-9744|-45173
+Regalo|p|758|-9403|-43707
+Regra|q|2124|-13179|-41889
+Rego Fundo|i|145|3811|-59819
+Regalo|q|494|-3463|-45044
+Região do Rio Claro/Rancho Pescador|n|5365|-18472|-51178
+Região da Pedra Branca|i|5117|-20476|-56900
+Região da Sumatra|i|5117|-20464|-56814
+Reginaldo|q|3328|-24819|-48499
+Rego de Pedras|q|1142|-6275|-35347
+Vila Regina Tavares|l|913|-7305|-39243
+Regalo São João|a|567|-6393|-44493
+Registro Velho|o|3522|-23615|-48116
+Região do Cortado|o|2513|-19802|-44400
+Região dos Paivas|l|5548|-16642|-48710
+Regalo|o|2201|-11672|-38974
+Regalo 1|o|2201|-11671|-38968
+Regalo 2|o|2201|-11680|-38968
+Região Sete Lagoas|o|5516|-18298|-50114
+Regeito|o|1852|-11104|-39256
+Região Quebra Linha - Conjunto Três Ranchos|o|5480|-14951|-48615
+Regalo|a|832|-6889|-44147
+Região da Citusa|o|466|-5248|-46107
+Chácaras da Região do Buracão|o|3356|-21016|-47647
+Região Vila Rosa|o|2344|-15569|-46727
+Rego d'Água|o|2297|-21955|-44790
+Região da Piedade|o|2227|-15346|-39140
+Região Jequié|o|155|-6917|-50373
+Registro|o|2799|-22463|-44999
+Região do Coculo|o|2224|-14049|-39524
+Centro do Regino|o|485|-4372|-45105
+Região do Paião|o|2103|-13793|-39553
+Região da Fazenda Peri|o|1966|-14297|-39609
+Regalo|o|784|-7258|-43983
+Chácaras Região Estreito|o|5336|-16299|-50000
+Chácaras Região Felicidade|o|5515|-17153|-49218
+Região Macaúbas|o|2818|-19153|-47597

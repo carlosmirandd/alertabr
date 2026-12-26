@@ -1,0 +1,19 @@
+Varadouro|b|1575|-8017|-34856|6566
+Varadouro|b|1337|-7117|-34889|2469
+Varadouro|b|3833|-23818|-45410|1234
+Varame|d|4679|-28893|-52973
+Condomínio Varandas Residencial Clube IV|n|5569|-16049|-47960
+Varas|p|476|-3025|-43001
+Varandado|p|624|-5603|-44416
+Varal|q|5272|-15840|-56843
+Varame|q|1877|-11939|-41314
+Varadouro|q|3379|-25244|-48109
+Varadouro|o|3544|-23318|-45862
+Recanto das Varas|o|476|-3024|-43005
+Fazenda Varame|o|1653|-9430|-35950
+Sítio Varas|o|991|-6825|-39088
+Varame 1|o|467|-3620|-44718
+Condomínio Varandas do Guapore|o|7|-12440|-63697
+Varadouro|o|2563|-20658|-42969
+Varadouro|o|3549|-23271|-45728
+Sítio Varas|o|1657|-9591|-36500

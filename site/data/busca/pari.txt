@@ -1,0 +1,57 @@
+Paripe|b|2162|-12835|-38468|52469
+Parigot de Souza|b|4102|-23264|-51185|22624
+Vila Paris|b|2309|-19951|-43950|3352
+Jardim Paris (Paris III, IV, V E VI)|b|4120|-23384|-51963|4079
+Parigot de Souza|b|3972|-24028|-52355|1164
+Jardim Parizotto|b|4290|-24746|-53743|913
+Morro Paris|b|5083|-29400|-51271|707
+Paris|b|5158|-22267|-53371|210
+Pari|d|3829|-23532|-46619
+Paricatuba|d|101|-3082|-60234
+Paripueira|d|918|-4369|-37923
+Paricatuba|p|171|-1296|-48248
+Paricó|p|225|-2000|-54036
+Paricatuba|i|264|-2896|-55196
+Parika|i|234|-896|-57173
+Parirawunu|i|234|-849|-57287
+Parintintin / Traíra|i|99|-7557|-62716
+Parintintin 2|i|99|-7571|-62718
+Parira|i|112|-5949|-61455
+Comunidade Pari-Cachoeira / Santo Antônio|i|125|1133|-66865
+Pari-Cachoeira|i|125|254|-69791
+Parintins|i|125|232|-66668
+Sítio Pari Ponta|i|125|637|-69325
+Paritá Miri|q|166|-2914|-49737
+Parica|i|80|-3380|-59079
+Paricá (Lago Jauri)|i|80|-3392|-59092
+Parijaka|i|302|790|-53011
+Parima|i|137|3225|-63740
+Parima 2|i|137|3232|-63742
+Parima 3|i|137|3254|-63757
+Parima 4|i|137|3259|-63751
+Paricatiua|q|480|-2408|-44737
+Paris|i|297|1068|-52534
+Paricatuba 2|i|123|-508|-65006
+Alto de Pariconha|i|1718|-9259|-38007
+Residencial Nova Parisi|n|3674|-20314|-50005
+Pari|o|2604|-19486|-43279
+Paripueira I|o|918|-4343|-37973
+Paripueira II|o|918|-4348|-37966
+Paripueira III|o|918|-4370|-37942
+Paripueira IV|o|918|-4373|-37907
+Paripueira IX|o|918|-4347|-37949
+Paripueira V|o|918|-4352|-37916
+Paripueira VI|o|918|-4352|-37928
+Paripueira VII|o|918|-4328|-37939
+Paripueira VIII|o|918|-4348|-37953
+Paripueira X|o|918|-4345|-37952
+Paripueira XI|o|918|-4338|-37961
+Paripueira XII|o|918|-4368|-37945
+Paridas 1|o|1492|-8110|-36338
+Paridas 2|o|1492|-8112|-36337
+Comunidade Parisi|o|86|-9048|-68614
+Pariporé|o|1781|-11217|-37301
+Vila Paris|o|513|-1743|-44860
+Paricatuba|o|245|-1424|-48873
+Pariquera Abaixo|o|3673|-24615|-47806
+Paris|o|1008|-3510|-40670

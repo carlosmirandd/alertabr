@@ -1,20 +1,22 @@
 {
   "name": "alertabr",
-  "version": "1.0.0",
-  "description": "Mapa ao vivo de avisos do INMET e focos de calor do INPE por município, com notícias locais e cartões para compartilhar.",
+  "version": "2.0.0",
+  "description": "Avisos do tempo, enchentes, queimadas e outros riscos em cada município do Brasil, com dados do INMET, do SGB, do INPE e do IBGE.",
   "type": "module",
   "license": "MIT",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "geo": "python geo/build_geo.py && node geo/tiles.mjs",
-    "tiles": "node geo/tiles.mjs",
-    "semente": "node relay/relay.mjs --uma --out site/data",
-    "relay": "node relay/relay.mjs",
     "dev": "node scripts/dev.mjs",
-    "test": "node scripts/teste.mjs",
-    "deploy": "wrangler pages deploy site --project-name alertabr"
+    "test": "node --test testes/*.test.mjs",
+    "prepara": "node scripts/prepara.mjs",
+    "semente": "node relay/relay.mjs",
+    "coletor": "wrangler deploy --config relay/wrangler.toml",
+    "malha": "node geo/malha.mjs",
+    "lugares": "node geo/lugares.mjs",
+    "geo": "npm run malha && npm run lugares && npm run prepara",
+    "previas": "node scripts/previas.mjs"
   },
   "repository": {
     "type": "git",
@@ -23,10 +25,14 @@
   "bugs": {
     "url": "https://github.com/carlosmirandd/alertabr/issues"
   },
-  "homepage": "https://alertabr.pages.dev",
+  "homepage": "https://alertabr.arimtech.com.br",
   "keywords": [
     "inmet",
     "inpe",
+    "sgb",
+    "sace",
+    "enchentes",
+    "areas-de-risco",
     "queimadas",
     "alertas",
     "defesa-civil",
@@ -37,6 +43,7 @@
   ],
   "devDependencies": {
     "geojson-vt": "^4.0.2",
+    "polylabel": "^2.1.0",
     "vt-pbf": "^3.1.3"
   }
 }

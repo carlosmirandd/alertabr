@@ -1,0 +1,707 @@
+Santo Amaro|b|1596|-8048|-34880|27103
+Santo Antônio|b|2309|-19944|-43944|20540
+Jardim Santo André CDHU|b|3801|-23706|-46495|27028
+Santo Antônio|b|111|-3115|-60044|17258
+Santo Agostinho|b|111|-3093|-60066|16617
+Santo Amaro|b|5122|-20435|-54656|21699
+Santos Dumont|b|1696|-9556|-35795|21185
+Santo Cristo|b|3242|-22901|-43204|9936
+Santos Dumont|b|1754|-10896|-37083|21850
+Santos Dumont|b|5004|-29741|-51142|30142
+Santo Aleixo|b|1552|-8098|-35018|18352
+Santo Agostinho|b|3266|-22487|-44074|24698
+Santo Antônio dos Prazeres|b|1957|-12239|-38914|17685
+Santo Agostinho|b|2309|-19930|-43951|11044
+Santo Antônio|b|4931|-30058|-51203|13105
+Santo Antônio|b|882|-5156|-42772|14021
+Santo Afonso|b|4892|-29728|-51114|21920
+Santo Antônio|b|3654|-23557|-46797|13510
+Santo Antônio|b|4261|-25564|-49208|17524
+Santo Antônio|b|5122|-20454|-54659|12071
+Santo Antônio da Prata|b|3183|-22761|-43411|13851
+Santo Antônio|b|1754|-10897|-37060|11997
+Santo Antônio|b|4447|-26270|-48857|11323
+Santo Antônio|b|1162|-5166|-37344|15367
+Santo Antônio|b|3199|-22615|-43283|9956
+Santo Onofre|b|5090|-30099|-51053|15526
+Jardim Santo Inácio|b|2162|-12929|-38462|6512
+Jardim Santo André|b|3801|-23706|-46500|9235
+Santo Inácio|b|4005|-25427|-49326|6781
+Santo André|b|2309|-19903|-43955|6144
+Jardim Santo Antônio|b|3801|-23628|-46522|8956
+Santos Dumont|b|3221|-22805|-43426|14095
+Jardim Santo Eduardo|b|3434|-23672|-46800|11626
+Santo Antônio do Paraibuna|b|2663|-21774|-43314|8833
+Santo Antônio do Potengi|b|1205|-5783|-35308|14818
+Santo Antônio|b|3478|-23986|-46269|9683
+Santo Elias|b|3217|-22770|-43425|11257
+Santo Antônio|b|3812|-23618|-46576|11367
+Santo Antônio|b|2003|-14787|-39285|10418
+Santo Antônio|b|4377|-27121|-52627|9031
+Jardim Santo Alberto|b|3801|-23633|-46494|6154
+Santo Antônio|b|4701|-29094|-51126|6751
+Fazenda Santo Antônio|b|4559|-27622|-48639|7631
+Santo André|b|264|-2463|-54707|7024
+Santo Agostinho|b|1607|-7931|-36195|10368
+Santo Antônio|b|3222|-22939|-43044|5754
+Santo Antônio|b|3174|-20309|-40354|6420
+Santos Reis|b|1110|-5917|-35271|6869
+Santos Reis|b|1163|-5763|-35199|4727
+Santo Agostinho|b|2162|-12974|-38497|2925
+Santo Antônio|b|2162|-12965|-38504|2888
+Santo André|b|5004|-29772|-51118|6723
+Santo Antônio|b|989|-7215|-39330|5358
+Santo Antônio|b|3203|-22759|-42922|5823
+Santo Antônio|b|1064|-3728|-41011|8118
+Parque Santo Amaro|b|3191|-21768|-41340|4321
+Santos Dumont|b|3173|-20357|-40319|4111
+Santo André|b|3113|-20352|-40402|4355
+Santo Antônio|b|2315|-19952|-44107|4124
+Santo Antônio|b|1377|-7034|-37280|6589
+Santo Inácio|b|4969|-29701|-52425|5813
+Jardim Santo Antônio|b|3434|-23674|-46847|4615
+Santo Antônio|b|1531|-8890|-36493|5425
+Santo Inácio|b|4763|-29857|-51143|6683
+Santo Antônio|b|4385|-28682|-49395|4540
+Santo Inácio|b|1495|-8288|-35024|4582
+Santo Antônio|b|2304|-21198|-43760|5140
+Santo Antônio|b|1293|-7217|-35873|3215
+Santo Antônio de Pádua|b|4587|-28497|-49007|5055
+Santo Antônio|b|1628|-7850|-35752|5986
+Alto Santo Antonio|b|1501|-8027|-34988|4453
+Santo Antônio|b|4444|-26439|-49158|4027
+Santo Antônio|b|2389|-19795|-42153|5105
+Santo Amaro|b|1416|-7120|-34939|4158
+Santo André|b|3174|-20279|-40333|3133
+Santo Antônio|b|2044|-9411|-40511|3215
+Santo Antônio|b|95|-6658|-69832|6375
+Santo Antônio|b|4837|-29486|-51989|4388
+Santo Antônio|b|2805|-18957|-47000|4323
+Santo Antônio|b|3115|-19518|-40655|3793
+Santo Antônio|b|2842|-17342|-44944|4938
+Santo Antônio|b|3113|-20301|-40402|2545
+Santo Antônio|b|208|-4250|-55991|3580
+Santo Antônio|b|102|-3136|-58434|3693
+Santo Expedito|b|3203|-22755|-42883|2834
+Santo Antônio|b|2287|-19601|-46927|3608
+Santo Antônio|b|4398|-27514|-48514|2021
+Santo Antônio|b|3166|-20131|-40311|2001
+Santo Antônio|b|1485|-8232|-35755|4092
+Santo Antônio|b|976|-3966|-38526|3901
+Santo Antônio|b|653|-5107|-42825|2809
+Jardim Santo Antônio|b|3211|-22374|-41798|2392
+Santo Antônio|b|3181|-22453|-43815|3223
+Santo Inácio|b|5079|-29766|-57048|2953
+Vila Santo Amaro|b|3237|-22482|-44450|2809
+Santo Antônio|b|946|-3901|-38495|3333
+Santo Amaro|b|1696|-9609|-35742|1383
+Santo Antônio|b|5079|-29751|-57076|2886
+Parque Santo Antônio|b|3191|-21738|-41325|1709
+Santo André|b|5180|-20767|-51697|2626
+Santo Antônio|b|4367|-27409|-51237|4056
+Santo Antônio|b|4864|-29678|-51472|3194
+Santo Antônio|b|2851|-20402|-42899|3245
+Santo Antônio|b|3112|-20846|-41127|2027
+Santo Antônio|b|1722|-10282|-36579|3039
+Santo Afonso|b|2315|-19906|-44287|1514
+Santo Afonso|b|3056|-21717|-45267|2656
+Santo André|b|913|-7328|-39293|2607
+Santo Antônio|b|1567|-7886|-35464|2926
+Santo Antônio|b|2558|-18865|-41967|1693
+Santo Antônio|b|913|-7324|-39305|2539
+Santo Amaro|b|1485|-8244|-35762|2754
+Santo Antônio|b|1543|-8511|-35122|2277
+Santo Antonio|b|1539|-7854|-34914|2129
+Santo Antão|b|4648|-29192|-51496|2087
+Santo Antônio|b|4451|-27832|-50340|1828
+Santo Antônio|b|4969|-29748|-52417|1869
+Santo Antônio|b|2606|-20240|-43805|2550
+Morro do Santo Antônio|b|3175|-23006|-44321|1685
+Vila Santo Antônio|b|967|-6370|-39298|2045
+Santo Agostinho|b|2558|-18851|-41964|1462
+Vila Santo Antônio|b|3393|-21140|-48985|1923
+Santo Antônio|b|1522|-8354|-35238|2415
+Santo Antônio|b|4168|-26260|-52679|1970
+Novo Santo Antônio|b|2287|-19611|-46922|1699
+Santo Antônio|b|5150|-19011|-57608|2912
+Santo Antônio|b|99|-7513|-63020|2016
+Santo Antônio|b|4991|-30347|-54333|2035
+Santo Antônio|b|4415|-27163|-51479|2764
+Santo Antônio|b|131|-3356|-64711|1733
+Santo Antônio|b|4873|-28447|-52824|2653
+Santo André|b|4837|-29443|-51974|1474
+Santo Inácio|b|1798|-10918|-37161|1092
+Vila Santo Antônio|b|4422|-28259|-48695|1657
+Santo Antônio|b|1588|-8374|-36706|1541
+Vila Santo Amaro|b|2433|-19918|-48374|1981
+Santo Antônio|b|4379|-27198|-52105|1314
+Santo Antônio|b|2804|-18588|-46528|979
+Santo Antônio|b|1596|-8064|-34879|447
+Santo Antônio|b|112|-5825|-61298|1421
+Santo Antônio|b|4506|-26845|-52996|1924
+Santo Antônio|b|1107|-6409|-36783|2795
+Santo Antônio Barroquinha|b|2309|-19890|-44012|381
+Parque Residencial Santo Antônio|b|3335|-20964|-48471|1265
+Santo Inácio|b|4779|-27353|-53389|1661
+Santo Antônio|b|2626|-20082|-44577|1117
+Santo Antônio|b|5087|-28938|-51560|1842
+Santo Antônio|b|458|-9110|-45943|2407
+Santo Antônio|b|5201|-16111|-57678|1156
+Santo André|b|4371|-28458|-48969|1746
+Santo Antônio|b|9|-10789|-65326|1436
+Santo Onofre|b|2388|-20727|-42035|1552
+Santo Antônio|b|4401|-27031|-50912|1500
+Santo Antônio|b|514|-5526|-47383|1895
+Santo André|b|4794|-28863|-51887|1528
+Santo Antônio de Pádua|b|4388|-27275|-50575|1245
+Santo Antônio|b|4730|-28660|-53599|1095
+Parque Santo Antônio Do Cascatinha / Chácara Capão Bonito|b|3352|-22896|-48485|749
+Santo Antônio|b|4779|-27345|-53400|1253
+Santo Expedito|b|1064|-3711|-41007|892
+Santo Antônio|b|107|-2753|-66781|1288
+Santo Antônio|b|3525|-22442|-46825|915
+Santo Antônio|b|4440|-27401|-49603|1167
+Santo Antônio|b|4768|-29239|-51341|834
+Santo Antônio|b|3252|-22805|-42109|713
+Santo Antônio|b|821|-8124|-41147|1250
+Santo Antônio|b|4611|-29778|-55798|798
+Santo Antônio|b|4475|-27214|-50973|1624
+Vila Santo Antônio|b|5016|-29634|-54177|1331
+Santo André|b|4785|-27899|-52223|1296
+Santo Antônio|b|4237|-25820|-53486|1359
+Santo Elias|b|117|-2632|-60949|1291
+Santo Antão|b|4747|-29239|-51882|1136
+Santo Antônio|b|673|-5049|-42449|856
+Santo Expedito|b|3976|-25680|-53813|1143
+Santo Antônio|b|3|-11452|-61444|666
+Santo Antônio|b|5296|-14840|-56438|1276
+Santo Antônio|b|4984|-27838|-53774|1281
+Santo Antônio|b|2630|-18959|-49462|630
+Santo Antônio|b|5018|-30166|-53561|989
+Santo Dias|b|4601|-26890|-52403|639
+Santo Antônio|b|5007|-28967|-51084|835
+Santo Antônio|b|4709|-29948|-51610|663
+Santo Antônio|b|4955|-29663|-50595|786
+Santo Antônio|b|3234|-22406|-44256|900
+Santo Antônio|b|2850|-19225|-45012|636
+Santo Antônio|b|2737|-18871|-48888|671
+Santo Amaro|b|1474|-8381|-35450|697
+Santo Cristo|b|3181|-22475|-43823|377
+Santo Antônio|b|4185|-25714|-53768|660
+Santo Eloy|b|2456|-19508|-42633|325
+Santo Antônio|b|4959|-30252|-54912|465
+Santo Amaro|b|1136|-6375|-37352|639
+Vila Santo Antônio|b|2309|-19862|-43958|101
+Santo Antônio|b|2996|-16365|-45071|667
+Santo Cristo|b|1543|-8403|-35066|289
+Santo Antão|b|4730|-28656|-53621|347
+Santo Antônio|b|5209|-11142|-58612|724
+Santo Antônio|b|908|-6328|-40154|692
+Santo Antônio|b|3187|-22465|-42651|284
+Santo Antônio|b|5048|-29790|-51861|379
+Santo Antônio|b|2456|-19489|-42634|213
+Santo Antônio|b|4761|-27912|-52246|591
+Santo Antônio|b|4563|-28331|-49203|367
+Santo Antônio|b|4786|-28033|-54341|350
+Santo Agostinho|b|2296|-18108|-44278|534
+Santo Antônio das Olarias|b|4989|-29543|-55124|329
+Santo Inácio|b|4964|-29436|-51512|449
+Santo Isidoro|b|4803|-28365|-51631|420
+Santo Antônio|b|81|-938|-62957|270
+Santo Amaro|b|3478|-23937|-46215|95
+Santo Antônio|b|5251|-14448|-56798|376
+Santo Antônio|b|2904|-19869|-47435|212
+Santo Antônio|b|3209|-22647|-43570|104
+Santo Antônio|b|4364|-26190|-49270|212
+Santo Antônio|b|4661|-27616|-53736|309
+Santo Antônio|b|851|-5937|-42113|321
+Santo Antônio|b|4689|-28922|-54556|283
+Santo Antonio da Cidade|b|2851|-20421|-42904|90
+Santo Antônio|b|4556|-26577|-48798|173
+Santo Antônio|b|3968|-25038|-52990|182
+Santo Antônio|b|4704|-29643|-52945|178
+Santo Antônio|b|117|-2626|-60949|52
+Santo Antônio|b|3989|-26393|-52340|47
+Santo Amaro|d|3829|-23654|-46706
+Santo Antônio de Lisboa|d|4398|-27502|-48515
+Santo Amaro de Campos|d|3191|-21952|-41138
+Santo Eduardo|d|3191|-21221|-41463
+Santo Antão|d|4970|-29657|-53847
+Santo Antônio do Pontal|d|2558|-18792|-42069
+Santo Antônio dos Campos|d|2490|-20104|-44969
+Santo Aleixo|d|3213|-22586|-43025
+Santo Agostinho|d|1495|-8352|-34949
+Santo Antônio do Capinzal|d|4910|-28335|-52422
+Santo Antônio Paulista|d|3447|-23551|-46386
+Santo Antônio do Rio Verde|d|5381|-17947|-47463
+Santo Amaro de Minas|d|2698|-20273|-42186
+Santo Antônio do Boqueirão|d|3069|-16530|-46723
+Santo Antônio do Manhuaçu|d|2389|-19680|-41840
+Santo Antônio|d|4807|-28313|-54044
+Santo Antônio|d|940|-5406|-40637
+Santo Antônio do Leite|d|2782|-20353|-43718
+Santo Antônio do Salto|d|2782|-20498|-43462
+Lagoa de Santo Antônio|d|2819|-19570|-44034
+Santo Antônio do Matupi|d|112|-7925|-61564
+Santo Antônio dos Palmares|d|1579|-8764|-35674
+Santo Antônio do Quinze|d|3149|-18494|-40465
+Santo Antônio|d|894|-6126|-39263
+Santo Antônio|d|3108|-18756|-40806
+Santo Antônio de Castro|d|4696|-29311|-51608
+Santo Antônio do Paranapanema|d|3381|-22904|-50422
+Santo Antônio|d|5066|-27407|-54003
+Santo Antônio do Rio Doce|d|2254|-19500|-41016
+Santo Antônio|d|4794|-28789|-51918
+Santo Antônio do Cruzeiro|d|2759|-21202|-45305
+Santo Antônio do Muqui|d|3144|-21012|-41464
+Santo Antônio do Cruzeiro|d|2435|-18794|-43564
+Santo Antônio do Norte|d|2435|-18807|-43512
+Santo Antônio da Serra|d|2397|-20264|-44583
+Santo Antônio da Pindoba|d|963|-3957|-41087
+Santo Antônio da Boa Vista|d|2971|-15874|-44143
+Santo Antônio do Canaã|d|3160|-19825|-40655
+Santo Antônio|d|1587|-8737|-36860
+Santo Antônio do Alegre|d|2595|-19512|-42202
+Santo Antônio da Estiva|d|3702|-21893|-49407
+Santo Antônio d'Oeste|d|0|-12089|-62105
+Santo Antônio|d|935|-6588|-38970
+Santo Antônio do Bom Retiro|d|4805|-28550|-53173
+Santo Antônio de Barcelona|d|1913|-17513|-40108
+Santo Antônio|d|915|-7166|-38884
+Santo Antônio do Mucuri|d|2695|-17790|-41969
+Santo Antônio do Guaporé|d|45|-12544|-63524
+Santo Antônio do Pirapetinga|d|2838|-20609|-43333
+Santo Antônio dos Quilombolas|d|2838|-20558|-43186
+Santo Antônio dos Fernandes|d|1000|-3579|-40494
+Santo Antônio do Iratim|d|3946|-26158|-51408
+Santo Antônio do Rio Grande|d|2545|-20256|-49172
+Santo Antônio do Pousalegre|d|3109|-18519|-40352
+Santo Antônio|d|4707|-28126|-54792
+Santo Antônio das Queimadas|d|1560|-8759|-36187
+Santo Antônio do Rio Preto|d|2730|-21062|-42593
+Santo Agostinho|d|3099|-18413|-41036
+Santo Antonio|d|905|-4713|-40673
+Santo Estevão Velho|d|1846|-12399|-39145
+Santo Inácio|d|4654|-28514|-50168
+Santo Inácio|d|1964|-11111|-42721
+Santo Izidro|d|1033|-4271|-40565
+Santo Izidro|d|4828|-29533|-54787
+Santo Antônio do Imbé|d|3243|-21988|-41875
+Santo Antônio dos Araújos|d|3001|-18015|-42524
+Santo Antônio do Rio Bonito|d|5261|-13010|-54877
+Santo Antônio da Fortaleza|d|2531|-19165|-42896
+Santo André|d|1028|-7827|-38991
+Santo Hilário|d|2833|-20665|-45838
+Santo Antônio|d|2179|-11503|-39617
+Santo Antônio da Vargem Alegre|d|2329|-20321|-44187
+Santo Amaro do Sul|d|4783|-29938|-51898
+Santo Antônio da Vaca Preta|d|2439|-14736|-44661
+Santo Rei|d|4142|-24670|-52455
+Santo Antônio do Fontoura|d|5292|-10581|-52249
+Santo Antônio do Alto Rio Grande|d|2320|-22196|-44491
+Santo Isidro|d|5011|-28072|-55402
+Santo Antônio|d|4856|-29547|-52151
+Santo Antônio do Porto|d|2831|-21547|-44180
+Santo Antônio dos Pinheirinhos|d|4607|-28264|-52088
+Santo Antônio da Itinga|d|2912|-16123|-41804
+Santo Antônio do Glória|d|3088|-20971|-42291
+Santo Antônio do Rio Preto|d|2494|-16912|-46230
+Santo Antonio|d|4862|-28728|-50825
+Santo Antônio do Palmital|d|4217|-23825|-51425
+Santo Antônio de Nova Belém|d|2761|-18476|-41018
+Chácara Santo Humberto|n|3829|-23833|-46759
+Chácaras Santo Amaro - Colônia Zona Sul|n|3829|-23822|-46671
+Santo Antônio|p|1990|-14886|-39092
+Santo Amaro|q|2162|-12950|-38441
+Santo Afonso|p|151|-1628|-48913
+Santo Antônio dos Monteiros|p|174|-1329|-46723
+Lagoa do Santo Antônio|p|2793|-17142|-46822
+Santo Antônio|p|2611|-22477|-45390
+Santo Antônio dos Carvalhos|p|593|-2620|-45156
+Santo Izídio|p|1064|-3473|-40869
+Comunidade Santo Isidoro|p|131|-3404|-64590
+Santo André|p|940|-5488|-40861
+Santo Antônio|p|1900|-10560|-40445
+Santo Antônio|p|1716|-9467|-36652
+Santo Inácio|p|476|-2580|-42750
+Comunidade Santo Antônio do Mucajá|p|114|-3897|-57504
+Comunidade Santo Antônio dos Moraes|p|114|-3402|-57669
+Santo Antônio|p|512|-4016|-43920
+Vila Santo Antônio da Escolinha|p|185|-2515|-47221
+Santo Antônio dos Pelados|p|613|-3982|-45592
+Santo Onofre|p|613|-4160|-46008
+Santo Hilário|p|659|-3156|-42689
+Jardim Santo Onofre/Vila Iracema|n|3824|-23248|-45831
+Sítio Santo Rei|p|1051|-3995|-40897
+Santo Antônio Urindeua|p|255|-702|-47368
+Santo Antônio|p|999|-7251|-38680
+Santo Antônio dos Posseiros|p|999|-7255|-38675
+Santo Antônio|p|548|-4570|-45162
+Santo Antônio|p|2079|-12456|-37933
+Santo Antônio dos Camelos I|p|958|-4149|-40842
+Santo Antônio dos Camelos II|p|958|-4148|-40841
+Santo André|p|2189|-12504|-38591
+Santo Antônio 2|p|1466|-7745|-37681
+Santo Ambrósio|p|1908|-10998|-39227
+Santo Antônio|p|657|-1562|-45454
+Santo Antônio I|p|1862|-14804|-40546
+Santo Antônio II|p|1862|-14801|-40536
+Santo Antônio|p|1653|-9458|-36023
+Santo Antônio da Aldeia|p|2075|-12756|-38949
+Santo Antônio da Pedreira|q|303|338|-50874
+Santo Antônio|p|624|-5587|-44124
+Santo Amaro|p|919|-3100|-40102
+Chácara Santo Ângelo|n|3610|-23584|-46243
+Conjunto Santo Ângelo|n|3610|-23589|-46231
+Santo Ângelo|n|3610|-23602|-46234
+Santo Antônio do Arvoredo|p|483|-3617|-45931
+Vila Santo Antônio|p|207|-1655|-47491
+Vila Santo Antônio I|p|207|-1631|-47485
+Santo Antônio|p|1059|-5243|-38025
+Santo Antônio|p|2515|-14970|-42772
+Santo André|p|2165|-16249|-39016
+Santo Antônio|p|3184|-22276|-42323
+Santo Hilário|p|723|-3359|-41459
+Santo Antônio do Currupira|p|5197|-15112|-56858
+Santo Antônio|p|5507|-15827|-49136
+Santo Antônio|p|622|-3317|-42378
+Vila Santo Antônio|p|928|-6939|-39222
+Santo Amaro|i|264|-2978|-55232
+Santo Amaro|p|179|-1620|-48173
+Santo Antônio|p|1683|-9496|-36763
+Fazenda Novo Santo Antônio|p|968|-5311|-40463
+Vila Santo Antônio|p|1749|-9967|-36911
+Santo Expedito|p|304|-10|-51676
+Santo André|p|2540|-16182|-43338
+Santo Antônio|p|531|-2152|-45729
+Comunidade Santo Antônio|p|5248|-10166|-54215
+Santo Antônio da Cobra|p|1171|-6605|-36575
+Santo Antônio de Palmas|p|2634|-19438|-43930
+Comunidade Santo Antônio|p|115|-2309|-56850
+Santo Antônio da Ventania|p|2512|-20957|-42602
+Vila Santo Antônio|n|3411|-23706|-47012
+Santo Antônio do Taquaruçu|p|3168|-20565|-40984
+Centro do Santo Antônio|p|620|-3387|-43492
+Santo Antônio|p|669|-5930|-42620
+Jardim Santo Antônio da Boa Vista|n|3544|-23317|-45927
+Santo Antônio|p|927|-4043|-40473
+Santo Antônio|p|4273|-24341|-49424
+Santo Antônio|p|2093|-11952|-40531
+Santo Eduardo|p|3155|-21180|-40986
+Bairro Santo Antônio|p|3528|-23601|-49466
+Santo Afonso|p|3137|-19733|-40374
+Santo Antônio de Colares|p|188|-945|-48239
+Santo Antônio|p|2121|-11820|-39668
+Loteamento Santo André|n|3353|-22903|-46596
+Santo Antônio|p|901|-3926|-39381
+Santo Antônio|q|151|-1772|-49076
+Santo Antônio dos Patrícios|p|485|-4361|-45046
+Santo Antônio do Surubim|p|2249|-18141|-42209
+Santo André|p|1882|-12270|-42097
+Santo Antônio Cearense|p|600|-3178|-44071
+Santo Antônio|p|1019|-4174|-38857
+Santo Antônio|p|803|-5413|-42898
+Santo Antônio|n|2214|-17350|-39700
+Santo Antônio I|p|1033|-4219|-40671
+Santo Antônio das Posses|p|2855|-20612|-43120
+Santo Hilário|p|617|-3174|-42693
+Santo Antônio|p|1973|-14301|-42336
+Santo Antônio|p|1901|-13192|-44156
+Santo Antônio|p|2128|-11923|-39963
+Santo Antônio do Iratim|p|4034|-26479|-51427
+Santo Antônio dos Vieiras|p|538|-4696|-44818
+Santo Aleixo|p|1329|-7332|-37397
+Santo Antônio|p|5408|-16745|-50332
+Santo Estevão|i|158|-4382|-53656
+Santo Antônio do Napoleão|p|492|-3121|-43965
+Santo Amaro|q|978|-3547|-39583
+Condomínio Santo Antônio|n|3907|-23566|-47332
+Santo Antônio da Boiada|p|487|-4299|-45793
+Santo Antônio Arrozal|p|2779|-20557|-42223
+Santo Antônio do Indaiá|p|2779|-20543|-42252
+Santo Antônio|p|805|-4111|-42567
+Santo Antônio do Matapi|q|308|90|-51210
+Morro de Santo Antônio|q|2604|-19531|-43174
+Santo Antônio dos Pretos|q|508|-4708|-44172
+Santo Antônio|p|215|-784|-47620
+Santo Antônio|p|2102|-11674|-39671
+Santo André|p|2132|-13064|-40288
+Santo Antônio dos Costas|q|469|-4272|-44656
+Santo Antônio dos Vieiras|q|469|-4215|-44652
+Santo Antônio|p|529|-5587|-44123
+Lagoa de Santo Antônio|q|2793|-17148|-46829
+Santo Antônio do Quebranzol|n|2805|-19086|-47288
+Santo Antônio da Boa Vista|p|2568|-17824|-47271
+Santo Cristo|q|223|-1895|-48525
+Vila Santo Antônio|n|1039|-4923|-39156
+Santo Antônio|p|265|-947|-47334
+Lagoa de Santo Antônio|p|2649|-19259|-44011
+Santo Estevão|p|839|-7510|-45106
+Santo Antônio|p|1224|-5765|-38019
+Santo Antônio|p|776|-10494|-44162
+Santo André|n|5535|-16118|-48291
+Santo Antônio|i|5198|-15326|-52849
+Santo Antônio dos Pretos|q|533|-6159|-46392
+Santo Antônio|i|234|922|-55759
+Santo Antônio|p|729|-7993|-41502
+Santo Antônio|p|782|-5443|-42635
+Santo Antônio|q|204|-2159|-49223
+Santo Antônio do Rio Caji|q|204|-2151|-49226
+Santo Egídio|n|3435|-23795|-46815
+Santo Antônio|q|1874|-12881|-43283
+Chácara Santo Antônio|n|3569|-22579|-48790
+Santo Antônio|q|476|-2728|-42836
+Santo Antônio|i|114|-3635|-57048
+Santo Ângelo|i|114|-3665|-56996
+Santo Estevão|q|153|-1911|-48183
+Sítio Santo Antônio|p|783|-6546|-41611
+Chácara Santo Antônio Bom Jardim|n|3547|-22683|-46935
+Santo Antônio|q|292|-1627|-46169
+Santo Antônio|q|541|-3401|-44345
+Chácaras Santo Olívio|n|3409|-22612|-47224
+Santo Augusto|n|3720|-23339|-47491
+Sítio Santo Antônio|p|818|-5876|-42424
+Santo Amaro|q|2175|-12548|-38703
+Santo Antônio|i|125|228|-69692
+Santo Antônio (BR-307)|i|125|-71|-67002
+Santo Expedito|i|125|388|-69318
+Santo Expedito (Rio Tiquié)|i|125|281|-69787
+Sítio Santo Antônio|i|125|-487|-66487
+Sítio Santo Antônio 2|i|125|-129|-67122
+Santo Antônio do Boachá|p|2343|-19371|-42363
+Santo Antônio do Livramento|p|2343|-19324|-42282
+Santo Antônio|q|166|-2867|-49669
+Santo Antônio e Santa Fé|q|166|-2796|-49665
+Santo Antônio|p|5424|-13926|-46645
+Santo Amaro|q|276|-1616|-47420
+Santo Expedito|q|1860|-11602|-43375
+Santo Inácio|q|662|-3208|-45003
+Santo Antônio da Fartura|a|5219|-15777|-55427
+Santo Antônio dos Coelhos|q|661|-3504|-44082
+Santo André|i|9|-11163|-65018
+Santo André II|i|9|-11174|-65037
+Santo André III|i|9|-11168|-65019
+Santo Antônio|q|2377|-17608|-42440
+Santo Antônio do Fanado|q|2377|-17684|-42518
+Santo Antônio da Esperança|p|5524|-17253|-48584
+Santo Estêvão|n|2183|-12723|-38620
+Santo Antônio|i|83|-4380|-69994
+Chácara Santo Antônio|n|3552|-23184|-46687
+Santo Antônio|p|4374|-27682|-51232
+Santo Amaro|n|1625|-8617|-35111
+Santo Antônio|q|616|-3147|-44421
+Santo Expedito|n|1005|-5724|-39603
+Vila Santo Antônio|n|4161|-24272|-53760
+Santo Antônio|i|87|-4391|-59219
+Comunidade Santo Antônio da Maloca|i|82|-2807|-57314
+Santo Antônio|q|589|-3227|-45145
+Santo Antônio São Braz|q|589|-3249|-45146
+Santo Antônio|q|658|-2223|-45309
+Santo Antônio|q|207|-2036|-47400
+Santo Inácio|n|1740|-9297|-35564
+Santo Antônio|n|2165|-16183|-38977
+Santo Antônio|q|2117|-12797|-43244
+Santo Antônio|q|2096|-12632|-38990
+Santo Amaro|q|2004|-14278|-38999
+Santo Antônio|q|1014|-5631|-40705
+Santo Antônio de Viseu|q|222|-2558|-49572
+Santo Antônio do Vizeu|q|222|-2563|-49575
+Santo Antônio|q|222|-2576|-49502
+Santo Antônio|q|2173|-11100|-44791
+Bairro Santo Inácio|n|3623|-20632|-48278
+Santo Antônio|q|190|-1752|-47983
+Santo Antônio|i|466|-5048|-46113
+Santo Antônio Canafístula|q|1807|-10228|-36812
+Santo Antônio|i|210|-6965|-58376
+Santo Antônio do Coco|q|461|-3392|-44561
+Santo Antônio do Coco 2|q|461|-3391|-44570
+Santo Angelo|i|5280|-15335|-53881
+Santo Expedito - Sangradouro|i|5280|-15555|-53980
+Santo Antônio dos Caboclos|q|536|-2644|-43928
+Santo Antônio dos Grigilio|q|536|-2778|-43972
+Santo Antônio|q|179|-1674|-48090
+Santo Antônio|q|588|-2944|-45305
+Santo Inácio|q|588|-3016|-45268
+Chácara Santo Antônio|n|3803|-22629|-47003
+Santo Antônio|q|563|-3122|-45005
+Santo Antônio|q|580|-2622|-44958
+Santo Antônio da Pedra Bonita|n|2675|-20123|-41696
+Santo Antônio|q|2124|-13106|-42016
+Santo Antônio|i|130|-5555|-63074
+Santo Augostinho|i|130|-5641|-63176
+Santo Antônio do Jacapari|i|132|-2658|-67399
+Santo Antônio|i|92|-3355|-59323
+Santo Inácio|q|643|-2876|-44997
+Santo Antônio|i|164|-3782|-56814
+Santo Antônio|n|4663|-30133|-52007
+Santo Antônio Canafístula|q|1958|-10675|-40061
+Santo Inácio|q|453|-2390|-44583
+Santo Antônio do Apituã|i|89|-6736|-64603
+Santo Antônio do Costa|q|636|-4283|-44656
+Santo Antônio|q|565|-3768|-44591
+Santo Antônio do Guiné|q|2838|-20731|-43289
+Santo Antônio|q|2838|-20567|-43187
+Santo Antônio de Pinheiros Altos|q|2838|-20559|-43186
+Santo Antônio|q|631|-5057|-43721
+Santo Antônio|i|261|-8885|-49752
+Santo Elias Ranguity|i|117|-1964|-61301
+Balneário Santo Antônio|n|3536|-22178|-47886
+Santo Euzébio|i|79|-4401|-71138
+Santo André|i|5202|-14516|-53160
+Santo Antônio|i|5202|-14582|-53021
+Santo do Céu|i|5202|-14569|-53070
+Santo São Pedro|i|113|-2344|-65130
+Fazenda Santo Antônio|o|5569|-16037|-47449
+Fazenda Santo Antônio (Café sem Troco)|o|5569|-15930|-47601
+Santo Antônio|q|1863|-11738|-42081
+Santo Antônio das Posses|n|2562|-20783|-46028
+Santo Antônio dos Pretos|q|604|-2598|-43355
+Santo Agostinho|n|2121|-11899|-39662
+Santo Antônio do Guaporé|q|7|-12443|-64231
+Santo Amaro|i|62|-9154|-69838
+Santo Antônio do Cumaru|n|173|-1423|-47333
+Santo Antônio do Aneba|i|128|-2965|-58505
+Santo Antônio|a|501|-4725|-43039
+Santo Inácio|i|75|-3445|-68213
+Santo Antônio|q|600|-2927|-44065
+Santo Antônio dos Sardinhas|q|555|-4560|-44428
+Santo Antônio|q|1846|-12314|-39167
+Santo Antônio|i|65|-8409|-72574
+Santo Antônio|n|4527|-26760|-49251
+Santo Isidoro|n|4292|-25540|-53241
+Santo Antônio|q|2180|-12648|-38980
+Santo Antônio da Jaqueira|q|2180|-12724|-39048
+Santo Antônio e Vidal|q|2180|-12645|-38985
+Fazenda Santo Antônio da Laguna|q|5353|-14861|-48872
+Santo Inácio|q|1973|-14369|-42254
+Santo Antônio|q|502|-2011|-44681
+Vila Santo Isidoro|q|2312|-16994|-42497
+Chácaras Santo Antônio|n|3689|-23091|-47981
+Santo Antônio das Perobas|n|3545|-20984|-49576
+Santo Antônio|i|444|-9422|-48082
+Santo Antônio dos Moreiras|q|2274|-17639|-42323
+Residencial Santo Antônio|n|3806|-22824|-45682
+Santo Antônio|i|68|-9216|-70286
+Santo Antônio|q|2646|-17271|-42135
+Santo Antônio do Pouso Alto|n|2305|-20315|-43099
+Santo Antônio do Requerente|n|2988|-19919|-42648
+Santo Antônio II|o|882|-4888|-42854
+Santo Antônio do Morro Grande|q|2877|-21115|-43828
+Santo Antônio|n|2539|-17190|-44102
+Santo Antônio 2|q|1715|-9666|-37303
+Santo Antônio|q|1715|-9665|-37308
+Santo Antônio dos Calmons|a|2175|-12578|-38781
+Fazenda Santo Antônio da Boa Vista|o|3754|-21133|-47907
+Santo Antônio|a|460|-5406|-46444
+Chácara Santo Antônio / Ranchos|n|3782|-20087|-50981
+Santo Amaro (RJ-208)|o|3191|-21973|-41238
+Santo Antônio|n|4311|-27618|-51004
+Santo Antônio|a|564|-5268|-43299
+Santo Antônio|a|1763|-10543|-37018
+Fazenda Santo Ângelo|o|3066|-19524|-47935
+Santo Antônio|a|1764|-10301|-37666
+Fazenda Santo Antônio|o|3813|-22073|-48022
+Chácara Santo Ângelo|o|3544|-23269|-46145
+Santo Apolônio Grotão|a|1873|-12490|-40703
+Alto de Santo Antônio|a|1793|-10378|-36586
+Santo Antônio|o|1057|-3691|-40466
+Santo Hilário|o|1057|-3678|-40546
+Santo Hilário I|o|1057|-3677|-40543
+Santo Antônio|a|2205|-10443|-38016
+Santo Antônio do Sapezeiro|o|3780|-22826|-47487
+Santo Antônio do Fontoura|a|5276|-10551|-52180
+Comunidade Santo Antônio do Palmar|o|151|-1695|-49015
+Fazenda Santo Aleixo|o|2848|-21737|-46536
+Fazenda Santo Antônio|o|1865|-11713|-45980
+Santo Inácio|o|501|-4409|-42971
+Santo Antônio|o|3048|-17753|-41571
+Sítio Santo Antônio|o|941|-7184|-39507
+Sítio Santo Antônio 1|o|941|-7185|-39507
+Sítio Santo Antônio 2|o|941|-7187|-39503
+Sítio Santo Antônio 3|o|941|-7190|-39500
+Sítio Santo Antônio 4|o|941|-7190|-39508
+Sítio Santo Antônio 5|o|941|-7195|-39503
+Sítio Santo Antônio 6|o|941|-7194|-39499
+Santo Antônio da Boa Vista|a|1660|-9221|-36057
+Comunidade Santo Antônio|o|3164|-18722|-40115
+Comunidade Santo Antônio 2|o|3164|-18720|-40116
+Santo Antônio do Campo Verde|a|875|-4872|-41683
+Santo Antônio|o|2604|-19541|-43156
+Santo Antônio|o|508|-4321|-43910
+Santo André|l|1014|-5494|-40865
+Santo Antônio|o|1784|-10937|-37715
+Sítio Santo Antônio|o|1477|-7647|-40461
+Santo Antônio do Cachorro Trepado|o|612|-4000|-45441
+Santo Estevão|o|475|-5783|-45220
+Sítio Santo Antônio|o|913|-7330|-39407
+Santo Antônio do Amarelo|o|3262|-22052|-43007
+Comunidade Santo Eduardo|o|131|-3616|-64274
+Santo Antônio|o|2782|-20579|-43430
+Santo Antônio do Brejo|o|2782|-20349|-43794
+Santo Antônio da Gertrudes|o|156|-1783|-54539
+Santo Antônio do Iapó|o|3981|-24744|-49997
+Santo Antônio dos Cavaleiros|o|3706|-22037|-47365
+Santo Antônio|l|1506|-7743|-37696
+Santo Antônio|o|2642|-15287|-44244
+Assentamento Santo Antônio Agrovila 1|o|1289|-6891|-38468
+Assentamento Santo Antônio Agrovila 2|o|1289|-6894|-38482
+Santo Antônio|o|1007|-5278|-38635
+Santo Antônio II|o|1007|-5278|-38638
+Sítio Santo Antônio|o|1485|-8161|-35769
+Santo Antônio|o|1062|-5867|-40548
+Fazenda Santo Antonio|o|1953|-10393|-39051
+Santo Antonio|o|1953|-10403|-39045
+Santo Estevão|o|966|-6241|-38760
+Sítio Santo Antônio|o|966|-6503|-38891
+Santo Amaro|o|1074|-3649|-41046
+Santo Amaro I|o|1074|-3643|-41045
+Santo Antônio dos Gundes|o|541|-3330|-44181
+Santo Agostinho|o|2012|-16940|-39669
+Povoado Santo Isídio|o|512|-4137|-44064
+Santo Antônio dos Temóteo|o|512|-4134|-44024
+Fazenda Santo Antônio da Lavagem|o|1750|-9142|-36083
+Comunidade Santo Antônio do Murituba|o|212|-2554|-56446
+Santo Antonio|o|1860|-11147|-43523
+Sítio Santo Antônio 1|o|3310|-22524|-47165
+Sítio Santo Antônio 2|o|3310|-22536|-47212
+Fazenda Santo Antônio|o|1741|-9841|-36164
+Santo Antônio|l|4572|-28626|-49501
+Santo Antônio|o|920|-4782|-39808
+Sítio Santo André|o|3386|-23052|-47499
+Santo Antônio|o|1051|-4059|-41001
+Santo Antônio e São José|a|2053|-12423|-41037
+Santo Antonio|o|2086|-10326|-39331
+Santo Antônio|o|977|-3719|-39649
+Santo Antônio|a|1451|-6782|-36227
+Santo Antônio I|o|999|-7251|-38680
+Santo Antônio II|o|999|-7261|-38682
+Santo Estevão|o|2035|-13644|-39782
+Santo Amaro|o|3245|-21266|-41117
+Santo Antônio|o|3245|-21437|-41147
+Santo Antônio|o|980|-3025|-39870
+Santo Antônio dos Camelos|o|958|-4145|-40839
+Santo Aleixo|o|899|-3420|-39876
+Santo Cristo|o|3244|-21606|-42305
+Santo Onofre|o|971|-4267|-40763
+Fazenda Santo André|o|3457|-22113|-49606
+Santo Antônio 1|o|1466|-7766|-37690
+Santo Antônio 3|o|1466|-7737|-37691
+Santo Antônio 4|o|1466|-7766|-37682
+Fazenda Santo Antônio|o|2938|-22235|-45555
+Santo Amaro|o|1027|-5450|-39803
+Assentamento Santo Antônio|o|666|-3301|-45618
+Povoado Santo Antônio|o|666|-3378|-45468
+Santo Antônio|o|637|-4028|-44390
+Santo Amaro|o|998|-3523|-40417
+Santo Antonio de Aldeia|o|2075|-12758|-38946
+Chácaras Santo Antônio|l|3002|-20212|-45002
+Condomínio Santo André|o|3733|-21504|-49743
+Fazenda Santo Antônio|o|1991|-11715|-38407
+Sítio Santo Elias|o|1067|-3881|-40904
+Santo Antonio|o|1938|-13167|-44677
+Assentamento Santo Antônio|o|1392|-6777|-37846
+Alto Santo|o|483|-3639|-45924
+Santo Antônio do Rio Caxias|o|658|-2079|-45398
+Santo Nome de Maria|o|793|-4139|-42715
+Sítio Santo Antônio dos Alves|o|1059|-5297|-37988
+Sítio Santo Estevão|o|1059|-5290|-38020

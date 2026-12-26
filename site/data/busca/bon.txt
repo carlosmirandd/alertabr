@@ -1,0 +1,275 @@
+Bonsucesso|b|3479|-23409|-46404|101011
+Bonsucesso|b|949|-3780|-38588|35766
+Bonsucesso|b|3242|-22866|-43254|16872
+Bonança|b|3654|-23488|-46796|23431
+Bonsucesso|b|2309|-19989|-43983|8275
+Bonfim|b|2162|-12927|-38508|8037
+Bongi|b|1596|-8066|-34919|7060
+Bonfiglioli|b|3560|-23206|-46888|9368
+Bonfim|b|2309|-19910|-43951|4010
+Alto da Bondade|b|1575|-7985|-34910|7746
+Boneca do Iguaçu|b|4261|-25521|-49195|7040
+Bonfim|b|4970|-29688|-53817|6748
+Bonsucesso|b|4046|-25376|-51475|7346
+Bonfim|b|3174|-20300|-40314|5973
+Boné Azul|b|303|91|-51073|4124
+Bonfim|b|2973|-21152|-44254|6522
+Alto da Bonança|b|994|-3862|-38575|3727
+Bonfim|b|2663|-21738|-43345|2771
+Bonfim|b|1539|-7877|-34915|3887
+Bonsucesso|b|1575|-8010|-34850|2489
+Bonsucesso|b|3255|-22872|-42438|3652
+Alto Bonito|b|4359|-26787|-50998|3903
+Bonfim|b|4969|-29730|-52423|3028
+Bonfim|b|3654|-23524|-46778|1621
+Bonfim|b|169|-1114|-48399|1226
+Jardim Bonfim|b|3525|-22431|-46810|2831
+Conjunto Bonsucesso|b|2309|-19978|-43992|730
+Alto Bonito|b|237|-3845|-50633|2770
+Parque Bonsucesso|b|3191|-21723|-41316|1082
+Vila Bonfim|b|3434|-23640|-46844|1047
+Bonatto|b|4168|-26248|-52667|1320
+Bonfim|b|3175|-23015|-44335|806
+Alto Bonito|b|785|-2889|-41661|1044
+Bondarovsky|b|3234|-22416|-44259|1353
+Bonfim|b|3677|-22714|-47114|343
+Alto Bonito|b|4581|-26619|-50663|790
+Nova Bonita|b|1209|-6450|-36883|783
+Bonete|b|3499|-23923|-45342|220
+Bonfim|b|4386|-26892|-53162|325
+Bonfim|b|4659|-28730|-54916|329
+Bonfim Paulista|d|3754|-21265|-47816
+Bonfim da Feira|d|1957|-12268|-39203
+Bonfim|d|1057|-3773|-40398
+Bonito|d|924|-4402|-39457
+Bonhu|d|1045|-4856|-38162
+Bonito|d|4671|-30680|-51783
+Bonfim de Ipirá|d|1994|-11929|-39748
+Bonança|d|1573|-8109|-35189
+Alto Bonito|d|1489|-8505|-35797
+Bonfim|d|1619|-7682|-37214
+Bonita|d|1639|-7697|-40248
+Bonfim do Arari|d|467|-3401|-44800
+Bonfim|d|1055|-5524|-39493
+Bonito de Urucuia|d|3073|-16061|-45506
+Alto Bonito|d|2093|-11723|-40407
+Lagoa Bonita|d|5131|-22267|-54225
+Novo Bonfim|d|2249|-17866|-42312
+Lagoa Bonita|d|2451|-19109|-44211
+Bonsucesso|d|3104|-20982|-41559
+Bonfim da Barra|d|2305|-20221|-43035
+Bonança|d|2579|-15745|-44236
+Alto Bonito|d|380|-9207|-47050
+Vila do Bonifácio|p|174|-848|-46611
+Bonomão|p|2120|-9532|-38375
+Bonitinho|p|924|-4447|-39414
+Bonifácio|p|1716|-9433|-36541
+Bonfim|p|1065|-3406|-39275
+Alto Bonito|p|1675|-9377|-38066
+Chácaras Bonsucesso|n|3824|-23120|-45973
+Lagoa Bonita|p|1795|-10207|-37586
+Fazenda Bonsucesso|p|1930|-12343|-38754
+Bonsucesso|p|2117|-12983|-43021
+Bonsucesso|p|1804|-9749|-37525
+Bonfim|p|2890|-15524|-42703
+Alto Bonito|p|622|-3171|-42314
+Bonzão de Baixo|p|2056|-11444|-41860
+Bonito|p|1210|-6214|-38426
+Alto Bonito|p|606|-7408|-46921
+Praia Bonita|i|4377|-27228|-52565
+Bonfim|p|1764|-10426|-37796
+Bonfim|p|1808|-11030|-37845
+Bonfim|p|1955|-10706|-38173
+Bonsucesso|p|2069|-11708|-40058
+Bongaba|q|3213|-22646|-43182
+Lagoa Bonita|p|596|-4781|-44824
+Lagoa Bonita|p|2230|-12041|-40968
+Bonito|p|1723|-10361|-36339
+Bonito 2|p|1723|-10366|-36337
+Alto Bonito|p|2070|-14323|-43708
+Alto Bonito|p|2140|-11366|-42012
+Bonito|p|546|-4997|-44927
+Alto Bonito|p|485|-4140|-45001
+Bonfim do Limoeiro|p|468|-2869|-44077
+Alto Bonito|p|553|-4904|-45458
+Bonfim do Amianto|p|1875|-14415|-40534
+Bonito de cima|p|2240|-12227|-41250
+Bonsucesso|p|2172|-11933|-38866
+Bonfim|p|391|-11829|-47614
+Bonina|p|5459|-14523|-46116
+Bonfim|p|2428|-18246|-42889
+Bonita|p|1311|-6903|-35300
+Alto Bonito|q|593|-2529|-45115
+Bonito|p|1746|-9592|-36411
+Alto do Bonito|q|2196|-10634|-40136
+Bonita|i|533|-5881|-45980
+Bonança|q|1874|-13113|-43387
+São Bonifácio|i|114|-3746|-57027
+Bonfinópolis|p|422|-9813|-47813
+Bonfim|q|153|-1568|-48338
+Bonfim|p|1769|-10701|-37187
+Recanto Bonanza|n|3790|-23312|-46295
+Alto Bonito|i|59|-9358|-71015
+Bona|i|157|1217|-54657
+Alto Bonito|q|486|-3760|-42747
+Alto Bonito|q|589|-3229|-45164
+Alto Bonito|q|513|-1817|-44874
+Alto Bonito|q|588|-2867|-45289
+Bonito|i|445|-6138|-47505
+Vila Alto Bonito|a|216|-5600|-49341
+Lagoa Bonita|n|3437|-22479|-47163
+Residencial Lagoa Bonita I|n|3437|-22490|-47168
+Residencial Lagoa Bonita III|n|3437|-22505|-47184
+Bonião|i|120|-8117|-67252
+Alto Bonito|q|2184|-11096|-41669
+Alto Bonito|q|1877|-11947|-41271
+Bonasa Alimentos|o|5569|-15888|-47485
+Bonasa Granja 31 - Nuc Rural Sobradinho II|o|5569|-15637|-47787
+Bonita Itaipava|i|540|-5086|-45687
+São Bonifácio|n|4483|-28720|-49595
+Loteamento Bonassoli|n|3939|-25594|-49623
+Bonifácio|n|3555|-22939|-46234
+Bonfim|q|600|-3100|-44040
+Bonfim 2|q|600|-3104|-44041
+Alto Bonito|q|647|-1762|-44940
+Recanto Bontorim|n|3920|-22831|-51203
+Bonsucesso|q|1853|-12103|-38510
+Bonito da Pedreira|l|303|377|-50899
+Bongue|q|1776|-10436|-36534
+Bonsucesso|o|5417|-16613|-49105
+Bonsucesso|n|2305|-20318|-43026
+Bonsucesso|o|3824|-23104|-46005
+Alto Bonito|a|1908|-10948|-39268
+Alto Bonito|a|460|-5015|-46799
+Alto do Bonito|a|180|-1802|-46320
+Bonita|a|1253|-6903|-35301
+Fazenda Bonfim|o|1057|-3759|-40378
+Bonito das Umburanas|a|2123|-9955|-37999
+Bonitinho|o|653|-5337|-43143
+Bonsucesso|o|3260|-22251|-42795
+Bonsucesso|o|817|-2991|-41697
+Alto Bonito|a|393|-7642|-48286
+Bonança|o|1648|-8118|-35212
+Bonário|l|582|-5797|-43403
+Bonfim - Rio Jaguari|o|3677|-22696|-47127
+Bonfim Mal Acabado|o|1817|-11059|-37182
+Bonfim|o|2176|-13019|-39292
+Vila Bonfim|o|2176|-13021|-39217
+Bonfim|o|1784|-10800|-37718
+Bonfim|o|2231|-13284|-39240
+Bonfim|o|2201|-11701|-38916
+Morro Bonito|l|4443|-28611|-48989
+Fazenda Bonitinho|o|924|-4447|-39422
+Fazenda Bonitinho II|o|924|-4449|-39427
+Bonsucesso|o|1045|-4910|-37939
+Alto Bonito|l|1878|-12842|-42719
+Alto Bonito|o|1929|-11667|-39253
+Fazenda Bonfim|o|1929|-11592|-39287
+Bons Amigos|a|389|-6542|-47598
+Bonfim I|o|1065|-3406|-39275
+Bonfim|o|2851|-20505|-42954
+Alto Bonito|o|613|-4078|-45952
+Bonsucesso|o|2606|-20251|-43718
+Alto Bonito|o|490|-4285|-46381
+Bonsucesso|o|2153|-10793|-38457
+Bonfim|o|1860|-10742|-42864
+Lagoa Bonita|o|1860|-10980|-43831
+Lagoa Bonita|o|3310|-22519|-47187
+Sítio Bonito|o|1440|-7145|-35232
+Bonsucesso|a|1178|-5166|-35907
+Fazenda Bonfim|o|1673|-10102|-36284
+Bonito|o|1051|-4016|-40850
+Assentamento Bonfim|o|686|-4141|-42431
+Bonfim|o|5449|-15565|-49230
+Alto Bonito|o|1795|-10157|-37502
+Bonito|o|971|-4346|-40630
+Bonito I|o|971|-4343|-40628
+Bonfim|o|745|-3812|-42232
+Fazenda Bonfim|o|1779|-11358|-37725
+Sítio Bonsucesso|o|1027|-5583|-39728
+Lagoa Bonita|o|2091|-18078|-39810
+Assentamento Alto Bonito|o|808|-6937|-42081
+Alto Bonito|o|823|-4450|-41601
+Bonito|o|2854|-15707|-43220
+Sítio Bonfim|o|2125|-10112|-42479
+Bonfim Ramal 1|o|126|-3507|-68954
+Bonfim Ramal 2|o|126|-3516|-68951
+Bonfim Ramal 3|o|126|-3510|-68961
+Bonfim Ramal 4|o|126|-3523|-68936
+Fazenda Bonfim|o|1991|-11901|-38307
+Bonito|o|486|-3597|-42808
+Fazenda Bonfim|o|3412|-21364|-47757
+Lagoa do Bonga|o|2612|-17569|-42839
+Alto Bonito|l|566|-3573|-42614
+Bonilha|o|564|-5212|-43213
+Sítio Bonita 1|o|1639|-7701|-40259
+Sítio Bonita 2|o|1639|-7707|-40250
+Bonfim Conceição|o|1048|-3355|-40286
+Bonitão|o|582|-5518|-43375
+Lagoa Bonita|o|1934|-12195|-38814
+Alto Bonito|o|466|-4930|-45954
+Fazenda Bonanza|o|466|-5157|-45925
+Boneca do Botelho|o|457|-3805|-45891
+Boneca do Marçal|o|457|-3814|-45882
+Lagoa Bonita|o|1015|-4607|-38551
+Sítio Bonito|o|1055|-5610|-39452
+Sítio Bonito I|o|1055|-5609|-39453
+Bonita|o|1902|-11783|-41736
+Lagoa Bonita|o|1902|-11709|-41791
+Povoado Alto Bonito|o|594|-3947|-45205
+Bonito II|o|909|-6862|-39783
+Sítio Bonito|o|1497|-8592|-36309
+Lagoa Bonita|o|2113|-10802|-41379
+Lagoa Bonita|o|1885|-10432|-43794
+Alto do Bonito|o|1878|-12837|-42720
+Bonito|o|675|-6219|-42827
+Bonito|o|2199|-12771|-43983
+Alto Bonito|o|1594|-8775|-35963
+Sítio Bonita|o|1253|-6904|-35305
+Morro Bonito|o|2213|-11823|-40851
+Bonsucesso|o|1928|-12779|-39151
+Fazenda Bonsucesso|o|1928|-12780|-39151
+Bonfim|o|1000|-3605|-40476
+Bonfim I|o|1000|-3602|-40482
+Alto Bonito|o|550|-3981|-44904
+Loteamento Bonazza|l|4583|-28526|-49471
+Bonfim|o|1813|-11323|-37521
+Bonito do Aporema|o|309|1155|-50826
+Alto Bonito|o|1895|-11096|-40164
+Lagoa Bonita|o|1727|-9361|-37403
+Alto Bonito|o|504|-2431|-46182
+Bonifácio|o|4732|-29571|-52008
+Alto Bonito|o|452|-3014|-42080
+Assentamento Bonfim|o|1082|-5558|-36658
+Alto Bonito|o|556|-7083|-45146
+Bonfim|o|896|-3590|-40496
+Bonfim I|o|896|-3596|-40489
+Bonsucesso|o|2974|-20459|-42147
+Alto Bonito|o|716|-4443|-41983
+Bonjardim|o|756|-9792|-45380
+Bonsucesso|o|3497|-23160|-46162
+Alto Bonito|o|801|-3394|-42036
+Fazenda Bonsucesso|o|1853|-12094|-38526
+Bongue|o|3002|-20252|-44943
+Bonsucesso|o|1794|-10352|-37429
+Bonfim|o|2195|-14458|-43204
+Bonfim|o|2531|-19219|-43075
+Bonitinho|o|1688|-9078|-35312
+Bonsucesso|o|1881|-12651|-43974
+Alto Bonito|o|487|-4323|-45582
+Lagoa Bonita|o|487|-4373|-45506
+Bonfim dos Pedrosas|l|1296|-7043|-38359
+Alto Bonito|o|2102|-11611|-39677
+Alto da Boniteza|o|2094|-12980|-39092
+Alto do Bonfim|o|2103|-13766|-39587
+Sítio Bonita|o|1311|-6905|-35293
+Bonsucesso|o|2244|-18389|-47430
+Sítio São Bonfim|o|1746|-9589|-36433
+Alto do Bonsucesso|o|2305|-20326|-43034
+Bonito|o|2305|-20252|-43096
+Bonifácio|o|2643|-20120|-45574
+Condomínio Lagoa Bonita|o|5421|-18615|-50242
+Bonfim|o|1406|-7057|-36798
+Alto Bonito|o|842|-5825|-41854
+Bonfim|o|2527|-18004|-43293
+Sítio Bonfim|o|1296|-7046|-38365

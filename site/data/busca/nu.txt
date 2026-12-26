@@ -1,0 +1,186 @@
+Núcleo Industrial|b|5122|-20494|-54728|5785
+Núcleo Habitacional Santa Felicidade-PROFILURB|b|4120|-23457|-51928|541
+Nunes|b|4836|-28218|-51513|1258
+Residencial Nunes|b|3535|-23106|-48622|657
+Núcleo Urbano de Posse dos Coutinhos|b|3259|-22800|-42718|507
+Núcleo Bandeirante|r|5569|-15871|-47968
+Núcleo Industrial|b|3049|-19530|-42643|26
+Núcleo Colonial Pio XII (São Gerônimo)|d|957|-4080|-38700
+Sítio dos Nunes|d|1527|-8048|-37835
+Nuguaçu|d|2084|-10828|-40495
+Núcleo João Pinheiro|d|2549|-19300|-44105
+Núcleo Tritícola|d|4402|-27143|-50749
+Núcleo Rural Casa Grande|p|5569|-15952|-48086
+Núcleo Rural Boa Esperança|p|5569|-15835|-48253
+Núcleo Rural Cariru|p|5569|-15909|-47518
+Núcleo Rural Lago Oeste|p|5569|-15600|-47963
+Núcleo Rural Lamarão|p|5569|-15968|-47500
+Núcleo Rural Rajadinha|p|5569|-15747|-47663
+Núcleo Rural Rajadinha III|p|5569|-15727|-47655
+Núcleo Rural Sarandi|p|5569|-15581|-47744
+Núcleo Rural São José|p|5569|-15704|-47372
+Núcleo de apoio rural Rio Preto|p|16|-8333|-62891
+Núcleo Hortifrutigranjeiro|p|4377|-27196|-52677
+Núcleo 2 - Projeto Maniçoba 2|p|2044|-9283|-40283
+Núcleo 1 - Projeto Curaçá 1|p|2044|-9145|-40085
+Núcleo 2 - Projeto Curaçá 2|p|2044|-9117|-40068
+Núcleo Juca Viana II|p|2044|-9387|-40430
+Núcleo 3 São Gonçalo|p|1452|-6808|-38245
+Núcleo BB|p|666|-3232|-45806
+Núcleo G I|p|666|-3246|-45756
+Núcleo G II|p|666|-3281|-45819
+Núcleo F|p|1029|-3770|-39292
+Núcleo SD I|p|1029|-3794|-39309
+Núcleo SD II|p|1029|-3800|-39330
+Núcleo Habitacional 1 - Área F|p|2639|-15121|-43948
+Núcleo Habitacional 2 (NS-2)|p|2639|-15156|-43947
+Núcleo Habitacional 2 - Área F|p|2639|-15152|-43924
+Núcleo Mocambinho|p|2639|-15093|-44016
+Núcleo de Serviço 1 - NS - 1/B|p|2639|-15146|-43984
+Núcleo Lago Negro|n|3700|-22742|-47702
+Núcleo 2|p|1915|-13876|-43750
+Núcleo Habitacional N. 3|p|786|-3468|-42281
+Núcleo Habitacional N. 5|p|786|-3460|-42250
+Núcleo 11 da Colone|p|588|-2983|-45520
+Núcleo 13 da Colone|p|588|-3007|-45603
+Núcleo 7 da Colone|p|588|-2971|-45567
+Núcleo 8 da Colone|p|588|-2956|-45616
+Núcleo 9 da Colone|p|588|-2922|-45582
+Núcleo Urbano de Carajás|n|240|-6071|-50069
+Núcleo Colonial do Incra|p|2030|-13776|-39185
+Nu Porã / N Porã|i|5134|-22249|-54770
+Núcleo 3 - Projeto Curaçá 3|n|2044|-9142|-40026
+Núcleo Juca Viana I|n|2044|-9392|-40429
+Recanto Nuara|p|5179|-20282|-55258
+Núcleo I|p|1909|-9872|-39031
+Núcleo 1|p|2228|-14771|-42819
+Núcleo 2|p|2228|-14788|-42847
+Núcleo AD|p|464|-3101|-45710
+Núcleo CS|p|464|-3036|-45750
+Núcleo Eldorado|p|464|-3053|-45696
+Núcleo G|p|1054|-3731|-39271
+Núcleo H|p|1054|-3698|-39267
+Núcleo Urbano de São Domingos|n|3928|-23655|-51472
+Núcleo 3|p|2195|-14750|-42876
+Sítio dos Nunes|n|3587|-23383|-46610
+Núcleo Habitacional de Ceraima|n|1969|-14284|-42714
+Núcleo Vicente Matheus|n|3311|-23389|-46288
+Nuzar|i|475|-5908|-45383
+Núcleo Colonial Aliança do Gurguéia|p|727|-8090|-43778
+Núcleo Urbano Conjunto Campo Grande|n|2704|-20371|-43467
+Núcleo Urbano Liberdade|n|2704|-20388|-43465
+Núcleo Urbano RO-010|n|19|-11722|-61825
+NU Oiticicas|n|1065|-3297|-39237
+Núcleo Urbano Pomares-Medianeira|n|4991|-30354|-54273
+Núcleo Urbano Santa Clara|n|4991|-30386|-54355
+Núcleo Rural Santos Dumont|l|5569|-15667|-47626
+Núcleo Rural Sussuaruna|l|5569|-15946|-47419
+Núcleo Rural Coperbrás|u|5569|-15760|-47548
+Núcleo Urbano Ajuaí|n|276|-1612|-47748
+Núcleo Urbano Castanheiro|n|276|-1586|-47810
+Núcleo Urbano Cristo Rei|n|276|-1501|-47745
+Núcleo Urbano Livramento do Crauateua|n|276|-1542|-47714
+Núcleo Urbano Menino Jesus - Poeirinha|n|276|-1514|-47360
+Núcleo Urbano Prainha|n|276|-1624|-47811
+Núcleo Urbano Santa Maria do Crauateua|n|276|-1578|-47701
+Núcleo Urbano Santa Maria do Muraiteua|n|276|-1510|-47841
+Núcleo Urbano Santa Rita de Barreiras|n|276|-1616|-47392
+Núcleo Urbano Santana do Urucuri|n|276|-1582|-47594
+Núcleo Urbano Santo Antônio|n|276|-1479|-47543
+Núcleo Urbano São Jorge|n|276|-1481|-47661
+Núcleo Urbano Vila do Carmo|n|276|-1547|-47513
+Numanawa|i|71|-8057|-71795
+Núcleo Represa|n|3684|-22818|-46865
+Núcleo entre Montes|n|3684|-22789|-46870
+Núcleo Urbano Conjunto Nova Canaã|n|1795|-10166|-37485
+Núcleo C2|n|1024|-3452|-39151
+Núcleo Urbano Condomínio Porto Belo|n|1806|-9933|-37258
+Núcleo Urbano Conjunto José Ivan de Aragão|n|1806|-9923|-37474
+Núcleo Urbano Conjunto Júlio Alves de Sá|n|1806|-9900|-37408
+Núcleo Urbano Conjunto Maria Odete|n|1806|-9891|-37415
+Núcleo Urbano Conjunto Maria da Conceição Menezes|n|1806|-9900|-37256
+Núcleo Urbano Conjunto Pedro Canuto de Melo|n|1806|-9968|-37592
+Núcleo Urbano da Estrada João Pinheiro BR-413|n|3060|-18542|-48598
+Núcleo Residencial Usina Junqueira|n|3496|-19994|-47798
+Núcleo Urbano Rio Parnaíba|n|786|-3488|-42365
+Ñu Vera II|i|5142|-22186|-54864
+Núcleo Urbano Conjunto Morada do Sol|n|1796|-10463|-37208
+Nuguaçú|q|2127|-10729|-40451
+Núcleo Agrovale Área V|a|2044|-9462|-40439
+Vila Nunes|i|81|-1627|-62941
+Núcleo II-150|n|1909|-9877|-38998
+Núcleo Urbano do Planalto da Serra Verde|n|3536|-22234|-47721
+Nutewa|i|79|-5140|-71870
+Chácaras Nuc. Rural Ponte Alta|o|5569|-15987|-48083
+Núcleo Rural Boqueirão A|o|5569|-15785|-47758
+Núcleo Rural Boqueirão B|o|5569|-15786|-47750
+Núcleo Rural Capão Comprido (EC S. Bartolomeu)|o|5569|-15910|-47742
+Núcleo Rural Capão Seco|o|5569|-15958|-47544
+Núcleo Rural Capão da Erva|o|5569|-15736|-47721
+Núcleo Rural Córrego Urubu - Lago Norte|o|5569|-15708|-47851
+Núcleo Rural Córrego do Arrozal|o|5569|-15638|-47727
+Núcleo Rural Córrego do Meio|o|5569|-15686|-47709
+Núcleo Rural Fazenda Larga|o|5569|-15548|-47456
+Núcleo Rural Guilhada|o|5569|-15948|-47744
+Núcleo Rural Monjolo|o|5569|-15933|-48085
+Núcleo Rural Morumbi|o|5569|-15529|-47636
+Núcleo Rural Nova Betânia - Jardim Botânico|o|5569|-15962|-47800
+Núcleo Rural Pipiripau - Fazenda Paraná|o|5569|-15504|-47500
+Núcleo Rural Pipiripau II|o|5569|-15535|-47512
+Núcleo Rural Ponte Alta|o|5569|-16042|-48103
+Núcleo Rural Rio Preto e Cooperativa Agrícola Rio Preto|o|5569|-15764|-47492
+Núcleo Rural do Cerqueira|o|5569|-15766|-47754
+Núcleo Habitacional José Sebastião Puppo|n|3427|-22427|-49398
+Núcleo Rio Doce|n|4456|-26936|-50674
+Bairro dos Nunes|n|3719|-23171|-48112
+Núcleo Colonial Mombuca|n|3480|-21546|-47957
+Núcleo 1|n|4637|-29399|-51477
+Núcleo 2|n|4637|-29411|-51411
+Núcleo 3|n|4637|-29407|-51428
+Núcleo Urbano Vila Rodolfo Martinho Meurer|n|4408|-28233|-49194
+Nunes|q|2916|-16936|-40687
+Nunes|q|2546|-16910|-40753
+Núcleo Urbano Vila Raquel|n|687|-9921|-45484
+Núcleo Maravilha|a|1681|-9688|-36855
+Núcleo da Usina São João|u|3304|-22423|-47357
+Núcleo Maranhão|u|1543|-8368|-35135
+Núcleo 1 São Gonçalo|u|1452|-6817|-38308
+Núcleo 2 São Gonçalo|u|1452|-6831|-38266
+Núcleo Rural Diamante|a|1877|-11959|-41277
+Núcleo Milano|u|1609|-9012|-39984
+Núcleo Macedo|u|5480|-14357|-48439
+Núcleo Granja Bretanha|u|4827|-32504|-53071
+Núcleo Agro-Industrial Amália|u|3798|-21443|-47340
+Núcleo Habitacional da Hidrelétrica Alecrim|u|3603|-24057|-47442
+Núcleo Industrial I - UNIFLORA|u|5103|-20416|-52887
+Núcleo Industrial II|u|5103|-20438|-52853
+Núcleo Capisa|u|828|-6644|-40762
+Núcleo da Fazenda Maratá|o|613|-4319|-46231
+Núcleo Novo|o|232|-2051|-55254
+Núcleo Leiteiro|o|4094|-25678|-49820
+Núcleo Habitacional da Usina Eldorado (ETH)|u|5108|-22051|-54072
+Núcleo 05|l|464|-3004|-45681
+Núcleo A|o|1029|-3846|-39343
+Núcleo E|o|1029|-3789|-39284
+Núcleo da Indústria Caldatto|l|4366|-26513|-53106
+Núcleo Codemin|o|5480|-14168|-48334
+Nunes|o|2358|-22543|-46026
+Nunes de Baixo|o|2358|-22528|-46014
+Núcleo Fazenda Santa Rosa|o|5144|-22489|-53537
+Núcleo Gleba Ouro Verde|o|5144|-22277|-53957
+Núcleo da Granja Mizumoto|u|3429|-22534|-50294
+Núcleo de Santa Bárbara|u|2296|-18022|-44069
+Nunes|o|3771|-23544|-45809
+Nunes|o|814|-5799|-43023
+Núcleo Itariru|o|3686|-24268|-47232
+Núcleo BB|o|464|-3230|-45805
+Núcleo Mercedina|o|5115|-22330|-53178
+Núcleo São Luiz|o|5115|-22356|-53192
+Bairro dos Nunes 2|o|3719|-23169|-48112
+Nunes|o|316|-6399|-48088
+Núcleo da Fazenda Santa Cruz|o|2840|-22310|-45634
+Núcleo na Vista Longa|o|2449|-21217|-45381
+Núcleo Lagoas|o|5349|-14309|-50861
+Núcleo 1|o|1356|-6814|-38311
+Núcleo Jorge Tibiriçá|o|3408|-22325|-47656
+Nunes|o|3096|-22551|-45407

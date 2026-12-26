@@ -1,0 +1,9 @@
+Corcovado|b|3888|-23479|-45184|641
+Corcovado|p|178|-1648|-50534
+Corcovado|n|71|-8153|-70728
+Corcovado|q|2115|-12516|-41584
+Corcovado 2|o|3888|-23482|-45186
+Corcovado 3|o|3888|-23481|-45194
+Corcundo|o|713|-4783|-42223
+Corcovado|o|4173|-23836|-53764
+Sítio Corcundo|o|1061|-6705|-39792

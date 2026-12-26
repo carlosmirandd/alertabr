@@ -1,0 +1,372 @@
+Queimadinha|b|1957|-12240|-38959|13904
+Quebec|b|4102|-23314|-51174|4331
+Querência|b|5090|-30081|-51046|5253
+Queimadas|b|1778|-10665|-37455|5189
+Parque Residencial Quebec|b|4120|-23389|-51937|2213
+Quedas do Palmital|b|4377|-27132|-52622|2368
+Quebra Frascos|b|3260|-22415|-43002|941
+Morro do Querosene|b|2558|-18845|-41943|574
+Alto da Queiroz|b|920|-5123|-39740|993
+Queiroz de Melo|b|2804|-18561|-46513|247
+Queimada Dantas|b|1485|-8238|-35764|312
+Quebra Cachimbo|b|1655|-9834|-35892|198
+Queimado|d|3166|-20181|-40383
+Queimados|d|961|-4132|-38500
+Quem-Quem|d|2641|-16002|-43534
+Quebra Côco|d|5175|-20743|-55115
+Quebrado|d|4900|-27930|-53194
+Queixada|d|2769|-17282|-42013
+Queixadinha|d|2385|-17259|-41747
+Queimada Nova|d|2046|-11031|-42046
+Queirozes|d|2521|-20881|-42212
+Quebra-Pote|p|635|-2694|-44217
+Queimada|p|2239|-15252|-40854
+Queimado|p|2137|-16544|-39418
+Queimada da Ema|p|826|-7002|-41476
+Queimadas|p|2000|-11275|-41758
+Queimadas|p|1074|-3654|-41108
+Quebra-Braço|p|1065|-3366|-39303
+Lagoa Queimada|p|918|-4482|-38278
+Quererá|p|2220|-11343|-38825
+Queimadas|p|1051|-4013|-40865
+Queimadas de Cima|p|1636|-7466|-35339
+Queimados|p|1487|-9302|-36642
+Queimadas|p|611|-2307|-45273
+Queimada Grande|p|1466|-7804|-37650
+São Queiroz|p|666|-3343|-45536
+Quebra Vidro|p|608|-2967|-44231
+Queimadas|p|2125|-10379|-42476
+Quebradente|p|1681|-9872|-36804
+Quebra Coco|p|486|-3744|-42981
+Queimadas|p|1138|-5365|-35882
+Quebra Linha|p|5480|-14973|-48671
+Queimado|p|3371|-24799|-48216
+Queimada|p|2056|-11562|-41737
+Queimada|p|2144|-10654|-39020
+Comunidade Quena / Vila do Amorim|i|264|-2766|-55181
+Queimadas|p|1972|-12924|-40305
+Queimada do Curral|p|2232|-11406|-39343
+Queimada de João Martins|p|1902|-11859|-41701
+Queimada do Pereira|p|1468|-8398|-35949
+Queimadas|p|2133|-14809|-40359
+Queimado|p|227|-2380|-47008
+Queimada Nova|p|2111|-12374|-42429
+Quebrada IV|p|1812|-11013|-37458
+Quebradas I|p|1812|-10992|-37474
+Lagoa Queimada|p|2207|-11930|-41827
+Queimada do Milho|p|1937|-10245|-37963
+Queimadas|p|1255|-6527|-35827
+Queimada do Rufino|p|1921|-11183|-42015
+Queimadas|p|1921|-11177|-42024
+Queimadas e Água Branca|p|1518|-8043|-35749
+Queimada Grande|p|2084|-10771|-40473
+Queimadas|p|1965|-9247|-38293
+Queimado|p|1012|-7128|-39606
+Queimada dos Birotas|p|1666|-9140|-37507
+Queimada Grande|p|2050|-14112|-42045
+Queimada de Dentro|p|2205|-10370|-38115
+Queimada de Claro|p|1866|-11885|-41773
+Queimada Grande|p|1859|-10644|-38698
+Queimadinha|p|1859|-10651|-38694
+Quermisol|p|1125|-5753|-35457
+Lagoa Queimada|p|2167|-13347|-39875
+Quebra Coco|p|2193|-11045|-40418
+Queiroz|p|3001|-17940|-42475
+Queimadinhas|p|2077|-13047|-40746
+Queima Grande|p|2172|-11985|-38857
+Queimadas|q|508|-4239|-43502
+Queimada|i|5309|-14441|-58152
+Sítio Queimadas|p|1445|-7148|-35632
+Queimadas|q|1969|-14263|-42953
+Queimada de João|q|593|-2426|-45281
+Queimada|n|961|-4118|-38522
+Queimadas|i|940|-5286|-40804
+Quebra Facão|q|2196|-10624|-40119
+Queimada Grande|q|2196|-10410|-40161
+Queixo Dantas|q|1900|-10041|-40919
+Queimadas|i|893|-3086|-40023
+Quebra Guiada|q|2642|-15643|-44503
+Quebra Guiada 2|q|2642|-15635|-44496
+Queimadas|q|1602|-8231|-38858
+Querari|i|125|1084|-69838
+Quenta Sol|q|2322|-19743|-45268
+Queimadas|q|662|-3090|-45229
+Queimada Grande|n|1613|-8606|-36378
+Queimada do Rufino|q|2194|-12411|-41757
+Queixo da Anta|p|4278|-25740|-52649
+Queimadas|n|1636|-7479|-35335
+Queimada Grande 2|q|1487|-9200|-36706
+Queimada Grande 3|q|1487|-9192|-36728
+Queimada Grande 4|q|1487|-9207|-36710
+Queimada Grande 5|q|1487|-9222|-36712
+Queimada Grande 1|q|1487|-9199|-36712
+Querência do Norte|p|43|-11975|-61376
+Queimada da Onça|n|1795|-10190|-37407
+Queimada da Onça 2|n|1795|-10190|-37401
+Queimadas|q|1108|-6208|-36576
+Queimada Velha|q|872|-9198|-42782
+Queimada|q|637|-4104|-44591
+Queimadas|q|637|-4103|-44590
+Sítio Queimada Nova|q|1520|-7970|-37619
+Quelés|q|2040|-9965|-38407
+Queiroz|q|808|-6901|-42135
+Querém|q|2075|-12849|-38935
+Quebec|n|1548|-7399|-35277
+Queimada Nova|q|2088|-11558|-41494
+das Quebradeiras de Coco|q|589|-3278|-45176
+das Quebradeiras de Coco Bairro Novo|q|589|-3185|-45324
+Quebra Pau|n|5480|-14190|-48807
+Queimadas de Zé Vicente|q|1619|-7430|-37340
+Quebra Bunda|q|1888|-12609|-38950
+Queimado|q|5197|-15477|-57372
+Queimada Nova|i|107|-3905|-67605
+Quenta Sol|n|2904|-20113|-47164
+Quebra e Capim|q|461|-3245|-44557
+Queluz|q|461|-3336|-44501
+Quebra|q|461|-3234|-44551
+Bairro Queimadas|n|3296|-24403|-48817
+Queimadas|i|4154|-24214|-50952
+Queimada do Pereira / Riacho do Gado|q|1468|-8392|-35937
+Queimada do Pereira 1|q|1468|-8388|-35947
+Queimada do Pereira 3|q|1468|-8395|-35943
+Queimada do Pereira 2|q|1468|-8401|-35943
+Queimada Grande|n|1826|-11393|-37628
+Loteamento do Queijinho|n|3332|-21962|-50752
+Queimadas|q|2738|-15233|-43102
+Queimadinha|q|2100|-10840|-39423
+Queimadas|q|1650|-9253|-37900
+Queruver|q|453|-2295|-44475
+Assentamento Queimadas|n|1398|-6945|-35793
+Queimada do Tiano|q|1893|-11722|-41587
+Queimadas|i|1006|-4861|-40022
+Queimadas|q|471|-1677|-45031
+Quenta Sol|q|2219|-15019|-41407
+Querência|i|5202|-14424|-53265
+Quebrada do Neres|o|5569|-15962|-47661
+Quebrada dos Neres|o|5569|-15963|-47661
+Queimada dos Beneditos|q|1839|-11243|-41414
+Queimadas|q|1572|-8132|-38757
+Queimada do Rufino|q|1863|-12156|-41988
+Queimada do Mendes|q|1863|-11767|-42057
+Queimado do Mendes|q|1863|-11764|-42060
+Quentes|q|578|-2967|-45017
+Vila Queluz|n|578|-2975|-44994
+Queimada do Rufino|q|1866|-11823|-41901
+Queimada da Onça|q|2092|-11941|-41589
+Queimadas|i|1507|-8330|-38661
+Sítio Queimada Grande|q|1227|-5712|-35572
+Quebra Foice|q|600|-3168|-44045
+Queto|q|555|-4586|-44443
+Queimada dos Felipes 3|q|1540|-7889|-37559
+Queimada dos Felipes 4|q|1540|-7900|-37568
+Queimadas|q|1540|-7884|-37569
+Queimada dos Felipes 1|q|1540|-7895|-37568
+Queimada dos Felipes 2|q|1540|-7892|-37565
+Sítio Queimadas dos Felipe|q|1540|-7886|-37569
+Bairro Queimador|n|3689|-23086|-47963
+Quebra Chifre|q|1809|-10741|-37271
+Queimada Grande|q|763|-7712|-41487
+Queijinho I|n|3054|-22716|-46392
+Quento|i|5255|-14157|-59787
+Queimadinhas|n|4022|-25465|-50561
+Queimadinhos|q|4307|-24539|-49319
+Quebecas|q|746|-9400|-42778
+Queimada Nova|q|886|-9367|-42812
+Queimada Velha|q|866|-9217|-42677
+Queimadas|q|2944|-18503|-43346
+Queimadas e Comunidade Quilombola Perobas|q|2944|-18507|-43367
+Queixo Dantas|q|5464|-15158|-48523
+Assentamento Quebra Quilos|o|1293|-7193|-36085
+Queimada da Ema|o|1293|-7288|-36039
+Queimada da Ema 1|o|1293|-7297|-36057
+Queimada|o|1509|-8205|-35957
+Queimada Grande|a|1804|-9861|-37661
+Sítio Queimada Grande|l|1602|-8034|-39168
+Lagoa Queimada|o|1057|-3606|-40280
+Lagoa Queimada I|o|1057|-3610|-40280
+Lagoa Queimada II|o|1057|-3617|-40282
+Queimada Grande|l|1824|-10963|-38155
+Alto Queimado|o|4020|-25732|-49304
+Queima Boca|o|501|-4889|-43475
+Sítio Queimada Grande|o|1531|-8831|-36579
+Sítio Quebra|o|941|-7169|-39412
+Setor Lagoa Quente|o|5370|-17711|-48578
+Queimada|l|904|-4502|-38708
+Queixada|l|904|-4602|-38758
+Queima Sangue|o|2973|-21179|-44363
+Quebra Machado|o|2231|-13311|-39201
+Queimada|o|2201|-11565|-38998
+Queimada do Braga|o|2201|-11573|-39014
+Queimadas|o|506|-3739|-43605
+Queimadas|o|1483|-8286|-36469
+Fazenda Queimada Macedônia|o|2000|-11273|-41785
+Queimada dos Rodrigues|o|2000|-11357|-41925
+Quebradinha|o|1929|-11598|-39235
+Queimada do Cedro|o|1929|-11741|-39251
+Queimada do Felix|o|1929|-11564|-39201
+Queimadas|o|1770|-11229|-37505
+Vila Queiroz|l|828|-6703|-40937
+Queimada Grande|o|1953|-10623|-38974
+Queimada do Raso|o|1953|-10577|-38989
+Queimadas|o|1953|-10579|-38990
+Sítio Queimadas|o|1074|-3666|-41110
+Queimada|o|1994|-12247|-39869
+Queimadas|o|1052|-3568|-39194
+Queimada Grande|o|2153|-10674|-38520
+Queimadinha|o|2153|-10605|-38512
+Lagoa Queimada I|o|918|-4482|-38279
+Quebradas|o|2177|-12410|-39323
+Queimadas|l|1456|-7646|-37833
+Queimadas|o|1860|-10988|-43774
+Queimadas 1|o|1492|-8052|-36268
+Queimadas 2|o|1492|-8038|-36269
+Queimada Grande 2|o|1613|-8613|-36372
+Sítio Queimadinha|o|1613|-8619|-36364
+Queimadinha|o|1852|-11396|-39058
+Sítio Queimada do Rio|o|1735|-9424|-37235
+Queimadas 2|o|1636|-7473|-35353
+Queimada Comprida|o|2060|-13938|-41954
+Queimada|o|2064|-13066|-42692
+Queimadas|o|2064|-13052|-42695
+Queiroz|o|2064|-13104|-42881
+Queimadas|o|1779|-11274|-37830
+Queimadas|o|1027|-5586|-40050
+Queixado|o|1073|-6722|-39212
+Quebra Funda|o|4220|-25014|-49351
+Queimada do Milho|o|2168|-11244|-39266
+Queimadas dos Pinheiros|o|1005|-5861|-39709
+Sítio Queimadas dos Cirilos|o|1005|-5849|-39696
+Sítio Queimadas dos Cirilos I|o|1005|-5842|-39692
+Queixada|o|917|-4597|-38768
+Sítio Queimada|o|1486|-7571|-40110
+Queimadas|l|4058|-25550|-51131
+Queimada do Canto|o|2088|-11436|-40867
+Fazenda Querubim|o|2178|-12769|-46030
+Sítio Querino|o|1546|-9233|-37229
+Sítio Queimada Grande|o|1523|-7536|-39618
+Recanto dos Querubins|o|5480|-14207|-48839
+Quem Dera|o|1763|-10372|-37017
+Sítio Quebra|o|1619|-7414|-37276
+Sítio Queimadas|o|1619|-7508|-37279
+Queimada Redondo|o|1639|-7709|-40271
+Quebra Cangalha|o|2426|-20325|-44708
+Queimadas|o|1915|-14124|-43737
+Sítio Queceque|o|1532|-8004|-35317
+Queimados|o|4110|-25795|-49350
+Queimadas|o|1804|-9855|-37767
+Queimada Grande|o|1541|-8846|-37675
+Quengal 1|o|1469|-8671|-35532
+Quengal 2|o|1469|-8643|-35500
+Queimadas|o|1633|-7913|-36039
+Queimadas|o|1060|-4769|-40287
+Queimadas II|o|957|-4114|-38751
+Queimada Nova|o|2082|-11371|-40651
+Queimada do Canto|o|2082|-11406|-40857
+Queimada das Pedras|o|2232|-11410|-39359
+Quelele|o|497|-3579|-44310
+Queimados|o|1055|-5509|-39453
+Queimados I|o|1055|-5511|-39455
+Queimada do Gil|o|1902|-11862|-41710
+Queimada|o|1998|-12238|-41599
+Queimada 1|o|1998|-12223|-41581
+Queimada 2|o|1998|-12209|-41604
+Queimada dos Guedes|o|1998|-12238|-41589
+Fazenda Queimadinho|o|1751|-9275|-36185
+Quebradas|o|2110|-11396|-38251
+Queimadas|o|3032|-18538|-43352
+Queimada Comprida|o|1805|-10836|-38187
+Queira-Deus|o|1245|-7087|-35795
+Queimadas|o|1042|-5098|-37891
+Queimadas I|o|1042|-5104|-37893
+Queimadas|o|1967|-12577|-39067
+Povoado Quechada|o|591|-4295|-44306
+Quebradas|o|1812|-10985|-37468
+Quebradas III|o|1812|-11013|-37429
+Quebradas V|o|1812|-11013|-37421
+Quebra Poty|o|703|-3179|-41845
+Queimada Velha|o|2146|-12410|-39466
+Queimados I|o|4495|-26375|-50188
+Queimados II|o|4495|-26374|-50190
+Queimadas|o|1617|-8887|-35176
+Queimada|o|2184|-11144|-41885
+Queimada Grande|o|2200|-12071|-39253
+Queimadas|o|947|-6920|-39440
+Queimadas I|o|947|-6914|-39437
+Queimadas II|o|947|-6912|-39439
+Lagoa Queimada|o|1697|-9538|-36961
+Quebra Cuia|o|2954|-19962|-42934
+Queimadas|o|2207|-12053|-41601
+Queimadas|o|1810|-10456|-37465
+Sítio Queimada|o|1253|-6801|-35388
+Queimada Velha|o|1848|-11679|-38167
+Sítio Queimadas|o|1518|-8037|-35739
+Quebra do Corcunda|o|1671|-8947|-35728
+Queimada Redonda|o|1867|-11595|-39087
+Queimada do Meio|o|1867|-11473|-39088
+Queimada|o|2140|-11269|-42012
+Queimada dos Brasis|o|2140|-11418|-41978
+Fazenda Queimados|o|1667|-9270|-36163
+Queimada do Boi|o|1791|-10063|-37615
+Queimada dos Queiros|o|1863|-12142|-42098
+Lagoa Queimada|o|1455|-7237|-36866
+Vila das Quebradeiras de Coco|o|433|-5541|-47586
+Queimado|o|1857|-12650|-44344
+Povoado Queluz|o|578|-2968|-44990
+Queimadinha|o|1866|-11873|-41817
+Queimada|o|604|-2604|-43414
+Lagoa Queimada I|o|1046|-6548|-39854
+Quebra Coco|o|2883|-20267|-42607
+Sítio Queimada Nova|o|1608|-8302|-40543
+Queima Barril|o|2273|-21775|-44397
+Sítio Queimadas|o|1484|-8257|-38074
+Queimadas|o|2108|-12781|-42169
+Fazenda Queimadas|o|1846|-12486|-39124
+Querrereu|o|1773|-9971|-37171
+Queimada Nova|o|1910|-11623|-39725
+Queimados de Cima|o|3914|-26016|-49340
+Morro Queimado|o|2920|-19495|-43126
+Quenta Sol|o|2920|-19523|-43069
+Sítio Queimadas|o|1318|-6584|-35598
+Quebra Braço|o|502|-1983|-44713
+Queimadas|o|1022|-4113|-38757
+Queimadas I|o|1022|-4114|-38754
+Quebra Cabo|o|2563|-20588|-42955
+Queimada de Baixo|o|677|-9269|-43024
+Queimada Grande|o|1028|-7779|-38979
+Queiroz|o|2276|-19439|-43033
+Queimada Grande|o|2172|-11982|-38857
+Quenta Sol|o|2248|-18959|-42519
+Queté|o|2879|-16100|-43249
+Queijo|o|2102|-11556|-39644
+Morro Queimado|o|2329|-20365|-44249
+Queimadas|o|2105|-12778|-41102
+Bairro Queiroz|o|3752|-24098|-48326
+Quebrada do Rio dos Sinos|o|4695|-29758|-50435
+Queimadas|o|2048|-13613|-41544
+Queirogas|o|2489|-18842|-42621
+Loteamento Fazenda Queixada|o|5523|-16561|-49615
+Quebra Anzol|o|2957|-20690|-44984
+Lagoa das Queimadas|o|699|-9198|-42933
+Queimada Grande|o|1775|-10270|-37159
+Queimadinha do Cardeal|o|1775|-10274|-37144
+Sítio Quebra Joelho|o|1328|-7450|-38379
+Queimadas|o|1312|-6719|-35282
+Queimadas 1|o|1601|-7913|-35626
+Queimadas 2|o|1601|-7896|-35596
+Queimadas 3|o|1601|-7895|-35589
+Quenta Sol|o|2863|-20731|-43211
+Quebra Machado|o|1948|-12862|-39164
+Queimada da Roça|o|866|-9253|-42601
+Queimada do Angico|o|758|-9235|-43573
+Queixadinha|o|2653|-19194|-42678
+Morro da Querida|o|696|-6881|-41331
+Quebra Cangalha|o|2374|-18533|-42692
+Quebra Machado|o|2459|-21021|-44164
+Quebra Panela|o|2484|-20467|-43250
+Comunidade dos Querubins|o|2987|-18501|-41379
+Queimados|o|2537|-19473|-44543
+Quebra Coco|o|5434|-15056|-49653
+Queixada|o|5390|-16350|-50596
+Fazenda Quebra Coco|o|2350|-18650|-49379
+Quebra Pé|o|2734|-18384|-44049
+Quebra|o|2615|-19401|-43207

@@ -1,0 +1,30 @@
+Vasco da Gama|b|1596|-8012|-34919|26631
+Vasco da Gama|b|3242|-22891|-43227|14471
+Vassoural|b|1509|-8299|-35967|16523
+Vasco da Gama|b|3113|-20342|-40357|852
+Vassoural|b|4046|-25409|-51558|92
+Chácara Vasconcelos|b|2851|-20410|-42904|115
+Vasco João Manetti|b|4925|-31436|-53096|155
+Vasques|d|1602|-7833|-39056
+Vassoural|d|4050|-23605|-50337
+Vassoura|p|476|-2931|-42921
+Vassouras|p|745|-3748|-42168
+Vassouras|p|465|-3116|-42140
+Vassouras de Carpina|n|1508|-7844|-35285
+Vasco 1|o|1509|-8301|-35916
+Vasco 2|o|1509|-8306|-35914
+Vasis|o|2490|-20071|-44948
+Assentamento Vassoura do Pajé|o|1057|-4005|-40149
+Alto da Vassoura|o|995|-4029|-38844
+Vila do Vasco|o|613|-4603|-46045
+Sítio Vassouras|o|921|-7554|-38885
+Sítio Vassouras I|o|921|-7551|-38884
+Sítio Vassouras II|o|921|-7549|-38883
+Vassoura|o|2064|-13137|-42873
+Vassouras|o|1048|-3349|-40205
+Vassoura|o|4180|-24536|-49840
+Vasquinho|o|2843|-21222|-43029
+Fazenda Vassourão|o|2395|-20569|-44966
+Vassouras|o|1670|-9656|-36600
+Vassouras|o|650|-6320|-43396
+Vassouras|o|2484|-20482|-43189

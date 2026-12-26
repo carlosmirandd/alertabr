@@ -1,0 +1,169 @@
+Boqueirão|b|4005|-25505|-49236|65618
+Alto Boqueirão|b|4005|-25540|-49237|51178
+Boqueirão|b|3809|-23965|-46324|30478
+Boqueirão|b|4046|-25416|-51480|17827
+Boqueirão|b|3726|-24006|-46414|12328
+Boqueirão|b|3933|-25573|-49417|3971
+Boqueirão|b|3255|-22929|-42524|3200
+Boquim Velho|b|1758|-11143|-37610|2805
+Boqueirão|b|3252|-22870|-42113|1245
+Boqueirão|b|4451|-27805|-50355|656
+Boqueirão|b|1171|-6700|-36658|1196
+Boqueirão|d|920|-4876|-39679
+Boqueirão|d|5005|-31283|-52082
+Boqueirão|d|4836|-28417|-51407
+Boqueirão|d|5147|-21689|-56277
+Boqueirão|d|4783|-29834|-52007
+Boqueirão|p|882|-4907|-42741
+Boquinha|p|882|-5249|-42668
+Boqueirão|p|1957|-12140|-39017
+Boqueirão|p|1057|-3649|-40450
+Boqueirão do Cesário|p|1045|-4591|-38213
+Boqueirão do Cesário|p|918|-4590|-38211
+Boqueirão do Adolfo|p|774|-4890|-42573
+Boqueirão|p|958|-4241|-40929
+Boqueirãozinho|p|1614|-8261|-36126
+Boqueirão|p|1681|-9734|-36818
+Boqueirão Vila 1|p|1233|-5239|-35586
+Boqueirão Vila 3|p|1233|-5203|-35554
+Sítio Boqueirão|p|991|-6727|-38941
+Boqueirão|q|2239|-14723|-40732
+Boqueirão|i|934|-3723|-38780
+Boqueirãozinho|q|934|-3723|-38765
+Boqueirão da Arara|q|934|-3731|-38786
+Boqueirão|p|1042|-5045|-37952
+Boqueirão da Maraba|p|1730|-10042|-36710
+Boqueirão|p|1650|-9280|-37895
+Boqueirão|p|925|-4500|-38917
+Boqueirão|p|2199|-12796|-44062
+Boqueirão|p|1326|-7176|-35391
+Boqueirão II|p|1326|-7173|-35398
+Boqueirão|p|1859|-10529|-38682
+Boqueirão do Garimpo|p|756|-9811|-45418
+Boqueirão|p|1077|-5583|-36478
+Boqueirão|p|2174|-12696|-39572
+Boqueirão|p|516|-4105|-42886
+Boqueirão dos Vieiras|q|508|-4715|-43647
+Boqueirão da Maraba|p|1665|-10042|-36713
+Boqueirão|q|156|-1712|-54944
+Boqueirão|i|1716|-9391|-36658
+Boqueirão|i|1602|-8276|-38975
+Boqueirão|p|1316|-6745|-37555
+Boqueirão|q|4684|-30980|-52822
+Boqueirão|q|1233|-5226|-35536
+Boqueirão|q|1528|-8572|-38523
+Boqueiro|q|1641|-8791|-37211
+Boqueirão Mata Verde|q|1641|-8785|-37239
+Sítio do Boqueirão|q|1641|-8797|-37217
+Boqueirão|q|1641|-8791|-37221
+Boqueirão|n|1043|-4276|-38776
+Boqueirão|q|1840|-14633|-40769
+Boqueirão|q|536|-2781|-43859
+Boqueirão|q|3032|-18454|-43532
+Boqueirão dos Carlos|q|2184|-10940|-41652
+Boqueirão|n|1756|-10812|-37393
+Boqueirão das Vieiras|q|2810|-18552|-42552
+Boqueirão do Gado|q|562|-3577|-43258
+Boqueirão|q|2217|-13535|-39603
+Fazenda Boqueirão|i|2972|-14924|-44108
+Boqueirão Pankara|i|1507|-8447|-38714
+Boqueirão do Ivo|n|1670|-9608|-36592
+Boqueirão I|o|882|-4893|-42755
+Boqueirão|a|1609|-8841|-39919
+Boqueirão I|o|934|-3732|-38757
+Boqueirão dos Cunhas|o|934|-3786|-38847
+Boqueirão dos Cunhas I|o|934|-3745|-38874
+Boqueirão|o|2044|-9395|-40313
+Fazenda Boqueirão|o|2044|-9377|-40292
+Boqueirão / Novo Horizonte|a|1066|-3569|-39416
+Boqueirão I|o|1057|-3651|-40439
+Boqueirão II|o|1057|-3650|-40427
+Boqueirão III|o|1057|-3647|-40428
+Boqueirão IV|o|1057|-3651|-40430
+Boqueirão / Lajes|l|1492|-7977|-36130
+Boqueirão|o|653|-5015|-43009
+Boqueirão|o|1865|-12233|-44919
+Boqueirão de Itajuru|o|2039|-14035|-39962
+Boqueirão|o|1778|-10583|-37471
+Boqueirãozinho|o|3069|-16624|-46850
+Boqueirão|l|914|-4294|-38665
+Boqueirãozinho|o|506|-3688|-43512
+Boqueirão dos Galdinos|o|940|-5133|-40801
+Boqueirão dos Galdinos I|o|940|-5137|-40803
+Bairro Boqueirão|o|3569|-22707|-48834
+Boqueirão dos Dourados|o|922|-2926|-40920
+Sítio Boqueirão 1|o|1485|-8180|-35746
+Sítio Boqueirão 2|o|1485|-8151|-35755
+Boqueirão|o|1953|-10585|-39081
+Boqueirão|o|966|-6526|-38723
+Boqueirão IV|o|966|-6520|-38715
+Sítio Boqueirão|o|966|-6526|-38723
+Sítio Boqueirão II|o|966|-6523|-38723
+Sítio Boqueirão III|o|966|-6522|-38718
+Boqueirão do Itagarassu|o|1074|-3541|-41058
+Boqueirão dos Bitonios|o|1074|-3501|-40947
+Sítio Boqueirão|o|921|-7591|-39019
+Boqueirão|o|1860|-11132|-43346
+Boqueirão|o|1824|-10942|-38038
+Fazenda Boqueirão do Flecha|o|2220|-11034|-38660
+Fazenda Boqueirão|o|2134|-14456|-40206
+Boqueirão|o|4978|-29309|-54928
+Boqueirão|o|686|-4232|-42117
+Boqueirão|o|2086|-10308|-39289
+Fazenda Boqueirão|o|2086|-10320|-39291
+Boqueirão|o|4094|-25749|-49766
+Sítio Boqueirão|o|894|-6043|-39668
+Boqueirão da Serra|o|4220|-25095|-49169
+Boqueirão 1|o|1614|-8250|-36102
+Boqueirão 2|o|1614|-8254|-36109
+Boqueirão 3|o|1614|-8258|-36101
+Boqueirão 4|o|1614|-8262|-36112
+Boqueirão 5|o|1614|-8261|-36108
+Boqueirão 6|o|1614|-8257|-36111
+Boqueirão|o|972|-4574|-40916
+Boqueirão I|o|972|-4570|-40917
+Boqueirão II|o|972|-4571|-40919
+Sítio Boqueirão|o|1618|-7969|-38656
+Boqueirão|o|1991|-11900|-38297
+Fazenda Boqueirão das Pombas|o|2151|-13413|-43115
+Sítio Boqueirão|o|1496|-8264|-39238
+Boqueirão|o|1629|-7539|-37542
+Boqueirão dos Betos|o|2118|-10667|-37830
+Boqueirão de Deraldo|o|1907|-15432|-41213
+Boqueirão|o|974|-3685|-39815
+Boqueirão I|o|974|-3683|-39814
+Boqueirão|o|1281|-7472|-34888
+Boqueirão|o|2163|-11862|-38953
+Boqueirão I|o|1042|-5046|-37964
+Boqueirão II|o|1042|-5037|-37953
+Sítio Boqueirão|o|939|-3605|-40866
+Sítio Boqueirão|o|1527|-7896|-37766
+Boqueirão|o|2738|-15189|-43102
+Boqueirãozinho|o|1430|-7142|-38455
+Boqueirão da Lagoa|o|3080|-15609|-43988
+Boqueirão|o|2222|-13213|-39607
+Boqueirão da Colônia|o|2222|-13184|-39631
+Boqueirão|o|1389|-6986|-36135
+Boqueirão|o|912|-5345|-38945
+Boqueirão|o|926|-4050|-38986
+Boqueirão|o|1983|-12526|-42229
+Boqueirão de Cima|o|2205|-10311|-38195
+Boqueirão|o|772|-3609|-41973
+Boqueirão|o|1976|-14940|-39999
+Boqueirão|o|2041|-13210|-39602
+Boqueirão|o|3939|-25478|-49668
+Boqueval|o|1788|-10699|-37246
+Boqueirão|o|4692|-29667|-51348
+Boqueirão|o|2058|-12274|-41269
+Fazenda Boqueirão|o|2080|-13810|-42830
+Fazenda Boqueirão de Valdo|o|2023|-13534|-39808
+Sítio Boqueirão|o|1061|-6643|-39705
+Boqueirão|o|2679|-17845|-44724
+Boqueirão|o|1538|-8614|-36261
+Sítio Boqueiro|o|1658|-9855|-37154
+Boqueirão|o|679|-6030|-41759
+Boqueirão|o|1348|-6496|-35431
+Boqueirão|o|2539|-17487|-44404
+Boqueirão|o|3030|-15890|-42937
+Boqueirão|o|2986|-22286|-45548
+Boqueirão|o|680|-7231|-41532

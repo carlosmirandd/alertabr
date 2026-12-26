@@ -1,0 +1,700 @@
+São José Operário|b|111|-3067|-59955|63455
+Vila São José|b|3199|-22746|-43321|32167
+Vila São José|b|4931|-30076|-51163|24011
+José de Alencar|b|949|-3810|-38473|14651
+José Américo|b|1337|-7174|-34854|17539
+São José|b|3183|-22734|-43337|20182
+José e Maria|b|1590|-9372|-40498|18223
+Alto José do Pinho|b|1596|-8022|-34908|11313
+São José|b|989|-7237|-39345|18979
+Alto José Bonifácio|b|1596|-8013|-34913|10365
+José Bonifácio|b|949|-3739|-38529|8539
+São José|b|4685|-29886|-51161|16837
+JOSÉ CARLOS DE OLIVEIRA|b|1509|-8272|-36010|14952
+Parque São José|b|949|-3797|-38589|7645
+São José|b|1596|-8073|-34888|8876
+José Pinheiro|b|1293|-7225|-35871|12761
+Jardim São José|b|2309|-19904|-43994|7045
+José Conrado de Araújo|b|1754|-10906|-37083|10718
+José Menino|b|3809|-23968|-46351|11209
+São José|b|1337|-7106|-34841|6055
+José Geraldo da Cruz|b|989|-7235|-39307|7098
+José de Anchieta|b|3166|-20196|-40275|5573
+Parque São José|b|2309|-19964|-43979|3207
+São José|b|1531|-8881|-36496|8041
+São José|b|3812|-23633|-46576|7645
+José Abrão|b|5122|-20418|-54654|4152
+São José|b|109|-3285|-60626|8526
+São José|b|4701|-29147|-51191|5077
+São José|b|4970|-29701|-53756|6108
+São José|b|1754|-10922|-37051|4592
+São José do Barreto|b|3211|-22326|-41731|6002
+São José Operário|b|264|-2449|-54697|5337
+São José|b|1590|-9397|-40488|4918
+São José dos Náufragos|b|1754|-11049|-37106|4211
+São José|b|1784|-10927|-37674|7715
+São José|b|4892|-29660|-51110|5821
+José de Anchieta II|b|3166|-20199|-40277|4043
+Alto José Leal|b|1648|-8113|-35303|6488
+SÃO JOSÉ|b|1509|-8273|-35934|4004
+José Mendes|b|4398|-27610|-48546|3492
+São José|b|4763|-29860|-51158|6867
+Morro José Menino|b|3809|-23963|-46356|3731
+São José|b|3174|-20284|-40330|3961
+São José|b|2606|-20248|-43779|7237
+José Tomé de Souza|b|1622|-7976|-38289|5828
+São José|b|131|-3350|-64695|6205
+São José|b|1293|-7226|-35892|3164
+São José|b|817|-2911|-41784|4338
+São José|b|1628|-7839|-35752|5878
+São José|b|3607|-20818|-49524|5596
+Vila São José|b|3416|-23908|-46424|4554
+São José|b|3139|-19367|-40048|3821
+São José|b|2309|-19860|-43966|1536
+São José|b|151|-1719|-48888|3702
+São José|b|2304|-21224|-43762|4031
+José Alexandre Zachia|b|4910|-28229|-52437|3333
+São José do Acaraí|b|4553|-26257|-48623|5045
+José Bonifácio|b|4753|-27629|-52258|3937
+José Alexandrino Nogueira|b|1062|-5994|-40299|4592
+São José|b|219|-1358|-48350|3614
+José Fernades Salsa|b|1567|-7882|-35449|4538
+Jose Maria Dourado|b|1531|-8866|-36472|3152
+São José|b|941|-7223|-39368|3231
+José Holanda Lima|b|1062|-6014|-40300|4163
+José de Anchieta III|b|3166|-20192|-40275|1840
+Parque São José|b|3191|-21728|-41332|1901
+José Castro|b|501|-4862|-43342|2811
+José Rodrigues Maciel|b|3139|-19378|-40061|2484
+São José|b|4807|-28379|-53922|3218
+São José|b|826|-7076|-41479|3196
+Vila São José|b|4329|-28924|-49479|3317
+São José|b|5004|-29765|-51135|2226
+São José|b|4158|-26481|-52001|3749
+São José|b|5275|-15231|-59323|3567
+José Rufino Alves|b|1622|-8004|-38297|2901
+São José|b|1007|-5099|-38380|3269
+São José|b|4768|-29234|-51363|3150
+Parque São José|b|4974|-30870|-55495|2952
+São José|b|3049|-19579|-42653|2964
+José Rosa|b|940|-5183|-40640|3001
+São José|b|95|-6643|-69850|3837
+São José|b|119|-2635|-56749|2361
+José Gomes Damasceno|b|939|-3564|-40632|3980
+São José|b|1412|-6877|-36912|4397
+Vila São José|b|2802|-20705|-46644|2119
+José Mendes|b|1059|-5237|-38132|3277
+Parque José do Patrocínio|b|3191|-21781|-41302|1227
+José Tude de Godoy|b|4742|-30975|-54661|3043
+São José|b|4388|-27279|-50547|2860
+Vila São José|b|501|-4885|-43346|1615
+São José|b|940|-5170|-40672|2028
+Vila São José|b|4385|-28657|-49427|1394
+São José I|b|107|-2745|-66761|2882
+Vila São José|b|633|-2548|-44085|1325
+São José I|b|5307|-12551|-55751|1644
+José Dantas de Araújo|b|1108|-6245|-36520|2389
+São José|b|303|39|-51137|1015
+José Carlos Mestrinho|b|126|-3470|-68962|2536
+São José|b|3105|-19600|-40203|1720
+Parque São José|b|3056|-21684|-45256|1879
+São José Operário|b|3976|-25682|-53796|2933
+São José|b|4401|-27025|-50914|2486
+São José|b|3252|-22830|-42099|1574
+São José|b|4730|-28643|-53617|1882
+São José|b|4683|-29367|-50832|1962
+São José|b|5058|-29998|-50148|1866
+José Maia Costa|b|1716|-9427|-36615|1658
+São José|b|3203|-22839|-42885|1090
+José Hassem|b|58|-11033|-68748|2579
+José Rocha|b|1588|-8364|-36700|1695
+São José|b|1018|-3973|-38612|1533
+José Araújo (Novo Lameiro)|b|941|-7247|-39435|1291
+São José|b|4573|-29112|-49644|2122
+São José das Palmeiras|b|3263|-22231|-43703|1595
+São José Operário|b|4949|-32046|-52128|1100
+José da Luz|b|4819|-29137|-56535|1972
+São José|b|4773|-29029|-51171|2050
+São José|b|208|-4271|-55974|1226
+São José da Pedra Santa|b|3560|-23106|-46903|793
+São José|b|108|-7263|-64794|1716
+São José Operário|b|5240|-11415|-58745|1710
+São José Dos Índios|b|633|-2551|-44094|940
+São José|b|8|-11536|-61024|1929
+São José|b|3125|-20652|-40514|1163
+São José|b|5250|-14724|-56330|2316
+São José|b|9|-10789|-65334|1619
+Jardim José Rupp|b|4415|-27178|-51486|2048
+São José|b|4467|-26781|-53173|1808
+São José Operário|b|4237|-25821|-53475|2319
+São José|b|2630|-18956|-49465|1144
+São José II|b|5307|-12550|-55753|1059
+São José|b|1101|-6561|-36595|2728
+José da Cunha Frota|b|723|-3475|-41564|1753
+São José|b|1065|-3293|-39262|1323
+São José|b|1064|-3769|-40940|1167
+Vila São José|b|1005|-5738|-39629|1514
+Vila São José|b|5514|-14093|-46379|1527
+José Avelino Portela|b|963|-3924|-40890|1732
+De São José|b|80|-3584|-59135|1372
+São José|b|4747|-29217|-51895|1735
+São José Operário|b|5184|-9859|-56088|1187
+Vila José Paulino Nogueira|b|3677|-22768|-47164|952
+São José|b|1492|-8139|-36357|1271
+São José|b|99|-7515|-63025|1173
+São José|b|5007|-28968|-51044|1676
+São José Operário|b|2804|-18596|-46532|799
+São José|b|458|-9120|-45936|2049
+José Borges de Sene|b|2433|-19925|-48373|1441
+São José|b|4794|-28840|-51887|1521
+São José|b|5080|-28520|-50962|1099
+José Fernandes Campos|b|910|-6951|-38969|1549
+José Raimundo de Loiola|b|948|-3806|-40272|1517
+São José|b|5219|-15636|-56034|474
+Sao José|b|1136|-6378|-37349|1837
+São José|b|3067|-18901|-48311|448
+São José|b|2850|-19232|-45004|1345
+São José / Dergo / Santa Rita de Cássia / Eliza Galli|b|5508|-17286|-48276|1317
+São José|b|4663|-30113|-51952|1581
+José Agostinho|b|928|-7035|-39285|1312
+Vila São José|b|4419|-28736|-49309|970
+José Ferreira Guimarães|b|2287|-19602|-46920|774
+São José|b|103|-6435|-68240|1678
+José Silcon de Lacerda|b|999|-7386|-38772|1038
+José de Iaiá|b|1004|-7252|-39139|1060
+José Lima|b|3185|-21133|-41673|1079
+São José|b|4753|-27656|-52263|686
+José Dodô|b|909|-6872|-39878|1161
+São José|b|4780|-29249|-51526|976
+José Irapuan Tavares de Lavor|b|1035|-7536|-39116|1233
+São José|b|975|-4685|-37824|1550
+São José|b|1485|-8230|-35754|733
+José Alves Carvalho Nunes|b|1622|-7991|-38274|625
+São José|b|23|-10409|-65337|947
+José Dutra|b|121|-2051|-60021|884
+José Pimenta|b|1004|-7245|-39154|823
+Vila José Lopes|b|2606|-20243|-43810|718
+São José|b|4671|-30856|-51798|671
+Vila São José|b|3346|-23138|-46461|953
+São José|b|957|-4047|-38630|909
+São José|b|4708|-28052|-53073|1268
+São José|b|4396|-26851|-52265|1183
+São José|b|4786|-28018|-54353|1050
+São José|b|915|-7160|-38783|972
+São José|b|5|-13115|-60536|1011
+José de Abreu|b|4611|-29816|-55816|575
+São José|b|4209|-25765|-53539|899
+São José|b|4836|-28229|-51518|787
+José Aristarco Cardoso|b|1035|-7531|-39114|920
+José da Silva Brito|b|2456|-19486|-42625|469
+José Nogueira Sobrinho|b|70|-9073|-68656|636
+São José|b|1060|-4830|-40330|772
+São José|b|1556|-7858|-35588|723
+José Carlos de Souza Freitas|b|12|-9435|-62004|664
+São José|b|4506|-26841|-52985|716
+José Ernane Catunda Sales|b|1050|-4327|-40157|594
+São José|b|990|-6520|-39524|702
+São José|b|952|-4044|-39449|1038
+São José|b|4785|-27898|-52242|709
+José de Anchieta|b|4467|-26754|-53169|568
+São José|b|973|-5813|-38300|743
+São José|b|4859|-30146|-52042|906
+São José|b|3986|-25858|-52550|626
+São José|b|883|-4577|-42841|467
+José de Anchieta|b|4|-13202|-60814|650
+São José|b|4585|-27009|-51417|738
+José Franco Neves (Zé Neves)|b|986|-7584|-39280|501
+São José|b|46|-11775|-63037|651
+São José|b|4779|-27357|-53383|456
+São José|b|134|-2532|-57769|514
+São José|b|4823|-29588|-51163|481
+José Pessoa de Queiroz Moura (José Moura)|b|945|-6031|-38345|752
+São José|b|4626|-29409|-51951|482
+São José|b|4761|-27920|-52259|764
+São José|b|4379|-27219|-51962|291
+São José|b|1004|-7270|-39155|386
+São José|b|3181|-22462|-43852|276
+José Rosa|b|920|-5124|-39728|342
+Sao José|b|2762|-19763|-43045|476
+José Leite Figueiredo (Zezé da Cruz)|b|910|-6937|-38966|424
+José Cassiano|b|956|-3920|-40390|449
+São José|b|993|-4853|-39573|385
+São José|b|4507|-27048|-51238|584
+José Brandão|b|909|-6880|-39877|298
+Vila José Mustafá|b|5115|-22302|-53262|373
+José Freire do Amaral|b|910|-6942|-38948|275
+Conjunto José Justino de Paiva|b|1331|-7311|-35345|243
+São José|b|4870|-29168|-51882|415
+Conjunto José Benedito da Silveira|b|1331|-7308|-35343|232
+São José|b|4764|-29471|-51952|198
+São José do Pinhal|b|4920|-29351|-53329|378
+José Romão Pereira|b|897|-6999|-39743|304
+São José|b|4654|-28663|-50436|245
+José Claudino|b|5228|-15769|-58313|337
+José Bandeira Júnior|b|1331|-7335|-35327|159
+São José|b|4803|-28367|-51640|224
+José Bejo|b|5228|-15772|-58313|285
+José Couto|b|986|-7588|-39269|115
+São José|b|896|-3587|-40541|156
+São José|b|969|-4888|-40775|151
+São José|b|2720|-19225|-45970|217
+Vila São José|b|4593|-28522|-49316|118
+São José|b|4535|-26973|-50005|156
+São José|b|2315|-19919|-44157|31
+José Aparecido Ribeiro|b|5259|-13825|-56077|52
+José Rodrigues|b|1061|-6679|-39761|76
+Vila São José|b|3292|-22792|-48133|67
+São José de Boituva|b|3345|-23308|-47723|7
+São José|b|5071|-27923|-51533|23
+José Bonifácio|d|3829|-23547|-46428
+São José da Mata|d|1293|-7179|-35977
+José Gonçalves|d|2239|-14727|-40728
+São José do Itapinoã|d|2558|-18637|-41642
+São José do Torto|d|1057|-3787|-40619
+Sao José do Pântano|d|2857|-22345|-46014
+São José da Reserva|d|4969|-29889|-52450
+José Otávio|d|4635|-31286|-54141
+José de Alencar|d|967|-6401|-39166
+São José do Turvo|d|3181|-22363|-44015
+São José do Triunfo|d|3087|-20748|-42826
+São José do Gurupi|d|292|-1594|-46158
+São José do Piriá|d|292|-1304|-46332
+São José da Bela Vista|d|2967|-19531|-46101
+São José do Paraopeba|d|2340|-20260|-44119
+São José|d|972|-4644|-40769
+São José das Lontras|d|972|-4560|-40973
+São José de Costa Real|d|4780|-29209|-51632
+São José do Mucambo|d|1952|-11734|-38084
+José Mariano|d|1598|-8465|-35404
+São José do Mato Dentro|d|2781|-22210|-46475
+São José do Lagamar|d|985|-4790|-37744
+São José do Iguaçu|d|4264|-25509|-54272
+São José do Ribeirão|d|3184|-22206|-42397
+São José das Rosas|d|2946|-20130|-45172
+São José do Limoeiro|d|2254|-19571|-41375
+São José|d|1835|-17496|-39431
+São José das Torres|d|3144|-21070|-41239
+São José da Pedra Menina|d|2514|-20569|-41837
+São José do Colônia|d|2014|-15090|-40101
+José Lacerda|d|4212|-24494|-50822
+São José dos Salgados|d|2397|-20086|-44782
+São José|d|1581|-8602|-36045
+São José do Peixe de Inhapim|d|2595|-19475|-41825
+São José do Taquaral|d|2595|-19438|-42079
+São José do Rio Grande|d|2149|-11826|-44726
+São José|d|4081|-23660|-51683
+São José da Serra|d|2634|-19444|-43636
+São José de Fruteiras|d|3168|-20592|-41022
+São José do Planalto|d|5269|-16991|-54534
+São José das Traíras|d|2697
+São José de Solonópole|d|1058|-5956|-39081
+São José do Centro|d|4873|-28463|-52738
+São José dos Lopes|d|2685|-21791|-43888
+José da Costa|d|1530|-8703|-35343
+São José do Couto|d|5202|-13803|-53085
+São José do Acácio|d|2508|-19052|-42023
+São José do Buriti|d|2529|-18711|-45156
+São José do Sobradinho|d|3109|-18432|-40390
+São José do Alegre de Miraí|d|2730|-21158|-42686
+São José|d|1046|-6645|-39787
+São José do Batatal|d|3065|-19635|-42052
+São José de Mantenópolis|d|3140|-18896|-41079
+São José das Laranjeiras|d|3590|-22673|-50863
+São José da Passagem|d|1198|-5873|-36435
+São José do Itavó|d|4067|-25179|-54343
+São José|d|4926|-27397|-53117
+São José do Gibão|d|2331|-14602|-44867
+São José|d|4982|-28581|-55498
+São José|d|891|-7351|-39034
+São José|d|4239|-24910|-52032
+São José|d|1021|-4618|-38089
+São José de Marimbas|d|1284|-7030|-38675
+São José do Ivaí|d|4236|-23134|-53278
+São José do Sucuriú|d|5141|-19626|-52431
+Fazenda São José|d|4912|-29526|-51803
+São José da Figueira|d|2506|-20153|-41852
+São José de Macaúbas|d|2439|-15334|-44618
+José Carlos|d|3104|-21148|-41620
+São José do Barreiro|d|2997|-20345|-46484
+São José de Pouso Alegre|d|2260|-21122|-43629
+São José|d|5010|-28440|-54528
+São José|d|5181|-22491|-54462
+São José do Itueto|d|2937|-19349|-41459
+São José da Ilha|d|2496|-18948|-43335
+São José do Rio Preto de Minas|d|2607|-16908|-43260
+São José do Laranjal|d|4430|-26870|-53384
+Vila São José|d|2364|-16516|-44686
+São José dos Campos Borges|d|4679|-28849|-53040
+São José da Batalha|d|1406|-7076|-36835
+São José|d|4862|-28811|-50864
+São José do Jacaré|d|3021|-18914|-43080
+São José da Glória|d|5092|-28484|-52660
+São José da Soledade|d|3034|-21106|-43160
+São José|d|4980|-28466|-52032
+São José|d|4615|-28771|-52951
+José de Holanda|p|882|-5054|-42707
+Lagoa José Luiz|p|2239|-15032|-40957
+São José da Carauçanga|p|934|-3833|-38707
+São José|p|264|-2593|-54723
+São José I|p|264|-2578|-54718
+São José II|p|264|-2588|-54717
+São José|p|2044|-9165|-40057
+São José|p|1990|-14742|-39124
+São José dos Perdidos|p|653|-5128|-43114
+São José|p|3164|-18909|-39778
+São José|p|2120|-9644|-38364
+São José do Macuco|p|2604|-19619|-43508
+Comunidade São José|p|109|-3294|-60587
+São José|p|1778|-10780|-37413
+São José Forno|p|1778|-10780|-37410
+São José dos Cocais|p|2456|-19414|-42712
+São José das Veredas|p|469|-4131|-44948
+Assentamento São José|p|473|-7979|-45864
+São José do Aterrado|p|612|-3820|-45393
+São José do Mearim|p|475|-5332|-45099
+São José das Pedras|p|2475|-19047|-44534
+São José do Jataí|p|2475|-18901|-44189
+Comunidade São José do Igarapé Açu|p|131|-3625|-64494
+São José de Baixo|p|1716|-9476|-36647
+Comunidade São José 1|p|101|-3335|-60179
+São José do Sousa|p|476|-3005|-42988
+São José|p|830|-4222|-41906
+Sítio São José|p|966|-6412|-38581
+São José|p|270|-6102|-52353
+São José do Miranda|p|1325|-6928|-35393
+São José do Amancio|p|613|-3795|-45685
+Comunidade São José do Cumã|p|112|-5982|-61820
+São José das Frexeiras|p|659|-2846|-42190
+José Capistrano de Abreu|p|209|-5351|-50275
+São José do Retiro|p|5437|-16203|-49887
+São José|q|1957|-12258|-38984
+São José dos Martins|p|971|-4359|-40778
+São José da Prata|p|2261|-16216|-40934
+São José|p|510|-6136|-43997
+São José|p|666|-3331|-45635
+São José|p|637|-3957|-44448
+São José|p|254|-4179|-55433
+São José|p|4355|-28214|-49165
+São José do Morumbi|p|5540|-16569|-50506
+São José do Mata Fome|q|303|214|-50974
+São José do Matapi do Porto do Céu|q|303|13|-51210
+José Gonçalves|p|2280|-16829|-41871
+São José|p|1233|-5137|-35575
+Comunidade São José do Uatumã|p|121|-2006|-59454
+São José|n|3560|-23109|-46917
+São José da Prata 3|p|1511|-8632|-35712
+Comunidade São José|p|269|-1848|-47822
+São José|p|582|-5469|-43773
+Sítio São José|p|1574|-7742|-35179
+Centro do José Rodrigues|p|665|-4187|-45303
+São José das Curicas|p|665|-4343|-45162
+São José|p|1915|-14168|-43925
+José de Oeiras|p|159|-957|-50309
+Vila São José|p|484|-4294|-46496
+São José|p|266|-1091|-48256
+São José|p|570|-3548|-45252
+Vila São José|p|996|-3155|-40090
+São José 2|i|264|-2626|-55601
+São José III|i|264|-2712|-55678
+São José do Ituqui 2|q|264|-2522|-54494
+São José do Ituqui|q|264|-2533|-54482
+Comunidade José Bento|p|181|-1112|-48742
+Vila São José|p|1504|-8799|-36189
+São José|p|974|-3713|-39822
+São José do Meloso|p|2435|-19080|-43340
+São José do Paiaia|p|2106|-11313|-38420
+São José|p|963|-3912|-40921
+São José dos Pereiras|p|499|-7376|-47112
+José da Rocha|p|1693|-9815|-36420
+José Augusto|n|3851|-23619|-46281
+São José|p|1805|-10727|-38082
+São José|p|1245|-7075|-35817
+São José|p|140|1866|-60582
+São José|p|268|-5622|-48713
+Comunidade São José do Guarabi|p|115|-2268|-56817
+São José da Fortuna|p|2614|-18008|-41810
+José Capistrano de Abreu|n|216|-5353|-50275
+São José (Cabeça de Negro)|p|1473|-8550|-36034
+José Silva|p|3061|-17417|-42613
+Vila José França da Rocha|p|703|-3217|-41976
+Comunidade São José|p|92|-3125|-59879
+Comunidade São José do Jabote|p|134|-1931|-58257
+São José dos Trairas|p|2697|-14801|-44133
+São José dos Lopes|p|572|-2986|-43998
+São José dos Costa|p|620|-3476|-43577
+Centro do José Rdrigues|p|577|-4145|-45067
+São José|p|2016|-17077|-40286
+Vila São José|p|5246|-15023|-59884
+São José|p|585|-2826|-42514
+São José|n|1652|-9644|-36681
+José Pedro|p|470|-2991|-44349
+São José|p|523|-5698|-44073
+São José|p|1909|-9879|-38961
+São José|p|511|-3824|-44805
+São José|p|2033|-14918|-42562
+São José do Saçuí|p|3130|-20292|-41632
+São José|p|2073|-10664|-44095
+Vila José Martins Ferreira|p|275|-5567|-48537
+São José|p|772|-3519|-42168
+São José|p|871|-5917|-42685
+São José|p|4483|-28635|-49527
+São José|p|2226|-10590|-41295
+São José|p|2121|-12037|-39574
+Vila São José|p|229|-1268|-47451
+São José|p|1081|-5378|-36821
+São José do Bugre|p|2575|-19366|-42255
+São José|p|2965|-19878|-43295
+São José|p|2058|-12505|-41210
+São José|p|4591|-28038|-49460
+São José|p|1922|-9164|-39173
+Vila José França da Rocha|p|801|-3222|-41977
+José Antônio|i|11|-10880|-61954
+São José dos Lopes|p|492|-2985|-44001
+São José|i|978|-3180|-39420
+de São José|i|978|-3180|-39417
+São José das Cacimbas|q|3164|-18542|-40081
+São José|p|5383|-13474|-47790
+São José|q|308|9|-51209
+Vila São José|q|308|159|-51272
+São José do Apuí|p|5322|-9775|-57128
+Comunidade São José / Nova União|i|102|-3193|-58795
+São José 2|i|102|-3149|-58866
+São José do Piquiá|i|102|-3026|-58497
+São José do Potengi|p|1193|-5749|-35928
+São José|p|2048|-13574|-41552
+São José do Barreiro|p|2603|-19088|-47430
+São José das Lajes|p|2451|-19043|-44246
+São José|p|1707|-9618|-37275
+São José|p|4831|-28675|-54028
+Vila São José|n|3587|-23294|-46556
+São José|n|2513|-19698|-44454
+São José|p|800|-3617|-42196
+São José do Lugar|q|593|-2292|-44936
+Fazenda São José 1|p|1429|-7246|-35337
+São José do Prado|p|2238|-17192|-39983
+São José|n|3492|-23686|-47096
+São José|q|156|-1529|-54871
+José e Maria|i|5198|-15382|-52915
+São José|i|5198|-15362|-52809
+José Henrique|i|533|-5960|-45637
+São José|i|533|-5785|-45839
+São José do Ipu|i|533|-5841|-45960
+São José|n|3525|-22445|-46781
+São José da Fortaleza|i|93|-3674|-63700
+São José do Dururuá|i|93|-3918|-63027
+São José da Cachoeira|p|2526|-18053|-43176
+São José da Serra|q|3263|-22280|-44033
+São José/Campo Grande 2|q|1874|-12995|-43347
+São José|i|114|-3756|-57231
+São José|i|1588|-8335|-36715
+São José da Vargem Alegre|p|2913|-20286|-42847
+São José do Pingadouro|p|5243|-15352|-57902
+São José|q|153|-1525|-48316
+São José|q|292|-1595|-46159
+São José dos Matos|q|541|-3302|-44451
+São José do Jassem|p|2269|-18869|-43324
+São José do Laguinho|i|112|-6159|-61784
+São José do Rio Marmelos|i|112|-6308|-61823
+São José do Araguaia|n|294|-6861|-49136
+Comunidade São José|i|125|1293|-68701
+São José|i|125|417|-68900
+São José (Vila Nova)|i|125|638|-67250
+São José I|i|125|-120|-67134
+São José de Marabitana|i|125|935|-66806
+Sítio São José|i|125|-38|-67154
+Sítio São José 2|i|125|-32|-67156
+Sítio São José II|i|125|1071|-66842
+São José|l|5569|-15775|-48121
+São José do Bugre|p|2343|-19366|-42258
+São José do Icatu|q|166|-2673|-49594
+São José da Tenda|p|878|-7817|-42581
+São José|q|276|-1620|-47480
+São José do Acaiteua|q|276|-1602|-47481
+São José do Patauateua|q|276|-1600|-47472
+São José|q|232|-1973|-55269
+São José|q|1494|-8509|-37055
+São José de Lagoas|q|662|-3206|-45087
+São José|n|3586|-23444|-47238
+São José|q|621|-2837|-45157
+São José|q|2340|-20236|-44124
+São José do Albertópolis|n|3465|-20175|-48504
+São José 2|q|1520|-7983|-37640
+São José 3|q|1520|-7984|-37657
+São José|q|1520|-7986|-37655
+São José do Pinhal|p|2432|-22113|-45384
+Vila São José|n|4367|-27538|-51189
+São José dos Britos|q|657|-1880|-45252
+São José dos Portugueses|q|657|-1522|-45523
+São José 2|q|616|-3147|-44396
+São José|q|616|-3151|-44402
+São José Fogoso|q|616|-3108|-44298
+São José do Enfezado|q|616|-3147|-44395
+São José Velho|p|4781|-28254|-55510
+São José|q|302|-676|-52510
+São José|q|193|-1692|-50168
+São José 2|q|193|-1710|-50178
+São José|q|157|-677|-52513
+São José|i|126|-3544|-69136
+São José do Passe 1|i|126|-3446|-68766
+São José do Passe 2|i|126|-3448|-68770
+São José 2|q|486|-3828|-42812
+São José|q|486|-3836|-42808
+São José|q|202|-1410|-51648
+São José do Maratá|p|5002|-29605|-51477
+São José 2|q|589|-3246|-45223
+São José|q|589|-3245|-45223
+São José|n|1763|-10527|-37068
+São José do Arrependido|q|207|-2053|-47359
+São José|q|207|-2054|-47359
+São José do Açaiteua|q|207|-1665|-47363
+São José do Patauateua|q|207|-1648|-47378
+São José|i|269|-1848|-47822
+São José|p|1273|-6872|-38649
+São José dos Galibis|i|305|3968|-51768
+São José|i|124|-3034|-68229
+José Ramos|a|1590|-9032|-40238
+José de Almeida|a|1590|-9429|-40698
+São José do Icatu|q|222|-2589|-49508
+São José|i|466|-5088|-46193
+São José|n|5443|-15427|-49866
+São José|q|5465|-13521|-48212
+São José de Alto Viçosa|n|3169|-20408|-41117
+Sítio São José 5|i|1565|-9007|-40282
+São José|q|456|-4241|-44319
+Loteamento São José|n|3688|-20702|-51154
+Vila São José|q|1749|-9906|-36895
+São José|i|445|-6341|-47551
+São José do Orana III|i|84|-4732|-62278
+São José das Maravilhas|q|3032|-18553|-43338
+São José de Bruno|q|563|-3051|-45094
+Loteamento José Scussel|n|4593|-28404|-49296
+São José|i|130|-5531|-63020
+São José|q|496|-1528|-45583
+São José do Amparo|i|132|-2753|-67584
+São José|i|120|-7852|-67057
+São José do Tacaquiri|i|120|-7877|-67052
+Comunidade São José - A|i|92|-3490|-59506
+Comunidade São José - B|i|92|-3488|-59509
+São José|q|643|-2896|-44976
+São José 2|q|643|-2901|-44967
+São José 3|q|643|-2895|-44974
+São José|q|235|-1569|-47206
+São José|q|628|-2978|-44794
+São José de Carmópolis|n|2400|-20489|-44643
+São José|i|63|-9485|-72524
+São José da Antinha|n|2824|-19332|-47006
+São José dos Pretos/Balaiada|q|595|-3878|-44182
+José Luis|i|544|-5373|-45671
+José Paraíba|i|544|-5591|-45708
+São José|q|2838|-20639|-43321
+Bairro São José I|n|3365|-21520|-46637
+Bairro São José II|n|3365|-21515|-46634
+São José do Marí|i|74|-3184|-64870
+São José da Boa Vista e Capim Aguaçú|q|5302|-15956|-56022
+São José|q|494|-3373|-44975
+São José 2|q|494|-3379|-44960
+Vila São José|q|494|-3512|-45093
+São José|i|136|3540|-60743
+São José da Caatinga|n|1782|-10654|-36899
+São José|q|1782|-10660|-36897
+São José|i|5202|-14325|-52933
+São José do Cuiu-Cuiu|i|113|-2457|-65071
+Fazenda São José/Curral Queimado|o|5569|-15710|-47368
+São José|q|194|-1894|-55120
+São José|i|404|-9429|-48141
+São José da Boa Vista|n|4984|-27767|-53815
+Fazenda São José|u|3754|-21226|-47701
+José Raimundo|q|2092|-11995|-41643
+São José|q|3090|-16799|-42338
+Alto São José|q|3090|-16739|-42213
+São José|i|75|-3379|-68420
+São José das Candeias|i|75|-3357|-68098
+São José|i|65|-8502|-72440
+São José|i|520|-6147|-45238
+São Jose do Batalha|i|106|-2512|-65756
+Alto São José|n|3106|-20899|-41209
+São José dos Chaves|q|2920|-19433|-43112
+São José|q|647|-1930|-45003
+São José dos Pretos|q|534|-2156|-44649
+São José do Caparaó|n|3128|-20432|-41677
+Comunidade São José|i|76|-3676|-61506
+São José do Apaporis|i|105|-1274|-69408
+Vila José Mormes|i|105|-276|-69631
+Vila São José|q|2420|-17063|-42614
+São José|i|571|-5888|-46930
+São José Honorato|n|3161|-19077|-40419
+São José|q|391|-11701|-47721
+Condomínio São José dos Macaúbas|n|3804|-20997|-50429
+Fazenda São José|u|3700|-22580|-47682
+José Gomes da Silva|a|1784|-10936|-37720
+José da Rosa|n|3806|-22777|-45698
+São José|q|503|-2148|-44843
+São José dos Cardosos|q|503|-2148|-44842
+José Coelho Sobrinho|a|1152|-5890|-35481
+São José|q|711|-7270|-41048
+Fazenda São José|o|3375|-22875|-46869
+São José|q|598|-1944|-44645
+São José da Avena|n|2015|-12367|-38113
+São José do Bolas|q|2646|-17201|-42189
+Vila São José|q|2646|-17139|-42312
+São José Pedregulho|a|1103|-5582|-35476
+São José do Muquém|a|940|-5218|-40553
+São José do Dobla|n|2305|-20184|-43150
+Vila São José|n|3750|-22774|-49937
+José Luiz de Barros|a|1602|-8195|-38957
+São José da Boa Morte|a|3187|-22618|-42857
+José Emídio|a|1795|-10156|-37348
+José Ribamar|a|1795|-10084|-37428
+São José|q|347|-11613|-47752
+José Ivaldo I|a|1609|-8887|-39911
+São José|a|1653|-9525|-36162
+São José|a|460|-5593|-46392
+José Rodrigues Sobrinho|a|1165|-6460|-35348
+São José|a|1903|-15559|-39004
+José Lopes de Siqueira Santos (Agrovila Retiro) 1|a|1598|-8461|-35369
+José Lopes de Siqueira Santos (Agrovila Retiro) 2|a|1598|-8502|-35436
+São José dos Milagres/São José do Capricho|a|1740|-9185|-35710
+São José dos Milagres/São José do Capricho 2|a|1740|-9189|-35710
+Assentamento São José do Vale|o|1590|-9066|-40292
+São José do Nazaré|a|1804|-9818|-37593
+São José da Vitória|o|2239|-15094|-41094
+São José|o|934|-3683|-38851
+São José da Caraussanga|o|934|-3834|-38698
+São José da Caraussanga I|o|934|-3838|-38700
+São José da Caraussanga II|o|934|-3839|-38701
+José Unaldo de Oliveira|a|1806|-9834|-37295
+São José II|a|1015|-4450|-38465
+São José|a|1693|-9877|-36405
+Fazenda São José Lodo|o|1897|-12483|-38095
+Bairro José Augusto 1|o|3851|-23626|-46286
+Bairro José Augusto 2|o|3851|-23628|-46279
+São José da Mata|a|594|-3811|-45082
+Residencial São José|o|3570|-22584|-47311
+Sítio São José|o|3570|-22641|-47482
+São José das Tronqueiras|o|2558|-18740|-42293
+José Maria|a|4312|-26576|-52124
+Vila São José|l|1007|-4691|-38403
+Recanto São José|o|3033|-19428|-44357
+São José dos Perdidos|a|631|-5186|-43867
+José Milanês|a|1146|-6112|-36594
+São José|o|1057|-3784|-40402
+São José de Baixo|o|1057|-3680|-40455
+José Constâncio|a|814|-5647|-43066
+Fazenda São José|o|3139|-19442|-39922
+São José dos Cacetes|o|653|-4920|-42955
+São José I|o|151|-1613|-48894
+São José II|o|151|-1726|-48990
+São José de Cti|o|1865|-12297|-45027
+São José da Cachoeira|u|2271|-22126|-46560
+José Emídio|a|1773|-10156|-37346
+São José de Maxaranguape|a|1157|-5488|-35294
+São José|o|1648|-8249|-35326
+Fazenda São José|o|3304|-22233|-47270
+São José dos Milagres/São José do Capricho|a|1680|-9190|-35715
+Loteamento São José|l|1781|-10988|-37357
+São José de Santa Maria|o|3115|-19597|-40641
+São José do Cantão|o|3115|-19598|-40625
+José Luís|o|2304|-21333|-43644
+Assentamento São José I|o|3340|-21189|-50254
+São José do Veado|o|3340|-21339|-50360
+Centro do José Marques|o|508|-4654|-44059

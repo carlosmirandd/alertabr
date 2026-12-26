@@ -1,0 +1,738 @@
+Dos Alvarenga|b|3811|-23748|-46591|72403
+Parque Dois Irmãos|b|949|-3811|-38548|32065
+Dos Casa|b|3811|-23735|-46572|41519
+Dois Unidos|b|1596|-7998|-34913|31437
+Doutor Laureano|b|3199|-22766|-43297|38863
+Dom Pedro I|b|111|-3087|-60042|20627
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Alto do Cabrito|b|2162|-12911|-38475|15654
+Cidade dos Funcionários|b|949|-3794|-38499|15486
+Dom Avelar|b|1590|-9355|-40491|28157
+Alto do Céu|b|1337|-7084|-34868|18728
+Praia do Futuro II|b|949|-3762|-38445|12389
+Dom Lustosa|b|949|-3753|-38588|12370
+Parque do Lago|b|5316|-15671|-56085|23259
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Alto do Mateus|b|1337|-7138|-34911|15348
+Jardim do Lago|b|3560|-23219|-46863|18888
+Dois Carneiros|b|1552|-8115|-34967|16261
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Dom Avelar|b|2162|-12904|-38446|9627
+Sítio do Campo|b|3726|-23992|-46420|18491
+Jardim D'Abril|b|3654|-23564|-46779|13812
+Dona Clara|b|2309|-19860|-43940|9126
+Alto do Sumaré|b|1162|-5239|-37335|18910
+Dom Bosco|b|2309|-19916|-44000|8311
+Morro do Meio|b|4447|-26325|-48911|12023
+Praia do Canto|b|3174|-20299|-40293|15109
+Parque dos Ferreiras|b|3183|-22722|-43331|12575
+Dos Finco|b|3811|-23793|-46546|10163
+Dom Luciano|b|1754|-10883|-37078|11240
+Sítio dos Pintos - São Brás|b|1596|-8015|-34958|7996
+Dom Aquino|b|5219|-15611|-56094|10419
+Sítio dos Vianas|b|3801|-23709|-46516|9776
+Dois Córregos|b|3700|-22744|-47601|11119
+Parque do Piauí|b|882|-5144|-42788|8618
+Dr. Silvio Leite|b|138|2824|-60741|10082
+Parque dos Faróis|b|1798|-10912|-37136|13724
+Cidade dos Colibris|b|1337|-7162|-34848|8103
+Nossa Senhora do Ó|b|1586|-7896|-34830|11070
+Cidade Dr. José Euclides Ferreira Gomes Júnior|b|1057|-3675|-40374|13050
+Nossa Senhora do Rosário|b|4701|-29131|-51160|9627
+Jardim do Salso|b|4931|-30051|-51167|6576
+Lagoa do Mato|b|1162|-5205|-37360|11218
+Doutor Airton Rocha|b|138|2767|-60758|8560
+Jardim dos Estados|b|5316|-15633|-56179|9929
+Praia do Morro|b|3125|-20651|-40480|13083
+dos Municípios|b|4337|-27007|-48640|12560
+Bairro Novo do Carmelo|b|1501|-8021|-34981|12142
+Doron|b|2162|-12960|-38443|4471
+Dom Jaime Câmara|b|1162|-5231|-37313|9653
+Dom Hélder Câmara|b|1531|-8858|-36497|11790
+Dom Silvério|b|2309|-19855|-43905|4456
+Praia do Futuro I|b|949|-3740|-38456|4329
+Dr. Silvio Botelho|b|138|2802|-60742|7576
+Dom Bosco|b|4436|-26920|-48679|9035
+Fazenda dos Mineiros|b|3247|-22781|-43039|5881
+Nossa Senhora do Rosário|b|4559|-27580|-48619|8739
+Dr. Fábio Leite I|b|5219|-15571|-56025|5769
+Dom Bosco|b|2315|-19956|-44156|6705
+Dois de Julho|b|2162|-12981|-38517|3583
+Alto do Mandu|b|1596|-8022|-34928|4221
+Morro do Castro|b|3247|-22863|-43065|4956
+Alto do Santana|b|3759|-22389|-47571|8257
+Jardim do Colégio|b|3434|-23656|-46819|7095
+Parque do Janga|b|1586|-7941|-34842|5748
+do Ubatuba|b|4553|-26195|-48540|10987
+Nossa Senhora do Rosário|b|4970|-29682|-53817|6220
+do Salto|b|4347|-26886|-49103|5132
+Chácara do Paraíso|b|3223|-22266|-42514|6150
+Praia do Meio|b|1163|-5779|-35195|3671
+Nossa Senhora do Sion|b|3519|-24158|-46769|6925
+Alto Do Cocar|b|1590|-9374|-40533|4420
+Alto do Moura|b|1509|-8293|-36028|4444
+Nossa Senhora do Perpétuo Socorro|b|4970|-29664|-53809|4988
+Jardim do Cedro|b|4837|-29474|-51988|7013
+Cidade do Lobo|b|16|-8805|-63885|3644
+Alto do São Bento|b|4437|-27084|-48624|6719
+Jardim do Trevo|b|2558|-18841|-41994|4449
+Alto do Cruzeiro|b|1652|-9748|-36655|4574
+Jardim do Vale|b|3475|-22779|-45182|5785
+Alto do Cruzeiro|b|2044|-9430|-40496|4432
+Nossa Senhora do Amparo|b|1648|-8126|-35290|5276
+Morro do Bom Jesus|b|1509|-8285|-35977|3596
+Praia do Gado|b|86|-8736|-67385|8031
+Morro do Estado|b|3222|-22899|-43120|3111
+Alto do Limoeiro|b|2804|-18566|-46479|4579
+Parque do Jiqui|b|1110|-5912|-35196|3829
+Parque do Prado|b|3191|-21792|-41297|2790
+Morro do Espelho|b|5004|-29777|-51139|3657
+Morro do Carmo|b|3175|-23003|-44315|3487
+Vila do Reinado|b|1620|-7990|-35044|3987
+Praia do Suá|b|3174|-20313|-40299|2720
+Nossa Senhora do Rosário|b|2309|-19934|-43913|1333
+Alto Jardim do Vale|b|3475|-22775|-45190|3777
+Praia do Pecado|b|3211|-22410|-41818|2624
+Alto do Alencar|b|2044|-9434|-40494|2582
+Recanto do Poço|b|1283|-7020|-34841|3814
+Morro do Milagre|b|3252|-22826|-42081|3226
+Parque do Sol|b|3475|-22786|-45187|3012
+Alto do Sol Nascente|b|1575|-7981|-34906|2040
+Lagoa do Sapo|b|3209|-22648|-43665|3181
+do Pera|b|93|-4084|-63128|3517
+Vila do Abraão|b|3175|-23138|-44170|2543
+Alto do Céu|b|1539|-7806|-34931|2895
+Vila do Riacho|b|3105|-19749|-40044|3024
+Alto do Garrote|b|934|-3681|-38708|1878
+Morro do Imperador|b|2663|-21762|-43364|1630
+Jardim do Vale|b|2309|-20005|-44032|964
+Jardim do Vale|b|3173|-20371|-40345|1648
+Praia do Ervino|b|4553|-26415|-48604|3521
+do Iperoba|b|4553|-26216|-48559|3512
+do Paulas|b|4553|-26229|-48607|3509
+do Tributo|b|4451|-27751|-50296|2353
+Do Campo|b|2304|-21241|-43778|2479
+Jardim do Prado|b|5047|-29649|-50790|3200
+Parque do Imbuí|b|3260|-22394|-43002|2090
+Nossa Senhora do Perpétuo Socorro|b|95|-6673|-69860|3548
+Lagoa do Banana|b|934|-3639|-38751|1548
+Nossa Senhora do Carmo|b|99|-7522|-63020|2847
+Nossa Senhora do Rócio|b|4299|-26248|-51096|2883
+Vila do Sol|b|2558|-18906|-41963|1609
+do Cabral|b|3174|-20316|-40347|1452
+Morro do Moreno|b|3175|-22987|-44232|1820
+Alto do Cruzeiro|b|1716|-9402|-36629|2454
+Lagoa do Toco|b|1045|-4923|-37973|2435
+Morro do Peralta|b|4398|-27695|-48551|1177
+Do Carmo|b|817|-2899|-41777|1817
+Morro do Santo Antônio|b|3175|-23006|-44321|1685
+Nossa Senhora do Carmo|b|2304|-21240|-43767|1856
+Alto do Jucá|b|967|-6384|-39291|2008
+Praia do Riacho|b|3125|-20691|-40513|1803
+do Sol|b|4424|-26890|-49222|2166
+Morro do Abrigo|b|3833|-23763|-45420|2048
+Morro do Gama|b|3181|-22480|-43827|1935
+Jardim do Rosário|b|2630|-18983|-49447|1859
+Morro do Perez|b|3175|-23002|-44311|1454
+Nossa Senhora do Perpétuo Socorro|b|208|-4270|-55983|1565
+Morro do Posto|b|4451|-27802|-50333|1423
+Do Sapatão|b|90|-4879|-66908|2568
+Nossa Senhora do Carmo|b|2456|-19527|-42627|1638
+Parque do Sol|b|4974|-30891|-55504|1756
+Jardim do Forte|b|4671|-30850|-51825|1957
+Lagoa do Meio|b|3139|-19374|-40063|1327
+Jardim do Carmo e LT 40|b|4120|-23404|-51969|986
+Morro do Frei|b|697|-9079|-44370|2483
+Jardim do Éden|b|208|-4302|-55965|1451
+Sítio Do Apicum|b|633|-2540|-44054|1150
+Alto do Surubi|b|3237|-22471|-44436|1429
+Recanto do Sol|b|3252|-22810|-42101|1534
+Parque do Centenário|b|2044|-9426|-40489|1120
+Praia do Jardim|b|3175|-23008|-44295|1235
+Morro do Paraíso|b|3181|-22474|-43826|1512
+Residencial Morro do Sol|b|2626|-20090|-44583|1465
+Praia do Itamambuca|b|3888|-23398|-45002|1495
+Alto do Parque|b|4837|-29453|-51954|1488
+do Triângulo|b|4451|-27827|-50340|1213
+Nossa Senhora do Amparo|b|3182|-22385|-44113|1155
+Parque do Som|b|4168|-26234|-52652|1396
+Morro do Abel|b|3175|-23011|-44324|1123
+do Quadro|b|3174|-20317|-40350|883
+do Parque|b|4768|-29226|-51337|1403
+Parque do Pedroso|b|3801|-23730|-46504|603
+Praia do Sapê|b|3888|-23528|-45227|1214
+do Éden|b|114|-3369|-57727|1381
+Parque do Sol|b|5259|-13837|-56090|1357
+Alto do Murici|b|785|-2897|-41624|1713
+Jardim do Trevo|b|5201|-16093|-57677|1166
+Morro do Pequi|b|731|-10429|-45166|1754
+do Sol|b|4730|-28630|-53580|1319
+Vila do Sul|b|3100|-20772|-41533|1634
+Jardim do Bosque|b|3335|-20923|-48503|1172
+do Molha|b|4444|-26521|-49078|825
+Nossa Senhora do Rosário|b|4959|-30258|-54925|1430
+Do Hospital|b|100|-7053|-71688|1598
+Fazenda Morro do Engenho|b|2626|-20097|-44569|972
+Chácara do Conde|b|3173|-20331|-40345|550
+Nossa Senhora do Rosário|b|3234|-22403|-44255|1923
+Jardim do Moinho|b|4463|-26131|-49805|1147
+do Moscoso|b|3174|-20316|-40343|600
+Alto do Motor|b|920|-5126|-39735|1161
+do Rosário|b|4950|-29988|-52386|1313
+Alto do Tenente|b|1073|-6802|-39321|1244
+Do Flamengo|b|90|-4870|-66883|1327
+Morro do Agudo|b|3353|-22857|-46493|706
+Morro do Alecrim|b|501|-4867|-43354|729
+Alto do Rosário|b|913|-7318|-39310|921
+Alto do Bronze|b|4764|-29510|-51960|1259
+Nossa Senhora do Bom Conselho|b|1492|-8148|-36370|1056
+Alto do Padeiro|b|935|-6609|-39057|1397
+Lagoa do Tigre Norte|b|1014|-5529|-40786|1273
+Morro do Querosene|b|2558|-18845|-41943|574
+Alto do Velame|b|1045|-4954|-37975|888
+Jardim do Vale|b|1|-9918|-63067|744
+Nossa Senhora do Carmo|b|928|-7046|-39279|1172
+Nossa Senhora do Carmo|b|4385|-28659|-49447|546
+Nossa Senhora do Rosário|b|112|-5809|-61288|877
+Nossa Senhora do Rosário|b|2842|-17319|-44909|849
+Jardim do Salso|b|5079|-29787|-57052|632
+Alto do Cruzeiro|b|1469|-8714|-35517|1060
+Do Castanhal|b|134|-2533|-57722|1168
+Praia do Machado|b|3175|-23000|-44255|529
+Jardim do Bosque|b|3393|-21127|-48964|602
+Jardim do Cedro|b|2160|-12289|-40496|975
+Do Engenho|b|80|-3581|-59137|786
+Vila Do Porto|b|1543|-8508|-35004|584
+Parque do Ingá|b|3260|-22440|-42991|476
+Do Mutirão|b|80|-3587|-59136|753
+Nossa Senhora do Carmo|b|194|-1892|-55112|1109
+Morro do Batista|b|3237|-22474|-44446|490
+Praia do Sudoeste|b|3252|-22871|-42115|522
+do Frigorífico|b|5072|-29086|-53815|902
+Lagoa do Tigre Sul|b|1014|-5537|-40789|793
+Vila do Sol|b|4788|-29425|-50862|693
+Morro do Leôncio|b|5047|-29656|-50781|625
+Jardim do Sonho|b|3335|-20939|-48483|538
+do Gaúcho|b|5072|-29092|-53828|858
+do Incra|b|14|-10721|-62246|677
+Do Areal|b|110|-3435|-60450|920
+Jardim do Lago|b|3393|-21136|-48988|451
+Do Bosque|b|70|-9072|-68659|630
+Morro do Mirim|b|4422|-28247|-48697|514
+Nossa Senhora do Carmo|b|1056|-3357|-40466|1020
+Parque Residencial do Arroio Duro|b|4671|-30865|-51812|481
+Morro do Tatu|b|3175|-23004|-44308|319
+Jardim do Alto|b|4823|-29599|-51154|628
+do Salto|b|4537|-26911|-51406|1113
+Nossa Senhora do Amparo|b|1056|-3352|-40458|881
+Morro do Machado|b|3237|-22476|-44444|309
+Nossa Senhora do Rosário|b|952|-4050|-39453|878
+Nossa Senhora do Rosário|b|4494|-27080|-53170|652
+Vila do Pombal|b|2309|-19896|-43940|103
+Praia do Anil|b|3175|-23005|-44310|240
+Do Fio|b|743|-6211|-42136|544
+Vila do Norte|b|3100|-20757|-41534|396
+Alto do Juazeiro|b|1112|-6949|-36719|680
+Vila do Rio|b|1136|-6381|-37354|478
+do Campo|b|1474|-8383|-35451|397
+Parque do Taboão|b|2398|-18998|-46321|333
+Parque do Lago|b|5229|-9957|-54897|313
+Alto do Bom Princípio|b|969|-4912|-40750|418
+Alto do Açude|b|669|-5885|-42632|340
+Chácaras do Vale|b|3609|-21486|-46984|209
+Alto do Rosário|b|2720|-19225|-45968|517
+Vila Alto do Sumaré|b|3335|-20938|-48455|175
+Parque do Café|b|3066|-19774|-47843|101
+Parque do Sol|b|4897|-29898|-50276|199
+Jardim D' Monet|b|4120|-23358|-52014|91
+do Inhame|b|4659|-28724|-54913|397
+Alto do Jorge|b|1453|-7675|-36880|258
+Alto do Bem-Ti-Vi|b|1032|-5809|-39413|240
+Do Moinho|b|3903|-23088|-47012|118
+Jardim d'Itália|b|3789|-22461|-47528|180
+Do Parque|b|4969|-29792|-52430|93
+Alto do Remédio|b|1107|-6412|-36800|248
+Morro do Sabiá|b|4991|-30357|-54296|120
+Nossa Senhora do Livramento|b|1071|-3317|-40554|181
+Nossa Senhora do Carmo|b|4648|-29121|-51553|79
+Praia do Puruba|b|3888|-23360|-44950|86
+Morro do Pau d' Óleo|b|2762|-19765|-43033|150
+Praia do Félix (Praia do Lúcio)|b|3888|-23386|-44973|79
+Jardim do Lago|b|3060|-18608|-48697|116
+Bairro do Km Sete|b|3393|-21196|-49009|68
+Jardim do Éden|b|5058|-30068|-50168|79
+Cidade D'água|b|4853|-29324|-52105|137
+Praia do Recife|b|3175|-22947|-44425|33
+Praia do Dendê|b|2176|-12954|-39260|33
+do Autódromo|b|4463|-26134|-49800|41
+do Pingo|b|4645|-27932|-52962|60
+do Rio Acima|b|3519|-24145|-46798|14
+Praia do Gi|b|4452|-28419|-48761|15
+Parque do Carmo|d|3829|-23582|-46471
+Morro do Coco|d|3191|-21377|-41348
+Lagoa do Bauzinho|d|5520|-17970|-50492
+Morro do Bulé|b|3175|-23001|-44320
+Morro do Alto|d|3522|-23480|-47956
+Nossa Senhora do Livramento|d|1416|-7049|-34903
+Vila do Carmo do Tocantins|d|182|-2447|-49437
+Senhora do Carmo|d|2604|-19513|-43373
+Lagoa do Juvenal|d|995|-4028|-38974
+Nossa Senhora do Ó|d|1543|-8440|-35017
+Praia do Frade (Saco das Bananas)|b|3888|-23583|-45237
+Lagoa do Barro|d|1477|-7769|-40368
+Lagoa do Carneiro|d|893|-3040|-40053
+Morro do Ferro|d|2775|-20772|-44577
+Nossa Senhora do Carmo|d|1592|-8240|-35421
+Do Rio Urubu|d|85|-3122|-57837
+Alto do Capim|d|2254|-19866|-41236
+Sítio do Meio|d|1917|-12810|-39247
+Senhora do Socorro|d|2435|-19137|-43152
+Lagoa do Barro|d|914|-4350|-38544
+Lagoa do Mato|d|981|-4649|-39676
+Alto do Amparo|d|4288|-24743|-50542
+Vila do Cafe|d|1950|-15627|-40721
+Nossa Senhora do Livramento|d|1006|-4992|-39980
+Vila do Caquetá|d|73|-9755|-67358
+Vila do Incra|d|73|-9728|-67698
+Vila do V|d|73|-9678|-67745
+Vila do Cruzeiro|d|1594|-8806|-36092
+Nossa Senhora do Remédio|d|3771|-23548|-45964
+Lagoa do Souza|d|1564|-8678|-35957
+Nossa Senhora do Caravagio|d|4483|-28662|-49468
+Lagoa do Boi|d|1866|-11910|-41746
+Lagoa do Barro|d|969|-4846|-40840
+Alto do São João|d|4223|-24551|-52105
+Morro D'Água Quente|d|2410|-20112|-43406
+Morro do Forno|d|4866|-29321|-49981
+Comunidade do Abelha|p|111|-3017|-60151
+Comunidade do Livramento|p|111|-3028|-60179
+Alto do Jaceguava|n|3829|-23782|-46753
+Jardim Recanto do Sol - Ilha do Bororé|n|3829|-23808|-46641
+Morro do Amaral|p|4447|-26301|-48765
+Vila do Trem|p|303|121|-51131
+Chácara do Céu Dois Irmãos|q|3242|-22990|-43234
+Vila do Serrote Pelado|p|1590|-9215|-40412
+Lagoa do Boi|p|2239|-14945|-40926
+Vila Nova do Aruaí|p|264|-2279|-55304
+Nossa Senhora do Carmo|p|4436|-26965|-48760
+Lagoa d'Água 2|p|1652|-9651|-36651
+Morro do Paula|p|4892|-29811|-51067
+Morro do Paula|p|5004|-29810|-51071
+Vila do Cedro|p|3223|-22322|-42478
+Alto do Tororó|q|2162|-12815|-38484
+Loteamento Fazenda do Jacaré|p|3182|-22635|-44150
+Alto do Batista|p|817|-2916|-41797
+Vila do Jaraqui|i|111|-2964|-60422
+Comunidade do Guajaraúna|p|168|-1668|-48559
+Jardim do Ouro|p|208|-6255|-55768
+Comunidade do Km 18|p|174|-1183|-46854
+Vila do Bonifácio|p|174|-848|-46611
+Vila do Meio|p|174|-977|-46753
+Alto do Araticum|p|2120|-9415|-38255
+Lagoa do Rancho|p|2120|-9548|-38407
+Sítio do Lúcio|p|2120|-9647|-38322
+Sítio do Tará|p|2120|-9604|-38091
+Vila do Batista|p|102|-3287|-58249
+Vila do Timbó|p|109|-3704|-61103
+Comunidade do Funil|p|2680|-21139|-45017
+Centro do Cirilo|p|469|-3968|-44695
+Lagoa do Santo Antônio|p|2793|-17142|-46822
+Lagoa do Fernando 1|p|1535|-8158|-35589
+Vila do Erasmo|p|223|-2197|-48742
+Vila do Cavaco|p|1477|-7462|-40513
+Lagoa do Santana|p|1039|-4979|-38653
+Centro do Marcolino|p|475|-5362|-45367
+Centro do Meio|p|475|-5304|-45300
+Centro do Roque|p|475|-5143|-44835
+Lagoa do Angico|p|475|-5254|-45154
+Lagoa do Socorro|p|475|-5180|-45196
+Lagoa do Sítio|p|1152|-5999|-35498
+Recanto do Guará|n|3375|-22784|-47064
+Comunidade do Jutica|p|131|-3591|-64309
+Vila do Carmo|p|259|-1409|-48090
+Vila do Lago|p|259|-1388|-48148
+Lagoa do Mato|p|903|-4592|-37635
+Lagoa do Pedro|p|903|-4650|-37989
+Lagoa do Peixe|p|2196|-10425|-40173
+Lagoa do Alegre|p|1916|-9104|-41690
+Vila do Malacacheta|p|184|-1123|-47110
+Lagoa do Porco|p|1900|-10337|-40620
+Alto do Coco|p|533|-5435|-45823
+Lagoa do São João|p|1883|-14157|-41974
+Lagoa do Caldeirão|p|1716|-9508|-36552
+Lagoa do Canto|p|1716|-9378|-36712
+Lagoa do Exú|p|1716|-9435|-36719
+Lagoa do Rancho|p|1716|-9449|-36691
+Comunidade do Janauari|p|101|-3215|-60034
+Comunidade do Ramal do 13|p|101|-3164|-60180
+Comunidade do Terra Preta 2|p|101|-2846|-60729
+Lagoa do Canto|p|1007|-4570|-38293
+Lagoa do Eufrazino|p|1062|-5838|-39931
+Lagoa do Tanque|p|1953|-10613|-39035
+Lagoa do Costa|p|1953|-10601|-39022
+Lagoa do Guedes|p|1953|-10519|-38869
+Lagoa do Barro|p|1074|-3472|-41126
+Praia do Apeú|p|292|-943|-46190
+Vila Nova do Piquiá|p|292|-1920|-46776
+Vila do Jutaí|p|292|-1202|-46294
+Centro do Chico|p|512|-4112|-44180
+Lagoa do Mato|p|1052|-3602|-39101
+Centro do Adão|p|613|-4123|-45741
+Centro do Anselmo|p|613|-4081|-45653
+Centro do Celestino|p|613|-3885|-45850
+Centro do Deoclecio|p|613|-3796|-45766
+Vila Centro do Meio|p|490|-4237|-46424
+Lagoa do Arroz|p|918|-4546|-38114
+Praia do Canto Verde|p|918|-4320|-37932
+D'Jaru-Uaru|p|10|-10938|-62978
+Sítio do Aragão|p|2177|-12433|-39315
+Lagoa do Mato|p|921|-7544|-39024
+Lagoa do Mato 2|p|921|-7538|-39009
+Lagoa do Mato I|p|921|-7539|-39026
+Lagoa do Félix|p|1440|-6954|-35250
+Chácaras Recanto do Buquirinha|n|3824|-23094|-45907
+Jardim do Lago|n|3824|-23242|-45841
+Lagoa do Boi|p|1852|-11098|-38994
+Lagoa do Curral|p|1852|-11261|-38970
+Lagoa do Mandacaru|p|2086|-10443|-39410
+Lagoa do Meio|p|2086|-10625|-39394
+Lagoa do Saco|p|2086|-10536|-39282
+Vila do Mirinzal|p|162|-1090|-46537
+Praia do Sono|p|3227|-23332|-44634
+Alto do Meio|p|713|-4800|-42118
+Alto do Recife|p|713|-4803|-42186
+Morro do Comum|p|980|-2943|-39849
+Centro do Augustinho|p|548|-4607|-45132
+Centro do Zé Machado|p|548|-4479|-45050
+Lagoa do Sindó|p|548|-4859|-45281
+Comunidade do Andira|p|195|-757|-47839
+Lagoa do Piripiri|p|774|-4842|-42675
+Lagoa do Silvano|p|958|-4202|-40781
+Morro do Fortunato|q|4398|-27580|-48532
+Sítio do Alegre|p|745|-3729|-42182
+Fazenda do Povo|p|1993|-14057|-39713
+Recanto do Salto|n|4102|-23373|-51219
+Lagoa do Canto|p|872|-9070|-42663
+Sítio do Meio|p|1951|-11956|-38177
+Lagoa do Curral|p|1908|-10622|-39448
+Sítio do Félix|p|1908|-10690|-39436
+Vila do Dnocs|p|1520|-8088|-37583
+Lagoa do Inácio|p|2040|-10291|-38422
+Lagoa do Mato|p|2040|-10088|-38132
+Lagoa do Mato do Sertão|p|2040|-10026|-38544
+Alto do Garrote|p|1748|-9899|-36337
+Lagoa do Sucuruju|p|823|-4473|-41591
+Lagoa do Padre|p|2125|-9934|-42900
+Lagoa do Pontal|p|2125|-9502|-43712
+Alto do Coco|p|656|-5167|-44688
+Recanto do Lago|n|3823|-20720|-49334
+do Curiaú|q|303|114|-51057
+do Formigueiro|q|303|252|-51172
+Do Gravatá|p|1991|-11916|-38211
+Lagoa do Cazuza|p|2088|-11618|-41453
+Lagoa do Sal|p|1233|-5151|-35540
+Sítio do Meio|p|660|-3127|-43319
+Centro do Nascimento|p|483|-3590|-45803
+Centro do Oscar I|p|483|-3536|-45784
+Bairro do Poste|n|3560|-23134|-46976
+Centro do Diamante|p|564|-5272|-43348
+Lagoa do Meio|p|2021|-11083|-38101
+Lagoa do Monteiro|p|943|-2916|-40374
+Nossa Senhora do Perpétuo Socorro|p|269|-2000|-47902
+Lagoa do Arroz|p|1899|-9487|-43141
+Recanto do Laranjo|p|2850|-18902|-44791
+Alto do Bode|p|592|-3654|-45441
+Lagoa do Nolasco|p|1923|-10479|-38377
+Comunidade do Janauacá|p|91|-3566|-60293
+Vila do Araçá|p|91|-3451|-60008
+Vila do Tilheiro|p|91|-3429|-60270
+Centro do Nazaré|p|582|-5321|-43825
+Lagoa do Caminho|p|582|-5400|-43630
+Lagoa do Zinca|p|582|-5433|-43615
+Lagoa do Barro|p|785|-3012|-41503
+Lagoa do Camelo|p|785|-3055|-41314
+Centro do Carneiro|p|665|-4002|-45357
+Centro do José Rodrigues|p|665|-4187|-45303
+Comunidade do Roque|p|90|-5089|-67206
+Lagoa do Riacho Salgado|p|1804|-9964|-37706
+Lagoa do Alto|p|986|-7636|-39266
+Lagoa do Arroz|q|2239|-14771|-40916
+Lagoa do Vitorino|q|2239|-14708|-40862
+Comunidade do São José|p|97|-2376|-66181
+Lagoa do Cocal|p|466|-5079|-45917
+Lagoa do Mairi|p|2143|-10846|-39623
+Jardim do Amor|i|934|-3733|-38711
+Lagoa do Mato|p|1806|-9892|-37363
+Lagoa do Rancho|p|1806|-9980|-37432
+Praia do Mocoóca|p|217|-632|-47539
+Bairro do Pião|p|3699|-23097|-46236
+Lagoa do Timóteo|p|1907|-15212|-41245
+Lagoa do Barro|p|2144|-10910|-39136
+Lagoa do Fechado|p|2144|-10818|-39165
+Lagoa do Junco|p|2144|-10805|-39045
+Nossa Senhora do Garimpo|i|264|-2324|-55196
+Nossa Senhora do Garimpo II|i|264|-2314|-55201
+Vila do Cultile|i|264|-2522|-55365
+Praia do Surubim Açu|q|264|-2138|-54817
+Lagoa do Algodão|p|1674|-9628|-36716
+Chácaras Praia do Rio Claro|n|3066|-19554|-47716
+Vila do Massaranduba|p|200|-2139|-47181
+Sítio do Desterro|p|1917|-12781|-39290
+Sítio do Tomás|p|2221|-10089|-39408
+Vila do Céu|p|280|-637|-48483
+Vila do Pesqueiro|p|280|-659|-48487
+Centro do Toinho|p|545|-5275|-47027
+Centro do Zezinho|p|545|-5294|-47044
+Lagoa do Velho|p|1015|-4497|-38493
+Vila do Canindé|p|1031|-4050|-38276
+Lagoa do Braga|p|2082|-11422|-40374
+Nossa Senhora do Rosário|q|2880|-19797|-44020
+Alto do Abel|p|614|-2489|-45787
+Centro do Cizino|p|614|-2526|-45820
+Comunidade do Badajós|p|94|-3418|-62677
+Vila do Murituba|p|94|-3865|-62487
+Lagoa do Capim|p|1683|-9516|-36565
+Lagoa do Félix|p|1683|-9580|-36673
+Alto do Caixão|q|4916|-31486|-52484
+Vila do Taiano|p|137|3288|-61090
+Lagoa do Mato|p|1160|-6141|-35365
+Lagoa do Morro|p|2133|-14573|-40553
+Lagoa do Terto|p|2133|-14678|-40574
+Centro do Estevinho|p|515|-5092|-44433
+Centro do Primo|p|515|-5076|-44394
+Bairro do Registro|n|3871|-23137|-45502
+Nossa Senhora do Livramento|q|5316|-15633|-56110
+Alto do Meio|p|1581|-8562|-36004
+Vila do Sapo/Fazenda Viaduto|n|3851|-23591|-46332
+Lagoa do Gado|p|489|-5798|-43961
+Comunidade do Mathias|p|84|-4265|-61710
+Lagoa do Félix|p|1355|-6962|-35264
+Lagoa do Canto|p|2216|-11488|-38911
+Bairro do Tatu / Vila Pecin|n|3570|-22697|-47390
+Recanto do Paraná|n|3570|-22585|-47306
+Vila do Aguiar|p|140|2055|-60690
+Sítio Lagoa do Barro|p|1514|-8183|-35490
+Praia do Góes|n|3478|-23999|-46314
+Recanto do Guarapari|n|3850|-22827|-47332
+Lagoa do Caroá 2|p|1527|-7904|-37731
+Lagoa do Mato|p|1753|-10210|-36989
+Vila do Gato|p|496|-1539|-45760
+Vila do Apiaú|p|144|2553|-61307
+Comunidade do Buçusal|p|134|-2373|-57583
+Lagoa do Caroá|p|1506|-7903|-37730
+Sítio do Preguiçoso|p|1650|-9249|-37959
+Comunidade do Tavil|p|164|-3772|-55429
+Vila do Entroncamento|p|1950|-15645|-40814
+Condomínio Recanto do Jequitibá|n|3813|-21896|-47903
+Morro do Chupé|p|640|-7105|-45646
+Lagoa do Canto|p|1870|-15106|-41231
+Centro do Santo Antônio|p|620|-3387|-43492
+Morro do Curral|p|2200|-12018|-39371
+Centro do Henrique|p|517|-4958|-45022
+Lagoa do Cipó|p|1858|-12084|-40201
+Lagoa do Mamão|p|1858|-12047|-40189
+Bairro do Engano|p|3603|-24008|-47158
+Lagoa do Salitre|q|2044|-9489|-40616
+Recanto do Nobres|n|3303|-21706|-48200
+Centro do José Rdrigues|p|577|-4145|-45067
+Centro do Telemaco|p|577|-4049|-45096
+Bairro do Jardim|n|3544|-23299|-45893
+Lagoa do Agostinho|p|1893|-11777|-41520
+Bairro do Cedro|p|3667|-23548|-45594
+Centro do Abrão|p|525|-5164|-44168
+Centro do Rosa|p|525|-5124|-44333
+Lagoa do Coco|p|544|-5199|-45683
+Lagoa do Leite|p|1984|-11636|-41859
+Lagoa d'Água|p|1810|-10570|-37410
+Centro do Cazuza|p|596|-4708|-45045
+Bairro do Capuavada|p|3467|-24171|-48622
+Bairro do Pinhalzinho|p|4273|-24397|-49251
+Sítio Lagoa do Jatobá|p|1040|-6061|-39070
+Morro do Gregorio|p|1921|-11147|-41985
+Lagoa do Inácio|p|1066|-3445|-39432
+Vila do Coco|p|293|-3120|-52132
+Vila do Trairão|p|136|3634|-61859
+Lagoa do Negro|p|1965|-9257|-38460
+Vila do Janauacá|p|110|-3362|-60209
+Lagoa do Exú|p|1677|-9438|-36724
+Lagoa do Canto|p|1677|-9379|-36713
+Do Prata|p|271|-1302|-47649
+Sítio do Céu / Tekoa Ara Hovy|i|3215|-22947|-42991
+Alto do Gero|p|546|-5030|-44773
+Centro do Governo|p|546|-4961|-44759
+Comunidade do Alacrino|p|3046|-19214|-41990
+Lagoa do Roçado|p|1791|-10078|-37469
+Vila do Nelson|p|3130|-20330|-41684
+Lagoa do Oscar|p|1942|-12224|-44069
+Sítio do Hermenegildo|p|1942|-12118|-44356
+Lagoa do Limoeiro|p|2205|-10268|-38137
+Lagoa do Barro|p|1830|-10650|-38005
+Lagoa do Peixe|p|1863|-11945|-42032
+Comunidade do Gama|p|98|-7297|-72641
+Vila do Carmo|p|275|-5500|-48410
+Lagoa do Meio|p|2529|-18766|-45069
+Centro do Porfiro|p|528|-5354|-44267
+Lagoa do Coco|p|540|-5048|-45349
+Lagoa do Encontro|p|540|-5049|-45396
+Centro do Pedro|p|561|-2486|-46012
+Lagoa do Canto|p|871|-5710|-42853
+Lagoa do Outeiro 1|p|1493|-7758|-35386
+Alto do Coqueiro|p|2202|-11479|-40274
+Alto do Cedro|p|558|-3271|-42259
+Lagoa do Angico|p|2226|-10536|-41287
+Lagoa do Curral|p|2121|-11839|-39666
+Comunidade do Jairy|i|1990|-14983|-39003
+Morro do Miriqui|i|1990|-14785|-39108
+Bairro do Menin|n|3353|-22894|-46498
+Centro do Abrão|p|507|-5178|-47888
+Centro do Ciríaco|p|507|-5252|-47819
+Centro do Zenel|p|491|-5422|-46944
+Comunidade Distrito do Itaúba|p|62|-8760|-69088
+Sítio Lagoa do Gonçalo|p|1384|-7320|-35263
+Sítio do Buraco|n|3539|-23269|-47226
+Lagoa do Serrote|p|1184|-5577|-35692
+Nossa Senhora do Bom Remédio|q|151|-1765|-48873
+Nossa Senhora do Rio Acacu|q|151|-1728|-48885
+Alto do Rosário|p|1947|-13716|-41739
+Centro do Chico Linhares|p|629|-3535|-46201
+Centro do Lulu|p|478|-3720|-45330
+Bairro do Iara|n|3314|-23211|-46700
+Vila do PA Amazonino Mendes|a|111|-2967|-60212
+Vila do Sossego|n|3933|-25680|-49450
+Vila do Basílio|p|250|-1008|-47015
+Vila do Sapo|n|3521|-23720|-46802
+Lagoa do Peixe|p|905|-4805|-40826
+Alto do Zumbi|p|438|-5591|-47726
+Lagoa d'Água de São Francisco|p|1879|-13376|-42461
+Lagoa d'Água dos Costa|p|1879|-13340|-42554
+Vila do Basílio|p|249|-1009|-47016
+Lagoa do Capunga|p|1790|-10580|-37315
+Lagoa do Porco|p|1773|-9979|-37195
+Morro do Boi|q|4337|-27044|-48600
+Lagoa do Barro|p|2109|-10368|-38389
+Morro do Fogo|p|1832|-13362|-42095
+Bairro do Rodeio|p|3837|-23635|-47781
+Lagoa do Mato|p|718|-9315|-43342
+Sítio do Cocal|p|796|-5668|-42621
+Sítio do Projeto|p|796|-5557|-42696
+Vila do Carmo|q|182|-2447|-49437
+Centro do Rosa|p|526|-5118|-44340
+Centro do Militão|p|538|-4561|-44807
+Centro do Gonçalo|p|645|-5302|-44022
+Praia do Japo|p|524|-1163|-45730
+Fazenda do Meio|p|816|-10379|-44757
+do Cascalho Vah Paruhr|i|11|-10728|-61588
+Vila do Conde|n|168|-1518|-48714
+Alto do Acará|q|168|-1506|-48618
+Comunidade do Alemão|p|1102|-5261|-36802
+Vila do Cuia|p|76|-3583|-61323
+Praia do Mangue|i|208|-4259|-55972
+Praia do Índio|i|208|-4283|-56025
+Lagoa do Feijão Manso|p|1021|-4676|-37977
+Jardim do Ivaí|p|4011|-23330|-53332
+Centro do Aguiar|p|549|-4487|-44953
+Centro do Moacir|p|415|-5480|-47792
+Lagoa do Veado|p|1794|-10320|-37412
+Lagoa do Romão|p|405|-11840|-48393
+Alto do Cândidos|p|1151|-6400|-38419
+Condomínio Morro do Chapéu|n|2763|-20103|-43934
+Recanto do Galo|n|2763|-19980|-43830
+Vila do Açude|n|5079|-29527|-56771
+Nossa Senhora do Desterro dos Dois Irmãos|q|308|107|-51200
+Lagoa do Leme|q|508|-4588|-43954
+Centro do Expedito|q|508|-4750|-44177
+Lagoa do Costa|q|508|-4845|-44064
+Vila do Calavate|p|215|-862|-47669
+Vila do Engenho|n|102|-3164|-59151
+Centro do Lino|q|469|-4238|-44659
+do Engenho Tabatinga|q|1543|-8350|-35045
+Centro do Axixá|p|543|-5810|-44372
+Morro do Jati|p|704|-5394|-41078
+Recanto do Lago|n|2626|-20127|-44524
+Alto do São Francisco|p|1538|-8620|-36261
+Lagoa do Buraco|p|739|-9354|-42596
+Alto do Cai Nágua|p|2013|-13729|-39613
+Lagoa do Jenipapo|p|560|-4695|-45576
+Condomínio Parque do Alto|n|3368|-23395|-46682
+Recanto do Lago|n|3587|-23332|-46615
+Praia do Lázaro|n|3888|-23502|-45132
+Praia do Pulso|n|3888|-23557|-45222
+Lagoa do Chico|p|1143|-6371|-35616
+Sitio do Castelo|q|223|-1761|-48557
+Centro do Davi|p|455|-4252|-45585
+Morro do Retiro|n|3311|-23365|-46297
+Lagoa do Félix|p|1311|-6952|-35260
+Centro do Floreano Rosa Guajajara|i|475|-5697|-45334
+Lagoa do Mato|n|1152|-5872|-35450
+Lagoa do Timbó|q|2034|-11259|-40464
+Lagoa do Ramo|q|902|-4026|-38464
+Centro do Hermínio|p|532|-5360|-44338
+Centro do de Baixo|p|532|-5383|-44280
+Lagoa do Curralinho|q|2201|-11725|-38946
+Loteamento Lagoa do Cosmo|n|1103|-5574|-35405
+Chácaras do Lazer|n|2259|-21452|-46056
+Lagoa do Canto|p|1213|-5861|-35627
+Alto do Sabiá|n|3832|-23525|-46999
+Morro do Piolho|n|3832|-23636|-47139
+Centro do Aureliano|p|641|-5089|-45121
+Centro do Graça|p|641|-5097|-45156
+Loteamento Chácaras do Lago|n|3903|-23026|-46921
+Lagoa do Zeca|q|2000|-11302|-41845
+Centro do Lima|p|655|-3772|-45587
+Alto do Bonito|q|2196|-10634|-40136
+do Tronco|q|3981|-24860|-50029
+Jardim do Ribeirão I|n|3540|-23166|-47109
+Jardim do Ribeirão II|n|3540|-23163|-47102
+Condomínio Recanto do Rio do Peixe|n|3525|-22459|-46730
+Praia do Farol|p|5050|-31245|-50906
+Nossa Senhora do Itaboca|i|93|-3875|-63787
+Vila do Chico|q|234|-1511|-56096
+Lagoa do Meio|n|893|-2827|-40235
+Nossa Senhora do Perpétuo Socorro|p|295|947|-51997
+Lagoa do Peixe|q|1874|-13360|-43380
+Chácara Recanto do Mirim|n|3622|-22970|-47284
+Chácaras Recanto do Bosque|n|3622|-22952|-47257
+Jardim do Engenho|n|3622|-22949|-47291
+Residencial Parque do Café I|n|3622|-22925|-47259
+Residencial Parque do Café II|n|3622|-22924|-47262
+do Jarede|i|114|-3661|-57004
+do Incra|a|882|-5151|-42675
+Recanto do Guarapari|n|3644|-22827|-47329
+do Lago do Uruapiara|i|99|-6299|-61918
+Vila do Vinagre|q|153|-1727|-48400
+Nossa Senhora do Perpétuo Socorro|q|153|-1535|-48483
+Nossa Senhora do Perpétuo Socorro da Montanha|q|153|-1535|-48490
+Centro do Afileno|p|642|-5022|-45035
+Centro do Bode com Sede|p|642|-5018|-45019
+Nossa Senhora do Rosário|q|541|-3422|-44338
+Lagoa do Arroz|p|799|-9730|-43928
+Lagoa do Baixão|p|758|-9329|-43693
+Sítio do Mocó|p|730|-8849|-42557
+Comunidade Jardim do Mulato|p|768|-6111|-42644
+Alto do Cruzeiro-Acupe|q|2175|-12661|-38749
+Comunidade do Areal|i|125|-151|-66952
+Comunidade do Plano|i|125|-310|-65992
+Morro do Beija Flor|i|125|109|-69934
+do Açaí|i|125|1104|-69778
+do Médio Rio Negro|i|125|-181|-66962
+do Médio Rio Negro I|i|125|-195|-66818
+Chácara do Nilson|l|5569|-15613|-48126
+Lagoa do Cajueiro|p|696|-6841|-41227
+Lagoa do Carão|p|1815|-10610|-37265
+do Sitio Nazaré|q|276|-1502|-47591
+Lagoa do Mato|q|1892|-13727|-42363
+Lagoa do Meio|q|1892|-14127|-42373
+Recanto do Céu|n|3790|-23299|-46240
+do Brejo da Felicidade.|q|2956|-15840|-44946
+Recanto do Sol|n|3310|-22557|-47194
+Loteamento do Coité de Cima|n|1741|-9801|-36081
+Centro do Antero|i|662|-3130|-45086
+Chácara do Carmo|n|3900|-23621|-47052
+Lagoa do Pau|n|1673|-10120|-36111
+Sítio do Gado Brabo 1|q|1613|-8486|-36390
+Sítio do Gado Brabo 2|q|1613|-8480|-36395
+do PA Quilombo 2|q|673|-4908|-42537
+do PA Quilombo|q|673|-4912|-42529
+Praia do Gado - A|i|108|-7292|-64833
+Praia do Gado - B|i|108|-7310|-64839
+Praia do Gado - C|i|108|-7310|-64848

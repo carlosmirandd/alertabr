@@ -1,0 +1,9 @@
+Condomínio Lagamar|b|3077|-21535|-45510|211
+Lagamar dos Coqueiros|d|2455|-18214|-47317
+Lagamar|p|1778|-10719|-37389
+Lagamar|p|1985|-11866|-43297
+Lagamar|o|1017|-4229|-38501
+Sítio Lagão do Novilho|o|1007|-4654|-38340
+Lagão de Onça|o|1899|-9590|-43391
+Lagamar|o|1807|-10193|-36852
+Praia do Lagamarzinho|l|5050|-31312|-50982

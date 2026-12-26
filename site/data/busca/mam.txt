@@ -1,0 +1,77 @@
+Parque Mambucaba|b|3175|-23006|-44533|18960
+Mamede Paes Mendonça|b|1778|-10679|-37427|9888
+Mamoud Amed|b|102|-3114|-58425|5467
+Mambaré|b|5158|-22262|-53340|281
+Mambucaba|d|3175|-23024|-44515
+Vila Mamoal|p|208|-6187|-55985
+Mamiá|p|156|-1549|-55154
+Mamede|p|476|-3135|-42902
+Mamanguá|p|3227|-23267|-44622
+Mamão|q|2239|-14869|-41051
+Mamorana|p|622|-3170|-42282
+Vila Mamãe Maria|p|210|-5763|-57395
+Mamorana|p|200|-2059|-47085
+Mamoeiro|p|1753|-10185|-37059
+Lagoa do Mamão|p|1858|-12047|-40189
+Mamoeiro|p|1656|-9789|-37101
+Mamoneira|p|1872|-14385|-40350
+Mamonal|p|1881|-12366|-43797
+Mamoeiro|p|1658|-9790|-37103
+Mambira|i|940|-5082|-40921
+Mamans|q|3981|-24772|-49589
+Mamauru|q|232|-1902|-55504
+Mamore|i|71|-8016|-71191
+Mamão|i|460|-5220|-46756
+Mamori|i|95|-6655|-69563
+Mamia|i|87|-4598|-59418
+Mamual|i|87|-4177|-59218
+Mamori|i|91|-3588|-60016
+Mamuriá 3|i|124|-2957|-69411
+Mamupina do Greff|i|97|-2622|-65989
+Mamoeiro|n|1695|-9752|-36553
+Mamapei|i|137|2977|-63880
+Mameluco|q|1747|-9590|-36556
+Mamuna|q|453|-2272|-44401
+Mamainde Nilo|i|5215|-13192|-60128
+Mamaindê Cabixi|i|5215|-13206|-60303
+Mamaindê Campo Meio|i|5215|-13140|-60174
+Mamaindê Tucumã|i|5215|-13338|-60078
+do Mamão|i|2227|-15111|-39045
+Mamany|i|117|-1507|-61271
+Mamãs|q|3984|-24764|-49510
+Mamonas|q|3913|-24687|-48733
+Mamonas|n|812|-7863|-42826
+Mamoeiro|o|3173|-20450|-40465
+Mamoeiros|o|1531|-9017|-36605
+Mambu|o|3519|-24059|-46817
+Comunidade Mamuria|o|131|-3573|-64324
+Mamão|o|2196|-10388|-40197
+Mamuru|o|232|-1932|-55409
+Mamoeiro|o|1795|-10173|-37421
+Fazenda Mamão de Baixo|o|1951|-12106|-38120
+Mamão|o|1951|-12097|-38130
+Mameluco|o|928|-7010|-39286
+Mamucabas|o|1632|-8736|-35151
+Mamonas|o|2397|-20277|-44672
+Mamonas|o|2971|-15829|-43953
+Mamão|o|2512|-20821|-42645
+Mamonas|o|1878|-12750|-42713
+Mamão|o|640|-7036|-45471
+Mamota|o|2136|-10973|-40191
+Mameluco|o|1623|-7687|-39267
+Mamoeiro|o|950|-4511|-37909
+Mambira|o|942|-4403|-40879
+Mamões|o|1049|-7073|-39798
+Mamoeiro|o|929|-6650|-39649
+Mamoeiro I|o|929|-6601|-39461
+Mamoeiro II|o|929|-6601|-39454
+Mambre|o|2609|-20300|-44446
+Mambira I|o|871|-5830|-42738
+Mamparra|o|3844|-24238|-47925
+Mamédio|o|438|-5583|-47742
+Mamoeiro|o|1644|-7992|-38931
+Mamona|o|2859|-21172|-44011
+Mamoeiro|o|2071|-14280|-41760
+Mamonas|o|1771|-10274|-37301
+Mamoeiro|o|1761|-10181|-37057
+Sítio Mameluco|o|1431|-7686|-38085

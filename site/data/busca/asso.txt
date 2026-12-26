@@ -1,0 +1,56 @@
+Associação Residencial São Bartolomeu|n|5569|-15910|-47734
+Associação São Cardoso|p|473|-7460|-46041
+Condomínio Associação Mil Pássaros|n|3754|-21158|-47711
+Associação Geronto Geriátrica - Agerip|n|3823|-20793|-49294
+Associação Formosa ou Novo Horizonte|p|1961|-11048|-45163
+Associação Residencial Le Village 1|n|3492|-23667|-47158
+Associação Trairiense Afroquilombola Negros dos Batistas|q|1065|-3487|-39275
+Associação dos Rancheiros do Rio Grande (Ranchos do Rochinha)|n|2548|-20288|-48896
+Associação Ouro verde|n|2139|-17249|-39221
+Associação Praia do Tororão|n|2139|-17252|-39236
+Associação Residencial Sítio do Engenho|n|3297|-23457|-47061
+Associação Agrícola e Recreativa Energia|o|5569|-15520|-47677
+Associação Vila Verde|o|5569|-15677|-48137
+Associação Residencial Porto Danalis|n|3555|-22959|-46305
+Associação Santa Clara|q|1545|-8798|-38738
+Assentamento Associação Terra Trabalho Movimento - Miraporanga|o|3067|-18999|-48489
+Associação Vale dos Ipês|o|2743|-16479|-43970
+Associação Phoenix|u|3706|-22073|-47506
+Associação Terra Bahia|o|1954|-16478|-39537
+Associação Unidos Santo Antônio|o|2630|-18923|-49601
+Associação Santa Luzia|o|473|-7653|-46143
+Associação Comunitária Independente Olivença|o|1039|-4909|-39051
+Associação de Abreus e Pacui|o|1900|-10034|-40678
+Associação de Agricultura da Moka|o|1900|-9942|-40658
+Associação Cristalina|o|2012|-16777|-39673
+Assovale|o|2012|-17013|-39669
+Associação Nova Esperança|o|1860|-11513|-43303
+Associação Santa Fé|o|2139|-17017|-39453
+Associação Unidos Pra Vencer|o|2139|-17025|-39452
+Associação São Sebastião|o|4179|-25628|-51829
+Associação Pescador da Mata|o|5110|-19868|-51061
+Associação Vila União|o|2001|-16829|-39596
+Associação Rio Vermelho|a|345|-9022|-47423
+Associação Vale Verde|o|2206|-9484|-40922
+Associação Salgadense|o|1931|-11878|-37675
+Associação Vila Boa|o|2149|-11978|-44957
+Associação Astra|a|346|-10219|-49128
+Associação Pau de Colher|o|1482|-8661|-38828
+Associação São Francisco de Assis|o|1482|-8729|-38989
+Associação Nazeozeno|o|2131|-11757|-40528
+Associação Assentamento Antunes|o|3467|-24140|-48578
+Associação Amigo|o|1939|-11730|-44639
+Associação Boa Esperança|o|1939|-11717|-44550
+Associação Nova Ponta d'Água|o|1939|-11791|-44367
+Associação Rio de Ondas|o|1939|-11717|-44523
+Associação de Pequenos Produtores Rurais da Terra Nossa|o|3661|-20422|-49496
+Associação Gente Que Faz|o|2154|-15452|-40684
+Associação dos Pescadores|o|2019|-15974|-39594
+Associação Frente da Ilha|o|4552|-26565|-52468
+Assobio|o|1404|-6475|-37592
+Associação Edmundo Rio|o|655|-3775|-45536
+Associação dos Agricultores Familiares Freitas|o|2573|-19258|-49716
+Associação dos Agricultores Familiares Furna da Nascente|o|2573|-19268|-49711
+Associação dos Agricultores Familiares Norte de Minas|o|2573|-19240|-49742
+Associação dos Agricultores Familiares Planalto|o|2573|-19257|-49722
+Assobio|o|2537|-19470|-44571

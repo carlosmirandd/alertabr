@@ -1,0 +1,28 @@
+Telégrafo|b|169|-1426|-48487|38300
+Jardim Telles de Menezes|b|3801|-23697|-46510|9258
+Teles Pires|b|5267|-14408|-54053|1734
+Telemar|b|100|-7048|-71691|837
+Centro dos Teles|p|469|-4275|-45048
+Telha|p|476|-2878|-43061
+Telha|p|1781|-10932|-37405
+Centro do Telemaco|p|577|-4049|-45096
+Telha|p|1265|-6685|-36002
+Teleron|i|11|-10746|-61555
+Telhas|i|980|-3113|-39989
+Teles Pires I|i|210|-8391|-57673
+Teles I|n|3667|-23413|-45647
+Tel-Aviv|i|5202|-14419|-53120
+Telha|o|1778|-10621|-37466
+Lagoa da Telha|o|533|-5647|-45888
+Centro dos Teles|o|883|-4461|-42674
+Telheiro|o|2147|-9902|-42347
+Telha Branca 1|o|1584|-8060|-35521
+Telha Branca 2|o|1584|-8058|-35521
+Telha|o|935|-6620|-38937
+Telha I|o|935|-6618|-38937
+Teles|o|2199|-12840|-44052
+Telha|o|1572|-8159|-38616
+Telha|o|249|-871|-47080
+Lagoa da Telha|o|1021|-4783|-37980
+Lagoa da Telha I|o|1021|-4779|-37978
+Telepisa|o|881|-6691|-42156

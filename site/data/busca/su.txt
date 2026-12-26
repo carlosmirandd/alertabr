@@ -1,0 +1,403 @@
+Subsetor Oeste - 12 (O-12)|b|3754|-21143|-47847|42789
+Sussuarana|b|2162|-12933|-38445|25693
+Subsetor Norte - 6 (N-6)|b|3754|-21125|-47827|32852
+Jardim Sulacap|b|3242|-22896|-43394|14396
+Jardim Sumaré|b|3249|-22779|-43338|34755
+Subsetor Norte - 1 (N-1)|b|3754|-21161|-47801|29418
+Subsetor Oeste - 6 (O-6)|b|3754|-21157|-47825|27366
+Subsetor Sul - 5 (S-5)|b|3754|-21210|-47823|26037
+Subsetor Leste - 9 (L-9)|b|3754|-21136|-47738|25801
+Subsetor Leste - 10 (L-10)|b|3754|-21173|-47739|25640
+Sucupira|b|1552|-8103|-34974|25653
+Subsetor Norte - 2 (N-2)|b|3754|-21145|-47818|24312
+Subsetor Norte - 3 (N-3)|b|3754|-21135|-47813|24271
+Subsetor Norte - 10 (N-10)|b|3754|-21109|-47794|23467
+Subsetor Leste - 2 (L-2)|b|3754|-21180|-47791|22974
+Subsetor Sul - 3 (S-3)|b|3754|-21206|-47800|22651
+Nova Suíssa|b|2309|-19933|-43977|14683
+Subsetor Leste - 11 (L-11)|b|3754|-21184|-47699|21802
+Subsetor Oeste - 7 (O-7)|b|3754|-21207|-47841|21494
+Subsetor Norte - 15 (N-15)|b|3754|-21088|-47831|19061
+Subsetor Oeste - 3 (O-3)|b|3754|-21195|-47832|17686
+Subsetor Oeste - 1 (O-1)|b|3754|-21182|-47830|17101
+Subsetor Oeste - 4 (O-4)|b|3754|-21193|-47843|16347
+Subsetor Oeste - 2 (O-2)|b|3754|-21171|-47823|15870
+Nova Sussuarana|b|2162|-12936|-38434|9815
+Subsetor Norte - 7 (N-7)|b|3754|-21124|-47809|14184
+Subsetor Norte - 13 (N-13)|b|3754|-21137|-47768|13753
+Centro Sul|b|5316|-15659|-56128|18147
+Alto do Sumaré|b|1162|-5239|-37335|18910
+Subsetor Oeste - 5 (O-5)|b|3754|-21167|-47838|13268
+Subsetor Leste - 7 (L-7)|b|3754|-21179|-47767|12598
+Subsetor Sul - 7 (S-7)|b|3754|-21218|-47799|12082
+Subsetor Sul - 9 (S-9)|b|3754|-21230|-47790|10210
+Subsetor Leste - 13 (L-13)|b|3754|-21216|-47765|10142
+Subsetor Oeste - 8 (O-8)|b|3754|-21201|-47853|9910
+Subsetor Leste - 8 (L-8)|b|3754|-21193|-47765|9879
+Subsetor Leste - 3 (L-3)|b|3754|-21197|-47788|9528
+Suíça|b|1754|-10924|-37062|9182
+Vila Suíça|b|3801|-23697|-46500|8426
+Subsetor Sul - 6 (S-6)|b|3754|-21215|-47784|8354
+Parque Sul|b|882|-5145|-42753|6773
+Subsetor Leste - 5 (L-5)|b|3754|-21186|-47779|7126
+Subsetor Norte - 11 (N-11)|b|3754|-21125|-47785|6801
+Subsetor Sul - 8 (S-8)|b|3754|-21246|-47768|6780
+Subsetor Norte - 4 (N-4)|b|3754|-21137|-47796|5800
+Subsetor Norte - 5 (N-5)|b|3754|-21154|-47787|5778
+Subsetor Leste - 6 (L-6)|b|3754|-21205|-47773|5205
+Subsetor Norte - 14 (N-14)|b|3754|-21155|-47764|4780
+Subaé|b|1957|-12287|-38904|4646
+Suíssa|b|3753|-23722|-46426|8096
+Subsetor Leste - 1 (L-1)|b|3754|-21188|-47801|4073
+Sumaré|b|1057|-3702|-40362|5873
+Subsetor Sul - 1 (S-1)|b|3754|-21192|-47814|3828
+Vila Sumaré|b|2309|-19888|-43965|2235
+Subsetor Norte - 19 (N-19)|b|3754|-21109|-47767|3273
+Subsetor Norte - 8 (N-8)|b|3754|-21120|-47802|3240
+Loteamento Sumaré|b|4120|-23381|-51904|3671
+Nova Suíça|b|3223|-22277|-42497|4622
+Centro Sul|b|5219|-15604|-56103|2986
+Subsetor Oeste - 10 (O-10)|b|3754|-21179|-47878|2852
+Sulina|b|4975|-27872|-54495|5810
+Suzana|b|2309|-19865|-43935|1758
+Jardim Suarão - Interior|b|3519|-24146|-46754|4445
+Praia do Suá|b|3174|-20313|-40299|2720
+Jardim Sul|b|3067|-18962|-48261|1942
+Setor Sul|b|2630|-18986|-49462|3694
+Sudam II|b|158|-3205|-52228|3262
+Sucupira|b|1478|-8426|-37050|3575
+Subsetor Sul - 4 (S-4)|b|3754|-21216|-47810|1631
+Subsetor Sul - 2 (S-2)|b|3754|-21196|-47804|1570
+Sumaré|b|4528|-27235|-49651|3384
+Subsetor Norte - 9 (N-9)|b|3754|-21147|-47780|1484
+Sumidouro|b|3888|-23409|-45067|2917
+Subsetor Leste - 12 (L-12)|b|3754|-21227|-47752|1422
+Sucurijuquara|b|169|-1089|-48380|1130
+Setor Residencial Sul|b|5306|-11861|-55504|2024
+Sul América|b|4709|-29975|-51630|3447
+Sulbrasileiro|b|4897|-29897|-50263|2960
+Sudam I|b|158|-3205|-52217|1944
+Centro Sul|b|4010|-25756|-53059|2674
+Nova Suíça|b|2304|-21225|-43735|1822
+Novo Surubi|b|3237|-22472|-44439|1684
+Sumaré|b|3191|-21742|-41341|1051
+Subsetor Oeste - 13 (O-13)|b|3754|-21210|-47863|895
+Sudoeste|b|4168|-26256|-52675|1764
+Vila Suzana I|b|2309|-19862|-43933|573
+Subsetor Oeste - 15 (O-15)|b|3754|-21125|-47886|859
+Suarão|b|3519|-24165|-46753|1607
+Subsetor Oeste - 11 (N-11)|b|3754|-21159|-47868|849
+Suape|b|1495|-8356|-34957|1290
+Sumaré|b|3112|-20853|-41113|1319
+Jardim Suarão - Praia|b|3519|-24157|-46739|1566
+Alto do Surubi|b|3237|-22471|-44436|1429
+Subsetor Leste - 4 (L-4)|b|3754|-21165|-47775|761
+Surubi|b|3237|-22467|-44432|1364
+Surinan|b|2456|-19492|-42632|1345
+Sulserra|b|5066|-27442|-53903|2104
+Centro Sul|b|3049|-19584|-42644|1258
+Sufiatti|b|4601|-26889|-52391|1349
+Vila do Sul|b|3100|-20772|-41533|1634
+Sunti|b|4379|-27239|-52033|1127
+Suzana|b|4836|-28199|-51527|1491
+Subsetor Oeste - 9 (O-9)|b|3754|-21188|-47857|462
+Sumaré|b|3888|-23438|-45087|931
+Centro de Sucesso|b|1060|-4945|-40537|1226
+Sumaré|b|4455|-28385|-49380|1350
+Subsetor Norte - 12 (N-12)|b|3754|-21136|-47777|321
+Vila Sueli|b|3056|-21712|-45239|637
+Praia do Sudoeste|b|3252|-22871|-42115|522
+Jardim Suíça|b|3266|-22534|-44136|371
+Subsetor Norte - 18 (N-18)|b|3754|-21098|-47784|197
+Sumaúma|b|49|-11134|-62366|793
+Sumaré|b|2851|-20418|-42905|425
+Sutí|b|1824|-11191|-37984|384
+Vila Suzana II|b|2309|-19866|-43933|95
+Subsetor Sul - 10 (S-10)|b|3754|-21258|-47896|142
+Suzana (Vila Suzana)|b|4683|-29355|-50827|300
+Subestação|b|4486|-27487|-50127|398
+Vila Suíça|b|3181|-22460|-43818|212
+Suíça|b|4683|-29359|-50829|247
+Sulbrasil|b|4525|-26940|-50148|487
+Sul|b|4502|-27378|-51906|505
+Sumaré|b|2309|-19887|-43966|40
+Suzana|b|4461|-27123|-51465|187
+Nova Suíça|b|2851|-20413|-42934|50
+Sudoeste/Octogonal|r|5569|-15794|-47915
+Sucuri|d|5219|-15548|-56158
+Suruí|d|3213|-22664|-43128
+Suassurana|d|967|-6309|-39411
+Sumaré|d|4166|-23075|-52409
+Sudoeste|d|270|-5482|-51202
+Suspiro|d|4991|-30704|-54211
+Sucatinga|d|918|-4260|-38053
+Sussuanha|d|958|-4159|-40809
+Surpresa|d|9|-11885|-65021
+Subaúma|d|1951|-12237|-37771
+Sucesso|d|1060|-4943|-40538
+Sucunduri|d|78|-6802|-59039
+Sussuarana|d|2209|-14159|-41209
+Sussuí|d|3664|-22817|-50311
+Sucuru|d|1442|-7676|-36788
+Sumaré I|d|2972|-14900|-44267
+Sucanga|d|2856|-17782|-41699
+Sussuí|d|4014|-23738|-52202
+Sucuriju|d|296|1677|-49933
+Alto Sucuriú|d|5160|-19319|-52702
+Vila Sudário|d|2788|-15221|-43301
+Suinana|d|3277|-20547|-49133
+Surucuá|p|264|-2885|-55184
+Fazenda Sucupira|n|5569|-15888|-48005
+Sucupira|n|5569|-15900|-48032
+Sucupira|p|1834|-11988|-38373
+Sudário|p|208|-7046|-56934
+Sumaúma da Mata|p|475|-5146|-45145
+Subaé|p|2201|-11630|-39107
+Vila Suspiro|p|204|-1898|-48984
+Sucupira|p|992|-5268|-37902
+Surubim de Cima|p|918|-4471|-38217
+Surrão|p|659|-3053|-42533
+Lagoa Suja|q|1957|-12126|-38979
+Sumaúma|p|611|-2468|-45459
+Condomínio Residencial Sun Lake|n|4102|-23360|-51208
+Sucupira Torta|p|1748|-9976|-36469
+Lagoa do Sucuruju|p|823|-4473|-41591
+Sucupira ou Km-120|p|161|-3373|-51321
+Sítio Suminário 2|p|1067|-3875|-40935
+Nova Suíça|n|3700|-22760|-47727
+Nova Suíça 2|n|3700|-22743|-47708
+Sussuarana|p|2515|-14875|-42808
+Subaúma|p|3498|-24817|-47741
+Sumaré|p|1121|-6242|-35180
+Susto|p|1043|-4338|-38719
+Sucuiuiu da Citema|p|466|-5113|-46198
+Summerville Cumbuco|n|934|-3622|-38748
+Sutil|q|4186|-25302|-50118
+Suruacá|i|264|-2683|-55168
+Surumuna|i|264|-2542|-55337
+Surumuna 2|i|264|-2553|-55286
+Surumuna 3|i|264|-2549|-55267
+Praia do Surubim Açu|q|264|-2138|-54817
+Sucupira|p|1796|-10376|-37232
+Sucupira Torta|p|1693|-9968|-36469
+Lagoa Suja|p|1870|-15034|-41138
+Sussuarana I|p|1870|-15097|-41291
+Sussuarana II|p|1870|-15104|-41297
+Sumaúma|p|517|-4939|-44996
+Sumaré|p|2131|-11672|-40606
+Sul|q|4892|-29770|-51045
+Suçuarana|p|2084|-10695|-41003
+Nova Suiá-Missu|p|5303|-11702|-51631
+Sumaúma|p|433|-5532|-47692
+Residencial Sunset Village|n|3353|-22947|-46594
+Sucuruju|q|653|-5223|-43106
+Sumaúma|p|468|-2912|-44067
+Suru|n|3795|-23456|-46992
+Sumaúma|p|553|-4960|-45357
+Subauma de Cima|p|2180|-12660|-38975
+Fazenda Sussuarana|p|1635|-8153|-39422
+Condomínio Nova Suíça - Monte Acrópolis|n|3534|-23072|-46844
+Condomínio Summertime|n|3534|-22957|-46707
+Nova Suiça / Monte Acrópolis|n|3534|-22948|-46900
+Sumaúma|p|644|-3961|-45287
+Suçuapara|p|787|-3552|-42538
+Sussuarana|i|239|-2731|-46685
+Sumidouro|p|2298|-19212|-43785
+Sumidouro|n|2626|-20117|-44574
+Parque Suíça|n|3368|-23402|-46692
+Parque Suíço da Cantareira - Chácara da Serra|n|3587|-23350|-46547
+Sumaúma|p|610|-5575|-44510
+Sudário 2|q|593|-2284|-45088
+Sudário 3|q|593|-2303|-45067
+Sudário|q|593|-2286|-45054
+Sussuapara|p|699|-9117|-42881
+Sulzinho|p|2238|-17083|-40162
+Sumaúma|i|533|-5777|-45819
+Susuapara|i|533|-5952|-45928
+Suzinho / Sucurizinho / Sítio|i|533|-5946|-45623
+Sussuarana|q|830|-4422|-41799
+Sucupira 1|i|1588|-8351|-36851
+Sucupira 2|i|1588|-8370|-36870
+Sucupira 3|i|1588|-8341|-36880
+Sucupira 4|i|1588|-8352|-36862
+Sumaúma|q|541|-3409|-44392
+Sítio Suaçu|i|125|-188|-66834
+Sumaúma|q|662|-3295|-44987
+Sumaúma|i|108|-7313|-65145
+Sucupira|n|2930|-19408|-42546
+Sumaré|n|2585|-20028|-44280
+Sucuriy|i|5152|-21651|-55111
+Suzana|n|2340|-20244|-43994
+Sururua|i|83|-4367|-69636
+Vila Sudário do Povoado dos Gurutubanos|q|2639|-15139|-43985
+Alto Supucaial|q|616|-3190|-44170
+Sumidouro|q|5494|-15162|-48288
+Fazenda Sumidouro|q|2336|-16331|-44314
+Sumidouro|n|2907|-20007|-43475
+Sumaúma|q|664|-3670|-44873
+Residencial Suiza Park|n|3842|-22604|-46720
+Subida do Rosário|n|3184|-22171|-42479
+Suapara|i|466|-5243|-46308
+Sucurui III|i|466|-5106|-46201
+Sucuruiu I|i|466|-5093|-46192
+Sucuruiú|i|466|-5101|-46199
+Surubiju|i|201|-3702|-48819
+Suuma|i|84|-3821|-61299
+Suuma 3|i|84|-3821|-61302
+Sucupira|q|2163|-12012|-38996
+Sucurirrar|i|130|-6361|-65486
+Suruwaha 1|i|130|-6953|-66297
+Suruwaha 2|i|130|-6939|-66264
+Suruwaha 3|i|130|-6935|-66259
+Suruwaha 4|i|130|-6938|-66311
+Chácara Suzana - Bairro Memória|n|3742|-22172|-51335
+Surrão|q|2954|-20004|-42926
+Sumaúma I|i|544|-5550|-45632
+Sumaúma II|i|544|-5549|-45626
+Sucuri|i|5202|-14457|-53285
+SUNICOP - Suinocultura Copacabana.|o|5569|-16004|-48114
+Vila Suiça|o|5569|-16049|-47923
+Sumaúma II - BR|i|540|-5358|-45920
+Sumidouro|q|2226|-10594|-40937
+Sumaré 3|i|2972|-14940|-44277
+Sumaré II|i|2972|-14923|-44266
+Sumidouro|q|2421|-15301|-45621
+Sumaúma|q|600|-2915|-44067
+Supapinho|q|555|-4543|-44484
+Subaé|q|1846|-12396|-39163
+Surinapi Alfredo|i|143|2659|-63159
+Surinapi Alirio|i|143|2662|-63162
+Surinapi Betania|i|143|2661|-63169
+Surinapi Tome|i|143|2634|-63178
+Subauma|q|2180|-12660|-38974
+Sumidouro|q|2331|-14744|-45168
+Sumidouro|q|534|-2196|-44639
+Sumidouro|q|834|-8651|-41431
+Sussuapara|q|835|-9357|-44493
+Suassuí|q|2428|-18351|-42859
+Sucupira|i|444|-9705|-48073
+Suprawara|i|444|-9612|-48240
+Supraware|i|444|-9632|-48376
+Sussuarana|q|1347|-7317|-36970
+Praia do Surubiu-Açu|l|264|-2138|-54814
+Sumaúma|q|598|-1960|-44677
+Sumaré|o|882|-5323|-42797
+Sucupira|i|5301|-14451|-53447
+Nova Suíça|a|2175|-12589|-38791
+Suipé|a|1023|-3539|-38994
+Surubim|a|161|-3328|-51456
+Sucam|a|5248|-10048|-55030
+Surubiu Açu|l|156|-2112|-54782
+Condomínio Sucuri|n|3893|-21693|-49303
+Subaúma|a|1388|-7402|-34901
+Sudoeste (Vila Cascalheira)|l|270|-5524|-51376
+Vila Sumaúma|u|1741|-9694|-36056
+Surubim|a|1184|-5556|-35699
+Sulina|o|501|-4857|-43383
+Surucucu|o|3048|-17464|-41399
+Suíça 2|o|3048|-17879|-41563
+Sucesso|o|941|-7302|-39553
+Suvacão|l|1641|-8769|-37350
+Suamirim|l|3498|-24626|-47347
+Supitanga|o|1543|-8360|-35127
+Suíço|o|2389|-19830|-41871
+Surucucu|l|137|2835|-63651
+Suja Pés|o|475|-5610|-45250
+Sucupira|o|2201|-11602|-38941
+Sumidouro|o|2475|-18743|-44580
+Comunidade Sucuriju|o|131|-3609|-64320
+Sumidouro|o|1900|-10065|-40736
+Recanto das Sucupiras|o|2534|-20487|-45574
+Sussuarana|o|1578|-7736|-40237
+Sucuruju|o|476|-2655|-42782
+Sueca|o|1750|-9076|-35962
+Sumaúma|o|613|-4066|-45580
+Fazenda Subae|o|2175|-12520|-38738
+Sucatinga I|o|918|-4301|-38094
+Sucatinga II|o|918|-4264|-38068
+Sucatinga Sanharão|o|918|-4256|-38033
+Sucatinga Sanharão I|o|918|-4255|-38035
+Sucatinga Sanharão II|o|918|-4255|-38039
+Sucatinga Uruau|o|918|-4233|-38047
+Sudam|a|403|-7486|-48862
+Sucupira|o|1892|-14108|-42585
+Comunidade Surval|o|212|-2403|-56191
+Sítio Sulapa|o|1396|-7446|-35942
+Sucupira|o|1919|-12351|-38431
+Sudene|o|599|-5164|-44470
+Fazenda Sucuriu|o|1993|-14105|-39791
+Sumaré|l|803|-5359|-42795
+Sussuarana|o|2170|-13058|-44636
+Sucupira|a|426|-8842|-48079
+Suturno|o|1486|-7546|-40119
+Fazenda Sussuarana|o|2088|-11304|-40957
+Fazenda Sukue|o|2178|-12977|-45501
+Sussuarana|o|2178|-12743|-44635
+Sítio Suminário|o|1067|-3881|-40932
+Surrão|o|660|-3345|-43312
+Sítio Sussuarana|o|1639|-7728|-40240
+Sussuarana 2|o|2515|-14867|-42807
+Sucupira|o|1934|-12164|-38818
+Suruagi|o|1647|-7616|-35370
+Sussuarana|o|1917|-12714|-39271
+Sussuarana|o|1972|-12642|-39822
+Supapo|o|497|-3763|-44282
+Sucupira|o|597|-6406|-47392
+Sumidouro|o|885|-6366|-41904
+Povoado Sumaúma|o|563|-3043|-45129
+Subaio|o|3257|-22502|-42431
+Sucavão|o|2216|-11515|-39028
+Sucurujuba|o|1042|-5018|-37965
+Sucupira|o|2622|-20472|-45012
+Sucupira|o|1710|-9488|-37287
+Sumidouro|o|2676|-22053|-45451
+Comunidade Novo Supia|o|130|-4939|-62743
+Comunidade Sucutiri|o|130|-5608|-63650
+Sussuarana|o|1038|-5681|-40691
+Sussuapara|o|474|-6471|-43168
+Suido de Baixo|o|3142|-20400|-40753
+Sussuarana III|o|1870|-15093|-41305
+Surrão dos Poços|o|1330|-7337|-35713
+Suaçui Pequeno|o|2810|-18578|-42590
+Sussuarana|o|2210|-13607|-42501
+Subestação|o|463|-1550|-45073
+Suriano|o|1848|-11682|-38271
+Sucuri|o|2007|-14155|-39821
+Sumaúma|o|646|-5425|-47252
+Suinasa|o|1003|-3481|-39923
+Sussuarana 1|o|1610|-7854|-35844
+Sussuarana 2|o|1610|-7857|-35845
+Sussuarana|o|2050|-14159|-42298
+Sucupira|l|1768|-10378|-37228
+Sununga|o|1071|-3332|-40847
+Sítio Sussuarana|o|1442|-7621|-36781
+Sumidouro|o|1857|-12377|-44438
+Suvela|o|2092|-11967|-41486
+Sucanga|o|3047|-20608|-42861
+Surubim|o|2157|-13096|-42180
+Sumaúma|o|526|-4974|-44290
+Suassu|o|502|-2019|-44645
+Subauma|o|1853|-11957|-38477
+Subida|o|4326|-27096|-49457
+Subida Grande|o|4956|-27751|-52759
+Suba Quatro|o|2240|-12137|-41195
+Sussuapara|o|2687|-15875|-44253
+Susuapara|o|519|-7113|-46666
+Suru|o|2329|-20330|-44179
+Suruim|o|2013|-13692|-39654
+Sumaúma|o|634|-5016|-44523
+Sul Brasil|o|2568|-17563|-47199
+Sussuapara|o|802|-7010|-42695
+Sucupira|o|1737|-10094|-36820
+Suelmax|o|2596|-19529|-44384
+Comunidade Sussuarana|o|2689|-16183|-44590
+Suçuarana 3|o|2689|-16109|-44493
+Condomínio Sucuriú|o|5160|-19058|-53021
+Suzana|o|959|-4285|-38943
+Sucavão|o|2501|-19136|-42811
+Sucupira|o|744|-8050|-43666
+Sussuarana|o|696|-6862|-41305
+Sumidouro|o|2912|-16015|-41701
+Sub-Quadra 1|o|3307|-22602|-44697
+Sub-Quadra 2|o|3307|-22635|-44685
+Sumidouro|o|2772|-21894|-43952

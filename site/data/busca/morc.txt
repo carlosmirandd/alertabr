@@ -1,0 +1,14 @@
+Morcego|i|112|-5723|-60937
+Vila Morcego|q|166|-2914|-49770
+Morcego|q|562|-3664|-43246
+Morcego|i|1555|-9134|-38203
+Morcego|o|978|-3360|-39729
+Morcego|o|1784|-10895|-37758
+Morcego|o|830|-4403|-41820
+Morcego|o|2027|-10611|-39764
+Sítio do Morcego|o|1365|-7824|-37134
+Morcego|o|1001|-7247|-39013
+Povoado Morcego|o|489|-5936|-43979
+Morcego|o|619|-4808|-44600
+Morcego II|o|819|-7639|-41248
+Morcego|o|1815|-10596|-37281

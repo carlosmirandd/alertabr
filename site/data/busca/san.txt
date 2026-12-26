@@ -1,0 +1,83 @@
+Santa Cruz|b|3242|-22916|-43705|249130
+Santíssimo|b|3242|-22874|-43520|48187
+Santa Teresa|b|3242|-22933|-43200|35873
+Santa Etelvina|b|111|-2989|-60009|40380
+Santa Cândida|b|4005|-25366|-49232|40966
+Santa Felicidade|b|4005|-25398|-49328|32414
+Santa Rosa de Lima|b|4931|-29991|-51101|34627
+Santa Tereza|b|4931|-30073|-51226|31358
+Santa Mônica|b|3067|-18920|-48246|37665
+Santo Amaro|b|1596|-8048|-34880|27103
+Santa Maria|b|1754|-10998|-37108|36114
+Santa Mônica|b|2309|-19826|-43976|21971
+Santa Cruz|b|2162|-13003|-38476|21494
+Santo Antônio|b|2309|-19944|-43944|20540
+Santa Amélia|b|2309|-19840|-43978|20449
+San Martin|b|1596|-8070|-34929|23074
+Santa Rosa|b|3222|-22901|-43092|34112
+Santa Maria|b|3654|-23578|-46812|29184
+Santa Cruz|b|2309|-19878|-43942|19175
+Jardim Santo André CDHU|b|3801|-23706|-46495|27028
+Santa Cruz da Serra|b|3199|-22645|-43278|25740
+Santa Rita|b|3224|-22692|-43467|25812
+Morro Santana|b|4931|-30044|-51124|21640
+Santa Terezinha|b|3811|-23718|-46536|25641
+Santa Lúcia|b|1696|-9583|-35752|24172
+Santo Antônio|b|111|-3115|-60044|17258
+Santo Agostinho|b|111|-3093|-60066|16617
+Santo Amaro|b|5122|-20435|-54656|21699
+Santa Maria|b|882|-4990|-42840|21923
+Santos Dumont|b|1696|-9556|-35795|21185
+Santa Efigênia|b|2309|-19924|-43920|15386
+Parque Santa Maria|b|949|-3851|-38500|14420
+Santana|b|4931|-30046|-51207|17794
+Santo Cristo|b|3242|-22901|-43204|9936
+Santa Terezinha|b|2309|-19872|-44006|14073
+Santos Dumont|b|1754|-10896|-37083|21850
+Santa Tereza|b|2309|-19915|-43917|13247
+Santos Dumont|b|5004|-29741|-51142|30142
+Santa Catarina|b|4701|-29154|-51220|22119
+Parque Santa Rosa|b|949|-3820|-38595|11792
+Santo Aleixo|b|1552|-8098|-35018|18352
+Santo Agostinho|b|3266|-22487|-44074|24698
+Santa Lúcia|b|3199|-22629|-43211|16449
+Santa Isabel|b|3247|-22856|-42937|15731
+Santo Antônio dos Prazeres|b|1957|-12239|-38914|17685
+Santa Tereza|b|3183|-22745|-43343|19126
+Santo Agostinho|b|2309|-19930|-43951|11044
+Sancho|b|1596|-8085|-34962|12768
+Santa Luzia|b|3247|-22790|-42983|15171
+Santo Antônio|b|4931|-30058|-51203|13105
+Santa Fé|b|4701|-29121|-51181|18657
+Santa Isabel|b|5090|-30065|-51109|23997
+Santa Cruz|b|2663|-21709|-43435|17032
+Santa Quitéria|b|4005|-25461|-49311|10970
+Santo Antônio|b|882|-5156|-42772|14021
+Santo Afonso|b|4892|-29728|-51114|21920
+Santana|b|1552|-8121|-34989|15013
+Santa Amélia|b|1696|-9596|-35771|12847
+Santo Antônio|b|3654|-23557|-46797|13510
+Santo Antônio|b|4261|-25564|-49208|17524
+Parque San Raphael|b|3870|-23363|-47845|2672
+San Marino|b|3870|-23362|-47851|523
+Residencial San Conrado|b|3335|-20953|-48492|461
+Residencial San Remo|b|3393|-21146|-48963|266
+San Diego|b|3115|-19513|-40639|233
+San Isidro|b|4991|-30341|-54345|38
+San Marino|b|2850|-19228|-44974
+San Martin|d|4692|-29665|-51300
+Sítio San Rafael|p|4791|-29868|-50921
+San Remo|n|2448|-19857|-44106
+San Fernando Valley|n|3823|-20884|-49330
+Loteamento San Rafael|n|4791|-29882|-50938
+Chácaras San Martin I|n|3534|-23027|-46733
+Chácaras San Martin II|n|3534|-22969|-46802
+Jardim San Diego|n|3368|-23367|-46728
+Jardim San Remo|n|3622|-22942|-47272
+Residencial San Diego|n|3900|-23638|-47028
+Jardim San Marino|n|3699|-23065|-46378
+Residencial San Diego|n|3359|-21056|-50117
+Residencial San Marino|n|3462|-21337|-50164
+Fazenda San Francisco|o|5153|-20086|-56615
+San Francisco|o|2264|-21291|-46143
+Residencial San Lorenzo|o|3555|-22959|-46313

@@ -1,0 +1,78 @@
+Sertão do Maruim|b|4559|-27602|-48673|8726
+Sertão do Bracuí|b|3175|-22914|-44402|3059
+Sertão da Quina|b|3888|-23529|-45248|3145
+Sertãozinho|b|4437|-27080|-48612|1531
+Sertãozinho|b|4349|-27164|-48521|1917
+Sertão do Perequê-Mirim|b|3888|-23478|-45116|1222
+Sertão dos Correias|b|4587|-28498|-49053|1088
+Sertão do Arariba|b|3888|-23541|-45256|914
+Sertão do Rio Bonito|b|4355|-28283|-49139|920
+Sertãozinho|b|3753|-23720|-46458|336
+Sertanejo|b|821|-8125|-41127|450
+Sertão do Ingá|b|3888|-23522|-45236|237
+Sertão do Engenho Velho|b|3888|-23501|-45191|194
+Sertão de Itanema|b|3175|-22913|-44364|43
+Sertão do Meio|b|3888|-23516|-45244|39
+Sertãozinho|d|2332|-22324|-46060
+Sertãozinho|d|4014|-23837|-52306
+Sertãozinho de Baixo|d|1571|-8892|-35742
+Sertãozinho|d|4614|-27255|-53111
+Sertão do Campo|p|4491|-27894|-48713
+Sertão de Puruba|p|3888|-23348|-44955
+Sertão de Dentro|p|830|-4285|-41677
+Sertão de Santa Luzia|p|4514|-27190|-48636
+Sertão dos Coentros|p|3228|-22379|-43380
+Sertãozinho|p|536|-2604|-43897
+Sertãozinho de Cima|p|1571|-8884|-35750
+Sertão Pequeno|p|2477|-22416|-45230
+Sertanista Aymoré Cunha da Silva|i|3|-11160|-61315
+Sertão Grande da Serra|n|3587|-23346|-46495
+Sertão de Itamambuca (Casanga)|q|3888|-23395|-45032
+Sertão de Itamambuca (Arataca)|q|3888|-23391|-45024
+Sertão de Itamambuca (Jiçara)|q|3888|-23384|-45029
+Sertão do Trombudo|n|4437|-27147|-48654
+Sertãozinho|q|621|-2792|-44969
+Sertão de Santa Luiza|n|4514|-27166|-48621
+Sertão Bonito|q|2043|-11239|-41422
+Fazenda Sertãozinho|q|2380|-18676|-49627
+Sertão de Cima|q|4503|-28399|-48932
+Sertãozinho|n|3806|-22838|-45673
+Sertão da Bernardina|n|3053|-22383|-46139
+Sertão do Ribeirão|o|4398|-27749|-48548
+Vila Sertaneja|n|5559|-14090|-49984
+Sertão|q|5552|-13776|-47261
+Sertão Bonito|a|2009|-10712|-42071
+Sertãozinho|o|2804|-18515|-46431
+Sertão do Engenho Velho 1|o|3888|-23510|-45190
+Sertão do Engenho Velho 2|o|3888|-23505|-45188
+Sertão do Ubatumirim|o|3888|-23305|-44869
+Sertão do Piavú|o|3833|-23761|-45646
+Sertãozinho|o|1487|-9303|-36654
+Sertãozinho|o|2938|-22219|-45549
+Lagoa do Sertão|o|1908|-10672|-39469
+Sertão da Capivara|o|4930|-29598|-51260
+Sertão Trombudo|o|4514|-27150|-48664
+Sertão do Calixto|o|3228|-22305|-43320
+Sertãozinho|o|3341|-23627|-46065
+Sertãozinho|o|2242|-13640|-39664
+Sertãozinho|o|3630|-23156|-46270
+Sertão Bonito|o|2131|-11689|-40759
+Sertãozinho|o|4383|-26375|-49383
+Sertão dos Martins|o|2799|-22402|-45027
+Povoado Sertão|o|2268|-20125|-43009
+Sertão|o|2268|-20125|-43008
+Sertãozinho|o|2339|-22577|-45607
+Sertão Grande|o|2623|-22682|-46176
+Sertãozinho|o|3555|-22901|-46191
+Sertãozinho|o|2816|-22269|-45513
+Sertão da Bocaina|o|3322|-22816|-44451
+Sertãozinho|o|1881|-12564|-43995
+Sertãozinho 1|o|1571|-8896|-35768
+Sertãozinho 2|o|1571|-8895|-35763
+Sertãozinho de Baixo 1|o|1571|-8909|-35724
+Sertãozinho de Baixo 2|o|1571|-8910|-35757
+Sertãozinho|o|3091|-22331|-45119
+Sertão do Rio dos Sinos|o|4695|-29734|-50415
+Sertão|o|2320|-22215|-44382
+Sertãozinho|o|3307|-22595|-44762
+Sertão de Baixo|o|2709|-22463|-45173

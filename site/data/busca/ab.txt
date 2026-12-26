@@ -1,0 +1,155 @@
+Abolição|b|3242|-22886|-43299|9196
+Abranches|b|4005|-25367|-49273|13991
+Abolição|b|1162|-5161|-37362|21936
+Jardim D'Abril|b|3654|-23564|-46779|13812
+Aberta dos Morros|b|4931|-30157|-51200|9854
+Abadia|b|3066|-19759|-47924|15621
+Abraão|b|4398|-27606|-48594|7717
+Abial|b|131|-3354|-64726|4192
+Abelardo Ferreira Machado|b|3112|-20840|-41113|2609
+Vila do Abraão|b|3175|-23138|-44170|2543
+Jardim Abaeté|b|3700|-22728|-47608|1699
+Morro do Abrigo|b|3833|-23763|-45420|2048
+AB|b|3345|-23279|-47676|2061
+Abaetezinho|b|2245|-19162|-45453|2752
+Morro do Abel|b|3175|-23011|-44324|1123
+Abolição|b|2287|-19569|-46952|1244
+Abner Afonso|b|2804|-18574|-46509|1014
+Abílio Unias|b|928|-7036|-39274|1690
+Abegay I|b|4730|-28684|-53616|877
+ABC|b|1051|-4037|-40870|833
+Residencial Abdias Monteiro|b|830|-4270|-41786|508
+Abelhas|b|3182|-22553|-44175|302
+Abílio Marques|b|780|-8486|-41538|495
+Abraãozinho|b|3175|-23130|-44146|21
+Abunã|d|16|-9699|-65370
+Abrantes|d|1897|-12828|-38256
+Abóbora|d|2044|-9819|-40049
+Abraão|d|3175|-23182|-44191
+Abapã|d|3981|-24941|-49829
+Abaíba|d|2683|-21592|-42499
+Abaeté dos Venâncios|d|2967|-19238|-46070
+Abílio Martins|d|971|-4456|-40731
+Abaeté dos Mendes|d|2889|-19147|-46130
+Abreus|d|2266|-21004|-43296
+Abadia|d|2038|-11561|-37516
+Abarracamento|d|3240|-22196|-43522
+Abadia de Carbonita|d|2390|-17706|-43119
+Comunidade do Abelha|p|111|-3017|-60151
+As Abelhas|p|2239|-15241|-41005
+Abobora|p|1900|-10398|-40312
+Abrigo Ajanoco|i|1337|-7164|-34846
+Abrigo Irineu|i|1337|-7164|-34846
+Abrigo|p|1051|-4019|-40891
+Vila Abreu|p|3248|-21758|-41154
+Abacatal|q|160|-1426|-48344
+Abacatal Aurá|q|160|-1423|-48349
+Abacate da Pedreira|q|303|271|-50914
+Vila Abreu|p|483|-3565|-45628
+Vila Abacaxis|p|116|-3907|-58773
+Abacaxi|p|2811|-15809|-41375
+Abaixadinho|p|614|-2384|-45654
+Alto do Abel|p|614|-2489|-45787
+Abelardina|p|496|-1549|-45708
+Abreu do Una|p|1617|-8859|-35140
+Abreus|p|1035|-7541|-39058
+Centro do Abrão|p|525|-5164|-44168
+Abacaxi|p|2253|-15811|-41381
+Centro do Abrão|p|507|-5178|-47888
+Abaete|q|151|-1733|-48891
+Abacateiro|i|158|-4275|-52661
+Abelha|p|549|-4593|-45078
+Abraão|i|475|-5703|-45297
+Abreus|q|1900|-10011|-40691
+Abuí|q|234|-1745|-55860
+Abuí Grande|q|234|-1773|-55855
+Abuí, Paraná Abuí, Tapagem, Sagrado Coração|q|234|-1753|-55850
+Abaeté de Baixo|p|2720|-19204|-46084
+Loteamento Abigail Nunes|n|1492|-7970|-36193
+Abobreiras|q|1748|-9991|-36375
+Abana Fogo|q|616|-3248|-44152
+Abaitinga e Gaviões|n|3828|-24041|-48010
+Abóbora|q|1898|-13998|-39293
+Abóbora|n|3371|-24651|-48164
+Abraão 1 / Abraão 2|i|466|-5217|-46305
+Abraão II|i|466|-5208|-46295
+Abacaxi|i|445|-6340|-47545
+Abaquadi|i|130|-5905|-64674
+Abelhas|q|1506|-7915|-37682
+Sítio Abelha|q|1506|-7902|-37677
+Abade|q|1977|-11734|-42095
+Abolição|q|5302|-15776|-55587
+Abade|q|1863|-11739|-42097
+Abianai|i|123|-408|-65252
+Abobral|q|3430|-24486|-48085
+Abrobeira|i|2154|-15287|-40647
+Abre Campo|q|2563|-20528|-42988
+Abacatal|i|105|-1622|-66459
+Abreu|q|2312|-16949|-42458
+Abreu|a|508|-4865|-43850
+Abelinha / São Miguel|i|5227|-15520|-53822
+Abadessa Sonho Alegre|i|5301|-14541|-53553
+Abesewap (Paulo Sérgio)|i|5294|-10735|-60738
+Abobreira|q|5486|-13450|-47105
+Abóboras|o|2743|-16917|-43935
+Abc Tropical|u|246|-2693|-50529
+Abelha|l|548|-4592|-45080
+Abias da Silva|o|3521|-23753|-46821
+Abelha 2|a|549|-4600|-45068
+Abundancinha|o|508|-4597|-44041
+Aborrecido|o|922|-2890|-40916
+Aborrecido I|o|922|-2897|-40922
+Abobora|o|1062|-5870|-40438
+Aba|o|966|-6229|-38526
+Aba II|o|966|-6230|-38535
+Aba III|o|966|-6231|-38539
+Abóboras|o|2153|-10748|-38407
+Abóboras|o|5432|-16222|-49562
+Abrigo I|o|1051|-4023|-40889
+Fazenda Abaete|o|1993|-14166|-39688
+Vila Abreu|o|2352|-19770|-43646
+Abóbora|o|460|-5390|-46481
+Chácaras do Abel|l|2286|-19856|-45150
+Sítio Abóbora 1|o|1639|-7751|-40324
+Sítio Abóbora 2|o|1639|-7760|-40336
+Sítio Abertas|o|991|-6847|-39180
+Abreus|o|2946|-20010|-45343
+Abaetezinho|o|218|-1047|-47707
+Aboboreira|o|2143|-11008|-39844
+Abobreira|o|2143|-11008|-39844
+Abóboras|o|3565|-23119|-47896
+Abreu e Lima|o|1565|-9018|-40107
+Fazenda Abóboras|o|2978|-15273|-42023
+Abura|o|1568|-7464|-35446
+Abacaxis|o|2299|-20059|-45881
+Abundância|o|3998|-26084|-52444
+Abóbora|o|1812|-11123|-37498
+Abóbora de Cima|o|1812|-11117|-37476
+Abóboras de Baixo|o|1812|-11126|-37495
+Vila do Abufari|o|130|-5522|-63940
+Fazenda do Abrigo|o|3392|-20776|-51551
+Abobora|o|2029|-14011|-41358
+Abelha|o|925|-4502|-38884
+Aba da Serra|o|1032|-5909|-39527
+Abreu|o|1526|-7503|-35215
+Alto Abaeté dos Mendes|o|2889|-19142|-46146
+Comunidade Abacabeira|o|88|-2830|-61902
+Abobora|o|2123|-10175|-37837
+Abacaxi|o|3028|-19229|-46789
+Abelhas|o|1947|-13865|-41799
+Abura|o|1407|-7449|-35451
+Abura 2|o|1407|-7454|-35443
+Fazenda ABS Pecplan|o|2479|-19903|-47837
+Abertão|o|2816|-22233|-45529
+Abelha Rainha|o|2195|-14569|-43188
+Assentamento Abelha Rainha|o|2195|-14568|-43188
+Abreu|o|552|-4595|-44955
+Sítio Abreu|o|1308|-6871|-36327
+Abreu de Baixo|o|1454|-6561|-35463
+Morro de Abaira|o|1827|-13273|-41669
+Abacate|o|1663|-8833|-35563
+Abóboras|o|879|-6972|-41426
+Abraão Neves|o|312|-6439|-47540
+Abobreiras|o|3045|-19701|-43711
+Abóboras|o|845|-6976|-41425
+Fazenda Aberta|o|2638|-19660|-42663

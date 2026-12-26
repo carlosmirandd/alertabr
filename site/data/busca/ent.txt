@@ -1,0 +1,88 @@
+Entre Rios|b|1035|-7539|-39123|742
+Entre Rios|b|1|-9856|-63062|294
+Entroncamento|d|169|-1405|-48441
+Entre Rios|d|4046|-25562|-51482
+Entrepelado|d|5047|-29740|-50761
+Entremontes|d|1726|-9670|-37659
+Entroncamento|d|1564|-8623|-35909
+Entre Rios|d|5261|-12455|-54346
+Entre Rios|d|5223|-15906|-54867
+Entroncamento de Valença|p|2231|-13283|-39322
+Entroncamento de Caxias|p|1923|-10479|-38260
+Entroncamento|p|622|-3398|-42378
+Entroncamento das Vicinais C 12 e B Dezessete|p|201|-4099|-49351
+Entroncamento de Crisópolis|p|2110|-11418|-38292
+Entroncamento ou Cruzeiro do Oeste|p|2149|-11375|-44916
+Entroncamento do Pinto|p|1941|-11447|-38216
+Entrada|p|1730|-10082|-36732
+Vila do Entroncamento|p|1950|-15645|-40814
+Entroncamento Para Porto Novo|p|2181|-13338|-43899
+Entupição|p|2228|-14647|-42696
+Entroncamento|p|1845|-10368|-38335
+Entre Ladeiras|p|558|-3258|-42234
+Entroncamento de Boa Nova|p|1872|-14352|-40334
+Entre Caatingas|p|801|-3412|-41917
+Entroncamento|p|1102|-5268|-36804
+Entre Morros|p|787|-3590|-42547
+Entroncamento Taquaral|p|5445|-16128|-49650
+Entrecaatinga|p|722|-3412|-41914
+Entroncamento|q|541|-3339|-44432
+Entrocamento|n|2035|-13514|-40057
+Núcleo entre Montes|n|3684|-22789|-46870
+Entroncamento de Sátiro Dias|n|1991|-11683|-38316
+Entre Rios|q|513|-1842|-44871
+Entroncamento de Novo Horizonte|n|2890|-15971|-42461
+Entre Morro|q|2025|-12712|-39764
+Ente Pore|i|5202|-14377|-53171
+Entre Rios|q|569|-1948|-44842
+Entrada do Bananal|q|5252|-15586|-56357
+Condomínio Entre Serras e Águas|n|3898|-22919|-46398
+Entroncamento de Itapé|n|2018|-14864|-39426
+Entrilha|q|472|-2767|-44665
+Entre Rios|n|3530|-20647|-51393
+Entroncamento|n|416|-8527|-48483
+Entrada do Quipá|o|2044|-9401|-40346
+Entroncamento de Babaçulândia|o|322|-7325|-48071
+Entrada de Jardim Novo|o|2214|-17417|-39825
+Entre Ribeiro|o|2793|-16974|-46272
+Entre Ribeiros|o|3069|-16854|-46432
+Entroncamento|o|2231|-13287|-39339
+Entrada para BR-116|o|2201|-11625|-38994
+Entrocamento de Ichu|o|2201|-11666|-39058
+Entroncamento de Ichu|o|2201|-11665|-39067
+Entrude|o|2201|-11707|-38991
+Entre Rios|o|3415|-22512|-45016
+Chácaras do Entroncamento|o|3551|-21079|-47766
+Entre Cocal e Bancos|o|510|-5873|-44581
+Entroncamento de Itamari|o|1962|-13756|-39519
+Entroncamento|o|1511|-8643|-35746
+Entroncamento|o|1861|-13683|-40908
+Fazenda Entre Montes|o|1751|-9310|-36161
+Entre Cajuapara e Posto Chapado|o|542|-4638|-47511
+Bairro Entre Rios|o|3396|-22924|-49032
+Entrada|o|2216|-11545|-39023
+Entroncamento|o|1812|-11118|-37477
+Assentamento Entremontes|o|1583|-8172|-40068
+Entre Rios|o|602|-2531|-45348
+Entre Morros|o|675|-6367|-42841
+Comunidade Entre Rios|o|5491|-17308|-48198
+Entroncamento de Porto Novo|o|2181|-13298|-43865
+Entroncamento de Acaraci|o|2007|-14364|-39905
+Entrada Antes da Lagoa da Cigana|o|646|-5270|-46974
+Lagoa da Entrada|o|1791|-10020|-37487
+Entroncamento|o|1830|-10640|-38075
+Entrada da Lagoa|o|537|-3656|-45128
+Entre Rios|o|309|1146|-51191
+Entre Rios|o|3342|-21853|-48654
+Entroncamento do Cachimbeiro|o|495|-6202|-47358
+Entorno da Rodovia TO-201|o|438|-5591|-47703
+Chácaras entre Córrego Mata da Foca e Córrego Bela Vista|o|5357|-16576|-49033
+Entrocamento|o|2493|-15647|-40822
+Entroncamento|o|2022|-14501|-39569
+Entre Cocos|o|796|-5581|-42652
+Entrada do Pinhal Redondo|o|2840|-22318|-45614
+Entroncamento do Jaú|o|405|-12343|-48639
+Entrada do Quilômetro 22|o|389|-6648|-47638
+Entroncamento Dom Macedo|o|1948|-12883|-39220
+Entre Rios|o|4496|-26668|-53649
+Entancado|o|2615|-19373|-43409

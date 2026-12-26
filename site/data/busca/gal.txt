@@ -1,0 +1,87 @@
+Galeão|b|3242|-22808|-43236|20816
+Vila Galvão|b|3479|-23452|-46562|32853
+Jardim Vila Galvão|b|3479|-23466|-46560|15804
+Galo Branco|b|3247|-22827|-43032|12770
+Galópolis|b|4701|-29227|-51161|1872
+Galo da Serra|b|121|-2051|-60007|1902
+Galdinal|b|686|-4236|-42287|1195
+Galiléia|b|1648|-8132|-35284|258
+Galante|d|1293|-7306|-35779
+Nova Galiléia|d|5295|-16607|-54292
+Galego|d|2304|-21249|-43717
+Galena|d|2866|-18310|-46123
+Galeão|d|1894|-13400|-39035
+Galhardo|p|1957|-12255|-39071
+Sítio Galileia|p|1648|-8133|-35261
+Galileia|p|212|-2517|-56342
+Galileia|p|207|-1656|-47531
+Nova Galileia|p|5213|-10580|-55525
+Galvão|p|497|-3617|-44373
+Galiza|p|602|-2589|-45275
+Galileia|p|540|-5058|-45614
+Galhada|i|11|-10662|-61756
+Galo Novo|n|2763|-19980|-43826
+Recanto do Galo|n|2763|-19980|-43830
+Nova Galileia|i|119|-3224|-56811
+Povoado Galego|q|2377|-17488|-42562
+Nova Galiléia|i|460|-5212|-46756
+Nova Galileia do Chupão|i|126|-3702|-69446
+Nova Galileia 2|i|82|-3345|-57204
+Galos|p|1120|-5098|-36242
+Galileia|i|5267|-14100|-53961
+Galego|q|563|-3088|-45013
+Nova Galileia I|i|92|-3489|-59398
+Nova Galileia III|i|92|-3484|-59401
+Fazenda Galo|q|602|-2649|-45322
+Nova Galileia|i|544|-5548|-45647
+Galho Velho|n|2871|-19977|-43822
+Galileia|i|5202|-14469|-53267
+Galho Velho|n|2326|-19804|-42291
+Galera|n|4368|-27295|-48794
+Galvão|q|3430|-24544|-48431
+Nova Galileia|i|75|-3468|-68217
+Galeria|n|3719|-23243|-48120
+Galho Grande (Kunêrewdehu)|i|444|-9472|-48114
+Galheiro|i|370|-8539|-47512
+Loteamento Gália I|n|3456|-22287|-49562
+Galileia|a|2134|-14498|-40233
+Galo|a|602|-2649|-45322
+Galdinópolis|o|3223|-22364|-42380
+Galdinópolis 2|o|3223|-22374|-42386
+Galileia 1|o|1648|-8129|-35246
+Galileia 2|o|1648|-8138|-35259
+Galo Assanhado|o|1784|-10767|-37714
+Nova Galileia|o|533|-5629|-45781
+Galoada I|o|1062|-5871|-40260
+Sítio Galego|o|966|-6538|-38737
+Sítio Galinhas|o|966|-6242|-38559
+Galega|o|662|-3173|-45002
+Galheiros|o|2483|-18277|-43788
+Povoado Galho|o|621|-2737|-44948
+Galho Cortado|o|1821|-10805|-37904
+Galo|o|3119|-20305|-40650
+Alto do Galvão|o|2125|-10022|-42394
+Galego dos Fernades|o|483|-3526|-45854
+Galícia Velha|o|4515|-26363|-51141
+Fazenda Galileia|o|3107|-19318|-40902
+Galego|o|2907|-20054|-43573
+Galinhas|o|2971|-15816|-43990
+Galiana|o|654|-4582|-44682
+Galo Assanhado|o|2110|-11386|-38408
+Povoado Galego|o|563|-3096|-45017
+Galho Cortado|o|1259|-7582|-35615
+Fazenda Galho do Meio|o|1691|-9064|-35849
+Galhofa|o|1777|-11428|-37545
+Galante|o|3884|-21342|-51581
+Povoado Galiza|o|578|-2921|-45043
+Povoado Nova Galiza|o|578|-2924|-45050
+Gales|o|1046|-6544|-39812
+Galileia|o|507|-4964|-47840
+Galdino|o|553|-4882|-45306
+Galinhas|o|1661|-9490|-36914
+Galinhas do Maia|o|1661|-9415|-36931
+Lagoa do Galdino|o|487|-4290|-45705
+Galho Grande|o|2931|-19121|-43717
+Fazenda Galho da Manga|o|574|-7088|-46241
+Galileia|o|2375|-20526|-41886
+Galileia|o|842|-5837|-41974

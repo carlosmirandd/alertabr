@@ -1,0 +1,19 @@
+Bodocongó|b|1293|-7219|-35918|14236
+Novo Bodocongó|b|1293|-7202|-35923|2535
+Bodanese|b|21|-12733|-60152|464
+Bodocó|b|2315|-19935|-44256|188
+Alto do Bode|p|592|-3654|-45441
+Bode|p|555|-4591|-44488
+Centro do Bode com Sede|p|642|-5018|-45019
+Sítio Bode|o|978|-3138|-39482
+Sítio Bodegas|o|1064|-3769|-40906
+Bode Assado|o|1602|-8072|-39280
+Alto do Bode|o|613|-4213|-46159
+Sítio Bodopitá|o|1396|-7382|-35982
+Morro do Bode|o|3245|-21278|-41033
+Bode|o|984|-6010|-38855
+Bode II|o|984|-6013|-38856
+Bodes|o|1299|-6217|-37694
+Fazenda Bodoquena|o|5153|-20100|-56797
+Bodocó|o|1828|-8583|-39306
+Alto do Bode|o|550|-4000|-44959

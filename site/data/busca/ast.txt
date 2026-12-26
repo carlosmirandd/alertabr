@@ -1,0 +1,6 @@
+Astúrias|b|3478|-24006|-46270|3891
+Jardim Asteca|b|3173|-20366|-40323|2078
+Residencial Astória|b|3870|-23304|-47817|1472
+Parque Astúrias/Jardim Brasil|n|3851|-23664|-46311
+Astra Luta|p|2853|-17029|-41356
+Astro Luminoso|i|60|-9277|-72044

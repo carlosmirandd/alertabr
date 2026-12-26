@@ -1,0 +1,1774 @@
+Das Comunicações|b|129|-4233|-69930|5064
+Comunidade Urbana de Samambaia|b|3125|-20617|-40495|1430
+Comunidade Urbana de Palmeiras|b|3125|-20527|-40437|790
+Comunidade Urbana de Lagoa Dourada|b|3125|-20554|-40456|790
+Comunidade Urbana de Andana|b|3125|-20590|-40469|608
+Comunicação|b|78|-7187|-59884|1075
+Comunidade Urbana de Taquara do Reino|b|3125|-20685|-40592|471
+Comunidade Urbana de Jaboticaba|b|3125|-20590|-40437|419
+Comunidade Urbana de Reta Grande|b|3125|-20658|-40618|143
+Comunidade Urbana de Amarelos|b|3125|-20524|-40470|142
+Comunidade Urbana de Maxinda|b|3125|-20669|-40541|140
+Comunidade São Francisco de Assis|b|3972|-24053|-52419|24
+Comunidade Indígena Nova Esperança|p|111|-2747|-60430
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Comunidade Agrícola da Paz|p|111|-2945|-60166
+Comunidade Arara|p|111|-3013|-60400
+Comunidade Julião|p|111|-3009|-60208
+Comunidade Lindo Amanhecer|p|111|-2652|-60609
+Comunidade Monte Sinai|p|111|-2735|-60572
+Comunidade Nossa Senhora de Fátima|p|111|-3012|-60168
+Comunidade Nova Canaã|p|111|-2620|-60036
+Comunidade Nova Esperança|p|111|-2951|-60137
+Comunidade Nova Jerusalém|p|111|-2669|-60610
+Comunidade Ribeirinha Bela Vista do Jaraqui|p|111|-2994|-60408
+Comunidade Ribeirinha Ebenezer|p|111|-2992|-60185
+Comunidade Ribeirinha Pagodão|p|111|-2886|-60476
+Comunidade Santa Izabel|p|111|-2555|-60762
+Comunidade Santa Maria|p|111|-2929|-60466
+Comunidade São Francisco do Igarapé|p|111|-2897|-60454
+Comunidade São João Lago do Tupé|p|111|-3048|-60256
+Comunidade São Sebastião|p|111|-2815|-60486
+Comunidade do Abelha|p|111|-3017|-60151
+Comunidade do Livramento|p|111|-3028|-60179
+Comunidade Indígena Semeiam|p|16|-8695|-63913
+Comunidade Ribeirinha Santa Catarina|p|16|-8235|-63254
+Comunidade Indígena Anzol|p|138|3317|-60622
+Comunidade Indígena Campo Alegre|p|138|3228|-60544
+Comunidade Indígena Lago Grande|p|138|3435|-60353
+Comunidade Indígena Reino de Deus|p|138|3532|-60433
+Comunidade Indígena Serra da Moça|p|138|3230|-60692
+Comunidade Indígena Vista Alegre|p|138|3113|-60498
+Comunidade Indígena Vista Nova|p|138|3322|-60567
+Comunidade Indígena da Ilha|p|138|3247|-60566
+Comunidade Indígena do Milho|p|138|3387|-60412
+Comunidade Indígena do Morcego|p|138|3236|-60646
+Comunidade Estrada Velha|p|66|-9874|-67785
+Comunidade Estrada de Porto Acre|p|66|-9871|-67775
+Comunidade Vila Transacreana 2|p|66|-10009|-67905
+Comunidade Indígena Lago de Praia|p|264|-2327|-55127
+Comunidade Indígena Santa Luzia|p|264|-2317|-55134
+Comunidade Indígena Santa Luzia II|p|264|-2326|-55138
+Comunidade Indígena São Miguel|p|264|-2431|-55187
+Comunidade Estrada Nova|p|264|-2548|-54672
+Comunidade São Jorge|p|264|-2640|-54590
+Comunidade Indígena Warao Coromoto|i|5569|-15887|-47611
+Comunidade Curupere Grande|p|151|-1843|-48882
+Comunidade Barreirinha|i|111|-2665|-60327
+Comunidade Indígena Jurupari (Tarumã)|i|111|-2983|-60077
+Comunidade Indígena Kambeba|i|111|-2821|-60501
+Comunidade Indígena Loteamento Paraíso Tropical (Tarumã)|i|111|-3017|-60054
+Comunidade Indígena Nova Vida (Nova Cidade)|i|111|-2991|-59980
+Comunidade Indígena Parque das Tribos|i|111|-2991|-60072
+Comunidade Indígena Sol Nascente (Cidade Nova)|i|111|-3017|-59961
+Comunidade Indígena Tatulandia|i|111|-3044|-60325
+Comunidade Indígena Terra Preta|i|111|-2920|-60467
+Comunidade Indígena Yauwaritê Ipixuna|i|111|-3068|-59914
+Comunidade Nova Esperança Kokama (Coordenaçao Indígena Kokama de Manaus)|i|111|-3016|-59872
+Comunidade Bom Jesus|n|111|-2918|-59983
+Comunidade do Guajaraúna|p|168|-1668|-48559
+Comunidade do Km 18|p|174|-1183|-46854
+Comunidade Benjamin Constant|p|102|-3256|-58916
+Comunidade Bom Jesus|p|102|-2970|-59279
+Comunidade Corpo de Cristo|p|102|-3201|-58191
+Comunidade Grande Betel|p|102|-3077|-58654
+Comunidade Jericó|p|102|-2927|-59311
+Comunidade Monte Sinai|p|102|-3076|-59329
+Comunidade Portelinha|p|102|-2915|-59043
+Comunidade São Pedro de Iracema|p|102|-3312|-58821
+Comunidade Botafogo|p|109|-3277|-60932
+Comunidade Canaã do Membeca|p|109|-3134|-61145
+Comunidade Geraizeira Nossa Senhora do Perpétuo Socorro/ Nossa Senhora de Fátima|p|109|-3122|-60532
+Comunidade Geraizeira Vale da Bênção|p|109|-3175|-60555
+Comunidade Maniquara|p|109|-3183|-60417
+Comunidade Ressaca do Pesqueiro|p|109|-3355|-60505
+Comunidade Ribeirinha Bela Vista|p|109|-3689|-61270
+Comunidade São Francisco do Bujaru|p|109|-3143|-60500
+Comunidade São Jorge|p|109|-3133|-61129
+Comunidade São José|p|109|-3294|-60587
+Comunidade São Paulo|p|109|-3273|-60952
+Comunidade Terra Santa|p|109|-3188|-60493
+Comunidade da Palestina|p|109|-3284|-60582
+Comunidade Águia|p|109|-3279|-60925
+Comunidade do Funil|p|2680|-21139|-45017
+Comunidade Indígena Warao Ajokonoco|i|169|-1264|-48470
+Comunidade Indígena Warao Prosperidade|i|169|-1270|-48473
+Comunidade Mbyá-Guarani|i|4931|-30149|-51094
+Comunidade Liberdade|p|57|-7798|-72023
+Comunidade Olivença|p|57|-7632|-72641
+Comunidade São Cristóvão|p|5244|-13307|-56042
+Comunidade Juquiri|p|223|-1838|-48640
+Comunidade Indígena Andiroba|p|131|-3474|-64685
+Comunidade Indígena da EMADE|p|131|-3478|-64632
+Comunidade Boa Vontade|p|131|-3469|-64660
+Comunidade Cairara|p|131|-3641|-64543
+Comunidade Indígena Bonfim|p|131|-3603|-64292
+Comunidade Marajó|p|131|-3604|-64320
+Comunidade Missões|p|131|-3375|-64655
+Comunidade Nossa Senhora do Perpétuo Socorro|p|131|-3316|-64687
+Comunidade Santo Isidoro|p|131|-3404|-64590
+Comunidade São Francisco|p|131|-3437|-64707
+Comunidade São José do Igarapé Açu|p|131|-3625|-64494
+Comunidade do Jutica|p|131|-3591|-64309
+Comunidade Boa Fé|p|93|-3670|-63580
+Comunidade Lauro Sodré|p|93|-3857|-62591
+Comunidade São Sebastião|p|93|-3885|-63874
+Comunidade Indígena Sahu Ape|p|101|-3129|-60368
+Comunidade Catalão|p|101|-3154|-59916
+Comunidade Nossa Senhora de Fátima|p|101|-3258|-60265
+Comunidade Santa Luzia 1|p|101|-3288|-60079
+Comunidade São José 1|p|101|-3335|-60179
+Comunidade São João Batista|p|101|-3265|-60296
+Comunidade São Judas Tadeu|p|101|-3297|-60160
+Comunidade São Sebastião|p|101|-3188|-60187
+Comunidade Unidos do 26|p|101|-3191|-60286
+Comunidade do Janauari|p|101|-3215|-60034
+Comunidade do Ramal do 13|p|101|-3164|-60180
+Comunidade do Terra Preta 2|p|101|-2846|-60729
+Comunidade Indígena Urbana Jardim Aeroporto|i|5122|-20444|-54689
+Comunidade Roda Velha|i|5122|-20479|-54748
+Comunidade Indígena Canto da Várzea|p|830|-4354|-41853
+Comunidade Indígena Colher de Pau|p|830|-4219|-41755
+Comunidade Indígena Cristo Bom Pastor|p|114|-3744|-57181
+Comunidade Indígena Terra Santa|p|114|-3917|-57155
+Comunidade Barra de São Manoel|p|114|-7341|-58153
+Comunidade Liberdade|p|114|-3796|-57960
+Comunidade Nossa Senhora de Lourdes|p|114|-3550|-58103
+Comunidade Ponta Alegre|p|114|-3597|-57944
+Comunidade Santa Maria|p|114|-3599|-57589
+Comunidade Santo Antônio do Mucajá|p|114|-3897|-57504
+Comunidade Santo Antônio dos Moraes|p|114|-3402|-57669
+Comunidade Trindade|p|114|-3604|-58218
+Comunidade Indígena Guajajara Ukair|i|882|-5067|-42798
+Comunidade Indígena Abrigo Warao|i|1337|-7129|-34878
+Comunidade Cristolândia|p|99|-7889|-63287
+Comunidade Santa Maria Auxiliadora|p|99|-7526|-63349
+Comunidade Bombom|p|292|-1144|-46139
+Comunidade Barro Alto|p|112|-5970|-61473
+Comunidade Cachoeirinha|p|112|-5498|-60829
+Comunidade Democracia|p|112|-5799|-61433
+Comunidade Ponta do Campo|p|112|-6043|-61861
+Comunidade Repartimento|p|112|-5510|-60992
+Comunidade Santa Ana do Capananzinho|p|112|-5855|-61707
+Comunidade São José do Cumã|p|112|-5982|-61820
+Comunidade Nossa Senhora Aparecida - Beira Rio|n|3824|-23188|-45926
+Comunidade Mocajubinha|p|162|-1179|-46588
+Comunidade Acuraua|p|71|-8072|-71178
+Comunidade Urucurituba|p|80|-3546|-58929
+Comunidade Açu Puranga|p|80|-3643|-59638
+Comunidade Bom Jesus|p|80|-3577|-59696
+Comunidade Cajussara|p|80|-3605|-59566
+Comunidade Monte Sinai|p|80|-3598|-59519
+Comunidade Ribeirinha Novo Mastro|p|80|-3384|-59134
+Comunidade do Andira|p|195|-757|-47839
+Comunidade Iracema|p|70|-9130|-68952
+Comunidade Indígena Comi Wa Wan|p|9|-11182|-64818
+Comunidade Indígena Prosperidade|p|83|-4315|-69563
+Comunidade Monte Verde|p|86|-8685|-67405
+Comunidade Jupindá|p|248|-2472|-54072
+Comunidade Deixa Falar|p|95|-6705|-70326
+Comunidade Indígena Nova Jerusalém do Maitê|p|126|-3748|-69263
+Comunidade Indígena Novo Paraíso|p|126|-3672|-69438
+Comunidade Indígena Novo Porto Jericó|p|126|-4106|-69480
+Comunidade Indígena Novo São José|p|126|-4083|-69492
+Comunidade Indígena Novo São João|p|126|-3643|-69414
+Comunidade Indígena São Domingos 1|p|126|-3654|-69431
+Comunidade Indígena Vila Batista|p|82|-2791|-57331
+Comunidade Barreira do Andirá|p|82|-2769|-56819
+Comunidade Boa Esperança|p|121|-1912|-60000
+Comunidade Castanhal|p|121|-1826|-60084
+Comunidade Jardim Floresta|p|121|-1879|-60071
+Comunidade Nova Jerusalém|p|121|-1476|-60272
+Comunidade Nova União II|p|121|-1736|-60039
+Comunidade Novo Rumo|p|121|-1589|-60152
+Comunidade São Jorge do Uatumã|p|121|-2068|-59372
+Comunidade São José do Uatumã|p|121|-2006|-59454
+Comunidade São Miguel do Miriti|p|121|-2042|-59602
+Comunidade São Sebastião|p|121|-1765|-60148
+Comunidade de Pescadores Boa União|p|121|-1547|-60174
+Comunidade São José|p|269|-1848|-47822
+Comunidade de Pescadores Barreirão|p|513|-1305|-44991
+Comunidade Ribeirinha Boca da Vala|p|592|-3602|-45335
+Comunidade do Janauacá|p|91|-3566|-60293
+Comunidade Nova Esperança|p|90|-5090|-67171
+Comunidade do Roque|p|90|-5089|-67206
+Comunidade Indígena Barra do Correntinho|p|697|-9004|-45087
+Comunidade Indígena Katu|p|1099|-6359|-35187
+Comunidade Indígena Katu|p|1121|-6356|-35193
+Comunidade Ribeirinha Indígena Felicidade|p|97|-2304|-66610
+Comunidade Nova Esperança|p|97|-2496|-66015
+Comunidade do São José|p|97|-2376|-66181
+Comunidade Terapêutica Fazenda Bom Jesus|p|5068|-29869|-51472
+Comunidade Ribeira|p|206|-2534|-47638
+Comunidade Boa Esperança|p|218|-850|-47753
+Comunidade Ramal do Polo|p|54|-10967|-68763
+Comunidade Indígena Campo Grande|i|934|-3770|-38683
+Comunidade Indígena Tapeba|i|934|-3757|-38647
+Comunidade Indígena Tapeba Padre Julio Maria|i|934|-3745|-38676
+Comunidade Cristo Bom Pastor do Pari|p|85|-3125|-57835
+Comunidade Lago Preto|p|85|-3210|-57948
+Comunidade Menino Deus do Curuçá|p|85|-3161|-57547
+Comunidade Santa Graça|p|85|-3040|-57736
+Comunidade São Benedito|p|85|-2928|-57570
+Comunidade São Francisco da Barreira|p|85|-3130|-57709
+Comunidade São João do Amândio|p|85|-3156|-57850
+Comunidade Indígena Baixa funda|p|884|-8218|-44841
+Comunidade Terra Preta do Limão|p|135|-2911|-58038
+Comunidade Indígena Samauma|i|264|-2663|-54425
+Comunidade Indígena São José|i|264|-2690|-55681
+Comunidade Indígena São José III|i|264|-2701|-55682
+Comunidade Quena / Vila do Amorim|i|264|-2766|-55181
+Comunidade Cristo Rei|n|264|-2527|-54666
+Comunidade Vila Vale da Salvação|p|5214|-9386|-59534
+Comunidade São Vicente|p|256|-791|-48560
+Comunidade Pernambuco|p|100|-6980|-71475
+Comunidade José Bento|p|181|-1112|-48742
+Comunidade São Sebastião|p|118|-5210|-60052
+Comunidade Crente|p|2221|-10115|-39490
+Comunidade Novo Horizonte|p|122|-2625|-59748
+Comunidade IFIBRAM|p|122|-2682|-59663
+Comunidade Nossa Senhora Aparecida|p|122|-2674|-59532
+Comunidade Nova Jerusalém|p|122|-2628|-59739
+Comunidade Tracuá|p|122|-2120|-59996
+Comunidade do Badajós|p|94|-3418|-62677
+Comunidade Dombe|p|2387|-20961|-43716
+Comunidade Indígena Anta|p|137|3370|-61153
+Comunidade Indígena Boqueirão|p|137|3285|-61288
+Comunidade Indígena Halahali|p|137|2744|-62016
+Comunidade Indígena Mangueira|p|137|3289|-61385
+Comunidade Indígena Pium|p|137|3411|-61100
+Comunidade Indígena Raimundão|p|137|2870|-61289
+Comunidade Indígena Sucuba|p|137|2995|-61168
+Comunidade Indígena Araí|p|146|4422|-61094
+Comunidade Indígena Bananal|p|146|4429|-61220
+Comunidade Indígena Boca da Mata|p|146|4348|-61143
+Comunidade Indígena Curicaca|p|146|4211|-61088
+Comunidade Indígena Entroncamento|p|146|4230|-60015
+Comunidade Indígena Mato Grosso|p|146|4568|-60901
+Comunidade Indígena Nova Esperança|p|146|4442|-61115
+Comunidade Indígena Nova Felicidade|p|146|4119|-60479
+Comunidade Indígena Nova Jerusalém|p|146|4419|-61078
+Comunidade Indígena Nova Morada|p|146|4475|-61111
+Comunidade Indígena Ouro Preto|p|146|4481|-61116
+Comunidade Indígena Perdiz|p|146|4002|-60785
+Comunidade Indígena Piolho|p|146|4696|-60730
+Comunidade Indígena Sabiá|p|146|4188|-61011
+Comunidade Indígena Sama 1|p|146|4412|-60954
+Comunidade Indígena Sama 2|p|146|4428|-61086
+Comunidade Indígena Santa Rosa|p|146|4246|-61157
+Comunidade Indígena Sorocaima|p|146|4414|-61162
+Comunidade Indígena Surumu|p|146|4192|-60790
+Comunidade Indígena São Francisco|p|146|4263|-61060
+Comunidade Indígena São Jorge|p|146|4143|-60765
+Comunidade Indígena Terra Livre|p|146|3645|-60813
+Comunidade Indígena da Roça|p|146|3791|-60513
+Comunidade Indígena do Contão|p|146|4164|-60535
+Comunidade Souza Lima|n|5316|-15719|-56124
+Comunidade Indígena Monte Horebe|p|141|1785|-60696
+Comunidade Itapuru|p|84|-4292|-61806
+Comunidade Nossa Senhora de Nazaré do Arumã|p|84|-4735|-62151
+Comunidade do Mathias|p|84|-4265|-61710
+Comunidade Santo Antônio|p|5248|-10166|-54215
+Comunidade Indígena Batimare|p|821|-8277|-41232
+Comunidade Indígena Rocinha / Batemare|p|821|-8268|-41232
+Comunidade Indígena Bairro Mirixi|p|140|2676|-60456
+Comunidade Indígena Canauanim|p|140|2770|-60540
+Comunidade Indígena Jacaminzinho|p|140|2572|-60430
+Comunidade Indígena Malacacheta|p|140|2668|-60455
+Comunidade Indígena Tabalascada|p|140|2674|-60586
+Comunidade Indígena Tabalascada Capinarana|p|140|2756|-60569
+Comunidade Boa Vista|p|115|-2232|-56573
+Comunidade Cutipanã|p|115|-2294|-56803
+Comunidade Guarabi Sagrado|p|115|-2258|-56797
+Comunidade Nossa Senhora da Conceição|p|115|-2184|-56780
+Comunidade Ribeirinha Santíssima Trindade|p|115|-2362|-56919
+Comunidade Sagrado Coração de Jesus do Aduacá|p|115|-2380|-56989
+Comunidade Santa Maria do Mamoriacá|p|115|-2299|-56892
+Comunidade Santo Antônio|p|115|-2309|-56850
+Comunidade São José do Guarabi|p|115|-2268|-56817
+Comunidade São Sebastião do Guarabi|p|115|-2295|-56824
+Comunidade Camaruã|p|130|-5775|-64422
+Comunidade Foz do Tapauá|p|130|-5763|-64393
+Comunidade Alto Pentecoste|p|61|-7466|-72957
+Comunidade Pé da Serra|p|61|-7454|-73650
+Comunidade Bom Jardim|p|132|-2582|-67295
+Comunidade Caité|p|132|-2588|-67396
+Comunidade Divino Espírito Santo|p|92|-3254|-59897
+Comunidade Nossa Senhora da Conceição|p|92|-3094|-59786
+Comunidade Rei Cristo|p|92|-3135|-59593
+Comunidade Ribeirinha Praia da Justina|p|92|-3197|-59593
+Comunidade Santa Luzia|p|92|-3320|-59657
+Comunidade São Francisco|p|92|-3109|-59836
+Comunidade São Francisco do Cambixe|p|92|-3206|-59679
+Comunidade São José|p|92|-3125|-59879
+Comunidade Marajatuba|p|134|-2421|-57617
+Comunidade Sol Nascente|p|134|-2373|-57570
+Comunidade São José do Jabote|p|134|-1931|-58257
+Comunidade São Miguel do Marajazinho|p|134|-2456|-57658
+Comunidade do Buçusal|p|134|-2373|-57583
+Comunidade do Tavil|p|164|-3772|-55429
+Comunidade Canhembora|p|4136|-25572|-48807
+Comunidade Fé em Deus|p|170|-2933|-54927
+Comunidade São João do Barro Preto|p|4832|-29185|-53713
+Comunidade Indígena Santo Antônio do Pitaguary|i|994|-3936|-38650
+Comunidade Foz do Arara|p|63|-8942|-72763
+Comunidade Costa da Liberdade|p|77|-3761|-61581
+Comunidade Cuiuanã|p|77|-4233|-61735
+Comunidade Ribeirinha São João Batista|p|77|-4247|-62278
+Comunidade São João do Purús|p|77|-3711|-61512
+Comunidade Uixi|p|77|-4435|-62305
+Comunidade Indígena Cumaru|p|81|-603|-63385
+Comunidade Indígena Tapera|p|81|-191|-64078
+Comunidade Indígena de Tapiira|p|81|-1767|-62225
+Comunidade Indígena Vista Alegre|p|81|-1711|-62823
+Comunidade Tradicional de Fecho de Pasto Pocinho|p|2207|-12056|-41759
+Comunidade Ramal Novo Horizonte|p|64|-10183|-67254
+Comunidade Perseverança|p|74|-3225|-64792
+Comunidade Santa Luzia do Catuiri|p|74|-3401|-64901
+Comunidade São Sebastião do Curumitá|p|74|-3799|-65095
+Comunidade Indígena Anike|p|145|3793|-60355
+Comunidade Indígena Bismarck|p|145|3914|-59875
+Comunidade Indígena Cachoeirinha|p|145|4043|-59956
+Comunidade Indígena Camará|p|145|3997|-60178
+Comunidade Indígena Copaíba|p|145|3893|-60414
+Comunidade Indígena Escondido|p|145|3957|-60256
+Comunidade Indígena Guariba|p|145|3856|-59924
+Comunidade Indígena Hebron|p|145|3747|-59798
+Comunidade Indígena Jiboia|p|145|3963|-59540
+Comunidade Indígena Matiri|p|145|4030|-59920
+Comunidade Indígena Pacu|p|145|4163|-60222
+Comunidade Indígena Parnasio|p|145|3819|-60107
+Comunidade Indígena Perdiz|p|145|4010|-60441
+Comunidade Indígena Saima|p|145|3627|-60423
+Comunidade Indígena Santa Maria|p|145|4171|-60134
+Comunidade Indígena Sucubeira|p|145|3970|-59851
+Comunidade Indígena Teso do Passarinho|p|145|3832|-59709
+Comunidade Indígena da Raposa|p|145|3814|-60091
+Comunidade Indígena do Araçá|p|145|4173|-60440
+Comunidade Indígena do Napoleão|p|145|3915|-60024
+Comunidade Indígena do Xumina|p|145|3852|-60187
+Comunidade Indígena Bananal|p|150|4635|-60585
+Comunidade Indígena Camararem|p|150|4527|-60181
+Comunidade Indígena Caraparu|p|150|4559|-60471
+Comunidade Indígena Centro Nutri|p|150|4909|-60349
+Comunidade Indígena Cristal|p|150|4573|-60610
+Comunidade Indígena Enseada|p|150|4432|-60228
+Comunidade Indígena Fé em Deus|p|150|4602|-60237
+Comunidade Indígena Lilás|p|150|4498|-60189
+Comunidade Indígena Maracanã|p|150|4364|-60018
+Comunidade Indígena Maraswe|p|150|4871|-60429
+Comunidade Indígena Morro|p|150|4360|-59970
+Comunidade Indígena Mutum|p|150|4453|-59855
+Comunidade Indígena Orinduque|p|150|4737|-60034
+Comunidade Indígena Pedra Branca|p|150|4444|-60263
+Comunidade Indígena Puxa Faca|p|150|4601|-60456
+Comunidade Indígena Sauparu|p|150|5000|-60434
+Comunidade Indígena Serra do Sol|p|150|4944|-60473
+Comunidade Indígena São Luís|p|150|4342|-60491
+Comunidade Indígena São Mateus|p|150|4248|-60511
+Comunidade Indígena Uruca|p|150|4574|-60233
+Comunidade Indígena Worumandá|p|150|4577|-60444
+Comunidade Indígena do Caju|p|150|4715|-60515
+Comunidade Indígena do Flexal|p|150|4660|-60301
+Comunidade Indígena do Maturuca|p|150|4466|-60099
+Comunidade Indígena do Socó|p|150|4470|-60178
+Comunidade Indígena Água Fria|p|150|4645|-60496
+Comunidade Esperança do Igarapé Açu|p|117|-2826|-60785
+Comunidade Indígena Anaro|p|136|3957|-60952
+Comunidade Indígena Araçá|p|136|3586|-61114
+Comunidade Indígena Garagem|p|136|3768|-61331
+Comunidade Indígena Guariba|p|136|3613|-61193
+Comunidade Indígena Karonau|p|136|4022|-64503
+Comunidade Indígena Leão de Ouro|p|136|4135|-61414
+Comunidade Indígena Mangueira|p|136|3653|-61086
+Comunidade Indígena Monte das Oliveiras|p|136|3757|-61337
+Comunidade Indígena Mutamba|p|136|3622|-61048
+Comunidade Indígena Novo Paraíso|p|136|3695|-61238
+Comunidade Indígena Olomai|p|136|3928|-64185
+Comunidade Indígena Ouro|p|136|3495|-60675
+Comunidade Indígena Saúba|p|136|3864|-62581
+Comunidade Indígena São Francisco|p|136|3509|-60739
+Comunidade Indígena do Aningal|p|136|3454|-61387
+Comunidade Indígena Apum|p|139|2115|-59830
+Comunidade Indígena Jabuti|p|139|3175|-60231
+Comunidade Indígena Jacamim|p|139|2175|-59784
+Comunidade Indígena Manoá|p|139|2978|-60099
+Comunidade Indígena Marupá|p|139|2134|-59826
+Comunidade Indígena Moskow|p|139|2755|-60189
+Comunidade Indígena Muriru|p|139|2553|-60169
+Comunidade Indígena Novo Paraíso|p|139|2853|-60138
+Comunidade Indígena Água Boa|p|139|2160|-60013
+Comunidade Estirão do Equador|p|79|-4531|-71618
+Comunidade Barro Alto|p|110|-3400|-60425
+Comunidade Indígena Lago de Uarini|p|133|-3009|-65173
+Comunidade Porto Braga|p|133|-2738|-65355
+Comunidade Punã|p|133|-3030|-65047
+Comunidade Torre da Lua|p|67|-7856|-72933
+Comunidade do Alacrino|p|3046|-19214|-41990
+Comunidade Araras|p|88|-3415|-61367
+Comunidade Campo Novo|p|52|-10010|-66925
+Comunidade do Gama|p|98|-7297|-72641
+Comunidade Indígena Prata|p|684|-8932|-45069
+Comunidade Indígena Pindoba|i|1990|-14904|-39052
+Comunidade Indígena Santana 1|i|1990|-15002|-39153
+Comunidade do Jairy|i|1990|-14983|-39003
+Comunidade Pensamento|p|4107|-24335|-52683
+Comunidade Indígena Itapororoca|i|2137|-16348|-39015
+Comunidade Distrito do Itaúba|p|62|-8760|-69088
+Comunidade Cristo Rei|p|128|-2971|-58477
+Comunidade Ilha São João|p|128|-2832|-58195
+Comunidade São João|p|128|-2786|-58535
+Comunidade Indígena Acai|p|142|549|-59688
+Comunidade Indígena Angelim Ferro|p|142|638|-59534
+Comunidade Indígena Quariquara|p|142|625|-59578
+Comunidade Forte das Graças|p|106|-3641|-66103
+Comunidade Tamaniquá|p|106|-2675|-65675
+Comunidade Enseada|p|104|-2766|-58070
+Comunidade Mãe Rainha|p|3261|-22041|-42187
+Comunidade Del Rey|p|5208|-10178|-55814
+Comunidade Santa Lúcia|p|5208|-10161|-56130
+Comunidade Indígena Barro Roxo|i|158|-4249|-53547
+Comunidade Arenosa|p|1102|-5372|-36856
+Comunidade Arraial|p|1102|-5323|-36826
+Comunidade Casinha|p|1102|-5329|-36830
+Comunidade Mutamba|p|1102|-5359|-36850
+Comunidade Olho d'Água|p|1102|-5286|-36805
+Comunidade Pai João|p|1102|-5319|-36825
+Comunidade Vila Nova|p|1102|-5389|-36872
+Comunidade do Alemão|p|1102|-5261|-36802
+Comunidade Asa Branca|p|5278|-16203|-59033
+Comunidade Arixi|p|76|-3477|-61509
+Comunidade Bom Jesus|p|76|-3556|-61292
+Comunidade Lago do Anamã|p|76|-3509|-61579
+Comunidade Indígena Porto Seguro|i|208|-3735|-56949
+Comunidade Acanauí|p|105|-1823|-66609
+Comunidade Coração de Maria e Santo Expedito|n|3534|-23028|-46754
+Comunidade Indígena Serra Grande|p|834|-8693|-41367
+Comunidade Coqueiro|p|2248|-19127|-42609
+Comunidade dos Barros|p|2807|-20835|-42923
+Comunidade São Marcos|p|5074|-27683|-54559
+Comunidade São José / Nova União|i|102|-3193|-58795
+Comunidade Vila 6 de Janeiro|i|102|-2875|-59384
+Comunidade Indígena Bom Jardim|i|102|-3201|-58789
+Comunidade Indígena Muiracupuzinho|i|102|-3107|-58844
+Comunidade Indígena Nova Cana|i|102|-3048|-58790
+Comunidade Indígena Paranacinho|i|102|-3198|-59056
+Comunidade Indígena Santa Maria do Taboca|i|102|-3093|-58913
+Comunidade Indígena São Jose das Pedras|i|102|-3029|-59095
+Comunidade Indígena São Luis|i|102|-2908|-59179
+Comunidade Indígena Viva Bem|i|102|-2917|-59418
+Comunidade Novo Remanso|n|102|-3209|-59024
+Comunidade Indígena Ararandewa|i|239|-3689|-48834
+Comunidade Indígena Cristo a Única Esperança|i|109|-3333|-60710
+Comunidade Ariaú|n|109|-3134|-60370
+Comunidade Santa Rita|n|2750|-21119|-42394
+Comunidade Indígena Sateré Mawe|i|119|-3151|-56852
+Comunidade Indígena Terra Preta do Mamuru|i|119|-2889|-56753
+Comunidade Monte Horebe|i|119|-3104|-56826
+Comunidade Modelo|n|3370|-23372|-46854
+Comunidade da Volta|n|2513|-19764|-44183
+Comunidade Indígena Nazaré|p|781|-4344|-41557
+Comunidade Sivirino|i|131|-3717|-64646
+Comunidade Bom Jesus|i|131|-3416|-64617
+Comunidade Indígena Bacuri|i|131|-3385|-64792
+Comunidade Indígena Boara|i|131|-3345|-64648
+Comunidade Indígena Icanama|i|131|-3426|-64808
+Comunidade Indígena Jenipapu|i|131|-3496|-64454
+Comunidade Indígena Nova Aliança|i|131|-3510|-64751
+Comunidade Indígena Nova Esperança|i|131|-3451|-64693
+Comunidade Indígena Ribeirinha do Miriti|i|131|-3650|-64554
+Comunidade Indígena Sapiá|i|131|-3451|-64693
+Comunidade Indígena Surucucu|i|131|-3490|-64490
+Comunidade Indígena Vila Nova|i|131|-3457|-64488
+Comunidade Indígena Lagoa da Caraíba|p|746|-9487|-42679
+Comunidade Deus é Bom|i|129|-4162|-69893
+Comunidade Indígena Porto Extrema|i|129|-4278|-69935
+Comunidade Indígena São Sebastião|i|129|-4233|-69889
+Comunidade Indígena Terra da Paz 2|i|129|-4182|-69862
+Comunidade Indígena Utchapu|i|129|-3804|-69519
+Comunidade Monte Sinai|i|129|-4232|-69860
+Comunidade Nossa Senhora de Fátima|i|129|-4305|-69890
+Comunidade Novo Horizonte|i|129|-4173|-69905
+Comunidade Ribeirinha Limeira|i|129|-4294|-69909
+Comunidade Vila Nova|i|129|-4313|-69880
+Comunidade Jacitara|i|93|-4202|-63101
+Comunidade São Sebastião de Flores|i|93|-4282|-63397
+Comunidade Indígena Amanai do Jadua|i|93|-3969|-63137
+Comunidade Indígena Amanui|i|93|-4051|-63415
+Comunidade Indígena Boa Esperança|i|93|-3648|-63677
+Comunidade Indígena Boari 2|i|93|-4442|-63454
+Comunidade Indígena Campina|i|93|-3685|-63707
+Comunidade Indígena Divino Espirito Santo do Angelim|i|93|-4273|-63677
+Comunidade Indígena Esperança I|i|93|-3989|-63158
+Comunidade Indígena Esperança II|i|93|-3975|-63153
+Comunidade Indígena Esperança III|i|93|-3955|-63150
+Comunidade Indígena Nazaro Reis|i|93|-4172|-63229
+Comunidade Indígena Nossa Senhora de Fátima|i|93|-4049|-63089
+Comunidade Indígena São José da Fortaleza|i|93|-3682|-63701
+Comunidade Indígena Tachi|i|93|-4610|-63588
+Comunidade Indígena Tipiema|i|93|-4007|-63310
+Comunidade Indígena Xui|i|93|-4458|-63474
+Comunidade Km-14|p|4257|-23343|-52234
+Comunidade Indígena Cacau Pireira|i|101|-3164|-60084
+Comunidade Indígena Catalão|i|101|-3153|-59918
+Comunidade Indígena Lago do Santo Antônio|i|101|-3258|-60204
+Comunidade Indígena Ribeirinha Vila Nova|i|101|-3210|-59996
+Comunidade Indígena Santo Antônio|i|101|-3262|-60189
+Comunidade Portelinha|n|101|-3114|-60321
+Comunidade São Sebastião da Serra Baixa|n|101|-3124|-60317
+Comunidade Indígena Laranjeira|p|735|-8879|-44562
+Comunidade Indígena Pirajá|p|735|-8937|-44545
+Comunidade Indígena Oiticica|i|830|-4423|-41720
+Comunidade Alto Alegre|i|114|-3732|-57224
+Comunidade Nova Aldeia|i|114|-3678|-57081
+Comunidade Barra de São Manuel|i|114|-7341|-58154
+Comunidade Indígena Aglomerado Terra Nova|i|114|-3738|-57222
+Comunidade Indígena Bragança|i|114|-3940|-58461
+Comunidade Indígena Espírito Santo|i|114|-3939|-57112
+Comunidade Indígena Filadélfia|i|114|-3895|-57171
+Comunidade Indígena Fortaleza|i|114|-3968|-58429
+Comunidade Indígena Ilha do Sol|i|114|-3558|-57645
+Comunidade Indígena Santa Clara|i|114|-3713|-57413
+Comunidade Indígena São João 1|i|114|-3528|-57603
+Comunidade Indígena São João 2|i|114|-3706|-57093
+Comunidade Lago do Santo|i|114|-3767|-57228
+Comunidade Monte Salem|i|114|-3516|-57629
+Comunidade Ribeirinha Sagrado Coracao de Jesus|i|114|-3763|-58297
+Comunidade Santa Luzia|i|114|-3755|-57296
+Comunidade Santa Marta do Lago do Elias|i|114|-3721|-58226
+Comunidade Indígena Ribeirinha Malvina / Espiríto Santo|i|99|-6770|-62457
+Comunidade Indígena do Escondido|i|99|-6173|-61787
+Comunidade Jardim do Mulato|p|768|-6111|-42644
+Comunidade São Miguel|i|112|-5869|-61576
+Comunidade Indígena  São Tome|i|112|-5482|-60738
+Comunidade Indígena Atininga|i|112|-5839|-61262
+Comunidade Indígena Liberdade|i|112|-5898|-61586
+Comunidade Indígena Praia de Nazare|i|112|-5830|-61363
+Comunidade Indígena Ribeirinha Urucuri|i|112|-5830|-61530
+Comunidade Indígena Santa Civita|i|112|-6037|-61887
+Comunidade Indígena Santa Helena|i|112|-5495|-60751
+Comunidade Indígena Tamaguare|i|112|-5783|-60799
+Comunidade Acubuco|i|125|901|-66854
+Comunidade Bauari|i|125|62|-67304
+Comunidade Boa Esperança|i|125|1096|-67228
+Comunidade Boa Vista|i|125|1801|-67386
+Comunidade Cabari|i|125|-61|-67156
+Comunidade Cajuri|i|125|-347|-66546
+Comunidade Campinas|i|125|1022|-67197
+Comunidade Conuri|i|125|1698|-67258
+Comunidade Cumati Cachoeira|i|125|1340|-67241
+Comunidade Cunuri|i|125|116|-67687
+Comunidade Iabi|i|125|751|-67243
+Comunidade Iamado|i|125|-156|-67086
+Comunidade Itacoatiara Mirim|i|125|-153|-67005
+Comunidade Juivitera|i|125|1301|-68552
+Comunidade Kuadur|i|125|2|-67197
+Comunidade Kwese Rio Xie|i|125|1513|-67206
+Comunidade Macedonia|i|125|877|-66899
+Comunidade Mafi|i|125|-414|-66316
+Comunidade Manete|i|125|-238|-66730
+Comunidade Matapi|i|125|40|-68172
+Comunidade Maçarico|i|125|744|-67502
+Comunidade Merces|i|125|-182|-66851
+Comunidade Monte Cristo|i|125|80|-67369
+Comunidade Mutum|i|125|645|-67235
+Comunidade Pari-Cachoeira / Santo Antônio|i|125|1133|-66865
+Comunidade Periquito|i|125|1057|-69265
+Comunidade Piracema|i|125|378|-69294
+Comunidade Rodrigo Cibele|i|125|353|-66634
+Comunidade Santa Cruz Rio Xie|i|125|1275|-67224
+Comunidade Santa Maria / Bela Vista|i|125|912|-67197
+Comunidade Santa Marta|i|125|1414|-68419
+Comunidade Santa Rosa|i|125|1465|-68286
+Comunidade São Francisco|i|125|880|-67248
+Comunidade São José|i|125|1293|-68701
+Comunidade São Luiz|i|125|-17|-67197
+Comunidade São Miguel|i|125|-53|-67163
+Comunidade São Pedro|i|125|-349|-66608
+Comunidade Tancredo Neves|i|125|-139|-66917
+Comunidade Tapira Ponta|i|125|1455|-68355
+Comunidade Tapuruquara Mirim|i|125|-422|-66409
+Comunidade Tarumã|i|125|1300|-68611
+Comunidade Trovão|i|125|91|-67504
+Comunidade Tunu Rio Xie|i|125|1445|-67201
+Comunidade Umarituba Rio Xie|i|125|1561|-67202
+Comunidade Vila Nova|i|125|957|-67182
+Comunidade Warua|i|125|-155|-67070
+Comunidade Yauawira|i|125|42|-67283
+Comunidade de Aruti|i|125|-309|-66015
+Comunidade de Bacabau|i|125|-361|-66221
+Comunidade do Areal|i|125|-151|-66952
+Comunidade do Plano|i|125|-310|-65992
+Comunidade Indígena Aparecida (Estrada de Camanaus)|i|125|-150|-67007
+Comunidade Indígena Aracapá|i|125|600|-69267
+Comunidade Indígena Nazaré do Rio Cubaté|i|125|581|-67811
+Comunidade Indígena Nossa Senhora Aparecida|i|125|392|-69130
+Comunidade Indígena Rio Aiari|i|125|1274|-68733
+Comunidade Indígena Sagrada Família|i|125|104|-69880
+Comunidade Indígena Santo Antônio|i|125|-126|-67124
+Comunidade Indígena Santo Atanásio|i|125|466|-69351
+Comunidade Indígena São Sebastião 2|i|125|289|-69756
+Comunidade Indígena Sítio Cunuri|i|125|339|-68937
+Comunidade Indígena Paranoona|i|209|-4845|-49971
+Comunidade Pacoval|p|5299|-14007|-55365
+Comunidade São Pedro|i|108|-7916|-65738
+Comunidade Indígena Bairro da Fonte|i|108|-7272|-64800
+Comunidade Indígena Miriu|i|108|-8113|-65402
+Comunidade Indígena Paraná do Puciari|i|108|-7427|-64879
+Comunidade Indígena Praia do Pirão|i|108|-7198|-64778
+Comunidade Indígena Pupuri|i|108|-7481|-65340
+Comunidade Indígena Ribeirinha praia do japa|i|108|-7514|-66368
+Comunidade Indígena Vazanteira Rio Pacia|i|108|-7201|-64692
+Comunidade Indígena do Cacau|i|108|-7687|-65805
+Comunidade Indígena Warao|i|255|-770|-47371
+Comunidade Indígena Beruri|i|80|-3634|-59233
+Comunidade Indígena Iguapenu-Ramal Iguapenu|i|80|-3530|-59172
+Comunidade Indígena Lago do Soares|i|80|-3482|-58970
+Comunidade Indígena Lago do Soares-A|i|80|-3490|-58974
+Comunidade Indígena Madeirinha|i|80|-3573|-59183
+Comunidade Indígena Nova Vida|i|80|-3709|-59242
+Comunidade Indígena Novo Mastro|i|80|-3423|-59134
+Comunidade Indígena Ribeirinha São Francisco|i|80|-3260|-59205
+Comunidade Indígena Rochedo|i|80|-3365|-59024
+Comunidade Indígena Rosarinho|i|80|-3606|-59124
+Comunidade Indígena Santa Quitéria|i|80|-3363|-59176
+Comunidade Indígena São José do Ramal do Mutuca|i|80|-3496|-59506
+Comunidade Indígena São Judas Tadeu do Lago do Iauaçu|i|80|-3457|-59184
+Comunidade Indígena São Luiz|i|80|-3694|-59212
+Comunidade Indígena São Tomé|i|80|-3644|-59211
+Comunidade Indígena Tauary|i|80|-3457|-59258
+Comunidade Indígena Trincheira|i|80|-3696|-59225
+Comunidade Indígena Veadinho Novo Céu|i|80|-3424|-59274
+Comunidade Indígena Vida Nova-A|i|80|-3702|-59235
+Comunidade Juari|i|80|-3417|-59060
+Comunidade Lago do Limão / Lago do Barata|i|80|-3700|-59188
+Comunidade Menino Jesus|i|80|-3702|-59749
+Comunidade Ribeirinha Cabeçudo|i|80|-3627|-59323
+Comunidade Ribeirinha Fazenda Curua|i|80|-3884|-59719
+Comunidade Ribeirinha Tambor|i|80|-3542|-59087
+Comunidade Ribeirinha Taquara|i|80|-3655|-59286
+Comunidade Ribeirinha da Foz do Tito ao Canarana|i|80|-4040|-59829
+Comunidade São Francisco|i|80|-3408|-59140
+Comunidade do Rosarinho|i|80|-3654|-59063
+Comunidade Indígena Passagem Rasa|i|980|-2984|-39865
+Comunidade Indígena Castanheira|i|9|-11611|-65118
+Comunidade Indígena Mata Verde|i|9|-11955|-64861
+Comunidade Indígena Palhal|i|9|-11159|-64809
+Comunidade Indígena Pantirop|i|9|-11183|-64799
+Comunidade Ribeirinha Santa Margarida|i|9|-11241|-64684
+Comunidade Cidade Nova|i|83|-4306|-69550
+Comunidade Mato Grosso|i|83|-4400|-69836
+Comunidade Nova Paulina|i|83|-4400|-69841
+Comunidade Nova União|i|83|-4410|-69886
+Comunidade Santa Luzia|i|83|-4340|-69968
+Comunidade São Miguel|i|83|-4369|-69973
+Comunidade de São Gabriel|i|83|-4347|-69968
+Comunidade Indígena São João|i|83|-4404|-69855
+Comunidade Indígena São Raimundo 3|i|83|-4362|-69946
+Comunidade Indígena Iquirema|i|86|-8756|-67233
+Comunidade Indígena Val Paraiso|i|86|-8702|-67273
+Comunidade São Paulo|n|86|-8752|-67406
+Comunidade Indígena Anahkwa|i|147|-124|-60574
+Comunidade Indígena Kaaraba Syna|i|147|-548|-60937
+Comunidade Indígena Kamaka|i|147|277|-60322
+Comunidade Indígena Karinaa|i|147|-542|-61357
+Comunidade Indígena Karypa|i|147|-696|-60310
+Comunidade Indígena Kisiwe|i|147|349|-60370
+Comunidade Indígena Maryda|i|147|-257|-60304
+Comunidade Indígena Syba|i|147|-532|-60401
+Comunidade Indígena Tymapirikia|i|147|-542|-61037
+Comunidade Indígena Warapywa|i|147|-851|-60728
+Comunidade Indígena Xikipi|i|147|-71|-60529
+Comunidade Indígena Loteamento Paulo Medrada|i|2139|-16935|-39159
+Comunidade Boca do Piranha|i|95|-7007|-70089
+Comunidade Indígena Furo Velho|i|126|-3797|-68919
+Comunidade Indígena Monte Tabor|i|126|-3397|-68654
+Comunidade Indígena Nova Reforma do Urua|i|126|-4053|-69258
+Comunidade Indígena São Pedro do Maite|i|126|-3754|-69256
+Comunidade Indígena São Tomás|i|126|-3466|-68946
+Comunidade Indígena Tupy 1|i|126|-4209|-69416
+Comunidade Indígena Vila Ribeiro|i|126|-3689|-69417
+Comunidade Indígena Açucena|i|1138|-5477|-35892
+Comunidade Indígena do Assentamento Santa Terezinha|i|1138|-5525|-35902
+Comunidade Indígena Barra Mansa|i|87|-3941|-58797
+Comunidade Indígena Correia|i|87|-4563|-60452
+Comunidade Indígena Costa do Arary|i|87|-4809|-59917
+Comunidade Indígena Cumate|i|87|-3944|-58802
+Comunidade Indígena Ribeirinha do Limão|i|87|-4236|-59942
+Comunidade Indígena Rio Igapó Açu|i|87|-4478|-60403
+Comunidade Ariau|i|82|-3316|-57046
+Comunidade Prosperidade|i|82|-3381|-56984
+Comunidade Santo Antônio da Maloca|i|82|-2807|-57314
+Comunidade Divino Espirito Santo|i|82|-2899|-57048
+Comunidade Indígena Anésio Batista|i|82|-3429|-56926
+Comunidade Indígena Deus da Benção|i|82|-3399|-57242
+Comunidade Indígena Mandabrasa|i|82|-2818|-57208
+Comunidade Indígena Olho D'Água|i|82|-3156|-57220
+Comunidade Indígena Sagrado|i|82|-3483|-56904
+Comunidade Indígena São João|i|82|-3238|-57116
+Comunidade Indígena São Raimundo|i|82|-2813|-57370
+Comunidade Indígena São Sebastião|i|82|-3425|-57245
+Comunidade São Raimundo|i|82|-3155|-57367
+Comunidade Kopenoty|i|5270|-10449|-54416
+Comunidade Indígena Arexa|i|121|-1017|-60366
+Comunidade Indígena Kwiriba|i|121|-710|-60305
+Comunidade Indígena Makara|i|121|-773|-60429
+Comunidade Indígena Mapia|i|121|-1237|-60175
+Comunidade Indígena Rio Pardo|i|121|-1634|-60602
+Comunidade Indígena Waida|i|121|-878|-60329
+Comunidade Indígena Tekoa Nhanderu Porã|i|3828|-24013|-47923
+Comunidade Nova Jerusalém|i|91|-3469|-59862
+Comunidade Indígena São Jose 1|i|91|-3730|-60229
+Comunidade Indígena Fazenda Jiboia|i|1496|-8506|-39397
+Comunidade Indígena Fazenda Riacho Fundo|i|1496|-8502|-39393
+Comunidade Indígena Fazenda Umbuzeiro|i|1496|-8507|-39395
+Comunidade Indígena Ilha da Assunção|i|1496|-8547|-39320
+Comunidade Taquara|i|90|-4933|-66929
+Comunidade Igarapé da Roça|n|90|-4903|-66905
+Comunidade Porto Limoeiro|i|124|-2997|-68938
+Comunidade São Vicente 2|i|124|-3014|-68157
+Comunidade Indígena Bom Viver|i|124|-2997|-68467
+Comunidade Indígena Mureru|i|124|-3182|-67928
+Comunidade Indígena Nova Esperança|i|124|-2911|-68334
+Comunidade Indígena Porto Novo 2|i|124|-3030|-68125
+Comunidade Indígena Ribeirinha Amaturazinho|i|124|-2954|-68276
+Comunidade Indígena Ribeirinha Lugar Bom Jesus|i|124|-2940|-69033
+Comunidade Indígena Ribeirinha São Lázaro|i|124|-2867|-68698
+Comunidade Indígena Santa Vitoria|i|124|-2868|-68706
+Comunidade Indígena São João da Liberdade|i|124|-2886|-68537
+Comunidade Indígena São Sebastião II|i|124|-2872|-68685
+Comunidade Indígena Vila Alterosa Jui|i|124|-3061|-69004
+Comunidade Indígena Vila Presidente Vargas|i|124|-3113|-67964
+Comunidade Caruara|i|107|-2770|-66817
+Comunidade Torre da Redenção|i|107|-2766|-66817
+Comunidade Trara do Meio|i|107|-2439|-66486
+Comunidade Indígena Copecu|i|107|-2726|-66709
+Comunidade Indígena Santa Luzia do Cariru|i|107|-3343|-67487
+Comunidade Minerua|i|97|-2663|-65991
+Comunidade Mineruazinho|i|97|-2908|-66154
+Comunidade Indígena Acari|i|97|-2378|-65387
+Comunidade Indígena Boa Fé da Boca da Ressaca|i|97|-2508|-66139
+Comunidade Indígena Deus é Pai|i|97|-2522|-65465
+Comunidade Indígena Fonte Boa 1|i|97|-2526|-66147
+Comunidade Indígena Fonte Boa 2|i|97|-2464|-66199
+Comunidade Indígena Jardim do Alah|i|97|-2514|-66150
+Comunidade Indígena Menerua|i|97|-2669|-65997
+Comunidade Indígena Ponta Ipiranga|i|97|-2805|-66102
+Comunidade Indígena Santa Luzia|i|97|-2716|-66928
+Comunidade Indígena Sem Denominação|i|97|-2458|-66027
+Comunidade Indígena do Buiucu|i|97|-2378|-66701
+Comunidade do Tacanal|i|97|-2462|-65403
+Comunidade Indígena Ituense|i|116|-3693|-58299
+Comunidade Indígena Vila Nova|i|116|-3684|-58263
+Comunidade Indígena do Flamenguinho|i|116|-3728|-58901
+Comunidade Indígena do Sagrado Coração de Jesus|i|116|-3813|-58290
+Comunidade Indígena Karo Bixik|i|210|-6446|-57771
+Comunidade Indígena Santo Antônio|i|85|-3190|-57912
+Comunidade Indígena do Aninga|i|85|-3016|-57479
+Comunidade Indígena Sangue|i|884|-7450|-44433
+Comunidade do Caruaru|l|169|-1169|-48416
+Comunidade Indígena de Lagoa do Cru|i|2144|-10607|-38782
+Comunidade Bom Jesus|i|135|-3100|-58105
+Comunidade Indígena Ararandewa|i|201|-3682|-48849
+Comunidade Igarapé Grande|i|100|-6988|-71210
+Comunidade Morada Nova|i|100|-7166|-71462
+Comunidade Indígena Japão|i|100|-6765|-70933
+Comunidade Porto Alegre|n|100|-7058|-71692
+Comunidade Indígena Santa Maria|i|118|-5769|-60267
+Comunidade Indígena 7º Bis|i|137|2872|-63673
+Comunidade Indígena Ahoipi|i|137|2652|-63751
+Comunidade Indígena Ahuwanau|i|137|2605|-63849
+Comunidade Indígena Akomou|i|137|2874|-63600
+Comunidade Indígena Antomopi|i|137|2885|-63583
+Comunidade Indígena Antomopi 2|i|137|2883|-63586
+Comunidade Indígena Aracaca|i|137|3058|-63388
+Comunidade Indígena Ararai|i|137|2673|-63747
+Comunidade Indígena Barata|i|137|3274|-61072
+Comunidade Indígena Cachoeira|i|137|2895|-63730
+Comunidade Indígena Cachoeira Taremou|i|137|2872|-63582
+Comunidade Indígena Chacochacomapiu|i|137|2521|-63905
+Comunidade Indígena Coiambu|i|137|3477|-64122
+Comunidade Indígena Estacabu|i|137|3464|-64127
+Comunidade Indígena Estacabu 2|i|137|3445|-64131
+Comunidade Indígena Halahali Posto|i|137|2735|-62018
+Comunidade Indígena Halahali Posto 2|i|137|2695|-61875
+Comunidade Indígena Haxiu Maloca do Marcio|i|137|2667|-63745
+Comunidade Indígena Hewetheu|i|137|2890|-63762
+Comunidade Indígena Hewetheu 2|i|137|2881|-63771
+Comunidade Indígena Hokisiki II|i|137|2676|-63749
+Comunidade Indígena Hokosiki|i|137|2694|-63748
+Comunidade Indígena Houmaki|i|137|2852|-63656
+Comunidade Indígena Hwewenau|i|137|2851|-63612
+Comunidade Indígena Ixaropi 2|i|137|2734|-63460
+Comunidade Indígena Kasuki II|i|137|2981|-63741
+Comunidade Indígena Kolipi|i|137|3222|-63185
+Comunidade Indígena Koriyaupe|i|137|2840|-63604
+Comunidade Indígena Koxexinapi|i|137|2849|-63782
+Comunidade Indígena Loko|i|137|2814|-63696
+Comunidade Indígena Makapei 2|i|137|3351|-63789
+Comunidade Indígena Maloca do Bernaldo|i|137|2666|-63747
+Comunidade Indígena Maloca do Chico|i|137|2674|-63746
+Comunidade Indígena Maloca do Diko Haxiu|i|137|2665|-63747
+Comunidade Indígena Maloca do Pedro Haxiu|i|137|2668|-63747
+Comunidade Indígena Manakaciu|i|137|2881|-63682
+Comunidade Indígena Marihipi|i|137|2664|-63749
+Comunidade Indígena Moxahi|i|137|3004|-63719
+Comunidade Indígena Napeta|i|137|2851|-63781
+Comunidade Indígena Naporepi 2|i|137|3207|-62122
+Comunidade Indígena Naporepi 3|i|137|3212|-62105
+Comunidade Indígena Okomouu 2|i|137|2673|-63747
+Comunidade Indígena Pakarapi|i|137|2722|-63571
+Comunidade Indígena Parumasou|i|137|2843|-63617
+Comunidade Indígena Paxoperipa|i|137|2517|-63988
+Comunidade Indígena Pirikonasipi|i|137|2596|-63867
+Comunidade Indígena Pirimaxipi|i|137|2599|-63884
+Comunidade Indígena Poporiu|i|137|2585|-63937
+Comunidade Indígena Porai Koriyaupe|i|137|2859|-63611
+Comunidade Indígena Porapi|i|137|2774|-62213
+Comunidade Indígena Proromapik|i|137|2674|-63748
+Comunidade Indígena Proromapik 2|i|137|2669|-63748
+Comunidade Indígena Pupunha|i|137|2884|-63688
+Comunidade Indígena Raimundão 2|i|137|2901|-61346
+Comunidade Indígena Sanau|i|137|3453|-64122
+Comunidade Indígena Sarakasipiu|i|137|2591|-63919
+Comunidade Indígena Sikaripi|i|137|3225|-63190
+Comunidade Indígena Tapiri com Yamasipiu|i|137|2665|-63747
+Comunidade Indígena Taremou|i|137|2862|-63567
+Comunidade Indígena Tihisipora|i|137|2726|-63599
+Comunidade Indígena Tokoripe|i|137|2652|-63753
+Comunidade Indígena Toropi|i|137|2895|-63621
+Comunidade Indígena Uxuwau|i|137|2883|-63651
+Comunidade Indígena Wahahitha|i|137|2655|-63751
+Comunidade Indígena Wahathou|i|137|2808|-63349
+Comunidade Indígena Waiamapi|i|137|3267|-63114
+Comunidade Indígena Wakeu|i|137|2591|-63912
+Comunidade Indígena Wakueiu|i|137|2985|-63695
+Comunidade Indígena Wakueiu 2|i|137|2976|-63705
+Comunidade Indígena Wapruthau|i|137|2527|-63924
+Comunidade Indígena Wayahomapi|i|137|2761|-62905
+Comunidade Indígena Werithou|i|137|2782|-63354
+Comunidade Indígena Xaronxi|i|137|2866|-63600
+Comunidade Indígena Xaruna|i|137|3300|-63787
+Comunidade Indígena Xaruna 2|i|137|3284|-63851
+Comunidade Indígena Xerampi Arakasa Velho|i|137|3053|-63419
+Comunidade Indígena Xirimihik 2|i|137|2866|-63639
+Comunidade Indígena Xirimihiki|i|137|2842|-63652
+Comunidade Indígena Xokori Velho|i|137|2879|-63626
+Comunidade Indígena Xonamu Xokori|i|137|2895|-63612
+Comunidade Indígena Xorotha|i|137|2673|-63747
+Comunidade Indígena Xorotha II|i|137|2672|-63746
+Comunidade Indígena Xothou|i|137|2878|-63703
+Comunidade Indígena Yaheheu|i|137|2891|-63695
+Comunidade Indígena Yakamobe Região Loko|i|137|2822|-63698
+Comunidade Indígena Yaritobi|i|137|2723|-63467
+Comunidade Indígena Yoau|i|137|2672|-63746
+Comunidade Indígena Yoranatopi|i|137|2907|-63739
+Comunidade Indígena Yuduuma Antadonnha|i|137|3549|-63171
+Comunidade Indígena Aleluia|i|146|4219|-60876
+Comunidade Indígena Barro|i|146|4198|-60795
+Comunidade Indígena Mel|i|146|4240|-60875
+Comunidade Indígena Milagre|i|146|4180|-61010
+Comunidade Indígena Novo Destino|i|146|4176|-60797
+Comunidade Indígena Novo Paraíso|i|146|4514|-61102
+Comunidade Indígena Sakamuta|i|146|4523|-61216
+Comunidade Indígena Santa Isabel|i|146|4475|-60896
+Comunidade Indígena Sol Nascente|i|146|4137|-61043
+Comunidade Indígena Sorocaima 1|i|146|4420|-61159
+Comunidade Indígena São Joaquim|i|146|4523|-61058
+Comunidade Indígena Cachoeirinha|i|141|2010|-61471
+Comunidade Indígena Capivara|i|141|1701|-62192
+Comunidade Indígena Hehupii|i|141|1741|-62199
+Comunidade Indígena Koroasipi|i|141|1715|-62115
+Comunidade Indígena Missão Catrimania|i|141|1739|-62287
+Comunidade Indígena Serrinha 2|i|141|2015|-61397
+Comunidade Indígena Serrinha 3|i|141|2006|-61423
+Comunidade Indígena Tabatinga|i|141|1082|-62208
+Comunidade Ribeirinha Linda Conceição|i|84|-4708|-62390
+Comunidade Indígena Margens de Beruri|i|84|-3832|-61335
+Comunidade Indígena Santa Maria do Frangulhão|i|84|-4756|-62496
+Comunidade Ribeirinha Aruma|i|84|-4748|-62158
+Comunidade Ribeirinha Igarapé do Ajara|i|84|-3794|-61313
+Comunidade Ribeirinha Rio Paraná do Cacau|i|84|-3816|-61346
+Comunidade Indígena Jenipapo|i|140|2544|-60511
+Comunidade Indígena Abacaba|i|130|-6325|-64892
+Comunidade Indígena Batalha|i|130|-6418|-65345
+Comunidade Indígena Capana|i|130|-5792|-64564
+Comunidade Ribeirinha Abacaba|i|130|-5849|-65127
+Comunidade do Pupunha|i|130|-5269|-62911
+Comunidade Ribeirinha Serra do Divisor|i|61|-7457|-73637
+Comunidade Indígena Croatá|i|1038|-5928|-40820
+Comunidade Indígena Nova União II|i|132|-2712|-67411
+Comunidade Indígena São Pedro|i|132|-2462|-67286
+Comunidade Natal do Bom Jardim|i|132|-2582|-67295
+Comunidade Indígena Bebedor|i|144|2492|-61793
+Comunidade Indígena Boahahipi|i|144|2494|-61801
+Comunidade Indígena Buriti|i|144|2407|-62937
+Comunidade Indígena Cajuí|i|144|2433|-61875
+Comunidade Indígena Homamo|i|144|2492|-61810
+Comunidade Indígena Jacaré Nova|i|144|2694|-61902
+Comunidade Indígena Natureza|i|144|2497|-61769
+Comunidade Indígena Pedral|i|144|2493|-61796
+Comunidade Indígena Wayahomapi|i|144|2753|-62904
+Comunidade Indígena Xuimupi U|i|144|2707|-62915
+Comunidade Indígena Nova Vida|i|120|-7865|-66816
+Comunidade Indígena Santa Vitoria|i|120|-7807|-67031
+Comunidade São José - A|i|92|-3490|-59506
+Comunidade São José - B|i|92|-3488|-59509
+Comunidade Indígena Ribeirinha Nossa Senhora da Conceição|i|92|-3356|-59321
+Comunidade Indígena Ribeirinha Santa Ana|i|92|-3269|-59295
+Comunidade Indígena Ribeirinha São José|i|92|-3301|-59415
+Comunidade Indígena Ribeirinha Vila Mamão|i|92|-3356|-59317
+Comunidade Indígena Vista Alegre|i|92|-3424|-59343
+Comunidade Indígena do Divino|i|92|-3284|-59409
+Comunidade Gutierrez|n|92|-3193|-59870
+Comunidade Indígena Ribeirinha de Jurara|i|164|-3382|-55343
+Comunidade Indígena Boa Esperança|i|170|-2872|-54897
+Comunidade Indígena Jenipapo|i|170|-2729|-54913
+Comunidade Indígena Renascer|i|170|-3433|-54910
+Comunidade Indígena São Domingos|i|170|-2750|-55015
+Comunidade Iracema|i|63|-8956|-72605
+Comunidade Ribeirinha Alegria|i|63|-8982|-72494
+Comunidade Ribeirinha Iracu|i|63|-8992|-72719
+Comunidade Ribeirinha Tapahuna|i|63|-9125|-72697
+Comunidade Divino Espirito Santo|i|77|-4451|-62209
+Comunidade Indígena Lago dos Patos|i|96|-7757|-70740
+Comunidade Bacabal|i|81|-486|-62922
+Comunidade Bacuquara|i|81|155|-63176
+Comunidade Boa Vista|i|81|-630|-63299
+Comunidade Daracuá|i|81|-507|-63214
+Comunidade Jaqueira|i|81|-475|-62927
+Comunidade Jerusalém|i|81|-422|-64591
+Comunidade São Francisco|i|81|-524|-64822
+Comunidade São Luiz|i|81|-606|-63357
+Comunidade Terra Nova|i|81|-1683|-61824
+Comunidade de Santa Inês|i|81|-755|-63205
+Comunidade Indígena Bela Vista|i|81|-1877|-62506
+Comunidade Indígena Elesbão|i|81|-313|-63006
+Comunidade Indígena Floresta|i|81|-1856|-62574
+Comunidade Indígena Naraxibi|i|81|1784|-63904
+Comunidade Indígena Piloto|i|81|-896|-62985
+Comunidade Indígena São Joaquim|i|81|-377|-64082
+Comunidade Indígena Tabatinga|i|81|823|-63798
+Comunidade Indígena Yawripi|i|81|1974|-63741
+Comunidade Indígena de Vila Nova|i|81|-1570|-61558
+Comunidade Indígena do Patauá|i|81|-1717|-61970
+Comunidade Ribeirinha Lago do Ataiana|i|81|-999|-62888
+Comunidade Ribeirinha Nova Israel|i|81|-169|-63292
+Comunidade Indígena Atoran|i|2876|-19237|-41290
+Comunidade Indígena Bakan|i|2876|-19194|-41304
+Comunidade Indígena Watu|i|2876|-19222|-41321
+Comunidade dos Miguelenos|i|45|-12294|-63398
+Comunidade Fonte de Luz|i|74|-3087|-64969
+Comunidade Juruama|i|74|-3134|-64882
+Comunidade do Baú|i|74|-3290|-64808
+Comunidade Indígena Santo Amaro|i|74|-3205|-64844
+Comunidade Indígena São Francisco do Itapiranema|i|74|-3349|-64831
+Comunidade Indígena São José da Castanheirinha|i|74|-3207|-64824
+Comunidade Indígena Bagda|i|145|3789|-59805
+Comunidade Indígena Beija Flor|i|145|3595|-59883
+Comunidade Indígena Camarão|i|145|4061|-60313
+Comunidade Indígena Caranã|i|145|4080|-60208
+Comunidade Indígena Katispera|i|145|3646|-59928
+Comunidade Indígena Lilás|i|145|3490|-60296
+Comunidade Indígena Manari|i|145|3463|-60211
+Comunidade Indígena Monte Claro|i|145|3540|-60030
+Comunidade Indígena Nova Vida|i|145|3963|-59547
+Comunidade Indígena Nova Visão|i|145|3777|-59771
+Comunidade Indígena Novo Amanhecer|i|145|3959|-59777
+Comunidade Indígena Santa Rita|i|145|3579|-60394
+Comunidade Indígena Temerem|i|145|4022|-59612
+Comunidade Indígena Turual|i|145|4111|-60452
+Comunidade Indígena das Vitórias|i|145|3588|-60075
+Comunidade Indígena do Macaco|i|145|3924|-59567
+Comunidade Salbau|i|145|3817|-59646
+Comunidade Indígena Andorinha|i|150|4724|-60237
+Comunidade Indígena Arikaman|i|150|5120|-60446
+Comunidade Indígena Baixo Mapae|i|150|5150|-60489
+Comunidade Indígena Bananeira|i|150|4322|-60196
+Comunidade Indígena Barraca|i|150|4451|-60262
+Comunidade Indígena Barro|i|150|4668|-60283
+Comunidade Indígena Bem Viver I|i|150|4204|-60260
+Comunidade Indígena Bem Viver II|i|150|4222|-60310
+Comunidade Indígena Canawapai|i|150|4792|-60040
+Comunidade Indígena Canã|i|150|4619|-60076
+Comunidade Indígena Cutia|i|150|4168|-59753
+Comunidade Indígena Eren Mutan Ken|i|150|4587|-60134
+Comunidade Indígena Igarapé do Sol|i|150|4602|-60283
+Comunidade Indígena Makuken|i|150|4703|-60254
+Comunidade Indígena Matinha|i|150|4530|-60193
+Comunidade Indígena Parime|i|150|5094|-60410
+Comunidade Santa Luzia|i|150|4651|-60363
+Comunidade Ipanema|i|117|-2111|-61213
+Comunidade Indígena Igrejinha|i|117|-2025|-61259
+Comunidade Indígena Lago do Curidiqui|i|117|-1897|-61308
+Comunidade Indígena Maku Ita|i|117|-2615|-60963
+Comunidade São Pedro do Puduari|i|117|-2115|-61224
+Comunidade Indígena Amanokomau|i|136|4038|-64514
+Comunidade Indígena Amonokomau|i|136|3960|-64458
+Comunidade Indígena Aracaça|i|136|3754|-63629
+Comunidade Indígena Cachoeirinha|i|136|3813|-62501
+Comunidade Indígena Cajueiro|i|136|3774|-61306
+Comunidade Indígena Camaleão|i|136|4140|-61333
+Comunidade Indígena Campo Verde|i|136|3699|-62405
+Comunidade Indígena Canaã|i|136|3930|-64190
+Comunidade Indígena Casa de Peri|i|136|3984|-64504
+Comunidade Indígena Coiambu|i|136|3480|-64124
+Comunidade Indígena Comini|i|136|3634|-62395
+Comunidade Indígena Copaíba|i|136|3829|-62526
+Comunidade Indígena Final da Pista|i|136|3638|-62402
+Comunidade Indígena Flexal|i|136|3927|-64180
+Comunidade Indígena Ixalopiu|i|136|3948|-64193
+Comunidade Indígena Kasinapiu|i|136|3949|-64476
+Comunidade Indígena Katana|i|136|3861|-64510
+Comunidade Indígena Katimani|i|136|3956|-64472
+Comunidade Indígena Kiripasipu|i|136|4013|-64503
+Comunidade Indígena Kolulu Roca|i|136|3958|-64447
+Comunidade Indígena Kujashinha|i|136|4001|-64480
+Comunidade Indígena Kulapoipu|i|136|4047|-64516
+Comunidade Indígena Mangueiral|i|136|3877|-62627
+Comunidade Indígena Momoipu|i|136|3896|-64483
+Comunidade Indígena Namuhu|i|136|3679|-63905
+Comunidade Indígena Palmeira|i|136|3888|-60910
+Comunidade Indígena Pedral|i|136|3532|-62314
+Comunidade Indígena Piraiba|i|136|3666|-62410
+Comunidade Indígena Polapiu Velha Wakawakau|i|136|4037|-64424
+Comunidade Indígena Sabiá|i|136|3695|-62394
+Comunidade Indígena Samaria|i|136|3931|-64194
+Comunidade Indígena Seretanha|i|136|3926|-64179
+Comunidade Indígena Serra Grande|i|136|4043|-64506
+Comunidade Indígena Silipi|i|136|3956|-64557
+Comunidade Indígena Surubai|i|136|3842|-62632
+Comunidade Indígena São Luiz|i|136|3546|-63166
+Comunidade Indígena Tchucutui|i|136|3750|-62409
+Comunidade Indígena Tokotoni|i|136|3876|-62593
+Comunidade Indígena Wetonia|i|136|3686|-63911
+Comunidade Nova União|i|136|3572|-60941
+Comunidade Palmari|i|79|-4296|-70288
+Comunidade Ribeirinha São Pedro do Norte|i|79|-4295|-70271
+Comunidade Santa Cruz|i|79|-4374|-70240
+Comunidade São João|i|79|-4290|-70160
+Comunidade São João I|i|79|-4334|-70155
+Comunidade Ribeirinha Boa Vista|i|110|-3706|-60502
+Comunidade Indígena Ribeirinha Monte Verde|i|110|-3755|-60552
+Comunidade Bate Papo|i|133|-2729|-65356
+Comunidade Indígena Solimões|i|133|-2940|-65123
+Comunidade Jurupari|i|113|-3082|-64737
+Comunidade Nova Olinda|i|113|-2831|-64703
+Comunidade São João|i|113|-3177|-64596
+Comunidade Tapira|i|113|-3050|-64775
+Comunidade Indígena Menino Deus do Carapanatuba|i|113|-3743|-63957
+Comunidade Nossa Senhora de Fátima - Itapeti|o|5569|-15929|-47399
+Comunidade Roseli Nunes|o|5569|-15574|-47513
+Comunidade Indígena Serra do Padeiro|i|1884|-15068|-39259
+Comunidade Indígena Fazenda Cedro|i|1572|-8267|-38695
+Comunidade Indígena Govi|i|1936|-13948|-44244
+Comunidade Indígena Riachinho|i|1936|-14012|-44401
+Comunidade Indígena Brejo das Meninas|i|684|-8364|-44982
+Comunidade Indígena Gata|i|684|-9157|-45262
+Comunidade Jutaí|i|123|-428|-65062
+Comunidade Wacará|i|123|-281|-65556
+Comunidade de Ilhinha|i|123|-420|-65023
+Comunidade Indígena Perseverança|i|123|-453|-64993
+Comunidade Indígena Ponta Santa Ana|i|123|-532|-65048
+Comunidade Indígena Sitio Parica|i|123|-455|-64739
+Comunidade Indígena Sitio Sacramento|i|123|-425|-64636
+Comunidade Indígena de Conceição|i|128|-2931|-58534
+Comunidade Indígena do Livramento|i|128|-2937|-58560
+Comunidade Nossa Senhora do Livramento|i|128|-2946|-58568
+Comunidade Castanhal|i|142|566|-59151
+Comunidade Indígena Buriti|i|142|668|-59379
+Comunidade Indígena Serra Talhada|i|142|1105|-59701
+Comunidade Sadia 3|i|5252|-15520|-56537
+Comunidade Bom Sossego|i|75|-3406|-68499
+Comunidade Niterói|i|75|-3395|-68454
+Comunidade Indígena Buissu|i|75|-3137|-68131
+Comunidade Indígena Kokama Bom Ramal|i|75|-3387|-68201
+Comunidade Indígena do Ramal do Besouro|i|65|-8206|-72818
+Comunidade Extrema|i|106|-2909|-66081
+Comunidade Indígena Boa Sorte|i|106|-2524|-65458
+Comunidade Indígena Cumaru|i|106|-3754|-66089
+Comunidade Indígena Samaúma|i|106|-2695|-65801
+Comunidade Indígena Beiral|i|143|2003|-61873
+Comunidade Indígena Cachoeira da Fumaça|i|143|2756|-63381
+Comunidade Indígena Heramapi I|i|143|2367|-62960
+Comunidade Indígena Heramapi II|i|143|2368|-63008
+Comunidade Indígena Ixaropi|i|143|2736|-63455
+Comunidade Indígena Konapi|i|143|2336|-63015
+Comunidade Indígena Koripi|i|143|2331|-62923
+Comunidade Indígena Maraxiu|i|143|2737|-63458
+Comunidade Indígena Perakapiu|i|143|2367|-62980
+Comunidade Indígena Porapi Alto Catrimani|i|143|2362|-62946
+Comunidade Indígena Remoripi|i|143|2632|-63142
+Comunidade Indígena Sacolejo|i|143|2029|-61830
+Comunidade Indígena Serrinha|i|143|2017|-61399
+Comunidade Indígena Sikamabi U 2|i|143|2644|-63148
+Comunidade Indígena Sikamabiu 3|i|143|2641|-63150
+Comunidade Indígena Sikamabiu U 1|i|143|2645|-63150
+Comunidade Indígena Tihinaki|i|143|2607|-63190
+Comunidade Indígena Marumare|i|5224|-11271|-53305
+Comunidade São José|i|76|-3676|-61506
+Comunidade Indígena São João 2|i|76|-3653|-61472
+Comunidade Alto Garça|n|5230|-16289|-53585
+Comunidade Indígena Kaxinawa|i|60|-9196|-71950
+Comunidade Indígena Chica Tabulerinho|i|1354|-6775|-35043
+Comunidade Curimatã|i|105|-2058|-66327
+Comunidade Miriti|i|105|-1991|-66017
+Comunidade Indígena Jerusalém|i|105|-1919|-67165
+Comunidade Indígena Ribeirinha Porto Alegria|i|105|-557|-69592
+Comunidade Indígena São Cristovão|i|105|-1865|-67033
+Comunidade Secretaria|l|264|-2664|-54548
+Comunidade do Capivari - Rosário Novo|n|2631|-21202|-44866
+Comunidade Indígena Gengibre|i|4757|-27442|-53604
+Comunidade Travessão Ferreira|n|5212|-14974|-51311
+Comunidade Indígena Engano de Baixo|i|781|-4336|-41577
+Comunidade Indígena Riachão|i|781|-4355|-41567
+Comunidade Indígena Sete Lagoas|i|843|-9133|-45544
+Comunidade Maranata|a|131|-3434|-64739
+Comunidade Ribeirinha Balneário Perequê|l|3478|-23910|-46194
+Comunidade Indígena Capoeira Grande|i|5065|-27665|-52870
+Comunidade Juá|a|1675|-9292|-38166
+Comunidade Juá 3|a|1675|-9287|-38166
+Comunidade Monte Sinai|o|5219|-15517|-56021
+Comunidade Pequizeiro|o|5219|-15716|-56099
+Comunidade Pirapora|o|5219|-15529|-55972
+Comunidade Rio dos Peixes|o|5219|-15391|-55985
+Comunidade Indígena Aldeia|i|714|-7301|-43616
+Comunidade São Pedro|l|151|-1678|-48939
+Comunidade Conceição do Galera|o|16|-8219|-63181
+Comunidade Paulo Leal|o|16|-8911|-64005
+Comunidade Ribeirinha Pombal|o|16|-8222|-63276
+Comunidade Ribeirinha Ressaca|o|16|-8156|-62984
+Comunidade Ribeirinha Tira Fogo|o|16|-8207|-63263
+Comunidade na Estrada Colônia Viçosa|o|16|-8852|-63834
+Comunidade Antônio Olinto|o|2743|-16776|-43829
+Comunidade Cruzeiro do Sul|o|2743|-16852|-43966
+Comunidade Santa Rita|o|2743|-16917|-43871
+Comunidade de Olhos d'Água|o|2743|-16893|-43896
+Comunidade de Pau d'Óleo|o|2743|-16447|-44005
+Comunidade Água Santa|o|2743|-16912|-43851
+Comunidade do Pupuaí|a|90|-5056|-67151
+Comunidade Jesus Me Deu|l|102|-3042|-58587
+Comunidade Ribeirinha Caatinguinha 1|o|1590|-9445|-40688
+Comunidade Ribeirinha Caatinguinha 2|o|1590|-9448|-40683
+Comunidade Ribeirinha Caatinguinha 3|o|1590|-9460|-40667
+Comunidade Ribeirinha Caatinguinha 4|o|1590|-9459|-40672
+Comunidade Ribeirinha Caatinguinha 5|o|1590|-9450|-40703
+Comunidade Ribeirinha Caatinguinha 6|o|1590|-9436|-40698
+Comunidade Rei Davi|l|109|-3272|-60577
+Comunidade Vieira|l|109|-3257|-60667
+Comunidade Beira-Linha|n|2518|-21734|-42451
+Comunidade Ribeirinha Prainha do Maro|o|264|-2891|-55676
+Comunidade Palestina|o|3066|-19469|-47911
+Comunidade Congregação|l|223|-1924|-48737
+Comunidade Pai André|o|5316|-15763|-56147
+Comunidade Praia Grande|o|5316|-15745|-56140
+Comunidade Pumpunha II|a|84|-3725|-61228
+Comunidade Santa Luzia|l|234|-1767|-55832
+Comunidade Arareau|o|5295|-16414|-54570
+Comunidade Cabeceira do Almoço|o|5295|-16318|-54928
+Comunidade Caldeirão|l|101|-3217|-60217
+Comunidade Manairão|l|101|-3095|-60813
+Comunidade São João|l|101|-3021|-60788
+Comunidade Tribuna|o|2600|-19402|-42606
+Comunidade Boa Esperança|a|113|-2487|-64748
+Comunidade Maravilha|l|112|-7888|-61469
+Comunidade Santa Terezinha|l|212|-2211|-56114
+Comunidade Estação Afonso Camargo|o|4046|-25446|-51447
+Comunidade Renascer|a|1872|-14390|-40045
+Comunidade Olho d'Água|o|653|-5297|-43006
+Comunidade Bom Jesus|o|151|-1764|-48952
+Comunidade Nossa Senhora do Bom Remédio|o|151|-1808|-49087
+Comunidade Nossa Senhora do Perpetuo Socorro|o|151|-1790|-49108
+Comunidade Santa Bárbara|o|151|-1768|-48639
+Comunidade Santo Antônio do Palmar|o|151|-1695|-49015
+Comunidade Arara|o|2214|-17542|-39621
+Comunidade Guanabara|l|83|-4407|-69904
+Comunidade Novo São Francisco|l|83|-4398|-69832
+Comunidade Barreiro|o|3928|-23499|-51504
+Comunidade Santo Antônio|o|3164|-18722|-40115
+Comunidade Santo Antônio 2|o|3164|-18720|-40116
+Comunidade Boa União|l|95|-6650|-69642
+Comunidade Fé em Deus|l|121|-1955|-59485
+Comunidade Maringá|o|5381|-17576|-47345
+Comunidade de Nossa Senhora de Nazaré|l|91|-3383|-59733
+Comunidade Sacado|l|90|-4884|-66895
+Comunidade São Jorge|o|5309|-14327|-57959
+Comunidade Betel|o|109|-3520|-60823
+Comunidade Bom Jesus|o|109|-3381|-60719
+Comunidade Menino Deus|o|109|-3560|-60897
+Comunidade Novo Oriente|o|109|-3635|-61228
+Comunidade Rosarinho|o|109|-3223|-60767
+Comunidade Santa Izabel|o|109|-3379|-60688
+Comunidade Barragem da Corsan|o|4753|-27677|-52242
+Comunidade São Francisco do Cazuza|l|107|-3298|-67377
+Comunidade Água Branca|o|473|-7481|-45860
+Comunidade Acapuri de Baixo|l|97|-2676|-66664
+Comunidade Rio Tuna|o|4032|-26004|-53086
+Comunidade Nova Cidade Garimpona|l|5195|-10135|-59484
+Comunidade Chico Preto|o|57|-7940|-72971
+Comunidade Cícero|o|57|-7946|-72943
+Comunidade Macaxeiral|o|57|-7572|-72813
+Comunidade Santa Maria|o|57|-7932|-72917
+Comunidade Simpatia|o|57|-8088|-72775
+Comunidade Três Bocas|o|57|-8216|-72524
+Comunidade Vila Santa Luzia do Pentecostes|o|57|-7528|-72882
+Comunidade João Cruz|l|5356|-18380|-50033
+Comunidade Caramujo|o|5201|-15872|-57783
+Comunidade Clarinópolis|o|5201|-16113|-58328
+Comunidade Porto Limão|o|5201|-16144|-57998
+Comunidade Urucuri Grande|l|94|-3906|-62016
+Comunidade Córrego Cachoeira Alegre|o|2389|-19909|-42212
+Comunidade da Lage|o|2389|-19797|-42069
+Comunidade da Laje|o|2389|-19780|-42106
+Comunidade Ribeirinha Pachiba|o|593|-2580|-45098
+Comunidade Ribeirinha Vila Araujo|l|84|-4284|-61798
+Comunidade Santa Teresinha Antigo Km-21 Estrada União Indústria|o|3262|-22094|-43069
+Comunidade Acapu|o|131|-3605|-64494
+Comunidade Aranatuba|o|131|-3910|-65012
+Comunidade Barreira Branca|o|131|-3904|-65157
+Comunidade Bela Conquista|o|131|-3740|-64112
+Comunidade Bibiana|o|131|-3542|-64366
+Comunidade Cacai/Sacai|o|131|-3634|-64534
+Comunidade Cacautuba|o|131|-4138|-65080
+Comunidade Canama|o|131|-3426|-64808
+Comunidade Feliciana|o|131|-3592|-64478
+Comunidade Genipaua|o|131|-3496|-64454
+Comunidade Macari|o|131|-3330|-64597
+Comunidade Mamuria|o|131|-3573|-64324
+Comunidade Mirini|o|131|-3441|-64507
+Comunidade Miriti|o|131|-3650|-64555
+Comunidade Morada Nova|o|131|-3800|-65060
+Comunidade Moura|o|131|-4447|-65483
+Comunidade Porto Nazaré|o|131|-3652|-64232
+Comunidade Preciosa|o|131|-3790|-65033
+Comunidade Santa Clara|o|131|-3291|-64689
+Comunidade Santa Cruz|o|131|-3298|-64684
+Comunidade Santa Luzia do Boia|o|131|-3803|-64168
+Comunidade Santa Maria|o|131|-3328|-64665
+Comunidade Santa Maria do Boto|o|131|-3827|-65097
+Comunidade Santo Eduardo|o|131|-3616|-64274
+Comunidade Sucuriju|o|131|-3609|-64320
+Comunidade São Francisco do Abiu|o|131|-4342|-65306
+Comunidade Tauary|o|131|-3639|-64961
+Comunidade Tuiuca|o|131|-3441|-64502
+Comunidade Vila Valente|o|131|-3364|-64670
+Comunidade do Lago Mirini|o|131|-3446|-64519
+Comunidade Novo Paraíso|l|130|-5078|-63045
+Comunidade Ribeirinha Pupunha|l|130|-5270|-62912
+Comunidade Açaí Curumum|o|156|-1936|-54682
+Comunidade Bela Vista I|o|156|-1577|-54943
+Comunidade Bela Vista II|o|156|-1580|-55026
+Comunidade Laguinho|o|156|-1965|-54501
+Comunidade Vai Quem Quer|o|156|-1988|-54482
+Comunidade Paraná Pentescoste|l|61|-7521|-72895
+Comunidade Jerusalém|l|132|-2614|-67167
+Comunidade Santa Maria|l|132|-2672|-67430
+Comunidade Padre Roque Zimmermann|o|3981|-24707|-49925
+Comunidade Católica Fé em Deus|o|284|-2127|-48095
+Comunidade Católica Santa Rita|o|284|-2120|-48045
+Comunidade Lago de Coari|o|93|-4127|-63463
+Comunidade Santa Luzia|o|93|-4115|-63433
+Comunidade Nossa Senhora de Aparecida|o|234|-1889|-56146
+Comunidade Outeiro|o|234|-1831|-55803
+Comunidade Ribeirinha Santo Antônio|o|234|-1891|-55934
+Comunidade Santana|o|234|-1540|-56001
+Comunidade São Vicente|o|234|-1510|-56274
+Comunidade de Pescadores do Castanho|o|234|-1586|-55970
+Comunidade Acajatuba|o|101|-3093|-60504
+Comunidade Bela Vista|o|101|-3244|-60179
+Comunidade Bom Jesus 2|o|101|-3212|-59957
+Comunidade Caldeirão 1|o|101|-3211|-60194
+Comunidade Caldeirão 2|o|101|-3214|-60213
+Comunidade Nossa Senhora do Perpétuo Socorro|o|101|-3178|-59932
+Comunidade Santa Luzia 2|o|101|-3225|-59978
+Comunidade Saraca|o|101|-2981|-60604
+Comunidade da Estrada do Caldeirão|o|101|-3258|-60223
+Comunidade da Terra Preta 1|o|101|-2922|-60946
+Comunidade do Ramal Canaã|o|101|-3220|-60127
+Comunidade do Ramal Nova Luiz|o|101|-3144|-60294
+Comunidade do Ramal São José|o|101|-3229|-60137
+Comunidade do Ramal do Caminhoneiro II|o|101|-3222|-60126
+Comunidade do Ramal do Uga Uga|o|101|-3073|-60750
+Comunidade dos Ingleses|o|101|-2971|-60617
+Comunidade Nova Esperança|l|77|-4422|-62214
+Comunidade Capivara|o|1770|-11333|-37376
+Comunidade Araçatuba|o|114|-3481|-57769
+Comunidade Bom Futuro|o|114|-3514|-57653
+Comunidade Bom Jesus|o|114|-3495|-57601
+Comunidade Menino Deus|o|114|-3630|-58228
+Comunidade Monte Sinai|o|114|-3609|-58128
+Comunidade Santa Clara|o|114|-3712|-57413
+Comunidade São Francisco de Assis|o|114|-3495|-57761
+Comunidade São José|o|114|-3413|-57822
+Comunidade São João|o|114|-3427|-57812
+Comunidade São Raimundo do Mutuca|o|114|-3391|-57796
+Comunidade Monte Muriá|o|232|-1654|-55673
+Comunidade de Retireiros Rancho da Família|o|5472|-17779|-48827
+Comunidade Areial I|o|212|-2205|-55918
+Comunidade Areial II|o|212|-2202|-55898
+Comunidade Açaí|o|212|-2424|-56279
+Comunidade Batata|o|212|-2404|-55920
+Comunidade Bela Vista|o|212|-2305|-55912
+Comunidade Betânia|o|212|-2265|-55798
+Comunidade Bom Que Dói|o|212|-2213|-56029
+Comunidade Capitão|o|212|-2390|-56340
+Comunidade Ferrugem I|o|212|-2284|-55840
+Comunidade Ferrugem II|o|212|-2285|-55846
+Comunidade Ilha Valha-me Deus|o|212|-2285|-56356
+Comunidade Ingracia|o|212|-2374|-56339
+Comunidade Jabuti|o|212|-2380|-56024
+Comunidade Jararaca|o|212|-2235|-56059
+Comunidade Jauari|o|212|-2472|-56241
+Comunidade Juruti Açú|o|212|-2391|-56268
+Comunidade Justina|o|212|-2235|-55875
+Comunidade Lago Juruti Miri I|o|212|-2287|-56203
+Comunidade Lago Juruti Miri II|o|212|-2266|-56187
+Comunidade Lago juruti Miri III|o|212|-2254|-56192
+Comunidade Monte Moriá|o|212|-2364|-56219
+Comunidade Nova Aliança|o|212|-2325|-56275
+Comunidade Nova Monte Sinai|o|212|-2342|-56289
+Comunidade Paraíso I|o|212|-2313|-55950
+Comunidade Paraíso II|o|212|-2192|-55938
+Comunidade Pau d'Arco|o|212|-2487|-56284
+Comunidade Pompom|o|212|-2474|-56297
+Comunidade Raifran|o|212|-2332|-56280
+Comunidade Retiro do Irateua|o|212|-2070|-55740
+Comunidade Sabina|o|212|-3006|-56629
+Comunidade Santa Helena|o|212|-2288|-55791
+Comunidade Santa Maria|o|212|-2399|-56397
+Comunidade Santa Maria do Curumucuri|o|212|-2154|-56010
+Comunidade Santo Antônio do Murituba|o|212|-2554|-56446
+Comunidade Seringal|o|212|-2228|-56086
+Comunidade Souza|o|212|-2275|-55772
+Comunidade Surval|o|212|-2403|-56191
+Comunidade São Braz|o|212|-2319|-56147
+Comunidade São Lourenço|o|212|-2338|-56018
+Comunidade São Luiz|o|212|-2168|-55968
+Comunidade São Mateus|o|212|-2409|-56265
+Comunidade São Pedro|o|212|-2249|-56066
+Comunidade Terra Preta|o|212|-2304|-55781
+Comunidade Uxituba|o|212|-2314|-56266
+Comunidade Vila Nova|o|212|-2184|-55961
+Comunidade Ilha da Porteira|o|2956|-15974|-44903
+Comunidade Ribeirinha Casa de Farinha|o|1860|-10742|-42725
+Comunidade Juá 2|o|1675|-9288|-38172
+Comunidade do Canjarana|l|4107|-24225|-52603
+Comunidade de Retireiros Assentamento Bela Vista|o|1852|-11154|-39244
+Comunidade de Nova Vitória|l|4151|-25566|-53441
+Comunidade Cairu|o|108|-7238|-64977
+Comunidade Hermida|o|108|-7627|-66502
+Comunidade Laranjeira|o|108|-7251|-64952
+Comunidade Limeira|o|108|-7721|-66708
+Comunidade Mufua|o|108|-7144|-64632
+Comunidade Porongaba|o|108|-7604|-66318
+Comunidade Pupuri|o|108|-7481|-65340
+Comunidade Vista do Urucurituba|o|108|-7103|-64674
+Comunidade Batinga|o|2930|-19339|-42560
+Comunidade Boa Vista|o|2930|-19341|-42553
+Comunidade Palestina Nova Galileia|l|4364|-26168|-49345
+Comunidade Caiçara Bela Vista|o|3227|-23253|-44631
+Comunidade Periquito|o|71|-8066|-72064
+Comunidade Tauari|o|71|-7922|-71577
+Comunidade Carapina|o|80|-3627|-59189
+Comunidade Nova Criatura|o|80|-3842|-59830
+Comunidade Paracuuba|o|80|-3557|-59193
+Comunidade do Lago do Soares|o|80|-3477|-58970
+Comunidade do Miguel|o|80|-3779|-59137
+Comunidade do Remanso|o|80|-3699|-59110
+Comunidade do Rosarinho 1|o|80|-3660|-59071
+Comunidade Caldeirões|o|2261|-16082|-40789
+Comunidade NSJ|o|2639|-15212|-43824
+Comunidade Amparo Velho|o|86|-9005|-68514
+Comunidade Anajais|o|86|-8761|-67421
+Comunidade Bemposta|o|86|-8766|-67440
+Comunidade Bom Jesus|o|86|-8837|-67378
+Comunidade Cajueiro|o|86|-8790|-67487
+Comunidade Campo Grande|o|86|-9048|-68444
+Comunidade Central São José|o|86|-8973|-67864
+Comunidade Fazenda Paraná|o|86|-9490|-67286
+Comunidade Independência|o|86|-8875|-67585
+Comunidade Iquirema|o|86|-8735|-67239
+Comunidade Iquirema da Estrada do Diassis|o|86|-9042|-68589
+Comunidade Lurdes|o|86|-8791|-67540
+Comunidade Midouro|o|86|-8804|-68744
+Comunidade Novo Amparo|o|86|-9076|-68452
+Comunidade Parisi|o|86|-9048|-68614
+Comunidade Porto Alegre|o|86|-8850|-67700
+Comunidade Porto Alto|o|86|-8746|-68997
+Comunidade Remanso|o|86|-9086|-68343
+Comunidade Santa Amélia|o|86|-9088|-68177
+Comunidade Santa Teca|o|86|-9012|-68486
+Comunidade Santana|o|86|-8805|-67560
+Comunidade Seringal São Salvador|o|86|-8746|-68954
+Comunidade da BR 317 KM 38|o|86|-9004|-67210
+Comunidade do Igarapé Antimari|o|86|-9323|-67870
+Comunidade do Ramal do Loriano|o|86|-9050|-68631
+Comunidade do Rio Acre|o|86|-9465|-67519
+Comunidade do Rio Caeté|o|86|-9048|-68647
+Comunidade do Rio Purus|o|86|-8519|-67404
+Comunidade do Rio Purus 2|o|86|-8542|-67403
+Comunidade do Rio Purus 3|o|86|-9001|-68591
+Comunidade do Rio Purus 4|o|86|-8828|-67624
+Comunidade do Rio Purus 5|o|86|-8835|-67607
+Comunidade São Cosme e Damião|o|3936|-24267|-53659
+Comunidade Rosa Mística|o|230|-7708|-55208
+Comunidade Vazanteira Nova Veneza|o|230|-7169|-55362
+Comunidade Diabete|o|1781|-11063|-37229
+Comunidade Parauase|o|126|-3532|-69337
+Comunidade Curimatã de Baixo|l|105|-2028|-66295
+Comunidade Aparecida|o|87|-3907|-58909
+Comunidade Arara|o|87|-3978|-59325
+Comunidade Barramansa|o|87|-3919|-58794
+Comunidade Bom Jardim|o|87|-5273|-59672
+Comunidade Cumate|o|87|-3944|-58804
+Comunidade Piraicu|o|87|-4401|-59892
+Comunidade Santa Ana|o|87|-4681|-59588
+Comunidade Santa Helena|o|87|-4632|-59563
+Comunidade Javari|o|82|-2829|-57051
+Comunidade Lago Grande Ipiranga|o|82|-2776|-56980
+Comunidade Paraná do Ramos 20|o|82|-2728|-56766
+Comunidade São Tomé do Doce|o|82|-2827|-56871
+Comunidade Vila Rica|o|82|-2820|-57363
+Comunidade Vila Tucumanduba|o|82|-2886|-57048
+Comunidade Beira Rio|o|5270|-10221|-54971
+Comunidade Caiçara Ilha do Maciel|o|4187|-25555|-48408
+Comunidade Severiano|o|4074|-24229|-51598
+Comunidade de Pescadores Porto 55 Goiabeira|o|4039|-24215|-54314
+Comunidade de Pescadores Ponta do Rela|o|513|-1483|-44952
+Comunidade do lago do purupuru 1|o|91|-3382|-59734
+Comunidade Ribeirinha Gauchinho|o|4202|-25523|-53093
+Comunidade Ribeirinha da Balsa|o|4202|-25525|-53095
+Comunidade 1 do Lago de Carauari|o|90|-4900|-66876
+Comunidade Bacaba|o|90|-4507|-66539
+Comunidade Boa Vista|o|90|-5695|-67749
+Comunidade Goiabal|o|90|-5082|-67029
+Comunidade Lago Serrado|o|90|-4738|-66737
+Comunidade Monte Carmelo|o|90|-5735|-67774
+Comunidade Morada Nova|o|90|-5549|-67583
+Comunidade Ouro|o|90|-5635|-67569
+Comunidade São Francisco|o|90|-5697|-67753
+Comunidade São João|o|90|-4535|-66616
+Comunidade Santo Inácio|o|2455|-18628|-47040
+Comunidade dos Pereiras|o|2455|-18550|-47236
+Comunidade das Pedras|o|3057|-18007|-45114
+Comunidade Terapêutica São Francisco de Assis|o|2946|-19987|-45308
+Comunidade Vazanteira Água Branca|o|570|-3577|-45186
+Comunidade Bate Papo|o|97|-2423|-65381
+Comunidade Boiador|o|97|-2501|-65438
+Comunidade Costa da Ilha|o|97|-2476|-65984
+Comunidade Guedes|o|97|-2385|-65478
+Comunidade Jenipapo|o|97|-2596|-66603
+Comunidade Monte Cristo|o|97|-2314|-66279
+Comunidade Monte Orebe|o|97|-2464|-66199
+Comunidade Mororó|o|97|-2525|-66147
+Comunidade Porto Inhuma|o|97|-2280|-66441
+Comunidade Remanso|o|97|-2494|-66064
+Comunidade São Raimundo|o|97|-2505|-65743
+Comunidade Terra Nova|o|97|-2533|-66258
+Comunidade Tupe|o|97|-2514|-65928
+Comunidade do Cordeiro|o|97|-2081|-66340
+Comunidade Pantoja|o|206|-2484|-47661
+Comunidade Nova Era|o|2904|-19452|-47585
+Comunidade Bom Jesus do Lago da Margarida|o|116|-3690|-58360
+Comunidade Filadelfia|o|116|-3637|-58233
+Comunidade Furo do Uixi|o|116|-3677|-58830
+Comunidade Monte Horebe|o|116|-3778|-58825
+Comunidade Monte das Oliveira|o|116|-3704|-58811
+Comunidade Monte das Oliveiras|o|116|-3601|-58279
+Comunidade Nova Canaã|o|116|-3621|-58792
+Comunidade Nova Liberdade Oca|o|116|-3728|-59070
+Comunidade Novo Horizonte|o|116|-3621|-58302
+Comunidade Paquequer Madeira|o|116|-3811|-59043
+Comunidade Pau Rosa 1|o|116|-3594|-58313
+Comunidade Pau Rosa 2|o|116|-3583|-58342
+Comunidade Raimundo|o|116|-3680|-58832
+Comunidade Samaria|o|116|-3878|-58812
+Comunidade Santa Maria|o|116|-3894|-58576
+Comunidade Santa Tereza|o|116|-3746|-58397
+Comunidade Sao Francisco do Lago do Centro|o|116|-3718|-59034
+Comunidade Senhor do Bom Fim|o|116|-3768|-59035
+Comunidade São João|o|116|-3662|-58659
+Comunidade Tumbira Um|o|116|-4010|-58792
+Comunidade Vila Borges|o|116|-3653|-58231
+Comunidade Vila Centenário|o|116|-3752|-58355
+Comunidade Vila Nova|o|116|-3852|-58696
+Comunidade do Bargas|o|116|-3799|-59032
+Comunidade do Guajara|o|116|-3878|-58621
+Comunidade do Igarapé Castanha Açu|o|116|-3683|-58891
+Comunidade do Igarapé do Castanha Mirim|o|116|-3730|-58917
+Comunidade do Lago do Anta|o|116|-3616|-58301
+Comunidade do Lago do Samaúma|o|116|-3730|-58901
+Comunidade do Rio Parana do Uraria|o|116|-3847|-58846
+Comunidade do Sagrado Coração de Jesus|o|116|-3776|-58294
+Comunidade Ribeirinha Igarapé Mato Grosso|o|277|-1516|-49533
+Comunidade Ribeirinha Vila Coqueiro|o|277|-1464|-49629
+Comunidade Ribeirinha Vila São Paulo|o|277|-1500|-49536
+Comunidade Vila Coqueiro II|o|277|-1468|-49601
+Comunidade Bom Jesus|o|85|-3073|-57559
+Comunidade Perpetuo Socorro do Bacabal|o|85|-2887|-57493
+Comunidade Sagrado Coração de Jesus|o|85|-3266|-57994
+Comunidade Sagrado do Ramos|o|85|-3069|-57857
+Comunidade Santa Ana|o|85|-3045|-57635
+Comunidade do Aninga|o|85|-3017|-57479
+Comunidade do Igarapé da Terra Preta|o|85|-3104|-57798
+Comunidade do Marajó|o|85|-3101|-57606
+Comunidade Nova Atlântida|o|3699|-22999|-46295
+Comunidade Taguaruçi do Norte|o|5214|-9238|-60855
+Comunidade São João|o|4297|-24612|-52981
+Comunidade de Pescadores Congos|o|632|-6690|-43732
+Comunidade Aranaí|o|181|-1096|-48667
+Comunidade Ribeirinha Aleixo|o|181|-1122|-48689
+Comunidade Ribeirinha José Joaquim|o|181|-1128|-48702
+Comunidade Ribeirinha Ilha de Aritingui|o|1405|-6817|-34998
+Comunidade Alvorada|o|118|-5257|-60413
+Comunidade Amorim|o|118|-5458|-60409
+Comunidade Bela Vista|o|118|-5256|-60706
+Comunidade Boa Frente|o|118|-5556|-60385
+Comunidade Boas Novas|o|118|-7533|-60692
+Comunidade Capintuba|o|118|-5659|-60322
+Comunidade Cipotuba|o|118|-5802|-60223
+Comunidade Curuai|o|118|-5088|-59857
+Comunidade Estrela do Norte|o|118|-6472|-60056
+Comunidade Igarapé Cararuçu|o|118|-5482|-60370
+Comunidade Igarapé Jacaretinga|o|118|-7573|-60683
+Comunidade Itaperebar|o|118|-5317|-60738
+Comunidade Livramento 1|o|118|-5754|-60570
+Comunidade Livramento 2|o|118|-5295|-60671
+Comunidade Monte Avante|o|118|-5392|-60404
+Comunidade Nova Olinda|o|118|-5504|-60409
+Comunidade Paiucaua|o|118|-5201|-60484
+Comunidade Primor|o|118|-5348|-60571
+Comunidade Prosperança|o|118|-5304|-60388
+Comunidade Realeza|o|118|-5298|-60710
+Comunidade Repartimento|o|118|-5823|-60537
+Comunidade Santa Maria 1|o|118|-5771|-60267
+Comunidade Santa Maria 2|o|118|-5296|-60680
+Comunidade Santa Rosa|o|118|-5285|-60614
+Comunidade Severino|o|118|-5591|-60374
+Comunidade São Pedro|o|118|-5296|-60695
+Comunidade Taciua|o|118|-5532|-60411
+Comunidade Tucunaré|o|118|-5871|-60238
+Comunidade Urua Brazão|o|118|-5307|-60729
+Comunidade Capitão|o|3152|-18352|-40010
+Comunidade Caiçara Pindobal|o|963|-3886|-40874
+Comunidade Buiuçu|o|94|-3910|-62316
+Comunidade Costa do Sucuriju|o|94|-3879|-62122
+Comunidade Flora|o|94|-3458|-62621
+Comunidade Sacambu Grande|o|94|-3910|-62241
+Comunidade Sacambu Pequeno|o|94|-3897|-62169
+Comunidade Urucuzinho|o|94|-3950|-61954
+Comunidade da Estrada Doutor Ozias Monteiro|o|94|-3779|-62030
+Comunidade São Félix|o|2872|-19967|-42234
+Comunidade Buracão|o|2726|-17400|-42287
+Comunidade Coqueiro Campo|o|2726|-17339|-42600
+Comunidade Boa Vista|o|2595|-19528|-41732
+Comunidade Santa Clara|o|2595|-19526|-42148
+Comunidade São Silvestre|o|2595|-19563|-42155
+Comunidade dos Lopes|o|2595|-19608|-42153
+Comunidade Quatro Bocas|o|69|-10054|-67606
+Comunidade Rosa Mística|o|2487|-20635|-42146
+Comunidade Alto Lourenço|o|3061|-17247|-42709
+Comunidade Beaba de Baixo|o|130|-4859|-62871
+Comunidade Bom Intento|o|130|-5454|-63370
+Comunidade Bom Intento 2|o|130|-5584|-63849
+Comunidade Castanheira|o|130|-6033|-63913
+Comunidade Cujubim|o|130|-5902|-63295
+Comunidade Curupati|o|130|-5594|-63314
+Comunidade Floresta|o|130|-5706|-64412
+Comunidade Guajara|o|130|-5494|-63374
+Comunidade Itatuba|o|130|-5684|-63412
+Comunidade Jatuarana|o|130|-5759|-63603
+Comunidade Jiboia|o|130|-5695|-63309
+Comunidade Maguarizinho|o|130|-5659|-63858
+Comunidade Mapixi|o|130|-5690|-64040
+Comunidade Mapixi 2|o|130|-5697|-64046
+Comunidade Monte Muriá|o|130|-5884|-64936
+Comunidade Nova Olinda|o|130|-5583|-64337
+Comunidade Novo Santana|o|130|-5124|-62981
+Comunidade Novo Supia|o|130|-4939|-62743
+Comunidade Ponta do Paiol|o|130|-5768|-63689
+Comunidade Porto Artur|o|130|-5731|-63652
+Comunidade Primavera|o|130|-6089|-63427
+Comunidade Sucutiri|o|130|-5608|-63650
+Comunidade São Salvador|o|130|-5620|-63814
+Comunidade Tapauazinho|o|130|-5704|-64357
+Comunidade Toaria|o|130|-5501|-63986
+Comunidade Trevo|o|130|-6228|-63387
+Comunidade Turiacu|o|130|-5014|-62998
+Comunidade Vista Alegre|o|130|-5749|-63216
+Comunidade do Lago do Jari|o|130|-5264|-62632
+Comunidade do Lago do Macuna|o|130|-5476|-64064
+Comunidade do Rio Purus|o|130|-4873|-62706
+Comunidade do Rio Purus 2|o|130|-4881|-62703
+Comunidade linha|o|130|-5736|-63311
+Comunidade Boa Vista|o|61|-7416|-73184
+Comunidade Igarapé Socó|o|61|-7386|-73145
+Comunidade São Salvador|o|61|-7418|-73225
+Comunidade Lagoa|o|2722|-16337|-41467
+Comunidade Ajuricaba|o|120|-7623|-66623
+Comunidade Santo Elias|o|120|-8375|-67362
+Comunidade Alemã|o|283|-2072|-56529
+Comunidade Água Verde|o|283|-2081|-56555
+Comunidade Araipá|o|164|-3991|-55567
+Comunidade Bom Jesus|o|164|-4061|-55382
+Comunidade Cristalino 2|o|164|-3896|-55771
+Comunidade Itapuama|o|164|-3359|-55212
+Comunidade Jaguarão|o|164|-3861|-55776
+Comunidade Ribeirinha Monte Carmelo|o|164|-3426|-56442
+Comunidade São Francisco das Chagas|o|164|-3773|-55374
+Comunidade São Manoel|o|164|-3893|-56039
+Comunidade Trairinha|o|164|-3866|-55641
+Comunidade do Cupu|o|164|-3967|-55531
+Comunidade Bom Sossego|o|170|-2981|-54914
+Comunidade Nova Aliança|o|170|-2698|-54885
+Comunidade Ribeirinha Prainha I|o|170|-3129|-55133
+Comunidade Ribeirinha Prainha II|o|170|-3224|-55161
+Comunidade São Benedito|o|170|-3025|-54880
+Comunidade de Aramanaí|o|170|-2699|-54998
+Comunidade do Cajutuba|o|170|-2684|-54999
+Comunidade do São Pedro|o|170|-2739|-54899
+Comunidade do Junco|u|2573|-19110|-49824
+Comunidade Vazante Vila do Bonito|o|3073|-16115|-45545
+Comunidade Capoeiras|o|2392|-17411|-40823
+Comunidade do Taquan|o|4289|-25810|-49080
+Comunidade Açuã|o|89|-7476|-64068
+Comunidade Projeto Portal|l|5126|-19896|-55157
+Comunidade Zigurats|u|5126|-19925|-55172
+Comunidade Belfort|o|63|-9191|-72712
+Comunidade Boa Vista|o|63|-8829|-72813
+Comunidade Novo Horizonte|o|63|-8941|-72577
+Comunidade São Salvador|o|63|-8976|-72748
+Comunidade de Fazenda|o|2210|-13606|-42476
+Comunidade da Reta (Cabeceira das Pérolas)|o|2954|-19967|-42940
+Comunidade Vargem Grande|o|2608|-14994|-44345
+Comunidade Entre Rios|o|5491|-17308|-48198
+Comunidade AC-40|o|64|-10331|-67526
+Comunidade do Km 14|o|64|-10199|-67165
+Comunidade do Peão|o|2917|-19220|-47595
+Comunidade Pequizeiro|o|5302|-15750|-56025
+Comunidade Santo Antônio|o|4112|-25805|-52171
+Comunidade Paraisópolis|o|1723|-10347|-36325
+Comunidade Cachoeira|o|79|-4488|-70283
+Comunidade Itacoai|o|79|-4364|-70215
+Comunidade Cainagua|o|110|-3474|-60525
+Comunidade do Furo Bacabal|o|110|-3426|-60467
+Comunidade Caburini|o|113|-3159|-64776
+Comunidade Filadélfia|o|113|-3235|-64449
+Comunidade Santa Tereza|o|113|-3150|-64601
+Comunidade Silêncio|o|67|-7857|-72957
+Comunidade São Pedro|o|67|-7863|-72994
+Comunidade Baixada|o|2268|-20049|-43223
+Comunidade Vereda|o|5538|-14284|-47365
+Comunidade Reta do Onça|o|3046|-19276|-42066
+Comunidade Nova Vista|o|194|-1913|-55167
+Comunidade Abacabeira|o|88|-2830|-61902
+Comunidade Bararua|o|88|-3206|-61491
+Comunidade Bararua II|o|88|-3168|-61494
+Comunidade Cachoeira|o|88|-3045|-61556
+Comunidade Palestina|o|88|-3431|-61357
+Comunidade Roca|o|88|-2875|-61847
+Comunidade do Rio Bararuá 1|o|88|-3133|-61486
+Comunidade Cumarú|o|52|-9806|-66983
+Comunidade Santo Antônio|o|3977|-25493|-53570
+Comunidade dos Bento|o|2326|-19889|-42327
+Comunidade São José|o|4141|-24497|-53347
+Comunidade Sede Ireno Alves dos Santos|o|4218|-25436|-52589
+Comunidade Carriel|o|4296|-24952|-51418
+Comunidade Luz Divina|o|55|-9744|-68091
+Comunidade Rio da Prata|o|3158|-20066|-40539
+Comunidade Baltazar|o|1880|-13045|-39797
+Comunidade Geb Geb|o|1880|-13162|-39825
+Comunidade Tanjante|o|1880|-13117|-39841
+Comunidade Parado|o|2575|-19453|-42189
+Comunidade dos Quinquins|o|2575|-19462|-42255
+Comunidade Pitangua|o|937|-4691|-39295
+Comunidade Esquina Gaúcha|o|4067|-25101|-54387
+Comunidade Saltinho|o|4014|-23817|-52360
+Comunidade Caetana|o|2249|-17875|-42426
+Comunidade do Sepa|o|2249|-18009|-42333
+Comunidade Coqueiro|o|3064|-16361|-44853
+Comunidade Luz Figueira (Trigueirinhos)|o|2394|-21399|-45222
+Comunidade Engenho Velho|o|5252|-15773|-56144
+Comunidade Valo Verde|o|5252|-15804|-56126
+Comunidade Esperança|o|65|-8614|-72723
+Comunidade Formigueiro|o|65|-8236|-72956
+Comunidade Foz do Natal|o|65|-8341|-72735
+Comunidade do Besouro|o|65|-8184|-72798
+Comunidade Cateto|o|4223|-24641|-52366
+Comunidade Santa Rita|o|3985|-25178|-53917
+Comunidade de Alto Santa Maria|o|3106|-20935|-41117
+Comunidade Merquilândia|o|2635|-16412|-40204
+Comunidade Itaguajé|o|4088|-24311|-53430
+Comunidade São Gabriel|o|56|-10671|-67780
+Fazenda Comunitária|o|1054|-3633|-39240
+Comunidade Ribeirinha Boca do Campo|o|603|-3307|-43989
+Comunidade do Córrego do Fundão|o|2920|-19461|-42951
+Comunidade da Mangueira|o|2817|-15615|-44424
+Comunidade Ipanema|o|2605|-18462|-41198
+Comunidade Mato Grosso 1|o|76|-3606|-61689
+Comunidade Mato Grosso 2|o|76|-3613|-61680
+Comunidade Linha Siqueira|o|4414|-27159|-52738
+Comunidade Estevão|o|1021|-4641|-38091
+Comunidade São João Batista|o|2401|-19722|-50643
+Comunidade Canavial|o|105|-1670|-66207
+Comunidade Cardoso|o|105|-1690|-66097
+Comunidade de Saracura|o|105|-1769|-66749
+Comunidade de Jacu|o|2420|-17109|-42367
+Comunidade Fazenda Santana|o|2276|-19597|-42848
+Comunidade Vila Carvalho|o|2276|-19605|-42843
+Comunidade do Incha|o|198|-1965|-56779
+Comunidade do Mabaia|o|198|-1995|-56742
+Comunidade Pompeu|o|2248|-18982|-42575
+Comunidade Cerradinho|o|4291|-23812|-49889
+Comunidade Matão|o|4291|-23882|-50042
+Comunidade de Pau Preto|o|2644|-16009|-44291
+Comunidade Vertente da Água Branca|o|5534|-16500|-49291
+Comunidade Passo da Felicidade|o|4576|-27121|-51087
+Comunidade Rural da Várzea|o|2566|-21327|-42944
+Comunidade Morato|o|4047|-25194|-48303
+Comunidade dos Miguel|o|2590|-19552|-41989
+Comunidade Harmonia|o|3008|-21724|-44954
+Comunidade de Ilhéus Água Amarela de Baixo|o|3927|-25890|-50185
+Comunidade Pacu|o|2596|-19458|-44521
+Comunidade dos Quartéis|o|2596|-19430|-44496
+Comunidade Divino Espírito Santo|o|3000|-19516|-41967
+Comunidade Sussuarana|o|2689|-16183|-44590
+Comunidade São Roberto|o|2499|-21285|-42800
+Comunidade Córrego dos Hilários|o|2416|-18794|-41273
+Comunidade Belmiro|o|2953|-19509|-42028
+Comunidade da Ferrugem|o|2953|-19503|-42053
+Comunidade Anastácia|o|2806|-21188|-42311
+Comunidade Andorinha|o|2975|-18783|-41101
+Comunidade Córrego São Domingos|o|2975|-18765|-41083
+Comunidade Vila Mirtis|o|2975|-18768|-41096
+Comunidade Criola|o|4676|-27680|-52689
+Comunidade Campo Limpo|o|5182|-15142|-56341
+Comunidade Brejão|o|2292|-17872|-42607
+Comunidade dos César|o|2741|-16904|-41276
+Comunidade Córrego Grande|o|2338|-19030|-42700
+Comunidade Rio Branco|o|2343|-19367|-42300
+Comunidade Mangueira|o|5498|-16692|-50154
+Comunidade de Fátima (Curuto)|o|2658|-16900|-42554
+Comunidade do Jacu|o|2471|-19015|-46670
+Comunidade Dona Zilá|o|2827|-18362|-41588
+Comunidade Águas Termais|o|4278|-25670|-52706
+Comunidade do Augustinho|o|2987|-18470|-41416
+Comunidade do Piche|o|2987|-18293|-41327
+Comunidade dos Crispins|o|2987|-18495|-41409
+Comunidade dos Fernandes|o|2987|-18456|-41374
+Comunidade dos Gomes|o|2987|-18478|-41418
+Comunidade dos Guarins|o|2987|-18515|-41393
+Comunidade dos Procópios|o|2987|-18346|-41414
+Comunidade dos Querubins|o|2987|-18501|-41379
+Comunidade dos Virgílios|o|2987|-18387|-41346
+Comunidade Água Santa (Bom Jesus da Floresta)|o|2999|-21006|-42607
+Comunidade Cocal|o|2670|-16967|-44679
+Comunidade Barreirinho|o|5279|-15469|-57315
+Comunidade Sete Barreiro|o|5279|-15434|-57191
+Comunidade do Rodo|o|2761|-18507|-41039
+Comunidade do Souto|o|2761|-18485|-41161
+Comunidade Águas Claras|o|5225|-15482|-58601
+Comunidade Mato Grande|o|4871|-28321|-51219
+Comunidade Sítio|o|824|-7950|-42265
+Comunidade Califórnia|o|3014|-20104|-42777
+Comunidade Águas Claras|o|5231|-15485|-58599

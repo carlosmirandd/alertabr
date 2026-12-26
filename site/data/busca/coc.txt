@@ -1,0 +1,168 @@
+Cocó|b|949|-3749|-38480|23005
+Cocaia|b|3479|-23440|-46521|25426
+Cocotá|b|3242|-22804|-43181|5021
+Alto Do Cocar|b|1590|-9374|-40533|4420
+Cocal|b|3173|-20359|-40307|4025
+Cocão|b|5090|-30060|-51053|3139
+Cocobó|b|967|-6371|-39303|2329
+Dos Cocos|b|883|-4595|-42836|2423
+Cocaia|b|3499|-23812|-45355|492
+Côco Verde|b|990|-6531|-39533|221
+Morro do Coco|d|3191|-21377|-41348
+Cococi|d|1025|-6426|-40487
+Cocais|d|2302|-19859|-43457
+Cocaú|d|1599|-8640|-35269
+Cocaes|d|3837|-23700|-47738
+Coco|d|2732|-20305|-44014
+Cocão|p|2176|-13016|-39150
+Coco|p|593|-2693|-45136
+Cocho de Fora|p|2034|-11204|-40482
+Alto do Coco|p|533|-5435|-45823
+Cocal|p|476|-2968|-43201
+Da Cocaia|n|3811|-23780|-46499
+Cocal|p|659|-3034|-42499
+Cocho do Malheiro|p|2194|-12441|-41642
+Cocal|p|510|-5862|-44574
+Cocalinho|p|666|-3191|-45649
+Alto do Coco|p|656|-5167|-44688
+Cocuera|n|3610|-23590|-46146
+Cocal|p|513|-1803|-44713
+Cocal dos Cabritos|p|466|-4677|-45953
+Lagoa do Cocal|p|466|-5079|-45917
+Cocal|p|535|-2917|-43540
+Coceira|p|615|-3388|-42935
+Cocos|p|914|-4298|-38676
+Cocal|p|531|-2011|-45879
+Cocos|p|567|-6126|-44479
+Cocalzinho|p|620|-3345|-43604
+Lagoa do Coco|p|544|-5199|-45683
+Centro Coco|p|523|-5469|-43956
+Vila do Coco|p|293|-3120|-52132
+Cocal|p|618|-2950|-43171
+Cocão|p|1564|-8697|-35965
+Cocos|p|1857|-12724|-44560
+Lagoa do Coco|p|540|-5048|-45349
+Cocal|p|604|-2967|-43207
+Cocal|p|1882|-12210|-42279
+Cocal|p|796|-5678|-42640
+Sítio do Cocal|p|796|-5668|-42621
+Cocanha|n|3387|-23573|-45322
+Cocos|p|762|-6823|-41891
+Cocalzinho / Cokal|i|239|-2507|-46437
+Cocal|q|593|-2678|-45189
+Cocais|n|3492|-23669|-47328
+Cocos|p|479|-6904|-44449
+Cocal Grande / Cachoeirinha / Karape / Ka A Pora|i|533|-5878|-45975
+Cocalinho|i|533|-5892|-45983
+Cocal Grande|p|371|-5873|-47475
+Cocalinho|p|724|-4541|-41999
+Cocos|p|955|-6882|-39203
+Cocal|p|790|-6986|-43984
+Cochos / Sumidouro|q|2642|-15475|-44371
+Cocalândia|p|390|-7224|-48621
+Cochico|n|3377|-22703|-45559
+Cocameira|i|71|-8370|-71269
+Cocal|q|611|-2331|-45359
+Cocal Serrano do Maranhão|q|611|-2057|-45180
+Cocalino|i|460|-4877|-46088
+Cocalino Dois|i|460|-4872|-46089
+Cocatu|i|460|-5259|-46736
+Cocuaçú|i|59|-9614|-71416
+Cocalinho|q|582|-5630|-43408
+Cochi|q|3116|-18583|-39844
+Cocalinho|i|466|-5209|-46212
+Lagoa Cocalinho|i|466|-5196|-46205
+Cocão|n|2242|-13602|-39608
+Cocal Grande|i|445|-6364|-47531
+Coco Ema|q|453|-2397|-44410
+Cocal|q|602|-2548|-45411
+Cocal|i|544|-5282|-45698
+Cocalin Pyahwh|i|544|-5447|-45600
+Cocal|i|1691|-9047|-35710
+Coco do Malhado|q|492|-3251|-43963
+Recanto dos Cocais|i|571|-5920|-46933
+Cocalino|i|444|-9492|-48325
+Cocalinho|q|425|-7100|-48705
+Cocalinho|q|319|-6940|-48651
+Cococi / Bonifácio|a|1062|-6300|-40452
+Cocalinho|q|390|-7000|-48668
+Cocalinho da Mata|a|666|-3289|-45750
+Cocalinho|i|339|-6036|-47857
+Cocau Grande|a|1632|-8789|-35313
+Fazenda Cocal|o|2848|-21869|-46656
+Cocal|o|508|-4264|-43532
+Cocalim|a|444|-9803|-48123
+Cocais|o|2456|-19379|-42718
+Centro dos Cocos|o|469|-4273|-44510
+Cocão|o|475|-5039|-44938
+Cocho de Dentro|o|2034|-11175|-40477
+Cocalinho|o|506|-3733|-43232
+Sítio Coco|o|1289|-6986|-38586
+Sítio Cocos|o|1485|-8204|-35778
+Cococa|o|1062|-6285|-40416
+Cocal|o|954|-3267|-41165
+Cocalzinho|o|1051|-4013|-40923
+Cocalzinho de Dentro|o|1051|-4002|-40934
+Sítio Cocalzinho|o|1051|-3990|-40933
+Sítio Cocalzinho I|o|1051|-3989|-40939
+Fazenda Cocaes|o|3786|-22842|-49502
+Cocos|o|2243|-10688|-42634
+Coco Fundo|o|599|-5323|-44467
+Recanto do Cocal|o|599|-5352|-44475
+Cocal|l|600|-3123|-44126
+Cocal das Montanhas|o|745|-3790|-42111
+Cocais|o|2271|-22069|-46636
+Coco Grande|o|510|-6062|-44196
+Cocho|o|2198|-10361|-41928
+Cocos|o|2854|-15566|-42862
+Cocalinho|o|587|-4615|-44632
+Cocolândia|o|5435|-16328|-51357
+Coceira|o|656|-5813|-44912
+Cocais da Estrela|u|2276|-19446|-42848
+Cocal IV|o|660|-3234|-43294
+Coceira|l|566|-3389|-42925
+Cocal|o|564|-5209|-43395
+Cococi I|o|1025|-6344|-40633
+Cocal|o|582|-5633|-43577
+Coco|o|582|-5751|-43346
+Coco do Rodrigo|o|582|-5655|-43623
+Coco dos Cardoso|o|582|-5755|-43355
+Coco|o|1999|-12070|-38675
+Cocalinho|o|723|-3362|-41445
+Cochos|o|2744|-22392|-46504
+Cocalinho|o|588|-2757|-45427
+Cocho|o|2124|-12949|-41862
+Coco Verde|o|1583|-8087|-39414
+Lagoa do Coco|o|517|-4958|-44984
+Cocal|o|930|-4158|-41083
+Coco Nanico|o|583|-6040|-43745
+Côco dos Amancios|o|836|-6246|-42650
+Coco Virgem|o|631|-4973|-43601
+Cocal|o|505|-2469|-46405
+Vila Coco|o|1030|-6046|-38473
+Cocuruto|o|2511|-20713|-43969
+Cocs|o|772|-3589|-42216
+Sítio Cocal|o|953|-4002|-40804
+Sítio Cocal I|o|953|-3999|-40799
+Cocal|o|1857|-12460|-44663
+Cocal|o|2241|-11733|-44105
+Cocais de Cima|o|2894|-18170|-43002
+Cocais do Meio|o|2894|-18210|-42965
+Coco|o|1882|-12093|-42238
+Cocorobo|o|2665|-21234|-46597
+Cocalinho|o|551|-6048|-43499
+Cocho d'Água|o|2882|-20126|-43766
+Cocal Grande|o|649|-6470|-44231
+Cocalinho|o|801|-3416|-42063
+Cocuruto|o|3002|-20225|-45038
+Cocalinho|o|487|-4453|-45753
+Cocalinho|o|566|-3626|-42640
+Cocalzinho|o|477|-3109|-43438
+Cocal|o|2048|-13465|-41531
+Coco Grande|o|610|-5512|-44677
+Coculo|o|1864|-14053|-39534
+Sítio Cocão|o|959|-4213|-38964
+Cocos|o|1053|-5267|-38291
+Cocalinho|o|773|-3548|-42420
+Comunidade Cocal|o|2670|-16967|-44679
+Lagoa do Coco|o|848|-6034|-42683

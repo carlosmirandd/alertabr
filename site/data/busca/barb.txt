@@ -1,0 +1,141 @@
+Barbosa Lage|b|2663|-21718|-43407|15119
+Barbalho|b|2162|-12965|-38500|7195
+Santa Bárbara|b|3222|-22879|-43049|6609
+Santa Barbara|b|3113|-20354|-40393|5354
+Santa Bárbara|b|4385|-28687|-49383|4314
+Santa Bárbara|b|16|-8767|-63897|895
+Jardim Santa Bárbara|b|3434|-23642|-46827|1033
+Santa Barbara|b|4329|-28958|-49518|1180
+Barbado|b|5219|-15623|-56077|456
+Barbacena|b|4452|-28432|-48790|1126
+Barbados|b|3115|-19522|-40581|751
+Barbosa Lima|b|3237|-22468|-44453|641
+Santa Bárbara|b|4629|-30080|-51732|1314
+Barbosa|b|633|-2562|-44057|475
+Santa Bárbara|b|3525|-22449|-46839|574
+Santa Bárbara|b|4671|-30849|-51793|511
+Santa Bárbara|b|3234|-22409|-44254|736
+Santa Bárbara|b|4730|-28629|-53584|428
+Santa Bárbara|b|4333|-26978|-49368|810
+Santa Bárbara|b|4455|-28392|-49406|358
+Santa Bárbara|b|4956|-27772|-52812|398
+Barbará|b|3182|-22546|-44149|98
+Barbosa Lessa|b|4925|-31437|-53091|111
+Santa Bárbara|d|4074|-24310|-51575
+Santa Bárbara|d|4664|-30506|-53642
+Santa Bárbara|d|4748|-30433|-52488
+Barbada|d|937|-4648|-39077
+Santa Bárbara do Sapucaí|d|2840|-22365|-45557
+Santa Bárbara de Miradouro|d|2729|-20814|-42362
+Santa Bárbara|d|5020|-29080|-51714
+Barbosa|p|1852|-11132|-39071
+Santa Bárbara|p|5449|-15616|-49511
+Santa Bárbara|p|657|-1445|-45426
+Santa Bárbara|p|616|-3237|-44284
+Barbosa|p|1681|-9755|-36787
+Barbosilândia|p|5514|-14285|-46277
+Barbado|p|2160|-12151|-40929
+Santa Bárbara|p|2769|-17513|-42123
+Barbosa|p|4277|-23750|-49831
+Santa Bárbara|p|896|-3560|-40523
+Lagoa da Barbada|p|1021|-4698|-38006
+Santa Bárbara (Porfírios)|p|2412|-17366|-41565
+Barbosa|q|2641|-15779|-43323
+Santa Bárbara|q|153|-1553|-48362
+Santa Bárbara|q|662|-3102|-45214
+Fazenda Santa Bárbara|q|616|-3269|-44258
+Vila Barbacena Walter Mecher|n|3715|-20957|-48118
+dos Barbosas|q|1392|-6766|-37789
+Santa Bárbara|q|5507|-15846|-48945
+Santa Bárbara|a|934|-3832|-38900
+Santa Bárbara II|n|568|-3580|-44562
+Santa Bárbara|q|5419|-15927|-50142
+Santa Bárbara|q|496|-1438|-45648
+Santa Bárbara 1|q|643|-2884|-44834
+Santa Bárbara 2|q|643|-2887|-44842
+Santa Bárbara|q|643|-2885|-44834
+Santa Bárbara|q|453|-2457|-44535
+Santa Bárbara|q|2903|-18800|-43127
+Santa Bárbara|i|123|-541|-65058
+da Vila Barbosa|i|128|-2964|-58482
+Vila Nova Barbechó|i|5278|-16269|-59160
+Sítio Barbosa|n|3632|-20687|-50034
+Barbatão|l|1509|-8209|-35940
+Condomínio Santa Bárbara|n|3549|-23324|-45725
+Santa Bárbara|n|3549|-23323|-45733
+Santa Bárbara Tapanhão|n|3549|-23316|-45727
+Barbada|a|1007|-4940|-38442
+Santa Bárbara|o|3191|-21333|-41474
+Santa Bárbara|o|2743|-16820|-43933
+Barbatão 2|o|1509|-8201|-35940
+Barbatão 3|o|1509|-8203|-35936
+Barbatão 4|o|1509|-8208|-35932
+Santa Bárbara|o|3266|-22637|-44087
+Fazenda Santa Bárbara|o|3813|-22092|-47975
+Santa Barbara II|a|982|-5594|-38833
+Santa Bárbara II (Alegre)|a|982|-5589|-38849
+Barbaco I|a|1255|-6522|-35824
+Barbaco II|a|1255|-6512|-35817
+Vila Barbosa|o|1057|-3901|-40014
+Comunidade Santa Bárbara|o|151|-1768|-48639
+Santa Bárbara (Anajá)|a|329|-5677|-47772
+Santa Bárbara|l|4159|-25601|-50025
+Barbosa|o|2304|-21332|-43671
+Barbosa|o|2680|-21232|-45045
+Santa Bárbara|o|4032|-26099|-53117
+Barbosa|o|1039|-5007|-38870
+Bárbaras|o|2259|-21478|-45882
+Barbada I|o|1007|-5197|-38556
+Barbada II|o|1007|-5192|-38555
+Santa Bárbara|o|1074|-3633|-41077
+Barbatana|o|1065|-3351|-39388
+Barbatana I|o|1065|-3348|-39394
+Santa Bárbara|o|673|-4925|-42567
+Barbosa|o|2060|-13901|-41848
+Bairro Santa Bárbara|o|3532|-23982|-49412
+Vila Barbosa|l|764|-7378|-41466
+Vila Santa Bárbara|o|486|-3630|-42827
+Barba de Bode|o|785|-3035|-41561
+Barbaquá|l|4353|-27691|-49477
+Sítio Barbosa|o|1584|-8068|-35607
+Santa Bárbara|o|2904|-20164|-47175
+Santa Barbara|o|3405|-22458|-47338
+Santa Bárbara (Piolho)|o|5356|-18117|-50024
+Sítio Barbalho 1|o|1615|-8815|-36438
+Sítio Barbalho 2|o|1615|-8819|-36434
+Sítio Barbalho 3|o|1615|-8805|-36443
+Sítio Barbalho 4|o|1615|-8811|-36441
+Barbosa|o|2182|-12755|-39112
+Santa Bárbara|o|3748|-24210|-48666
+Barbada|o|1063|-3991|-39629
+Santa Bárbara ou Alto da Torre|o|2876|-19361|-41292
+Santa Bárbara|o|2407|-20558|-46808
+Barbaco III|o|1255|-6517|-35802
+Vila Barbosa I|o|194|-2099|-55110
+Vila Barbosa II|o|194|-2102|-55116
+Barbosa|o|2903|-18718|-42999
+Santa Bárbara|o|2562|-20817|-45820
+Santa Bárbara|o|3193|-21562|-41422
+Santa Barbara|o|1880|-13162|-39834
+Santa Bárbara I|o|4325|-27516|-48812
+Santa Bárbara II|o|4325|-27498|-48818
+Barbada|o|964|-4932|-38439
+Barbada II|o|964|-4924|-38441
+Barbadinha|o|964|-4928|-38532
+Barbadinha I|o|964|-4916|-38524
+Barbosa|o|2438|-22477|-45859
+Santa Barbara|o|2095|-12359|-43479
+Condomínio Santa Bárbara|o|5487|-16344|-49294
+Barbada|o|1021|-4692|-38005
+Barbada I|o|1021|-4698|-38002
+Barbados|o|4047|-25382|-48225
+Barbosa|o|1801|-11210|-37611
+Santa Bárbara|o|4953|-27439|-53150
+Loteamento Santa Barbara|o|5523|-16553|-49682
+Barbosa|o|2661|-19666|-43581
+Sítio Barbosa|o|1247|-7651|-35988
+Barbalhos|o|2556|-18832|-42503
+Santa Bárbara|o|4951|-29681|-50398
+Barbeiro|o|2269|-18764|-43411
+Fazenda Santa Bárbara|o|5396|-17309|-49355
+Santa Bárbara|o|4478|-28765|-49701

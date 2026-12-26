@@ -1,0 +1,30 @@
+Afogados|b|1596|-8078|-34911|31457
+Santo Afonso|b|4892|-29728|-51114|21920
+Afonso Pena|b|4261|-25510|-49191|13727
+Aflitos|b|1596|-8040|-34896|4990
+Afonso Maranguape|b|1064|-3710|-40968|3453
+Santo Afonso|b|2315|-19906|-44287|1514
+Santo Afonso|b|3056|-21717|-45267|2656
+Jardim Afonso Celso|b|935|-6595|-39068|652
+Afrânio Amaral|b|2805|-18963|-46984|187
+AF|b|3345|-23289|-47697|121
+Conjunto Afonso Veim|b|851|-5937|-42115|147
+Afligidos|d|2185|-12492|-38860
+Afonso Rodrigues|d|5006|-28186|-54987
+Afrânio Peixoto|d|2058|-12289|-41418
+Afonso Arinos|d|3190|-22013|-43333
+Santo Afonso|p|151|-1628|-48913
+Afranto|q|1590|-9417|-40541
+Afoga|p|461|-3127|-44559
+Santo Afonso|p|3137|-19733|-40374
+África|q|151|-1728|-48600
+África|i|5309|-14363|-58282
+Afeto|i|1588|-8323|-36708
+Centro do Afileno|p|642|-5022|-45035
+Afuá|i|154|-440|-50519
+Afukuri|i|5282|-12514|-53003
+Vila África|q|2179|-11475|-39582
+Lagoa dos Afonsinhos|o|882|-5167|-42635
+Afranio Fonseca Freitas|o|2239|-15253|-40936
+Afonsos|o|2857|-22157|-45936
+Afonsos|o|2356|-20663|-45234

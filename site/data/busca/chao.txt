@@ -1,0 +1,6 @@
+Chão Preto|i|5202|-14549|-53231
+Chão Duro|o|1065|-3321|-39356
+Chão Duro I|o|1065|-3320|-39360
+Chão Duro II|o|1065|-3320|-39360
+Chão Duro|o|573|-3463|-43829
+Fazenda Chão de Estrelas - Campo da Paz|o|5406|-15512|-50335

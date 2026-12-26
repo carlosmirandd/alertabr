@@ -1,0 +1,177 @@
+Sítio Cercado|b|4005|-25544|-49267|102293
+da Cerâmica|b|3224|-22734|-43476|20049
+Cerâmica|b|3812|-23626|-46575|11816
+Cerradinho|b|3543|-21277|-48324|8798
+Cerâmica|b|2663|-21739|-43386|3539
+Cerrado|b|2804|-18577|-46530|3652
+Cerâmica|b|4753|-27654|-52283|3591
+Cerrito|b|4970|-29707|-53788|2206
+Cerrado|b|5244|-13092|-55909|2253
+Cereja|b|174|-1055|-46770|1923
+Cerqueira Lima|b|2626|-20078|-44584|2044
+Cercado Grande|b|3434|-23646|-46849|1243
+Cervejaria|b|5128|-18998|-57664|1735
+Ceramarte|b|4530|-26262|-49528|2356
+Cerrinho Dois Umbús|b|4819|-29118|-56566|1415
+Cerro Negro|b|4440|-27481|-49572|1011
+Cerro do Estado|b|4690|-31781|-52515|800
+Cerâmica|b|72|-10661|-68495|749
+Cerâmica|b|967|-6364|-39281|383
+Cerejo|b|5108|-22158|-53760|686
+Cerâmica|b|5135|-23783|-54294|500
+Cerutti|b|4966|-28377|-53256|378
+Cerro Azul|b|4984|-27835|-53769|217
+Cerrado|b|2470|-20396|-44333|293
+Cerro do Depósito|b|4974|-30877|-55528|101
+Cerro da Fumaça|b|4925|-31408|-53110|111
+Cerâmica Prata|b|4290|-24765|-53757|14
+Cerrito|b|4628|-31400|-52377|20
+Cercadinho|d|2239|-15446|-41071
+Cerrito Alegre|d|4916|-31556|-52358
+Ceraíma|d|1969|-14235|-42770
+Cerro do Ouro|d|4991|-30579|-54049
+Cerro do Martins|d|4664|-30905|-53429
+Cerro Partido|d|4748|-30561|-52576
+Cerrito do Ouro|d|5018|-30373|-53665
+Cerro do Roque|d|4663|-30317|-52083
+Cervo|d|2332|-22186|-46239
+Cerro Claro|d|5016|-29537|-54143
+Cerro Alto|d|5074|-27775|-54559
+Cerro Azul|d|4492|-26377|-53347
+Cerro Azul|d|5001|-27727|-51544
+Cerro Chato|d|4755|-31931|-53344
+Cerradinho|d|2372|-21071|-45179
+Cerro Preto|d|5070|-29128|-52865
+Cercado|d|3071|-16280|-46270
+Cerro do Baú|d|4913|-31905|-53608
+Cerâmica Santana|p|882|-5159|-42687
+Cerro Azul|p|4791|-29841|-50924
+Vila Cerrado|p|1990|-14877|-39216
+Cerradão|p|1865|-12062|-45582
+Cervo|p|2857|-22126|-45921
+Bairro Cercadinho|p|3523|-23655|-48937
+Lagoa Cercada|p|1041|-5318|-39564
+Cerâmica Cil I|n|882|-5274|-42799
+Cerâmica Cil II|n|882|-5284|-42797
+Cercado do Meio|p|992|-5115|-37960
+Cerquinha das Laranjas|p|1722|-10303|-36524
+Cerquinha das Laranjas 2|p|1722|-10313|-36523
+Cercado|p|1892|-13630|-42284
+Cerca de Pedra|p|1944|-8798|-39685
+Cercado|p|488|-4061|-42917
+Cercadão dos Discetas|q|934|-3682|-38669
+Cercadinho|p|1570|-8896|-37556
+Cerco|p|1998|-12172|-41449
+Cercado do Meio|p|1042|-5114|-37958
+Cercado|p|1760|-10725|-37569
+Cerquinha|p|1987|-13838|-42582
+Cerquinha|p|1942|-12222|-44380
+Cercadinho|n|3970|-25439|-49455
+Cereaçu|p|5484|-15061|-49423
+Ceresópolis|p|5484|-15021|-49578
+Cercado|q|2793|-17224|-46859
+Parque Cerros Verdes|n|3587|-23355|-46618
+Cerro|q|593|-2574|-45094
+Lagoa Cercada|p|727|-8210|-43617
+Cercado Velho|p|853|-7026|-42586
+Cerradinho|p|2993|-21155|-46693
+Cerro Corá|i|3615|-24047|-46627
+Cerejeiras|n|3644|-22795|-47324
+Cerrinho|i|125|118|-69010
+Cerro da Boneca|q|4684|-31423|-52810
+Cerro da Vigília|q|4684|-31018|-52784
+Cerro das Velhas|q|4684|-30977|-52327
+Cerroy|i|5152|-21480|-55807
+Cerejeiras|n|3377|-22762|-45623
+Bairro do Cerrado|n|3532|-24045|-49347
+Lagoa Cercada|q|1520|-8023|-37674
+Sítio Lagoa Cercada|q|1520|-8015|-37677
+Cerejeira|i|5239|-10788|-58324
+Alto do Cercado|n|3299|-23542|-47660
+Cercado|n|3299|-23595|-47744
+Cerradinho|i|5304|-13309|-58433
+Cerro Vermelho|q|4664|-30669|-53517
+Cerrado das Cinzas|n|3930|-24065|-49888
+Bairro do Cercadinho|n|3385|-23470|-47758
+Cerca de Pedra|q|1975|-13458|-41473
+Cerquinha|i|1965|-9327|-38453
+Fazenda Cereal Citrus- Fazenda Phytus|o|5569|-15688|-47349
+Lagoa Cercada|i|1507|-8291|-38790
+Cerrito|i|5135|-23591|-54302
+Cerquinha|q|1475|-8879|-36253
+Bairro Cerâmica/ Paulo Macedo|n|3322|-22669|-44307
+Cerro Agudo|i|3942|-26284|-53558
+Cercadinho|i|444|-9474|-48300
+Cerco Grande|i|4047|-25311|-48302
+Cercadinho|n|3275|-23530|-47884
+Cerrado|n|3275|-23562|-47822
+Certificado Chapa do Encanto|q|720|-7718|-41007
+Cerro do Meio Dia|n|5038|-27433|-52080
+Cerradão|q|5513|-17351|-52681
+Bairro Cerrito|n|4628|-31400|-52377
+Cerrado Grande|o|4186|-25144|-49885
+Cerrado|a|3515|-24017|-49081
+Ceramca Barro Novo|o|3139|-19383|-39930
+Vila Cerâmica Nossa Senhora da Guia II|o|322|-7461|-48396
+Vila das Cerâmicas|o|322|-7460|-48391
+Cerro Alegre|o|4969|-29831|-52381
+Cerro Alegre Alto|o|4969|-29757|-52357
+Cercado|o|2768|-19872|-44893
+Cercado Grande|l|1099|-6363|-35117
+Cervo|o|2680|-21328|-45157
+Cervinho|o|3313|-22598|-50455
+Cercado|o|3981|-24835|-49776
+Cerne|o|3981|-24953|-49806
+Cercadinho|o|1900|-10400|-40304
+Cerrote|o|2177|-12449|-39204
+Sítio Cercado|o|1892|-13985|-42472
+Cerâmica|l|3686|-24279|-47214
+Cerquinha|o|1029|-3790|-39310
+Cercadinho|o|2088|-11520|-40915
+Cera|o|2178|-12995|-44806
+Cera de Baixo|o|2178|-12993|-44807
+Cera de Cima|o|2178|-12993|-44827
+Cerejeira|o|3474|-23353|-46068
+Fazenda Ceres|o|3701|-23235|-49425
+Cercado|o|2173|-10715|-44172
+Cerra Azul|o|466|-5205|-46089
+Cerro do Matadouro|o|4827|-32532|-53379
+Cervo|o|2759|-21334|-45174
+Bairro do Cercadinho 2|o|3385|-23474|-47768
+Cerrado|o|2825|-21077|-45156
+Fazenda Cerca de Pedra|o|1975|-13458|-41473
+Cerro Verde|o|4205|-25992|-49524
+Bairro Cerrado|o|3748|-24183|-48665
+Lagoa do Cercado|o|1604|-8400|-36548
+Lagoa do Cercado 1|o|1604|-8412|-36550
+Cercado|o|2207|-12140|-41828
+Cerquinha|o|1932|-14968|-42063
+Cerquinha|o|1887|-12638|-39198
+Cercadinho|o|2230|-11976|-41068
+Cerâmica|o|1671|-8911|-35757
+Cerrado|o|3476|-23332|-48210
+Cerro|o|3476|-23469|-48243
+Cercado|o|1857|-12302|-44444
+Cerâmica Camaragibe|o|1720|-9277|-35537
+Fazenda Cerejo|o|5108|-22115|-53663
+Cercadinho|o|2174|-12848|-39528
+Cerrado|o|2371|-18714|-49133
+Cercado|o|1818|-10752|-37569
+Lagoa Cercada|o|1021|-4790|-37994
+Cerrado|o|2032|-14373|-45547
+Cerro dos Porongos|o|4706|-30604|-51675
+Cercado|o|2342|-17966|-44200
+Cerâmica Monte Alverne|o|5376|-16327|-49034
+Comunidade Cerradinho|o|4291|-23812|-49889
+Cerrito|o|4847|-29549|-50308
+Cerâmica|o|2998|-22224|-45872
+Cerro do Formigueiro|o|4776|-29995|-53575
+Cerro do Louro|o|4776|-29993|-53610
+Cercado|o|879|-6955|-41411
+Cerâmica Medeana|o|3407|-23640|-49287
+Cerâmica São Pedro|o|3407|-23533|-49330
+Cerro Verde|o|3966|-25189|-51759
+Alto Cerro Branco|o|4704|-29613|-52991
+Cerenópolis|o|5518|-15513|-49473
+Cerrito|o|4891|-29747|-52978
+Cerro Verde|o|2615|-19456|-43346

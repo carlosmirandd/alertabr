@@ -1,0 +1,272 @@
+Cidade Industrial de Curitiba|b|4005|-25499|-49337|172510
+Distrito Industrial II|b|111|-3036|-59888|12591
+Parque das Indústrias|b|4102|-23369|-51133|17760
+Industrial|b|1754|-10895|-37052|16256
+Industrial Autonomistas|b|3654|-23537|-46766|14571
+Indústrias|b|1337|-7188|-34920|12585
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Jardim Industriário|b|5219|-15653|-55977|10860
+Distrito Industrial do Jatobá|b|2309|-20006|-44026|4905
+Industrial Anhanguera|b|3654|-23483|-46776|6807
+Núcleo Industrial|b|5122|-20494|-54728|5785
+Industrial|b|4046|-25354|-51493|9930
+Cidade Industrial II|b|4102|-23301|-51109|6601
+Vila Industrial|b|3700|-22683|-47673|6822
+Parque Industrial|b|3560|-23158|-47005|5941
+Vila Industrial|b|3191|-21717|-41293|5507
+Distrito Industrial|b|882|-5148|-42800|4307
+Distrito Industrial I|b|111|-3122|-59963|3088
+Vila Industrial|b|4290|-24707|-53745|7788
+Distrito Industrial do Ceará|b|994|-3858|-38601|6499
+Distrito Industrial|b|2239|-14811|-40814|4685
+Parque das Indústrias|b|2315|-19956|-44176|4183
+Distrito Industrial|b|1337|-7187|-34908|3147
+Industrial Remédios|b|3654|-23521|-46758|3081
+Distrito Industrial Diper|b|1495|-8269|-35030|4071
+Industrial Tamandaré|b|4949|-32112|-52128|4109
+Distrito Industrial|b|2044|-9464|-40490|3685
+Distrito Industrial|b|1293|-7263|-35890|2857
+Industrial Mazzei|b|3654|-23498|-46779|2370
+Industrial|b|2663|-21732|-43393|2578
+Industrial|b|4892|-29718|-51133|3441
+Distrito Industrial|b|1590|-9399|-40531|2708
+Industrial I|b|4369|-26170|-50413|4844
+Industrial Miguel de Luca|b|3077|-21590|-45454|3363
+Industrial|b|16|-8738|-63885|2132
+Industrial|b|4768|-29226|-51325|4140
+Indústrias Leves|b|4102|-23285|-51135|1873
+Bairro das Indústrias II|b|2309|-19959|-44000|1119
+Industrial|b|4032|-26088|-53040|3336
+Parque Industrial Novo Tempo|b|21|-12720|-60133|2796
+dos Industriários|b|4379|-27230|-52041|2866
+Industrial Norte|b|4530|-26232|-49498|3663
+Industrial|b|4168|-26238|-52665|2616
+Centro Industrial|b|2003|-14834|-39333|2040
+Industrial|b|3173|-20351|-40342|1424
+Indústrias|b|4764|-29478|-51962|3646
+Industrial|b|2842|-17324|-44934|2786
+Cidade Industrial I|b|4102|-23269|-51121|1072
+Distrito Industrial Santo Estevão|b|1495|-8250|-35001|1482
+Bairro Industrial|b|19|-11717|-61792|2230
+Industrial JK|b|3077|-21580|-45449|1635
+Industrial Centro|b|3654|-23526|-46785|867
+Jardim Industrial|b|4120|-23444|-51975|990
+Setor Industrial / Mauá|b|5508|-17316|-48263|2339
+Distrito Industrial|b|1465|-7928|-34924|1516
+Parque Industrial (Pantanal)|b|826|-7067|-41404|1539
+Industrial|b|4807|-28384|-53935|1474
+Parque Industrial I|b|3972|-24063|-52426|1354
+Setor Industrial|b|5306|-11859|-55493|959
+Distrito Industrial|b|3759|-22349|-47555|969
+Industrial|b|4864|-29697|-51464|1373
+Distrito Industrial|b|4683|-29337|-50788|1462
+Jardim Parque Industrial|b|3789|-22447|-47541|1866
+Distrito Industrial|b|119|-2645|-56755|1086
+Industrial|b|1758|-11141|-37622|1669
+Cidade Industrial|b|1550|-7789|-34903|1508
+Industrial|b|3|-11439|-61463|981
+Industrial|b|4746|-30027|-51323|1278
+Industrial II|b|4369|-26187|-50362|1117
+Industrial|b|5007|-28957|-51074|1564
+Industrial|b|2805|-18949|-47008|926
+Industrial|b|4209|-25765|-53544|1550
+Industrial|b|14|-10705|-62245|1213
+Vila Industrial|b|4096|-25389|-52388|1208
+Industrial|b|4873|-28457|-52830|1482
+Distrito Industrial|b|4779|-27346|-53377|1121
+Industrial|b|4329|-28961|-49539|771
+Industrial|b|4753|-27651|-52248|648
+Conjunto Industrial|b|967|-6371|-39316|633
+Industrial Sul|b|4530|-26246|-49491|867
+Distrito Industrial Antônio Záccaro|b|3393|-21125|-49011|591
+Industrial|b|4887|-28808|-51612|883
+Industrial|b|4630|-29341|-53086|1097
+Industrial|b|3659|-21486|-51706|1214
+Industrial|b|239|-2984|-47368|448
+Industrial|b|5244|-13053|-55919|448
+Distrito Industrial|b|1377|-7004|-37295|417
+Distrito Industrial|b|2558|-18902|-41997|297
+Industrial I|b|4020|-25631|-49276|340
+Industrial|b|4737|-29589|-51082|566
+Industrial|b|5085|-29641|-52184|420
+Industrial Norte|b|5259|-13803|-56072|425
+Distrito Industrial I|b|3609|-21452|-47004|407
+Industrial|b|821|-8131|-41149|602
+Distrito Industrial|b|2762|-19764|-43025|626
+Distrito Industrial II|b|2804|-18631|-46484|279
+Parque Industrial II|b|4229|-25788|-53304|612
+Industrial|b|4975|-27903|-54461|333
+Distrito Industrial Sul|b|4405|-26084|-48857|526
+Vila Industrial|b|3393|-21152|-48978|253
+Industrial|b|5080|-28472|-50899|310
+Distrito Industrial|b|1045|-4955|-38002|284
+Industrial II|b|4020|-25699|-49328|213
+Industrial|b|4379|-27201|-51939|267
+Distrito Industrial I|b|4836|-28204|-51506|378
+Industrial|b|4648|-29148|-51492|212
+Setor Industrial|b|5108|-22164|-53781|485
+Distrito Industrial|b|4559|-27619|-48650|149
+Industrial|b|5128|-19020|-57622|205
+Industrial|b|4537|-26908|-51401|530
+Industrial|b|4359|-26800|-50961|196
+Distrito Industrial II|b|3609|-21470|-47032|196
+Industrial|b|5|-13119|-60529|319
+Industrial|b|4469|-26583|-48983|298
+Distrito Industrial|b|5184|-9845|-56059|192
+Distrito Industrial|b|308|-20|-51203|141
+Distrito Industrial Flávio Ribeiro Coutinho|b|1416|-7139|-34991|125
+Parque Industrial Governador Jerônimo Santana|b|3|-11444|-61483|133
+Distrito Industrial Leste|b|4405|-26031|-48838|229
+Industrial II|b|3922|-25906|-53467|228
+Distrito Industrial|b|2176|-12978|-39302|115
+Parque Industrial de Betim|b|2315|-19990|-44253|70
+Industrial|b|4164|-25511|-48521|96
+Industrial Jamari|b|1|-9922|-63054|100
+Distrito Industrial ZIJUP|b|3263|-22338|-43673|112
+Industrial|b|2737|-18876|-48892|162
+Distrito Industrial I|b|4576|-27093|-51260|222
+Industrial|b|4974|-30850|-55560|96
+Industrial Sudoeste|b|4548|-26270|-49427|93
+Industrial Santa Terezinha|b|4836|-28240|-51502|135
+Distrito Industrial|b|1057|-3718|-40345|64
+Industrial Sul|b|5259|-13834|-56084|94
+Parque Industrial|b|3535|-23095|-48612|137
+Distrito Industrial|b|4446|-27156|-51593|114
+Industrial Alves Marques|b|3115|-19503|-40669|66
+Distrito Industrial|b|2630|-18960|-49491|68
+Industrial|b|3833|-23802|-45409|71
+Distrito Industrial I|b|2804|-18630|-46474|55
+Distrito Industrial|b|5185|-17280|-53263|118
+Distrito Industrial|b|3560|-23164|-46946|37
+Industrial|b|5262|-14677|-52361|99
+Industrial|b|5041|-29405|-53007|121
+Industrial|b|4467|-26771|-53208|91
+Parque Industrial I|b|5155|-23073|-54201|75
+Industrial|b|4563|-28321|-49180|109
+Industrial|b|4685|-29874|-51209|32
+Industrial|b|4806|-29606|-50797|73
+Distrito Industrial|b|3067|-18865|-48307|22
+Industrial|b|4151|-25628|-53350|93
+Parque Industrial II|b|5155|-23054|-54231|51
+Distrito Industrial I|b|5080|-28480|-50900|47
+Distrito Industrial Pedro Luis Boso|b|3393|-21129|-49034|37
+Industrial|b|4762|-29676|-51207|50
+Parque Industrial Tatuí I|b|3870|-23351|-47828|35
+Distrito Industrial|b|2577|-19507|-46555|63
+Distrito Industrial II|b|3789|-22469|-47528|61
+Industrial|b|5086|-29698|-52506|57
+Industrial Altino|b|3654|-23525|-46762|17
+Industrial|b|5024|-29646|-50970|38
+Distrito Industrial II|b|3335|-20943|-48453|37
+Industrial II Valdemar Fogaça de Souza|b|4539|-26967|-50405|65
+Parque Industrial II|b|4010|-25764|-53087|42
+Distrito Industrial|b|4385|-28680|-49427|23
+Industrial|b|4984|-27871|-53774|61
+Industrial|b|4568|-26928|-52999|58
+Industrial|b|4477|-28657|-49197|45
+Núcleo Industrial|b|3049|-19530|-42643|26
+Setor Industrial|b|78|-7206|-59895|41
+Distrito Industrial|b|3346|-23152|-46453|40
+Distrito Industrial I|b|3335|-20935|-48465|25
+Parque Industrial Novo Reno|b|2456|-19510|-42609|22
+Condomínio Industrial Dagoberto Liebl|b|4539|-26976|-50405|43
+Industrial|b|2765|-19162|-47680|42
+Distrito Industrial|b|5197|-15041|-57187|32
+Setor Industrial|b|684|-7835|-45210|41
+Industrial|b|1064|-3785|-41041|20
+Industrial I|b|3922|-25929|-53482|33
+Distrito Industrial|b|4585|-27011|-51385|42
+Distrito Industrial|b|2842|-17311|-44921|22
+Industrial|b|3989|-26416|-52380|35
+Industrial|b|5158|-22276|-53365|22
+Distrito Industrial José Antônio Boso|b|3393|-21126|-48988|16
+Distrito Industrial I|b|3789|-22463|-47547|27
+Industrial|b|4550|-27077|-53022|34
+Distrito Industrial Limoeiro|b|3049|-19552|-42597|15
+Distrito Industrial II|b|4576|-27116|-51233|35
+Industrial|b|4377|-27158|-52602|9
+Distrito Industrial Cláudio Galvão Nogueira|b|3077|-21608|-45421|11
+Distrito Industrial II|b|4836|-28229|-51511|19
+Parque Industrial|b|3170|-20374|-40437|12
+Industrial|b|4473|-26784|-53051|34
+Parque Industrial do Pinheirinho|b|3434|-23675|-46853|6
+Industrial|b|4494|-27086|-53175|17
+Industrial|b|4452|-28447|-48800|10
+Distrito Industrial|b|5180|-20761|-51665|6
+Loteamento Industrial Astória|b|3870|-23313|-47827|6
+Distrito Industrial II|b|5080|-28410|-50862|6
+Distrito Industrial|b|2287|-19563|-46987|4
+Industrial I Claudino Ceolla|b|4539|-26976|-50395|9
+Indústria IQR|b|3237|-22467|-44473|3
+Industrial|b|4185|-25716|-53762|7
+Industrial|b|4252|-25812|-52720|7
+Distrito Industrial|b|3060|-18605|-48720|5
+Parque Industrial|b|5280|-15821|-54385|5
+Industrial|b|3234|-22431|-44284|5
+Parque Industrial I|b|4010|-25768|-53077|2
+Parque Industrial|d|2448|-19956|-44026
+Distrito Industrial I|b|3066|-19739|-47979
+Parque Industrial|b|3174|-20259|-40242
+Industrial|b|2600|-19495|-42565
+Distrito Industrial da Taiçoca|d|1798|-10846|-37079
+Bairro Industrial|b|3217|-22773|-43409
+Distrito Industrial|b|2456|-19513|-42642
+Industrial|b|4763|-29861|-51187
+Parque Industrial|b|3230|-22491|-44016
+Distrito Industrial Ildo Parise|b|5087|-28954|-51563
+Setor Industrial Sul|b|684|-7887|-45218
+Distrito Industrial|b|3292|-22776|-48124
+Induazinho|p|185|-1877|-47176
+Vila Industrial Alagamar|p|1153|-5097|-36649
+Distrito Industrial III|n|3066|-19985|-47888
+Distrito Industrial|n|3266|-22583|-44075
+Distrito Industrial|n|5134|-22309|-54776
+Setor Industrial|n|5520|-17713|-50843
+Distrito Industrial|n|5457|-16212|-47868
+Distrito Industrial|n|2848|-21828|-46649
+Distrito Industrial|n|2857|-22279|-45884
+Distrito Industrial Alfredo Rela|n|3534|-23054|-46863
+Parque Industrial|n|3416|-23848|-46377
+Distrito Industrial Oriente Mori|n|3657|-22999|-49834
+Loteamento Industrial Burati|n|4768|-29205|-51441
+Distrito Industrial|n|3644|-22766|-47255
+Industrial|n|2930|-19413|-42548
+Parque Industrial Adib Rassi|n|3551|-21040|-47810
+Distrito Industrial de Guaianás|n|3680|-22326|-48941
+Distrito Industrial Teixeira Pinto|n|3457|-22216|-49701
+Distrito Industrial III - Domingos Martins da Costa Passos|n|4080|-24240|-49743
+Indualhá|i|2197|-13430|-43523
+Distrito Industrial Cosmo Fuzaro|n|3418|-21884|-47565
+Distrito Industrial I|n|3405|-22494|-47405
+Bairro Industrial Trevo|n|3332|-21928|-50715
+Distrito Industrial|n|3742|-22288|-51348
+Distrito Industrial|n|3713|-22103|-50230
+Condomínio Industrial|n|5545|-18920|-50655
+Bairro Industrial|n|3511|-20463|-48010
+Parque Industrial|n|4364|-26208|-49297
+Distrito Industrial|n|3762|-19998|-49680
+Distrito Industrial|n|4956|-27791|-52800
+Distrito Industrial|n|4787|-29911|-50787
+Bairro Industrial|n|4584|-28632|-49178
+Parque Industrial|n|3549|-23325|-45734
+Distrito Industrial|n|4723|-27752|-53723
+Distrito Industrial|n|4670|-27296|-53426
+Distrito Industrial|n|3349|-22177|-48769
+Bairro Industrial|n|4025|-26251|-53324
+Parque Industrial|n|4138|-22912|-51808
+Parque Industrial e Comercial de Gastão Vidigal|n|3458|-20785|-50196
+Distrito Industrial|n|4450|-27270|-51582
+Cidade Industrial Munguba|u|157|-908|-52429
+Indústria da Seringa|u|5124|-19006|-52130
+Núcleo Industrial I - UNIFLORA|u|5103|-20416|-52887
+Núcleo Industrial II|u|5103|-20438|-52853
+Núcleo da Indústria Caldatto|l|4366|-26513|-53106
+Parque Industrial|l|4129|-23895|-51204
+Indústria de Papel e Celulose Dalastra e Cia|u|4552|-26584|-52497
+Distrito Industrial|o|597|-6453|-47421
+Distrito Industrial Mário Roberto|o|3675|-20619|-47304
+Indústria de Madeiras Tozzo|u|4498|-26777|-52002
+Loteamento Industrial|o|4622|-28862|-51240
+Distrito Industrial|o|2479|-19975|-47796
+Distrito Industrial II|o|3890|-20982|-49198
+Distrito Industrial|o|3782|-20096|-50938

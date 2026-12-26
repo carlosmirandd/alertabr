@@ -1,0 +1,317 @@
+Diamante|b|2309|-19992|-44020|17040
+Dionísio Torres|b|949|-3748|-38503|13875
+Distrito Industrial II|b|111|-3036|-59888|12591
+Dias Macedo|b|949|-3788|-38522|11855
+Dix-Sept Rosado|b|1163|-5810|-35227|12865
+São Dimas|b|3990|-25331|-49146|14405
+Diamantino|b|264|-2453|-54708|12120
+Distrito de Várzea Nova|b|1416|-7121|-34960|14624
+Diamantino|b|4701|-29150|-51129|9198
+Distrito Industrial do Jatobá|b|2309|-20006|-44026|4905
+Divino Espírito Santo|b|3173|-20347|-40297|7153
+Diehl|b|4892|-29648|-51110|8052
+Dirceu Arcoverde|b|817|-2934|-41738|8576
+Distrito Industrial|b|882|-5148|-42800|4307
+Distrito Industrial I|b|111|-3122|-59963|3088
+Divinópolis|b|1509|-8279|-35978|5526
+Distrito Industrial do Ceará|b|994|-3858|-38601|6499
+Dinamérica|b|1293|-7237|-35915|4729
+Divisa|b|4974|-30882|-55544|8087
+Distrito Industrial|b|2239|-14811|-40814|4685
+Distrito Industrial|b|1337|-7187|-34908|3147
+São Diogo II|b|3166|-20221|-40257|3506
+São Dimas|b|3700|-22713|-47643|3811
+Distrito Industrial Diper|b|1495|-8269|-35030|4071
+Jardim Dias (Dias I E II)|b|4120|-23379|-51920|3181
+São Diogo I|b|3166|-20220|-40262|2825
+Distrito Industrial|b|2044|-9464|-40490|3685
+Divinéia|b|1817|-11005|-37213|4704
+Dix-Sept Rosado|b|1162|-5193|-37384|3406
+Jardim Diamante|b|4120|-23374|-51944|2891
+Distrito Industrial|b|1293|-7263|-35890|2857
+Divinópolis|b|3166|-20111|-40323|2447
+Distrito Industrial|b|1590|-9399|-40531|2708
+Divinéia|b|3175|-22973|-44306|3418
+Diniz|b|2304|-21209|-43781|3555
+Diamantina|b|3166|-20224|-40272|1568
+São Dimas|b|3475|-22780|-45198|2596
+Dinir Silva|b|501|-4875|-43342|2248
+Vila Dias|b|2309|-19919|-43922|843
+Diogo|b|1628|-7828|-35752|2843
+Divinéia|b|4329|-28955|-49486|2597
+Residencial Diolfen Martani|b|3393|-21140|-48994|2079
+Divinéia|b|1795|-10223|-37427|2740
+Distrito Industrial Santo Estevão|b|1495|-8250|-35001|1482
+Vila Divinéia|b|4164|-25560|-48557|1663
+Divino Espírito Santo|b|1007|-5087|-38381|2126
+Dinarte Mariz|b|1171|-6684|-36664|3018
+Diamante Azul|b|3972|-24010|-52347|1735
+Divina Providência|b|4970|-29680|-53827|1176
+Nova Divinéia|b|4506|-26860|-52983|2590
+São Diogo|b|3048|-17878|-41522|1371
+Distrito Industrial|b|1465|-7928|-34924|1516
+Divino|b|4158|-26491|-51994|1870
+Distrito Industrial|b|3759|-22349|-47555|969
+Divino Pranto|b|99|-7500|-63023|1445
+Divinéia|b|4527|-26748|-49280|2493
+Distrito Industrial|b|4683|-29337|-50788|1462
+Distrito Rodoviário|b|5079|-29772|-57040|1053
+Distrito Industrial|b|119|-2645|-56755|1086
+Divino dos Inocentes|b|134|-2528|-57745|1813
+Divino Espírito Santo|b|3121|-18373|-40820|1580
+Jardim Diamante|b|1511|-8666|-35725|1322
+Diettrich|b|5085|-29599|-52212|965
+Dirceu|b|4730|-28653|-53600|973
+Distrito de Encantado do Oeste|b|3936|-24414|-53653|1121
+Distrito Industrial|b|4779|-27346|-53377|1121
+Divino Salvador|b|1000|-3544|-40454|1356
+São Dimas|b|2577|-19473|-46532|1182
+São Dimas|b|2309|-19861|-43921|212
+Distrito Industrial Antônio Záccaro|b|3393|-21125|-49011|591
+Distrito de Bragantina|b|3936|-24609|-53615|811
+Santo Dias|b|4601|-26890|-52403|639
+Dissenha|b|4158|-26488|-52010|569
+Divisão|b|935|-6612|-39063|752
+Distrito Industrial|b|1377|-7004|-37295|417
+Distrito Industrial|b|2558|-18902|-41997|297
+Distrito Industrial I|b|3609|-21452|-47004|407
+Diro Moreira|b|1050|-4323|-40144|484
+Distrito Industrial|b|2762|-19764|-43025|626
+Distrito Industrial II|b|2804|-18631|-46484|279
+Jardim Diva|b|3532|-24122|-49344|440
+Dinarte Mariz|b|1112|-6949|-36713|877
+Dix-Sept Rosado|b|1122|-5460|-37522|630
+Distrito Industrial Sul|b|4405|-26084|-48857|526
+Distrito Industrial|b|1045|-4955|-38002|284
+Distrito Industrial I|b|4836|-28204|-51506|378
+Divina Providência|b|4563|-28329|-49158|436
+Distrito Industrial|b|4559|-27619|-48650|149
+São Dimas|b|2663|-21738|-43376|118
+Diamante|b|4533|-26953|-49336|434
+Distrito Industrial II|b|3609|-21470|-47032|196
+Distrito Industrial|b|5184|-9845|-56059|192
+Distrito Industrial|b|308|-20|-51203|141
+Distrito Industrial Flávio Ribeiro Coutinho|b|1416|-7139|-34991|125
+Distrito Industrial Leste|b|4405|-26031|-48838|229
+Distrito Industrial|b|2176|-12978|-39302|115
+Distrito Industrial ZIJUP|b|3263|-22338|-43673|112
+Distrito Industrial I|b|4576|-27093|-51260|222
+Distrito Industrial|b|1057|-3718|-40345|64
+Distrito Industrial|b|4446|-27156|-51593|114
+Distrito Industrial|b|2630|-18960|-49491|68
+Distrito Verde|b|5155|-23106|-54206|84
+Distrito Industrial I|b|2804|-18630|-46474|55
+Distrito Industrial|b|5185|-17280|-53263|118
+Distrito Industrial|b|3560|-23164|-46946|37
+Diamantina|b|5080|-28475|-50971|54
+Distrito Industrial|b|3067|-18865|-48307|22
+Distrito Industrial I|b|5080|-28480|-50900|47
+Distrito Industrial Pedro Luis Boso|b|3393|-21129|-49034|37
+Distrito Industrial|b|2577|-19507|-46555|63
+Distrito Industrial II|b|3789|-22469|-47528|61
+Distrito Industrial II|b|3335|-20943|-48453|37
+Diamante Azul|b|5280|-15810|-54406|52
+Distrito Industrial|b|4385|-28680|-49427|23
+Distrito Industrial|b|3346|-23152|-46453|40
+Distrito Industrial I|b|3335|-20935|-48465|25
+Distrito Empresarial|b|3066|-19693|-47977|13
+Distrito Industrial|b|5197|-15041|-57187|32
+Distrito Industrial|b|4585|-27011|-51385|42
+Distrito Industrial|b|2842|-17311|-44921|22
+Distrito Industrial José Antônio Boso|b|3393|-21126|-48988|16
+Distrito Industrial I|b|3789|-22463|-47547|27
+Distrito Industrial Limoeiro|b|3049|-19552|-42597|15
+Distrito Industrial II|b|4576|-27116|-51233|35
+Distrito Industrial Cláudio Galvão Nogueira|b|3077|-21608|-45421|11
+Distrito Industrial II|b|4836|-28229|-51511|19
+Distrito Industrial|b|5180|-20761|-51665|6
+Distrito Industrial II|b|5080|-28410|-50862|6
+Distrito Industrial|b|2287|-19563|-46987|4
+Distrito Industrial|b|3060|-18605|-48720|5
+Vila Dirce|d|3388|-23561|-46837
+Diamante|d|3980|-25109|-53477
+Distrito Industrial I|b|3066|-19739|-47979
+Distrito de Mandacaru|d|2044
+Dirceu|d|3593|-22133|-49914
+Distrito Industrial da Taiçoca|d|1798|-10846|-37079
+Distrito Industrial|b|2456|-19513|-42642
+Diamante de Ubá|d|3063|-21213|-42887
+Divinópolis|d|3|-11310|-61187
+São Diogo|d|4974|-30525|-55533
+Divinópolis|d|1289|-6867|-38427
+Diógenes Sampaio|d|1837|-12957|-39591
+Divinópolis|d|254|-4195|-55489
+Dias Coelho|d|2088|-11506|-40788
+Diadema|d|4603|-26941|-52502
+Nova Dimensão|d|23|-10367|-64800
+Diolândia|d|5443|-15390|-49932
+Distrito Industrial Ildo Parise|b|5087|-28954|-51563
+Diamantina|d|4494|-27000|-53184
+Divino do Traíra|d|2508|-19105|-41995
+Dias|d|2339|-22466|-45561
+Divino Espírito Santo|d|2264|-21160|-46100
+Divino Espírito Santo|d|3163|-21004|-41608
+Distrito Industrial|b|3292|-22776|-48124
+Divino das Palmeiras|d|2975|-18764|-41119
+Divino de Virgolândia|d|3093|-18398|-42245
+São Diogo|d|4913|-31969|-53826
+Divinópolis ou Km-112|p|231|-4699|-49680
+Dias|p|2365|-20890|-45364
+Divinópolis|p|883|-4660|-42831
+Diamante|p|1779|-11286|-37732
+Dispensa|p|1779|-11297|-37694
+Vila Dias|p|1862|-14846|-40581
+Centro do Diamante|p|564|-5272|-43348
+Nova Divinéia|p|4179|-25994|-51605
+Dioclésio|p|457|-3795|-45767
+Distrito Industrial III|n|3066|-19985|-47888
+Vila Diogo|p|1515|-7601|-35128
+Sítio Dionísio|p|1683|-9542|-36753
+Vila Diamante|p|268|-5474|-48803
+Divisa|p|1764|-10318|-37741
+Distrito Industrial|n|3266|-22583|-44075
+Loteamento Dix-Huit Rosado|n|1162|-5162|-37446
+Comunidade Divino Espírito Santo|p|92|-3254|-59897
+Divisa|i|5295|-16557|-54445
+Distrito Industrial|n|5134|-22309|-54776
+Sítio Divisão|p|1604|-8344|-36492
+Divinópolis|p|525|-5147|-44005
+Dionel|p|1656|-9757|-37150
+Distrito Industrial|n|5457|-16212|-47868
+Lagoa de Dionísio|p|1983|-12460|-42225
+Vila Diamante|p|275|-5471|-48803
+Diamante|p|2671|-20927|-43981
+Comunidade Distrito do Itaúba|p|62|-8760|-69088
+Distrito Industrial|n|2848|-21828|-46649
+Distrito Industrial|n|2857|-22279|-45884
+São Dimas Novo|p|798|-9689|-45119
+Dilô Barbosa|q|3164|-18612|-40072
+Divino Espírito Santo|q|3164|-18719|-39855
+Distrito Industrial Alfredo Rela|n|3534|-23054|-46863
+Distrito Industrial Oriente Mori|n|3657|-22999|-49834
+Divino do Sul|p|3059|-19137|-41666
+Diamantino|i|5198|-15453|-52832
+Divina Providência|i|5198|-15357|-52823
+Divino Espiríto Santo|i|93|-4261|-63665
+Distrito Industrial|n|3644|-22766|-47255
+São Diogo|n|225|-2114|-54224
+Distrito Agroindustrial de Morrinhos ou DAIMO|n|5472|-17694|-49144
+Distrito de Taunay|i|5111|-20291|-56075
+Distrito Empresarial Michiyoshi Suzuki|n|3786|-22877|-49671
+Distrito Industrial de Guaianás|n|3680|-22326|-48941
+Distrito Industrial Teixeira Pinto|n|3457|-22216|-49701
+Fazenda Divisão|i|1618|-8141|-38604
+Distrito Industrial III - Domingos Martins da Costa Passos|n|4080|-24240|-49743
+Divisa Marcolino|i|5239|-10964|-58328
+Comunidade Divino Espirito Santo|i|82|-2899|-57048
+Distrito do Pirai|q|82|-3077|-57167
+Diva Assad|n|3269|-22053|-47000
+Distrito Industrial Cosmo Fuzaro|n|3418|-21884|-47565
+Loteamento Diamante|n|1574|-7781|-35234
+DICOC II|n|3656|-21773|-50876
+Vila Dirce|n|3842|-22579|-46681
+Novo Dia|i|124|-2872|-68478
+Distrito Marechal Rondon|n|23|-10135|-65181
+Divino Espírito Santo|q|3116|-18436|-39928
+Diogo Lopes|n|1153|-5083|-36461
+Divisa 2|i|466|-5250|-46192
+Distrito Industrial I|n|3405|-22494|-47405
+Divisa (Chapadinha)|i|445|-6228|-47403
+Divisao|i|130|-5848|-65227
+Distrito Industrial|n|3742|-22288|-51348
+Distrito Industrial|n|3713|-22103|-50230
+Comunidade Divino Espirito Santo|i|77|-4451|-62209
+Divisa|i|5200|-11453|-58313
+Dizimeiro|i|2608|-14975|-44443
+Dionísia|q|2084|-10898|-40494
+Dianuarum|i|5303|-11199|-53236
+Vila Diamante|q|537|-3620|-45155
+Distrito do Quilombo|q|2903|-18819|-43157
+Divisão|i|540|-5386|-45855
+Bairro do Dias|n|3810|-22673|-45744
+Distrito Pão de Açúcar|i|1591|-8268|-36707
+Distrito Industrial|n|3762|-19998|-49680
+Distrito Industrial|n|4956|-27791|-52800
+Divisa|n|3161|-19123|-40566
+Dinossauro|i|5190|-8913|-57315
+Distrito Industrial|n|4787|-29911|-50787
+Divisa|a|2630|-19187|-49457
+Divino Espírito Santo|a|119|-2542|-56733
+Diná Teixeira|a|183|-6369|-49867
+Distrito|n|3549|-23324|-45738
+Distrito Industrial|n|4723|-27752|-53723
+Divininho|n|2353|-20745|-41896
+Distrito Industrial|n|4670|-27296|-53426
+Distrito Industrial|n|3349|-22177|-48769
+Divino Espirito Santo|o|882|-4887|-42779
+Assentamento Diamante|a|2153|-10888|-38657
+Dinizópolis|n|4004|-24041|-51551
+São Diogo|o|3191|-21524|-41250
+Diadema|q|5552|-13480|-47208
+Distrito Industrial|n|4450|-27270|-51582
+Bairro dos Dini|o|3700|-22687|-47824
+Distrito de Inhobim|o|2239|-15157|-40872
+Divisa|l|1533|-7500|-34986
+Distrito de Goio-Ên|o|4377|-27240|-52758
+Diamante Negro|a|537|-3620|-45155
+Dizordia|o|978|-3475|-39491
+Diamante|l|2850|-18840|-45161
+São Diogo|a|2132|-13286|-40161
+Divisório|o|2750|-21167|-42428
+São Dimas|o|3523|-24086|-48640
+Divisão|o|940|-5079|-40477
+Distrito de Aroeira|o|1929|-11673|-39169
+Sítio Diogo|o|1578|-8191|-39938
+Dizilena|o|1770|-11211|-37430
+Distrito 5|o|5080|-28536|-50829
+Divisa|o|4671|-30925|-51878
+Dioguinho|o|2851|-20460|-42857
+Dique|o|2177|-12477|-39282
+Divininho|o|3790|-23196|-46290
+Dionisio|o|1852|-11122|-39156
+Distrito Barra de São Francisco|o|3108|-18780|-40837
+Dinamarca|o|1027|-5407|-39799
+Divino do Sul|l|2619|-19138|-41669
+Fazenda Diamante|o|2775|-20722|-44806
+Comunidade Diabete|o|1781|-11063|-37229
+Divisa Tupanatinga|o|1546|-8824|-37391
+Divino|o|2612|-18034|-42729
+Sítio Dionízio|o|1523|-7642|-39819
+Diamantina|o|1059|-5354|-37865
+Novo Divisor|o|3498|-24376|-47482
+Distrito|o|3184|-22216|-42298
+Diamante|o|2946|-20169|-45234
+Diamante de Baixo|o|2946|-20093|-45230
+Diamante de Cima|o|2946|-20183|-45239
+Diamante|o|1043|-4200|-38742
+Diogos|o|3291|-23483|-48467
+Distrito Industrial|o|597|-6453|-47421
+Divininho|o|3630|-23193|-46300
+Divino|o|2954|-19914|-43048
+Distrito da Barra|o|1339|-7061|-36651
+Dicuri|o|1810|-10539|-37383
+Dique|o|3562|-24090|-47668
+Dioclecio|o|2213|-11841|-40833
+Dias|o|2268|-20087|-43088
+Distrito Industrial Mário Roberto|o|3675|-20619|-47304
+Diamantina|o|2652|-16952|-41123
+Nova Divisão|o|297|1085|-52349
+Diamante|o|905|-4814|-40717
+Divisa|o|4692|-29669|-51354
+Distrito Industrial|o|2479|-19975|-47796
+Divisa|o|2816|-22192|-45412
+Distrito Industrial II|o|3890|-20982|-49198
+Fazenda Diamante / Fazenda Mariana|o|3834|-21760|-46737
+Distrito Corgão|o|33|-12356|-60926
+Dilúvio|o|2531|-19244|-43035
+Disterro|o|1729|-9112|-35404
+Diogo 1|o|753|-6988|-41175
+Divisa|o|2477|-22487|-45304
+Distrito de Rondolândia|o|6|-13012|-60822
+Loteamento do Dico|o|3598|-21238|-49544
+Comunidade Divino Espírito Santo|o|3000|-19516|-41967
+Divisão|o|766|-7801|-41029
+São Diogo|o|1463|-6603|-38324
+São Dimas|o|777|-9373|-43079
+Dias|o|2554|-21552|-43188
+Distrito Industrial|o|3782|-20096|-50938

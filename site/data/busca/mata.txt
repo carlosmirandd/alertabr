@@ -1,0 +1,343 @@
+Mata Escura|b|2162|-12933|-38458|25385
+Matatu|b|2162|-12975|-38493|8599
+Mata do Segredo|b|5122|-20400|-54598|10152
+Mata do Jacinto|b|5122|-20424|-54576|9664
+Mata da Praia|b|3174|-20276|-40292|12135
+Matadouro|b|882|-5066|-42834|4904
+Matadouro|b|3353|-22946|-46535|7125
+Mata|b|633|-2587|-44168|3554
+Mata da Serra|b|3166|-20158|-40248|2185
+Mata dos Limas|b|913|-7274|-39327|3726
+Matapoã|b|1754|-11081|-37150|1651
+Mata dos Dudas|b|913|-7272|-39317|3020
+Matadouro|b|564|-5534|-43210|3647
+Matapaca|b|3222|-22894|-43041|1055
+Matadouro|b|673|-5035|-42452|1743
+Mata Verde|b|4030|-25571|-54541|829
+Matadouro|b|3181|-22459|-43824|1219
+Matadouro|b|1513|-7992|-35207|2183
+Matapi Mirim|b|308|-47|-51191|961
+Matadouro|b|713|-4824|-42159|1188
+Matadouro|b|830|-4270|-41789|1008
+Matadouro|b|686|-4240|-42290|1100
+Matadouro|b|743|-6197|-42145|904
+Matadouro|b|749|-6761|-43009|431
+Matariz|b|3175|-23118|-44257|225
+Lagoa da Mata|b|2456|-19506|-42610|167
+Mata Fresca|d|903|-4863|-37458
+Mataripe|d|2183|-12726|-38597
+Mata Fria|d|3097|-20078|-40975
+Matapiquara|d|218|-943|-47645
+Mata da Aliança|d|1838|-12458|-38680
+Mata Limpa|d|1256|-6934|-35711
+Mata Grande|d|1301|-7403|-38478
+Mata do Isidoro|d|2703|-22342|-45290
+Mata do Sino|d|2665|-21180|-46523
+Mata de São Braz|d|1229|-6401|-38144
+Mata Virgem|d|1461|-7739|-35794
+Matarazzo|d|4914|-32026|-52917
+Lagoa da Mata|p|882|-4924|-42681
+Mata da Cruz|p|3191|-21357|-41559
+Mata Burro|p|1897|-12493|-38216
+Mata Fome|p|469|-4206|-44856
+Matas|p|1103|-5596|-35484
+Mata dos Palmitos|p|2782|-20575|-43493
+Vila Mata Sede|p|184|-1057|-47202
+Vila Matão|p|5275|-15839|-59533
+Mata Cavalo|q|5219|-15568|-56122
+Mata do Peru|p|1821|-10779|-37826
+Mata do Peru 2|p|1821|-10774|-37828
+Mata Alegre|p|2198|-10331|-41457
+Fazenda Matão do Roberto|p|1748|-10024|-36427
+Mata dos Pires|p|616|-3191|-44460
+Mata Feia|p|5354|-16805|-48905
+Mata Verde|p|2197|-13627|-43775
+Mata do Ipanema|p|1781|-10899|-37342
+Mata Velha|p|324|-5589|-48064
+Mata|p|1743|-9984|-36547
+Mata|p|467|-3549|-44738
+Mata Verde|p|1641|-8761|-37305
+Matambina|p|1934|-12152|-38800
+Mata da Sussuarana|p|689|-4088|-41907
+Mata Fresca|p|957|-4076|-38632
+Mata dos Fernandes|p|615|-3486|-42653
+Mata Cavalo|q|5316|-15638|-56110
+Mata Cavalo de Baixo|q|5316|-15669|-56117
+Mata Cavalo de Cima|q|5316|-15667|-56119
+Matata|p|1812|-11010|-37511
+Vila Matão|p|252|-7569|-49831
+Mata Limpa|p|1694|-9771|-36744
+Mata Escura|p|1955|-10565|-38208
+Sítio Mata|p|1035|-7521|-39183
+Mata do José Roberto|p|602|-2492|-45419
+Mata Verde|p|1984|-11416|-41961
+Mata Velha|p|1255|-6554|-35777
+Mata Pasto|p|1040|-6279|-39143
+Mata do Roçadinho|p|1559|-8738|-36376
+Mata de São José|p|1789|-10742|-37150
+Mata Verde Bonita (Tekoa Kaaguy Hovy Porã)|i|3215|-22954|-42891
+Mata Verde|p|404|-9311|-48209
+Mata do Cedro|p|1942|-12254|-44456
+Mata Verde|p|1701|-9518|-36376
+Matão|p|2894|-18183|-42941
+Mata do Bom Jesus|p|1882|-11871|-42741
+Matão|p|1227|-5657|-35551
+Mata dos Caboclos|p|600|-3107|-44094
+Mataquiri|q|182|-2233|-49500
+Mata Sede|q|3164|-18707|-40160
+Mata dos Fernandes|p|566|-3501|-42652
+Mata Virgem|q|508|-4930|-43983
+Mata do Cipó|p|1822|-10523|-37114
+Mata Burro|q|469|-4226|-44653
+Mata Burro e Santo Antônio dos Vieiras|q|469|-4214|-44652
+Matas|p|843|-9208|-45647
+Mata Pasto|p|1300|-7436|-36078
+Mata da Cafurna|i|1716|-9383|-36628
+Mata Grande|p|1780|-10153|-37137
+Mata Grande|p|392|-6369|-47684
+Lot. Matão, N. Esp. Porto Carolina e Lot. Adriana E Biondo|n|3491|-21817|-48906
+Mata Alagada|q|541|-3487|-44280
+Mata de São Benedito|q|541|-3398|-44401
+Mata do Ipiranga|q|541|-3315|-44116
+Mata|q|541|-3386|-44348
+Comunidade Matapi|i|125|40|-68172
+Matapi|i|125|30|-68685
+Matapi Cachoeira|i|125|1633|-69063
+Matacura|q|166|-2803|-49668
+Matá|q|232|-1983|-55288
+Mata dos Crioulos|q|2483|-18289|-43417
+Mata de Olimpo 2|q|621|-2840|-45159
+Mata de Olimpo|q|621|-2851|-45153
+Mata de Olimpio|q|621|-2855|-45150
+Matarandiba|n|2237|-13008|-38767
+Mata Verde|q|1520|-8000|-37660
+Mata Verde de Baixo|q|1520|-8002|-37668
+Mata Verde de Cima|q|1520|-8005|-37680
+Mata das Covas|n|1837|-12993|-39638
+Mata Vermelha|q|1681|-9935|-36811
+Matawaré|i|157|1951|-55119
+Mata Cachorro|i|126|-3678|-68896
+Mata|n|1952|-12072|-37716
+Mata do Sapê|q|2151|-13556|-42780
+Mata de São José|q|1496|-8561|-39475
+Mata São José|q|1496|-8555|-39465
+Matapera|q|1898|-14002|-39024
+Matatibem|i|90|-5240|-67026
+Mata Medonha|i|2165|-16157|-39012
+Mata Cavalo|q|5272|-16267|-56647
+Sitio Mata da Chica|i|1303|-7299|-34888
+Mata da Ladeira|q|1934|-12179|-38774
+Mata do Boi|q|570|-3451|-45207
+Matador|n|1647|-7661|-35307
+Mata do Café|q|5465|-13528|-48225
+Mata do Milho|q|2043|-11174|-41428
+Mata Escura|i|1405|-6647|-35043
+Mata de São Miguel|q|536|-2755|-43933
+Mata|q|536|-2677|-43997
+Mata Dois|q|2726|-17170|-42583
+Mata Redonda|n|1249|-7350|-34946
+Mata Boi|q|480|-2453|-44874
+Mata Grande|q|5210|-15421|-55383
+Mata do Brigadeiro 2|q|562|-3720|-43224
+Mata do Brigadeiro|q|562|-3704|-43228
+Mata Alta|q|562|-3644|-43310
+Bairro da Mata|q|1984|-11546|-41973
+Mata dos Pardos|q|836|-6275|-42564
+Mata dos Morenos|q|836|-6274|-42564
+Mata Verde|q|1877|-12014|-41399
+Mata Florença|q|1877|-11855|-41263
+Mata Verde|i|5202|-14539|-53127
+Mata do Milho|q|1839|-11311|-41479
+Mata de Dentro|q|1983|-12418|-42136
+Mata Grande|q|876|-7654|-40660
+Matão|q|1362|-7225|-35503
+Mata do Pantaleão|q|569|-2067|-44785
+Mata Praga|q|578|-2908|-45022
+Assentamento Mata Bonita|l|5219|-15391|-55995
+Mata Cavalo|q|5252|-15919|-56414
+Mata Cavalo - Pequizeiro|q|5252|-15915|-56419
+Mata Cavalo de Baixo|q|5252|-15866|-56415
+Mata Cavalo de Cima|q|5252|-15810|-56368
+Recanto da Mata|n|3719|-23155|-48137
+de Mata|q|502|-2033|-44668
+Fazenda Mata Escura|q|2112|-12044|-38595
+Mata Verde|i|444|-9567|-48277
+Matadouro|n|1786|-10661|-37553
+Mata Geral|a|251|-7923|-50419
+Mata Verde|i|431|-6019|-47805
+Mata Grande|q|387|-10774|-48114
+Mata Pasto|o|882|-4904|-42877
+Mata Azul|n|5471|-13112|-48608
+Mata Verde Ximawa|i|5294|-10903|-60829
+Mata Grande|i|384|-6076|-47517
+Recanto da Mata|o|4102|-23373|-51080
+Mata Virgem|q|383|-10376|-46494
+Mata Negra|o|1509|-8329|-36010
+Chácaras Mata dos Coqueiros|o|2490|-20023|-45018
+Mata dos Coqueiros|o|2490|-20023|-44997
+Mata das Varas|a|1793|-10388|-36631
+Mata Negra|o|3759|-22295|-47475
+Mata do Sossego|a|1988|-13932|-39297
+Mata Vaca|o|3139|-19263|-40012
+Povoado Matapasto|o|653|-4911|-42899
+Fazenda da Mata|o|2848|-21667|-46547
+Mata da Cachoeira|o|1865|-11871|-45532
+Mata do Puba|o|1865|-12162|-45598
+Do Matão|o|3611|-22258|-47000
+Sítio Mata|o|941|-7154|-39398
+Sítio Mata 1|o|941|-7157|-39398
+Mata Escura|o|2281|-18479|-47991
+Matão do Piaçacá II|o|308|257|-51514
+Mata Grande|o|2604|-19451|-43410
+Recanto da Mata|o|2768|-19792|-45036
+Matapoã|o|1778|-10628|-37462
+Mata do Silvano|o|2805|-18833|-47264
+Mata Cabra|l|1631|-8974|-38209
+Mata do Ermo|o|475|-5755|-45110
+Matão de Cima|o|2034|-11115|-40630
+Mata|l|1678|-9860|-36634
+Sítio Mata 2|l|1678|-9854|-36634
+Fazenda Matão|o|2201|-11800|-39012
+Matão|o|2259|-21525|-45867
+Mata Fresca I|o|903|-4830|-37413
+Mata Fresca II|o|903|-4894|-37507
+Mata Fresca III|o|903|-4870|-37487
+Mata Fresca IV|o|903|-4880|-37474
+Matão|o|3706|-22051|-47275
+Mata Fria|o|533|-5827|-46221
+Fazenda Matão Henrique Cenci|o|5393|-16255|-47502
+Mata|o|1953|-10437|-39035
+Sítio Mata Pasto|o|966|-6352|-38789
+Mata Fria|o|1074|-3525|-41090
+Matão|o|1074|-3485|-41194
+Fazenda do Matão|o|2523|-22844|-46358
+Mata|o|3238|-22806|-42640
+Mata Verde|l|191|-8010|-50907
+Mata do Abílio|o|2365|-20969|-45334
+Mata Fresca|o|1051|-4116|-40829
+Mata da Onça|o|2194|-12337|-41755
+Mata Azul|a|390|-7007|-48647
+Mata|o|2060|-13896|-41863
+Bairro do Matão|o|3532|-23949|-49428
+Lagoa da Mata|o|1795|-10243|-37403
+Mata Grande|o|2064|-13137|-42810
+Mata do Juazeiro|o|2064|-13200|-42638
+Sítio Mata|o|971|-4225|-40741
+Lagoa da Mata|o|1779|-11362|-37776
+Mata da Caiçara|o|1023|-3472|-38973
+Mata dos Viola|o|510|-6056|-44017
+Mata da Chuva|o|1489|-8510|-35704
+Matão do Roberto 2|o|1748|-10029|-36426
+Sítio Mata D'água 2|o|1681|-9762|-36793
+Sítio Mata d'Água|o|1681|-9768|-36793
+Mata Redonda|o|1618|-7935|-38684
+Mata Verde|o|2158|-11537|-37844
+Mata do Estado|o|1911|-11377|-40064
+Mata Quiri|o|1743|-9947|-36578
+Mata Quiri 2|o|1743|-9961|-36586
+Mata Verde|o|1743|-9919|-36598
+Mata Virgem|o|582|-5487|-43643
+Fazenda da Mata|o|2426|-20476|-44783
+Mata do rio do ouro|o|2151|-13560|-42760
+Mata Grande|o|488|-4015|-43141
+Mata do Salgado|o|2398|-19005|-46162
+Fazenda Mata|o|1934|-12134|-38785
+Fazenda Matambina 1|o|1934|-12145|-38795
+Matacosta|o|1934|-12128|-38778
+Assentamento Mata do Diamante|o|2844|-19540|-44988
+Mata Limpa|o|786|-3687|-42416
+Mata Fresca I|o|957|-4074|-38635
+Sítio Mata|o|1055|-5379|-39649
+Sítio Mata I|o|1055|-5375|-39654
+Mata Velha|o|1838|-12450|-38754
+Mataram Gomes|o|1826|-11450|-37641
+Mata do Edgar|o|615|-3464|-42647
+Mata Amarela|o|1683|-9498|-36715
+Mata da Onça|o|1717|-9732|-37572
+Matão|o|454|-4611|-43270
+Mata Redonda 1|o|1249|-7335|-34966
+Mata da Xica 2|o|1249|-7323|-34888
+Sítio Mata|o|1678|-9853|-36629
+Mata Pasto|o|935|-6657|-38991
+Mata|o|1684|-10221|-36687
+Mata Grande|o|2163|-11845|-38965
+Mata do Barreiro|o|2634|-19526|-43761
+Bairro Matão|o|3358|-23678|-48739
+Mata do Gobeu|o|1747|-9600|-36547
+Mata dos Alves|o|572|-2841|-43661
+Mata Pau|o|3147|-20288|-41406
+Mata Pasto|o|581|-6332|-43944
+Sítio Mata dos Belos|o|1250|-6622|-38378
+Sítio Mata Verde|o|1516|-9113|-36384
+Mata da Cigarra|o|525|-5282|-44314
+Lagoa da Mata|o|1810|-10417|-37412
+Lagoa da Mata|o|1255|-6569|-35782
+Mata Velha I|o|1255|-6543|-35780
+Mata Fresca|o|1040|-6216|-39252
+Sítio Mata do Roçadinho|o|1559|-8727|-36371
+Fazenda Mata Verde|o|1671|-8904|-35673
+Mata de Dios|o|2140|-11385|-41996
+Povoado Mata Burro|o|1677|-9390|-36814
+Mata Velha|o|511|-3797|-44795
+Da Mata|o|2511|-20683|-44193
+Sítio Mata Redonda 1|o|1640|-7837|-38131
+Sítio Mata Redonda 2|o|1640|-7835|-38130
+Sítio Mata Redonda 3|o|1640|-7836|-38126
+Mata|o|1983|-12572|-42222
+Mata de Hipolito|o|1983|-12580|-42230
+Mata Grande|o|514|-5567|-47268
+Mata Velha|o|1942|-12146|-44151
+Mata de Cima|o|2703|-22328|-45271
+Mata Escura|o|2152|-11089|-38384
+Mata Porco|o|2609|-20430|-44416
+Matão|o|2339|-22432|-45570
+Mata Pau|o|3131|-19782|-40957
+Mata do Mel|o|2235|-11190|-40881
+Mata Limpa|o|814|-5668|-42989
+Matatu|o|2671|-20829|-44132
+Mata|o|2466|-20772|-45491
+Mata|o|1947|-13881|-41790
+Matas|o|907|-4379|-39001
+Fazenda Mata Azul|o|5361|-18251|-48901
+Mata Fresca|o|792|-3717|-42533
+Sítio Mata Fresca 1|o|1512|-7743|-39248
+Sítio Mata Fresca 2|o|1512|-7743|-39260
+Sítio Mata Grande|o|1626|-7519|-39490
+Mata Verde|o|2240|-12216|-41046
+Matadouro|o|2563|-20533|-42947
+Mata da Pedra|o|3002|-20291|-45116
+Mata do Feijão|o|2531|-19241|-43076
+Mata do Feijão II - Rodovia|o|2531|-19242|-43080
+Mata do Mel|o|1490|-8964|-36550
+Mata de Baixo|o|566|-3470|-42905
+Mata de Cima|o|566|-3480|-42923
+Matadouro|o|3410|-20414|-49750
+Mata Fresca|o|1036|-7067|-40017
+Mata Alta|o|805|-4131|-42645
+Mata do Cedro|o|2533|-19902|-44528
+Comunidade Matão|o|4291|-23882|-50042
+Mata Vermelha|o|1665|-9971|-36705
+Fazenda da Mata|l|2278|-19292|-44174
+Lagoa da Mata|o|1344|-6710|-35400
+Mata|o|2112|-12031|-38668
+Mata Fria|o|634|-4984|-44567
+Mata dos Correias|o|2836|-20529|-44450
+Mata de Oitis|o|1317|-7387|-38277
+Mata do Cintra|o|2957|-20615|-45013
+Fazenda Mata da Chuva|o|5360|-15458|-51226
+Mata Escura|o|775|-5037|-41679
+Mata|o|2501|-19142|-42821
+Mata do Braga|o|2496|-18915|-43318
+Fazenda da Mata|o|2985|-19669|-44504
+Mata dos Belchior|o|2251|-20900|-45385
+Mata dos Lemos|o|2814|-20295|-45240
+Mata dos Pereira|o|2814|-20286|-45294
+Matacães|o|2247|-20444|-43048
+Matança|o|822|-7912|-43172
+Mata|o|2484|-20476|-43086
+Mata Cães|o|2484|-20483|-43105
+Mata Cães de Baixo|o|2484|-20447|-43063
+Mata Cães de Cima|o|2484|-20493|-43122
+Lagoa da Mata|o|1319|-6711|-35399
+Lagoa da Mata II|o|1319|-6714|-35394
+Matadouro|o|2884|-20258|-42940

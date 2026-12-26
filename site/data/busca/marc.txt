@@ -1,0 +1,138 @@
+Marco|b|169|-1437|-48459|59847
+São Marcos|b|2162|-12926|-38438|22962
+Marcos Freire|b|1552|-8145|-34982|19845
+Jardim Marco Zero|b|303|-7|-51078|16700
+São Marcos|b|2309|-19871|-43911|6283
+Marçola|b|2309|-19942|-43910|6025
+São Marcos|b|4261|-25614|-49164|10467
+Marcos Freire II|b|1798|-10860|-37065|12287
+Marcos Moura|b|1416|-7166|-34980|11187
+Jardim São Marcos|b|3434|-23660|-46812|8972
+Marcilio de Noronha|b|3170|-20347|-40423|11910
+São Marcos|b|3166|-20127|-40320|5699
+Marcelo Déda|b|1817|-10935|-37105|9868
+Marcos Freire I|b|1798|-10847|-37069|5755
+Marcela|b|1778|-10670|-37422|6369
+Marcos Freire III|b|1798|-10833|-37081|4946
+São Marcos|b|4447|-26315|-48884|3200
+Sítio dos Marcos|b|1539|-7815|-34890|5093
+São Marcos|b|3211|-22403|-41823|3258
+São Marcos|b|653|-5111|-42837|3078
+São Marcos|b|3115|-19520|-40669|2881
+Marciano Brandão|b|2805|-18947|-47000|2940
+São Marcos|b|3105|-19800|-40274|2566
+Marcos Freire|b|21|-12729|-60154|1476
+Marciliano Fernandes|b|4539|-26973|-50418|2814
+São Marcos|b|4385|-28641|-49417|1091
+Marco de Sousa|b|826|-7106|-41418|1047
+Marco Leite|b|3560|-23162|-46884|579
+São Marcos|b|2315|-20040|-44243|454
+Jardim Marcante|b|4010|-25733|-53075|855
+Marcondes Bernardes Ferreira|b|2630|-18996|-49491|644
+Marcos Galvão|b|54|-10992|-68746|727
+Residencial São Marcos|b|3870|-23377|-47791|392
+Vila Marcos|b|5006|-28389|-54946|599
+São Marcos II|b|3166|-20125|-40318|188
+Marcelo|b|4730|-28650|-53595|279
+Marchesini|b|4579|-28838|-49853|302
+São Marcos|d|5079|-29513|-56844
+Marcílio Dias|d|4369|-2135|-50390
+Marco Rondon|d|15|-12228|-60684
+Marcianópolis|d|5420|-17965|-50008
+Marcorama|d|4780|-29274|-51624
+Marcionópolis|d|4248|-26113|-53646
+Marcondésia|d|3619|-20878|-48715
+Marcolino Moura|d|2155|-13598|-41691
+São Marcos Baixo|d|4719|-27649|-53026
+Centro do Marcolino|p|475|-5362|-45367
+Marçal de Souza|i|5122|-20469|-54570
+Marcação|p|1722|-10318|-36444
+Marcelândia|p|5472|-17724|-48907
+Marcos|p|2147|-9565|-42041
+Fazenda São Marco|i|138|3044|-60485
+Marco de Cimento|p|5213|-10414|-55497
+Marcos Júlio|p|697|-8984|-44322
+Marco da Costa|p|3218|-22471|-43362
+São Marcelo|p|1961|-11021|-45525
+Condomínio Santa Marcelina|n|3452|-20463|-47314
+Vila Marcão|p|0|-12132|-61991
+Marçal|p|620|-3325|-43462
+Marcelina|p|1848|-11702|-38178
+Márcia Cordeiro Lima|a|5569|-15547|-47697
+Marceneiro|p|1720|-9298|-35400
+Marcelino Gomes|p|2108|-12732|-42166
+Marcolândia|p|663|-5194|-48000
+Marcela|p|2272|-16046|-41626
+Condomínio São Marcos|n|3870|-23377|-47793
+Comunidade São Marcos|p|5074|-27683|-54559
+São Marcos|p|50|-9670|-62102
+Chácara São Marcelo|n|3612|-22398|-46983
+São Marcos|i|5198|-15376|-52905
+Marcolino|i|533|-5886|-45595
+Chácara São Marcelo|n|3525|-22422|-46861
+São Marcos|n|4768|-29179|-51383
+Marcelino|q|476|-2795|-42868
+São Marcelino|i|125|925|-67201
+Lagoa dos Marcelinos|p|845|-6935|-41484
+Marco da Redenção|i|126|-3387|-69242
+Marco da Redenção|i|124|-3387|-69244
+São Marcos|q|256|-909|-48626
+Marcos|i|0|-12034|-62529
+Marcela|q|580|-2612|-44992
+Marcedo|q|2622|-20395|-45036
+São Marcos 2|q|643|-2844|-44851
+São Marcos|q|643|-2844|-44861
+São Marçal|q|643|-2911|-45001
+São Marcos|i|164|-3574|-56865
+Loteamento do Marcolor|n|3917|-23886|-53901
+Marculina|q|471|-1694|-45134
+Marcão Hortfrut|o|5569|-15675|-48121
+Marcação|i|1859|-10629|-38599
+Condomínio do Marco|n|4956|-27728|-52752
+Marcineiros|q|2916|-16938|-40685
+Marcineiros|q|2313|-16808|-40596
+Vila Marcol|o|16|-9767|-66322
+Marco Freire|a|121|-2051|-59916
+Marcos Freire|a|324|-5987|-48215
+Marcela|o|2743|-16372|-43852
+Marcação|a|1749|-9931|-36963
+Condomínio São Marcos|o|3570|-22557|-47315
+Marcha Brasil|a|1989|-14617|-39984
+Marcelo Déda - Tingui|a|1788|-10697|-37233
+Chácaras São Marcos|o|5381|-17891|-47683
+Fazenda São Marcos|o|3523|-23920|-48792
+Vila São Marcos|o|593|-2693|-45228
+São Marcos|a|735|-8886|-44408
+Marcio Matos|o|2012|-16911|-39610
+Fazenda Marcação|o|1741|-9854|-36158
+Marcela|o|999|-7361|-38701
+Marcela I|o|999|-7361|-38705
+Sítio Marcelina|o|1487|-9251|-36680
+Assentamento Marcos|o|774|-4632|-42479
+Marco|o|1023|-3546|-38982
+Marco I|o|1023|-3553|-38986
+Fazenda Marcação|o|1653|-9494|-36133
+Sítio Marçal|o|1523|-7435|-39820
+Marcos|o|564|-5530|-43069
+Fazenda São Marcos|o|3701|-23332|-49435
+São Marcos 2|o|2242|-13654|-39589
+Fazenda Marceira|o|1751|-9370|-36323
+Marco do Meio|o|1805|-10848|-38184
+Marcela II|o|580|-2609|-44979
+Marcelo|o|2127|-10818|-40319
+Marcal|o|828|-6842|-40522
+Marciano|o|1984|-11666|-41840
+Marcação|o|1677|-9474|-36840
+Sítio Marcos|o|970|-6809|-38725
+Fazenda Marcondinha|o|3910|-23054|-49769
+Centro dos Marcelinos|o|485|-4342|-45012
+Marcos Freire|o|5132|-20743|-55494
+Sítio Marcelina|o|1322|-7345|-35741
+Sítio Marcelina 1|o|1322|-7349|-35739
+Fazenda São Marcelo|o|5241|-10197|-58494
+Fazenda Marcação|o|1690|-9857|-36160
+Marcanaí|o|2038|-11655|-37535
+Marco Oito|o|3482|-21874|-50327
+Assentamento Marcos Policarpio|o|797|-6892|-41072
+Marcos Borges|o|856|-6861|-41359
+Fazenda Marco Polo|o|5394|-17176|-48727

@@ -1,0 +1,110 @@
+Paciência|b|3242|-22893|-43638|105701
+Pacaembú|b|4102|-23281|-51148|12411
+Pacoval|b|303|57|-51056|11704
+Pacaembú|b|3067|-18884|-48292|8260
+Pacheco|b|3247|-22833|-42970|7117
+Jardim Pacaembu|b|3560|-23185|-46862|7667
+Pacheco II|b|3247|-22821|-42970|5631
+Pacaembu|b|3980|-24959|-53418|5474
+Pacheco|b|934|-3688|-38644|2255
+Morro Pacheco|b|3809|-23933|-46339|1776
+Paciência|b|830|-4291|-41772|2873
+Pacoval|b|280|-715|-48512|1919
+Pachecos|b|3203|-22824|-42776|730
+Pacheco|b|1102|-5346|-36833|1158
+Pacoíba|b|3499|-23728|-45317|83
+Pacheco|b|1053|-5269|-38261|38
+Pacotuba|d|3112|-20763|-41273
+Pacheca|d|4671|-31129|-51787
+Pacoval|d|248|-2451|-54100
+Paciência|d|2854|-15825|-43062
+Paciência|p|4436|-26996|-48771
+Paciência 2|p|4436|-26991|-48774
+Paciência 3|p|4436|-26997|-48769
+Pacheco|p|3186|-22636|-42094
+Pacamorema|p|195|-656|-47789
+Pacas|p|587|-4811|-44616
+Fazenda Paciência|p|1934|-12286|-38702
+Pacaré|p|1405|-6886|-34951
+Assentamento Pacu|p|1717|-9659|-37505
+Pacas|p|515|-5073|-44356
+Pacheco|p|1941|-11463|-38205
+Pacas do Massan|p|572|-2851|-43972
+Pacheco|p|2190|-12719|-39161
+Paciência|p|648|-6458|-46605
+Pacaembu|n|3298|-21172|-50417
+Pacas|p|619|-4812|-44616
+Pacova|p|3867|-24017|-48688
+Pacujá|p|265|-933|-47363
+Pacas|n|593|-2549|-45154
+Pacuã|q|593|-2265|-45044
+Pacuí|q|1900|-10111|-40820
+Paca e Aningal|q|292|-1719|-46255
+Comunidade Pacoval|p|5299|-14007|-55365
+Pacovinha|i|5240|-10886|-59236
+Pacovao|i|87|-4444|-60104
+do Pacovão|i|87|-4431|-60150
+Pacapuá|i|305|3760|-51607
+Pachola / Alto Ramalho|i|5267|-14302|-54685
+Pacal|n|220|-3466|-52903
+Pacú|i|97|-2333|-66809
+Pacoval|q|652|-4326|-44054
+Pacuí|q|2738|-15212|-43254
+Pachorra|q|643|-2848|-44978
+Pachorra 2|q|643|-2859|-44981
+Pacuí|q|235|-1543|-47114
+Pacurí|q|453|-2256|-44497
+Pachecão 2|q|562|-3555|-43215
+Pacuquara|a|186|-1257|-48007
+Pacoval|q|194|-1866|-55135
+Pacoval do Alenquer|q|194|-1889|-55114
+Pacheco|q|3090|-16572|-42300
+Pacheco|q|1964|-11410|-42558
+Pacheco|q|2312|-16956|-42490
+Pacheco 2|q|2312|-16947|-42482
+Pacheco|q|2457|-16588|-42301
+Pacuí dos Gorutubanos|q|2788|-15125|-43283
+Pacuí|q|2551|-15083|-43117
+Pachichu ( Patos )|a|980|-3020|-39730
+Pacui|o|303|662|-50753
+Pacas|a|1708|-9235|-35933
+Paciência I|o|4436|-26980|-48769
+Paciência II|o|4436|-26990|-48780
+Pacheco 2|o|3203|-22804|-42752
+Pacheco 2|o|3186|-22636|-42083
+Sítio Pacas|o|1648|-8162|-35304
+Pacotuba|o|3915|-25302|-49336
+Pacova|o|3523|-24013|-48709
+Pacheco|o|593|-2573|-45244
+Paciência|a|399|-8076|-48188
+Paciência dos Neves|o|4369|-26178|-50573
+Pacatuba|o|1440|-7044|-35166
+Pacheco|o|1821|-10861|-37889
+Sítio Paciência dos Pintos|o|1005|-5656|-39650
+Paca|o|656|-5288|-44777
+Povoado Pacumã|o|624|-5552|-44374
+Pacas|o|467|-3826|-44610
+Pacu|l|2596|-19443|-44467
+Paciência|o|2634|-19539|-43742
+Pacas de Baixo|o|572|-2870|-43999
+Bairro das Pacas|o|3748|-24278|-48862
+Fazenda Pacheco|o|2190|-12712|-39165
+Paciência|o|2400|-20635|-44594
+Pacheco|o|565|-3790|-44474
+Pacas|o|1502|-8386|-35839
+Paconé|o|3562|-24334|-47604
+Pacas|o|546|-5035|-44882
+Sítio Pacaré 1|o|1610|-7840|-35847
+Sítio Pacaré 2|o|1610|-7850|-35852
+Pachecos|o|4296|-25060|-51523
+Pachical|o|604|-2896|-43445
+Sítio Pachicu|o|1378|-6637|-37564
+Pacaus|o|718|-9286|-43292
+Paciência|o|2248|-18964|-42460
+Pachecos|o|2538|-16893|-42349
+Pacheco|o|1634|-9072|-36657
+Comunidade Pacu|o|2596|-19458|-44521
+Paca|o|959|-4222|-38968
+Pacuí 2|o|2788|-15125|-43282
+Paciência|o|2423|-20952|-43412
+Bairro das Pacas|o|3347|-24334|-49227

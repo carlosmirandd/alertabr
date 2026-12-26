@@ -1,0 +1,60 @@
+Jardim Catarina|b|3247|-22791|-43000|66278
+Jardim Guanabara|b|3242|-22813|-43202|27084
+Jardim Carioca|b|3242|-22806|-43193|20374
+Jardim América|b|3242|-22810|-43323|20244
+Jardim Primavera|b|3199|-22689|-43266|40270
+Jardim Conceição|b|3654|-23578|-46801|40738
+Jardim das Oliveiras|b|949|-3781|-38504|26351
+Jardim São Paulo|b|1596|-8082|-34944|29996
+Jardim Camburí|b|3174|-20257|-40267|48286
+Jardim Botânico|b|3242|-22964|-43224|15871
+Jardim das Margaridas|b|2162|-12896|-38358|20637
+Jardim Sulacap|b|3242|-22896|-43394|14396
+Jardim Sumaré|b|3249|-22779|-43338|34755
+Jardim Iracema|b|949|-3721|-38584|19005
+Jardim Carvalho|b|4931|-30055|-51146|23405
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Jardim Atlântico|b|1575|-7974|-34845|36245
+Jardim Santo André CDHU|b|3801|-23706|-46495|27028
+Jardim Vitória|b|2309|-19852|-43876|18163
+Jardim Cidade Universitária|b|1337|-7156|-34835|25582
+Jardim Jordão|b|1552|-8146|-34933|27337
+Jardim Iririú|b|4447|-26263|-48805|26501
+Jardim Guandu|b|3224|-22824|-43612|22143
+Jardim Paraíso|b|4447|-26213|-48823|23169
+Jardim Meriti|b|3249|-22787|-43368|26158
+Jardim Oceania|b|1337|-7083|-34835|20651
+Jardim Itu|b|4931|-30020|-51138|17565
+Jardim Felicidade|b|2309|-19828|-43928|14208
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Jardim Roberto|b|3654|-23547|-46805|20704
+Jardim das Américas|b|4005|-25459|-49229|15059
+Jardim da Penha|b|3174|-20285|-40295|26720
+Jardim Leopoldina|b|4931|-30021|-51114|16151
+Jardim Vila Galvão|b|3479|-23466|-46560|15804
+Jardim Guanabara|b|949|-3724|-38590|12299
+Jardim Irmã Dolores|b|3836|-23970|-46448|24906
+Jardim Palmares|b|3224|-22762|-43515|17945
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Jardim Guanabara|b|2309|-19827|-43936|12134
+Jardim Canaã|b|3067|-18964|-48329|18073
+Jardim Paulista|b|1586|-7952|-34897|23119
+Jardim Metrópole|b|3249|-22764|-43336|21157
+Jardim Carvalho|b|4186|-25053|-50137|22606
+Jardim Cearense|b|949|-3801|-38566|10898
+Jardim Brasília|b|3067|-18898|-48303|16618
+Jardim|b|3801|-23649|-46537|16122
+Jardim Europa|b|3067|-18942|-48338|16212
+Jardim Rio Branco|b|3836|-23973|-46479|21497
+Jardim Alterosas 2 Seção|b|2315|-19941|-44166|19586
+Jardim Terezópolis|b|2315|-19952|-44119|19566
+Jardim do Lago|b|3560|-23219|-46863|18888
+Jardim América|b|949|-3753|-38542|10286
+Jardim Alvorada|b|3224|-22762|-43488|15054
+Jardim Holanda|b|3067|-18960|-48316|15529
+Jardim América|b|2309|-19946|-43973|10163
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Jardins|b|1205|-5736|-35307|26955
+Jardim Marco Zero|b|303|-7|-51078|16700
+Jardim Limoeiro|b|3166|-20210|-40249|15677
+Vila Jardim|b|4931|-30034|-51153|11411

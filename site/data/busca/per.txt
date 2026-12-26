@@ -1,0 +1,282 @@
+Pernambués|b|2162|-12971|-38465|52564
+Periperi|b|2162|-12866|-38468|37887
+Pero Vaz|b|2162|-12952|-38489|17988
+Vila Peri|b|949|-3788|-38581|17550
+Periquito|b|3199|-22779|-43323|18036
+Perobal|b|3531|-23427|-46338|14028
+Jardim Pernambuco|b|3224|-22753|-43498|10297
+Perpétuo Socorro|b|303|47|-51047|10204
+Periolo|b|3980|-24942|-53413|10609
+Perequê|b|3478|-23930|-46185|10845
+Perobinha|b|4102|-23268|-51214|8129
+São Peregrino|b|4701|-29168|-51190|7203
+Pereira Lobo|b|1754|-10924|-37069|4577
+Jardim Pérola|b|2558|-18873|-41972|5776
+Perpétuo Socorro|b|174|-1038|-46770|6735
+Perequê-Açu|b|3888|-23421|-45065|6958
+Perissê|b|3223|-22299|-42531|3667
+Perpétuo Socorro|b|232|-1892|-55522|4746
+Pereiros|b|1392|-6786|-37800|5232
+Parque Perequê|b|3175|-23021|-44536|2619
+do Pera|b|93|-4084|-63128|3517
+Pérola do Maicá|b|264|-2461|-54675|1970
+Perocão|b|3125|-20629|-40472|2558
+Pernambuco|b|3478|-23958|-46183|1695
+Pereiros|b|971|-4305|-40701|3054
+Vila Perequê|b|3434|-23644|-46811|1617
+Morro do Peralta|b|4398|-27695|-48551|1177
+Perpétuo Socorro|b|3115|-19540|-40629|1866
+Perequê-Mirim|b|3888|-23488|-45107|1936
+Morro do Perez|b|3175|-23002|-44311|1454
+Pereiras|b|3353|-22856|-46559|1430
+Perobas|b|2606|-20241|-43793|2064
+Pernambuquinho|b|928|-7039|-39292|2621
+Perequê|b|3499|-23811|-45362|1900
+Perobas|b|3203|-22783|-42810|845
+Perpétuo Socorro|b|4730|-28652|-53603|1325
+Perpétuo Socorro|b|204|-1976|-48959|1214
+Perpétuo Socorro|b|4562|-26353|-52856|1531
+Alto Peró|b|3056|-21689|-45263|952
+São Peregrino|b|4887|-28772|-51612|1162
+Vila Pereira|b|3525|-22447|-46820|761
+Jardim Perimetral|b|5184|-9871|-56071|727
+Jardim das Perdizes|b|3870|-23340|-47863|461
+Pérola|b|4773|-29055|-51194|700
+Peru|b|100|-7054|-71692|633
+Perove|b|3434|-23635|-46893|233
+Pernambuco|b|2842|-17298|-44923|237
+Perdizes|d|3829|-23538|-46671
+Perus|d|3829|-23407|-46753
+Parque Perequê|b|3416|-23841|-46411
+Perequê|b|3416|-23859|-46414
+Pereira|d|2168|-11314|-39859
+Vila Pereira|d|2754|-17981|-40760
+Pericó|d|4558|-28162|-49757
+Perpétuo Socorro|d|2310|-19317|-42364
+Perdilândia|d|2940|-18814|-50304
+Perseverança|d|267|-980|-48016
+Perpétuo Socorro|d|1471|-8539|-36721
+Pereirinhas|d|2481|-20655|-44274
+Pérola Independente|d|4122|-24533|-53741
+Pernambuquinho|d|959|-4211|-38948
+Pernambuca|p|3191|-21810|-41492
+Periquito|p|2239|-15027|-40774
+Alto dos Pereiras|p|995|-4012|-38857
+Lagoa Perto|p|469|-4284|-44800
+Pereiros|p|1452|-6670|-38302
+Pereira|p|893|-3123|-40040
+Pereira|p|2177|-12494|-39339
+Bairro da Pernambucana|n|3824|-23246|-45819
+Perpétua|p|1852|-11143|-39002
+Peri-Mirim|p|162|-979|-46593
+Pereira|p|611|-2815|-45525
+Bairro dos Pereiras|p|3847|-22639|-46512
+Perelândia|p|1903|-15795|-39264
+Perobas|p|1233|-5252|-35396
+Pernambuquinho|p|1624|-7954|-37208
+Pernambuquinho|p|1365|-7952|-37206
+Perseverança|p|269|-1845|-47636
+Perus|p|513|-1496|-44783
+Periá|p|535|-2637|-43460
+Comunidade Pernambuco|p|100|-6980|-71475
+Perobal|p|2744|-22380|-46560
+Peroba|p|965|-4658|-37452
+Perucaba|p|1684|-10147|-36534
+Novo Pernambuco|p|1506|-7662|-37765
+Peri Peri|p|1870|-15141|-41237
+Perdões|p|2762|-19700|-43059
+Alto Pererú|p|267|-722|-48056
+Pereru de Fátima|p|267|-700|-48042
+Comunidade Perseverança|p|74|-3225|-64792
+Sítio Peri Peri|p|1564|-8652|-35923
+Vila Pernambuco|p|1220|-5164|-36996
+Perilândia|p|5561|-15671|-49607
+Pernambuco|p|205|-1467|-48018
+Pernambuquinho|p|1123|-4940|-37165
+Vila Pereira Barreto|n|3753|-23699|-46374
+Pereiras|p|2283|-20626|-42456
+Peruca|p|2105|-12767|-41158
+Perinho/Boa Vista|n|3363|-23043|-45713
+Pereiros|p|700|-4581|-42179
+Pericumã|q|593|-2748|-45200
+Perobas|p|2649|-19172|-43889
+Pereiros|p|804|-4581|-42182
+Pêra|q|2196|-10454|-40188
+Peruíbe|i|3690|-24186|-46983
+Peroba|q|1874|-13043|-43113
+Pereiros|p|1170|-5280|-35987
+Pereira|i|99|-7276|-62295
+Perna|q|541|-3455|-44228
+Bairro Peropava|q|3744|-24445|-47659
+Perseverança de Jesus|i|112|-5604|-60799
+Comunidade Periquito|i|125|1057|-69265
+Pernambuco|p|307|1728|-50930
+Peruana|q|232|-1690|-55265
+Peroba|q|162|-1118|-46459
+Pernambuco|q|2060|-13598|-41943
+Peri|i|70|-10536|-69839
+Residencial Pérolas de Itabaianinha|n|1779|-11283|-37805
+Perobas|n|3119|-20288|-40787
+Loteamento Pérola|n|1781|-10998|-37323
+Vila Pereira|q|82|-2749|-57362
+Peroba|n|1698|-8926|-35167
+Peraputanga|q|5272|-16276|-56645
+Pernambuco|q|190|-1866|-48038
+Pereiro|i|1537|-8674|-37777
+Pereiro - Kambiwa serra do periquito|i|1537|-8670|-37795
+Pereiros|i|1541|-8679|-37779
+Vila Pereira|n|3699|-23076|-46397
+Perimirim|q|461|-3346|-44652
+Peral|q|536|-2666|-43984
+Perpétua|q|1704|-9186|-35499
+Peri Peri|n|1659|-9662|-36135
+Loteamento Perimetral|n|1473|-8497|-36045
+Pereirinha|n|3437|-22522|-47133
+Pericumã|q|480|-2494|-44932
+Peri Açu|q|453|-2279|-44493
+Perizinho|q|453|-2268|-44618
+Peroba|q|453|-2304|-44596
+Peroba de Baixo|q|453|-2311|-44614
+Perdizinha|n|2824|-19648|-47375
+Perdiz|i|5200|-12904|-57995
+Periperi|q|675|-6157|-42967
+Perizes de Baixo|n|470|-2913|-44346
+Peruaçu|i|2608|-14983|-44354
+Periperi|q|2141|-14624|-41672
+Perijuçara|q|468|-2771|-44120
+Peri Juçara|q|468|-2771|-44117
+Pericumã 2|q|590|-2511|-44951
+Pericumã 3|q|590|-2534|-44926
+Pericumã|q|590|-2522|-44935
+Pericauá|q|502|-1967|-44505
+Pericumã|q|534|-2121|-44586
+Pereiras|n|3054|-22700|-46405
+Peroba|q|2054|-13455|-40258
+Perigara|i|5196|-16921|-56229
+Bairro dos Pereiras|n|3872|-23294|-49228
+Pereira|q|2713|-18421|-42931
+Recanto das Perobas|o|4102|-23369|-51073
+Pernambuca 2|o|3191|-21807|-41486
+Pernambuca 3|o|3191|-21793|-41476
+Pernambuca 4|o|3191|-21810|-41504
+Peri Peri|o|2743|-16285|-43794
+Perobas|o|2490|-20045|-45046
+Perpétuo Socorro|o|151|-1688|-48995
+Peruba|o|3522|-23749|-48132
+Perigoso|o|501|-5011|-43110
+Fazenda Persico|u|1609|-9040|-40011
+Sítio dos Pereiras|l|1523|-7599|-39694
+Pernambuco|l|2515|-14958|-42823
+Pericato|a|410|-10190|-49346
+Peroba|o|2611|-22398|-45360
+Pericumã dos Araújo|o|593|-2746|-45199
+Pericumã dos Queiroz|o|593|-2720|-45192
+Pereiros|o|1041|-5364|-39489
+Pereiros I|o|1041|-5366|-39486
+Perobas|o|3170|-20378|-40478
+Pereira|o|2196|-10382|-40071
+Pereiras|o|2196|-10383|-40070
+Perequê|o|3690|-24375|-47068
+Pereiras|o|922|-2983|-40897
+Perímetro Irrigado|o|1007|-5127|-38341
+Perímetro Irrigado da Várzea do Boi|o|1062|-5923|-40250
+Perdizes|a|4596|-26933|-51664
+Peropava|o|3744|-24447|-47660
+Centro dos Pereriras|o|512|-4263|-44266
+Fazenda Pereira|o|2177|-12497|-39233
+Pereiros|o|1494|-8739|-37065
+Fazenda Periperi|u|1720|-9244|-35568
+Pereiros|o|920|-4892|-39648
+Perobas|l|2823|-19921|-45062
+Perdidos|o|2194|-12326|-42252
+Comunidade Periquito|o|71|-8066|-72064
+Periperi|o|2060|-14001|-42024
+Periquito|o|1795|-10146|-37471
+Vila dos Perobas|o|2950|-21389|-43591
+Pernambuco|o|4220|-25201|-49267
+Fazenda Peri Peri|o|1748|-9964|-36314
+Fazenda Periquito|o|5514|-14107|-46428
+Fazenda Perdizes|o|2178|-12451|-45312
+Perdizes|o|2178|-12451|-45311
+Perebas|o|2135|-12349|-38222
+Peruca|o|564|-5481|-43352
+Pereiras|o|2781|-22352|-46379
+Periperi|o|2021|-11250|-38303
+Pereiros|o|1025|-6245|-40670
+Pereiros I|o|1025|-6247|-40665
+Pereirão|o|665|-4320|-45246
+Pereiro|o|2117|-12543|-43183
+Comunidade dos Pereiras|o|2455|-18550|-47236
+Pereiras|o|2455|-18550|-47237
+Alto Peropava|o|3498|-24412|-47563
+Peri-Peri|o|2890|-15706|-42423
+Pereiras|o|2946|-20035|-45097
+Sítio Pernambuco|o|3219|-21382|-42165
+Pereiros|o|1537|-8414|-37683
+Perobas|o|3126|-20260|-41540
+Comunidade Perpetuo Socorro do Bacabal|o|85|-2887|-57493
+Perímetro Irrigado III|o|948|-3778|-40293
+Pereiros|o|968|-5653|-40589
+Perpétuo Socorro|o|304|-518|-51624
+Sítio Peri Peri de Cima|l|1746|-9594|-36391
+Centro dos Pereiras|o|580|-2738|-45039
+Periperi|o|2116|-13564|-42351
+Centro dos Pereiras|o|586|-4550|-45219
+Sítio Pereiros 1|o|1527|-7998|-37881
+Sítio Pereiros 2|o|1527|-7953|-37985
+Pereira Pedros|o|1016|-6295|-39035
+Pereira Pedros I|o|1016|-6293|-39034
+Pereira Pedros II|o|1016|-6297|-39037
+Pereira Pedros III|o|1016|-6291|-39033
+Pereiros|o|1583|-8328|-39678
+Pereira|o|2190|-12792|-39229
+Pereiros de Cima|o|1250|-6776|-38490
+Pereiros|o|870|-5538|-40986
+Pereiras|o|2695|-17796|-42257
+Peri de Baixo|o|470|-2898|-44344
+Peri de Baixo I|o|470|-2916|-44355
+Peris de Baixo|o|470|-2923|-44315
+Assentamento dos Pereira|o|523|-5729|-44207
+Pereirinha|o|1530|-8625|-35340
+Perpétuo Socorro|o|2871|-19962|-43750
+Perna Mole|o|1871|-11514|-38851
+Fazenda Pernambuco|o|916|-3024|-41186
+Fazenda Pernambuco I|o|916|-3021|-41184
+Fazenda Pernambuco II|o|916|-3020|-41177
+Pereira|o|916|-2978|-41150
+Fazenda Peri Peri|o|2033|-14683|-42082
+Pereiras|o|2355|-21882|-46157
+Pereira|o|2042|-13957|-39947
+Peri Peri|o|1564|-8647|-35923
+Pereiras|o|2373|-20697|-45493
+Peri Perizinho|o|1612|-8775|-35910
+Fazenda Perdigão|o|2823|-19996|-45074
+Pereirinha|o|3379|-25066|-47916
+Pereira|o|1034|-4762|-41014
+Pereiral|o|3810|-22703|-45632
+Pernambuco|o|1846|-12474|-39141
+Povoado Pereira|o|1670|-9668|-36582
+Pereiros|o|1033|-4279|-40531
+Perigoso|o|764|-7342|-41597
+Periperi|o|2095|-12566|-43210
+Peroba|o|4542|-29086|-49746
+Perpétuo Socorro|o|5052|-29603|-49992
+Sítio Pereiros|o|1275|-7281|-38509
+Centro dos Pernambucos|o|552|-4517|-44918
+Peri Peri|o|1665|-9951|-36709
+Perus|o|2477|-22460|-45316
+Fazenda Perobal|o|6|-12908|-61370
+Fazenda Peri Peri|o|1935|-15000|-41943
+Periquito|o|2451|-19018|-44154
+Pereiras|o|2516|-22049|-45947
+Fazenda Peru de Cima|o|1733|-9866|-35966
+Perobal|o|3275|-23595|-47903
+Perau|o|3913|-24831|-49013
+Pereiras|o|2957|-20641|-44991
+Perobas I|o|2649|-19169|-43875
+Peri Peri|o|1746|-9587|-36389
+Pereira|o|2497|-20170|-42984
+Pernadema|o|777|-9043|-43143
+Pereiras|o|2461|-22673|-45964
+Pereira|o|2484|-20459|-43197
+Perobas|o|2884|-20237|-42903

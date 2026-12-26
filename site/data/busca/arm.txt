@@ -1,0 +1,25 @@
+Armando Mendes|b|111|-3089|-59940|26700
+Jardim Armação|b|2162|-12987|-38438|6591
+Armação|b|4398|-27749|-48509|3870
+Praia da Armação do Itapocorói|b|4501|-26795|-48612|9018
+Armour|b|4974|-30894|-55488|1275
+Armando Negrizoli|b|17|-11165|-61900|663
+Armando Mendes-Mutirão|b|130|-5628|-63183|561
+Armazém|b|2762|-19760|-43028|503
+Armação|b|3499|-23739|-45341|340
+Sítio Armazém|p|1613|-8498|-36538
+Armador|p|977|-3730|-39647
+Armada|q|4684|-30962|-52289
+Armíndio|q|611|-2377|-45399
+Conjunto Residencial Armando Lyra|n|1738|-9034|-36040
+Armazém|l|245|-1367|-48839
+Armazém|o|476|-3080|-43118
+Armazém II|o|476|-3087|-43109
+Armador II|o|977|-3725|-39644
+Armação|o|1005|-5757|-39911
+Armação I|o|1005|-5754|-39904
+Sítio Armênia II|o|984|-6012|-38878
+Sítio Armênia III|o|984|-6014|-38878
+Armador|o|898|-5459|-38187
+Armazéns Delazzeri|o|5205|-13701|-59264
+Vila do Armando|o|2694|-21453|-44431

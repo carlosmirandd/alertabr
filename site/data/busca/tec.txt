@@ -1,0 +1,10 @@
+Santa Tecla|b|5085|-29605|-52218|3432
+Tecelão|b|3753|-23646|-46383|1190
+Vila dos Técnicos|b|3049|-19535|-42641|502
+Parque Tecnológico|b|4020|-25670|-49274|259
+Parque Tecnológico|b|3066|-19720|-47958|70
+Sítio dos Teco|b|3801|-23754|-46460|17
+Teçaindá|d|3595|-22002|-51137
+Tecelão|o|2365|-20853|-45309
+Comunidade Santa Teca|o|86|-9012|-68486
+Santa Tecla|o|5072|-28891|-54141

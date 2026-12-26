@@ -1,0 +1,234 @@
+Uruguai|b|2162|-12934|-38495|26454
+Urca|b|3242|-22951|-43162|5215
+Uruguai|b|882|-5067|-42741|7581
+Uruará|b|264|-2439|-54691|8350
+Urlândia|b|4970|-29717|-53820|8609
+Urca|b|2309|-19871|-44016|3732
+Novo Uruguai|b|882|-5053|-42726|3158
+Alto Uruguai|b|3217|-22798|-43465|4386
+Urussanguinha|b|4329|-28947|-49477|5779
+Chácara Urbana|b|3560|-23182|-46899|2784
+Uraim|b|239|-3000|-47364|4179
+Urupá|b|11|-10884|-61956|3869
+Urumari|b|264|-2463|-54696|2689
+Urucu|b|93|-4094|-63150|4616
+Urbano Teixeira|b|978|-3492|-39602|2974
+Urciano Lemos|b|2287|-19575|-46937|3006
+Urbis IV|b|2003|-14821|-39307|1727
+Urumanduba|b|264|-2485|-54666|1289
+Urbano Novo|b|82|-2800|-57059|2701
+Vila Ursulino|b|3182|-22530|-44206|1453
+Comunidade Urbana de Samambaia|b|3125|-20617|-40495|1430
+Urucará|b|995|-3924|-38682|1511
+Uruguai|b|4684|-31402|-52681|1873
+Urbano Industrial|b|91|-3816|-60363|2168
+Urupês|b|3077|-21586|-45443|1272
+Urbano Centro|b|91|-3822|-60365|2125
+Santa Úrsula|b|1027|-5463|-39705|1803
+Urbano Sebastião Borges|b|91|-3816|-60352|1914
+Santa Úrsula|b|998|-3521|-40345|1618
+Comunidade Urbana de Palmeiras|b|3125|-20527|-40437|790
+Comunidade Urbana de Lagoa Dourada|b|3125|-20554|-40456|790
+Urbano Vista Alegre|b|91|-3820|-60358|1030
+Comunidade Urbana de Andana|b|3125|-20590|-40469|608
+Urucutuba|b|934|-3784|-38644|415
+Urias Novais|b|986|-7587|-39275|1015
+Urucunema|b|946|-3904|-38459|627
+Urbano Horizonte|b|91|-3815|-60361|825
+Comunidade Urbana de Taquara do Reino|b|3125|-20685|-40592|471
+Comunidade Urbana de Jaboticaba|b|3125|-20590|-40437|419
+Uruguai|b|4474|-27107|-53395|993
+Urias Barbosa de Castro|b|2304|-21221|-43780|392
+Urubuquara|b|4405|-26061|-48863|733
+Vila Urupês|b|3972|-24031|-52375|391
+Urubuí|b|121|-2052|-60037|546
+Uruguaia|b|4355|-28255|-49158|527
+Núcleo Urbano de Posse dos Coutinhos|b|3259|-22800|-42718|507
+Comunidade Urbana de Reta Grande|b|3125|-20658|-40618|143
+Comunidade Urbana de Amarelos|b|3125|-20524|-40470|142
+Comunidade Urbana de Maxinda|b|3125|-20669|-40541|140
+Uruaninha|b|3071|-16060|-46259|398
+Uruguai|b|4640|-27667|-51457|301
+Uruguai|b|5091|-27155|-53406|210
+Urussanguinha|b|4579|-28825|-49839|158
+Uruçu-Mirim|d|1535|-8341|-35612
+Uruquê|d|1041|-5139|-39181
+Urucuba|d|1567|-7819|-35413
+Urucuriteua|d|276|-1507|-47316
+Urucuri|d|276|-1545|-47591
+Urimamã|d|1609|-8425|-39953
+Urânia|d|3101|-20472|-40917
+Ururaí|d|3778|-21336|-48848
+Uruceres|d|5561|-15515|-49595
+Uruíta|d|5561|-15670|-49688
+Uruguai|d|4508|-27445|-51858
+Alto Uruguai|d|5055|-27308|-54136
+Uruás|p|1590|-8941|-40575
+Urucutuca|p|1990|-14658|-39121
+Uruaçu|p|1205|-5822|-35315
+Urucu|p|1716|-9458|-36666
+Uri de Cima|p|1602|-8072|-39185
+Vila Uri|p|1602|-8063|-39178
+Urucuré|p|153|-2441|-48584
+Uruaú|p|918|-4255|-38011
+Comunidade Urucurituba|p|80|-3546|-58929
+Ururaí|n|3191|-21812|-41395
+Uruçu|p|1708|-9405|-35880
+Uruba|p|1693|-9815|-36444
+Uruá|p|914|-4330|-38590
+Uruá I|p|914|-4331|-38583
+Núcleo Urbano de Carajás|n|240|-6071|-50069
+Urussanga Velha|p|4605|-28777|-49212
+Uruçu|p|1326|-7214|-35461
+Urucará|p|1086|-6170|-35239
+Urubueua|q|151|-1727|-48857
+Núcleo Urbano de São Domingos|n|3928|-23655|-51472
+Urubuquara|p|242|-1175|-47316
+Sítio Uruba|p|1358|-6578|-35113
+Urucuia|n|2513|-19644|-44354
+Urutu|p|4272|-25647|-52611
+Uruçuzal|q|593|-2390|-44999
+Uruaçu|i|475|-5682|-45212
+Uruá|p|301|616|-50494
+Urunai|i|234|1517|-56084
+Urupadi 2|i|114|-3798|-57214
+Urubu|i|1602|-8185|-38955
+Núcleo Urbano Conjunto Campo Grande|n|2704|-20371|-43467
+Núcleo Urbano Liberdade|n|2704|-20388|-43465
+Núcleo Urbano RO-010|n|19|-11722|-61825
+Núcleo Urbano Pomares-Medianeira|n|4991|-30354|-54273
+Núcleo Urbano Santa Clara|n|4991|-30386|-54355
+Urubuquara|i|125|303|-68669
+Urumutu Lago 1|i|125|1336|-68695
+Ururitawa|i|166|-3610|-49810
+Urbe – BR-040|n|2606|-20235|-43949
+Núcleo Urbano Ajuaí|n|276|-1612|-47748
+Núcleo Urbano Castanheiro|n|276|-1586|-47810
+Núcleo Urbano Cristo Rei|n|276|-1501|-47745
+Núcleo Urbano Livramento do Crauateua|n|276|-1542|-47714
+Núcleo Urbano Menino Jesus - Poeirinha|n|276|-1514|-47360
+Núcleo Urbano Prainha|n|276|-1624|-47811
+Núcleo Urbano Santa Maria do Crauateua|n|276|-1578|-47701
+Núcleo Urbano Santa Maria do Muraiteua|n|276|-1510|-47841
+Núcleo Urbano Santa Rita de Barreiras|n|276|-1616|-47392
+Núcleo Urbano Santana do Urucuri|n|276|-1582|-47594
+Núcleo Urbano Santo Antônio|n|276|-1479|-47543
+Núcleo Urbano São Jorge|n|276|-1481|-47661
+Núcleo Urbano Vila do Carmo|n|276|-1547|-47513
+Urucurituba|i|80|-3499|-58998
+Sítio Urubu|i|980|-2964|-39797
+Núcleo Urbano Conjunto Nova Canaã|n|1795|-10166|-37485
+Urussari|i|9|-12006|-64846
+Urucumacuâ|n|15|-12228|-60684
+Uruaí do Ipixuna|q|202|-1676|-51922
+Urubu|i|1496|-8522|-39391
+Urubu|i|305|3535|-51473
+Urutubinha|i|107|-2659|-67246
+Núcleo Urbano Condomínio Porto Belo|n|1806|-9933|-37258
+Núcleo Urbano Conjunto José Ivan de Aragão|n|1806|-9923|-37474
+Núcleo Urbano Conjunto Júlio Alves de Sá|n|1806|-9900|-37408
+Núcleo Urbano Conjunto Maria Odete|n|1806|-9891|-37415
+Núcleo Urbano Conjunto Maria da Conceição Menezes|n|1806|-9900|-37256
+Núcleo Urbano Conjunto Pedro Canuto de Melo|n|1806|-9968|-37592
+Núcleo Urbano da Estrada João Pinheiro BR-413|n|3060|-18542|-48598
+Núcleo Urbano Rio Parnaíba|n|786|-3488|-42365
+Núcleo Urbano Conjunto Morada do Sol|n|1796|-10463|-37208
+Urupi 1|i|137|2961|-63888
+Urupi 2|i|137|2961|-63882
+Uruçu|q|1749|-10016|-36875
+Uruçu 2|q|1749|-10006|-36879
+Uruçu 3|q|1749|-10019|-36864
+Urbana Tabajara|i|1006|-4796|-40069
+Urubu|i|145|3796|-60282
+Urucuri|i|136|3591|-60930
+Núcleo Urbano do Planalto da Serra Verde|n|3536|-22234|-47721
+Urucu|i|540|-5397|-45882
+Urucu II|i|540|-5405|-45868
+Urucui / Variante|i|540|-5390|-45860
+Uruty|i|297|1186|-52908
+Urbanos do Jacuí|q|4962|-29104|-53216
+Urubu Branco|i|5300|-10671|-51353
+Núcleo Urbano Vila Rodolfo Martinho Meurer|n|4408|-28233|-49194
+Urubedzau|i|5186|-11745|-51521
+Núcleo Urbano Vila Raquel|n|687|-9921|-45484
+Urucutuba Toco|o|934|-3803|-38642
+Fazenda Urca|o|3066|-19571|-48015
+Urucuri|o|151|-1667|-49000
+Urucu|o|941|-7183|-39462
+Bairro do Urânio|o|3237|-22498|-44643
+Urucuzal|o|469|-4180|-44506
+Urubu|o|1784|-10882|-37562
+Urutago|o|4032|-26087|-53020
+Lagoa do Urubu|o|1969|-14228|-42891
+Comunidade Urucuri Grande|l|94|-3906|-62016
+Sítio Uri de Cima|o|1602|-8067|-39182
+Urtiga|o|922|-2997|-40772
+Urucum|o|1074|-3485|-41038
+Urubu|o|1065|-3474|-39332
+Urubu I|o|1065|-3472|-39331
+Fazenda Urtiga|o|2153|-10796|-38482
+Chácara do Uruau|o|918|-4241|-38082
+Lagoa do Uruau|o|918|-4239|-38088
+Lagoa do Uruau I|o|918|-4229|-38089
+Lagoa do Uruau II|o|918|-4226|-38082
+Uruau I|o|918|-4234|-38028
+Urumbeba|l|1701|-9516|-36372
+Urubu / Acauã|o|1492|-8108|-36304
+Fazenda Uruba|o|1919|-12263|-38447
+Uruba|o|1352|-6592|-35115
+Urualina|o|5560|-14633|-49331
+Urubu|o|1821|-10766|-37880
+Urimama 1|o|1609|-8433|-39898
+Urimama 2|o|1609|-8468|-39836
+Urubu|o|2185|-12373|-38934
+Fazenda Urco|o|1837|-12972|-39623
+Santa Úrsula|o|2088|-11664|-41133
+Santa Úrsula|o|1899|-9519|-43324
+Urumaru|o|513|-1345|-45025
+Sítio Urubutinga|o|1592|-8110|-35397
+Urubuquara|o|181|-1043|-48628
+Comunidade Urua Brazão|o|118|-5307|-60729
+Urubu|o|2082|-11408|-40705
+Sítio Urtigas|o|1695|-9775|-36432
+Sítio Urucu 1|o|1568|-7527|-35436
+Sítio Urucu 2|o|1568|-7520|-35431
+Comunidade Urucuzinho|o|94|-3950|-61954
+Uruguai|o|968|-5503|-40272
+Uruba 2|o|1693|-9817|-36449
+Urubana|o|594|-3852|-45179
+Urubu|o|1703|-9140|-37714
+Uruguaia|o|2796|-22510|-45800
+Sítio do Urubu|o|1650|-9302|-37978
+Urucurituba|o|164|-3798|-55517
+Urubu|o|2400|-20595|-44746
+Urucu|o|2029|-13677|-41601
+Centro dos Urus|o|636|-4418|-44823
+Urucu|o|942|-4384|-40851
+Urucu|o|494|-3327|-45038
+Uruçu|o|2224|-14011|-39497
+Uruçu|o|1791|-10106|-37671
+Uruçu 2|o|1326|-7207|-35462
+Uruçu 3|o|1326|-7216|-35457
+Uruçu 4|o|1326|-7215|-35467
+Urucum|o|297|720|-52311
+Urtiga|o|2589|-20866|-45797
+Urucana|o|2702|-21868|-43072
+Urubu|o|1825|-11388|-37855
+Sítio Urubu|o|1322|-7435|-35783
+Urubas|o|1816|-10733|-36937
+Sítio Ursa|o|1334|-7348|-35690
+Urubu|o|891|-7376|-39028
+Urucu|o|2298|-19352|-43846
+Sítio Urucuzinho|o|1061|-6734|-39731
+Sítio Urucuzinho I|o|1061|-6738|-39728
+Sítio Urucuzinho II|o|1061|-6740|-39726
+Sítio Urucuzinho III|o|1061|-6733|-39734
+Sítio Urucuzinho IV|o|1061|-6730|-39737
+Urucuzinho|o|1061|-6732|-39736
+Urupema|o|1426|-6962|-38202
+Uruguaiana|o|503|-2207|-44896
+Uruçu|o|3011|-18753|-42398
+Urubuçu|o|601|-2338|-45691
+Santa Úrsula|o|856|-6637|-41378
+Sítio Ursas|o|1415|-6462|-38482
+Urubutinga|o|2615|-19397|-43250

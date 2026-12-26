@@ -1,0 +1,60 @@
+Sítio Cercado|b|4005|-25544|-49267|102293
+Sítio Mato Dentro|b|3531|-23485|-46296|21180
+Sítio do Campo|b|3726|-23992|-46420|18491
+Sítio dos Pintos - São Brás|b|1596|-8015|-34958|7996
+Sítio dos Vianas|b|3801|-23709|-46516|9776
+Sítio Novo|b|1575|-8025|-34873|4228
+Sítio dos Marcos|b|1539|-7815|-34890|5093
+Sítio Do Apicum|b|633|-2540|-44054|1150
+Sítio São Luís|b|3223|-22337|-42538|1232
+Sítio Quissamã|b|3236|-22106|-41460|2345
+Sitio Tapera|b|3056|-21688|-45238|996
+Sítio Taquaral|b|3801|-23763|-46459|219
+Sítio dos Teco|b|3801|-23754|-46460|17
+Sítio Cafezal|b|3416|-23873|-46420|30
+Sítios Novos|d|934|-3750|-38954
+Sítio Novo|d|1919|-12248|-38374
+Sítio Grande|d|2178|-12758|-45948
+Sítio do Meio|d|1917|-12810|-39247
+Sítio Alegre|d|1009|-3316|-40010
+Sítio dos Nunes|d|1527|-8048|-37835
+Sitiá|d|912|-5164|-38658
+Sítio da Baraúna|d|1842|-10210|-39944
+Vila Sítio|d|2559|-16560|-43261
+Sítio Alto|d|4630|-29189|-53022
+Sítio Araras|d|969|-4938|-40942
+Sítio Cassemiro|d|4945|-27540|-53615
+Sítio Gabriel|d|4860|-27518|-53751
+Sítio Pica Pau|p|3067|-18887|-48446
+Sítio Santana|p|1293|-7312|-35813
+Sítio Porteiras|p|1590|-9265|-40595
+Sítio São João|p|1590|-9434|-40702
+Sítio Sabiá|p|989|-7213|-39234
+Sítio San Rafael|p|4791|-29868|-50921
+Sítio Cajarana|p|1652|-9831|-36598
+Sítio Fernandes|p|1652|-9739|-36715
+Sítio Ingazeiras|p|1652|-9872|-36566
+Sítio Poção|p|1652|-9703|-36586
+Sítio Irmãos Rodrigues|i|111|-2738|-60436
+Sítio Mochila 3|p|1531|-8927|-36559
+Sítio Cacimba 4|p|1648|-8068|-35256
+Sítio Galileia|p|1648|-8133|-35261
+Sítio Jenipapo|p|941|-7150|-39389
+Sítio Lagoinha|p|941|-7179|-39411
+Sítio Rodeador|p|941|-7104|-39440
+Sítio Guandu|p|978|-3564|-39625
+Sítio do Lúcio|p|2120|-9647|-38322
+Sítio do Tará|p|2120|-9604|-38091
+Sítio Tanques|p|967|-6417|-39346
+Sítio Aperto|p|1477|-7561|-40471
+Sítio Ponta da Serra|p|1477|-7733|-40478
+Sítio Taboca|p|1064|-3799|-40945
+Sítio Veado Seco|p|1064|-3788|-40989
+Lagoa do Sítio|p|1152|-5999|-35498
+Sítio Cajarana|p|1152|-5966|-35406
+Sítio Guarda|p|902|-4030|-38431
+Sítio Bola 1|p|1483|-8378|-36467
+Sítio Rodrigues|p|1483|-8394|-36449
+Sítio Canafístula|p|1508|-7774|-35394
+Sítio Cabeceiras|p|913|-7319|-39344
+Sítio Santa Cruz|p|913|-7368|-39368

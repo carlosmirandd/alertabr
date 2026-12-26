@@ -1,0 +1,428 @@
+Várzea|b|1596|-8049|-34976|70946
+Distrito de Várzea Nova|b|1416|-7121|-34960|14624
+Várzea do Palácio|b|3479|-23472|-46500|4137
+Várzea|b|3260|-22413|-42967|7917
+Várzea da Matriz|b|903|-4559|-37760|10186
+da Várzea|b|4451|-27836|-50308|7023
+Várzea das Moças|b|3247|-22901|-42974|3431
+Várzea Fria|b|1620|-7996|-35025|6907
+Várzea|b|4987|-28645|-56019|6782
+Várzea das Moças|b|3222|-22914|-42978|2799
+Várzea Grande|b|4788|-29420|-50863|6354
+Várzea|b|4437|-27098|-48631|3610
+Várzea Alegre|b|1045|-4924|-37964|3543
+Várzea do Ranchinho|b|4362|-26989|-48677|1952
+Várzea|b|4969|-29713|-52448|1691
+Várzea|b|4981|-29830|-50512|2495
+Várzea Redonda|b|1453|-7669|-36887|3316
+Da Várzea|b|100|-7061|-71679|2783
+Várzea|b|2804|-18594|-46525|1255
+Várzea|b|1550|-7777|-34896|2260
+Várzea das Flores|b|2850|-19234|-44996|1869
+Várzea|b|96|-7428|-70019|1842
+Várzea Nova|b|3125|-20645|-40550|890
+Várzea|b|4819|-29126|-56566|1314
+Várzea do Canto|b|920|-5111|-39728|1147
+Várzea Grande|b|1817|-10949|-37111|563
+Várzea Grande|b|1057|-3691|-40333|329
+Várzea|b|3187|-22466|-42652|507
+Várzea da Palma|b|2309|-19825|-43986|105
+Varzante|b|1073|-6782|-39311|354
+Chácara Várzea das Flores|b|2315|-19916|-44183|93
+Várzea|b|2787|-20376|-45662|368
+Várzea Alegre|b|743|-6186|-42128|169
+Várzea do Ranchinho|b|4337|-26976|-48668|40
+Várzea do Tamanduateí|b|3801|-23656|-46512|14
+Varzinha|d|1622|-8033|-38123
+Várzea da Onça|d|1039|-4940|-38855
+Várzea Bonita|d|2642|-15244|-45168
+Várzea da Ipueira|d|920|-4994|-39682
+Várzea do Caldas|d|2194|-12525|-41729
+Várzea dos Espinhos|d|958|-4284|-40842
+Várzea do Giló|d|971|-4319|-40735
+Várzea de Santo Antônio|d|2612|-17957|-43079
+Várzea Comprida|d|1392|-6914|-37940
+Várzea Grande|d|968|-5698|-40503
+Várzea da Conceição|d|935|-6476|-39111
+Várzea Grande|d|2127|-10820|-40221
+Várzeas|d|1857|-12437|-44617
+Várzea do Cerco|d|2092|-12079|-41448
+Várzea|d|4903|-30332|-52322
+Várzea da Volta|d|1008|-3502|-40611
+Várzea|d|5003|-28512|-49738
+Várzea dos Antunes|d|4871|-28291|-51094
+Várzea Redonda|p|1057|-3795|-40400
+Várzea|p|2120|-9551|-38441
+Várzea da Cancela|p|1778|-10801|-37443
+Várzea Grande|p|967|-6381|-39175
+Várzea da Laje|p|2034|-11214|-40419
+Várzea Grande|p|1041|-5358|-39462
+Várzea do Meio|p|1041|-5277|-39516
+Varzinha|p|1900|-10475|-40577
+Várzea do Sal|p|1900|-10415|-40681
+Lagoa da Várzea|p|1045|-5031|-38135
+Várzea ou Curirici|p|1953|-10525|-38952
+Alto da Várzea|p|966|-6510|-38668
+Várzea do Cobra|p|992|-5135|-38059
+Várzea Nova|p|2177|-12462|-39286
+Várzea da Pedra|p|1852|-11212|-39239
+Várzea dos Bois|p|2086|-10550|-39435
+Varzinha|p|2060|-13688|-42022
+Várzea|p|2060|-13661|-41937
+Várzea Redonda|p|958|-4292|-40865
+Várzea da Pedra|p|2168|-11213|-39241
+Várzea Grande|p|1781|-11078|-37258
+Varzinha|p|2027|-10658|-39838
+Várzea Velha|p|1624|-8324|-37593
+Várzea Grande|p|1419|-6454|-37418
+Várzea dos Potes|p|2021|-11295|-38018
+Várzea Cercada|p|1153|-5255|-36537
+Várzea|p|1541|-8885|-37827
+Várzea|p|5000|-31821|-52062
+Várzea dos Bois|p|2082|-11463|-40755
+Várzea|p|1998|-12182|-41681
+Várzea da Pedra|p|2209|-14268|-41349
+Várzea|p|1394|-7732|-38017
+Várzea do Una|p|1617|-8838|-35142
+Várzea do Pico|p|1650|-9275|-37977
+Sítio Várzea do Arroz|p|1747|-9616|-36444
+Várzea do Meio|p|584|-6511|-43867
+Várzea da Pedra|p|2136|-11036|-40097
+Várzea d'Água|p|1958|-10710|-40126
+Várzea do Meio|p|581|-6510|-43868
+Várzea Redonda|p|1040|-6139|-39086
+Várzea Verde|p|1782|-10508|-36855
+Várzea Redonda|p|926|-4213|-39258
+Várzea da Pedra|p|1850|-14272|-41350
+Varzinha|p|1605|-8085|-40416
+Várzea da Praia|p|2233|-11544|-40073
+Varzeolândia|p|2202|-11396|-40322
+Várzea Dantas|p|2005|-13059|-40930
+Várzea Grande|p|2009|-10908|-42511
+Várzea Comprida|p|627|-6186|-43164
+Várzea Grande|p|1947|-13742|-41741
+Várzea da Ema|p|1922|-9500|-38987
+Várzea Grande|p|733|-8653|-43959
+Várzea|p|649|-6581|-44365
+Várzea do Canto|p|2145|-11379|-40169
+Várzea da Barra|p|1635|-8190|-39360
+Várzea do Engano|p|879|-6959|-41432
+Várzea da Ema|p|1410|-6791|-38524
+Várzea Redonda|p|1328|-7470|-38354
+Várzea do Mulato|q|2196|-10588|-40173
+Várzea Alegre|n|3415|-22589|-45021
+Várzea da Cruz|p|1271|-7390|-38185
+Várzea da Cruz|q|2642|-15534|-44411
+Varzinha|i|1588|-8382|-36797
+Varzinha / Tambor Velho / Catolé|i|1588|-8390|-36821
+Fazenda Várzea Alegre|i|1588|-8286|-36883
+Várzea da Cruz|p|890|-7277|-41799
+Varzinha|q|166|-2720|-49740
+Várzea do Engano|p|845|-6960|-41435
+Várzea Grande|p|714|-7578|-43669
+Várzea de Santo Antônio|p|2316|-21651|-43800
+Várzea Grande|q|2060|-13754|-42180
+Várzea dos Cunhas|n|3364|-22603|-45042
+Várzea 1|i|1641|-8590|-37297
+Várzea 2|i|1641|-8586|-37300
+Várzea|q|1999|-12010|-38755
+Morro da Várzea|q|689|-3917|-42035
+Várzea|n|1785|-10806|-37145
+Várzea|q|2124|-13217|-41900
+Várzea Grande|q|2124|-13130|-41939
+Várzea do Rancho|q|1958|-10678|-40054
+Várzea Grande do Saco|q|1958|-10725|-40058
+Várzea da Serra|q|1958|-10697|-40234
+Várzea Grande|q|1924|-11087|-38498
+Várzea dos Bentos|i|1006|-4954|-39969
+Várzea Grande|i|2608|-15032|-44328
+Várzea Grande / Vargem Grande|i|2608|-15009|-44338
+Várzea do Tiro|q|1572|-8105|-38760
+Várzea do Meio|n|2233|-11594|-40017
+Várzea D’água|q|2202|-11506|-40208
+Várzea Nova|q|2155|-13566|-41652
+Várzea da Cachoeira|n|2586|-19913|-44760
+Varzinha|q|1540|-7783|-37297
+Varzinha dos Quilombolas|q|1540|-7834|-37464
+Várzea Queimada|q|1890|-11148|-40162
+Várzea da Porta|q|1890|-11178|-40154
+Várzea de Baixo|n|3837|-23628|-47877
+Várzea da Manga|q|2331|-15324|-44755
+Várzea D'antas|q|2145|-11432|-40180
+Várzea dos Porcos|q|2145|-11459|-40193
+Várzea de Dentro|a|1103|-5619|-35489
+Varzeão|q|4307|-24467|-49326
+Várzea I|a|830|-4400|-41873
+Várzea da Lagoa|l|3033|-19587|-44237
+Várzea do Mundaú|a|1065|-3239|-39499
+Praia da Varzinha|l|5090|-30318|-50908
+Sítio Várzea do Arroz|o|1293|-7308|-35749
+Várzea dos Baianos/Bolsa do Censdiota no Arroio Mau|q|4913|-31850|-53758
+Várzea dos Baianos|q|4913|-31827|-53792
+Várzea do Juá|o|934|-3904|-38842
+Sítio Várzea da Ema|o|989|-7150|-39246
+Várzea da Ema|o|989|-7149|-39251
+Varzinha|l|903|-4679|-37803
+Várzea|o|2490|-20088|-44906
+Várzea Redonda I|o|1057|-3793|-40398
+Várzea Redonda II|o|1057|-3791|-40398
+Várzea Redonda III|o|1057|-3792|-40403
+Várzea da Pedra|o|1057|-3709|-40292
+Sítio Várzea Grande|o|1648|-8083|-35339
+Várzea dos Crioulos|o|2902|-19773|-43798
+Várzea Verde|o|1817|-10968|-37201
+Várzea do Espinho|o|1784|-10894|-37538
+Várzea dos Cágados|o|1784|-10946|-37643
+Varzinha|o|967|-6333|-39362
+Várzea Grande I|o|967|-6325|-39166
+Várzea Grande II|o|967|-6327|-39163
+Várzea Grande III|o|967|-6328|-39163
+Várzea Grande IV|o|967|-6333|-39167
+Várzea da Abelha|l|904|-4474|-38694
+Várzea da Onça|l|904|-4477|-38681
+Várzea Grande 1|o|1535|-8084|-35538
+Várzea Grande 2|o|1535|-8093|-35530
+Várzea Grande 3|o|1535|-8096|-35529
+Várzea de Cima|l|1693|-9869|-36425
+Várzea|o|2231|-13291|-39350
+Várzea Grande|o|826|-7143|-41488
+Várzea|o|2034|-11084|-40588
+Fazenda Várzea de Cima|o|1041|-5265|-39601
+Fazenda Várzea de Cima I|o|1041|-5274|-39601
+Fazenda Várzea de Cima II|o|1041|-5276|-39601
+Fazenda Várzea de Cima III|o|1041|-5275|-39598
+Várzea|o|1041|-5447|-39132
+Várzea Redonda|o|1041|-5496|-39300
+Assentamento Varzinha|o|940|-5373|-40832
+Várzea Comprida|o|940|-5259|-40786
+Várzea da Palha|o|940|-4978|-40615
+Varzinha I|o|903|-4687|-37796
+Várzea Cumprida Assentamento São Pedro|l|1583|-8326|-39785
+Sítio Várzea da Jurema|o|1452|-6710|-38323
+Várzea|o|830|-4403|-41861
+Sítio Várzea Redonda|o|1602|-8124|-39152
+Varzinha|o|1485|-8218|-35703
+Várzea do Boi|o|1062|-5908|-40249
+Várzea do Burro 1|o|1953|-10588|-38762
+Alto da Várzea dos Batistas|o|966|-6501|-38667
+Alto da Várzea dos Batistas II|o|966|-6512|-38662
+Sítio Varzinha|o|966|-6396|-38711
+Várzea Grande|o|966|-6509|-38686
+Várzea|o|1074|-3559|-41289
+Várzea I|o|1074|-3560|-41293
+Várzea II|o|1074|-3560|-41295
+Várzea do Cobra II|o|992|-5143|-38059
+Várzea da Serra|o|918|-4384|-38058
+Várzea da Serra I|o|918|-4384|-38053
+Fazenda Várzea Suja|o|2177|-12480|-39257
+Fazenda Várzea da Casa|o|2177|-12471|-39241
+Várzea da Casa|o|2177|-12483|-39245
+Varzantinha|o|920|-5184|-39697
+Varzantinha I|o|920|-5188|-39698
+Varzinha|o|2220|-11065|-38745
+Sítio Várzea Grande|o|999|-7507|-38824
+Várzea d'Água|o|2060|-13889|-41973
+Várzea de Dentro|o|2060|-13642|-41908
+Várzea dos Reis|o|2060|-13747|-42010
+Várzea Grande|o|899|-3170|-39761
+Várzea do Cal|o|899|-3380|-39981
+Sítio Várzea Verde|o|2064|-13064|-42589
+Varzinha|o|2064|-13034|-42633
+Várzea Limpa|o|2064|-13081|-42508
+Várzea da Curicaca|o|971|-4469|-40651
+Várzea da Curicaca I|o|971|-4469|-40652
+Várzea da Curicaca II|o|971|-4468|-40648
+Fazenda Várzea Alegre|o|1050|-4038|-40346
+Várzea da Cruz|o|1050|-4062|-40090
+Várzea da Cruz II|o|1050|-4060|-40095
+Sítio Varzante|o|1073|-6892|-39361
+Sítio Varzante I|o|1073|-6887|-39363
+Fazenda Várzea Nova|o|2170|-13340|-44276
+Várzea da Pedra 2|o|2168|-11244|-39265
+Várzea da Pedrinha|o|2168|-11224|-39334
+Várzea dos Batistas|o|465|-3029|-41917
+Várzea da Cruz|o|998|-3499|-40294
+Várzea da Cruz I|o|998|-3498|-40304
+Varzinha|o|1520|-8066|-37534
+Várzea Grande|o|2040|-10072|-38461
+Várzea da Cobra|o|1614|-8383|-36197
+Várzea da Cobra 1|o|1614|-8370|-36190
+Várzea da Cobra 2|o|1614|-8375|-36185
+Várzea da Cobra 3|o|1614|-8373|-36180
+Várzea do Gato 1|o|1614|-8346|-36197
+Várzea do Gato 2|o|1614|-8351|-36200
+Várzea Alegre|o|1488|-7770|-35519
+Várzea da Traqueira|o|808|-7143|-42339
+Várzea Bonita|o|2854|-15753|-43003
+Várzea Comprida|o|1005|-5979|-39796
+Várzea Comprida I|o|1005|-5973|-39788
+Várzea Verde|o|1781|-10993|-37376
+Sítio Varzinha|o|1486|-7742|-40030
+Várzea do Negro|o|1911|-11417|-40046
+Fazenda Várzea Comprida|o|2027|-10913|-39841
+Várzea Formosa|o|2027|-10762|-39935
+Várzea Suja|o|2027|-10818|-40006
+Várzea Grande|o|2088|-11312|-41046
+Varzinha|o|2036|-10130|-40240
+Várzea Grande|o|2036|-10300|-40161
+Várzea Grande 1|o|1419|-6448|-37412
+Várzea Grande 2|o|1419|-6448|-37409
+Várzea Grande 3|o|1419|-6446|-37423
+Várzea do Cedro|o|1025|-6216|-40531
+Sítio Várzea do Tapuio|o|1299|-6229|-37688
+Várzea Grande|o|1059|-5339|-38094
+Fazenda Várzea Cercada|o|1381|-7332|-34995
+Várzea da Faca|o|2515|-14881|-42734
+Várzea Grande|o|2117|-12574|-43062
+Sítio Várzea Verde|o|1584|-7944|-35634
+Sítio Várzea da Passira 1|o|1584|-7972|-35454
+Sítio Várzea da Passira 2|o|1584|-7973|-35463
+Várzea da Passira - Sítio Vertentes da Passira|o|1584|-7970|-35460
+Várzea do Morro|o|1014|-5550|-40728
+Várzea do Morro dos Baratas|o|1014|-5548|-40746
+Várzeas|o|1985|-12318|-43225
+Várzea|o|4558|-28204|-50158
+Várzea Redonda|o|786|-3495|-42288
+Várzea|o|2171|-12978|-44137
+Varzinha 1|o|1633|-7945|-36125
+Varzinha 2|o|1633|-7942|-36122
+Varzinha 3|o|1633|-7933|-36118
+Várzea da Cobra|o|948|-3851|-40285
+Várzea Grande|o|1060|-4791|-40434
+Várzea dos Porcos|o|2232|-11350|-39451
+Várzea do Carmo|o|2397|-20207|-44686
+Sítio Várzea|o|963|-3945|-41066
+Várzea Grande|o|1728|-8952|-35448
+Várzea Alegre|o|968|-5362|-40380
+Várzea Alegre I|o|968|-5359|-40381
+Várzea Alegre II|o|968|-5366|-40373
+Várzea do Toco|o|968|-5695|-40313
+Várzea de Cima 2|o|1693|-9878|-36412
+Sítio Várzea da Inga|o|1581|-8714|-36109
+Várzea de Baixo|o|3032|-18637|-43422
+Várzea de Cima|o|3032|-18600|-43424
+Várzea Feia|o|935|-6572|-39063
+Várzea Queimada|o|2209|-14196|-41320
+Povoado Várzea|o|1394|-7726|-38020
+Várzea 2|o|1394|-7738|-38022
+Várzea das Pedras|o|939|-3573|-40666
+Fazenda Várzea da Pedra I|o|2111|-12384|-42580
+Fazenda Várzea Bonita|o|1738|-8996|-36054
+Várzea Redonda|o|2116|-13568|-42190
+Várzea|o|1038|-5928|-40737
+Lagoa da Várzea|o|1753|-10299|-37043
+Sítio Várzea Fresca|o|1616|-8436|-35857
+Várzea do Simão|o|703|-3065|-41865
+Várzea do Pico 2|o|1650|-9280|-37977
+Várzea Formosa|o|584|-6559|-43859
+Várzea das Cobras 1|o|1333|-6764|-35273
+Várzea das Cobras 2|o|1333|-6773|-35267
+Várzea da Pedra|o|2184|-11088|-41698
+Várzea de Cima|o|3080|-15725|-44035
+Várzea da Pedra Capim|o|2136|-10905|-40194
+Várzea do Poço|o|2136|-10924|-40063
+Várzea do Boi|o|1958|-10711|-40106
+Várzea da Barra 1|o|1482|-8581|-39257
+Várzea da Barra 2|o|1482|-8588|-39256
+Sítio Várzea da Serrinha|o|1250|-6803|-38452
+Várzea|o|947|-6874|-39539
+Várzea I|o|947|-6871|-39538
+Sítio Várzea Verde|o|1330|-7236|-35627
+Sítio Várzea de Cana|o|1330|-7190|-35646
+Várzea do Garrote|o|960|-4443|-40449
+Várzea de Lagoa|o|1389|-7108|-35989
+Várzea do Brumado|o|2685|-21801|-43947
+Várzea das Palmeiras|o|925|-4389|-38946
+Várzea|o|912|-5188|-38708
+Várzea I|o|912|-5189|-38709
+Várzea das esmeraldas|o|912|-5183|-38710
+Várzea do Marco|o|912|-5266|-38907
+Várzea do Marco I|o|912|-5264|-38905
+Várzea dos Cocos|o|675|-6402|-42860
+Várzea de Baixo|o|2199|-12764|-43991
+Sítio Várzea Grande I|o|929|-6642|-39701
+Sítio Várzea Grande II|o|929|-6639|-39696
+Varzante|o|929|-6622|-39622
+Varzante I|o|929|-6620|-39620
+Várzea Grande|o|993|-4752|-39465
+Sítio Várzea do Padre|o|1382|-7268|-38063
+Sítio Varzante|o|951|-3774|-40787
+Várzea do Agudo|o|4608|-29644|-53319
+Sítio Várzea|o|1012|-7081|-39720
+Sítio Várzea I|o|1012|-7080|-39716
+Sítio Várzea II|o|1012|-7079|-39715
+Várzea Comprida|o|926|-4183|-39256
+Várzea Comprida I|o|926|-4179|-39256
+Sítio Várzea da Palha|o|1666|-9044|-37414
+Várzea|o|2140|-11266|-41927
+Várzea dos Cunha|o|4947|-29717|-53349
+Sítio Várzea|o|1335|-6669|-35197
+Várzea da Onça|o|1003|-3463|-39981
+Assentamento Várzea Grande|o|877|-7786|-42177
+Várzea Salgada|o|2152|-11009|-38515
+Várzea Grande|o|2529|-18761|-44752
+Várzea do Buriti|o|2529|-18722|-45126
+Várzea Grande|o|1857|-12310|-44470
+Fazenda Várzea Grande|o|1577|-8510|-39524
+Sítio Várzea da Serra|o|1603|-9010|-36700
+Várzea do Souza|o|1720|-9222|-35484
+Fazenda Várzea dos Cavalos|o|2202|-11410|-40244
+Várzea d'Anta|o|2202|-11439|-40301
+Várzea do Urucu|o|2202|-11485|-40242
+Várzea do Curral|o|2235|-11120|-40829
+Assentamento Várzea do Canto|o|743|-6089|-42059
+Várzea da Ema|o|2226|-10454|-40995
+Várzea Redonda|o|2155|-13688|-41597
+Várzea do Fogo|o|2155|-13848|-41524
+Várzeas|o|2241|-11745|-44100
+Várzea Grande|o|901|-3882|-39355
+Várzea Grande I|o|901|-3877|-39355
+Várzea Grande II|o|901|-3881|-39356
+Várzea Grande III|o|901|-3884|-39356
+Várzea Comprida|o|2208|-12388|-44277
+Várzea do Engenho|o|1947|-13724|-41752
+Varzinha|o|1882|-12187|-42518
+Várzea da Jurema|o|1378|-6701|-37616
+Várzea da Onça|o|962|-4788|-38700
+Várzea do Marinho|o|1714|-9151|-37307
+Sítio Várzea do Gado 1|o|1499|-8698|-36345
+Sítio Várzea do Gado 2|o|1499|-8712|-36348
+Várzea Nova|o|1773|-10124|-37254
+Várzea Fria|o|1713|-9517|-37212
+Várzea Grande|o|764|-7360|-41547
+Várzea de Cima|o|3837|-23651|-47894
+Assentamento Várzea Grande|o|1318|-6589|-35677
+Fazenda Várzea Danta|o|2145|-11432|-40180
+Sítio Várzea|o|1342|-7516|-37809
+Várzea Alegre|o|1635|-8100|-39399
+Sítio Várzea Grande|o|1404|-6483|-37732
+Várzea|o|2758|-21215|-44639
+Várzea d'Anta|o|2234|-11441|-40306
+Várzea do Antônio|o|1264|-7631|-35904
+Várzea do Valentim|o|1814|-10264|-36620
+Várzea da Venda|o|2701|-19532|-44738
+Várzea Nova I|o|900|-6780|-40068
+Várzea Nova II|o|900|-6755|-40045
+Sítio Varzinha|o|1061|-6629|-39741
+Várzea dos Martins|o|1426|-6918|-38090
+Sítio Várzea do Feijão|o|1302|-6809|-37611
+Várzea Nova|o|1317|-7409|-38261
+Várzea Verde|o|1746|-9575|-36398
+Sítio Várzea da Cruz|o|1370|-7493|-38008
+Várzea da Cruz|o|1956|-14109|-44245
+Sítio Várzea Redonda|o|911|-6711|-38766
+Sítio Várzea Grande|o|1500|-7941|-38077
+Várzea Comprida|o|784|-7383|-43953
+Sítio Várzea da Cruz|o|1271|-7379|-38177
+Várzea Alegre ou Tapera|o|2895|-21021|-44280
+Várzea Redonda|o|1402|-7180|-35286
+Várzea do Mari|o|1274|-6499|-37947
+Várzea de Dentro|o|1420|-6897|-37681
+Fazenda Várzea dos Algodões|o|3030|-15842|-43004
+Várzea do Paiol|o|2461|-22566|-45972
+Assentamento Várzea|o|717|-8429|-41984
+Várzea|o|815|-7048|-41661
+Sítio Várzea de Cima|o|1346|-6505|-38150
+Várzea Grande|o|1400|-6584|-35676
+Sítio Várzea de Cacimba II|o|1415|-6465|-38467
+Várzea|o|4852|-27386|-52207

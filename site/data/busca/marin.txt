@@ -1,0 +1,59 @@
+Maringá|b|3183|-22709|-43362|18337
+Maringá|b|3560|-23224|-46885|14714
+Maringá|b|2044|-9416|-40514|4863
+Santa Marina|b|3726|-24009|-46492|3708
+Jardim Maringá|b|5306|-11858|-55521|2944
+Maringá|b|3166|-20164|-40253|2000
+Jardim Marina|b|3434|-23656|-46803|1306
+Marinas|b|3175|-23017|-44298|1263
+Marinho|b|960|-4412|-40412|1470
+Marinas|b|3478|-24009|-46301|396
+Parque Marina|b|3255|-22887|-42482|348
+Marinheiros|d|978|-3175|-39478
+Marinho|d|1276|-7588|-36169
+Vila Marinho|p|2214|-17433|-39798
+Marinheiro|p|689|-4097|-41968
+Residencial Marina Guarujá|n|3478|-23923|-46211
+Marina|n|2534|-20620|-45610
+Marinheiro|q|830|-4388|-41980
+Marinhos|n|2340|-20267|-44087
+Marinhos e Rodrigues|q|2340|-20277|-44092
+Sítio Marinho|i|82|-3266|-57091
+Maringá/Maromba|n|3208|-22331|-44581
+Marinheiro|i|91|-3596|-59978
+Marinópolis|n|2258|-21765|-42735
+Marinas|n|4234|-24871|-54360
+Condomínio Marina Clube|n|3601|-20172|-48059
+Marina Kaue|n|3601|-20142|-48022
+Marina e Pousada Porto do Sol|n|3630|-23183|-46369
+Condomínio Marinheiro|n|2765|-19201|-47655
+Condomínio Marina Complexo Náutico|n|2545|-20187|-49095
+Marinas|n|4151|-25548|-53358
+Marinheiro 2|q|493|-2843|-44746
+Marinheiro|q|493|-2839|-44745
+Marinápolis|n|5553|-16460|-49064
+Novo Marinho 1|i|68|-9173|-70220
+Maringá|n|2320|-22325|-44577
+Marinho Serra|q|2732|-20341|-43964
+Marina Bonita|n|3909|-21125|-50111
+Marinheiro de Fora|o|303|905|-50022
+Maringá|a|324|-5473|-48120
+Marinho|o|1293|-7200|-35835
+Marinas do Paranapanema|n|4235|-22632|-51883
+Fazenda Santa Marina|o|2848|-21716|-46602
+Comunidade Maringá|o|5381|-17576|-47345
+Marinho|o|940|-5226|-40875
+Marins|o|940|-5227|-40877
+Marinas do Ivinhema|o|5158|-22043|-53684
+Marinho|o|302|-579|-52225
+Marinho|o|793|-4095|-42840
+Morro do Marinheiro|o|5068|-29726|-51698
+Sítio Marinho|o|1646|-7891|-35929
+Marinho|o|480|-2559|-44778
+Lagoa dos Marinheiros|o|1046|-6625|-39904
+Lagoa dos Marinheiros I|o|1046|-6628|-39906
+Marinópolis|o|672|-5267|-42185
+Vila dos Marins|o|3698|-22539|-45146
+Marinheiro|o|2533|-19820|-44439
+Marinho|o|2329|-20298|-44253
+Marinho|o|838|-7707|-42659

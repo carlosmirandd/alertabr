@@ -1,0 +1,60 @@
+Condor|b|169|-1473|-48479|34605
+Condomínio Maracanã|b|3801|-23693|-46492|12435
+Conde Vila Verde|b|4362|-27005|-48673|8478
+Condomínios Portal das Torres, Cidade Campo e Ana Rosa|b|4120|-23371|-51932|1735
+Condá|b|4130|-25281|-54100|3348
+Condados|b|3125|-20722|-40561|2069
+Condomínios Santa Marina, Bela Vista I e II|b|4120|-23360|-51948|1185
+Conduru|b|826|-7088|-41420|1229
+Condomínio Residencial Buritis|b|2630|-18979|-49436|1005
+Chácara do Conde|b|3173|-20331|-40345|550
+Condado de Bacaxá|b|3255|-22890|-42460|519
+Conde D'Eu|b|4485|-28364|-49284|736
+Condomínio Portal de Tatuí|b|3870|-23333|-47861|303
+Condomínio Lagamar|b|3077|-21535|-45510|211
+Condomínio Ilha das Orquídeas|b|3077|-21589|-45485|193
+Condomínio Green Park Residence|b|5155|-23055|-54177|240
+Condomínio dos Professores (AFEMI)|b|3532|-24109|-49317|238
+Condomínio Morada das Agulhas|b|3237|-22490|-44492|107
+Condomínio Elias Júlio Matuck|b|3056|-21674|-45260|119
+Condomínio Bosque dos Ipês|b|2287|-19544|-47017|75
+Condomínio Horizontal Tácito|b|3237|-22471|-44456|71
+Condomínio Via Verde|b|2287|-19549|-47018|40
+Condomínio Industrial Dagoberto Liebl|b|4539|-26976|-50405|43
+Condomínio Zeus Closed Village|b|5155|-23051|-54189|15
+Conduru|d|3112|-20674|-41205
+Condeixa|d|256|-900|-48594
+Condado do Norte|d|2971|-15793|-44050
+Condomínio Serra Verde|p|5569|-15704|-47756
+Condomínio São Fernando|n|3829|-23873|-46759
+Condomínio Ribeirão do Carmo|p|2663|-21760|-43571
+Condomínio Guarapari|n|5569|-15940|-48238
+Condomínio Jardim Oriente|n|5569|-15752|-47658
+Condomínio Mansões Bouganville|n|5569|-15720|-47778
+Condomínio Monte Verde|n|5569|-15807|-48217
+Condomínio Montes Claros|n|5569|-15901|-48007
+Condomínio Quintas Santa Bárbara|n|5569|-15977|-47817
+Condomínio Quintas do Amarante|n|5569|-15819|-48215
+Condomínio Residencial Asa Branca|n|5569|-15950|-48168
+Condomínio Residencial Imperial (INCRA 7)|n|5569|-15757|-48111
+Condomínio Residencial Nova Betânia|n|5569|-15937|-48232
+Condomínio Salomão Elias|n|5569|-15941|-48241
+Condomínio Santa Mônica|n|5569|-15990|-47825
+Condomínio São Francisco|n|5569|-15941|-48225
+Condomínio Vale da Benção|n|5569|-15880|-47982
+Condomínio Varandas Residencial Clube IV|n|5569|-16049|-47960
+Condomínio Vila Nova - Nova Colina Sobradinho|n|5569|-15659|-47759
+Condomínio Vivenda Nova Petrópolis|n|5569|-15628|-47720
+Condomínio Pirapitinga|p|2281|-18513|-47999
+Condomínio Sol Nascente|p|2281|-18441|-48582
+Condomínio Chácaras Buriti|p|2768|-19926|-44969
+Condomínio Paraíso Tropical|n|5417|-16519|-49254
+Condomínio Chácaras Havaí|p|2805|-19132|-47215
+Condomínio Bosque de Notre Dame|n|3375|-22829|-46967
+Condomínio Estância Paraíso|n|3375|-22798|-47039
+Condomínio Parque das Veredas|n|3375|-22901|-47163
+Condomínio Portal da Mata|n|3375|-23021|-47182
+Condomínio Solar do Bosque|n|3848|-23556|-47531
+Condomínio Associação Mil Pássaros|n|3754|-21158|-47711
+Condomínio Chácaras Patrimonial Campestre|n|3754|-21157|-47692
+Condomínio Estância Ouro Verde|n|3754|-21276|-47760

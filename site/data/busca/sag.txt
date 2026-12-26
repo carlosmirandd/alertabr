@@ -1,0 +1,58 @@
+Sagrada Família|b|2309|-19903|-43923|33367
+Saguaçu|b|4447|-26286|-48838|14306
+Sagrada Família|b|4701|-29156|-51158|5096
+Sagrado Coração de Jesus|b|2663|-21815|-43360|3170
+Sagrado Coração de Jesus|b|4451|-27807|-50313|3397
+Sagrada Família|b|2558|-18879|-41970|2523
+Sagrado Coração de Jesus|b|2851|-20412|-42920|3971
+Sagrada Família|b|4010|-25757|-53066|2743
+Sagrada Família|b|3173|-20332|-40346|1184
+Sagrada Família|b|4299|-26235|-51070|2112
+Sagrada Família|b|2842|-17372|-44935|1680
+Sagrada Família|b|990|-6528|-39540|2159
+Sagrada Família|b|4422|-28270|-48697|1271
+Sagrada Família|b|4887|-28793|-51599|1638
+Sagrado Coração de Jesus|b|2810|-18531|-42569|1178
+Sagrado Coração de Jesus|b|5087|-28955|-51554|986
+Sagrada Família|b|2287|-19602|-46938|534
+Sagrada Família|b|5047|-29643|-50780|689
+Sagrado Coração|b|4566|-26732|-53525|661
+Sagrada Família|b|2455|-18470|-47207|657
+Sagrada Face|b|4742|-30991|-54684|530
+Sagrado Coração de Jesus|b|952|-4052|-39451|704
+Sagrado Coração de Jesus|b|3115|-19539|-40638|242
+Sagais|b|4151|-25642|-53346|181
+Sagrado Coração de Jesus|b|5097|-27366|-53497|90
+Sagrada Família|d|4185|-25686|-53683
+Sagrada Família|d|3101|-20580|-40698
+Sagrisa|d|4928|-27971|-52591
+Comunidade Sagrado Coração de Jesus do Aduacá|p|115|-2380|-56989
+Sagrima|p|591|-4360|-44361
+Saguim|p|1777|-11456|-37496
+Sagrado Coracão de Jesus do Lago de Serpa|q|102|-3077|-58484
+Sagrada Família / Imaculada Conceição|i|5198|-15369|-52898
+Sagrado Coração de Jesus|i|5198|-15404|-52810
+Sagrado Coração|q|234|-1447|-56831
+Sagrada Família|i|114|-3702|-57103
+Sagrado Coração de Jesus|i|114|-3805|-57189
+Sagrado Coração de Jesus|i|125|-7|-67231
+Sagrada|i|71|-8459|-71818
+Sagarana|i|9|-11909|-64991
+Sagrado Coração de Jesus|i|82|-3490|-56905
+Sagrado Coração de Jesus do Lago Preto|i|85|-3285|-58021
+Sagrada Família|q|179|-1765|-48012
+Sagi Jacu|i|1088|-6464|-34974
+Sagi Trabanda|i|1088|-6459|-34976
+Sagrado Coração de Jesus|n|4637|-29389|-51584
+Sagui 1|o|1509|-8205|-35886
+Sagui 2|o|1509|-8208|-35885
+Saguim 2|o|2239|-14809|-40942
+Sagrado Coração de Jesus|a|1699|-9274|-37537
+Sagui|o|1485|-8198|-35879
+Saguim de Baixo|l|1777|-11461|-37494
+Sagui|o|1991|-11756|-38321
+Comunidade do Sagrado Coração de Jesus|o|116|-3776|-58294
+Comunidade Sagrado Coração de Jesus|o|85|-3266|-57994
+Comunidade Sagrado do Ramos|o|85|-3069|-57857
+Sagui|o|688|-5758|-42523
+Sagrado Coração de Maria|o|299|910|-50820

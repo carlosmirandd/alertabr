@@ -1,0 +1,70 @@
+Botafogo|b|3242|-22952|-43186|76728
+Jardim Botânico|b|3242|-22964|-43224|15871
+Botiatuvinha|b|4005|-25396|-49356|13501
+Jardim Botânico|b|4931|-30053|-51181|11349
+Botujuru|b|3811|-23759|-46549|13034
+Jardim Botânico|b|4005|-25443|-49245|5442
+Jardim Botânico|b|3113|-20389|-40370|6703
+Botafogo|b|3224|-22710|-43459|4188
+Botafogo|b|3211|-22357|-41794|3828
+Jardim Botânico|b|5306|-11867|-55507|3898
+Jardim Botucatu / Jardim Bons Ares|b|3352|-22908|-48493|4028
+Botequim|b|1770|-11264|-37430|4472
+Botafogo|b|4648|-29179|-51512|3527
+Botucaraí|b|5042|-28811|-52494|4190
+Botafogo|b|4114|-24535|-54056|2890
+Botanágua|b|2663|-21759|-43342|1228
+Vila Nova Botucatu|b|3352|-22867|-48457|1638
+Jardim Botânico|b|3560|-23168|-46902|264
+Boto|b|1039|-4983|-38997|434
+Botafogo|b|1331|-7325|-35328|682
+Botafogo|b|4586|-27293|-49786|135
+Jardim Botânico|r|5569|-15884|-47815
+Botujuru|d|3376|-23236|-46768
+Botafogo|d|3335|-20999|-48549
+Botuquara|d|2151|-13669|-42856
+Botucaraí|d|4680|-29713|-52889
+Botelho|d|3778|-21362|-48764
+Bote|d|4755|-32092|-53563
+Boticão|d|2251|-20969|-45483
+Botelho|q|2162|-12781|-38517
+Comunidade Botafogo|p|109|-3277|-60932
+Botujuru|n|3610|-23454|-46162
+Botafogo|q|3186|-22743|-42057
+Botafogo 2|q|3186|-22735|-42058
+Botequim|p|1777|-11404|-37579
+Botequim|p|1813|-11394|-37568
+Boturuna|p|3661|-20286|-49489
+Botija|p|959|-4223|-38953
+Botafogo|q|276|-1557|-47843
+Botafogo|n|1673|-10170|-36313
+Bota|q|611|-2368|-45394
+Botafogo|n|1550|-7749|-34935
+Jardim Botânico|n|3319|-20894|-49439
+Botiquinha|i|445|-6141|-47602
+Botafogo|q|1877|-12121|-41326
+Vila Botelho|n|3778|-21356|-48776
+Botafogo|n|2298|-19247|-43883
+Boto Velho|i|410|-10568|-49960
+Botafogo|q|3040|-21395|-43285
+Botelho|q|2713|-18518|-43081
+Botica|i|384|-6071|-47506
+Nova Botafogo|o|3570|-22628|-47282
+Botafogo|o|3731|-22149|-51483
+Botas|a|5193|-15176|-58571
+Botiatuva|o|4181|-25524|-49085
+Botafogo|o|2782|-20372|-43573
+Fazenda Botuverá|u|5226|-13575|-53981
+Sítio Botija|o|991|-6644|-38927
+Boto|o|1592|-8115|-35365
+Botafogo|o|3282|-22148|-51485
+Fazenda Bota Velha|o|1708|-9277|-35939
+Botica|o|1042|-4996|-37917
+Vila Botão de Seda|o|1521|-8430|-40437
+Lagoa Botafogo|o|3258|-22133|-42718
+Botafoguinho|o|3189|-22167|-41614
+Botafogo|o|3047|-20657|-42877
+Botafogo|o|493|-2874|-44789
+Sítio dos Botas|o|2087|-11795|-42923
+Botafogo|o|2047|-15195|-39530
+Botafogo|o|2480|-21409|-43019

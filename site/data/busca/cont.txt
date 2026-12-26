@@ -1,0 +1,96 @@
+Contorno|b|4186|-25104|-50204|40173
+Parque Continental|b|3836|-23955|-46458|13171
+Cidade Continental|b|3166|-20218|-40226|10852
+Conta Dinheiro|b|4451|-27791|-50306|4366
+Contenda|b|4261|-25693|-49148|2609
+Jardim Continental|b|1293|-7195|-35889|2282
+Jardim Continental|b|3352|-22863|-48468|1966
+Contente|b|2456|-19468|-42646|1697
+Continental|b|3166|-20125|-40291|763
+Parque Continental|b|3654|-23543|-46761|387
+Continental|b|177|-3772|-49563|699
+Contestado|b|4446|-27189|-51523|562
+Contrato|d|2612|-17774|-42678
+Contria|d|2453|-18220|-44507
+Contendas|p|1509|-8195|-35960
+Contendas|p|1057|-3678|-40460
+Contente|p|826|-7014|-41476
+Contenda|p|1114|-5650|-35240
+Contendas|p|1325|-6904|-35457
+Nova Contendas|p|1325|-6903|-35453
+Nova Contagem|n|2448|-19829|-44150
+Contendas|p|2064|-12936|-42680
+Contentamento|p|808|-6884|-42095
+Contendas|p|723|-3525|-41495
+Contendas Novas|p|723|-3532|-41500
+Contendas|p|1764|-10335|-37673
+Contrato|p|572|-2922|-43924
+Contagem|a|5569|-15509|-47844
+Contorno|p|1910|-11729|-39723
+Contrato|p|798|-9578|-45027
+Contidiba|q|593|-2612|-45189
+Contendas 4|q|1602|-8122|-39282
+Contendas 2|q|1602|-8122|-39289
+Contendas 3|q|1602|-8123|-39272
+Contenda|q|541|-3285|-44152
+Contendas|q|541|-3400|-44347
+Contendas|q|1892|-13844|-42391
+Contenda|q|662|-2976|-45167
+Contendas|q|662|-2975|-45170
+Contendas|q|1419|-6441|-37586
+Contenda|q|563|-2967|-45080
+Contendas|q|563|-2964|-45079
+Contente|q|821|-8003|-41009
+Continental|i|297|1170|-52754
+Contendas|q|578|-2964|-45077
+Contendas 1|q|1635|-8120|-39301
+Contendas|q|5468|-13432|-47194
+Conte|q|1601|-7923|-35549
+Contendas / Boqueirão|a|998|-3546|-40398
+Contendas|a|2151|-13672|-43073
+Contendas 2|o|1509|-8202|-35955
+Sítio Contendas|o|1057|-3681|-40458
+Contenda|o|2281|-18818|-47968
+Contenda|o|2201|-11585|-39011
+Fazenda Contenda|o|2201|-11586|-39008
+Contendas|o|922|-2920|-40645
+Sítio Contendas 1|o|1325|-6906|-35453
+Sítio Contendas 2|o|1325|-6899|-35462
+Contorno|o|1994|-12182|-39453
+Fazenda Contendas|o|2153|-10672|-38420
+Contendas|o|2177|-12503|-39350
+Contendas|o|2365|-20863|-45185
+Fazenda Contendas|o|2086|-10461|-39161
+Contendas|o|774|-4813|-42552
+Contendas|o|2271|-22071|-46619
+Contendas|o|998|-3537|-40387
+Contentamento dos Avelinos|o|808|-6908|-42119
+Contendas|o|972|-4708|-40705
+Contendas|o|1618|-7828|-38755
+Contendas|o|632|-6432|-43730
+Contador|o|1581|-8655|-36041
+Contendas|o|3251|-22160|-42979
+Contendas 2|o|2030|-13756|-39300
+Contendas|o|981|-4566|-39639
+Contendas I|o|981|-4559|-39633
+Contendas de Baixo|o|1764|-10345|-37671
+Sítio Contendas|o|1430|-7044|-38547
+Contendas|o|947|-6996|-39495
+Contendas|o|2892|-21249|-43223
+Contage|o|355|-11579|-46754
+Sítio Contendas|o|1030|-6044|-38483
+Contorno do Açude|o|1071|-3331|-40545
+Contendas|o|2903|-18459|-42955
+Contador|o|2148|-11560|-39439
+Contendas|o|964|-4941|-38602
+Contendas|o|2108|-12756|-42162
+Contenda|o|2395|-20566|-44803
+Contendas|o|2816|-22247|-45502
+Contagem|o|2157|-13262|-41986
+Contendas|o|2724|-21280|-43339
+Contendas|o|4787|-29806|-50796
+Contendas|o|2048|-13490|-41651
+Contenda|o|4905|-29739|-53149
+Contendas|o|2122|-12163|-38683
+Contendas|o|2989|-18199|-42717
+Contendas|o|2732|-20318|-44021

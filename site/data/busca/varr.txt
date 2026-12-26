@@ -1,0 +1,9 @@
+Varre Vento|q|234|-1319|-56030
+Varre Vento|i|87|-3946|-58832
+Varrela|o|1741|-9695|-36039
+Sítio Varrelo|o|1030|-6204|-38549
+Sítio Varrelo II|o|1030|-6205|-38557
+Sítio Varrelo III|o|1030|-6210|-38556
+Sítio Varrelo IV|o|1030|-6213|-38557
+Sítio Varrelo V|o|1030|-6215|-38554
+Varrelo|o|1460|-6468|-38382

@@ -1,0 +1,13 @@
+Pão-de-Açúcar|b|2287|-19564|-46928|2778
+Pão de Açúcar|b|898|-5522|-38269|436
+Pão de Açucar|d|1633|-7954|-36130
+Pão de Açúcar de Poção|d|1591|-8267|-36707
+Paozal|i|97|-2559|-66348
+Distrito Pão de Açúcar|i|1591|-8268|-36707
+Pão Sagrado|i|60|-9557|-72145
+Fazenda Pão de Açúcar|o|1763|-10452|-36938
+Pão de Ouro|o|515|-4915|-44307
+Pão de Ló|o|3205|-21449|-41618
+Pão de Ouro|o|526|-4915|-44306
+Pão de Açúcar|o|699|-9175|-42948
+Pão de Açúcar|o|886|-9188|-42948

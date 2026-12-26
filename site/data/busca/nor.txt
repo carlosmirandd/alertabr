@@ -1,0 +1,30 @@
+Nordeste do Amaralina|b|2162|-13010|-38473|20680
+Noroeste|b|5122|-20459|-54530|22767
+Nordeste|b|1163|-5793|-35244|8068
+Centro Norte|b|5316|-15656|-56114|3720
+Vila Norma|b|3217|-22788|-43411|4198
+Normília da Cunha|b|3173|-20449|-40354|2470
+Centro Norte|b|5219|-15594|-56097|1924
+Setor Residencial Norte|b|5306|-11851|-55501|2548
+Setor Norte|b|2630|-18963|-49467|2609
+Centro Norte|b|4010|-25741|-53059|2004
+Nordeste|b|4809|-29935|-50107|650
+Norte América|b|4760|-28740|-52840|690
+Nova Nordeste|b|4809|-29933|-50114|440
+Vila do Norte|b|3100|-20757|-41534|396
+Norte|b|4502|-27371|-51909|316
+Norte|b|4840|-27596|-53074|191
+Setor Norte Industrial|b|2630|-18951|-49455|41
+Alto Norte|d|3147|-20243|-41405
+Noroagro|d|5215|-13427|-60104
+São Norberto|d|2509|-17311|-43890
+Nordestina|d|3921|-23188|-52855
+Normandia|p|1509|-8192|-35973
+Noroeste|i|5569|-15754|-47922
+Nordeste de Amaralina|q|2162|-13011|-38480
+Norete|p|2541|-17907|-41973
+Norowada|i|5280|-15597|-53969
+Povoado Centro Norato|o|637|-4058|-44466
+Noruega|o|2116|-13598|-42326
+Vila Norte Sul|o|607|-5938|-47410
+São Norberto (Serraria)|o|2658|-17002|-42673

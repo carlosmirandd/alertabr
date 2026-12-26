@@ -1,0 +1,5 @@
+Bourbon|b|4030|-25563|-54570|4846
+Boulevard Lagoa|b|3166|-20162|-40208|1301
+Bouganville|b|3066|-19700|-47959|155
+Bourbonia|d|3941|-24183|-52220
+Condomínio Bougainville|n|4166|-23109|-52507

@@ -1,0 +1,33 @@
+Residencial Integração|b|3067|-18912|-48206|16135
+Interlagos|b|3139|-19392|-40048|25461
+Interlagos|b|3980|-24914|-53436|17661
+Interlagos|b|4102|-23308|-51132|12783
+Interventoria|b|264|-2442|-54708|6340
+Intermares|b|1283|-7047|-34844|9280
+Interlagos|b|4701|-29146|-51158|3613
+Interlagos|b|5180|-20771|-51712|4119
+Interlagos|b|3173|-20482|-40350|1479
+Interlagos|b|4161|-24292|-53834|995
+Integração|b|4780|-29232|-51502|573
+Internacional|b|4974|-30904|-55507|296
+da Integração|b|4624|-29610|-50915|640
+Interlagos|b|5155|-23059|-54223|276
+Integração|b|4920|-29349|-53311|297
+Interlândia|d|5338|-16190|-49032
+Parque Interlagos|n|3824|-23271|-45866
+Intiquira|p|2173|-10768|-44349
+Intains|p|1009|-3299|-40165
+Interlagos|n|1897|-12772|-38182
+Intui|i|125|677|-67467
+Condomínio Interlagos|n|5330|-16194|-48456
+Intermares|n|3500|-25027|-47885
+Vila Intel|u|178|-1617|-50543
+Interior|o|2086|-10591|-39370
+Intains I|o|1009|-3296|-40165
+Intrudo|l|1774|-10689|-36943
+Intrudo de Cima|l|1774|-10691|-36939
+Interior|o|3969|-25929|-49605
+Interior|o|4858|-27620|-51766
+Intruído|o|1774|-10687|-36931
+Interior|o|4865|-28664|-52669
+Interior|o|4726|-28086|-52336

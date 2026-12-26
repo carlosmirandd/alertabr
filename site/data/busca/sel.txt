@@ -1,0 +1,9 @@
+Vila Selinger|b|4385|-28673|-49278|317
+Lagoa da Sela|p|1717|-9641|-37307
+Selva de Pedra|o|5569|-16009|-47749
+Fazenda Selva de Pedra|i|2119|-15417|-39713
+Condomínio Sela Dourada|o|2513|-19753|-44346
+Selão|o|2158|-11488|-38019
+Selva|o|2954|-19858|-43010
+Selão|o|1772|-10481|-37560
+Lagoa da Sela|o|1845|-10335|-38317

@@ -1,0 +1,523 @@
+Santa Cruz|b|3242|-22916|-43705|249130
+Santa Cruz|b|2162|-13003|-38476|21494
+Santa Cruz|b|2309|-19878|-43942|19175
+Santa Cruz da Serra|b|3199|-22645|-43278|25740
+Cruz Preta|b|3331|-23486|-46876|30353
+Cruz das Armas|b|1337|-7145|-34888|20491
+Santa Cruz|b|2663|-21709|-43435|17032
+Cruzeiro|b|169|-1297|-48485|11488
+Cruz das Almas|b|1696|-9631|-35702|12104
+Cruzeiro|b|1293|-7250|-35903|15448
+Santa Cruz|b|3980|-24966|-53501|15541
+Cruzeiro|b|5122|-20444|-54602|10220
+Jardim Cruzeiro|b|1957|-12244|-38980|11589
+Cruzeiro|b|2309|-19944|-43926|7198
+Cruzeiro|b|4701|-29175|-51137|11191
+Santa Cruz|b|882|-5158|-42785|8899
+Cruzeiro|b|4261|-25545|-49183|11699
+Cruzeiro|b|2239|-14840|-40832|9083
+Cruzeiro|b|4975|-27863|-54431|15710
+Santa Cruz|b|1293|-7244|-35910|8416
+Cruzeiro do Sul|b|2315|-19930|-44163|7121
+Cruz Alta|b|1607|-7954|-36220|11541
+Santa Cruz|b|3266|-22465|-44093|6803
+Santa Cruz|b|3353|-22943|-46553|7800
+Santa Cruz|b|5219|-15608|-56046|4426
+Santa Cruz|b|4046|-25406|-51468|6957
+Cruzeiro do Sul|b|3247|-22809|-43029|3933
+Santa Cruz|b|2315|-19961|-44140|4685
+Santa Cruz dos Navegantes|b|3478|-23999|-46306|4651
+Santa Cruz|b|2389|-19771|-42151|6815
+Cruzeiro|b|4548|-26217|-49423|6551
+Alto do Cruzeiro|b|1652|-9748|-36655|4574
+Alto do Cruzeiro|b|2044|-9430|-40496|4432
+Cruzeiro|b|978|-3490|-39579|5371
+Cruzeiro do Sul|b|3113|-20347|-40393|3568
+Nova Santa Cruz|b|1607|-7944|-36209|5116
+Santa Cruz|b|2456|-19487|-42622|4948
+Cruzeiro|b|2315|-19987|-44149|2919
+Cruzeiro do Sul|b|3217|-22778|-43427|3947
+Cruz de Rebouças|b|1539|-7871|-34906|4454
+Cruzeiro|b|1957|-12247|-38973|2431
+Santa Cruz|b|3139|-19335|-40061|3707
+Vila Cruzeiro|b|4164|-25518|-48534|3856
+Santa Cruz|b|3811|-23843|-46597|2045
+Cruzeiro de Santo Antônio|b|2663|-21777|-43414|1973
+Cruzeiro|b|189|-8277|-49278|4392
+Santa Cruz II|b|3266|-22464|-44100|2252
+Santa Cruz|b|5275|-15226|-59327|3839
+Cruzeiro|b|1485|-8227|-35745|3521
+Cruzeiro|b|1636|-7508|-35323|3766
+Santa Cruz|b|4400|-28717|-49455|4046
+Cruz do Monte|b|1171|-6697|-36664|4682
+Cruzamento|b|3174|-20310|-40322|1773
+Jardim Santa Cruz|b|3972|-23998|-52364|2565
+Santa Cruz|b|2398|-18996|-46326|3580
+Cruzeiro|b|4530|-26268|-49517|3201
+Novo Cruzeiro|b|2600|-19474|-42537|1700
+Alto do Cruzeiro|b|1716|-9402|-36629|2454
+Cruzeiro do Sul|b|5047|-29673|-50794|2648
+Santa Cruz|b|4379|-27219|-52039|2221
+Santa Cruz|b|5201|-16085|-57691|1905
+Cruz de Malta|b|4709|-29965|-51633|2594
+Cruzeiro do Sul|b|4385|-28667|-49368|1319
+Cruzeiro do Rocha|b|2160|-12277|-40487|2698
+Cruzeiro|b|1064|-3730|-40998|1740
+Santa Cruz|b|3105|-19960|-40150|1621
+Santa Cruz|b|3525|-22436|-46828|1812
+Cruzeiro|b|633|-2555|-44059|1164
+Santa Cruz|b|713|-4847|-42161|2107
+Santa Cruz|b|3263|-22253|-43706|1757
+Cruzeiro|b|1051|-4062|-40860|1876
+Santa Cruz|b|1770|-11278|-37448|1662
+Cruzeiro|b|998|-3531|-40342|1909
+Loteamento Santa Cruz|b|3870|-23364|-47859|1241
+Cruzeiro|b|883|-4608|-42845|1739
+Santa Cruz|b|4887|-28785|-51600|2020
+Santa Cruz|b|4158|-26476|-51992|1488
+Cruzeiro|b|5|-13131|-60537|2199
+Cruzeiro|b|4562|-26360|-52856|1775
+Cruz de Malta|b|4451|-27856|-50347|914
+Santa Cruz|b|3607|-20819|-49502|1273
+Santa Cruz|b|3976|-25668|-53800|1892
+Cruzeiro|b|3532|-24108|-49344|1452
+Santa Cruz|b|5197|-15068|-57172|1640
+Cruzeirinho|b|3049|-19541|-42632|1129
+Cruzeiro|b|4768|-29213|-51341|1084
+Cruz das Almas|b|2850|-19225|-44982|1374
+Cruzeiro|b|2883|-20227|-42656|1763
+Santa Cruz|b|2577|-19487|-46547|1421
+Cruzeiro do Sul|b|4446|-27169|-51517|1209
+Alto da Cruz|b|749|-6763|-43004|908
+Cruzeiro|b|5085|-29614|-52183|866
+Cruzeiro do Sul I|b|5058|-30002|-50180|887
+Cruzeiro|b|2754|-17848|-40339|1015
+Alto do Cruzeiro|b|1469|-8714|-35517|1060
+Cruzeiro|b|4962|-29097|-53214|1440
+Cruzeiro|b|4648|-29188|-51475|562
+Cruzeiro|b|1474|-8379|-35447|1102
+Cruiri|b|967|-6338|-39284|600
+Cruzeiro da Serra|b|2805|-18923|-47003|611
+Cruzeiro II|b|3230|-22522|-44007|965
+Santa Cruz|b|458|-9106|-45931|1232
+Morro da Cruz|b|3175|-22989|-44309|466
+Cruzeiro I|b|3230|-22518|-44006|918
+Cruzeiro|b|1513|-7997|-35210|1115
+Cruzeiro|b|3108|-18758|-40894|683
+Cruzeiro Do Sul|b|12|-9422|-62007|745
+Cruzeiro|b|4527|-26741|-49264|1097
+Cruzeiro Quinhentista|b|3416|-23876|-46435|403
+Santa Cruz|b|4601|-26889|-52406|482
+Cruzeiro|b|3263|-22228|-44068|382
+Santa Cruz|b|5080|-28475|-50926|366
+Vila Cruzeiro|b|3335|-20947|-48494|311
+Cruzeiro do Sul II|b|5058|-29995|-50164|313
+Cruzeiro|b|4525|-26945|-50134|646
+Santa Cruz|b|5230|-16352|-53756|558
+Cruz|b|1824|-11162|-38012|296
+Cruzeiro|b|4813|-28818|-51285|584
+Cruzeiro|b|4587|-28497|-49039|178
+Cruz|b|958|-4149|-40760|243
+Santa Cruz|b|4556|-26598|-48840|512
+Cruzeiro|b|897|-6996|-39733|411
+Vila Cruzeiro|b|5280|-15832|-54397|257
+Morro da Cruz|b|5047|-29638|-50777|181
+Santa Cruz|b|2850|-19202|-45002|193
+Jardim Cruzeiro|b|3292|-22788|-48133|134
+Cruzeiro|r|5569|-15784|-47939
+Cruzeiro|b|3071|-16058|-46255|71
+Cruzeiro dos Peixotos|d|3067|-18729|-48369
+Santa Cruz|b|2470|-20392|-44345|4
+Cruxati|d|978|-3283|-39656
+Cruz das Posses|d|3843|-21075|-47900
+Nova Cruz|d|1539|-7852|-34843
+Cruzeirinho|d|966|-6271|-38747
+Santa Cruz da Serra|d|10|-10653|-62586
+Santa Cruz da Concórdia|d|5047|-29737|-50847
+Cruz|d|977|-3667|-39520
+Nova Santa Cruz|d|999|-7298|-38551
+Cruanji|d|1636|-7568|-35315
+Santa Cruz dos Lopes|d|3532|-23950|-49496
+Santa Cruz|d|3244|-21563|-42290
+Santa Cruz do Banabuiú|d|1027|-5439|-40005
+Santa Cruz do Pery|d|4388|-27434|-50644
+Santa Cruz do Timbó|d|4515|-26386|-50880
+Crussai|d|1917|-12882|-39348
+Santa Cruz da Estrela|d|3797|-21755|-47342
+Cruzinha|d|2726|-17285|-42355
+Cruzes|d|1581|-8658|-36103
+Santa Cruz do Prata|d|2565|-21204|-46746
+Santa Cruz de Urucuia|d|3073|-15962|-45731
+Lagoa da Cruz|d|942|-4381|-40884
+Vila do Cruzeiro|d|1594|-8806|-36092
+Cruzeiro|d|3188|-21437|-41895
+Santa Cruz de Irupi|d|3130|-20314|-41692
+Cruz Vera|d|2339|-22506|-45687
+Crubixá|d|3101|-20641|-40868
+Santa Cruz da Aparecida|d|2739|-21245|-46279
+Nova Cruz|d|2062|-12140|-40252
+Santa Cruz|d|4926|-27333|-53150
+Cruzeiro do Norte|d|4301|-23229|-50864
+Santa Cruz do Monte Alverne|d|2729|-20781|-42438
+Cruz dos Araújos|d|2439|-15225|-44434
+Lagoa da Cruz|d|1595|-7713|-37919
+Santa Cruz de Galiléia|d|2550|-18924|-41597
+Cruzaltina|d|5133|-22081|-54569
+Santa Cruz de Botumirim|d|2334|-16911|-42795
+Vila Cruz|d|4885|-29476|-53406
+Santa Cruz dos Alves|d|2443|-18855|-43682
+Cruzaltinha|d|4715|-28288|-51962
+Cruz de Salinas|p|1590|-8839|-40605
+Santa Cruz|p|3223|-22319|-42675
+Alto Cruzeiro - Acupe|q|2162|-12944|-38460
+Cruz Pequena|p|3694|-22889|-45482
+Cruz|p|3252|-22787|-42144
+Sítio Santa Cruz|p|913|-7368|-39368
+Santa Cruz|p|184|-1060|-46982
+Santa Cruz|p|1929|-11595|-39338
+Lagoa da Cruz|p|830|-4458|-41698
+Santa Cruz|p|613|-4072|-45844
+Vila Santa Cruz|p|209|-5297|-49538
+Cruz de Raio|p|1051|-4070|-40904
+Cruz|p|1108|-6250|-36382
+Cruzelândia|p|2091|-18129|-39663
+Cruzeiro|p|657|-1709|-45436
+Cruz dos Vieiras|p|486|-3702|-42976
+Cruz|p|624|-5592|-44407
+Cruzeiro do Nordeste|p|1624|-8363|-37273
+Cruz das Almas|p|1952|-11806|-38085
+Cruzeiro do Aricanga|p|2561|-18817|-42897
+Santa Cruz|p|1740|-9351|-35616
+Cruz de Alma|p|1381|-7494|-34984
+Santa Cruz 1|p|1556|-7805|-35517
+Cruzador|p|218|-938|-47768
+Santa Cruz|p|1807|-10246|-36778
+Santa Cruz|p|2769|-17420|-41830
+Cruzeiro Dourado|p|5443|-15575|-49797
+Alto da Cruz|p|457|-3959|-46026
+Lagoa da Cruz|p|1674|-9654|-36757
+Cruzes|p|1796|-10432|-37146
+Santa Cruz|p|272|-6216|-48435
+Santa Cruz|p|2971|-15771|-44110
+Santa Cruz|p|1749|-9771|-36932
+Sítio Santa Cruz|p|1160|-6056|-35544
+Cruzeiro do Bom Jardim|p|5548|-16766|-48818
+Santa Cruz do Deserto|p|1703|-9145|-37836
+Lagoa da Cruz|p|1394|-7712|-37922
+Cruzeiro|p|1927|-12525|-38962
+Chácaras Cruzeiro do Sul|n|3850|-22887|-47302
+Santa Cruz das Paineiras|n|3411|-23600|-46953
+Cruz Grande|p|1753|-10254|-36986
+Cruzeiro|p|5521|-15200|-49948
+Santa Cruz|p|164|-3640|-55376
+Cruzes|p|1747|-9642|-36538
+Cruzeiro da Prata|p|2866|-18129|-46315
+Vila Santa Cruz|p|180|-1892|-46494
+Vila Cruz|p|1063|-3823|-39534
+Cruz|p|525|-5267|-44354
+Alto da Cruz|p|1984|-11756|-41910
+Cruzeta|p|2785|-17030|-41487
+Cruz das Almas|p|1848|-11795|-38253
+Lagoa da Cruz|p|1867|-11555|-39133
+Santa Cruz do Barro Branco|p|1666|-9111|-37509
+Cruz de Almas|p|2233|-11668|-40034
+Santa Cruz|p|528|-5394|-43990
+Bairro Cruzeirinho|p|3528|-23693|-49417
+Bairro Cruzeirão|p|3528|-23715|-49353
+Alto da Cruz|p|2225|-11485|-42037
+Cruzlândia|p|5561|-15618|-49570
+Cruzeiro do Sul|n|3780|-22738|-47488
+Alto da Cruz|p|438|-5723|-47750
+Sítio Santa Cruz|p|1239|-6053|-35542
+Cruzes|p|1670|-9643|-36543
+Cruzlândia|p|1997|-13490|-40845
+Cruzamento|p|1211|-5292|-35759
+Cruz das Graças|p|1794|-10443|-37489
+Lagoa da Cruz|p|1920|-13135|-42290
+Santa Cruz do Rio Preto|p|2829|-19720|-42039
+Santa Cruz|q|2061|-12106|-45803
+Cruzeiro|p|2572|-21057|-42755
+Residencial Cruzeiro|n|1607|-7940|-36186
+Cruz da Moça|p|3250|-21344|-41973
+Lagoa da Cruz|p|3927|-25891|-50219
+Lagoa de Cruz|p|1595|-7647|-37832
+Cruzeiro|i|475|-5670|-45301
+Santa Cruz|q|2034|-11175|-40516
+Cruzeiro|q|2196|-10527|-40161
+Cruz Alta|i|5198|-15390|-52964
+Novo Cruzador|i|129|-4166|-69599
+Santa Cruz|q|234|-1493|-56019
+Santa Cruz|i|3690|-24265|-46924
+Santa Cruz|q|476|-2797|-42854
+Cruz dos Araujos|q|2642|-15471|-44370
+Cruzes|p|2863|-20783|-43067
+Cruzeiro do Sul|q|1602|-8373|-39004
+Santa Cruz|i|99|-6586|-61826
+Cruzeirinho ou São Miguel|q|153|-1535|-48376
+Santa Cruz|p|642|-4998|-44990
+Santa Cruz II|i|112|-6243|-61982
+Alto do Cruzeiro-Acupe|q|2175|-12661|-38749
+Comunidade Santa Cruz Rio Xie|i|125|1275|-67224
+Santa Cruz|i|125|-185|-66967
+Santa Cruz de Cabari|i|125|382|-69265
+Santa Cruz de Turi|i|125|543|-69468
+Cruz das Almas|n|2606|-20289|-43777
+Cruz das Almas II|n|2606|-20295|-43764
+Cruzeiro|p|2984|-18267|-42190
+Santa Cruz|q|662|-3099|-45177
+Cruz 2|q|1675|-9416|-38071
+Cruz|q|1675|-9426|-38090
+Cruzeiro do Sul|n|209|-5261|-50468
+Cruz da Donzela|p|1787|-10376|-36917
+Santa Cruz|q|2483|-18442|-43544
+Cruzinhas|n|4566|-26793|-53508
+Cruz da Donzela|p|1819|-10378|-36913
+Santa Cruz|i|70|-10556|-69882
+Santa Cruz|q|1197|-6099|-36068
+Cruzaltinha|q|4950|-29955|-52580
+Cruzaltinha 1|q|4950|-29955|-52568
+Santa Cruz|q|486|-3819|-42848
+Cruzeirinho|n|4039|-24152|-54267
+Santa Cruz dos Matos|n|3828|-23753|-47962
+Conjunto Nova Cruz|n|943|-2903|-40204
+Cruz do Riacho|q|1496|-8534|-39240
+Cruz dos Riachos|q|1496|-8552|-39259
+Santa Cruz|i|5207|-13530|-51771
+Cruzeiro|i|97|-2503|-66630
+Santa Cruz|i|210|-7369|-58089
+Santa Cruz / Santa Maria|i|210|-7715|-57361
+Cruzeiro das Missões|n|1796|-10504|-37192
+Cruzeiro|q|1902|-11706|-41618
+Santa Cruz|q|968|-5377|-40238
+Santa Cruz|q|304|-435|-51454
+Cruzeiro|q|515|-5008|-44352
+Santa Cruz|q|3032|-18445|-43540
+Cruzeiro|n|2051|-13082|-39276
+Cruzeiro|q|580|-2691|-44909
+Santa Cruz da Nova Aliança|i|132|-2807|-67700
+Lagoa da Cruz|q|2100|-10855|-39463
+Cruzeiro Verde|n|1747|-9627|-36456
+Cruizinha|i|1828|-8562|-39332
+Cruzeirinho I|i|63|-9479|-72417
+Centro dos Cruz|q|636|-4312|-44587
+Santa Cruz|q|636|-4357|-44623
+Santa Cruz|i|544|-5716|-45568
+Santa Cruz|i|145|3933|-59600
+Santa Cruz / Temerem|i|145|3997|-59597
+Vila Cruzinha|q|1877|-12139|-41317
+Santa Cruz|q|2084|-11010|-40509
+Comunidade Santa Cruz|i|79|-4374|-70240
+Cruzeirinho|i|79|-5144|-72823
+Santa Cruz|i|5202|-14364|-53402
+Santa Cruz|i|133|-3293|-65334
+Cruzeirinho|q|3220|-21069|-42021
+Chácara da Cruz|q|5046|-30668|-51397
+Vila da Cruz|q|2092|-11951|-41647
+Santa Cruz|i|2972|-14785|-44224
+Santa Cruz da Boa Vista|n|3590|-22682|-50710
+Santa Cruz|q|1799|-10515|-36505
+Fazenda Cruzeiro|q|1851|-12201|-38205
+Santa Cruz|q|498|-4610|-44343
+Crumatai|q|1846|-12404|-39166
+Santa Cruz|q|1846|-12349|-39165
+Santa Cruz|q|590|-2481|-44994
+Cruz da Menina|q|1318|-6602|-35626
+Santa Cruz|q|4499|-27973|-48688
+Cruzeiro|q|2312|-16911|-42538
+Santa Cruz|i|53|-10559|-69883
+Vila Santa Cruz|q|1759|-10481|-36461
+Santa Cruz|i|444|-9369|-48353
+Santa Cruz|n|4584|-28577|-49203
+Cruzes|n|3752|-24108|-48371
+Nova Santa Cruz|n|4434|-27247|-52412
+Santa Cruz|q|1734|-9601|-35823
+Santa Cruz|i|370|-8497|-47676
+Cruzeiro do Sul|n|2238|-16976|-40240
+Cruzeiro|i|5227|-15577|-53863
+Santa Cruz|q|2783|-18029|-41305
+Santa Cruz das Lages|n|5533|-17592|-50706
+Cruz Branca|o|3067|-19029|-48074
+Cruz Vermelha|o|3067|-19082|-48046
+Fazenda Cruzeiro|o|3754|-21319|-47848
+Santa Cruz|i|5294|-10705|-60579
+Cruzeiro do Norte|n|5358|-13501|-49651
+Santa Cruz|q|5524|-17322|-48475
+Cruz da Menina|q|1400|-6569|-35644
+Santa Cruz|a|324|-5361|-48377
+Santa Cruz|q|42|-13481|-61046
+Comunidade Cruzeiro do Sul|o|2743|-16852|-43966
+Cruzeiro|q|5504|-14667|-49594
+Cruz do Pontal|a|1565|-9061|-40186
+Santa Cruz do Riachão|a|1704|-9054|-35590
+Santa Cruz do Riachão 2|a|1704|-9050|-35580
+Fazenda Santa Cruz|o|3813|-21966|-47821
+Vila Santa Cruz ou km 114|a|180|-1823|-46401
+Cruzeiro|o|5457|-16697|-48187
+Cruz das Almas|l|3720|-23198|-47619
+Cruiris|l|1673|-10232|-36235
+Cruiri|a|1799|-10557|-36694
+Santa Cruz|o|151|-1831|-48756
+Cruz Alta|o|2857|-22385|-45942
+Sítio Cruz 1|o|1531|-8916|-36596
+Sítio Cruz 2|o|1531|-8914|-36597
+Sítio Cruz Nova|o|1531|-8906|-36586
+Santa Cruz|o|3970|-25246|-49730
+Santa Cruz do Riachão 3|a|1709|-9033|-35576
+Santa Cruz do Riachão 4|a|1709|-9044|-35568
+Cruzeiro|o|941|-7179|-39535
+Cruzeiro 1|o|941|-7184|-39536
+Lagoa da Cruz I|o|978|-3432|-39601
+Lagoa da Cruz II|o|978|-3434|-39607
+Lagoa da Cruz III|o|978|-3435|-39599
+Lagoa da Cruz IV|o|978|-3435|-39602
+Lagoa da Cruz V|o|978|-3425|-39602
+Lagoa da Cruz VI|o|978|-3447|-39604
+Fazenda Santa Cruz|o|3304|-22277|-47310
+Santa Cruz|o|2604|-19684|-43197
+Cruz 2|o|3252|-22792|-42156
+Cruzeiro do Riachão|o|2176|-13036|-39204
+Cruel|o|995|-4016|-38977
+Santa Cruz|a|2105|-12863|-41003
+Cruz das Almas|o|2973|-21100|-44276
+Cruzeiro da Barra|o|2973|-21338|-44447
+Sítio Santa Cruz|o|1477|-7632|-40436
+Santa Cruz|o|1039|-5058|-38847
+Cruzinha|o|612|-3892|-45572
+Santa Cruz|o|612|-4059|-45488
+Cruz das Almas|l|3297|-23399|-47057
+Comunidade Santa Cruz|o|131|-3298|-64684
+Sítio Cruz|o|903|-4575|-37947
+Sítio Cruz I|o|903|-4572|-37944
+Fazenda Cruz|o|924|-4315|-39420
+Cruz|o|931|-4399|-38281
+Cruz I|o|931|-4407|-38291
+Cruso|o|3981|-24787|-49894
+Lagoa do Cru 2|o|1953|-10602|-38784
+Cruzeirinho I|o|966|-6185|-38741
+Povoado Santa Cruz|o|512|-4300|-44159
+Alto da Cruz|o|613|-3846|-45694
+Sítio Cruizinha|o|1613|-8482|-36448
+Cruz das Almas|o|977|-3661|-39549
+Cruzeirinho|o|5449|-15654|-49530
+Cruz da Almas|o|2060|-13886|-41847
+Cruz das Almas|o|2060|-13886|-41844
+Cruzeiro|o|5560|-14425|-49159
+Cruz das Almas|o|958|-4218|-40737
+Cruzeiro|o|2967|-19438|-45937
+Santa Cruz|o|661|-3546|-44045
+Cruz|o|2064|-12977|-42874
+Santa Cruz|o|2064|-13241|-42869
+Cruz das Almas|o|971|-4213|-40732
+Santa Cruz|o|2271|-22112|-46621
+Cruz das Caveiras|o|2938|-22264|-45642
+Santa Cruz|o|1050|-4048|-40348
+Santa Cruz|o|4220|-25168|-49401
+Cruz do Matias|o|1029|-3998|-39010
+Santa Cruz|o|4367|-27560|-51429
+Assentamento Cruz|o|808|-6727|-42103
+Cruzeiro do Sul|o|823|-4500|-41401
+Santa Cruz|o|3875|-23218|-47681
+Sítio Santa Cruz|o|1005|-5674|-39686
+Cruzeirinho|o|5435|-16427|-51013
+Santa Cruz|o|1618|-7799|-38831
+Santa Cruz|o|2088|-11839|-40966
+Cruzinha|o|2280|-17126|-42025
+Cruz da Chiquinha|o|1952|-11764|-38137
+Santa Cruz|o|793|-4111|-42720
+Cruz do Congo|o|1763|-10373|-37054
+Cruz do Negro|o|1763|-10511|-37084
+Santa Cruz|o|1763|-10493|-37060
+Cruz|o|1899|-9485|-43416
+Cruz dos Peixotos|o|2907|-20020|-43615
+Santa Cruz|o|4264|-25270|-54317
+Cruz Data Sítio|o|829|-3852|-41704
+Santa Cruz|o|2004|-14455|-39310
+Vila Cruzeiro|o|3231|-22672|-43817
+Santa Cruz|o|1556|-7814|-35505
+Santa Cruz da Rodagem|o|570|-3422|-45287
+Cruzeiro|o|3623|-20673|-48316
+Santa Cruz|o|1985|-12327|-43123
+Cruz de Malta|o|1469|-8803|-35455
+Cruzeiro da Estiva|o|1917|-12774|-39270
+Cruzeta|o|1060|-4724|-40311
+Cruzetinha|o|1060|-4717|-40348
+Sítio Cruz|o|990|-6413|-39500
+Sítio Santa Cruz|o|1717|-9719|-37425
+Cruz|o|914|-4399|-38637
+Cruz de Manoel Chapéu|o|2726|-17363|-42458
+Sítio Cruz|o|1684|-10144|-36740
+Cruzeiro|o|2163|-12020|-38970
+Cruzeiro|o|274|-774|-47281
+Sítio da Cruz|o|2116|-13557|-42091
+Cruzeiro - Carrasco|o|1473|-8540|-36015
+Cruzes|o|2124|-12889|-41876
+Cruzes 2|o|1747|-9639|-36536
+Santa Cruz|o|2385|-17291|-41519
+Santa Cruz|o|572|-2972|-43597
+Cruz do Meio|o|2190|-12693|-39205
+Cruz de Palmares|o|1808|-10885|-37884
+Cruz dos Palmares|o|1808|-10916|-37895
+Cruzeiro Cunhangi|o|2037|-13218|-39129
+Cruz de Rajada|o|1502|-8369|-35793
+Cruzeiro/Bom Sucesso|o|3232|-20868|-41946
+Cruzeiro do Sul|o|2223|-14250|-39524
+Santa Cruz|o|738|-5319|-42698
+Santa Cruz|o|1382|-7159|-37907
+Alto do Cruzeiro|o|1909|-9878|-39038
+Santa Cruz|o|2213|-11839|-40816
+Sítio Cruz|o|1030|-6189|-38511
+Lagoa da Cruz Velha|o|1867|-11547|-39126
+Santa Cruz|o|1677|-9396|-36810
+Santa Cruz do Salto|o|2765|-19121|-47607
+Santa Cruz|o|511|-3731|-44752
+Santa Cruz|o|576|-2667|-45744
+Cruzes|o|2290|-21313|-46165
+Cruzeiro|o|2373|-20737|-45333
+Santa Cruz|o|1651|-9676|-36334
+Fazenda Santa Cruz|o|2728|-16376|-44220
+Santa Cruz|o|1866|-11815|-41940
+Cruzeta|o|1046|-6580|-39839
+Sítio Cruzeta|o|1046|-6580|-39860
+Cruzinha|o|2005|-12954|-41020
+Cruzinha|o|814|-5620|-43064
+Bairro Cruz de Cedro|l|3734|-23265|-48050
+Crubixá|o|3129|-20781|-40864
+Santa Cruz|o|2090|-12848|-41561
+Cruz Lavrada|o|2894|-18210|-42952
+Bairro do Cruzeiro|o|4089|-23439|-49863
+Alto das Cruzes|o|2349|-22320|-45813
+Santa Cruz|o|1882|-12092|-42409
+Cruzeta da Boa Esperança|o|464|-3055|-45851
+Cruzeiro do Oeste|o|1600|-8250|-35670
+Cruz Branca|o|3497|-23065|-46120
+Cruzeiro|o|5460|-14048|-49365
+Cruz do Meio|o|1661|-9500|-36832
+Santa Cruz|o|1441|-6960|-36369
+Santa Cruz|o|3982|-25302|-53191
+Cruz da Ana|o|3264|-20916|-41817
+Santa Cruz|o|3264|-20900|-41826
+Cruzeiro|o|2960|-20880|-42904
+Santa Cruz|o|3092|-18843|-42741
+Fazenda Santa Cruz|o|5429|-14218|-46820
+Cruzes|o|2563|-20512|-43147
+Assentamento Cruzeiro|o|296|2000|-50961
+Cruzinha|o|682|-5894|-40926
+Cruz|o|2048|-13362|-41683
+Santa Cruz|o|2588|-21170|-44970
+Fazenda Santa Cruz|o|2065|-8995|-38926
+Santa Cruz|o|3806|-22813|-45675
+Assentamento Santa Cruz|o|529|-5669|-44153
+Fazenda Santa Cruz|o|4145|-23458|-50548
+Cruz das Almas|o|1786|-10691|-37565
+Cruz das Almas Lagoa Seca|o|1786|-10686|-37563
+Alto da Cruz|o|455|-4067|-45488
+Santa Cruz|o|2989|-18262|-42717
+Sítio Cruz|o|1266|-7612|-36311
+Cruzeiro|o|2934|-22081|-44043
+Cruzes|o|736|-5566|-42900
+Cruz|o|799|-9914|-43885
+Santa Cruz|o|2664|-16889|-43570
+Cruz da Penha|o|3347|-24296|-49145
+Cruzeirinho|o|4375|-27639|-50947
+Assentamento Cruzeiro|o|812|-7869|-42753
+Cruz do Paiva|o|794|-5709|-42621

@@ -1,0 +1,312 @@
+Bangu|b|3242|-22858|-43468|209302
+Bananal|b|3479|-23399|-46470|41168
+Bandeiras|b|3654|-23556|-46815|24246
+Bancários|b|3242|-22792|-43181|11062
+Bancários|b|1337|-7146|-34836|16627
+Praia da Bandeira|b|3242|-22810|-43179|5153
+Bandeirantes|b|2309|-19860|-43998|6355
+Parque das Bandeiras|b|3836|-23985|-46496|11988
+Bandeirantes|b|4102|-23303|-51205|8270
+Banco de Areia|b|3217|-22779|-43414|10464
+Bandeirantes|b|5122|-20480|-54641|4964
+Vila Bandeirante|b|653|-5123|-42875|8408
+Bangú|b|3801|-23646|-46527|5053
+Bandeirinhas|b|2315|-20011|-44173|6140
+Jardim Bandeirante|b|994|-3877|-38592|7287
+Banco da Vitória|b|1990|-14791|-39108|7455
+Bandeirantes|b|5244|-13062|-55932|7147
+Bandeirantes|b|3113|-20362|-40367|4257
+Parque Bandeirantes|b|3191|-21722|-41308|2836
+Bandeirantes|b|3259|-22733|-42747|6164
+Bananeira|b|2003|-14808|-39285|2704
+Bananeira|b|1778|-10676|-37414|3208
+Banco Raso|b|2003|-14804|-39278|2597
+Parque das Bandeiras|b|4120|-23387|-51938|1864
+Lagoa do Banana|b|934|-3639|-38751|1548
+Banqueta|b|3175|-22969|-44271|1567
+Jardim Bandeirantes|b|3972|-24020|-52367|1751
+Bananal do Sul|b|4412|-26481|-48983|2060
+Vila Bandeirantes|b|3870|-23337|-47855|1453
+Bandeirantes|b|5219|-15600|-56092|798
+Jardim Bandeirantes|b|3|-11431|-61470|1522
+Bananal|b|3209|-22678|-43636|1290
+Vila Bandeirantes|b|2309|-19950|-43960|373
+Jardim Bandeirante|b|14|-10727|-62263|1481
+Bancários|b|4168|-26223|-52664|813
+Bandeira Branca|b|998|-3528|-40346|776
+Bandeira Branca|b|4992|-29985|-51739|816
+Bananeira|b|1020|-3981|-40695|703
+Setor dos Bancários|b|5508|-17296|-48280|385
+Bandeirantes|b|5251|-14458|-56805|615
+Parque da Banheira|b|2398|-18995|-46310|293
+Bananal|b|3175|-23106|-44247|128
+Bandeirantes|b|4459|-27155|-49548|253
+Bangu|b|4805|-28636|-53079|151
+Jardim Bandeirantes|b|3292|-22785|-48129|147
+Núcleo Bandeirante|r|5569|-15871|-47968
+Conjunto Bandeirantes|b|117|-2629|-60941|49
+Bandeirantes|b|5289|-14491|-57001|6
+Banco Central|d|1990|-14453|-39402
+Banco do Pedro|d|1990|-14655|-39267
+Bandiaçu|d|1929|-11595|-39174
+Bandeira do Colônia|d|2020|-15124|-40073
+Bandeirantes|d|2704|-20357|-43369
+Banhado do Colégio|d|4671|-30919|-51800
+Bandeirinha|d|4671|-30637|-51854
+Banquete|d|3184|-22177|-42475
+Bandeira|d|981|-4585|-39470
+Vila Bandeira Branca|d|17|-11079|-61921
+Bananeiras|d|2127|-10608|-40313
+Bandeira do Almada|d|2011|-14665|-39508
+Bananal de Baixo|d|3046|-19351|-41851
+Bananal de Cima|d|3046|-19370|-41840
+Bandeirantes|d|5483|-13689|-50800
+Bananas|d|4146|-25076|-52602
+Bandeirantes D'Oeste|d|3849|-20610|-50810
+Bananeiras|p|1652|-9843|-36566
+Bananal Kariri-Xoco|i|5569|-15746|-47918
+Bananeiras|q|2162|-12754|-38519
+Bananal|p|2475|-19030|-44516
+Sítio Bandeira|p|1045|-4877|-38023
+Bandinha|p|1628|-7890|-35791
+Banda|p|830|-4343|-41725
+Bananeira|p|1953|-10475|-38858
+Bangue|p|1076|-5490|-36954
+Bandeira|p|1492|-7993|-36261
+Bandeira Nova|p|2134|-14483|-40472
+Bananeiras|p|958|-4140|-40719
+Bananal|p|4452|-28432|-48851
+Banco de Areia|p|2189|-12419|-38480
+Bancos|p|510|-5891|-44587
+Bandeira|p|157|-824|-52818
+Vila Bandeirantes|p|483|-3568|-46023
+Vila Bangu|p|207|-1782|-47368
+Bananal|p|1740|-9141|-35655
+Bananal|p|2700|-18774|-40941
+Vila Bandinha|p|272|-6238|-48603
+Bananal|p|1751|-9326|-36331
+Bandeira II|p|1597|-8160|-35879
+Bandeiras|p|1597|-8150|-35882
+Bandeira Velho|p|981|-4629|-39471
+Bandarra|p|1250|-6583|-38367
+Bananeira|p|1955|-10636|-38183
+Banca|p|2037|-13036|-38811
+Bananeiras|p|1594|-8873|-36023
+Bandeira de Melo|p|2005|-13034|-40816
+Bandeirinhas|p|2671|-20942|-44027
+Bananeiras|q|1531|-9008|-36377
+Bangola|p|2094|-12999|-39054
+Bananeira|i|57|-7786|-72107
+Bananeira dos Pretos|q|2034|-11185|-40497
+Bananal|i|533|-5916|-45600
+Bananal|i|129|-3988|-69428
+Bandeira|q|1874|-13248|-43387
+Vila dos Bandeiras|q|2642|-15202|-44443
+Bananeiras|p|2863|-20725|-43108
+Bananeiras|i|1588|-8368|-36796
+Bandeira|p|777|-9218|-43161
+Bandeirantes d'Oeste|p|4198|-24307|-53211
+Nova Bandeira|i|108|-7662|-65093
+Bananal|n|3362|-23353|-47082
+Bananal|i|5111|-20254|-56066
+Bananal|q|2060|-13641|-41850
+Bananeirinha|q|2040|-10098|-38409
+Banta de Baixo|q|657|-1685|-45503
+Banta de Cima|q|657|-1683|-45513
+Alto Bandeirante|p|5290|-16420|-54262
+Bandeira|q|486|-3692|-42766
+Bana|i|121|-128|-60226
+Bananeira 2 / Jatobá|q|1496|-8279|-39329
+Sítio Bandeira|i|1537|-8475|-37740
+Bananeiras|p|1257|-7075|-36972
+Bananal|i|210|-6229|-57698
+Bananal Rio das Tropas|i|210|-6479|-57450
+Bananal do Rio Cururu|i|210|-7704|-57415
+Bananal|i|5195|-10133|-59711
+Bananal ou Rio Preto I|i|5195|-10227|-59771
+Bananeira|i|0|-12179|-62588
+Bananeiras de Santa Efigênia|q|2127|-10607|-40313
+Bananal|n|527|-5652|-47395
+Banawa|i|89|-6714|-64938
+Bandeira|q|1893|-11619|-41570
+Bandeira Branca|i|81|850|-64446
+Bananal|i|544|-5592|-45483
+Bandjon Kore|i|155|-6688|-50619
+do Banco|i|145|4086|-60442
+Bananeira|i|150|4594|-60163
+Bananal|q|494|-3541|-45119
+Bananeira|i|79|-5905|-70583
+Bananeira 2|i|79|-5909|-70588
+Recanto dos Bandeirantes|n|3707|-22393|-49147
+Bananal|i|191|-7751|-50899
+Bananeiras|q|2005|-13188|-40949
+Bananal|q|2155|-13513|-41851
+Bananeira dos Pretos|q|1847|-10606|-40303
+Bananeira de Santa Efigênia|q|1847|-10572|-40277
+Bandeiras|n|3072|-20313|-42738
+Bandeira Branca|q|205|-1490|-47844
+Bananeira|i|4945|-27509|-53663
+Bananal|q|2312|-16931|-42469
+Bananeiras|q|1490|-9021|-36512
+Bancada|l|1590|-9082|-40298
+Banharão|n|3874|-20721|-48326
+Bananal|i|444|-9455|-48356
+Bananal Hespohu|i|444|-9454|-48356
+Banco da Terra III|a|2630|-19261|-49532
+Bananal|q|2013|-13753|-39656
+Sítio Bananeiras|q|897|-6974|-39656
+Sítio Bananeiras 1|q|897|-6975|-39662
+Sítio Bananeiras 2|q|897|-6974|-39647
+Sítio Bananeiras 3|q|897|-6969|-39637
+Bananal|n|2353|-20683|-41884
+Bananeira|i|4860|-27509|-53677
+Vila Bandeirante|a|542|-4092|-47285
+Banco da Terra|o|3813|-21966|-47945
+Bandeirante II|a|327|-5399|-48037
+Bananal|l|1579|-8580|-35657
+Banhado Grande|o|4046|-25579|-51370
+Bananal do Sul|o|3139|-19520|-39959
+Loteamento de Bananal do Sul|o|3139|-19528|-39973
+Banco de Areia|o|653|-5091|-42918
+Banquinha|l|1005|-5812|-39732
+Bananal|o|2604|-19564|-43418
+Bananeira|o|469|-4099|-44661
+Banco da Terra Associação Souza e Santos|o|2630|-19053|-49427
+Banco da Terra Córrego dos Pilões|o|2630|-18914|-49419
+Banco da Terra Ribeirão dos Baús|o|2630|-18809|-49483
+Banco da Terra|o|1784|-10924|-37781
+Bandeirinhas|o|2973|-21227|-44458
+Bandeirantes|a|5186|-11711|-51366
+Bandeira|o|2782|-20552|-43451
+Bandeira Santo Antônio|o|2782|-20578|-43430
+Bandeiras|o|2782|-20567|-43468
+Bandeirinha|o|2782|-20324|-43625
+Assentamento Banhos|o|1045|-4701|-38344
+Assentamento Banhos II|o|1045|-4697|-38336
+Bananal|o|3690|-24192|-47025
+Bandinha Lagoa do Aribice|o|1953|-10572|-38776
+Bandeira 1|o|512|-4121|-44438
+Fazenda Bangala|o|2175|-12495|-38691
+Bananeira|o|2365|-20894|-45234
+Bangue|o|1860|-10836|-43305
+Bandeira - Assentamento Baraúnas 1|o|1492|-7974|-36240
+Bandeira - Assentamento Baraúnas 2|o|1492|-7978|-36238
+Bananeiras|o|2220|-11082|-38569
+Bananeira|o|1051|-3998|-40862
+Bananal|o|883|-4776|-42798
+Bandeira|o|883|-4389|-42863
+Bananeira|o|958|-4145|-40716
+Bananeira I|o|958|-4151|-40716
+Bandurra|o|1795|-10237|-37480
+Banco da Terra|a|2962|-18956|-41383
+Bananal de Cima|o|745|-3791|-42283
+Bananalzinho|o|509|-4440|-43078
+Bananeiras|l|803|-5457|-42942
+Bananeira|o|465|-3083|-41895
+Fazenda Bananeira|o|2040|-10033|-38556
+Sítio Bananeira 1|o|1489|-8444|-35761
+Sítio Bananeira 2|o|1489|-8444|-35755
+Banco de Areia|o|1004|-7432|-39223
+Banco de Areia I|o|1004|-7435|-39224
+Banco de Areia II|o|1004|-7437|-39221
+Banco de Areia III|o|1004|-7440|-39211
+Banco de Areia IV|o|1004|-7441|-39208
+Banco do Povo|o|3557|-21110|-49609
+Bangue|o|1944|-9232|-39788
+Povoado Bandeira|o|624|-5689|-44268
+Banco da Terra|o|3488|-21950|-47977
+Bandeira de Baixo|o|1899|-9680|-43355
+Bananal|o|2426|-20482|-44807
+Bananeira|o|1739|-9538|-37348
+Bananeira 2|o|1739|-9544|-37353
+Bananal|o|488|-4006|-43132
+Banco da Terra|o|3740|-22483|-50933
+Bandarra Lagoa Funda 1|o|1556|-7854|-35554
+Bandarra Lagoa Funda 2|o|1556|-7853|-35552
+Bananal|o|2904|-20087|-47212
+Sítio Bananeira|o|928|-7046|-39327
+Sítio Bananeira I|o|928|-7045|-39318
+Bandeira|o|535|-2716|-43450
+Bananeira|o|2082|-11443|-40549
+Lagoa da Bananinha|o|1902|-11836|-41627
+Bananeira|o|2014|-15155|-40738
+Bananal|o|2752|-21408|-46635
+Sítio Bananal|o|1070|-3603|-39558
+Sítio Bananal I|o|1070|-3604|-39557
+Sítio Bananal II|o|1070|-3604|-39555
+Sítio Bananal III|o|1070|-3605|-39555
+Bananeira|o|594|-3878|-45025
+Bananal|l|959|-4227|-38948
+Bandeira|o|1597|-8184|-35899
+Bandeira 1|o|1597|-8156|-35897
+Bandeira 2|o|1597|-8170|-35904
+Bandeira 3|o|1597|-8174|-35893
+Bandeira 4|o|1597|-8166|-35898
+Bandeira 5|o|1597|-8145|-35875
+Bananeira|o|1967|-12564|-39044
+Bandarro|o|1038|-5735|-40716
+Bandarro I|o|1038|-5762|-40723
+Sítio Bananeirinha 1|o|1616|-8586|-35859
+Sítio Bananeirinha 2|o|1616|-8588|-35856
+Banco da Terra|o|3639|-20554|-49412
+Bananeira|o|474|-6429|-43116
+Bananeira do Hugo|o|474|-6524|-43013
+Bandeirante|o|2184|-11079|-41786
+Povoado Bananeira|o|572|-3280|-43782
+Banco da Terra|o|2252|-16981|-40961
+Bananeiras|o|925|-4364|-38933
+Bananeiras I|o|925|-4369|-38934
+Bananeiras II|o|925|-4365|-38935
+Bandeira|o|2210|-13553|-42458
+Bananal|o|2328|-21085|-44652
+Bananal|o|648|-5879|-46564
+Sítio Bananeira|o|1691|-9039|-35783
+Bandeira I|o|1040|-6246|-39128
+Bandeira II|o|1040|-6243|-39121
+Bananal|o|293|-3072|-52189
+Bandeirantes|o|3884|-21389|-51506
+Bandeira|o|2164|-9687|-38326
+Fazenda Bandeira|o|1667|-9402|-36097
+Bandeiras|o|2355|-21760|-46398
+Bangola|o|2152|-10971|-38518
+Banhado|o|2339|-22431|-45626
+Assentamento Banco da Terra 2|o|3528|-23695|-49343
+Banhado Vermelho|o|4296|-24978|-51358
+Bananal|o|4772|-29404|-51253
+Sítio Bananeira do Lelé|o|1682|-8971|-35888
+Bandeira|o|2156|-14312|-42078
+Bandeira|o|970|-6749|-38814
+Sítio Bananeira|o|970|-6777|-38699
+Bananeiras|o|1846|-12370|-39155
+Fazenda Bananal|o|3343|-22181|-48532
+Bananeira|o|2760|-15488|-41631
+Sítio Bananeira|o|1591|-8196|-36736
+Bandeira|o|448|-7073|-48111
+Bananal|o|2563|-20569|-42943
+Bandeira|o|340|-8304|-46979
+Banco da Terra|o|1711|-9477|-37841
+Bananeiras|o|1665|-10007|-36764
+Bananal|o|3050|-21154|-44136
+Bananeira|o|2104|-13108|-39966
+Sítio Bananeiras|o|1368|-6970|-38256
+Sítio Bananeiras|o|1426|-6974|-38251
+Bananeiras|o|1580|-9027|-36283
+Assentamento Banco da Terra|o|3868|-22337|-51679
+Bandeira|o|1771|-10291|-37369
+Bananeiras|o|1020|-4036|-40662
+Bananeira|o|2666|-14337|-44272
+Sítio Bananeira|o|1746|-9565|-36422
+Bananeiras|o|1766|-10306|-36889
+Bananal|o|2651|-22075|-45321
+Assentamento Banco I|o|1176|-5754|-35749
+Assentamento Bancos II|o|1176|-5766|-35749
+Bananal|o|2934|-22138|-44165
+Bananeira|o|846|-6862|-42181
+Bananeira|o|769|-4730|-41840
+Banco da Terra Fazenda Barra Grande|o|3709|-20982|-49888
+Bananeira|o|811|-7789|-42358
+Bandereiro|o|2374|-18497|-42617
+Banco da Terra|o|3347|-24304|-49177
+Bananeiras|o|1819|-10307|-36889
+Bananeira|o|4035|-24156|-51903
+Bananeiras|o|4820|-29449|-50130

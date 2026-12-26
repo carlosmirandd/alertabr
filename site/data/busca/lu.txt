@@ -1,0 +1,672 @@
+Luzia|b|1754|-10937|-37069|28622
+Santa Lúcia|b|1696|-9583|-35752|24172
+Vila São Luís|b|3199|-22776|-43296|24813
+da Luz|b|3224|-22758|-43473|23823
+Luiz Anselmo|b|2162|-12975|-38483|13759
+Santa Lúcia|b|3199|-22629|-43211|16449
+Santa Luzia|b|3247|-22790|-42983|15171
+Luizote de Freitas|b|3067|-18919|-48333|15811
+Santa Lúcia|b|2309|-19965|-43948|8317
+Santa Luzia|b|2663|-21791|-43344|12980
+Luxemburgo|b|2309|-19948|-43956|6737
+Santa Luzia|b|2162|-12933|-38489|5642
+Vila Santa Lúcia|b|2309|-19955|-43944|5593
+São Luiz|b|4701|-29165|-51122|9310
+Jardim da Luz|b|3434|-23674|-46812|11145
+São Lucas|b|5090|-30076|-51063|11590
+Parque Luzardo Viana|b|994|-3863|-38644|10955
+Santa Luzia|b|111|-3140|-60005|4984
+Vila Lucinda|b|3801|-23627|-46514|7292
+São Luíz|b|2309|-19860|-43971|4525
+Santa Luzia|b|3067|-18941|-48230|6578
+São Luiz|b|5024|-29653|-50998|13771
+Santa Luzia|b|138|2809|-60756|6475
+Vila Lutécia|b|3801|-23693|-46503|5427
+Novo São Lucas|b|2309|-19930|-43914|3568
+São Luiz|b|2315|-19932|-44128|6423
+Santa Luzia|b|3753|-23695|-46386|9735
+Santa Luzia|b|3353|-22975|-46549|8287
+Luiz Caçador|b|3247|-22795|-43020|4537
+Vila Luzita|b|3801|-23701|-46506|4621
+Santa Luzia|b|2802|-20703|-46597|8257
+Vila São Luís|b|633|-2566|-44185|5956
+São Lucas|b|2309|-19931|-43920|2702
+Santa Luzia|b|3166|-20205|-40260|4037
+Parque São Luis|b|3416|-23925|-46414|7107
+São Luís|b|3266|-22471|-44065|4922
+Parque Cidade Luz|b|3191|-21723|-41333|3896
+São Luís|b|4685|-29891|-51216|4407
+São Luís|b|4358|-27084|-48913|5618
+São Luiz|b|1652|-9767|-36647|4827
+Santa Luzia|b|3871|-23038|-45568|4220
+Santa Luzia|b|114|-3394|-57708|7280
+Luiz Gonzaga|b|1509|-8241|-35972|3707
+Santa Lúcia|b|3174|-20303|-40301|3800
+São Luís|b|4444|-26503|-49114|4509
+Santa Luzia|b|4385|-28704|-49425|4308
+Santa Luzia|b|5180|-20786|-51727|4917
+Santa Luzia|b|1722|-10278|-36565|6671
+Jardim São Luiz|b|3434|-23642|-46814|3940
+Santa Luzia|b|3475|-22804|-45237|4918
+São Luiz|b|4388|-27240|-50559|6762
+Jardim Santa Lúcia|b|5309|-14619|-57504|4442
+Santa Luzia|b|817|-2932|-41762|3675
+São Luiz Gonzaga|b|3112|-20851|-41094|3413
+Luiz Alves de Freitas|b|992|-5129|-38096|5069
+Santa Luzia|b|131|-3343|-64697|4611
+Jardim Santa Luzia|b|3434|-23640|-46856|3054
+Vila da Luz|b|2309|-19856|-43895|1365
+Santa Luzia|b|3113|-20279|-40408|2471
+São Lucas|b|3266|-22528|-44115|2653
+São Luís|b|4385|-28695|-49370|2758
+Santa Luzia|b|924|-4352|-39319|3988
+Santa Lúcia|b|3182|-22586|-44179|2864
+Santa Luzia|b|4358|-27153|-48896|2861
+Santa Lúcia|b|219|-1391|-48335|3014
+Luther King|b|4032|-26062|-53045|3122
+São Lucas|b|4377|-27106|-52583|2153
+São Lucas|b|3112|-20850|-41163|2403
+Parque Luiza|b|3434|-23647|-46819|2185
+São Luiz|b|4559|-27595|-48632|2040
+São Luiz|b|4573|-29109|-49624|4365
+São Luiz|b|4566|-26739|-53524|3761
+Luiz Alves|b|1817|-10940|-37126|2569
+Vila São Lúcio|b|3352|-22880|-48450|2247
+Santa Luzia|b|4010|-25758|-53079|3342
+Setor Santa Luzia|b|5514|-14087|-46354|3600
+Luiz Tinoco da Fonseca (BNH de cima)|b|3112|-20832|-41155|1959
+São Luiz II|b|1652|-9769|-36655|1759
+Santa Lúcia|b|4371|-28452|-48949|3852
+São Luís|b|4768|-29224|-51357|2625
+Luíz Fogliatto|b|4807|-28369|-53930|2440
+São Luís|b|713|-4839|-42189|2897
+Santa Luzia|b|2304|-21208|-43772|1953
+São Luiz|b|3182|-22564|-44166|1731
+Santa Lúcia|b|2315|-19951|-44203|1272
+Santa Luíza|b|3077|-21574|-45447|1862
+Santa Luzia|b|1539|-7883|-34913|1961
+São Lucas|b|4683|-29354|-50782|2677
+São Luiz|b|4683|-29346|-50811|2673
+São Luiz|b|4451|-27839|-50340|1716
+Santa Luíza|b|3174|-20291|-40302|1338
+Santa Luzia|b|1567|-7869|-35447|2450
+São Lucas|b|4114|-24575|-54050|2440
+Santa Luzia|b|992|-5141|-38092|2290
+Santa Luzia|b|2804|-18607|-46528|1604
+Santa Luzia|b|102|-3141|-58440|1714
+Santa Luzia|b|3223|-22289|-42498|1312
+Santa Luzia|b|941|-7231|-39397|1432
+Sítio São Luís|b|3223|-22337|-42538|1232
+São Luiz|b|673|-5041|-42448|1977
+Santa Luzia|b|112|-5811|-61299|1869
+Luiz Iglesias|b|3115|-19548|-40666|1345
+Santa Luzia|b|958|-4155|-40763|1926
+Santa Luzia|b|116|-3893|-59097|2226
+São Luiz II|b|189|-8267|-49273|1849
+Luiza Queiroz|b|501|-4907|-43348|1195
+Lulu Genro|b|4978|-29189|-54856|1792
+Luar da Barra|b|1757|-10909|-37016|1846
+Lulu Ilgenfritz|b|4807|-28395|-53929|1469
+Vila Lunardelli|b|3393|-21122|-48964|1316
+Vila São Luiz|b|3352|-22879|-48456|1204
+Luzia Leite|b|921|-7489|-38990|1720
+Jardim Lucianópolis|b|4120|-23408|-51961|819
+Parque Santa Luzia|b|3187|-22471|-42660|1623
+Jardim São Luiz da Ponte|b|5201|-16080|-57697|1392
+Jardim de Lúcia|b|3335|-20936|-48476|1459
+Luiz Pinto|b|984|-5896|-38628|1831
+São Luiz|b|4589|-28915|-49660|2543
+Lucena|b|4435|-26366|-49908|2070
+Santa Luzia|b|882|-5132|-42809|560
+Da Luz|b|90|-4875|-66879|1766
+Santa Luzia|b|723|-3465|-41555|1789
+Santa Luzia|b|9|-10782|-65318|1511
+Jardim Lucila|b|3870|-23353|-47866|995
+Santa Luzia|b|4587|-28502|-48992|1024
+Santa Luzia|b|2287|-19598|-46946|1014
+Santa Lúcia|b|5087|-28943|-51555|1752
+São Luiz|b|3677|-22758|-47174|985
+Jardim Luciana|b|3789|-22456|-47536|1692
+Vila Luciene|b|3108|-18734|-40890|1291
+Luiz Gonzaga Bezerra|b|1075|-6436|-36644|2102
+Parque São Luiz|b|3260|-22413|-42961|766
+Santa Luzia|b|134|-2531|-57757|1641
+Santa Luzia|b|3105|-19833|-40283|914
+São Luiz I|b|189|-8260|-49271|1178
+São Luis|b|669|-5888|-42647|1637
+Santa Luzia|b|940|-5200|-40666|966
+São Luiz|b|4168|-26209|-52663|896
+São Luiz|b|1|-9901|-63017|852
+da Luz|b|4010|-25734|-53057|1137
+São Luiz|b|1716|-9413|-36628|960
+Santa Lúcia|b|4598|-27018|-51125|999
+Santa Luzia|b|785|-2892|-41671|1216
+Ludke|b|4730|-28633|-53603|914
+Santa Luzia|b|684|-7854|-45215|1512
+Luis Demerval de Andrade|b|1050|-4330|-40163|1027
+Santa Lúcia|b|514|-5534|-47402|1455
+Luís Antônio da Sila|b|951|-3769|-40818|1395
+São Luiz|b|3181|-22457|-43799|740
+Santa Luzia|b|5|-13118|-60553|1382
+Santa Luzia|b|85|-2976|-57585|1062
+De Santa Luzia|b|80|-3584|-59131|861
+São Luiz|b|4671|-30859|-51782|760
+Santa Luzia|b|1513|-8002|-35211|1264
+Santa Luzia|b|23|-10415|-65325|911
+Luiz Antônio de Oliveira Sousa|b|1062|-6000|-40290|673
+Conjunto Residencial Luis Félix de Almeida|b|1331|-7338|-35342|886
+Vila Santa Luzia|b|3870|-23354|-47837|479
+Santa Luzia|b|1478|-8420|-37033|534
+Santa Lúcia|b|4708|-28073|-53063|1037
+Santa Luzia|b|2456|-19485|-42618|356
+Jardim São Luiz|b|3609|-21470|-46992|413
+Lula|b|1059|-5250|-38142|539
+São Lucas|b|4692|-29676|-51329|767
+Luiz Soares|b|1646|-7907|-35984|563
+Santa Luzia|b|5280|-15816|-54406|542
+Conjunto Luis Saraiva de Araújo|b|1331|-7343|-35337|526
+São Lucas|b|2805|-18948|-46983|306
+Luiza Corrêa (Vila Luiza)|b|4683|-29354|-50822|367
+Luiz Inácio|b|1128|-5634|-36869|706
+Santa Luzia|b|4252|-25834|-52721|593
+Luiz Ângelo de Souza|b|2371|-18725|-49194|615
+Vila Santa Luzia|b|5016|-29610|-54168|516
+Jardim São Luiz|b|3870|-23362|-47873|237
+Vila São Luís|b|3393|-21124|-48985|233
+Luiz Maria Gomes|b|4712|-33690|-53472|585
+São Luiz|b|3989|-26404|-52362|341
+Santa Lúcia|b|458|-9127|-45939|368
+Santa Luzia|b|1032|-5816|-39413|281
+Santa Lúcia|b|4700|-28250|-54021|353
+São Luiz|b|5314|-11528|-54370|434
+Alto São Luís|b|1021|-4757|-37970|158
+Santa Luzia|b|4589|-28939|-49668|132
+São Luiz|b|4637|-29406|-51423|162
+São Luiz|b|5065|-27613|-52840|164
+Santa Lúcia|b|4472|-27195|-50076|144
+São Luiz|b|4579|-28821|-49857|78
+Jardim São Luís|d|3829|-23668|-46728
+São Lucas|d|3829|-23595|-46548
+São Luiz|d|4102|-23511|-51235
+Santa Lúcia do Piaí|d|4701|-29241|-51021
+Lumiar|d|3223|-22350|-42325
+São Luiz do Oeste|d|4290|-24736|-53569
+Jardim Santa Luzia|d|3753|-23693|-46392
+Luanda|d|1622|-7772|-38343
+Santa Luzia dos Barros|d|2805|-19150|-47152
+Santa Luzia de Caratinga|d|2389|-19848|-42074
+Luís Viana|d|1916|-8746|-41242
+Lusitânia|d|3543|-21127|-48278
+Luzimangues|d|414|-10194|-48448
+Santa Luzia|d|4897|-29978|-50203
+Luizlândia do Oeste|d|2655|-17986|-45608
+Santa Luzia da Serra|d|2655|-17613|-46036
+Santa Lúcia|d|4010|-25845|-53104
+São Luiz|d|4116|-23554|-51972
+Santa Luzia de Minas|d|2612|-18095|-42904
+São Luiz do Tocantins|d|5480|-14242|-48025
+Santa Luzia|d|985|-4848|-37884
+São Luís de Boa Sorte|d|3097|-20166|-41098
+Santa Luiza|d|4696|-29316|-51410
+Santa Luzia|d|4836|-28017|-51584
+Lufa|d|2769|-17238|-41934
+São Luiz Gonzaga|d|2637|-22271|-46642
+Luiz Pires de Minas|d|2450|-16496|-44269
+Lucaia|d|2133|-14750|-40509
+Santa Luzia do Norte|d|3121|-18204|-40605
+Santa Luzia|d|1070|-3649|-39529
+São Luiz|d|3986|-25728|-52501
+São Luiz|d|3976|-25611|-53881
+Santa Luiza dos Corujas|d|2385|-17254|-41709
+Santa Lúcia|d|4494|-27101|-53210
+Luminosa|d|2339|-22582|-45635
+Santa Luzia do Cariri|d|1442|-7604|-36815
+São Luiz do Purunã|d|3939|-25474|-49713
+Santa Luzia de Mantenópolis|d|3140|-18884|-41015
+Santa Luzia do Azul|d|3099|-18419|-41122
+São Luiz de Miranda|d|3138|-19967|-41058
+Santa Luzia do Carneiro|d|2619|-19165|-41737
+Santa Luzia|d|2062|-12155|-40083
+São Luiz|d|4926|-27287|-53105
+Luar|d|4254|-23957|-51916
+Santa Luzia da Alvorada|d|4254|-24059|-51878
+São Luiz|d|4119|-24113|-53240
+Lucilândia|d|5469|-16049|-51269
+Lucialva|d|5238|-15167|-58863
+Lustosa|d|2215|-12220|-38628
+Santa Lúcia|d|4487|-27217|-51681
+São Luiz|d|4803|-28359|-51551
+Nova Santa Luzia|d|2465|-17279|-41090
+São Luís Rei|d|4668|-27854|-51705
+Lua Nova|d|5462|-15540|-50528
+São Luiz|d|4765|-29259|-53163
+Santa Lúcia|d|4615|-28821|-52994
+São Luiz|d|5077|-28782|-52002
+Santa Luz|p|882|-4929|-42767
+Santa Luz de Baixo|p|882|-4921|-42764
+Santa Luz de Baixo II|p|882|-4912|-42767
+Cidade Luz|n|3829|-23885|-46645
+Santa Luzia do Pacuí|p|303|849|-50662
+Luizes|q|2309|-19940|-43966
+São Luiz do Tapajós|p|208|-4460|-56250
+Sítio do Lúcio|p|2120|-9647|-38322
+Luziana|p|469|-4274|-44726
+Bairro São Luiz|p|3181|-22357|-43897
+Vila Luso|p|223|-2103|-48777
+Lugarejo Florestal Fernando Mussumbú|p|1533|-7596|-35050
+Parque Luciamar|n|3375|-22801|-47016
+Lugarejo Mimoso 2|p|1483|-8173|-36519
+Santa Luzia 1|p|1483|-8398|-36480
+São Luís|p|1916|-9313|-40839
+Comunidade Santa Luzia 1|p|101|-3288|-60079
+São Luís|p|830|-4184|-41790
+Lugarejo Chapadão|p|1065|-3219|-39307
+Santa Lúcia|p|253|-4397|-48214
+Santa Luzia|p|1892|-14146|-42438
+Santa Luzia da Barreta|p|291|-785|-48077
+São Luís dos Reis|p|3149|-18489|-40521
+Jardim Santa Luzia|n|3824|-23239|-45834
+São Luís do Apió|p|162|-1137|-46589
+Luna|p|894|-5999|-39422
+Santa Luzia|p|2377|-17798|-42417
+Santa Luzia|p|1566|-8740|-36254
+Santa Lúcia|p|666|-3365|-45924
+Santa Luzia|p|1614|-8249|-36153
+Lugarejo Cipo de Cima|p|823|-4484|-41558
+Santa Luzia|p|1472|-7606|-35148
+Santa Lúzia do Maruanum 1|q|303|194|-51284
+Santa Luzia|p|1233|-5309|-35475
+Santa Luz|p|483|-3623|-45658
+Santa Luzia|p|324|-5523|-48202
+Santa Luzia|p|564|-5392|-43235
+Assentamento Luiz Carlos Prestes|p|207|-1783|-47514
+Vila Santa Luzia da Brasileira|p|207|-1881|-47457
+Santa Luzia|p|269|-1803|-47693
+São Lucas|p|513|-1513|-44802
+Santa Luzia|p|1915|-14103|-44003
+Residencial Luiz Bezerra Torres|n|1509|-8288|-36059
+Santa Luzia|p|466|-5170|-46213
+Novo Lugar|i|264|-2799|-55710
+São Luiz (Esporas)|p|2450|-16416|-44281
+Santa Luzia|p|256|-940|-48604
+Lugarejo Jesus Cristo|p|1332|-7293|-38111
+Vila Santa Luzia|p|141|1670|-60656
+Santa Luzia do Norte|p|2081|-17257|-40236
+Comunidade Santa Luzia|p|92|-3320|-59657
+Santa Luzia do Picuí|p|1383|-6435|-36292
+Lagoa da Lúcia|p|620|-3249|-43706
+Sítio Santa Luzia|p|1502|-8373|-35730
+Lucindo|p|596|-4785|-44774
+Santa Luzia|p|1873|-12979|-40947
+Santa Lúcia|p|1253|-6840|-35330
+Comunidade Santa Luzia do Catuiri|p|74|-3401|-64901
+Luzeiro|p|67|-7833|-72690
+Santa Luzia|p|546|-5029|-44745
+Santa Luzia|p|550|-3981|-44891
+Lundu|p|1003|-3570|-39793
+Luzeiro|p|1126|-5574|-36849
+São Luisinho|p|528|-5385|-44256
+Santa Luzia|p|1843|-11911|-44825
+São Luiz|p|3193|-21570|-41624
+Santa Luzia|p|491|-5583|-46999
+Santa Luzia I e II|p|485|-4380|-45085
+Centro do Lulu|p|478|-3720|-45330
+Santa Luzia|p|438|-5575|-47757
+Santa Luzia|p|5173|-23962|-54939
+São Luiz|p|5112|-22743|-55485
+Santa Luzia|p|530|-3427|-45629
+Vila São Luís|p|282|-1032|-47799
+Luzelândia|p|5532|-14578|-49581
+Vila São Luiz|n|3970|-25445|-49452
+Comunidade Santa Lúcia|p|5208|-10161|-56130
+Luduvico|p|549|-4460|-44907
+Sítio Santa Luzia|p|1688|-9071|-35268
+Santa Luzia|p|1881|-12651|-44038
+São Luís|p|701|-4181|-41788
+Condomínio Luciana|n|2802|-20688|-46648
+Assentamento Luiz Inácio|i|239|-2695|-46882
+Bairro Luz|q|3063|-21114|-42925
+Alto da Luanda|q|1622|-7772|-38343
+São Luiz|n|3370|-23316|-46852
+Santa Luzia|p|634|-5110|-44561
+Jardim Lúcia|n|3587|-23269|-46579
+Luiz Fagundes|n|3587|-23340|-46552
+Sítio Santa Luíza|n|3587|-23286|-46518
+Santa Luzia do Bom Prazer|q|223|-1886|-48682
+Santa Luzia do Tracuateua|q|223|-1923|-48552
+Santa Luzia|q|223|-1884|-48758
+Lua Nova|p|667|-8391|-41089
+São Luiz|n|1018|-3978|-38592
+Santa Luzia|p|879|-7001|-41357
+Santa Luzia das Matas|p|532|-5432|-44260
+Santa Luzia do Curupira|i|131|-3383|-64759
+São Luiz|i|5198|-15142|-52782
+Vila da Lucila|q|234|-1514|-56092
+Comunidade Santa Luzia|i|114|-3755|-57296
+Vila Santa Luzia|q|153|-1719|-48388
+Santa Luzia|q|153|-1721|-48389
+Alto São Luiz|p|2434|-19945|-41624
+Santa Luzia|q|541|-3402|-44347
+Santa Luzia|n|185|-1766|-47170
+Comunidade São Luiz|i|125|-17|-67197
+Santa Luzia|i|125|-201|-66801
+São Luiz|i|125|908|-67125
+Sítio São Luiz|i|125|465|-69040
+Vila São Luís 1|q|166|-2669|-49436
+Vila São Luís 2|q|166|-2673|-49428
+Vila São Luís 3|q|166|-2683|-49428
+Santa Luzia|n|401|-10035|-48767
+Santa Luzia|i|662|-3130|-45097
+Luzitânia|i|108|-7676|-66157
+São Luís|n|3245|-21548|-41074
+Santa Luzia|n|3159|-20021|-40708
+Jardim São Lucas|n|3775|-23623|-47571
+São Luís|i|9|-11087|-64080
+Santa Luzia|q|611|-2302|-45152
+Santa Luzia 2|q|611|-2291|-45148
+Santa Luzia 3|q|611|-2291|-45145
+Comunidade Santa Luzia|i|83|-4340|-69968
+São Luís|i|83|-4406|-69918
+Santa Luzia|q|2091|-17943|-40238
+Santa Luzia|q|2639|-15102|-43334
+Lurdes|i|86|-8790|-67541
+Luis|p|869|-7540|-42354
+Santa Luzia|q|616|-3054|-44256
+Santa Luzia / Santa Bárbara|q|616|-3258|-44278
+São Luís|i|460|-5064|-46559
+Santa Luzia|n|3557|-21088|-49825
+Novo Lugar|i|59|-8095|-70331
+São Luiz|i|59|-9091|-71452
+Santa Luzia|q|202|-1531|-51832
+Santa Luzia|i|82|-3349|-56951
+Povoado Ludovico|q|589|-3189|-45197
+Luís Carlos|n|3474|-23454|-46064
+Luciana|q|513|-1828|-44883
+Luziápolis|n|1664|-9899|-36220
+Santa Luzia|q|3135|-18991|-39913
+Santa Luzia|q|1498|-8853|-36631
+Santa Lúcia|p|4660|-28394|-53713
+São Luis|q|222|-2597|-49508
+Santa Luzia|n|3167|-19101|-40182
+São Luiz|i|107|-3065|-67026
+Lugar Boa Vista|i|116|-3875|-59031
+Condomínio Luminosa e Chácaras|n|5388|-15784|-48404
+Lagoa dos Lundus|q|2043|-11157|-41469
+Santa Luzia|q|2076|-14130|-39150
+Santa Luzia|q|536|-2708|-43899
+Conjunto Luiz Gonzaga|n|1744|-9588|-35872
+Santa Luzia|q|304|-423|-51513
+Lúcia Martins dos Santos|q|5026|-27984|-52905
+São Luiz|i|0|-12005|-62488
+Luiz Alves|n|5542|-13214|-50577
+São Luis Gonzaga|q|580|-2670|-44951
+Santa Luzia|n|274|-905|-47238
+Santa Luzia|i|130|-5454|-62958
+São Lucas|i|130|-5550|-63105
+Santa Lúcia|i|132|-2755|-67604
+do Luiz|i|144|2500|-61774
+Lugarejo Mucambo|q|480|-2448|-44882
+Santa Lúcia|n|5454|-15489|-51691
+Santa Luzia|q|3145|-17974|-40248
+Lutanda|q|2127|-10663|-40336
+São Luiz|i|164|-3518|-56867
+Santa Lúcia|n|5324|-16271|-48777
+Santa Luzia|n|1697|-9530|-36973
+Comunidade São Luiz|i|81|-606|-63357
+Sítio Luzia|n|1032|-5818|-39409
+Morro de Lúcio|q|1921|-11164|-41967
+Santa Luzia|i|150|4657|-60365
+Comunidade Santa Luzia|i|150|4651|-60363
+São Luís|q|494|-3456|-45041
+Santa Luzia|i|79|-6770|-72055
+São Luiz|i|79|-4459|-71302
+Luto Sagrado|i|5202|-14405|-53077
+Santa Luzia|i|5202|-14557|-53073
+Santa Luzia|n|3399|-22578|-47717
+Chácara Santa Luzia|o|5569|-15786|-48204
+Luango|n|1667|-9405|-36134
+Luzinenses-Cajazeiras|q|1813|-11430|-37454
+Luzinenses-Crasto|q|1813|-11397|-37414
+Luzinenses-Pedra Furada|q|1813|-11334|-37405
+Luzinenses-Rua da Palha|q|1813|-11318|-37422
+Luzinenses-Taboa de Baixo|q|1813|-11426|-37466
+Luzienses|q|1813|-11364|-37622
+Santa Luzia|i|5276|-11007|-51304
+Bairro Luiz José Torres|i|1507|-8317|-38748
+Santa Luzia Morada Nova|i|103|-6640|-68239
+Santa Luzia|i|75|-3113|-68418
+Santa Luzia (Rio Solimões)|i|75|-3409|-68601
+Santa Luzia|q|3138|-19822|-40981
+Nova Luz|q|555|-4585|-44408
+São Luiz|i|65|-8434|-72542
+Santa Luzia|q|590|-2571|-44991
+Luciagro Agrícola|n|3344|-23120|-48281
+Luciana|q|647|-1859|-45135
+Luciana 2|q|647|-1886|-45066
+São Luiz do Japiúba|n|3460|-20661|-50455
+Santa Luzia|q|534|-2061|-44620
+Santa Luzia|i|76|-3661|-61479
+Novo Lugar|i|60|-9227|-71975
+Luanda|n|2867|-20444|-41955
+São Lucas II|n|4904|-28611|-51812
+Novo Lugar|i|68|-9113|-70047
+São Lucas|i|5227|-15386|-53005
+Luz Marina|n|4265|-24833|-54029
+Luiz Nunes|a|1916|-9166|-40922
+São Luiz|n|2893|-22118|-43903
+Lúcios|q|3093|-18508|-42284
+Santa Luzia|n|3756|-20094|-47392
+Luiz Beltrano|a|1795|-10147|-37666
+Luiz Gonzaga|a|1609|-8608|-39900
+São Luiz - Timbozinho|a|1653|-9525|-36198
+Santa Lúcia|a|460|-5655|-46388
+Vila Santa Luzia|a|587|-4578|-44538
+Santa Luzia|n|2406|-18655|-47899
+Vila São Lucas|n|4994|-29620|-53458
+Recanto São Lucas|o|3823|-20767|-49307
+São Luiz do Flexal|o|303|385|-51113
+Nova Luzitânia|a|1952|-11855|-37807
+Sítio Lucas|o|1293|-7228|-35968
+Santa Luzia do Riachão|a|1740|-9233|-35666
+Santa Luzia|a|1740|-9224|-35678
+Santa Luzia 2|a|1740|-9221|-35679
+Luiz Inácio Lula da Silva|a|2165|-16386|-39380
+Assentamento do Lula|a|484|-4609|-46656
+Recanto Lua Dourada|o|3452|-20534|-47309
+Santa Luzia Rural|o|3871|-23166|-45460
+Chácara São Luís|o|240|-5994|-49957
+Luis Regitano|o|3570|-22615|-47406
+Luiz Carlos Prestes|a|1764|-10494|-37757
+Comunidade Santa Luzia|l|234|-1767|-55832
+Fazenda Santa Lúcia|o|3813|-22120|-47824
+São Luís|a|828|-6763|-40701
+Santa Luzia 1|o|3223|-22385|-42297
+Santa Luzia 2|o|3223|-22387|-42289
+Chácaras São Luiz|l|3880|-22914|-45595
+Fazenda Luz Divina|o|2003|-14749|-39291
+Sítio Luana|l|1613|-8525|-36351
+Fazenda Luzitânia|o|3139|-19454|-39953
+Fazenda São Luiz|o|3139|-19459|-39871
+Santa Luzia|l|177|-3828|-49461
+Vila Santa Lúcia|a|530|-3443|-45732
+São Luizão|a|148|1062|-59785
+Sítio Luís|o|978|-3616|-39589
+Sítio Luís I|o|978|-3614|-39591
+Sítio Luís II|o|978|-3612|-39595
+Loteamento São Luís|o|3553|-22334|-48634
+Santa Luzia|a|2132|-13299|-40191
+São Luiz|o|1817|-10905|-37179
+São Luís do Vale|o|469|-4327|-44803
+Luis Freire|o|1784|-10952|-37568
+Santa Luzia|a|554|-6161|-47058
+Santa Luzia|o|57|-7748|-72433
+Luiz Beltrame|a|3456|-22449|-49671
+São Luizinho|o|593|-2399|-45169
+São Luís da Chapada|o|593|-2403|-45162
+Santa Luíza|o|1041|-5026|-39426
+Santa Luzia|o|506|-3338|-43441
+Sítio Luanda|o|913|-7330|-39398
+Comunidade Santa Luzia do Boia|o|131|-3803|-64168
+Santa Luz|o|940|-5177|-40765
+Santa Luzia II|o|924|-4353|-39516
+Santa Luzia|o|156|-1789|-54665
+Santa Luzia|o|1916|-9384|-40764
+Vila São Luís|o|3981|-24962|-49801
+Fazenda São Luís|o|3540|-23106|-47079
+Sítio Luciana|o|1716|-9365|-36699
+Comunidade Santa Luzia|o|93|-4115|-63433
+Comunidade Santa Luzia 2|o|101|-3225|-59978
+Santa Luzia|a|389|-6624|-47561
+Lustal|o|1062|-5944|-40366
+Lustal I|o|1062|-5947|-40358
+Lustal II|o|1062|-5953|-40366
+Sítio São Luís|o|966|-6422|-38791
+Sítio São Luís II|o|966|-6425|-38794
+Santa Luzia|o|1943|-12650|-39205
+Povoado São Luís do Bode|o|512|-4222|-44138
+Lucas|o|918|-4574|-38144
+Santa Luzia dos Mendes|o|659|-2797|-42380
+Jardim da Luz|o|5472|-17875|-49149
+Comunidade São Luiz|o|212|-2168|-55968
+Santa Lurdes|o|3822|-21554|-46850
+Santa Luzia II|o|662|-3134|-45099
+Luzilandia|o|3149|-18721|-40598
+Luzia|o|920|-5247|-39696
+Fazenda São Luiz|o|1673|-10135|-36255
+Sítio Lutador 1|o|1396|-7417|-35865
+Luís de Sousa|o|686|-4281|-42249
+São Luís|o|686|-4246|-42385
+Santa Lúcia|u|1880|-13109|-39895
+São Luís|a|1451|-6686|-36213
+Assentamento Santa Luz|o|713|-4705|-41896
+São Lucas|a|343|-5389|-47954
+Lugarejo Pedra Branca|l|1608|-8157|-40619
+Lagoa dos Luizinhos|o|894|-6028|-39689
+Luanda|o|774|-4796|-42711
+São Luís|o|774|-4689|-42492
+Santa Luzia|o|971|-4381|-40757
+Santa Luzia|o|2271|-22066|-46539
+Santa Luzia|o|3438|-22145|-46754
+São Luís|o|465|-2980|-41840
+Comunidade Lurdes|o|86|-8791|-67540
+Luzilândia|o|657|-1812|-45675
+São Luiz|o|823|-4553|-41344
+Santa Luzia|o|587|-4578|-44545
+São Lucas|o|587|-4533|-44552
+Lugarejo São José|o|5354|-17039|-48991
+Luiz Pereira|o|1618|-7954|-38682
+Santa Luzia I|o|1067|-3872|-40903
+Santa Luzia|o|1546|-9025|-37288
+Santa Luzia|o|1624|-8014|-37232
+Sítio Ludugero|o|1523|-7494|-39811
+Chácaras São Luís|o|3488|-21979|-47969
+Assentamento São Luiz|o|793|-4240|-42663
+Santa Luzia|o|1511|-8723|-35727
+Santa Luzia|o|665|-4349|-45314
+Lucavek|o|1898|-14078|-39152
+Santa Luzia|o|3842|-22547|-46714
+São Lucas|o|5042|-28815|-52557
+Vila Lucas|o|3371|-24867|-48213
+Santa Luzia|o|731|-10427|-45208
+São Luiz|o|2637|-22267|-46694
+São Lucas|o|535|-2523|-43536
+Luz|o|948|-3707|-40215
+Vila Santa Luzia|o|3595|-21941|-51121
+Santa Luzia|o|497|-3690|-44278
+São Luiz|o|1838|-12380|-38798
+Fazenda Santa Lúcia|u|3383|-23027|-49783
+Fazenda São Luiz|o|1751|-9401|-36262
+Assentamento São Luís|o|968|-5510|-40248
+Santa Luzia|o|968|-5703|-40277
+Santa Luzia I|o|968|-5711|-40271
+Fazenda Santa Luzia|o|1704|-9089|-35548
+Santa Luzia|o|2971|-15839|-43919
+Lua|o|1009|-3223|-40005
+Santa Luzia|o|515|-4965|-44413
+São Luís|o|914|-4377|-38676
+Sítio Santa Lúcia|l|2649|-19273|-44051
+Vila Santa Luzia|o|542|-3966|-47092
+Sítio Santa Luzia|o|1703|-9128|-37713
+Fazenda Luzia|o|2209|-14079|-41281
+Lucas|o|2216|-11504|-38873
+São Luís dos Pachecos|o|580|-2797|-45147
+Santa Luzia|o|2399|-20974|-45961
+Sítio Luz do Dia|o|1710|-9590|-37194
+São Luiz|o|5169|-19275|-55165
+Santa Luzia|o|5521|-15107|-49899
+Sítio Santa Luzia|o|1430|-7143|-38646
+Santa Luzia|o|3630|-23162|-46299
+Santa Luz|o|960|-4556|-40586
+Santa Luz I|o|960|-4544|-40591
+Fazenda Santa Lúcia|o|2824|-19347|-47086
+São Luís do Vale|o|636|-4339|-44804
+Santa Luzia|o|602|-2605|-45337
+Fazenda Santa Luzia|o|1307|-7117|-35111
+Santa Luzia|o|1307|-7119|-35108
+Luiz Ferreira|o|982|-5542|-38898
+Fazenda Lucas|o|1984|-11478|-41923
+Sítio São Luiz|o|1032|-5774|-39353
+Ludugero|o|596|-4892|-45094
+Luzias|o|2847|-21743|-45964
+Luiza|o|1554|-7983|-36539
+Santa Luzia|o|1928|-12913|-39310
+Luar do Pinhal|o|3696|-22750|-46570
+Santa Luzia do Amana|o|113|-2443|-64723
+Lutanda|o|1871|-11654|-38798
+Lucas|o|2765|-19410|-47640
+Lundu I|o|1003|-3570|-39793
+Vila São Luiz|o|514|-5559|-47325
+Lúcios|o|2339|-22598|-45637
+Santa Luzia do Marita|o|1830|-10460|-37942
+Lustosa|o|4061|-24907|-50735
+Lustosa Brahma|o|4061|-24886|-50749
+Lustosa Capivara|o|4061|-24908|-50796
+Luizes|o|2373|-20761|-45094
+São Luiz|o|2396|-22076|-45205
+Comunidade Luz Divina|o|55|-9744|-68091
+Santa Luzia|o|1046|-6606|-39743
+Santa Luzia|o|4045|-24928|-52830
+São Luiz (RJ-204)|o|3193|-21556|-41605
+Povoado Luma|o|2249|-18023|-42198
+São Luís|o|4421|-28182|-48930
+Lusitânia|o|3136|-20762|-41383
+Lagoa do Luiz|o|964|-4984|-38519
+Lagoa do Luiz II|o|964|-4981|-38520
+Sítio Santa Luzia|o|1606|-7813|-38169
+São Luiz|o|896|-3619|-40533
+Comunidade Luz Figueira (Trigueirinhos)|o|2394|-21399|-45222
+Santa Luzia|o|2108|-12744|-42205
+Fazenda Santa Luzia|o|2031|-14488|-43632
+Loteamento Luis Varolo|o|3853|-20976|-48988
+São Luiz|o|716|-4417|-41984
+Núcleo São Luiz|o|5115|-22356|-53192
+São Luís|o|551|-5861|-43674
+Santa Luzia|o|603|-3418|-44038
+Vila São Luís|o|1275|-7318|-38459
+Fazenda Santa Luzia|o|1854|-15259|-39500
+Fazenda São Luís|o|1709|-8978|-35579
+Santa Luzia|o|3001|-18101|-42505
+Santa da Luz|o|3001|-18164|-42614
+Santa Lúcia|o|4956|-27725|-52796
+Luzilândia|o|1021|-4692|-38036
+São Luiz|o|1699|-9265|-37347
+Fazenda Santa Luzia|o|1690|-9882|-36172
+Fazenda Santa Luzia|o|48|-10132|-62096
+Vila São Luís|o|482|-1797|-46201
+São Luiz|o|4584|-28543|-49093
+Vila São Luís|o|2105|-12752|-41099
+São Luís|o|2688|-20471|-42115
+Fazenda São Luiz|o|5149|-22651|-54316
+Santa Luzia|o|4213|-25917|-51900
+São Luiz|o|3668|-21034|-48772
+Fazenda Lua Nova|o|1864|-14045|-39558
+Lua Nova|o|1864|-14045|-39558
+Sítio São Luiz|o|959|-4248|-38971
+Santa Lúcia|o|5008|-27736|-53892
+São Luiz|o|2370|-20714|-42600
+Santa Luzia|o|2803|-15991|-44151
+Assentamento Santa Luz|o|768|-6084|-42556
+Lúcios|o|2814|-20251|-45225
+São Luiz|o|1423|-6615|-38056
+Sítio São Luís|o|1078|-6186|-38268
+Lumertz|o|4741|-29342|-49837

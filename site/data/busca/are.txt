@@ -1,0 +1,356 @@
+Areias|b|1596|-8095|-34932|26740
+Areão|b|3871|-23002|-45559|28201
+Arenoso|b|2162|-12948|-38441|11506
+Areia Branca|b|2162|-12849|-38357|9205
+Areia Branca|b|3183|-22749|-43411|16011
+Areias|b|4559|-27556|-48637|18949
+Areia Branca|b|3809|-23947|-46374|9584
+Areia Branca|b|1590|-9381|-40492|7391
+Vila Arens|b|3560|-23199|-46875|6547
+Areal|b|3203|-22726|-42856|7707
+Areão|b|5219|-15601|-56082|4625
+Areia Branca|b|1754|-11065|-37139|4368
+Área Verde|b|264|-2448|-54683|5148
+Areal|b|16|-8773|-63898|4269
+Areia Preta|b|1163|-5788|-35190|3349
+Areias|b|882|-5158|-42797|2737
+Área Urbana XXX-Corcetti|b|3077|-21533|-45451|5052
+Areias|b|4362|-27032|-48660|5211
+Areal|b|3175|-22984|-44294|4529
+Areeiro|b|1501|-8031|-34985|4719
+Área Urbana XVII - Pinheiros|b|3077|-21538|-45446|3259
+Areal|b|3181|-22495|-43831|3451
+Areia Branca|b|16|-8806|-63904|1903
+Areia Branca|b|2057|-12833|-38345|2289
+Areinha|b|3170|-20378|-40429|3113
+Área Urbana XXXI - Parque Rinaldo|b|3077|-21535|-45461|2488
+Área Nobre|b|978|-3499|-39568|2272
+Areias II|b|967|-6349|-39310|2123
+Areias Pequenas|b|4328|-26408|-48703|2567
+Areias I|b|967|-6352|-39304|2018
+Áreas Especiais 01|b|1|-9914|-63046|1228
+Areião|b|3700|-22697|-47645|533
+Areias Brancas|b|4959|-30247|-54915|1198
+Área Especial 02|b|1|-9897|-63031|659
+Areião|b|5230|-16344|-53765|1401
+Areado|b|4418|-27080|-49521|1048
+Areal|b|3255|-22927|-42507|616
+Área Não Identificada 1/2|b|3113|-20242|-40404|316
+Do Areal|b|110|-3435|-60450|920
+Areia Branca|b|3187|-22563|-42708|500
+Areias|b|1060|-4937|-40536|640
+Área Industrial|b|4451|-27811|-50366|226
+Arécio Batista|b|1221|-6661|-37391|640
+Area 2 de transição Urbana/rural|b|2456|-19473|-42671|220
+Areias|b|883|-4597|-42872|192
+Área Industrial|b|5006|-28405|-54926|209
+Areias|b|3236|-22132|-41502|226
+Areal|b|4728|-31005|-52043|273
+Areia Dourada|b|1283|-6992|-34828|120
+Àrea Institucional Aeroportuária|b|4261|-25535|-49172|56
+Área Industrial Norte|b|4654|-28658|-50435|112
+Área Industrial|b|4486|-27475|-50118|86
+Areia Branca|b|851|-5936|-42106|143
+Área Não Urbanizada 2|b|3532|-24111|-49348|45
+Areial|b|2883|-20232|-42646|65
+Área Não Urbanizada 10|b|3532|-24116|-49319|8
+Área Não Urbanizada 4|b|3532|-24107|-49310|7
+Área Não Urbanizada 1|b|3532|-24113|-49356|5
+Área Industrial Sul|b|4654|-28689|-50433|8
+Areais|b|3416|-23863|-46404|3
+Área Industrial-Sul|b|4562|-26370|-52854|3
+Areião|d|182|-2499|-49422
+Area 1 de Transição urbano/rural|b|2456|-19523|-42587
+Areia Branca|d|3523|-24064|-48628
+Área Não Urbanizada 3|b|3532|-24095|-49340
+Área Não Urbanizada 5|b|3532|-24120|-49317
+Área Não Urbanizada 6|b|3532|-24125|-49346
+Área Não Urbanizada 7|b|3532|-24116|-49351
+Área Não Urbanizada 9|b|3532|-24100|-49329
+Areal|d|1050|-3981|-40333
+Areado|d|5172|-19252|-54327
+Areias|d|221|-1322|-51063
+Areia Branca dos Assis|d|4110|-25866|-49370
+Areias de Itapeva|d|2623|-22705|-46204
+Areião de Minas|d|2745
+Areia Branca|d|3889|-22598|-49633
+Alto de Areias|p|3191|-21917|-41212
+Área 20|p|1590|-9147|-40532
+Área Verde|p|934|-3608|-38816
+Areia Branca|p|3211|-22338|-42035
+Vila Areal|p|3139|-19479|-40072
+Areial|p|469|-3915|-44675
+Areal Luiz Guaranha|q|4931|-30045|-51225
+Areal da Baronesa|q|4931|-30045|-51225
+Areia Branca|p|259|-1276|-48100
+Areião|p|5393|-16777|-47665
+Areias 1|p|1485|-8119|-35751
+Área Naturista Colina do Sol|p|5047|-29709|-50905
+Areias|p|1673|-10142|-36186
+Areia Branca|p|1207|-6025|-35243
+Arenã I|p|1207|-6034|-35338
+Arenã II|p|1207|-6034|-35352
+Arenã III|p|1207|-6034|-35362
+Areal|p|177|-3887|-49541
+Areal|p|2079|-12440|-37955
+Areal|p|1609|-8691|-39711
+Areia|p|465|-3079|-42223
+Areias|p|972|-4512|-40753
+Alto de Areia|p|587|-4786|-44584
+Areia Branca/Bela Vista Ipiguá/Morada do Sol/Nossa Sra de L|n|3823|-20712|-49391
+Areal Matapi|q|303|259|-51163
+Areal|p|793|-4198|-42947
+Areias|p|592|-3601|-45307
+Areias|p|570|-3441|-45429
+Areias|p|3219|-21404|-42110
+Lagoa de Areia|p|1537|-8476|-37517
+Areal|p|461|-3228|-44610
+Areia Branca|p|1405|-6840|-35058
+Areia Vermelha|p|1695|-9715|-36465
+Areia|p|1055|-5741|-39279
+Areais|p|456|-4157|-44441
+Sítio Areias de Santa Cruz|p|1749|-9748|-36924
+Areias|n|1897|-12807|-38233
+Arembepe|n|1897|-12751|-38178
+Areias|p|2149|-11576|-45045
+Areal|p|480|-2480|-44897
+Areme Ewororo|i|5295|-16518|-54495
+Sítio Areias|p|1259|-7557|-35770
+Areias|p|1756|-10773|-37366
+Areal|p|2212|-13514|-39095
+Areia Branca|p|2131|-11678|-40486
+Lagoa da Areia 2|p|1677|-9465|-36746
+Lagoa da Areia dos Marianos|p|1677|-9365|-36720
+Areias|p|1460|-6460|-38440
+Areião|p|3973|-24754|-51211
+Areias|p|1772|-10471|-37590
+Areial|p|1362|-7374|-35512
+Areia Branca|p|1813|-11318|-37549
+Areinhas|p|604|-2405|-43443
+Areal de Linhares|i|3139|-19583|-39830
+Areia|p|1844|-12209|-39133
+Areias|p|1019|-4237|-38862
+Sítio Areia|p|1019|-4241|-38863
+Areial|p|282|-984|-47781
+Areião|p|2085|-14035|-40980
+Areias Alvas|p|1123|-4905|-37221
+Comunidade Arenosa|p|1102|-5372|-36856
+Área Especial Marcopolo|n|3164|-18754|-40351
+Areia Vermelha|p|1448|-7143|-35251
+Sítio Areias|p|1324|-7559|-35774
+Areias|n|2768|-19811|-45016
+Areinhas|p|1803|-10699|-36861
+Areia Branca|p|3210|-21218|-42084
+Areal|i|3105|-19858|-40244
+Areia do Bendó|p|1801|-11211|-37659
+Areião|p|2745|-15148|-42588
+Areia Branca|p|2047|-15100|-39486
+Área Indígena Kokama|i|131|-3413|-64617
+Areia Vermelha|n|3492|-23713|-47279
+Areial|i|284|-2497|-48144
+Areias|p|2501|-19098|-42828
+Área de Expansão Urbana Turística e Rural|n|1114|-5720|-35205
+Sítio Areado|i|1602|-8234|-38898
+Área Industrial II|n|5080|-28410|-50860
+Área Industrial|n|4130|-25269|-54052
+Areal|i|125|-116|-67090
+Areal Mirim|i|125|1568|-68753
+Comunidade do Areal|i|125|-151|-66952
+Areias|p|1815|-10597|-37281
+de Areias Pequenas|q|4328|-26368|-48700
+Areia Branca|n|1735|-9386|-37140
+Areias|q|1520|-7996|-37628
+Areias|q|616|-3165|-44289
+Área de Praias|n|1164|-5989|-35121
+Areião|i|483|-3651|-45481
+Areal|q|589|-3253|-45183
+Areial|n|1804|-9800|-37673
+Areia Branca|q|570|-3535|-45302
+Área do Sesi|n|3282|-22060|-51477
+Areião|i|5195|-10759|-59794
+Areal|i|262|-1360|-47625
+Área Comunitária|q|588|-2866|-45280
+Área Comunitária 2|q|588|-2864|-45269
+Areia Branca|i|445|-6341|-47558
+Areia|i|115|-1590|-57621
+Ares Alegres|q|496|-1449|-45653
+Área Industrial|n|4378|-28616|-49299
+Areião|q|2954|-20004|-42926
+Areia Branca|i|5200|-11215|-58364
+Areia Branca|n|3280|-23577|-47285
+Areal 2|q|562|-3563|-43344
+Areal|q|562|-3559|-43353
+Área Única|i|150|4869|-60364
+Areia Branca|n|3533|-24256|-47123
+Areal|n|3696|-22761|-46574
+Área Indígena Guarita|i|5051|-27433|-53702
+Área Industrial Urbana de Furnas|n|4113|-24429|-51678
+Área A|n|3350|-21658|-49134
+do Areal|i|123|-479|-65163
+Areia Branca|q|3951|-24958|-48571
+Areia Branca|i|366|-8133|-47398
+Areia dos Pedros 1|i|1507|-8256|-38768
+Areia dos Pedros 2|i|1507|-8250|-38769
+Areia dos Pedros 3|i|1507|-8258|-38760
+Areia dos Pedros 4|i|1507|-8256|-38758
+Areia Branca|q|1851|-12214|-38287
+Areal|q|603|-3465|-44076
+Areias de Baixo|n|891|-7353|-39052
+Areão|n|5392|-18231|-48381
+Areia Branca|i|571|-5919|-47006
+Condomínio Areal|n|5469|-15855|-51464
+Área Industrial III|n|4904|-28621|-51807
+Área Industrial IV|n|4904|-28608|-51815
+Área Verde 2|l|934|-3576|-38824
+Areia de Verão|q|1347|-7325|-36957
+Areia Branca|q|3328|-24955|-48571
+Fazenda Areia|q|5468|-13310|-47344
+Área Industrial São Martinho|n|5008|-27722|-53944
+Condomínio Areia Branca|n|3462|-21162|-50160
+Areia Branca|a|289|-3984|-47712
+Área da Usina Hidroelétrica de Rosana|n|4059|-22683|-52225
+Área Verde I|o|934|-3614|-38818
+Areia Branca 2|o|3211|-22332|-42010
+Areia do Anelis|a|180|-1904|-46581
+Areial 1|l|1485|-8208|-35682
+Areias|o|3033|-19448|-44187
+Areia|a|286|-4706|-55743
+Areia Branca|o|1990|-14888|-39088
+Areia de Cima|l|1004|-7192|-39095
+Areias|o|941|-7178|-39462
+Areias 1|o|941|-7178|-39461
+Areias|o|2604|-19689|-43332
+Fazenda Arecife|o|1883|-14300|-41737
+Bairro Areião|o|3525|-22312|-46750
+Areião|o|2642|-14989|-44464
+Areial 2|o|1485|-8213|-35692
+Areias 2|o|1485|-8128|-35759
+Areias 3|o|1485|-8131|-35766
+Areias 4|o|1485|-8126|-35751
+Sítio Areias|o|966|-6407|-38589
+Areal do Anum|o|1994|-12174|-39699
+Areal|o|2153|-10647|-38488
+Comunidade Areial I|o|212|-2205|-55918
+Comunidade Areial II|o|212|-2202|-55898
+Areias|o|2365|-20858|-45389
+Areia Branca|o|4907|-29667|-50875
+Areias|o|1494|-8737|-37072
+Areias|o|920|-5227|-39663
+Areias 2|o|1673|-10141|-36203
+Areia de Chatinha 1|l|1510|-7782|-35743
+Areia de Chatinha 2|l|1510|-7788|-35738
+Areia Grossa|o|2930|-19346|-42542
+Areias|o|894|-5985|-39370
+Arengas|o|899|-3270|-39742
+Areal|o|1821|-10726|-37806
+Lagoa do Arerê|o|5161|-19655|-51061
+Areal|o|2185|-12461|-38954
+Areal|o|2168|-11071|-39260
+Área A|o|2639|-15206|-43982
+Área B2|o|2639|-15130|-43979
+Área B5|o|2639|-15162|-44011
+Área B6|o|2639|-15195|-44012
+Área F|o|2639|-15132|-43941
+Fazenda Areal|o|1951|-12218|-37925
+Areia Fina|o|657|-2005|-45554
+Sítio Areinha|o|2125|-10077|-42444
+Areias|o|2158|-11637|-37927
+Área Oitenta|o|1024|-3468|-39254
+Área Oitenta I|o|1024|-3465|-39247
+Areia|o|2135|-12368|-38194
+Arera|o|3103|-20787|-40673
+Morro de Areia|o|793|-4069|-42800
+Areia|o|488|-3847|-43046
+Areias|o|1804|-9780|-37756
+Areia|o|2173|-10788|-44438
+Areias|o|3623|-20892|-48148
+Areia Branca|o|1674|-9623|-36708
+Lagoa da Areia|o|1674|-9645|-36724
+Areia|o|5505|-17130|-48988
+Arenga|o|536|-2695|-43952
+Lagoa da Areia|o|1015|-4565|-38409
+Areado|o|1695|-9807|-36531
+Areia Branca|o|1695|-9728|-36563
+Areias|o|1055|-5732|-39282
+Alto da Areia|o|990|-6428|-39419
+Arealzinho|o|3291|-23458|-48280
+Areia Preta|o|2310|-19213|-42434
+Areias|o|615|-3399|-42618
+Lagoa da Areia|o|1717|-9695|-37414
+Areias|o|5419|-15982|-50087
+Areias|o|1749|-9858|-37065
+Areal|o|1009|-3243|-40119
+Areias|o|1587|-8541|-36954
+Aredes|o|2595|-19442|-42139
+Área do Varjão|o|3873|-22554|-52157
+Areias 1|o|1597|-8121|-35889
+Areias 2|o|1597|-8127|-35886
+Areias 3|o|1597|-8121|-35880
+Areias 4|o|1597|-8124|-35870
+Areia Branca|o|1710|-9528|-37241
+Aredo|o|2722|-16302|-41445
+Fazenda Areias|o|3192|-21820|-42283
+Areia|o|584|-6473|-44100
+Areias|o|1259|-7560|-35767
+Areias 1|o|1259|-7554|-35772
+Areinha|o|2212|-13622|-39316
+Areias|o|1808|-11004|-37735
+Areia Branca|o|1035|-7535|-39084
+Areia Branca I|o|1035|-7536|-39082
+Areia Branca II|o|1035|-7539|-39081
+Areia Branca|o|2876|-19126|-41230
+Areia Branca|o|3467|-24165|-48509
+Fazenda Areinha|o|1671|-8961|-35798
+Lagoa da Areia|o|1677|-9460|-36740
+Lagoa da Areia dos Marianos 2|o|1677|-9361|-36729
+Areinha|o|3155|-21207|-41000
+Areias|o|1983|-12702|-42032
+Areia Branca|o|1845|-10378|-38267
+Areias do Pau Santo 1|o|1610|-7798|-35906
+Areias do Pau Santo 2|o|1610|-7801|-35907
+Areias|o|1863|-12021|-42131
+Areia de Chatinha 3|o|1510|-7793|-35745
+Areia de Chatinha 4|o|1510|-7786|-35739
+Areia de Chatinha 5|o|1510|-7788|-35744
+Areia de Chatinha 6|o|1510|-7785|-35736
+Areião|o|2466|-20862|-45443
+Areião|o|2099|-13702|-39308
+Areado|o|2349|-22390|-45742
+Areias|o|2665|-21247|-46560
+Areal|o|1407|-7384|-35520
+Areião|o|4692|-29658|-51277
+Areias|o|1816|-10729|-36951
+Areia dos Madureiras|o|5391|-15796|-48546
+Sítio Areia|o|1353|-7768|-38204
+Areias|o|983|-5499|-38527
+Areia|o|2371|-18708|-49140
+Areia Fina|o|2188|-13085|-39330
+Sítio Areal|o|1818|-10764|-37569
+Sítio do Areal|o|1818|-10753|-37565
+Povoado Areal|o|524|-1458|-45855
+Sítio Areias|o|1275|-7312|-38436
+Areia Grossa|o|2236|-13034|-39330
+Fazenda Areia Grossa|o|2236|-13041|-39334
+Areial|o|492|-3197|-43826
+Areão|o|3002|-20245|-44964
+Sítio Areinha|o|1571|-8855|-35739
+Sítio Areia Branca|o|1448|-7160|-35244
+Areia Branca|o|4023|-23914|-50451
+Sítio Areias|o|1061|-6696|-39778
+Sítio Areial|o|1258|-7053|-35943
+Sítio Areial II|o|1258|-7060|-35951
+Areias|o|1797|-10071|-36984
+Areapo|o|2122|-12137|-38591
+Areias|o|806|-6392|-41993
+Areias dos Silva|o|806|-6401|-41990
+Areias|o|1775|-10226|-37178
+Areão|o|2887|-20279|-44329
+Areias|o|737|-7744|-40856
+Assentamento Areia Branca|o|3589|-22171|-52131
+Areias|o|2296|-18028|-44086
+Área de Lazer de Aparecida d'Oeste|o|3295|-20541|-50918
+Sítio Areia de Lamartine|o|1316|-6792|-37589
+Bairro Areia Branca|o|3323|-23612|-49607
+Areal|o|1918|-12348|-44851
+Areado|o|3746|-24591|-48987
+Areias|o|2748|-19306|-43351

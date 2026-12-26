@@ -1,0 +1,228 @@
+Tamarineira|b|1596|-8031|-34903|13236
+Tambaú|b|1337|-7115|-34826|9899
+Tamoio|b|3560|-23189|-46844|10023
+Tambauzinho|b|1337|-7124|-34847|5774
+Tambor|b|1293|-7250|-35889|5399
+Parque Tamandaré|b|3191|-21757|-41338|4399
+Tambiá|b|1337|-7117|-34872|2127
+Tamatanduba|b|946|-3871|-38472|4484
+Tamandaré|b|4763|-29839|-51162|4208
+Tamarineiro|b|501|-4858|-43379|3160
+Tamandaré|b|3475|-22828|-45194|2144
+Tambay|b|1267|-7126|-34938|2355
+Tamarindo|b|1013|-4715|-40574|2855
+Tamandaré|b|9|-10775|-65337|2560
+Tamboré|b|3331|-23503|-46824|1078
+Tamboril|b|1478|-8416|-37082|1290
+Tamboril|b|749|-6791|-43028|1345
+Parque Tamariz|b|3202|-22842|-42231|1269
+Tamoio|b|4730|-28671|-53602|883
+Tamandaré|b|4780|-29207|-51506|637
+Tambuatá|b|958|-4167|-40739|446
+Tamoios|d|3186|-22654|-42006
+Tamanduá|d|4379|-27302|-51998
+Tamandaré|d|5161|-19326|-51692
+Tamboatá|d|1488|-7781|-35673
+Tamboril|d|2088|-11227|-41096
+Tamanduá|d|5029|-29269|-53012
+Tamanduá|d|4853|-29262|-52155
+Vila da Tampa|p|216|-5405|-50119
+Tamboril|p|2490|-20110|-45000
+Tamanduá|p|653|-4976|-42872
+Tamarindo|p|2039|-14049|-39986
+Tamatateua|p|174|-1013|-46729
+Tamanduá|p|1103|-5475|-35390
+Fazenda Tamboril|p|1478|-8416|-36964
+Vila Tamatateua|p|184|-1081|-47022
+Tamboril|p|1578|-7894|-40160
+Tamanduá|p|1994|-12345|-39841
+Tambaí|p|166|-2814|-49535
+Tamboril|p|659|-2885|-42252
+Recanto dos Tamoios|n|3824|-23270|-45800
+Tambor de Baixo|p|1492|-8065|-36367
+Tambor de Cima|p|1492|-8069|-36382
+Tamburil|p|2147|-9365|-42215
+Sítio Tamanduá|p|1365|-7918|-37084
+Vila Tamboril|p|1025|-6077|-40717
+Tamanduá 1|p|1584|-7965|-35479
+Tamboré|n|3334|-22387|-49080
+Tamaruteua|p|218|-583|-47758
+Tamanduá 2|p|1693|-9806|-36471
+Tamburil|p|1889|-14516|-42332
+Tamboril|p|1987|-13952|-42717
+Tamboril|p|528|-5285|-44142
+Tamandaré|i|1990|-14943|-39147
+Tamburil|p|1859|-10588|-38666
+Comunidade Tamaniquá|p|106|-2675|-65675
+Tambor|p|1284|-6985|-38660
+Tambor|p|1645|-7804|-35785
+Tambor de Baixo|p|1645|-7800|-35768
+Tambor de Baixo 2|p|1645|-7798|-35762
+Tamanduá|p|1083|-6244|-37865
+Tamarindo II|i|475|-5660|-45506
+Tamburi I|i|475|-5737|-45328
+Tamarindo|i|533|-5829|-45977
+Tamuz Crescencio|i|533|-5798|-45969
+Tamborilzinho|p|1500|-8007|-38099
+Tamboril|p|668|-5774|-42685
+Sítio Tambori|i|1602|-8109|-39239
+Loteamento Tamboré|n|3547|-22680|-47032
+Tamaquare|i|112|-5776|-60800
+Tamanduá|i|125|1625|-68963
+Sítio Tamu|i|125|-83|-67131
+Tambaí-Açú|q|166|-2682|-49417
+Tamboril|q|1892|-13752|-42460
+Lagoa dos Tamborins|p|1820|-10458|-37324
+Alto do Tamanduá|q|1735|-9342|-37281
+Tamandaré|i|71|-8278|-70752
+Tamboril|p|863|-7281|-42768
+Fazenda Tamaquius|q|1609|-8899|-39905
+Tamboril|p|317|-6550|-47989
+Tamanduá|q|1908|-10751|-39519
+Sítio Tamboril|q|1520|-8026|-37615
+Tamburi|i|460|-5025|-46698
+Tamui|i|460|-4853|-46620
+Tamancas|q|2075|-12837|-38957
+Taminã|i|305|3755|-51582
+Tamboril|q|2117|-12868|-43257
+Tambaí Açú|q|222|-2581|-49502
+Tambaí Miri|q|222|-2460|-49349
+Tamburizinho|i|466|-5154|-46246
+Tamanqueira|i|210|-7676|-57741
+Tamanqueira II|i|210|-7626|-57776
+Tambá|q|497|-3569|-44120
+Tamboril|n|2971|-15956|-43822
+Tamboril|q|2124|-13193|-41942
+Tamboril|q|1932|-15049|-42235
+Tamarindo|i|544|-5549|-45635
+Tamanduá|i|150|4575|-60331
+Tambor Velho|q|117|-2235|-62439
+Tambor|q|117|-2224|-62436
+Tamboril|i|1572|-8252|-38703
+Tamboril|q|2073|-10804|-44091
+Alto do Tamanduá 2|q|1727|-9331|-37289
+Alto do Tamanduá|q|1727|-9341|-37285
+Alto do Tamanduá 4|q|1727|-9335|-37271
+Vila Tambaqui|i|75|-3394|-68240
+Tamboril|q|2089|-15026|-42213
+Alto do Tambá|i|1261|-6658|-34964
+Condomínio Tamanduá|n|3792|-22619|-48156
+Tamanduá|q|4606|-31865|-54000
+Tamalisym|i|5294|-10485|-60695
+Tamanduá|a|793|-4108|-42799
+Chácaras Tamboril|o|2490|-20109|-45004
+Tamanduá|o|3033|-19458|-44196
+Tamanduá|o|1865|-12237|-45279
+Tambauzinho|o|1416|-6997|-34873
+Tamanduá|o|978|-3459|-39598
+Tamatateua II|o|174|-949|-46787
+Tamanduá|o|1535|-8128|-35455
+Tamboril|o|1477|-7617|-40509
+Tamboril|o|826|-7029|-41474
+Tamarindo|o|2201|-11643|-39119
+Tamburi|o|2201|-11790|-39042
+Tamanduá|o|1017|-4179|-38613
+Tamboata|o|976|-4093|-38602
+Tamarindo|o|893|-3011|-40050
+Alto do Tamboril|o|1578|-7896|-40145
+Sítio Tamboril|o|1578|-7902|-40154
+Tamboril|o|476|-2920|-42917
+Tamanduá - Pinhões|o|1628|-7925|-35696
+Tamanduá - Tamanduá de Cima|o|1628|-7907|-35710
+Tamanduá Mimoso 1|o|1628|-7935|-35717
+Tamanduá Mimoso 2|o|1628|-7930|-35716
+Tamboril|o|613|-4138|-45677
+Tamborim|o|2177|-12517|-39360
+Tamanduá|o|921|-7429|-38961
+Tambor do Meio|o|1492|-8064|-36377
+Tambori|o|1852|-11218|-39216
+Sítio Tambo|o|1636|-7523|-35273
+Tamboatazinho|o|958|-4199|-40727
+Tambori|o|1821|-10763|-37932
+Tamboril|o|2064|-13037|-42571
+Tambuatazinho|o|971|-4208|-40728
+Tambuatazinho I|o|971|-4209|-40729
+Tamburir|o|509|-4288|-43077
+Tamandaré|o|666|-3279|-45726
+Tambaqui|l|803|-5366|-42805
+Tamboril II|l|764|-7419|-41474
+Tamarina|o|1029|-3927|-39197
+Tamboril|o|2639|-15507|-43961
+Tamboril|o|808|-6981|-42507
+Tamanduá|o|2854|-15689|-43221
+Tamanduá|o|972|-4557|-40834
+Tamanduá|o|2125|-9870|-42597
+Sítio Tamboril|o|1618|-7787|-38921
+Tamboril|o|1618|-7763|-38941
+Tamboril 1|o|1618|-7798|-38926
+Sítio Tamanduá II|o|984|-6096|-38715
+Tamanduá|o|984|-6107|-38718
+Tamanduá|o|1365|-7900|-37090
+Tamboril|o|564|-5320|-43505
+Tamboril|o|1899|-9558|-43162
+Tambor|o|488|-3788|-43104
+Sítio Tamboatá|o|1532|-8007|-35446
+Tambaba|o|1303|-7338|-34807
+Tamanduá 2|o|1584|-7966|-35469
+Tamanduá|o|1592|-8123|-35437
+Tamburi|o|1861|-13642|-40843
+Sítio Tambor|o|1244|-7079|-35620
+Tamanco|o|2082|-11299|-40650
+Tamanduá|o|1695|-9804|-36472
+Tamundé|o|963|-3886|-40864
+Fazenda Tamanduá|o|1704|-9060|-35634
+Tamboril|o|1749|-10031|-36951
+Fazenda Tampa|o|2209|-14262|-41344
+Tamanduá de Cima|o|2634|-19401|-43828
+Tamanduá|o|2116|-13561|-42116
+Sítio Tamboril|o|1527|-8046|-37896
+Vila do Tamandaré|o|144|2579|-60969
+Sítio Tamburilzinho|l|1500|-8019|-38107
+Tamboatazinho|o|1044|-4202|-40722
+Fazenda Tamboril|o|2029|-13792|-41337
+Tambori|o|636|-4294|-44524
+Tamburil|o|2210|-13565|-42514
+Fazenda Tamburi|o|1848|-11773|-38256
+Tamboril|o|1983|-12524|-42176
+Tamanduá I|o|892|-4181|-38616
+Tamanduá II|o|892|-4184|-38619
+Alto do Tambor|o|1564|-8663|-35897
+Tamboril I|o|772|-3579|-42123
+Tamboril|o|2667|-17675|-42000
+Tamundé|o|1010|-3871|-40861
+Tamanduá|o|1701|-9550|-36255
+Tamboatá 1|o|1493|-7756|-35394
+Tamboatá 2|o|1493|-7751|-35398
+Tamanduá|o|1880|-13017|-39891
+Fazenda Tamarindo|o|1971|-10740|-38305
+Tamanduá|o|964|-4919|-38564
+Tamboril|o|1832|-13454|-42149
+Tamanduá|o|2816|-22281|-45462
+Sítio Tamanduá|o|891|-7422|-38969
+Sítio Tamanduá I|o|891|-7420|-38969
+Lagoa do Tamboril|o|677|-9183|-42993
+Sítio Tambor|o|1284|-6986|-38663
+Tamanduá de Cima|o|2602|-21916|-46096
+Tamanduá|o|2342|-17799|-44051
+Tamboril Grande|o|2087|-11761|-42918
+Tambor de Cima 1|o|1645|-7793|-35765
+Tambor de Cima 2|o|1645|-7795|-35763
+Tambor de Cima 3|o|1645|-7809|-35785
+Tamanduá|o|3054|-22672|-46454
+Tamanduá|o|2048|-13633|-41463
+Tamboril|o|2048|-13468|-41636
+Tamanduá|o|4625|-27337|-52230
+Tamboril|o|781|-4379|-41529
+Tamanduá|o|1797|-10102|-37031
+Tamanduá|o|2689|-16076|-44515
+Assentamento Tamarindo|o|698|-3095|-41642
+Tamarindo|o|698|-3091|-41643
+Sítio Tambaúba|o|911|-6739|-38672
+Sítio Tambaúba II|o|911|-6740|-38662
+Tamboril|o|853|-6982|-42506
+Tamanduá|o|2725|-19240|-42564
+Tamboril|o|859|-6874|-41964
+Tamboril|o|874|-7342|-44355
+Tamanduá|o|2251|-21015|-45371
+Tamboril|o|758|-9234|-43581
+Tamanduá|o|2607|-16961|-43370

@@ -1,0 +1,8 @@
+Vila Ligya|b|3478|-23995|-46290|7040
+Vila Light|b|3416|-23875|-46449|93
+Ligação do Pará|n|196|-4116|-47548
+Ligeiro de Baixo|q|1442|-7528|-36643
+Ligeiro|i|4710|-27955|-51969
+Ligação|a|1186|-5138|-36892
+Ligação|o|4197|-24884|-51225
+Sítio Ligeiro de Cima|o|1442|-7548|-36653

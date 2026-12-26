@@ -1,0 +1,530 @@
+Campo Grande|b|3242|-22892|-43552|352356
+Campo de Santana|b|4005|-25600|-49324|40633
+Campo Comprido|b|4005|-25455|-49331|32395
+Campo Limpo|b|1957|-12212|-38977|43175
+Campo Grande|b|1596|-8031|-34880|31783
+Campo Limpo|b|3531|-23467|-46317|50481
+Nova Campo Grande|b|5122|-20471|-54701|20950
+Campo Grande|b|3809|-23958|-46339|25569
+Campos Elíseos|b|3199|-22719|-43253|16494
+Sítio do Campo|b|3726|-23992|-46420|18491
+Campo Alegre|b|3224|-22771|-43593|12910
+Campo Novo|b|4931|-30138|-51199|8743
+Campos do Iguaçu|b|4030|-25526|-54556|14790
+Campo Pequeno|b|3990|-25366|-49204|12693
+Campo Grande|b|3113|-20341|-40386|10735
+Campo Alegre|b|989|-7252|-39289|10147
+Campo dos Velhos|b|1057|-3679|-40356|7256
+Campo dos Afonsos|b|3242|-22878|-43383|2106
+Campo Belo|b|3175|-22984|-44300|7141
+Campos Elíseos|b|2315|-19980|-44143|5102
+Campo D'Água Verde|b|4369|-26177|-50373|10347
+Campo do Gado Novo|b|1957|-12221|-39001|4354
+Jardim Novo Campo Limpo|b|3434|-23662|-46802|5669
+Campo Alegre|b|2309|-19831|-43947|2469
+Campo Redondo|b|3252|-22830|-42068|7201
+Campo da Venda|b|3531|-23470|-46342|4596
+Campo verde|b|3113|-20292|-40403|4577
+Campo de Belém|b|501|-4877|-43373|5745
+Campo Largo da Roseira|b|4261|-25656|-49168|4113
+Campo Novo|b|1039|-4985|-39015|6128
+Campos Elíseos|b|3077|-21543|-45438|4773
+Jardim Campo Grande|b|3113|-20365|-40391|3276
+Campo D' Oeste|b|3211|-22385|-41789|3665
+Campo do Governo|b|2176|-12984|-39241|4478
+Campo Velho|b|1039|-4961|-39005|4204
+Campo Velho|b|5219|-15617|-56083|1922
+Campos|b|817|-2912|-41768|3069
+Campo Grande|b|4762|-29662|-51217|4308
+Campo Verde|b|5219|-15590|-56066|1530
+Do Campo|b|2304|-21241|-43778|2479
+Campo do Galvão|b|3475|-22816|-45206|2500
+Jardim Campo Verde|b|5204|-15552|-55161|3191
+Jardim Campos Elíseos|b|4120|-23401|-51889|1346
+Campo Novo|b|3353|-22934|-46611|1800
+Jardim Campo Novo|b|1784|-10938|-37662|2139
+Campo Verde|b|3170|-20376|-40409|2273
+Campo Belo|b|3113|-20363|-40381|1299
+Campo Novo|b|3108|-18757|-40899|2526
+Campos|b|1824|-11189|-37998|2360
+Campos Elíseos|b|3237|-22463|-44451|1548
+Campo Lençol|b|4530|-26235|-49519|2353
+Campo da Leopoldina|b|3112|-20855|-41128|1166
+Campo do Prado|b|3187|-22461|-42650|1769
+Campo Verde|b|903|-4568|-37761|1588
+Campo Velho|b|940|-5199|-40679|1546
+Nova Campo Grande|b|3113|-20330|-40442|869
+Campo Velho|b|749|-6788|-43035|1362
+Campo Grande|b|934|-3770|-38681|669
+Campo D'Aviação|b|4422|-28278|-48694|1186
+Campo das Palmas|b|830|-4265|-41767|1105
+Campo Experimental|b|4598|-27043|-51152|1119
+Campo de Aviação|b|3100|-20766|-41534|1236
+Campo Duna|b|4422|-28108|-48686|978
+Campo de Fora|b|4452|-28477|-48778|1052
+Campos Elíseos|b|3519|-24151|-46727|553
+Vila Campos|b|1022|-4149|-38851|1280
+Campo Grande|b|4164|-25522|-48515|490
+Campos Verdes|b|5262|-14652|-52351|875
+Campo Santo|b|1035|-7534|-39122|964
+Campo Verde|b|5211|-11511|-54881|1185
+Campo Verde|b|3560|-23156|-46804|272
+Campo da Lança|b|4463|-26158|-49811|502
+Centro de Campos Belos|b|926|-4100|-39056|784
+Campo da Brazina|b|4624|-29642|-50931|796
+Vila Campo|b|1036|-7103|-40033|796
+Campo Verde|b|5158|-22235|-53348|394
+Campo Velho|b|962|-4825|-38822|564
+Campo dos Aleixos|b|3314|-23080|-46671|203
+do Campo|b|1474|-8383|-35451|397
+Campo do Rio|b|4020|-25653|-49350|97
+Campo Bom|b|3181|-22474|-43849|94
+Campo Grande|b|3801|-23770|-46370|29
+Campo Belo|b|3345|-23316|-47727|45
+Campo Belo|b|208|-4267|-56037|5
+Campo Belo|d|3829|-23626|-46661
+Campo Grande|d|3829|-23682|-46683
+Campo Limpo|d|3829|-23623|-46761
+Campo Grande|d|3375|-22951|-47183
+Campos Elyseos|d|3199|-22696|-43270
+Campo Verde|b|3066|-19716|-47973
+Campo do Coelho|d|3223|-22269|-42617
+Campo Alegre|d|941|-7216|-39460
+Campos|d|924|-4572|-39351
+Campos Lindos|d|5393|-16096|-47510
+Campo da Água Verde|d|4369|-26184|-50369
+Campo Sêco|d|4959|-30499|-54883
+Campo Grande|d|1025|-6012|-40632
+Vila Campos|d|5044|-28070|-51941
+Campo Grande|d|1331|-7335|-35355
+Campos de Cunha|d|3417|-22920|-44819
+Campo Buriti|d|3061|-17344|-42603
+Campo Redondo|d|3080|-15646|-43987
+Campo Lindo|d|1044|-4060|-40619
+Campo Alegre de Minas|d|2876|-19098|-41033
+Campos Belos|d|926|-4096|-39054
+Campo Formoso|d|2140|-11334|-41998
+Campo do Bugre|d|4218|-25473|-52496
+Campo Santo|d|1608|-8342|-40569
+Campo Alegre|d|402|-13116|-47768
+Campo Novo|d|4775|-28930|-52331
+Campo Santo|d|4723|-27851|-53573
+Campo Branco|d|4938|-29217|-52388
+Campo Alegre de Minas|d|2579|-15591|-44092
+Campo Verde de Minas|d|2771|-15972|-42460
+Campo de Sobradinho|d|4908|-29402|-52866
+Campo Alegre da Serra|d|2939|-19617|-45992
+Campolândia|d|5447|-16561|-51275
+Campo do Meio|d|4784|-28324|-52045
+Campo Formoso|p|2239|-15013|-41103
+Campo dos Cavalos|p|2044|-9562|-40647
+Campos|p|2044|-9353|-40233
+Campo do Coelho II|p|3223|-22275|-42654
+Campo Grande|q|2162|-13006|-38476
+Campo Grande|p|653|-5009|-42993
+Campos Novos|p|2120|-9444|-38323
+Campo Novo|p|612|-3975|-45397
+Campo Novo da Chapada|p|593|-2423|-45255
+Campo Limpo|p|2201|-11604|-39000
+Campo Redondo|p|2201|-11679|-39048
+Campo Novo|p|1483|-8368|-36361
+Campo de Avião|p|2002|-12504|-40261
+Campos|p|2642|-15576|-44706
+Campo Alegre|p|1588|-8299|-36620
+Campo de Aviação|p|1588|-8374|-36646
+Campo Grande|p|1953|-10626|-39062
+Campo Alegre|p|2012|-17126|-39718
+Campo Grande|p|613|-4330|-45793
+Campo Pequeno|p|1824|-11117|-37908
+Campos de São José|n|3824|-23213|-45810
+Campo Grande|p|1852|-10995|-39258
+Campo Novo|p|1852|-11303|-38987
+Campo do Elói|p|1852|-11164|-39137
+Campo Grande|p|1919|-12280|-38371
+Campo Grande|p|899|-3085|-39615
+Campo Grande|p|1470|-9091|-36985
+Campo Novo|p|611|-2314|-45306
+Campo Grande|p|2780|-20544|-43667
+Campo Largo|p|2198|-10393|-41419
+Campo de Areia|p|3248|-21905|-41090
+Campo Grande|p|2125|-9906|-42552
+Campos|p|1781|-10969|-37361
+Campo Alegre|p|2150|-11797|-39270
+Campo Grande|p|2178|-12721|-44697
+Campo D'angola|n|1293|-7172|-35979
+Campo do Meio|p|2398|-18913|-46312
+Sítio Campos Novos|p|1629|-7605|-37479
+Campos Belos|p|206|-3484|-48958
+Campos|p|1537|-8503|-37562
+Campo Grande|p|2844|-19610|-44931
+Campo Grande|p|1796|-10568|-37181
+Campo Novo|p|948|-3838|-40248
+Campo de Aviação|p|515|-5060|-44428
+Campo Alegre|p|3061|-17380|-42588
+Campo Redondo|p|1753|-10289|-36988
+Campo Alegre|p|5454|-15912|-51113
+Campo Verde|p|1650|-9232|-37904
+Campo Alegre 1|p|1561|-7847|-35371
+Campo Grande|p|1561|-7850|-35376
+Campo Alegre|p|2207|-12086|-41610
+Campo de Fora|p|2207|-12101|-41729
+Campo Agrícola|p|583|-6144|-43768
+Campo Grande|p|1848|-11714|-38134
+Campo Redondo|p|2617|-22269|-44700
+Campo Novo|p|3155|-21201|-40963
+Comunidade Campo Novo|p|52|-10010|-66925
+Campo Novo|p|2253|-15548|-41542
+Campo dos Caetanos|p|2703|-22320|-45227
+Campo São João|p|2233|-11689|-40006
+Campo de Nossa Senhora|p|1813|-11364|-37622
+Campo do Sangão|p|4538|-28650|-49100
+Campo Novo|p|604|-2424|-43333
+Campo Alegre|p|2327|-22498|-46229
+Condomínio Campo do Conde|n|3353|-22963|-46579
+Campo do Boi|i|2137|-16861|-39178
+Campos|p|366|-7979|-47699
+Campo Sujo|p|1582|-8917|-36710
+Campopema|q|151|-1733|-48892
+Campo Alegre|p|1563|-9158|-36432
+Campo Alegre|p|2964|-19996|-44765
+Campo Grande|p|1825|-11295|-37943
+Fazenda Campos|p|1407|-7416|-35492
+Campos|p|827|-6645|-41256
+Campos|p|2395|-20617|-44942
+Campo Alegre|p|56|-10592|-67879
+Campo Grande|p|1910|-11803|-39779
+Campos de São João|p|2115|-12449|-41494
+Campos de São Benedito|n|3454|-23296|-46649
+Campo São João|p|2128|-11836|-39831
+Campo Grande|p|2080|-13796|-43038
+Campo Verde|p|2145|-11444|-40108
+Campo do Miriti|i|208|-3833|-56966
+Campo Verde|n|208|-4347|-55784
+Campo Redondo|q|469|-3886|-44648
+Campos Fernandes|p|2329|-20283|-44249
+Campo do Crioulo|q|1784|-10982|-37769
+Campos|n|2626|-20140|-44607
+Campos Correia|q|5128|-18998|-57643
+Campo Novo|q|593|-2512|-45089
+Campo Verde|q|259|-1305|-48170
+Campo Verde|n|3376|-23175|-46775
+Chácara Campo Limpo Paulista|n|3376|-23191|-46757
+Residencial Campo de Toscana|n|3903|-23042|-46955
+Campo Formoso|q|1900|-10504|-40322
+Campo Alegre|p|1689|-9644|-36973
+Campo de Vacaria|p|2784|-16228|-42616
+Campo Alegre|p|1463|-6604|-38284
+Campo Grande|q|1874|-12990|-43345
+Campo Grande II|q|1874|-13248|-43392
+Campos|q|1874|-13280|-43406
+Fazenda Campos|q|1874|-13284|-43403
+Chácaras Campos de Monte Mór|n|3622|-22975|-47305
+Jardim Campos Dourados|n|3622|-22940|-47270
+Campo Limpo|p|5182|-15146|-56343
+Campos de Boituva|n|3345|-23293|-47768
+Campo de Bola|p|751|-6747|-42698
+Campo Rio|q|541|-3304|-44319
+Chácaras Campos Sales|n|3409|-22614|-47158
+Campo Grande|n|1722|-10258|-36551
+Campo Real|n|3720|-23358|-47510
+Campo Alto|i|125|1746|-69464
+Sítio Campo Alto|i|125|519|-69131
+Sítio Campo Alto 2|i|125|516|-69121
+Campos|p|1295|-7769|-36551
+Campo dos Henriques|p|2764|-18545|-41554
+Campo Alegre|n|2950|-21419|-43515
+Campo Largo|n|3552|-23191|-46673
+Campo do Realengo|n|3552|-23160|-46724
+Campos Verdes|p|5348|-16091|-51742
+Campo Grande|q|657|-1885|-45231
+Campos Vileta|n|3507|-23428|-47536
+Campo Formoso|i|460|-5368|-46636
+Campo Alegre|i|126|-3588|-69384
+Campos Salles / Distrito Industrial|n|3326|-22436|-48566
+Campo de Santana|n|1164|-6110|-35128
+Campo do Meio|n|3299|-23575|-47715
+Campo Verde|i|5304|-13273|-58448
+Campo de Pouso II|q|589|-3282|-45168
+Campo Alegre|q|207|-1658|-47390
+Campo Limpo|q|5272|-15947|-56674
+Campo Novo|q|285|-1004|-46877
+Campo verde|q|190|-1783|-47962
+Campo Alegre|q|2043|-11353|-41668
+Campo Alegre|q|256|-762|-48578
+Campo Verde|q|179|-1523|-48042
+Campo Frio|q|1931|-11843|-37691
+Campo Formoso|i|146|4722|-60774
+Campos Elísios|n|5323|-16784|-49486
+Campo do Amâncio|q|2030|-13716|-39215
+Campo Limpo|q|2163|-11969|-38994
+Campo Formoso|n|2111|-12255|-42756
+Fazenda Campos Sítio Leão|q|2114|-14252|-43168
+Campos / Campo|i|164|-3604|-56826
+Campo Verde|q|1467|-8572|-41134
+Campo Alto|n|4289|-25848|-49102
+Campos Claros|i|5215|-13728|-60141
+Campo Novo|q|2207|-12037|-41676
+Campos Novos|a|3186|-22698|-42024
+Campos Novos|q|1518|-7994|-35751
+Campo Grande|q|2084|-10987|-40586
+Campos Belos|i|5202|-14242|-53360
+Campos do Jordão|i|5202|-14282|-53278
+Campo Alegre|q|1839|-11471|-41605
+Campo de Magé 2|q|1471|-8520|-36744
+Campo de Magé 1|q|1471|-8509|-36741
+Campo do Magé|q|1471|-8470|-36773
+Loteamento Nova Campos do Jordão|n|3781|-23475|-45854
+Campos|n|2396|-22171|-45101
+Campo Grande|i|123|-430|-64944
+Campo Verde|q|2155|-13580|-41807
+Campos Limpos|i|366|-8368|-47648
+Campo do Dia|i|4146|-25307|-52658
+Campo do Brito|n|1859|-10555|-38605
+Campo de Santana|n|2868|-19500|-44131
+Campo Grande|q|2366|-21122|-45927
+Campos Frios|n|1649|-8874|-35626
+Campo Alegre|q|2174|-12892|-39597
+Campo Grande|q|2174|-12771|-39522
+Campo Grande|q|792|-3745|-42602
+Campo Alegre|i|571|-5877|-46992
+Campo Grande|i|444|-9472|-48199
+Campo Comprido|a|1377|-7079|-37332
+Campo Alegre|q|2649|-19317|-44035
+Campolar|n|2325|-19766|-43454
+Campos Verdes|a|903|-4853|-37555
+Campo Alegre|q|766|-7941|-41435
+Campo Verde (Estrada do Prata)|i|4668|-27806|-51633
+Campo Alegre|i|5254|-14538|-52271
+Campos|q|3030|-15891|-42847
+Campo Alegre 2|o|3224|-22761|-43597
+Campo do Meio|i|4607|-28262|-52036
+Campo Limpo|l|3260|-22305|-42904
+Campo Limpo Entrando em Persegueiro|l|3260|-22328|-42919
+Campo Alegre|o|2448|-19832|-44111
+Campo Maior|n|394|-10428|-49000
+Campos Elísios|l|3352|-23057|-48484
+Campo das Perdizes|n|5362|-16158|-50401
+Bairro dos Campos|n|2774|-22080|-45263
+Campos Elízios|o|2743|-16636|-43747
+Campo Verde|a|1381|-7264|-35117
+Campo Novo|o|264|-2479|-54804
+Campo Alegre|a|1826|-11440|-37678
+Campo Alegre|o|3570|-22480|-47283
+Condomínio Campo Alegre|l|3003|-20961|-46973
+Campos Altos|o|4791|-29801|-50926
+Chácaras Campo Grande|o|2490|-20174|-44833
+Campo de Pouso|l|1076|-5612|-36977
+Campo Grande|l|1567|-7856|-35388
+Campo Alegre|a|2241|-11679|-43915
+Campo Grande|o|3522|-23724|-48017
+Campo Redondo|o|3933|-25646|-49443
+Campo Sebastião|o|3933|-25691|-49473
+Campo Thomaz|o|3933|-25660|-49399
+Campo Buracica|o|1834|-12242|-38413
+Vila Campos Novos|a|143|2372|-61438
+Sítio Campo Comprido 1|o|1531|-8954|-36528
+Sítio Campo Comprido 2|o|1531|-8962|-36531
+Sítio Campo Comprido 3|o|1531|-8965|-36531
+Sítio Campo Comprido 4|o|1531|-8944|-36527
+Sítio Campo Comprido 5|o|1531|-8950|-36530
+Campo do Meio|o|3970|-25499|-49582
+Campo Alegre 1|o|1648|-8195|-35239
+Campo Alegre 2|o|1648|-8066|-35211
+Campo Alegre|o|3237|-22290|-44477
+Campo Novo 1|o|3304|-22311|-47308
+Campo Novo 2|o|3304|-22326|-47338
+Campo Grande|o|3164|-19001|-39736
+Campo Grande 2|o|3164|-18995|-39737
+Campo Grande 3|o|3164|-18992|-39737
+Campo Grande 4|o|3164|-18990|-39737
+Campos Vila 2|l|1781|-10962|-37357
+Campo do Muruci|o|174|-1049|-46687
+Campo do Meio|o|2604|-19602|-43507
+Campo Redondo|o|2626|-19997|-44607
+Campos Novos (Tira Sentido)|a|5188|-14836|-56811
+Campo Grande|o|3363|-23074|-45669
+Fazenda Campos|l|1838|-12418|-38785
+Sítio Campo do Meio|o|1064|-3638|-40931
+Campo Redondo 2|o|2201|-11685|-39046
+Campo Verde|o|2201|-11748|-38997
+Fazenda Campo Limpo|o|2201|-11606|-38997
+Campo Alegre|a|431|-6044|-48197
+Campo da Aviação|o|4975|-27787|-54446
+Campo Alegre 2|o|5416|-15283|-49137
+Campo Comprido|o|2196|-10358|-40122
+Campo Cumprido|o|2196|-10360|-40126
+Campos de Pilar|o|156|-1827|-54803
+Campo Frio|o|1900|-10487|-40476
+Campo de Fora|o|1900|-10381|-40327
+Campos Novos|o|533|-5555|-45966
+Campo Seco 2|o|1883|-14261|-41750
+Fazenda Campo Seco 1|o|1883|-14263|-41711
+Campo do Meio|o|4864|-29617|-51490
+Campo Comprido|o|1074|-3482|-41248
+Campo Redondo|o|1074|-3463|-41197
+Campo do Azeite|o|541|-3474|-44475
+Campo do Meio|o|541|-3488|-44305
+Campos Sales-1|o|3409|-22611|-47193
+Campos Sales-2|o|3409|-22608|-47173
+Campo Grande 2|o|1722|-10200|-36506
+Campo Grande 3|o|1722|-10205|-36516
+Campo Alegre|o|3649|-20695|-48812
+Campo do Meio|o|2153|-10723|-38395
+Campo Alegre|o|2177|-12407|-39227
+Campo Redondo|l|2703|-22307|-45353
+Campo Alegre|o|1860|-10628|-42946
+Campo Grande|o|1824|-11295|-37956
+Campo Redondo / Camocim|o|1051|-4133|-40876
+Campos Elísios|o|3195|-22379|-42251
+Campo Novo|o|3245|-21659|-41125
+Campos|o|2060|-13936|-41868
+Campos Novos|o|2060|-13872|-42013
+Fazenda Campos|o|2060|-13939|-41868
+Campo Limpo|o|1821|-10855|-37867
+Campo Grande|o|661|-3917|-43903
+Campos Verdes|o|4452|-28556|-48804
+Fazenda Campos|o|2189|-12492|-38522
+Campo Verde|o|1480|-8799|-35326
+Assentamento Campo Alegre|o|510|-6024|-44180
+Campo Dourado|l|803|-5373|-42831
+Campo Experiência|o|4078|-23114|-49947
+Campo Alegre|o|3246|-21594|-41676
+Campo de Aviação|o|2040|-9973|-38299
+Comunidade Campo Grande|o|86|-9048|-68444
+Campo Alegre|o|2693|-21703|-45843
+Campos|o|1005|-5629|-39570
+Campos I|o|1005|-5627|-39569
+Campo Alegre|o|2845|-20387|-45949
+Sítio Campos|o|1681|-9872|-36855
+Condomínio Campo Ville|o|4108|-23331|-52740
+Campo do Arroz|o|1903|-15616|-38991
+Campo do Governo|o|1763|-10428|-36970
+Campo Formoso|o|1321|-7009|-35907
+Campo Grande|o|2302|-20007|-43510
+Campo|o|1574|-7790|-35265
+Campos Novos|o|1059|-5489|-38024
+Campos|o|1013|-4816|-40540
+Assentamento Campo Alegre|o|1528|-8698|-38628
+Fazenda Campo Grande|o|1528|-8678|-38619
+Campo Comprido|o|488|-3974|-42896
+Campo do Carmo|o|467|-3575|-44751
+Campo Seco|o|2004|-14330|-39009
+Vila Campones|o|484|-4748|-46539
+Campos do Borba|o|1556|-7884|-35581
+Campo dos Bois|o|2946|-20009|-45222
+Campo Redondo|o|2357|-22746|-46211
+Campos de Cachoeira|o|181|-875|-48916
+Campo Novo I|o|948|-3839|-40243
+Campo Novo II|o|948|-3830|-40252
+Campos|o|1015|-4565|-38422
+Campo do Silva|o|2082|-11425|-40504
+Assentamento Campo Alegre|o|1826|-11440|-37678
+Bairro do Campo|o|3291|-23510|-48575
+Campo Novo|o|1717|-9661|-37548
+Campo do Aterrado|o|4180|-24525|-49978
+Campo Grande|o|2540|-16488|-43730
+Campo Agrícola|o|515|-5068|-44427
+Loteamento Campos|o|3332|-21908|-50709
+Campo Redondo|o|1975|-13427|-41227
+Condomínio Campo Grande|o|2622|-20322|-44932
+Sítio Campo Novo|o|1738|-8970|-35995
+Campo de Aviação|o|2614|-18084|-41684
+Bairro dos Campos|o|2676|-22019|-45450
+Campo Seco|o|2097|-13427|-39574
+Campo Alegre|o|3192|-21834|-42364
+Campo Alegre|o|164|-3752|-55483
+Campo Alegre 2|o|1561|-7853|-35339
+Sítio Campos|o|1301|-7356|-38439
+Sítio Campos Velhos|o|1301|-7496|-38488
+Campos|o|581|-6387|-43981
+Campo Grande|o|2029|-13713|-41244
+Campo do Meio|o|2691|-19736|-45526
+Sítio Campos|o|942|-4331|-40851
+Sítio Campos I|o|942|-4340|-40859
+Campo de Mãe Ana|o|602|-2507|-45262
+Campo de Sementes e Mudas|o|1307|-7115|-35070
+Campo Formoso|o|2207|-12106|-41899
+Campo Belo|o|2706|-20064|-44183
+Campo dos Bezerros|o|2230|-12094|-41184
+Fazenda Campo Formoso|o|1662|-9374|-36167
+Campo Grande|o|2361|-21916|-45435
+Fazenda Campo Novo|o|1671|-8901|-35655
+Campo do Areião|o|4539|-26769|-50352
+Campo Leal|o|3258|-22107|-42704
+Campo Leal 2|o|3258|-22118|-42709
+Campo Novo|o|1871|-11687|-38748
+Campo da Ema|o|1871|-11705|-38804
+Campo Largo|o|1839|-11469|-41641
+Campo Achado|o|550|-4090|-45004
+Campos|o|1983|-12703|-42130
+Campo do Gentio|o|2609|-20330|-44457
+Campo Grande|o|1978|-12975|-42411
+Campo de Dentro|o|953|-3971|-40771
+Campo de Dentro I|o|953|-3967|-40765
+Campo Alto|o|2559|-16381|-43153
+Campo do Queijo|o|1992|-12389|-39333
+Campo Formoso|o|1866|-11876|-41851
+Campo Verde|o|672|-5259|-42131
+Sítio Campo Sujo 1|o|1582|-8913|-36701
+Sítio Campo Sujo 2|o|1582|-8916|-36716
+Campo Alegre|o|2090|-13283|-41327
+Chácaras Campo Alegre|o|2964|-19997|-44770
+Campo Serrano|o|3810|-22656|-45598
+Campo das Flores|o|2366|-21077|-45829
+Fazenda do Campo|o|3198|-22135|-42550
+Campo do Meio|o|2438|-22477|-45782
+Campo do Meio|o|1997|-13450|-41150
+Campo Alegre|o|393|-7486|-48379
+Campos|o|516|-4081|-42994
+Campos do Vale|o|5082|-29675|-52641
+Campo do Meio|o|492|-3024|-43959
+Campos|o|2195|-14612|-42899
+Campo Limpo|o|2420|-17321|-42128
+Campo Alegre|l|3302|-22632|-44448
+Sítio Campo Verde|o|1358|-6590|-35018
+Campo Grande 1|o|1448|-7197|-35277
+Campo Grande III|o|1448|-7189|-35300
+Campo do Vasco|o|1448|-7184|-35265
+Sítio Campo Grande|o|1448|-7202|-35304
+Sítio Campo Grande I|o|1448|-7203|-35293
+Campo Grande|o|1914|-12008|-37954
+Campo Redondo|o|2644|-15979|-44358
+Sítio Campo Alegre|o|1324|-7640|-35847
+Campo Grande|o|1822|-10563|-37180
+Campo Formoso|o|2105|-12797|-41038
+Campo Redondo|o|2048|-13388|-41655
+Lagoa de Campo|o|1287|-7235|-37127
+Campo Alegre|o|2701|-19484|-44626
+Campo Grande|o|3250|-21411|-41978
+Bairro do Campo|o|3681|-22761|-46393
+Campo Belo|o|3015|-22524|-46233
+Campo Limpo|o|2509|-17247|-43884
+Campos Gerais|o|2689|-16150|-44670
+Sítio Campos|o|911|-6683|-38815
+Sítio Campos Cigano|o|911|-6683|-38830
+Sítio Campos I|o|911|-6678|-38813
+Sítio Campos Parnaíba|o|911|-6678|-38819
+Campo Alegre|o|2325|-19781|-43436
+Campo Alegre II|o|2325|-19782|-43428
+Campo de Emas|o|1300|-7393|-36078
+Comunidade Campo Limpo|o|5182|-15142|-56341
+Campo Novo|o|4840|-27610|-53049
+Campos dos Raposos|o|2461|-22650|-45970
+Campo de Avião|o|1940|-13431|-39837
+Campo de Santo Antônio|o|3045|-19721|-43729
+Campos|o|2822|-19638|-44595
+Campo Alegre|o|878|-7852|-42571
+Campo dos Paulinos|o|2658|-16923|-42631
+Campo Comunitário|o|1768|-10369|-37202
+Campo Novo|o|1768|-10363|-37202
+Campo Limpo|o|5373|-13700|-48468
+Bairro dos Campos|o|3347|-24364|-49223
+Campo Verde|o|2537|-19559|-44452
+Campo Alegre|o|2869|-19295|-45675
+Campo Belo|o|2418|-21681|-43179
+Campo Alegre|o|2670|-16957|-44612
+Campo Redondo - Gavião|o|5447|-16440|-51388
+Campo Alegre|o|2747|-18682|-44619
+Campo Alegre|o|4933|-27628|-54631
+Sítio do Campo do Velho|o|1306|-7702|-36608
+Campo Belo|o|2870|-20723|-43897

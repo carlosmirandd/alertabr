@@ -1,0 +1,24 @@
+Canindezinho|b|949|-3813|-38603|37113
+Canivete|b|3139|-19318|-40078|7030
+Canindezinho|b|924|-4351|-39329|2307
+Canisianas|b|4064|-25462|-50634|2231
+Canivete|b|4329|-28938|-49386|619
+Canindezinho|d|1073|-6712|-39134
+Canindezinho|d|1013|-4769|-40510
+Canindezinho|d|964|-4962|-38529
+Canindezinho|d|1037|-5788|-38230
+Nova Canindé|p|174|-1369|-46853
+Vila do Canindé|p|1031|-4050|-38276
+Canindé|i|239|-2556|-46503
+Caninana|q|488|-3842|-42830
+Caninha|n|904|-4388|-38838
+Canical|q|494|-3379|-45068
+Canimarú|i|75|-3402|-68230
+Canimarã|n|75|-3402|-68230
+Canindé|i|5190|-8139|-58289
+Bairro Canindé|n|3300|-20170|-47839
+Caninana|o|941|-7016|-39544
+Caninhas|o|904|-4396|-38833
+Caninana|o|1009|-3250|-40072
+Sítio Canivete|o|1738|-8954|-36083
+Canivete|o|1753|-10311|-37121

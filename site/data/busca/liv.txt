@@ -1,0 +1,53 @@
+Livramento|b|1648|-8122|-35303|9845
+Livramento|b|264|-2443|-54700|5378
+Livramento|b|135|-3127|-58148|2966
+Parque Livia|b|4753|-27635|-52241|839
+Livramento|b|882|-5089|-42756|339
+Livramento do Tiúma|d|1636|-7517|-35378
+Livramento|d|972|-4702|-40810
+Livramento|d|1608|-8261|-40730
+Comunidade do Livramento|p|111|-3028|-60179
+Livramento|i|111|-3030|-60182
+Livramento|p|508|-4670|-44082
+Vila Livramento|p|195|-774|-47821
+Livramento|p|218|-661|-47684
+Livramento|p|500|-1310|-45946
+Livramento|q|5316|-15639|-56109
+Livramento|p|257|-1257|-48269
+Livramento|p|619|-4878|-44465
+Livramento|p|4589|-28941|-49655
+Livramento|p|485|-4345|-44989
+Livramento|p|896|-3599|-40515
+Livramento|q|182|-2293|-49641
+Livramento I|i|114|-3647|-57067
+Livramento II|i|114|-3675|-57085
+Livramento|p|299|883|-50700
+Livramento|q|2075|-12724|-38940
+Livramento|n|200|-2027|-46913
+do Livramento|i|137|3314|-61091
+Livramento|n|1646|-7880|-35918
+Livramento|n|591|-4350|-44375
+Livramento|i|164|-3800|-56814
+Sítio Livramento|q|1640|-7829|-38106
+Livramento|q|1082|-5617|-36484
+Fazenda Livramento|q|1082|-5617|-36484
+Livramento|i|647|-1926|-44968
+Sítio Livramento|q|1431|-7787|-38076
+Livramento|o|303|1032|-50067
+Livramento|l|3847|-22559|-46590
+Livramento|o|1602|-8197|-39257
+Livramento|o|1052|-3702|-38961
+Livramento|o|1492|-8173|-36387
+Livramento|o|1005|-5584|-39819
+Comunidade Livramento 1|o|118|-5754|-60570
+Comunidade Livramento 2|o|118|-5295|-60671
+Livramento|o|1250|-6822|-38413
+Livramento|o|523|-5486|-43867
+Fazenda Livramento|o|1671|-8908|-35790
+Sítio Livramento|o|1457|-7269|-37302
+Livramento|o|1720|-9273|-35504
+Assentamento Livramento|o|743|-5968|-42340
+Livramento I|o|896|-3594|-40519
+Livramento II|o|896|-3603|-40510
+Fazenda Livramento|o|1731|-9256|-36468
+Sítio Livramento|o|891|-7323|-39047

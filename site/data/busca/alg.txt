@@ -1,0 +1,57 @@
+Algodoal|b|151|-1733|-48890|13272
+Algodoal|b|3700|-22695|-47668|6588
+Algodões|d|1624|-8316|-37351
+Algodões|d|2144|-10684|-39053
+Algodões|d|1038|-6051|-40745
+Algodão|d|1982|-13931|-39626
+Algodões|p|1900|-10678|-40601
+Lagoa de Algodão|p|1883|-14135|-41673
+Algodãozinho|p|1716|-9435|-36696
+Algodoalzinho|p|195|-721|-47949
+Algodões|p|2168|-11297|-39810
+Algodão|p|1681|-9930|-36848
+Algodões|p|2206|-9485|-40967
+Algodões Novos|p|2206|-9508|-40957
+Algodoal|p|217|-592|-47586
+Lagoa do Algodão|p|1674|-9628|-36716
+Algodões|p|2076|-14074|-38959
+Algodões|p|1633|-7899|-36184
+Algodão|q|4916|-31382|-52485
+Algodão|p|1749|-9932|-36847
+Algodão do Manso|p|1529|-7935|-35848
+Algodão|i|5240|-11522|-59503
+Algodões|n|1639|-7786|-40281
+Algodões|q|2046|-10974|-41807
+Algodões|i|1507|-8433|-38727
+Lagoa do Algodão|q|1668|-9461|-37427
+Lagoa do Algodão 4|q|1668|-9467|-37436
+Lagoa do Algodão 2|q|1668|-9467|-37421
+Lagoa do Algodão 3|q|1668|-9472|-37418
+Algodoalzinho|q|215|-751|-47638
+Algodões|q|746|-9454|-42672
+Algodão|o|2857|-22350|-45934
+Algodões 2|l|1633|-7884|-36179
+Algodões I|o|2641|-15880|-43319
+Algodãozinho 2|o|1716|-9428|-36703
+Lagoa do Algodão|o|1716|-9427|-36693
+Algodões|o|1578|-7908|-40122
+Algodoeiro|o|1795|-10124|-37601
+Algodões|o|2064|-13221|-42587
+Fazenda Algodão|o|1951|-12178|-37961
+Sítio Algodões|o|986|-7656|-39136
+Algodoes Novo|o|2206|-9492|-40986
+Algodoes Velho|o|2206|-9536|-40966
+Algodão|o|1633|-7897|-36178
+Fazenda Algaroba|o|2111|-12248|-42771
+Algodões|o|1830|-10517|-38105
+Fazenda Algodão|o|2121|-11881|-39617
+Algodões|o|1939|-11993|-44239
+Algodões|o|1947|-13851|-41729
+Algodões|o|896|-3590|-40516
+Algodões II|o|896|-3589|-40513
+Algodões III|o|896|-3581|-40513
+Algodoeiro|o|1690|-9951|-36049
+Algodão|o|1794|-10310|-37407
+Algodões|o|802|-7050|-42695
+Algodão|o|1820|-10309|-37405
+Sítio do Algodão|o|2594|-21408|-44968

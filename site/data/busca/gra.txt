@@ -1,0 +1,514 @@
+Granja Lisboa|b|949|-3788|-38619|63420
+Grajaú|b|3242|-22929|-43270|32816
+Gramame|b|1337|-7205|-34878|64890
+Fazenda Grande do Retiro|b|2162|-12943|-38480|41056
+Granja Portugal|b|949|-3782|-38600|36619
+Gramacho|b|3199|-22754|-43277|49207
+Fazenda Grande II|b|2162|-12895|-38398|17158
+Graças|b|1596|-8046|-34900|19694
+Graça|b|2162|-12999|-38522|14996
+Fazenda Grande I|b|2162|-12893|-38404|11167
+Granja Werneck|b|2309|-19814|-43914|10460
+Grageru|b|1754|-10941|-37063|15721
+Granada|b|3067|-18947|-48244|13835
+Fazenda Grande III|b|2162|-12904|-38395|8749
+Gradim|b|3247|-22827|-43088|11870
+Fazenda Grande IV|b|2162|-12910|-38393|7921
+Grama|b|3224|-22699|-43428|10506
+Gralha Azul|b|4020|-25675|-49307|18362
+Fazenda Grande|b|3560|-23164|-46978|12837
+Granja de Freitas|b|2309|-19909|-43884|6780
+Grande Cervezão|b|3759|-22371|-47574|15766
+Nova Granada|b|2309|-19942|-43969|6628
+Grajaú|b|2309|-19939|-43965|6181
+Praia Grande|b|2162|-12873|-38476|5780
+Grande Horizonte|b|3066|-19739|-47969|11341
+das Graças|b|3183|-22759|-43395|9787
+Lagoa Grande|b|1957|-12248|-38940|8738
+Graça|b|2309|-19900|-43931|4866
+de Gravatá|b|4479|-26833|-48635|14276
+Granbery|b|2663|-21768|-43344|7714
+Grã-Duquesa|b|2558|-18847|-41957|8328
+Senhora das Graças|b|2315|-19941|-44192|6964
+Parque Fazenda Grande|b|3191|-21778|-41313|6372
+Grajaú|b|2663|-21748|-43344|5760
+Granjas Rurais Presidente Vargas|b|2162|-12921|-38460|2951
+Granja Verde|b|2315|-19932|-44103|5169
+Jardim Gramado|b|5219|-15640|-56058|4132
+Gramadão|b|3560|-23196|-46925|4755
+Graúna|b|3113|-20304|-40385|4941
+Granjas Bethânia|b|2663|-21712|-43363|3940
+Grande Terceiro|b|5219|-15628|-56082|3446
+Grande Vitória|b|3174|-20290|-40341|4180
+Grande Rio|b|3203|-22725|-42930|4695
+Grand Ville|b|3067|-18904|-48219|2996
+das Graças|b|3990|-25339|-49172|4449
+Jardim Praia Grande|b|3615|-24101|-46674|6079
+Graminha|b|2663|-21796|-43316|2663
+Granja Marileusa|b|3067|-18866|-48242|2366
+Residencial Gramado|b|3067|-18874|-48291|2294
+Morro Grande|b|3368|-23378|-46695|4578
+Jardim Gramado|b|5172|-19380|-54584|5776
+Residencial Gramado|b|2804|-18617|-46500|2676
+Granjas Cabuçu|b|3203|-22796|-42914|2351
+Granja dos Cavaleiros|b|3211|-22395|-41819|2242
+Gravatá|b|4501|-26818|-48621|4202
+Granja Guarani|b|3260|-22450|-42992|2419
+Granjas Vaga-Lume|b|2600|-19424|-42552|1992
+das Graças|b|2626|-20070|-44583|2547
+Parque Granjeiro|b|941|-7252|-39419|2292
+Lagoa Grande|b|2804|-18601|-46519|1940
+Granja Florestal|b|3260|-22378|-42975|1807
+Jardim Grapiúna|b|2003|-14794|-39287|1652
+Morro Grande da Boa Vista|b|3353|-23022|-46465|1555
+Parque Gramado|b|3113|-20357|-40388|1182
+Praia Grande|b|169|-1148|-48466|712
+Grão-Pará|b|3048|-17855|-41507|1553
+Gramadinho|b|5033|-28729|-51925|3083
+Granja Spinelli|b|3223|-22281|-42560|930
+da Praia Grande|b|4553|-26310|-48559|1306
+Gravatá|b|3255|-22932|-42507|1076
+Morro Grande|b|4553|-26278|-48634|1259
+Granjeiro|b|941|-7271|-39441|903
+Morro Grande|b|4451|-27836|-50330|791
+Gralha Azul|b|4168|-26273|-52678|934
+Granjas Mirassol|b|3203|-22834|-42771|678
+das Granjas|b|3209|-22671|-43627|895
+Morro Grande|b|3479|-23327|-46383|335
+Morro Grande|b|3353|-22988|-46411|663
+Grande|b|4611|-29795|-55813|906
+Praia Grande|b|3888|-23469|-45069|774
+Gramado|b|3434|-23647|-46838|522
+Granja União|b|4773|-29024|-51190|1084
+Jardim Gramado|b|3870|-23409|-47828|632
+Morro Grande|b|2398|-18999|-46327|969
+Gragoatá|b|3222|-22904|-43133|250
+Graziela|b|4477|-28669|-49239|742
+Morro Grande|b|3990|-25240|-49242|247
+Graças|b|2762|-19770|-43028|539
+Graciano Argemi|b|4959|-30252|-54945|377
+Praia Grande|b|3499|-23859|-45412|375
+Morro Grande|b|3870|-23339|-47847|239
+Granja Nossa Senhora Aparecida|b|3434|-23655|-46835|180
+Jardim Novo Granito|b|1534|-7715|-39617|587
+Grapia|b|4926|-27339|-53055|512
+Granada|b|3187|-22604|-42722|274
+Granville I|b|3393|-21159|-48983|214
+Praia Grande|b|3175|-23017|-44341|118
+Gramado|b|4804|-28622|-52519|351
+Grama|b|2720|-19227|-45983|343
+Praia Grande|b|2762|-19777|-43065|142
+Praia Grande do Bonete (Praia Deserto)|b|3888|-23538|-45177|35
+Grataú|b|3175|-22953|-44435|7
+Grajaú|d|3829|-23735|-46691
+Grande Garcia|d|4347|-26964|-49060
+Gramadinho|d|3522|-23770|-48132
+Morro Grande|d|3177|-22814|-42356
+Graça Aranha|d|3115|-19317|-40598
+Graciosa|d|4166|-23084|-52607
+Lagoa Grande|d|1045|-4687|-38215
+Lagoa Grande|d|1007|-5170|-38602
+Lagoa Grande|d|899|-3242|-39732
+Gramínea|d|2271|-22169|-46626
+Nova Graça|d|972|-4533|-40872
+Sítio Grande|d|2178|-12758|-45948
+Gramadão|d|3828|-23849|-48184
+Lagoa Grande|d|1907|-15308|-41398
+Gravatá do Ibiapina|d|1633|-7857|-36090
+Lagoa Grande|d|914|-4325|-38670
+Lagoa Grande de Minas Novas|d|2726|-17415|-42532
+Gramal|d|4992|-30586|-51948
+Praia Grande|d|3122|-20038|-40191
+Lagoa Grande|d|1977|-11611|-42108
+Granada|d|2246|-20168|-42391
+Morro Grande|d|4538|-28670|-49105
+Granja Getúlio Vargas|d|4899|-30333|-50403
+Vila da Grama|d|3261|-22183|-42108
+Gramado São Pedro|d|4775|-29069|-52395
+Granjas do Norte|d|2420|-17267|-42189
+Graçópolis|d|2590|-19618|-42036
+Grápia|d|4496|-26673|-53687
+Morro Grande|d|4871|-28535|-51232
+Praia Grande|p|5316|-15751|-56142
+Granja Itamarati/Portinho|p|3260|-22361|-42879
+Granja Mafra|p|3260|-22309|-42914
+Bairro Morro Grande|p|3304|-22378|-47243
+Comunidade Grande Betel|p|102|-3077|-58654
+Gravatá|p|1784|-10945|-37478
+Grapuama|p|3105|-19856|-40303
+Gravatá|p|1483|-8208|-36333
+Lagoa Grande|p|1103|-5637|-35386
+Vila de Graça|p|940|-5293|-40719
+Gracismões|p|1045|-4993|-37940
+Gracismões II|p|1045|-4985|-37946
+Sítio Grande|p|966|-6430|-39049
+Gravatá|p|1396|-7381|-35939
+Gravatá de Queimadas|p|1396|-7388|-35979
+Sítio Gravatá de Queimadas|p|1396|-7374|-35941
+Grajaú|p|621|-2730|-44851
+Graúna|p|3227|-23139|-44726
+Granjas Fazenda Fortaleza|n|2663|-21790|-43266
+Fazenda Grande Minas - Marabá|p|2639|-15317|-43342
+Lagoa Grande|p|1681|-9861|-36786
+Lagoa Grande Jatobá|p|1681|-9759|-36750
+Lagoa Grande das Paulinas|p|1681|-9773|-36825
+Gravatá|p|1781|-10948|-37468
+Do Gravatá|p|1991|-11916|-38211
+Lagoa Grande|p|3041|-15821|-42181
+Gravatá|p|2096|-12630|-39028
+Gravatá|p|197|-5950|-49156
+Lagoa Grande|p|466|-5165|-46008
+Grande Esperança|p|175|-3357|-52631
+Comunidade Santa Graça|p|85|-3040|-57736
+Morro Grande|p|2056|-11413|-41936
+Lagoa Grande dos Basílios 2|p|1683|-9616|-36674
+Gravatá-Açu|p|1519|-8591|-35934
+Lagoa Grande|p|1749|-9824|-37014
+Granjas Rurais Reunidas São Judas Tadeu|n|3871|-23049|-45525
+Vila das Graças|p|2063|-15743|-40407
+Gravatá|p|1200|-6280|-35456
+Lagoa Grande|p|1684|-10237|-36695
+Granjeiro|p|1738|-9029|-36058
+Praia Grande|p|496|-1311|-45430
+Parque da Grama|n|3502|-23180|-47166
+Lagoa Grande|p|1747|-9598|-36539
+Nova Grama|n|3813|-21611|-47835
+Lagoa Grande|p|2184|-11057|-41654
+Lagoa Grande|p|1044|-4181|-40636
+Lagoa Grande Jatobá|p|1694|-9760|-36745
+Gravatá|p|1250|-6924|-38407
+Grama II|p|1893|-11818|-41548
+Sítio Gravatá|p|1685|-9285|-37696
+Gravata|i|1990|-14981|-39029
+Graminha|p|3200|-22522|-43624
+Graminha - Estrada Imperial|p|3200|-22533|-43621
+Graminha|p|2249|-18232|-42265
+Lagoa Grande|p|733|-8748|-43947
+Gravatá dos Gomes|p|1591|-8254|-36634
+Lagoa Grande|p|718|-9370|-43292
+Gravatá|p|1366|-6994|-35477
+Alto Grande|p|1324|-7523|-35841
+Gravatá|p|1344|-6627|-35354
+Jardim Gramado de Mairiporã|n|3587|-23293|-46551
+Praia Grande do Bonete|n|3888|-23537|-45178
+Graciosa|q|2231|-13479|-39090
+Lagoa Grande|i|475|-5665|-45446
+Lagoa Grande II|i|475|-5663|-45450
+Graciosa|i|1041|-5193|-39363
+Centro do Graça|p|641|-5097|-45156
+Morro Grande|n|3492|-23697|-47135
+Lagoa Grande|q|2641|-15714|-43334
+Lagoa Grande|n|3435|-23856|-46796
+Lagoa Grande|q|1874|-13277|-43405
+Gravatá do Frazão|i|1588|-8328|-36895
+Morro Grande|a|3199|-22627|-43350
+Gramado|n|3720|-23324|-47430
+Graciliano|i|125|-126|-67090
+Gravatá|l|5569|-15845|-48216
+Granjas Urupês|n|3790|-23391|-46267
+Morro Grande|n|3790|-23316|-46189
+Bairro Graminha|n|3786|-22941|-49652
+Gramado dos Leite|p|4417|-27063|-51397
+Graúna|q|3132|-21030|-40913
+Graças a Deus|i|9|-11086|-65154
+Gramado Golf Club|n|4788|-29338|-50901
+Lagoa Grande|q|872|-9276|-42735
+Alto Grande|q|637|-3945|-44363
+Gravatá|p|1800|-10591|-37674
+Granja|q|82|-2902|-57094
+Condomínio Granja Virgínia|n|3474|-23474|-46030
+Granja Itaúna (Vila Benfica)|n|3208|-22464|-44598
+Fazenda Gravata|i|1528|-8805|-38517
+Fazenda Grande|q|1985|-12176|-43219
+Lagoa Grande|q|2769|-17245|-42081
+Praia das Graças|n|3516|-23308|-49016
+Gravatá|q|2726|-17216|-42592
+Morro Grande|i|445|-6107|-47536
+Graça|q|563|-3036|-45081
+Grande Lago Urubupungá|n|3392|-20732|-51598
+Gravatá|q|1958|-10740|-40134
+Graciosa|q|2212|-13483|-39090
+Graúna - Figueiras|n|3280|-23493|-47298
+Gramiar|q|1877|-11973|-41357
+Lagoa Grande|q|2228|-14746|-42834
+Granja Avifran|o|5569|-15689|-47784
+Granja Corujas|o|5569|-15815|-48198
+Granja Sinhá Cristina|o|5569|-15701|-47606
+Bairro da Grama|n|3771|-23528|-45876
+Condomínio Gran Reserva|n|2545|-20193|-49100
+Fazenda Lagoa Grande|i|1572|-8246|-38734
+Graça de Deus|q|569|-1952|-44723
+Lagoa Grande|q|2148|-11444|-39329
+Sítio Grande Vitoria|i|123|-509|-65023
+Grama / Maanain|n|3200|-22531|-43674
+Lagoa Grande|i|1859|-10632|-38602
+Centro Grande|q|468|-2874|-44103
+Gravatá|q|3090|-16810|-42295
+Granjeamento Humaitá|l|2663|-21789|-43508
+Fazenda Grande|q|2095|-11878|-43328
+Lagoa Grande 2|q|603|-3371|-43953
+Lagoa Grande|q|603|-3392|-43943
+Alto Grande|q|2817|-15541|-44364
+Gramado Verde|i|4956|-27697|-52834
+Vila Gracilândia|n|2401|-19681|-50891
+Lagoa Grande|i|1354|-6766|-35026
+Gravatá|q|2420|-17123|-42565
+Gravatá Quebra Bateia|q|2420|-17097|-42540
+Gravatá|q|1635|-8164|-39309
+Grama|n|3017|-20942|-43064
+Lagoa Grande|q|1822|-10637|-37111
+Condomínio Gran Royalle|n|2440|-19650|-43997
+Morro Grande|i|370|-8718|-47327
+Lagoa Grande|q|841|-7205|-41749
+Lagoa Grande|q|2646|-17233|-42088
+Condomínio Praia Grande|n|5407|-16029|-51213
+Gramadinhos|q|4307|-24507|-49324
+Gramadinho|q|4307|-24534|-49378
+Morro Grande|n|332|-7852|-47543
+Lagoa Grande|i|5254|-14403|-52141
+Gramado|n|3741|-23295|-45499
+Vila das Graças|n|3741|-23260|-45529
+Praia Grande|q|3510|-24668|-48654
+Lagoa da Graça|n|3766|-20148|-51005
+Granja F - Miraporanga|o|3067|-18993|-48535
+Morro Grande|o|3191|-21759|-41444
+Gramado dos Loureiros / Bananeira|i|4789|-27399|-52914
+Comunidade Praia Grande|o|5316|-15745|-56140
+Granjas do Pontal|o|2558|-18799|-42047
+Lagoa Grande|l|893|-3013|-40132
+Granja Baylão|o|5520|-17569|-51293
+Granja Cruvinel|o|5520|-17537|-50756
+Granja Córrego Canavial|o|5520|-17873|-50778
+Granja Fetz|o|5520|-18297|-51084
+Granja Jair Vivan|o|5520|-17607|-50861
+Granja Maiali|o|5520|-17986|-50923
+Granja Monte Verde|o|5520|-17848|-50994
+Granja Paraíso|o|5520|-17516|-50771
+Granja Plinio Piva|o|5520|-17776|-51052
+Granja Santa Cândida|o|5520|-17831|-51117
+Granja Santa Fé|o|5520|-17922|-50972
+Granja Seis Corações|o|5520|-18284|-51093
+Granja Setemangas|o|5520|-18008|-51188
+Granja São Germano|o|5520|-17926|-50999
+Granja São Rafael|o|5520|-18183|-50987
+Alto Grande|a|1255|-6497|-35732
+Fazenda Gransafra|o|5457|-16530|-47953
+Fazenda Morro Grande|o|3112|-20778|-41138
+Granja Freitas|o|653|-5039|-42929
+Lagoa Grande|o|3933|-25694|-49467
+Fazenda Grande|o|2857|-22323|-45944
+Praia Grande|l|3214|-22946|-43907
+Vila Praia Grande|o|4164|-25552|-48300
+Gramadinhos|o|3970|-25148|-49674
+Lagoa Grande|o|978|-3246|-39722
+Lagoa Grande|o|2120|-9656|-38313
+Residencial Grand Ville|o|2802|-20727|-46550
+Gravatá|o|1817|-11006|-37271
+Fazenda Grande|o|1784|-10940|-37630
+Núcleo Granja Bretanha|u|4827|-32504|-53071
+Lagoa Grande I|l|904|-4516|-38660
+Lagoa Grande II|l|904|-4521|-38668
+Granja Real Bom Retiro|o|4168|-26112|-52661
+Bairro Gramado Acima|l|3296|-24469|-48925
+Lagoa Grande|o|3523|-23846|-48799
+Lagoa Grande dos Basílios|l|1683|-9616|-36670
+Sítio Graça 1|o|1477|-7682|-40368
+Sítio Graça 2|o|1477|-7689|-40366
+Lagoa Grande|o|2201|-11646|-38905
+Grama|o|3262|-22082|-43039
+Sítio Gravier|o|903|-4799|-37362
+Lagoa Grande|o|2196|-10425|-40192
+Gravatá|o|1900|-10326|-40477
+Gravataçu|o|1716|-9357|-36609
+Lagoa Grande I|o|893|-3029|-40124
+Lagoa Grande II|o|893|-3015|-40127
+Grama I|l|1893|-11816|-41573
+Gravatá|o|1770|-11253|-37335
+Granja Morangos Sabor da Terra|o|5080|-28533|-50979
+Lagoa Grande|o|922|-2894|-40658
+Lagoa Grande I|o|922|-2907|-40654
+Lagoa Grande II|o|922|-2907|-40654
+Lagoa Grande|o|1943|-12672|-39160
+Morro Grande|o|541|-3384|-44512
+Povoado Morro Grande|o|541|-3380|-44519
+Morro Grande|o|2851|-20443|-42976
+Granja Eremita|u|271|-1122|-47751
+Gravatá|o|1494|-8710|-37226
+Gravatá|o|1824|-11113|-37929
+Gravatá 1|o|1396|-7375|-35934
+Sítio Gravatá|o|1396|-7388|-35987
+Sítio Gravatá 1|o|1396|-7392|-35975
+Sítio Gravatá de Queimadas 2|o|1396|-7366|-35934
+Sítio Gravatá dos Trigueiros|o|1396|-7369|-35958
+Sítio Gravatá dos Trigueiros 1|o|1396|-7371|-35951
+Gravatá|o|1613|-8556|-36430
+Gravatá|o|2220|-10817|-38763
+Alto Grande|o|1852|-11081|-39162
+Alto Grande (da Serra dos Bois)|o|1852|-11081|-39162
+Condomínio Residencial Gran Royalle|o|2930|-19440|-42500
+Lagoa Grande|o|2321|-17545|-43949
+Alto da Graça|o|686|-4195|-42618
+Fazenda Lagoa Grande|o|2086|-10447|-39554
+Gravatá|o|1636|-7539|-35334
+Alto Grande|o|2243|-10940|-42815
+Graciosa|o|774|-4603|-42567
+Lagoa Grande|o|1821|-10711|-37890
+Morro Grande|o|4981|-29936|-50499
+Morro Grande|o|661|-3536|-43946
+Gravatá|o|1795|-10145|-37403
+Lagoa Grande|o|1795|-10151|-37527
+Lagoa Grande|o|2064|-12907|-42628
+Lagoa Grande|o|510|-6039|-44086
+Graminha|o|3246|-21628|-41800
+Sítio Gralhado|o|1073|-6819|-39192
+Sítio Gralhado I|o|1073|-6818|-39194
+Lagoa Grande|o|1029|-3899|-39288
+Lagoa Grande I|o|1029|-3904|-39288
+Lagoa Grande do Lau|o|1908|-10738|-39536
+Granja Dona Oscila|o|5526|-17686|-50565
+Lagoa Grande|o|2040|-10128|-38298
+Fazenda Gravatá 2|o|1748|-9987|-36319
+Lagoa Grande|o|2125|-9725|-43606
+Granja Angico|o|4819|-29274|-56495
+Granja Chapadão|o|4819|-29301|-56562
+Grapiuna|o|1944|-8973|-39896
+Fazenda Gravata|o|1991|-11907|-38386
+Lagoa Grande|o|1991|-11930|-38360
+Sítio Lagoa Grande de Cima|o|1365|-7963|-37040
+Lagoa Grande|o|564|-5342|-43548
+Lagoa Grande II|o|564|-5340|-43544
+Grandeza|o|1899|-9644|-43391
+Lagoa Grande|o|665|-4398|-45501
+Gravata de Cima|o|2096|-12623|-39022
+Granja Ikeda|o|3740|-22261|-50843
+Granja Yabuta I|o|3740|-22192|-50939
+Granja Yabuta II|o|3740|-22164|-50936
+Gravatá|o|1345|-7140|-35869
+Lagoa do Gravatá|o|1345|-7135|-35872
+Lagoa Grande|o|1804|-9968|-37642
+Lagoa Grande do Matias|o|1804|-9962|-37653
+Morro Grande|o|3371|-24693|-48162
+Lagoa Grande|o|988|-2850|-40491
+Lagoa Grande I|o|988|-2851|-40496
+Lagoa Grande|o|1806|-10040|-37427
+Lagoa Grande|o|2206|-9511|-40775
+Granja Guaraves|o|884|-7230|-44464
+Lagoa Grande|o|904|-4508|-38668
+Gramado|o|4887|-28778|-51654
+Lagoa Grande|o|2144|-10740|-39022
+Alto Grande|o|1674|-9595|-36775
+Fazenda Gravatá|o|1708|-9320|-35972
+Lagoa Grande|o|1060|-4793|-40321
+Lagoa Grande I|o|1060|-4787|-40322
+Lagoa Grande|o|2082|-11544|-40651
+Granja Santa Lúcia|o|5356|-18124|-50035
+Lagoa Grande|o|1615|-8821|-36370
+Lagoa Grande do Sertão|o|1683|-9515|-36804
+Núcleo da Granja Mizumoto|u|3429|-22534|-50294
+Alto Grande|o|3236|-22131|-41555
+Alto Grande 2|o|3236|-22121|-41520
+Morro Grande|o|3251|-22191|-42927
+Morro Grande|o|2577|-19341|-46675
+Assentamento Lagoa Grande|o|861|-8345|-42312
+Grajaú|o|861|-8340|-42065
+Gravie|o|2216|-11454|-38860
+Morro Grande|o|4955|-29617|-50524
+Grama|o|2111|-12180|-42715
+Grama|o|2116|-13568|-42253
+Lagoa Grande|o|1764|-10205|-37730
+Lagoa Grande|o|906|-7188|-40217
+Lagoa Grande I|o|906|-7186|-40219
+Fazenda Grande Lago|o|5454|-15424|-51535
+Morro Grande|o|4136|-25505|-48763
+Morro Grande|o|3630|-23280|-46418
+Sítio Gravatá|o|1250|-6930|-38420
+Sítio Grajaú|o|947|-6957|-39563
+Morro Grande|o|595|-3860|-44250
+Grama|o|2363|-19324|-49960
+Morro Grande|o|565|-3659|-44609
+Bairro da Grama|o|3667|-23461|-45620
+Granja Rica Lídice|o|3239|-22856|-44200
+Granja|o|602|-2612|-45323
+Granja Coronel Pedro Osório|o|4631|-32009|-52653
+Granja Solidão|o|4631|-32424|-52942
+Bairro Gracianada|o|3467|-24192|-48577
+Gravatá de Piabas|o|1253|-6773|-35386
+Morro Grande|o|3825|-23817|-46890
+Sítio Gravatá|o|1782|-10479|-36940
+Morro Grande|o|3546|-24634|-48061
+Grampara|o|1928|-12893|-39307
+Morro Grande|o|3984|-24887|-49184
+Gravatá|o|2268|-20154|-43059
+Granja Faria|o|5538|-14731|-47569
+Fazenda Gravatá|o|1667|-9387|-36066
+Grama|o|1983|-12582|-42062
+Gravatá Açu|o|1335|-6575|-35351
+Sítio Gravatá|o|1357|-7162|-35807
+Gramados|o|4175|-26083|-49425
+Vila Gramado|o|5041|-29358|-52984
+Fazenda Grande|o|1555|-9289|-38233
+Lagoa Grande|o|898|-5413|-38334
+Lagoa Grande I|o|898|-5412|-38346
+Gravatá|o|2529|-18744|-45006
+Graipu|o|2903|-18680|-43007
+Graipu dos Brancos|o|2903|-18691|-43021
+Graipu dos Pinheiros|o|2903|-18702|-43034
+Grama|o|2225|-11284|-42065
+Lagoa Grande|o|2155|-13910|-41522
+Gravatazinho|o|1727|-9256|-37204
+Graminha Km-8|o|3200|-22530|-43626
+Gravatá|o|1799|-10471|-36649
+Lagoa Grande|o|2208|-12367|-44263
+Gravina|o|2843|-21232|-43056
+Granja|o|5365|-18420|-51157
+Condomínio Gran Rio|o|2846|-20157|-48667
+Lagoa Grande|o|905|-4766|-40789
+Lagoa Grande|o|1891|-14331|-40843
+Gravatá|o|1816|-10800|-37002
+Granja São João|o|2479|-19937|-47811
+Lagoa Grande|o|1847|-10602|-40420
+Granja Celeste|o|3072|-20327|-42790
+Morro Grande do Anhumas|o|3898|-22828|-46416
+Granja S do Vitalino|o|5501|-17149|-50749
+Granja Sadia|o|4431|-26958|-51895
+Fazenda Lagoa Grande|o|2193|-11036|-40394
+Lagoa Grande|o|2193|-11036|-40394
+Lagoa Grande|o|1912|-14508|-41150
+Gramado dos Rosas|o|4414|-27089|-52825
+Morro Grande|o|2286|-19957|-45190
+Sítio Gravatá|o|1490|-8968|-36498
+Grama dos Cordeiros|o|2833|-20482|-45845
+Granada 1|o|753|-7064|-41140
+Sítio Gravatá|o|1344|-6619|-35349
+Gravatazeiro|o|2048|-13411|-41651
+Morro Grande I|o|704|-5348|-41066
+Lagoa Grande|o|2451|-19117|-44198
+Gramado|o|2412|-17325|-41428
+Lagoa Grande|o|1426|-6982|-38097
+Sítio Gravata|o|1414|-7305|-38030
+Lagoa Grande|o|3015|-22601|-46177
+Morro Grande|o|3035|-22110|-45863
+Lagoa Grande dos Holandas|o|879|-7056|-41398
+Lagoa Grande|o|1410|-6702|-38616
+Grã-Bretanha|o|641|-5023|-45209
+Graminha|o|3020|-20833|-43319
+Lagoa Grande|o|791|-7431|-41144
+Gravatá|o|1689|-9648|-37049
+Grama de Divinésia|o|2486|-20955|-43054
+Lagoa Grande|o|850|-9074|-42941
+Grão-Mogol|o|3045|-19651|-43712
+Gravatá|o|1712|-10037|-36754
+Morro Grande|o|2354|-20804|-42817
+Grama|o|2653|-19270|-42701
+Granja Carlucci|o|4198|-24343|-53079
+Gravatá|o|1761|-10174|-36971
+Bairro Graminha|o|3367|-21966|-51204
+Bairro Gramadinho|o|3347|-24302|-49172
+Gramado Sarandi|o|4417|-27105|-51367
+Gramado|o|4754|-28480|-52520
+Granja Amaral|o|5342|-18267|-51153
+Granja Naro 2|o|5342|-18199|-51193
+Fazenda Gravia|o|5550|-14850|-46604
+Gravatá de Baixo|o|1800|-10582|-37663
+Grandes Lagos Náutico Clube|o|3782|-20083|-50979
+Grajaú|o|794|-5730|-42674

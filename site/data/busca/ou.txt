@@ -1,0 +1,156 @@
+Ouro Preto|b|2309|-19875|-43985|20580
+Ouro Preto|b|1575|-7997|-34862|28441
+Ouro Verde|b|4102|-23277|-51182|14943
+Ouro Verde|b|3224|-22753|-43488|9213
+Ouro Minas|b|2309|-19846|-43907|5096
+Ouro Preto|b|1696|-9605|-35731|6247
+Outra Banda|b|995|-3882|-38678|11896
+Ouro Fino|b|4261|-25559|-49179|6839
+Jardim Ouro Preto|b|3223|-22248|-42527|6978
+Outeiro das Pedras|b|3203|-22754|-42874|5736
+Ourimar|b|3166|-20186|-40199|4074
+Ouro Preto|b|1590|-9382|-40521|3493
+Ouro Verde|b|4648|-29141|-51514|4696
+Centro Ouro Fino Paulista|b|3753|-23679|-46350|3968
+Ouro Branco|b|4892|-29706|-51129|2970
+Ouro Preto|b|1652|-9759|-36655|2195
+Vila Ouro Minas|b|2309|-19846|-43911|886
+Jardim Ouro Verde|b|5260|-14778|-57280|4544
+Nova Ouro Preto|b|14|-10720|-62266|3127
+Ouro Negro|b|4400|-28750|-49439|3044
+Novo Ouro Preto|b|2309|-19884|-43984|523
+Ouro Verde|b|4671|-30843|-51793|1697
+Outeiro|b|633|-2552|-44067|928
+Ouro Verde|b|4299|-26202|-51040|1279
+Ouro Preto|b|2805|-18942|-46973|942
+Jardim Ouro|b|5306|-11810|-55487|610
+Chacara Ouro Verde|b|2456|-19481|-42642|692
+Ouro Verde|b|2388|-20728|-42039|882
+Ouro Verde|b|12|-9426|-61983|528
+Ouro Verde|b|3988|-23374|-52940|679
+Ouro Verde|b|5229|-9943|-54896|482
+Ouro Verde|b|4161|-24263|-53836|89
+Jardim Ouro Verde|b|5108|-22165|-53777|85
+Outeiro|d|169|-1262|-48459
+Ouro Verde|d|3375|-22993|-47143
+Outeirinho|b|3809|-23947|-46314
+Ouroana|d|5520|-18132|-50618
+Ouro Fino Paulista|d|3753|-23678|-46352
+Ouricana|d|1903|-15722|-39080
+Ouro Fino do Mato Dentro|d|2435|-18936|-43591
+Ouro Verde do Piquiri|d|3995|-24636|-53212
+Ouro Verde|d|4273|-24421|-49388
+Ourânia|d|3220|-21034|-41893
+Ouro Branco do Sul|d|5235|-17386|-54761
+Ouro Verde|d|4252|-25706|-52808
+Ouricuri do Ouro|d|1882|-12067|-42495
+Ouro Branco|d|5258|-10556|-55947
+Ouro Verde|d|4411|-26533|-53690
+Outeiro Redondo|d|2180|-12673|-39020
+Ourilândia|d|3941|-24032|-52133
+Ouro Verde|d|4239|-24986|-51798
+Jardim do Ouro|p|208|-6255|-55768
+Vila Ouro Verde|p|183|-6527|-50143
+Outeiro|p|903|-4643|-37787
+Ouricuri|p|1916|-8926|-41420
+Vila Nova ou Km 19|p|225|-1604|-54090
+Ouricuri|p|1653|-9488|-36149
+Loteamento Ouro Fino|p|1781|-10992|-37350
+Outeiro II|p|1043|-4206|-38735
+Outeiro de Fora|p|1043|-4200|-38742
+Ouricuri|p|2144|-10741|-39071
+Ouricuri|p|1703|-9056|-37656
+Ourives|p|2209|-14093|-41286
+Ouro Branco|p|1659|-9657|-36113
+Outeiro|p|2227|-15374|-39015
+Ouricuri|p|1867|-11561|-39113
+Lagoa de Ouro|p|528|-5455|-44157
+Ouro|p|528|-5455|-44107
+Ourissanga|p|1843|-11939|-44702
+Lagoa do Outeiro 1|p|1493|-7758|-35386
+Ouricuri|p|2121|-11765|-39640
+Outeiro|p|3193|-21599|-41424
+Outeiro das Brisas|n|2137|-16720|-39125
+Ouro Preto|n|4290|-24678|-53615
+Chácaras Ouro Preto|n|3611|-22304|-46915
+Ouro|p|1019|-4212|-38882
+Outeiro|p|502|-2008|-44514
+Ouro Verde|p|2179|-11387|-39585
+Nova Ourinhos|n|3657|-23024|-49894
+Ouro Verde|p|1827|-13323|-41759
+Centro Ouro|q|223|-1885|-48613
+Ouro Verde|p|4282|-23369|-53156
+Outeiro das Flores|n|3540|-23160|-47077
+Outeiro|q|541|-3401|-44360
+Ouro Fino|n|3790|-23280|-46269
+Outeiro|q|621|-2707|-44844
+Outeiro de Maria Justina|q|621|-2863|-45035
+Outeiro de Paulo Macaco|q|621|-2867|-45162
+Ouricuri|i|1470|-9151|-37115
+Ouricuri II|i|1470|-9144|-37139
+Ouricuri 2|q|2088|-11555|-41461
+Outeiro|q|589|-3281|-45232
+Outeiro|q|658|-2216|-45305
+Outeiro|q|570|-3467|-45212
+Ouro Verde|n|1565|-9064|-40104
+Ouro Verde|q|643|-2868|-44890
+Outeiro|q|643|-2854|-45012
+Ouricuri|q|1650|-9254|-37940
+Ouro Verde|q|2697|-14753|-43944
+Ouricurí-Wassu-Cocal (Local de Oração)|i|1691|-9038|-35721
+Ouricuri|q|2109|-10341|-38440
+Ouro Fino|q|402|-12616|-47876
+Recanto Ouro Verde e Nova Alvorada|n|3413|-20425|-47422
+Ourolândia|q|5168|-19431|-54955
+Ouro Branco|l|1057|-3805|-40675
+Residencial Ouro Verde|n|3766|-20167|-50989
+Ouricuri 2|a|1653|-9553|-36194
+Ouricuri 4|a|1653|-9550|-36172
+Ouro|a|589|-3336|-45322
+Ouro Verde|a|324|-5428|-48265
+Chácara Ouro Verde|o|3452|-20532|-47463
+Ouro Branco I|o|1057|-3805|-40672
+Ouro Fino Grande|o|3970|-25293|-49534
+Ouro Verde dos Pioneiros|a|5218|-10066|-58557
+Fazenda Ouro Branco|o|3329|-20343|-48580
+D'ouro|o|1039|-5064|-38920
+Outeiro|o|2201|-11689|-39040
+Comunidade Outeiro|o|234|-1831|-55803
+Ouricuri|o|1770|-11266|-37363
+Ouricuri I|o|1770|-11265|-37363
+Ouricuri II|o|1770|-11281|-37333
+Ouro Verde|a|768|-6042|-42610
+Fazenda do Ouro|o|1613|-8387|-36404
+Fazenda Outeiro|o|2220|-11303|-38812
+Ouro Branco|o|2585|-20028|-44290
+Ourives|o|661|-3521|-43871
+Sítio Ouro|o|1027|-5514|-39630
+Sítio Ouro I|o|1027|-5513|-39628
+Ouro Grande|o|4078|-23089|-49838
+Ouro Preto|o|460|-4955|-46862
+Ouricuri 1|o|2088|-11591|-41457
+Condomínio Ouro Fino|o|5480|-14590|-48974
+Lagoa do Ouricuri|o|1923|-10558|-38325
+Comunidade Ouro|o|90|-5635|-67569
+Ouro Preto|o|2142|-13378|-39356
+Ouricuri|o|1631|-9068|-38072
+Ouro Fino|o|2435|-18952|-43572
+Ouro Verde|u|4673|-28958|-50051
+Ouricuri|o|1749|-10048|-36953
+Ourique|o|1245|-7058|-35794
+Fazenda Ouricuri|o|2127|-10699|-40299
+Ouro Verde|o|3917|-23929|-53806
+Lagoa do Outeiro|o|1493|-7758|-35406
+Vila Ouro|o|2225|-11443|-42058
+Ouricuri|o|1799|-10523|-36561
+Outeiro|o|468|-2857|-44067
+Ouricuri|o|1773|-10025|-37328
+Ouricurizeira|o|1773|-10072|-37272
+Ouro Velho|o|2438|-22441|-45833
+Morro do Ouro|o|2760|-15376|-41668
+Ouro Fino|o|1832|-13371|-42092
+Ouricanguinhas|o|1853|-12011|-38578
+Fazenda Ourives|o|1729|-9116|-35418
+Ouro Verde|o|4156|-24802|-53858
+Ouros|o|2247|-20396|-43062
+Ouro Verde|o|3604|-20010|-50141

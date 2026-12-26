@@ -1,0 +1,278 @@
+Morada da Serra|b|5219|-15563|-56043|44649
+Moradas da Lagoa|b|2162|-12850|-38450|11849
+Morada de Laranjeiras|b|3166|-20195|-40222|14438
+Morada do Ouro|b|5219|-15572|-56059|9175
+Morada da Barra|b|3173|-20435|-40376|7276
+Morada do Sol|b|882|-5070|-42766|4402
+Morada Nova|b|882|-5124|-42790|4215
+Morada de Santa Fé|b|3113|-20350|-40387|5237
+Morada da Colina|b|3067|-18942|-48280|3547
+Morada Nova|b|2626|-20096|-44588|6403
+Morato|b|3700|-22735|-47681|3655
+Morada Nova|b|2805|-18962|-46992|6237
+Morada das Palmeiras|b|303|83|-51088|2946
+Morada do vale|b|2456|-19515|-42605|4965
+Morada do Vale|b|2558|-18839|-41962|3336
+Jardim Morada do Sol|b|5309|-14623|-57518|4331
+Morada do Sol|b|109|-3281|-60640|3706
+Jardim dos Moraes|b|3434|-23659|-46821|2405
+Morada da Colina|b|3237|-22487|-44478|2534
+Morada do Trevo|b|2315|-19980|-44203|1606
+Morada do Sol|b|3115|-19511|-40667|2447
+Morada do Sol|b|826|-7072|-41479|2479
+Jardim Morada da Aldeia|b|3252|-22819|-42109|2108
+Morada do Sol|b|2805|-18928|-46984|2074
+Morada da Colina|b|4974|-30890|-55497|1931
+Morada da Serra|b|5275|-15232|-59350|2232
+Morada do Sol|b|2850|-19232|-45016|2613
+Morada do Sol|b|3067|-18893|-48351|853
+Morada dos Pássaros|b|3067|-18863|-48216|833
+Morada do Sol|b|5158|-22258|-53362|2132
+Morada do Sol|b|4807|-28386|-53939|1606
+Morada de Camburí|b|3174|-20272|-40296|984
+Morada do Sol II|b|3203|-22739|-42913|1112
+Moradia Verdes Campos|b|3972|-24027|-52375|1415
+Morada do Sol|b|4753|-27638|-52245|1331
+Morada da Praia|b|3338|-23729|-45867|1488
+Morada do Sol|b|4823|-29604|-51182|2143
+Morada Nova|b|3060|-18586|-48701|2023
+Morada do Sol|b|2804|-18571|-46484|1051
+Morada do Sol|b|5307|-12554|-55733|1116
+Morada do Sol|b|3056|-21667|-45282|1305
+Morada do Acampamento|b|2558|-18856|-41953|727
+Morada do Sol|b|121|-2059|-60026|1463
+Morada do Sol|b|3173|-20472|-40349|560
+Morada do Sol|b|8|-11526|-61019|1415
+Moradia Atenas 1ª e 2ª Parte|b|4120|-23384|-51969|558
+Morada do Sol|b|1377|-7031|-37305|901
+Nova Morada|b|1007|-5100|-38362|983
+Morada do Sol I|b|3203|-22716|-42943|623
+Morada do Sol|b|4598|-27003|-51124|986
+Morada da Granja II|b|3182|-22538|-44121|610
+Morada do Sol|b|189|-8288|-49278|958
+Morada Bethânia|b|3170|-20393|-40402|767
+Morada do Bosque|b|3|-11415|-61447|640
+Morada do Sol|b|4966|-28366|-53245|1499
+Morada do Castelo|b|3237|-22464|-44437|522
+Morada do Sol|b|4568|-26919|-53009|1249
+Morada dos Heróis|b|2762|-19777|-43009|1029
+Moraes|b|5072|-29076|-53830|977
+Morada do Camping|b|4773|-29032|-51162|819
+Morada do Sol|b|4467|-26768|-53171|761
+Morara|b|81|-962|-62939|921
+Morada dos Nobres|b|5219|-15598|-56052|243
+Morada da Granja I|b|3182|-22536|-44118|384
+Morada do Sol|b|2630|-18973|-49475|457
+Morada do Sol|b|669|-5901|-42628|791
+Morada do Sol|b|4786|-28037|-54350|816
+Nova Morada|b|1042|-5078|-37981|685
+Nova Morada|b|19|-11703|-61774|455
+Morada do Sol|b|2287|-19584|-46936|327
+Morada dos Executivos|b|3393|-21114|-48950|327
+Morada do Sol|b|3263|-22258|-43721|344
+Morada do Sol|b|4161|-24301|-53836|401
+Morada do Sol|b|3292|-22788|-48136|728
+Morada Nova|b|92|-3197|-59827|409
+Morada Por do Sol|b|4539|-26971|-50401|300
+Morada do Sol|b|3968|-25033|-52990|440
+Morada da Felicidade|b|3237|-22468|-44480|114
+Condomínio Morada das Agulhas|b|3237|-22490|-44492|107
+Morada do Sol|b|4474|-27097|-53399|220
+dos Moraes|b|4925|-31395|-53119|166
+Morada do Bosque|b|3237|-22493|-44489|46
+Morada Nova|b|2455|-18494|-47199|63
+Morada do Lago|b|3056|-21711|-45249|44
+Morada Nova|b|1283|-7095|-34849|27
+Morada dos Pássaros|b|3393|-21102|-48955|2
+Morangaba|d|3191|-21726|-41601
+Moraes Almeida|d|208|-6220|-55631
+Morais|d|1477|-7645|-40409
+Morada Nova|d|1005|-5832|-39815
+Morangas|d|5141|-19442|-52027
+Morada dos Pássaros|p|5569|-15606|-48069
+Morada Nova|p|216|-5120|-49052
+Morada Nova|p|183|-6526|-49918
+Morada das Nascentes|n|3375|-22874|-46926
+Morada Nova|p|613|-4033|-45738
+Morada Nova|n|3067|-18992|-48373
+Morada Nova|p|774|-4884|-42690
+Morada Nova|p|587|-4654|-44513
+Morada Nova|p|624|-5697|-44234
+Morada Nova|p|1138|-5516|-35851
+Vila Moraes|n|3610|-23592|-46187
+Morada Nova|p|592|-3736|-45522
+Morada Nova|p|467|-3592|-44723
+Sítio Morada Nova|i|1590|-8931|-40557
+Morada Nova|p|570|-3457|-45427
+Morada do Sol|n|3452|-20484|-47357
+Morada Nova|p|457|-3780|-45883
+Morada dos Lagos|n|3331|-23490|-46950
+Morada dos Pássaros|n|3331|-23497|-46958
+Morada do Sul|n|3570|-22605|-47339
+Morada das Nuvens|n|3524|-23509|-46944
+Jardim Morada do Sol|n|3731|-22075|-51359
+Condomínio Residencial Morada Além do Horizonte|n|4910|-28303|-52347
+Morada Nova|p|550|-3922|-44740
+Morada das Flores|n|3795|-23409|-46942
+Morada Nova|p|1227|-5575|-35538
+Morada Nova|p|438|-5581|-47764
+Morais|p|2853|-16913|-41467
+Morada do Sol|n|3553|-22220|-48526
+Residencial Morada do Sol / Chácaras Granja São Francisco|n|3304|-22333|-47356
+Condomínio Morada das Fontes/Jardim das Laranjeiras|n|3534|-22977|-46847
+Condomínio Morada Nobre do Itiquira|n|5410|-15330|-47428
+Morada Nova|p|707|-3037|-41404
+Morada Nova|i|57|-8020|-72823
+Morada Nova|p|634|-4977|-44573
+Morada Nova|q|593|-2270|-44954
+Morada Nova|p|481|-4613|-44792
+Morada Nova|p|698|-3041|-41632
+Condomínio Morada da Praia|n|3338|-23728|-45867
+Moradeiras|q|2642|-15476|-44341
+Nova Morada|i|99|-7011|-63166
+Chácaras Morada de Carolinas|n|3409|-22680|-47235
+Chácaras Morada do Sol/Chácara Replan|n|3409|-22685|-47171
+Vila Moraes|n|3692|-23765|-47416
+Morada Nova|i|108|-7795|-66088
+Nova Morada|i|108|-7459|-65187
+Morada do Sol|n|3819|-20593|-47834
+Vila dos Moradores das Laranjeiras|n|3227|-23331|-44665
+Morada Nova|i|71|-8355|-71205
+Residencial Morada do Sol|n|3730|-21729|-52042
+Loteamento Morada do Taquaral|n|3645|-21569|-49242
+Condomínio Morada do Sol|n|3653|-20749|-47866
+Morada Nova|q|616|-3208|-44291
+Nova Morada|i|460|-4884|-46044
+Morada Nova|i|59|-8158|-70372
+Morada Nova|i|95|-6954|-70550
+Morada do Sol|n|518|-6559|-47401
+Loteamento Nova Morada|n|4764|-29501|-51932
+Residencial Morada dos Pássaros|n|3760|-22803|-47586
+Nova Morada|q|570|-3535|-45169
+Morada do Sol|n|5330|-16112|-48373
+Morada da Paz|q|5068|-29795|-51524
+Morada do Sol|n|3501|-20394|-51330
+Comunidade Morada Nova|i|100|-7166|-71462
+Morada Nova|n|1646|-7979|-36046
+Condomínio Morada do Lago|n|2634|-19564|-43886
+Morada da Lua|n|2634|-19384|-43707
+Morada do Sol|n|3742|-22214|-51292
+Morada Nova|i|120|-7993|-67246
+Morada do Sol|l|5122|-20578|-54606
+Vila Moraes|q|3073|-16122|-45581
+Morada Nova|i|63|-9464|-72550
+Morada Nova I|i|63|-9483|-72509
+Morada Nova II|i|63|-9477|-72488
+Morada Nova III|i|63|-9465|-72545
+Nova Morada|i|63|-9070|-72888
+Nova Morada I|i|63|-9444|-72650
+Morada Feliz|n|4438|-27132|-53708
+Morada Nova|q|631|-5091|-43721
+Morada Nova|q|494|-3541|-45070
+Morada Nova|i|79|-6476|-72661
+Morada do Sol|o|5569|-15748|-47708
+Morada dos Pacheco (Capão da Onça)|o|5569|-15659|-48178
+Morangos Natividade|o|5569|-15679|-48124
+Condomínio Morada das Flores|n|2355|-21821|-46473
+Morada da Garça|n|2715|-21873|-43352
+Moradas Iguaçu Residenze|n|4151|-25513|-53389
+Morada Nova|i|103|-6355|-67875
+Nova Morada Patauá|i|103|-6287|-67886
+Condomínio Morada Paraíso das Águas|n|3489|-21086|-49223
+Morada Nova|q|555|-4560|-44465
+Morada Nova|i|106|-2904|-65815
+Morada Nova|q|603|-3327|-44039
+Moradia do Ismar|q|492|-3262|-44000
+Morada Nova|i|60|-9278|-72033
+Morada Nova|i|53|-10922|-69936
+Moradas da Serra|n|2968|-20613|-46526
+Morada Nova|i|68|-9081|-69928
+Morada do Sol|n|2301|-21730|-46417
+Morada do Sol|n|3887|-21157|-49665
+Condomínio Morada da Praia|n|3767|-21407|-49597
+Morada da Serra|n|3045|-19563|-43739
+Morada do Sol|n|3604|-19929|-50175
+Chácara Morada do Sol|o|3452|-20538|-47467
+Morada do Sol|o|3570|-22565|-47333
+Morada Nova|a|870|-6038|-41348
+Condomínio Morada do Jacarandá|o|2490|-20096|-44944
+Morada Nova|o|501|-4772|-43043
+Morada Nova II|o|501|-4415|-42929
+Condomínio Morada do Sol|l|2775|-20718|-44920
+Morada Nova|o|967|-6365|-39406
+Morada Nova I|o|967|-6367|-39405
+Morada Nova II|o|967|-6197|-39317
+Morada Nova III|o|967|-6197|-39315
+Vila Moraes|o|223|-2395|-48927
+Morais 1|o|1477|-7673|-40375
+Morais 2|o|1477|-7677|-40367
+Morais 3|o|1477|-7681|-40362
+Morais 4|o|1477|-7689|-40356
+Morais 5|o|1477|-7674|-40384
+Comunidade Morada Nova|o|131|-3800|-65060
+Loteamento Morada do Sol|o|3491|-21800|-48896
+Morada de Carolinas|o|3409|-22682|-47234
+Morada Nova|o|686|-4176|-42458
+Moranguinho|o|3684|-22721|-46940
+Morada Nova|o|611|-2605|-45591
+Morada Nova|o|1027|-5565|-39631
+Morada Nova I|o|1027|-5568|-39628
+Bairro dos Moraes|o|3847|-22687|-46506
+Morada Nova|o|637|-3918|-44408
+Morada Nova I|o|637|-4025|-44569
+Morada Nova II|o|637|-4067|-44452
+Morada Nova|o|1908|-10656|-39690
+Morada Nova|o|1025|-6045|-40598
+Comunidade Morada Nova|o|90|-5549|-67583
+Residencial Morada do Sol|o|2433|-20054|-48249
+Povoado Morada Nova|o|467|-3584|-44718
+Morais|o|1934|-12215|-38782
+Alto da Morada Nova|o|570|-3467|-45428
+Morada Nova da República|o|570|-3559|-45337
+Morada Nova|o|689|-4171|-41956
+Morada Nova|o|535|-2954|-43593
+Morada Nova|o|786|-3598|-42376
+Sítio Morada Nova|o|1055|-5627|-39453
+Morada Nova|o|990|-6364|-39562
+Morada Nova I|o|990|-6364|-39560
+Morada Nova|o|489|-5896|-44007
+Morada Nova|o|257|-1180|-48242
+Morada Nova|o|935|-6626|-38971
+Morada Nova|o|591|-4292|-44377
+Morada|o|1527|-7999|-38060
+Sítio dos Morais|o|3603|-24291|-47389
+Morada do Sol|o|2824|-19540|-47043
+Morada Nova do Lucas|o|636|-4399|-44610
+Bairro Moraes|o|3667|-23557|-45643
+Morada Nova|o|525|-5106|-44102
+Moraes|o|2847|-21762|-46000
+Morangaba|o|3546|-24630|-48004
+Sítio Morada Nova|o|1030|-6004|-38466
+Morada das Estrelas|o|3696|-22783|-46551
+Morada Nova|o|67|-7869|-72919
+Moraes|o|3771|-23526|-45926
+Morais|o|462|-3535|-43081
+Morada Nova|o|485|-4379|-44928
+Centro dos Moraes|o|629|-3535|-46240
+Morada Nova|o|498|-4806|-44326
+Morais|o|2115|-12388|-41459
+Morada das Piavas|o|3837|-23701|-47870
+Morada Nova|o|538|-4526|-44814
+Nova Morada|o|801|-3230|-41967
+Condomínio Morada do Sol|o|2286|-19971|-45158
+Fazenda Morais|o|1635|-8170|-39395
+Morangal|o|3091|-22388|-45167
+Morada Nova|o|944|-6006|-39321
+Morangal|o|2477|-22391|-45168
+Morada Nova|o|682|-5769|-41069
+Assentamento Morada Nova|o|704|-5322|-40971
+Morada Nova|o|2679|-17935|-44739
+Comunidade Morato|o|4047|-25194|-48303
+Morato|o|4047|-25200|-48302
+Assentamento Morada Nova|o|1426|-6978|-38099
+Assentamento Morada Nova|o|952|-4032|-39420
+Morada Nova|o|1068|-6626|-38846
+Condomínio Morada do Sol|o|3745|-20631|-47508
+Morada do Sol|o|2470|-20393|-44398
+Nova Morada|o|722|-3357|-41862
+Morada do Sol|o|3682|-20254|-50119

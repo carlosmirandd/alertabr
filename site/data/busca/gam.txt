@@ -1,0 +1,203 @@
+Gamboa|b|3242|-22897|-43193|11416
+Nova Gameleira|b|2309|-19941|-43993|8563
+Gameleira|b|1485|-8232|-35761|3840
+Vila Nova Gameleira II|b|2309|-19940|-43992|1034
+Vila Nova Gameleira I|b|2309|-19941|-43997|752
+Gambarrinha|b|633|-2559|-44077|1389
+Morro do Gama|b|3181|-22480|-43827|1935
+Gameleira|b|1754|-11077|-37116|935
+Gamboa do Belém|b|3175|-22956|-44302|1365
+Gameleira|b|2309|-19932|-43988|232
+Gamboa do Bracuí|b|3175|-22939|-44421|394
+Vila Nova Gameleira III|b|2309|-19934|-43993|144
+Gamino|b|4611|-29814|-55809|431
+Gameleira|b|2577|-19493|-46557|560
+Gameleira|b|967|-6331|-39294|108
+Gameleira|b|2455|-18465|-47196|101
+Gama|r|5569|-16016|-48065
+Gameleira do Jacaré|d|2184|-11068|-41690
+Gamboa|d|1894|-13395|-38936
+Gameleira|d|1362|-7304|-35555
+Gameleira da Lapa|d|2204|-12868|-43381
+Gameleira|d|1227|-5656|-35550
+Gameleira do Assuruá|d|1964|-11300|-42658
+Gama|d|2248|-19119|-42390
+da Gamboa|q|3242|-22895|-43199
+Gameleira|p|2239|-14842|-41019
+Gameleira|p|653|-5187|-42839
+Gamelo|p|2176|-12996|-39167
+Gameleira|p|1567|-7854|-35406
+Gamboa|p|4553|-26364|-48623
+Gama|p|1613|-8519|-36534
+Sítio Gameleiro|p|1613|-8626|-36374
+Gameleira|p|2086|-10572|-39443
+Gameleira|p|883|-4779|-42889
+Lagoa da Gameleira|p|1908|-10669|-39422
+Gameleira de São Sebastião|p|1004|-7410|-39213
+Gameleira|p|2088|-11681|-40849
+Gamelerinha|p|2036|-10170|-40175
+Gameleira|p|1001|-7278|-38981
+Gameleira|p|1840|-14659|-41064
+Gameleira|p|2171|-13042|-44051
+Gameleirinha|p|1998|-12163|-41650
+Gameleira|p|1760|-10767|-37557
+Gameleira do Dida|q|2044|-9430|-40516
+Gameleira|p|470|-3041|-44339
+Gameleira|p|494|-3545|-45035
+Gameleira|p|2140|-11310|-42038
+Gameleira|p|1677|-9410|-36734
+Gameleira - Lagoa Doce|p|1610|-7795|-35894
+Comunidade do Gama|p|98|-7297|-72641
+Gameleira|p|1843|-12035|-44763
+Gameleira|p|578|-3010|-44940
+Gameleira|p|1019|-4181|-38899
+Vila Gameleira|p|2311|-20334|-44068
+Gameleira|p|5385|-17149|-49707
+Gambá|p|1645|-7778|-35806
+Gama|q|593|-2517|-45082
+Gamba|n|1533|-7682|-34913
+Gameleira|i|924|-4415|-39242
+Gameleira|q|1900|-10188|-41026
+Gameleira|i|533|-5974|-45731
+Gama 2|p|724|-4534|-41967
+Gameleira|q|2642|-15551|-44444
+Gameleira|i|920|-4921|-39901
+Povoado Gameleira|q|661|-3655|-44023
+Gameleira|n|2064|-13173|-42661
+Gamba|q|1951|-11859|-38089
+Gameleira|q|1197|-6100|-36070
+Gameleira|n|2036|-10214|-40118
+Gameleira|q|589|-3264|-45243
+Povoado Gamela|q|570|-3419|-45168
+Povoado Gamela 2|q|570|-3422|-45174
+Gameleira dos Crentes|n|2043|-11392|-41700
+Gameleira|i|1631|-9109|-38147
+Gameleira|q|1927|-12514|-38911
+Gameleiro|q|1710|-9527|-37252
+Gameleira|q|1506|-7934|-37677
+Gameleira - Serra do Urubu|q|1506|-7943|-37660
+Gameleira|q|2084|-11014|-40548
+Gameleira|i|1507|-8416|-38713
+Gameleira|q|1215|-6081|-36071
+Gameleira|n|2533|-19852|-44458
+Gameleira|i|370|-8531|-47680
+Gameleira|q|2122|-12121|-38630
+Lagoa da Gameleira|q|866|-9265|-42666
+Fazenda Gameleira|o|1957|-12190|-39270
+Gameleira|o|2743|-16845|-43863
+Gameleira dois|o|2743|-16821|-43875
+Gameleira Matões|a|527|-5659|-47274
+Gameleira Matões|a|514|-5657|-47275
+Gamelas|a|1841|-12539|-41114
+Gameleira|o|501|-4484|-43014
+Sítio Gameleira|o|1648|-8080|-35331
+Gameleira|o|3164|-18919|-39774
+Gameleira 2|o|3164|-18937|-39761
+Gameleira|o|2176|-13014|-39170
+Gameleira|o|1778|-10637|-37477
+Gameleira|o|2750|-21163|-42350
+Gameleira|o|469|-4278|-44526
+Gameleiro|o|1784|-10923|-37611
+Gameleira|o|2231|-13376|-39276
+Gameleira dos Rodrigues|o|826|-7096|-41569
+Gambá|o|2259|-21433|-46069
+Gameleira|o|903|-4694|-37596
+Fazenda Gameleira|o|1900|-10382|-40794
+Gameleira do Dida|o|1900|-10176|-41093
+Povoado Gamba|o|476|-2682|-42768
+Gameleira|o|830|-4482|-41786
+Gameleira|o|1065|-3362|-39472
+Gameleira|o|1994|-12151|-39683
+Gameleira|o|1052|-3546|-38941
+Fazenda Gameleira|l|1842|-10337|-39824
+Gamboa|o|1860|-10607|-42986
+Sítio Gameleiro 2|o|1613|-8624|-36363
+Gameleira|o|2220|-11065|-38778
+Gameleira II|o|883|-4777|-42905
+Gameleira de Pau de Colher|o|2060|-13651|-42052
+Gameleiro|o|1795|-10245|-37458
+Gameleira dos Pimentas|o|2064|-13181|-42654
+Gameleira do Mimbó|a|706|-6712|-42414
+Gameleira|o|872|-9015|-42832
+Gameleira dos Machado I|o|1004|-7417|-39137
+Gameleira dos Machados|o|1004|-7419|-39141
+Gameleira|o|972|-4640|-40793
+Gameleira|o|1930|-12302|-38736
+Sítio Gameleira|o|1681|-9895|-36894
+Assentamento Gameleira|o|1618|-8072|-38677
+Sítio Gama|o|1618|-7976|-38584
+Gameleira|o|1991|-11639|-38326
+Sítio Gameleira|o|1365|-7813|-37130
+Sítio Gameleira|o|1392|-6922|-37906
+Gameleira 2|o|2135|-12346|-38297
+Gameleira|o|564|-5343|-43186
+Gamelos|o|488|-3982|-42927
+Gameleira 1|o|1544|-7613|-40174
+Gameleira 2|o|1544|-7614|-40163
+Gameleira 3|o|1544|-7621|-40178
+Gameleira 4|o|1544|-7619|-40162
+Gameleira Seca|o|1532|-8010|-35372
+Gameleira|o|723|-3499|-41353
+Lagoa do Gameleiro|o|1804|-9990|-37713
+Gama I|u|2679|-17978|-44880
+Gameleira|o|461|-3346|-44645
+Gameleira|o|2450|-16587|-44178
+Gameleira|o|1633|-7924|-36036
+Sítio Gambelo|o|1615|-8910|-36366
+Gameleira|o|2397|-20210|-44723
+Sítio Gamelas|o|1262|-6726|-35615
+Fazenda Gameleira|o|1889|-14491|-42299
+Gameleira|o|2110|-11534|-38344
+Gameleirinha|o|2149|-11810|-44889
+Gameleira|o|1245|-7033|-35773
+Gameleira 1|o|1245|-7034|-35787
+Sítio Gameleira|o|1245|-7041|-35793
+Gameleira|o|2051|-13197|-39305
+Gameleira|o|2116|-13554|-42165
+Gameleiro|o|1473|-8462|-36017
+Gameleiro - Alto do Jerimum|o|1473|-8452|-36013
+Gameleira|o|1764|-10416|-37681
+Sítio Gameleira|o|906|-7145|-40224
+Gameleira|o|1878|-12747|-42841
+Gameleira|o|1958|-10753|-40116
+Gameleira|o|1330|-7309|-35576
+Sítio Gameleira|o|1330|-7305|-35565
+Gameleira|o|2210|-13439|-42557
+Gameleira|o|767|-7338|-41233
+Gama|o|2046|-11109|-42014
+Gama de Palmeiras|o|1921|-11143|-42013
+Gameleira|o|1921|-11177|-42088
+Sítio Gambá|o|1268|-6740|-35533
+Gameleira|o|1518|-7963|-35723
+Gameleiro|o|1871|-11692|-38774
+Sítio Gameleira|o|1357|-7157|-35696
+Fazenda Gameleira|o|1831|-11908|-38793
+Gameleira|o|1610|-7791|-35894
+Gameleira|o|1942|-12267|-44471
+Gameleira 3|o|1942|-12278|-44497
+Gameleira|o|2148|-11473|-39410
+Gameleira|o|1326|-7084|-35452
+Fazenda Gameleira|o|2121|-11819|-39675
+Gameleira|o|1947|-13869|-41759
+Sítio Gameleira|o|1788|-10703|-37241
+Gameleira|o|2083|-12888|-39706
+Gameleira|o|2395|-20583|-44827
+Sítio Gameleira|o|1512|-7739|-39237
+Sítio Gameleira de Baixo|o|1512|-7753|-39239
+Morro do Gamelão|l|5228|-15955|-58289
+Gamelas de Baixo|o|1369|-6464|-36188
+Gamelão|o|2840|-22405|-45556
+Gameleira|o|2038|-11620|-37510
+Gameleira I|o|566|-3509|-42840
+Gameleira II|o|566|-3517|-42844
+Gameleira|o|1949|-12979|-39497
+Fazenda Gameleira|o|2112|-12046|-38665
+Gameleira|o|2112|-12048|-38671
+Gameleira|o|1935|-15087|-41950
+Gameleira da Palma|o|2298|-19403|-43925
+Sítio Gameleiro|o|1707|-9584|-37320
+Gameleira|o|2688|-20394|-42094
+Gameleira|o|560|-4829|-45489
+Gameleira|o|2957|-20650|-45003
+Gameleira|o|773|-3538|-42440
+Gambá|o|2411|-20658|-43547

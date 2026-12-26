@@ -1,0 +1,235 @@
+Conjunto Palmeiras|b|949|-3850|-38531|28223
+Conjunto Ceará II|b|949|-3772|-38611|21582
+Conjunto Ceará I|b|949|-3765|-38606|17594
+Conjunto Taquaril|b|2309|-19917|-43878|14019
+Conjunto Esperança|b|949|-3814|-38591|12729
+Conjunto Timbó|b|994|-3878|-38603|14499
+Conjunto Metropolitano|b|934|-3757|-38660|11153
+Conjunto Minascaixa|b|2309|-19803|-43959|3916
+Conjunto Califórnia I|b|2309|-19923|-44008|3490
+Conjunto Jatobá|b|2309|-20004|-44041|3270
+Conjunto Paulo VI|b|2309|-19832|-43886|3216
+Conjunto Capitão Eduardo|b|2309|-19830|-43868|2668
+Conjunto Habitacional Requião I|b|4120|-23408|-51879|4864
+Conjunto Jardim Filadélfia|b|2309|-19910|-44008|2623
+Conjunto Residencial Guaiapó|b|4120|-23411|-51871|4379
+Conjunto Jacaraípe|b|3166|-20161|-40191|3867
+Conjunto Celso Machado|b|2309|-19886|-44009|2238
+Conjunto Califórnia II|b|2309|-19919|-44011|1841
+Conjunto Residencial Ney Braga|b|4120|-23394|-51968|2826
+Conjunto Santa Maria|b|2309|-19952|-43958|1507
+Conjunto Habitacional DR. Gilberto Rossetti - Cohab II|b|3609|-21495|-47011|5148
+Conjunto Residencial Inocente Vila Nova Júnior|b|4120|-23453|-51963|2602
+Conjunto Habitacional Humberto Popolo|b|3352|-22915|-48439|3354
+Conjunto Carapina I|b|3166|-20244|-40268|2061
+Conjunto Habitacional Arnaldo Leotta de Mello|b|3352|-22866|-48424|3061
+Conjunto Residencial João de Barro Champagnat|b|4120|-23399|-51886|1838
+Conjunto Habitacional Jadir Marinho de Faria|b|2626|-20056|-44567|2986
+Conjunto Habitacional Morada Do Sol|b|3352|-22907|-48447|2386
+Conjunto Habitacional Paulino Carlos Filho|b|4120|-23395|-51899|1640
+Conjunto Habitacional Sol Nascente|b|4120|-23458|-51910|1621
+Conjunto Floramar|b|2309|-19830|-43931|885
+Conjunto Residencial Hermann Moraes de Barros|b|4120|-23381|-51941|1558
+Conjunto João de Barro Thais|b|4120|-23398|-51980|1510
+Conjunto Residencial Branca de Jesus Camargo Vieira|b|4120|-23402|-51896|1473
+Conjunto Residencial João de Barro Itaparica|b|4120|-23395|-51889|1440
+Conjunto Habitacional Euclides Figueiredo|b|3393|-21135|-48946|2252
+Conjunto Residencial Léa Leal|b|4120|-23411|-51905|1426
+Conjunto Habitacional Armando De Barros Sobrinho|b|3352|-22895|-48434|2006
+Conjunto Bonsucesso|b|2309|-19978|-43992|730
+Conjunto Habitacional Cidade Alta|b|4120|-23463|-51919|1270
+Conjunto Residencial Angelo Palmas|b|4120|-23456|-51941|1243
+Conjunto Halley|b|3|-11422|-61470|1988
+Conjunto Novo Dom Bosco|b|2309|-19917|-44008|633
+Conjunto Residencial João de Barro Cidade Canção|b|4120|-23463|-51909|1125
+Conjunto Habitacional "" Nenê Pereira Lima""|b|3609|||2087
+Conjunto Habitacional Itatiaia|b|4120|-23418|-51881|1069
+Conjunto Habitacional Engenheiro Francisco Blasi|b|3352|-22920|-48446|1488
+Conjunto Habitacional Antônio Záccaro|b|3393|-21144|-48952|1581
+Conjunto Lagoa|b|2309|-19868|-43998|541
+Conjunto Habitacional Harry Amorim Costa|b|5155|-23044|-54200|2054
+Conjunto Habitacional Roque Ortiz Filho|b|3352|-22901|-48427|1414
+Conjunto Habitacional Araucária|b|3352|-22860|-48434|1414
+Conj. Mário Andreazza|b|11|-10896|-61910|1427
+Conjunto Habitacional Joaquim Vernini|b|3352|-22904|-48432|1364
+Conjunto Habitacional Antônio Hermínio Delevedove|b|3352|-22880|-48425|1298
+Conjunto Residencial Rodolpho Bernardi|b|4120|-23389|-51904|879
+Conjunto Habitacional Clemente Jorge Roncari|b|3352|-22904|-48427|1252
+Conjunto Residencial Governador Parigot de Souza|b|4120|-23417|-51886|822
+Conjunto Habitacional Amaro Padilha - Inocoop|b|3870|-23367|-47864|1253
+Conjunto Habitacional Ângelo Gavioli|b|3393|-21131|-48997|1272
+Conjunto Residencial Karina|b|4120|-23418|-51891|802
+Conjunto Antônio Mastrocola|b|3393|-21131|-48994|1163
+Conjunto Habitacional Doutor Gabriel do ó - Cohab I|b|3609|-21455|-47012|1361
+Conjunto São Francisco de Assis|b|2309|-19831|-44011|364
+Conjunto Residencial Antônio Mariz|b|1331|-7335|-35335|1808
+Conjunto Habitacional João Guimarães|b|2842|-17323|-44917|1292
+Conjunto Habitacional Gabriel Hernandes|b|3393|-21129|-49014|971
+Conjunto Habitacional SANENGE|b|4120|-23397|-51972|593
+Conjunto Providência|b|2309|-19853|-43925|318
+Conjunto João de Barro I|b|4120|-23459|-51930|581
+Conjunto Habitacional Odercio de Matos|b|5155|-23068|-54215|1182
+Conjunto Residencial João de Barro Porto Seguro II|b|4120|-23451|-51901|527
+Conj. Habit. Popular Altos Da Serra / Resid. Santa Helena|b|3352|-22926|-48439|714
+Conjunto Serra Verde|b|2309|-19793|-43954|261
+Conjunto Habitacional Nova Esperança|b|3|-11421|-61467|795
+Conjunto Residencial João de Barro - Cidade Alta I|b|4120|-23469|-51908|460
+Conjunto Nassau|b|913|-7326|-39301|807
+Conjunto Habitacional Clóvis Machado|b|3532|-24121|-49350|987
+Conjunto Habitacional Peixe-Boi|b|117|-2633|-60939|1309
+Conjunto Habitacional Hermelindo Borgatto|b|3352|-22886|-48459|578
+Conjunto Residencial Souza Santos|b|3352|-22896|-48438|557
+Conjunto Residencial João de Barro - Cidade Alta II|b|4120|-23468|-51909|385
+Conjunto Industrial|b|967|-6371|-39316|633
+Conjunto Habitacional Ary Estevão|b|3609|-21459|-46991|722
+Conjunto Residencial João de Barro Porto Seguro I|b|4120|-23452|-51901|373
+Conjunto Habitacional Prefeito João Righini|b|3393|-21165|-48974|582
+Conjunto Habitacional SANENGE III|b|4120|-23448|-51898|356
+Conjunto Habitacional Frei Fidelis|b|3352|-22898|-48449|505
+Conjunto Habitacional Leandro Alarcão Dias|b|3352|-22912|-48425|503
+Conjunto Habitacional Anita Garibaldi|b|4388|-27304|-50568|757
+Conjunto Residencial Luis Félix de Almeida|b|1331|-7338|-35342|886
+Conjunto Habitacional Felipe Mansur|b|2433|-19921|-48372|798
+Conjunto Habitacional Mário Covas|b|3535|-23113|-48607|908
+Conjunto Novo|b|110|-3434|-60456|855
+Conjunto Habitacional Dr. Aglair da Silva|b|1331|-7316|-35336|743
+Conjunto Residencial Planville|b|4120|-23395|-51958|262
+Conjunto Habitacional BNH 1º Plano|b|5155|-23077|-54198|528
+Conjunto Habitacional Sebastião Vitorino|b|1453|-7679|-36891|758
+Conjunto Habitacional Cristo Rei I e Cristo Rei II|b|3936|-24408|-53538|578
+Conjunto Habitacional Pedro Luis Boso/Manoel|b|3393|-21157|-48944|372
+Conjunto Habitacional Nair de Freitas|b|3393|-21163|-48976|329
+Conjunto Habitacional Pedro Nechar|b|3393|-21160|-48945|328
+Conjunto Habitacional Soledade II|b|876|-7591|-40809|649
+Conjunto Habitacional Antonio N. Miziara|b|2433|-19918|-48371|489
+Conjunto Luis Saraiva de Araújo|b|1331|-7343|-35337|526
+Conjunto Habitacional Ivo Paul Müller Sobrinho|b|3936|-24399|-53544|441
+Conjunto Habitacional Boa Vista|b|5155|-23070|-54213|375
+Conjunto Habitacional Lidio Antunes Oliveira|b|2433|-19920|-48369|427
+Conjunto Residencial Bela Vista|b|3936|-24382|-53528|393
+Conjunto Habitacional Pedro Ferreira Filho|b|1453|-7676|-36893|454
+Conjunto Habitacional Maria José Viana|b|917|-4349|-38862|348
+Conjunto Alvorada / Hélio Laghi|b|3936|-24388|-53524|307
+Conjunto Habitacional João Stacciarini|b|2433|-19920|-48366|310
+Conjunto Habitacional Vila Nova|b|4229|-25795|-53299|377
+Conjunto Habitacional Primavera|b|3936|-24390|-53521|267
+Conjunto Habitacional|b|935|-6610|-39064|312
+Conjunto|b|926|-4234|-39199|310
+Conjunto José Justino de Paiva|b|1331|-7311|-35345|243
+Conjunto José Benedito da Silveira|b|1331|-7308|-35343|232
+Conjunto Costa e Silva|b|1331|-7340|-35336|151
+Conjunto Habitacional Morada do Sol|b|3936|-24409|-53506|123
+Conjunto Eduardo Braga|b|117|-2630|-60938|161
+Conjunto Ivanildo Júnior|b|514|-5523|-47403|157
+Conjunto Habitacional Dona Jacinta|b|5289|-14494|-57007|218
+Conjunto Afonso Veim|b|851|-5937|-42115|147
+Conjunto Habitacional Olinda Joanina Rizzi Sperafico|b|3936|-24389|-53522|58
+Conjunto Bandeirantes|b|117|-2629|-60941|49
+Conjunto Residencial Km 09 Rodovia PA 136|p|186|-1233|-47924
+Conjunto Alfa|p|966|-6426|-38922
+Conjunto Beta|p|966|-6427|-38903
+Conjunto CH 2|p|966|-6349|-38822
+Conjunto Habitacional KL|p|966|-6305|-38773
+Conjunto Habitacional NH 2|p|966|-6363|-38795
+Conjunto Habitacional Três Bodegas|p|966|-6320|-38736
+Conjunto NH 3|p|966|-6343|-38786
+Conjunto Alda Pimentel|p|1325|-6888|-35469
+Conjunto Habitacional São José dos Campos A|n|3824|-23255|-45829
+Conjunto Habitacional Popular de Ururaí|n|3191|-21799|-41388
+Conjunto Habitacional Vereador Jefferson da Silva "Jé"|n|3610|-23519|-46122
+Conjunto Santo Ângelo|n|3610|-23589|-46231
+Conjunto Residencial Humaitá|n|3836|-23950|-46457
+Conjunto Residencial São Benedito|n|3570|-22571|-47294
+Conjunto Residencial Agreste|n|1652|-9691|-36695
+Conjunto Residencial Mundo Novo|n|1652|-9710|-36753
+Conjunto Habitacional Jardim João Domingos Netto|n|3731|-22073|-51378
+Conjunto Brasil Novo|p|1181|-6458|-35232
+Conjunto Residencial Professor Milton Severino|n|3304|-22336|-47353
+Conjunto Sol Nascente|n|508|-4498|-43901
+Conjunto João Almeida Rocha|n|1784|-10910|-37704
+Conjunto Habitacional Gadelha|n|967|-6423|-39271
+Conjunto Residencial Mantiqueira|n|3587|-23371|-46573
+Conjunto Manoel Dias|n|1152|-5859|-35321
+Conjunto Albano Franco|n|1770|-11299|-37452
+Conjunto Residencial Dom Manuel Palmeira da Rocha|n|1588|-8382|-36728
+Conjunto Habitacional Manoel Gomes|n|1062|-5867|-40583
+Conjunto Delta|n|966|-6407|-38900
+Conjunto Rio Madeira|n|99|-7547|-63068
+Conjunto Habitacional Nossa Senhora do Livramento|n|1065|-3303|-39267
+Conjunto Habitacional Conceição Lyra|n|1750|-9135|-36027
+Conjunto Habitacional Conceição Lyra 2|n|1750|-9133|-36028
+Conjunto Habitacional José Carlos Pedrosa|n|1750|-9102|-36068
+Conjunto Habitacional Dracena K|n|3426|-21511|-51554
+Conjunto Habitacional Ismar vilela|n|177|-3758|-49572
+Conjunto Lagoa da Esperança|p|1174|-6254|-35399
+Conjunto Habitacional João Machado|n|465|-2903|-41918
+Conjunto Residencial Colinas do Arizona|n|1681|-9896|-36822
+Conjunto Adiel Dias|n|1781|-11009|-37323
+Conjunto Santa Terezinha|n|1781|-10993|-37320
+Conjunto Habitacional Carlos Alberto do Amaral (Toca dos Leões)|n|3265|-22441|-43714
+Conjunto Nossa Senhora do Carmo|n|1763|-10485|-37095
+Conjunto Nova Cruz|n|943|-2903|-40204
+Conjunto Habitacional Ivo Baranda|n|2258|-21831|-42700
+Conjunto Nem|i|1099|-6362|-35164
+Conjunto Habitacional Prefeito Agostinho Nino Deperon|n|3785|-21842|-47250
+Conjunto Habitacional Pedro Lacerda Gontijo|n|2946|-20111|-45294
+Conjuntinho|n|904|-4349|-38812
+Conjunto Habitacional Mato Grosso|n|461|-3247|-44598
+Conjunto Residencial Raimundo Nonato Lopes|n|1708|-9257|-35993
+Conjunto Habitacional Novo Tamboril|n|1060|-4838|-40338
+Conjunto Luiz Gonzaga|n|1744|-9588|-35872
+Conjunto Residencial Engenheiro José Monte Sobral|n|1785|-10789|-37159
+Conjunto Residencial Armando Lyra|n|1738|-9034|-36040
+Conjunto Francisco Sampaio da Silva|n|1730|-10172|-36827
+Conjunto Habitacional Agro-Urbano Rosas do Sol - CHAROS|o|5569|-15913|-47701
+Conjunto Habitacional Abílio Egídio de Souza|n|3476|-23379|-48194
+Conjunto Residencial Otávio Gomes|n|1667|-9403|-36086
+Conjunto Habitacional Fernando França|n|1765|-10677|-36951
+Conjunto Residencial Carlos Moura|n|1719|-9457|-35561
+Conjunto Habitacional Santana do Mundaú|n|1736|-9181|-36221
+Conjunto Habitacional São Pedro|n|3343|-22125|-48464
+Conjunto Habitacional Socorro Marreiros|n|827|-6247|-41429
+Conjunto Habitacional Vale Verde|n|2563|-20565|-43004
+Conjunto Residencial Raimundo Nonato Lopes|n|1660|-9254|-35996
+Conjunto Alto da Barra|n|1655|-9821|-35928
+Conjunto Eldorado|n|4075|-23415|-53385
+Conjunto Residencial Maria José Correia Fontan|n|1721|-9375|-36382
+Conjunto Residencial Prefeito José Joaquim da Silva|n|1721|-9376|-36379
+Conjunto Habitacional Odilon Milani|n|3429|-22438|-50193
+Conjunto Habitacional Mutirão|n|4167|-24617|-54224
+Conjunto Habitacional Água Viva|n|1746|-9538|-36425
+Conjunto Maria de Lourdes Rufino|n|1692|-8933|-35554
+Conjunto Maria de Lourdes|n|1278|-6803|-35592
+Conjunto Habitacional Joaquina de Enoque|n|696|-6979|-41347
+Conjunto Habitacional Francisco Mendes da Silva|n|3777|-22457|-51752
+Conjunto Manoel Ferreira Pires|n|1096|-5756|-35995
+Conjunto das Grevíleas|n|4300|-23092|-52176
+Conjunto São Geraldo|n|1139|-6279|-37803
+Conjunto Habitacional Prefeito José Angerry|n|794|-5682|-42729
+Conjunto Palestina|a|2240|-12275|-41208
+Conjunto Leal Landia|a|1366|-6958|-35412
+Conjunto Bom Lugar|o|966|-6436|-38938
+Conjunto GH Um|o|966|-6364|-38834
+Conjunto Posto Agrícola|o|966|-6423|-38939
+Conjunto Posto Agrícola I|o|966|-6423|-38937
+Conjunto Posto Agrícola II|o|966|-6422|-38935
+Conjunto MA-020|o|512|-4108|-44114
+Conjunto Habitacional São Francisco de Assis|o|3692|-23726|-47431
+Conjunto Habitacional Cocais|o|3390|-21796|-47011
+Conjunto Viscoza - Piabanha|o|1896|-15488|-39573
+Conjunto Kaokita|o|3332|-21940|-50709
+Conjuro|o|631|-4890|-43739
+Conjunto Nova Coremas|o|1305|-7012|-37919
+Conjunto Habitacional Anizio Aragão|o|1773|-9978|-37090
+Conjunto Anhanguera|o|5456|-16599|-48915
+Conjunto Onofre Soares|o|1404|-6438|-37637
+Conjunto Novo|o|1759|-10471|-36424
+Conjunto Habitacional São Domingos|o|763|-7693|-41553
+Conjunto José Firmino|o|1669|-9273|-36300
+Conjunto Elvira Barbosa de Souza|o|1775|-10168|-37310
+Conjunto Convento|o|1864|-14061|-39553
+Conjunto Habitacional José Pascomino Milagres|o|3020|-20790|-43330
+Conjunto Habitacional Dario Santos Durães|o|2547|-16117|-42515
+Conjunto Habitacional José Vieira Lima|o|1768|-10368|-37202
+Conjunto Habitacional Ascendino Paiva|o|3014|-20104|-42832
+Conjunto Valdson Félix|o|1752|-10139|-36931

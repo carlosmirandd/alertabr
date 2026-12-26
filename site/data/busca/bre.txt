@@ -1,0 +1,392 @@
+Brejo da Guabiraba|b|1596|-7992|-34933|10620
+Brejo de Beberibe|b|1596|-7999|-34923|7738
+Vila Bretas|b|2558|-18872|-41961|4565
+Jardim Bressan|b|4290|-24751|-53741|3863
+Bremer|b|4528|-27196|-49608|3300
+Nova Vila Bretas|b|2558|-18869|-41968|1770
+Vila Bressani|b|3677|-22771|-47156|1148
+Brejo|b|1655|-9827|-35887|1020
+Brenner|b|4730|-28649|-53607|419
+Brejinho dos Vieiras|b|1073|-6778|-39283|206
+Vila Bressan|b|4507|-27058|-51226|113
+Brejaubinha|d|2558|-18776|-42217
+Brejo do Amparo|d|2642|-15447|-44397
+Brejinho das Ametistas|d|1892|-14263|-42525
+Brejo da Serra|d|2125|-10124|-43281
+Brejo de São Félix|d|582|-5586|-43544
+Brejaúba|d|2435|-19205|-43150
+Brejinho|d|906|-7188|-40023
+Brejinho|d|915|-7174|-38919
+Brejo do Mutambal|d|3080|-15556|-44006
+Brejo de São Caetano|d|2697|-14647|-44045
+Brejo Grande|d|1049|-7250|-39759
+Brejo Mata Fome|d|2972|-14842|-44207
+Brejo de Minas|d|2922|-18294|-42382
+Brejo Luiza de Brito|d|2108|-12858|-42037
+Brejão de Miravânia|d|2731|-14657|-44363
+Brejo Bonito|d|2471|-19006|-46612
+Brejo Grande|p|3191|-21669|-41261
+Brejo|p|2239|-15080|-40814
+Brejal|p|3229|-22261|-43048
+Brejinho 2|p|1652|-9879|-36580
+Brejinho|p|501|-4952|-43139
+Brejão|p|3048|-17781|-41235
+Brejinho|p|469|-4291|-45009
+Brejo Alegre|p|2626|-20017|-44664
+Brejinho|p|913|-7305|-39220
+Brejo Grande|p|1900|-10539|-40399
+Breu|p|284|-2466|-48294
+Brejo dos Caboclos|p|613|-4201|-45990
+Brejo Velho|p|490|-4735|-46455
+Brejo|p|954|-3290|-41112
+Brejo do Saco|p|1860|-10839|-43179
+Brejo Grande|p|3245|-21350|-41012
+Brejo Grande do Sul|p|3132|-21043|-40981
+Brejo do Espírito Santo|p|2170|-13306|-44274
+Brejo de Fora|p|2198|-9534|-41046
+Brejo da Brazida|p|2198|-10335|-41770
+Brejo de Dentro|p|2198|-9594|-41046
+Brejo Grande|p|2040|-10026|-38533
+Brejinho de Baixo|p|2040|-10027|-38567
+Brejo da Taboa|p|2125|-10477|-42603
+Brejões|p|2088|-11289|-41067
+Brejinho I|p|1743|-9931|-36510
+Brejinho II|p|1743|-9880|-36579
+Brejinho do Ismael|p|582|-5889|-43294
+Brejo|p|2151|-13310|-42942
+Brejo das Flores|p|665|-3919|-45354
+Brejinho|p|1739|-9452|-37529
+Brejão|p|2455|-18657|-47336
+Brejinho 1|p|1629|-7582|-37477
+Brenha|p|1043|-4212|-38830
+Brejinho|p|2450|-16509|-44083
+Brejo Grande|p|2082|-11332|-40668
+Brejo Grande de Cima|p|2082|-11348|-40693
+Brejo Bonito|p|5356|-18152|-49655
+Brejo dos Bois|p|1693|-9835|-36544
+Brejinho|p|2971|-15857|-44009
+Brejo de João Alves|p|1581|-8713|-36027
+Brejinho da Serra Negra|p|2111|-12041|-42983
+Brejo do Meio|n|216|-5478|-49235
+Brejo Grande|p|586|-4533|-45599
+Brejo Grande|p|1878|-12850|-42719
+Brejinho|p|3080|-15679|-44058
+Brejo das Freiras|p|1250|-6671|-38495
+Brejo da Onça|p|870|-5891|-41366
+Brejo dos mariano|p|870|-5458|-41297
+Brejinho|p|1924|-11146|-38589
+Brejeiro|p|1984|-11501|-41877
+Sítio Brejinho|p|1594|-8801|-36067
+Brejinho I|p|631|-4912|-43775
+Brejo|p|1845|-10436|-38191
+Brejo da Missão|p|1843|-12042|-44480
+Brejo Novo|p|1651|-9671|-36338
+Brejo|p|871|-5740|-42878
+Brejaubinha|p|3111|-20190|-41265
+Brejo Velho|p|1582|-8940|-36721
+Brejo de Cima|p|2090|-13313|-41571
+Brejinhos|p|2208|-12422|-44174
+Brejo do Meio|p|1964|-11613|-42734
+Brejo da Fortaleza|p|762|-6751|-41833
+Brejão|p|2032|-14099|-45614
+Brejo|n|1784|-10970|-37633
+Brejinho|p|682|-5859|-41117
+Brejo da Conceição|p|1814|-10284|-36621
+Brejo|p|2679|-17819|-44693
+Brejo|n|1535|-8230|-35556
+Brejinho|p|1280|-6350|-37811
+Bredápolis|p|4082|-24042|-52846
+Brejão da Catinga|n|1900|-10440|-40840
+Brejão|i|533|-5959|-45685
+Brejo da Conceição|p|735|-8912|-44465
+Brejo dos Mártires|p|2551|-15045|-43151
+Brejinho|i|1588|-8307|-36715
+Brejinho|p|392|-6334|-47842
+Brejo Fundo|p|422|-9659|-47679
+Brejaúba dos Baianos|p|3093|-18444|-42352
+Brejão|p|758|-9390|-43737
+Alto Brejo|n|1052|-3534|-39155
+Breu|p|307|1817|-50876
+Brejo|q|2956|-15977|-44718
+Fazenda Brejo dos Anjicos|q|2956|-15975|-44783
+do Brejo da Felicidade.|q|2956|-15840|-44946
+Brejo Grande|n|2189|-12429|-38468
+Brejinho|i|460|-4852|-46620
+Brejo Grande|i|460|-5346|-46767
+Brejinho da Serra|i|1589|-9123|-38264
+Brejo do Engenho da Guaíba|q|1888|-12665|-38920
+Breu|i|1641|-8503|-37278
+Brejinhos-Oiteiro|q|1556|-7821|-35512
+Brejinhos|q|1556|-7816|-35517
+Breu|i|97|-2606|-65949
+Brejinho|q|2118|-10642|-37884
+Brejo Mole|q|2076|-14137|-39269
+Brejinho|q|1902|-11660|-41621
+Brejo dos Padres 2|i|1631|-9132|-38198
+Brejos dos Padres|i|1631|-9124|-38195
+Jardim Brejo das Almas|n|2540|-16467|-43456
+Brejinho|i|445|-6330|-47574
+Brejão|i|445|-6174|-47481
+Brejo Grande|q|2030|-13716|-39219
+Brejo dos Almeidas|q|2124|-13151|-41993
+Brejo de Dentro|q|1506|-7899|-37673
+Sítio Brejo de Dentro|q|1506|-7902|-37670
+Brejinho|q|1950|-15351|-40888
+Brejo São Caetano|q|2697|-14648|-44036
+Brejo|q|2697|-14764|-43938
+Brejão|q|5377|-12993|-46663
+Brechó|n|2363|-19752|-50095
+Brejo Grande|q|836|-6352|-42621
+Brejo do Burgo|i|1965|-9339|-38483
+Fazenda Brejo do Gama|i|1572|-8308|-38629
+Brejinho / Pau Ferrado|q|1564|-8623|-35892
+Brejinho Barreiro|i|2972|-14849|-44270
+Brejão|i|5156|-21147|-55722
+Brejal|n|3143|-19437|-40628
+Brejinho|i|1507|-8394|-38727
+Brejo do Gama|i|1507|-8314|-38627
+Brejinho|n|1825|-11393|-37824
+Bredos de Baixo|q|1484|-8171|-38000
+Bredos de Cima|q|1484|-8164|-38009
+Bredos de Cima 2|q|1484|-8157|-38013
+Bredos de Cima 3|q|1484|-8155|-38011
+Brejinhos|q|458|-9996|-45906
+Brejão da Grota|q|1847|-10642|-40478
+Brejo|q|534|-2187|-44657
+Brejinho|q|2154|-15356|-40882
+Brejinho|i|1354|-6759|-34981
+Brejo|q|2312|-16931|-42535
+Brejo|q|2172|-11990|-38837
+Brejão Santa Maria|q|391|-11701|-47722
+Brejão|q|835|-9362|-44490
+Vila Breda|l|3700|-22636|-47681
+Brejinho|q|1491|-7347|-37287
+Brejo dos Negros|q|1759|-10468|-36485
+Brejinho|i|444|-9648|-47916
+Brejo Comprido (Kawrakurenisdu)|i|444|-9683|-48091
+Brejo Novo (TI Funil)|i|444|-9654|-48361
+Brejo Novo (TI Xerente)|i|444|-9516|-47928
+Brejo Verde|i|444|-9540|-48026
+Brejo do Ouro|i|444|-9485|-48247
+Brejão|i|444|-9744|-47900
+Brejo dos Crioulos|q|3082|-15717|-43785
+Brejo do Amparo|q|2439|-15434|-44388
+Brejo do Amparo 2|q|2439|-15434|-44387
+Brejo Grande|q|2592|-15580|-42093
+Bairro Brejão|n|3300|-20191|-47787
+Brejinho ou Sete de Maio|a|490|-4594|-46449
+Chácaras Brejão|o|3067|-18777|-48195
+Brejo|q|2864|-18599|-44174
+Brejal|l|3260|-22288|-42916
+Brejo da Ilha|a|518|-6682|-47440
+Brejo Velho|o|1509|-8360|-36014
+Brejo Velho 1|o|1509|-8354|-36005
+Brejo Velho 2|o|1509|-8350|-36001
+Fazenda Brejo Lucaia|o|2239|-14746|-40604
+Brejo do Cajueiro|a|1807|-10292|-36831
+Brejo|a|1632|-8755|-35137
+Brejinho|a|594|-3866|-45076
+Brejal 2|o|3229|-22260|-43026
+Assentamento Brejão|a|1950|-15563|-40786
+Brejinho|a|385|-9695|-48592
+Brejo Grande|o|3139|-19413|-39923
+Brejo|o|653|-5284|-42840
+Povoado Brejo do Pascual|o|653|-5260|-42984
+Brejinho II|o|501|-4690|-42979
+Brejal|o|2857|-22137|-45843
+Brea|o|941|-7073|-39469
+Sítio Brejinho|o|941|-7130|-39586
+Nova Brejolândia|a|1881|-12431|-43778
+Brejo Social|l|483|-4280|-46881
+Brejo João Cara Limpa|o|5410|-15343|-47401
+Brejão|o|3815|-22065|-46716
+Brejinho|o|1535|-8282|-35636
+Brejo Grande|o|1535|-8292|-35624
+Sítio Brejinho Perto de São Severino|o|1535|-8277|-35589
+Sítio Brejo de Vila|o|1535|-8281|-35604
+Novo Brejo|o|475|-5759|-45322
+Brejinho|o|826|-7036|-41446
+Brejo|o|2201|-11602|-39032
+Brejo de Porcina|o|2201|-11611|-39040
+Brejetuba|o|3415|-22556|-45049
+Brejinho|o|1900|-10471|-40278
+Brejinho|l|1604|-8352|-36522
+Brejinho|o|1953|-10538|-38865
+Brejo Grande|o|1074|-3591|-41103
+Brejo Grande I|o|1074|-3588|-41102
+Brejo Vieira|o|1750|-9165|-36091
+Brejo do Meio|o|613|-4221|-46081
+Brejo dos Bezerra|o|613|-4515|-45765
+Brejo dos Sabinos II|o|954|-3297|-41106
+Breu|o|232|-1783|-55393
+Brejo|o|2177|-12468|-39226
+Brejo dos Padres|o|1892|-14147|-42574
+Brejinho|o|1860|-10737|-42922
+Brejo do Estreito|o|1860|-10706|-42892
+Brejinho|o|1492|-8092|-36312
+Brejo do Arroz|o|2220|-10997|-38761
+Brejo do Silva|o|2220|-11059|-38715
+Brejão|o|2930|-19453|-42453
+Brejo|o|2585|-20004|-44280
+Brejo de João Alves|o|2194|-12421|-41673
+Brejo dos Morenos|o|2194|-12397|-41684
+Brejão|o|2194|-12286|-41869
+Fazenda Brejinhos|o|2194|-12345|-41754
+Brejo Grande|o|999|-7377|-38716
+Brejinho|o|1352|-6678|-35209
+Brejinho 1|o|1352|-6686|-35210
+Brejinho|o|2064|-13041|-42783
+Brejo do Capitão Profirio|o|2064|-13133|-42602
+Sítio Brejo de Baixo|o|1027|-5529|-39668
+Sítio Brejo de Baixo I|o|1027|-5533|-39662
+Brejo Grande da Martinha|o|2198|-9885|-41298
+Brejaúba|o|3114|-20655|-41263
+Brejo da Lagoa|o|1614|-8371|-36095
+Brejinho|o|808|-7037|-42379
+Brejinho|o|823|-4348|-41511
+Brejo Dois Irmãos|o|2125|-10162|-43140
+Brejo do João|o|656|-5834|-44732
+Brejinho|o|2158|-11612|-37914
+Brejinho 2|o|2158|-11485|-38009
+Brejinho de Fora|o|1589|-9083|-38290
+Sítio Brejo Santo Antônio|o|1486|-7483|-40118
+Brejo|o|2178|-12515|-44911
+Brejo Grande|l|487|-4529|-45594
+Brejo dos Aflitos|o|1938|-13245|-44603
+Sítio Bredos|o|1365|-7908|-37170
+Brejinho|o|2135|-12361|-38313
+Brejo do Arroz|o|2021|-11216|-38069
+Brejo|o|1763|-10344|-37048
+Brejinho 2|o|1743|-9882|-36582
+Brejo de Cima|o|582|-5511|-43474
+Brejo do Peixe|o|582|-5416|-43515
+Brejo de São Jose|o|2151|-13325|-42935
+Brejinho de Fátima|o|785|-3285|-41415
+Brejinho de São Francisco|o|785|-3261|-41433
+Brejo das Mocas|o|2117|-12555|-43036
+Brejinho|o|1804|-9906|-37616
+Brejinho 2|o|1629|-7577|-37470
+Brejinho|o|986|-7582|-39306
+Brejo do Tomaz|o|731|-10208|-45186
+Bretanha|o|4827|-32504|-53068
+Brejo Seco|o|1001|-7306|-38850
+Brejão|o|2450|-16472|-44129
+Brejinho|o|2171|-12972|-44092
+Brejinho|o|545|-5356|-47340
+Brejo do Meio|o|545|-5310|-47371
+Brejo|o|1695|-9683|-36556
+Brejinho|o|2397|-20253|-44589
+Sítio Brejo da Jaqueira|o|1468|-8375|-35961
+Brejão|o|2650|-16380|-41080
+Brejo dos Bois 2|o|1693|-9835|-36538
+Brejo Santo André|o|2540|-16180|-43334
+Brejinho 1|o|1581|-8679|-35981
+Brejinho 2|o|1581|-8678|-35979
+Brejinho 3|o|1581|-8679|-35976
+Brejão|o|1581|-8741|-36070
+Brejo do Lima|o|1281|-7416|-34946
+Brejo dos Aguiar|o|1975|-13481|-41323
+Brejos|o|1967|-12569|-39097
+Fazenda Brejo|o|1738|-8961|-36074
+Brejo de Santa Tereza|o|2116|-13503|-42138
+Brejão|o|3037|-19916|-41974
+Brejinhos|o|1869|-16011|-39100
+Brejo Velho|o|2738|-15269|-43046
+Brejinho|o|1941|-11431|-38196
+Brejo do Segredo|o|1885|-10698|-43673
+Brejão|o|1885|-10701|-43617
+Brejo|o|2146|-12553|-39441
+Brejinho|o|1016|-6266|-39043
+Brejo Novo|o|1878|-12652|-42776
+Fazenda Brejo Limpo|o|3401|-20802|-48633
+Sítio Brejinho|o|1604|-8348|-36515
+Brejo|o|1858|-11895|-40172
+Brejo das Freiras 1|o|1250|-6679|-38501
+Brejinho|o|2691|-19867|-45585
+Brejo Grande|o|577|-4015|-45179
+Sítio Brejinho 1|o|1502|-8317|-35748
+Sítio Brejinho 2|o|1502|-8300|-35771
+Brejo Grande|o|870|-5954|-41383
+Brejaúba|o|2810|-18491|-42519
+Brejo|o|1069|-3730|-39434
+Brejo Santana|o|2608|-15078|-44129
+Brejão|o|2838|-20746|-43407
+Brejão|o|2765|-19035|-47623
+Brejo Grande|o|3189|-22191|-41577
+Brejinho|o|1564|-8618|-35887
+Brejinho da Serra|o|2529|-18738|-44792
+Brejos|o|2373|-20689|-45471
+Brejaúba|o|2667|-17545|-41826
+Brejinho|o|462|-3520|-43185
+Brejinho 1|o|1612|-8764|-35872
+Brejinho 2|o|1612|-8763|-35870
+Brejão|o|1612|-8861|-35857
+Brejinho|o|522|-7043|-46008
+Brejinho|o|2894|-18327|-42912
+Brejão da Itioca|o|1799|-10534|-36626
+Brejo da Fazenda|o|1882|-12434|-42348
+Sítio Brejinho|o|1484|-8223|-38094
+Brejo Tanque do Marinho|o|1407|-7459|-35466
+Sítio Brenhas|o|1736|-9194|-36188
+Brejo de Baixo|o|1964|-11623|-42735
+Fazenda Brejo do Coelho|o|1847|-10552|-40258
+Brejo Velho 1|o|1600|-8366|-35712
+Brejo Velho 2|o|1600|-8358|-35713
+Brejo|o|798|-9615|-45193
+Brejo|o|1832|-13476|-42096
+Brejinho|o|2584|-16320|-44924
+Brejo Grande|o|2584|-16189|-44781
+Brejinho|o|1318|-6625|-35640
+Brejo|o|796|-5552|-42736
+Brejaúba|o|2610|-17455|-41711
+Brejão|o|3834|-21784|-46725
+Brejo|o|1875|-14391|-40651
+Assentamento Brejinho|o|875|-5120|-41967
+Fazenda Brejão|o|2032|-14121|-45651
+Brejão|o|2840|-22441|-45522
+Sítio Brejo Seco|o|1490|-8978|-36516
+Brejinho|o|1881|-12688|-44040
+Brejo Novo|o|487|-4441|-45691
+Brejo da Fortuna|o|487|-4221|-45678
+Brejo dos Bezerros|o|487|-4475|-45788
+Brejão|o|2288|-21378|-46911
+Brejo do Retiro|o|2342|-17973|-44210
+Brejaúba|o|2248|-18991|-42510
+Brejinho|o|1367|-7597|-35544
+Brejinho|o|644|-3961|-45233
+Brejo de Dentro|o|1408|-7751|-35832
+Sítio Brejo de Dentro 1|o|1645|-7751|-35837
+Sítio Brejo de Dentro 2|o|1645|-7752|-35834
+Brejo Alegre|o|2451|-19011|-44212
+Fazenda do Brejo|o|3250|-21433|-41964
+Brejão|o|2425|-17058|-44233
+Brejão|o|2391|-22094|-45617
+Brejal|o|2994|-20111|-42604
+Brejo|o|2925|-19037|-44032
+Fazenda Brejinho|o|2745|-15078|-42543
+Brejão|o|688|-5770|-42539
+Brejo Grande|o|2947|-15171|-42754
+Brejo de Itinga|o|2430|-16175|-41851
+Brejãozinho|o|2574|-22093|-45584
+Brejo das Meninas|o|843|-8833|-45394
+Brejinho|o|2649|-19210|-44091
+Brejo das Pedras|o|959|-4216|-38970
+Brejo das Pedras I|o|959|-4219|-38970
+Brejo|o|1687|-8901|-35415
+Brejo dos Altos|o|844|-8931|-44280
+Brejinho|o|853|-7076|-42547
+Brejaúba|o|2995|-18429|-42688
+Brejo Novo|o|813|-8686|-44248
+Brejo da Conceição II|o|735|-8910|-44484
+Comunidade Brejão|o|2292|-17872|-42607
+Brejinho|o|2814|-20261|-45233
+Brejinho|o|845|-6926|-41469
+Assentamento Brejo Seco|o|717|-8415|-41982
+Brejo|o|2658|-17031|-42675
+Brejo|o|2681|-19662|-45036
+Assentamento Brejinho|o|812|-7898|-42766
+Assentamento Brejo|o|812|-7966|-42745
+Brejo|o|5486|-13696|-46849
+Brejo Feio|o|381|-6217|-47884
+Vila Brehm|o|5064|-29524|-50086
+Brejo|o|809|-5901|-42470

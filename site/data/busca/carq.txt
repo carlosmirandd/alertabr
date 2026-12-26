@@ -1,0 +1,9 @@
+Carqueijo|d|1010|-3840|-40731
+Carqueja|p|925|-4472|-38926
+Carqueija|l|1584|-7958|-35476
+Carqueja I|o|925|-4473|-38941
+Carqueja II|o|925|-4475|-38940
+Carqueja III|o|925|-4460|-38932
+Carqueja do Mota|o|925|-4456|-38945
+Sítio Carqueja|o|925|-4456|-38959
+Carqueijo|o|691|-7350|-41007

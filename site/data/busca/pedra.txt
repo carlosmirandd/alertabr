@@ -1,0 +1,556 @@
+Pedras|b|949|-3878|-38514|17101
+Pedra de Guaratiba|b|3242|-22998|-43638|11950
+Pedra 90|b|5219|-15634|-55950|25838
+Pedra Mole|b|882|-5013|-42782|13890
+Pedra do Descanso|b|1957|-12266|-38982|12703
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Pedra Miúda|b|882|-5205|-42745|3728
+Pedra Ferrada|b|1957|-12171|-38988|3154
+Morro das Pedras|b|4398|-27712|-48506|3222
+Pedras Brancas|b|4793|-30166|-51401|4878
+Pedra do Bode|b|1590|-9403|-40476|2762
+Pedra do Lord|b|2044|-9425|-40536|1476
+Pedras|b|976|-3893|-38507|2132
+Pedra Redonda|b|1588|-8356|-36678|1993
+Pedra dos Búzios|b|3173|-20340|-40333|961
+Pedra Redonda|b|4931|-30126|-51243|570
+Pedras|b|1|-9929|-63040|1070
+Pedra Branca|b|2600|-19415|-42590|788
+Pedra da Saudade|b|1050|-4324|-40155|1222
+Residencial Pedra linda|b|2456|-19479|-42626|756
+Pedra de Amolar|b|4383|-26447|-49217|677
+Alto da Pedra|b|4654|-28662|-50436|622
+Pedra Negra|b|2754|-17834|-40349|407
+Jardim Pedra Branca|b|3535|-23112|-48615|487
+Recanto das Pedras|b|2851|-20398|-42887|316
+Pedra Bola|b|973|-5805|-38313|475
+Pedra de Fogo|b|909|-6893|-39872|363
+Pedra Verde (Domingas Dias)|b|3888|-23495|-45143|163
+Pedras|b|1511|-8664|-35723|166
+Pedra Furada|b|2762|-19778|-43068|147
+Pedra Branca|b|5280|-15843|-54397|41
+Pedra Preta dos Montes|d|2743
+Pedra de Fogo|d|1057|-3682|-40596
+Pedra Selada|d|3237|-22339|-44396
+Pedras de Marilândia|d|3069|-16202|-46421
+Lagoa das Pedras|d|940|-5420|-40776
+Pedras|d|1007|-5134|-38241
+Pedra Branca do Araraquara|d|4048|-25975|-48889
+Pedra Branca de Itararé|d|3532|-23957|-49285
+Pedra Grande|d|2261|-15980|-40888
+Pedras|d|82|-2796|-57278
+Pedras|d|1763|-10484|-37092
+Pedra Branca|d|904|-4510|-38784
+Pedra do Sino|d|2387|-20904|-43827
+Pedras Brancas|d|5007|-29022|-51078
+Pedras de Una|d|2227|-15279|-39009
+Pedras Brancas|d|912|-5156|-38879
+Pedras Negras|d|45|-12852|-62902
+Pedra Menina|d|2894|-18116|-43114
+Pedra e Cal|d|962|-4854|-38739
+Pedra Corrida|d|2826|-19093|-42159
+Santa da Pedra|d|2977|-16628|-44491
+Pedra Bonita|q|3242|-22987|-43280
+Pedra do Sal|q|3242|-22898|-43185
+Pedra do Sal (Ladeira do Pedro Antônio)|q|3242|-22898|-43187
+Pedra Preta|p|2743|-16399|-44148
+Pedra Grande 3|p|1590|-9179|-40302
+Pedra Branca|p|264|-2585|-55137
+Pedra Branca|p|1162|-5201|-37449
+Lagoa de Pedras|p|2044|-9334|-40243
+Pedra do Sal|p|817|-2816|-41733
+Pedra de Baixo|p|1834|-12226|-38416
+Lagoa das Pedras dos Rodrigues|p|978|-3472|-39432
+Pedra Branca|p|208|-4124|-55793
+Pedra Branca|p|5381|-18414|-47956
+Lagoa da Pedra|p|2120|-9462|-38113
+Pedra d'Água|p|995|-4011|-38851
+Pedra do Rumo|p|469|-4235|-44722
+Pedra|p|2626|-20010|-44651
+Pedra Preta|p|2611|-22481|-45407
+Pedra da Princesa|p|2611|-22475|-45398
+Bairro das Pedras|p|3523|-24020|-48760
+Pedra|p|2175|-12550|-38769
+Pedra|p|2153|-10639|-38528
+Morro da Pedra|p|5047|-29700|-50896
+Sítio Pedras|p|1440|-6963|-35192
+Morro da Pedra|p|4907|-29696|-50891
+Pedra de Amolar|p|1824|-10917|-38100
+Pedrão|p|1675|-9437|-37954
+Pedra d'Água II|n|3824|-23102|-45885
+Lagoa de Pedra|p|1492|-8052|-36291
+Pedra do Serrote|p|1852|-11256|-39091
+Pedra de Coco|p|1051|-4026|-40908
+Das Pedras|p|1919|-12421|-38499
+Lagoa das Pedras|p|2086|-10622|-39345
+Pedra Branca|p|2086|-10315|-39187
+Pedra d'Água dos Alexandres|p|1735|-9357|-37366
+Pedra Branca|p|599|-5291|-44547
+Pedra de Fogo|p|599|-5443|-44467
+Pedras Grandes|p|195|-699|-47887
+Pedra Grande do Adilino|p|661|-3517|-43815
+Pedra de Légua|p|1779|-11270|-37827
+Lagoa da Pedra|p|2125|-9749|-42831
+Pedra Pintada|n|138|2882|-60688
+Pedra Branca|n|3610|-23683|-46161
+Pedra Preta|p|1743|-10023|-36569
+Pedra Preta|p|1059|-5273|-38001
+Lagoa das Pedras|p|785|-3072|-41381
+Pedra do Salgado|p|665|-4333|-45116
+Lagoa da Pedra|i|1590|-9006|-40294
+Pedra Tapada|p|1584|-7945|-35585
+Lagoa das Pedras|p|1014|-5677|-40748
+Lagoa da Pedra|q|2239|-14737|-40712
+Pedras|p|570|-3442|-45180
+Pedra Preta|p|1633|-7826|-36159
+Pedra Lisa|p|968|-5382|-40400
+Lagoa da Pedra|p|1717|-9674|-37374
+Pedra do Viado|p|1581|-8639|-36031
+Pedra do Fogo|p|2163|-11932|-38987
+Fazenda Pedra Limpa|p|1659|-9670|-36201
+Fazenda Pedra Grande|p|2362|-21653|-46171
+Pedrão|p|1710|-9527|-37251
+Pedra Branca|p|3168|-20690|-41046
+Loteamento Pedra Branca|n|1162|-5192|-37439
+Lagoa da Pedra|p|1694|-9765|-36722
+Pedra do Lago|p|3603|-24144|-47289
+Pedra Redonda|p|1250|-6641|-38377
+Jardim Pedramar|n|3544|-23321|-46031
+Pedras|p|565|-3762|-44305
+Pedras|p|1893|-11791|-41462
+Pedra do Rumo|p|1777|-11473|-37636
+Pedra Branca|p|1362|-7344|-35528
+Pedra Branca|p|1593|-8299|-35377
+Lagoa das Pedras|p|2233|-11542|-40059
+Pedras|p|871|-5866|-42717
+Lagoa da Pedra|p|1510|-7811|-35733
+Lagoa das Pedras|p|901|-3898|-39424
+Pedra d'Água dos Alexandres|p|1727|-9357|-37366
+Pedra Bela|n|3314|-23067|-46635
+Pedra Negra de Cima|p|2586|-20066|-44731
+Pedra Branca|p|2174|-12845|-39502
+Pedrão de Cima|p|2816|-22318|-45425
+Pedras|p|705|-4458|-42191
+Loteamento Pedral|i|158|-3261|-52221
+Pedra Comprida|p|677|-9182|-43000
+Pedras Altas|p|1324|-7561|-35778
+Pedra Atravessada|p|1315|-7319|-37121
+Pedras|p|1792|-10398|-36973
+Pedra Grande|p|359|-5415|-48573
+Pedra Vermelha|n|3587|-23252|-46544
+Pedras Emendadas|p|1068|-6608|-38838
+Pedra Vermelha|p|2839|-22503|-45486
+Pedra Branca|p|1213|-5882|-35640
+Pedra Redonda|n|903|-4592|-37797
+Pedra Redonda|p|766|-8008|-41482
+Lagoa da Pedra|q|2000|-11309|-41861
+Pedra d'Água|p|1300|-7408|-36007
+Pedra|q|1900|-10190|-40883
+Lagoa da Pedra|i|533|-5857|-45914
+Pedra Grande|i|533|-5868|-45874
+Pedra Preta|q|2641|-15818|-43315
+Pedra da Onça|i|234|1436|-55663
+Pedra Fazenda Volta|q|1874|-13470|-43427
+Pedras|q|1874|-13246|-43388
+Pedra Preta|i|1602|-8259|-38834
+Pedra D'água|i|1588|-8335|-36696
+Pedral/Pagão|i|99|-7659|-62323
+Alto de Pedra|q|541|-3231|-44113
+Pedras|q|541|-3237|-44079
+Pedra Branca|p|850|-9063|-42980
+Pedra Grande|i|125|-355|-66592
+Pedra da Onça|i|232|1923|-55759
+Pedra Negra da Extrema|q|1860|-11713|-43390
+Pedra Alta|n|1852|-11140|-39168
+Pedra Vermelha|n|2086|-10361|-39510
+Lagoa da Pedra|q|2483|-18238|-43608
+Lagoa da Pedra|q|1487|-9279|-36613
+Pedral|i|9|-11979|-64887
+Pedras Negras|q|9|-10764|-65324
+Pedra Azul|n|3119|-20380|-41031
+Pedra Branca|i|656|-6082|-44735
+Pedra Branca / Tumbalala|i|1944|-8569|-39454
+Pedra Branca|i|1944|-8569|-39454
+Pedras Altas|n|1911|-11185|-40044
+Pedra Grande|q|1952|-12072|-37715
+Pedras|i|1528|-8499|-38523
+Pedra Rasa|q|1898|-14038|-39069
+Pedra Branca|q|5272|-16049|-56554
+Pedra Viva|q|5272|-16265|-56640
+Pedraria|i|124|-3069|-68071
+Pedra Grande / Pedrão / Pedrão Cabitutu|i|210|-6669|-57627
+Pedra Rasa|q|2076|-13907|-38967
+Lagoa das Pedras|q|1060|-4769|-40320
+Vila Pedra Cem|n|2811|-16018|-41260
+Pedra|q|2014|-15065|-40555
+Pedra Grande|q|1931|-12047|-37728
+Pedral Uxiu|i|137|2713|-62657
+Pedra do Sol|i|146|4093|-60621
+Pedra Preta|q|2726|-17407|-42242
+Alto de Pedra 2|q|563|-2946|-45093
+Alto de Pedra|q|563|-2943|-45082
+Lagoa das Pedras|q|1650|-9318|-37870
+Pedra Preta|q|2697|-14597|-44147
+Pedra de Amolar|n|4420|-26857|-48772
+Pedra de Fogo|i|1482|-8356|-38897
+Pedra Branca|q|2212|-13551|-39272
+Pedra Branca I|q|2212|-13562|-39271
+Pedra Branca do Riacho do Ouro|q|2212|-13566|-39265
+Lagoa da Pedra|i|1828|-8661|-39388
+Pedra d'Água|q|1330|-7187|-35632
+Pedra Bonita|i|5200|-11138|-58342
+Lagoa da Pedra|q|1984|-11521|-41912
+Lagoa da Pedra 2|q|1984|-11496|-41887
+Pedra Lisa|q|1984|-11574|-41952
+Pedra Lisa I|q|1984|-11549|-41980
+Pedra Preta|i|150|4713|-60474
+Pedra Preta 2|i|150|4698|-60483
+Pedra Branca|i|136|3476|-64139
+Pedral Velho|i|136|3523|-62313
+Pedra Branquinha|n|1789|-10769|-37125
+Pedra Preta|i|5202|-14483|-53114
+Pedra Lisa|i|5051|-27374|-53740
+Pedra do Amolar|q|1572|-8125|-38733
+Pedra Branca|q|1572|-8227|-38596
+Alto de Pedra|q|578|-2942|-45080
+Pedra Lisa|q|2092|-11955|-41588
+Pedra Redonda|i|2972|-14846|-44182
+Pedras Negras|q|7|-12440|-64222
+Pedra Branca|q|1988|-13903|-39295
+Pedra Mole|q|1988|-13837|-39098
+Pedras|q|1988|-13860|-39080
+Pedra Branca|i|366|-8301|-47636
+Pedra Furada|i|366|-8344|-47603
+Lagoa das Pedras|i|1507|-8472|-38655
+Pedra Furada|q|1851|-12209|-38155
+Pedra d'Água|q|1851|-12133|-38279
+Pedra Branca|l|2663|-21839|-43412
+Lagoa da Pedra|q|326|-12826|-46817
+Pedra Roxa|n|3128|-20423|-41705
+Pedras Brancas|i|4956|-27674|-52866
+Lagoa de Pedra|q|1151|-6340|-38357
+Pedra Branca|n|1133|-6148|-35619
+Pedra Branca|q|4517|-29196|-49962
+Pedra d'Água|q|1445|-7179|-35635
+Pedras|n|670|-7005|-40951
+Praia de Pedra Grande|n|1186|-4978|-36855
+Lagoa da Pedra|q|886|-9288|-42797
+Pedra Branca|i|5254|-14586|-51999
+Pedra Branca|i|5301|-14454|-53506
+Pedra Grande|a|2220|-11078|-38774
+Lagoa de Pedra|o|1957|-12092|-38988
+Pedra Lisa|o|3191|-21336|-41384
+Pedra Negra|o|3191|-21809|-41443
+Pedra Grande 2|o|1590|-9170|-40303
+Pedra Grande|a|1804|-9935|-37676
+Pedra Branca|o|2239|-14792|-40861
+Pedra do Cágado|a|1807|-10260|-36841
+Pedra Imã|a|1469|-8729|-35421
+Pedra Negra|o|3871|-23200|-45467
+Pedra Branca|o|3570|-22576|-47317
+Assentamento Pedra Branca|a|1212|-5863|-35779
+Pedra Talhada|a|1691|-9097|-35739
+Pedras|o|3033|-19553|-44240
+Pedras|a|631|-4982|-43622
+Pedra Branca|o|1057|-3647|-40323
+Pedra Branca I|o|1057|-3789|-40386
+Pedras Azuis|l|3227|-23279|-44686
+Pedra de Cima|o|1834|-12226|-38433
+Recanto Pedra Branca|l|3847|-22706|-46606
+Pedra Negra|o|3077|-21497|-45342
+Pedra Branca|o|2445|-20607|-43792
+Lagoa das Pedras|o|978|-3460|-39511
+Lagoa das Pedras dos Paulos|o|978|-3451|-39500
+Lagoa das Pedras dos Rodrigues I|o|978|-3480|-39442
+Lagoa das Pedras dos Rodrigues II|o|978|-3478|-39448
+Pedra Guarani I|o|978|-3482|-39533
+Pedra Guarani II|o|978|-3480|-39536
+Pedra Guarani III|o|978|-3484|-39529
+Pedra Selada (RJ-151)|o|3237|-22280|-44457
+Pedra Branca|o|3553|-22342|-48711
+Pedra Grande|a|1680|-9356|-35715
+Pedra Grande 2|a|1680|-9347|-35698
+Fazenda da Pedra|o|2304|-21303|-43658
+Pedra|o|1817|-10968|-37123
+Pedra d'Água II|o|995|-4014|-38854
+Pedra Lisa|o|3209|-22624|-43574
+Pedras Grandes|u|4410|-27178|-49028
+Pedra Preta 1|o|2611|-22476|-45406
+Pedra Rachada|o|3815|-21933|-46819
+Pedra Preta|l|2171|-12994|-44104
+Lagoa da Pedra|o|1039|-4984|-38668
+Lagoa das Pedras|o|1039|-4988|-38840
+Lagoa das Pedras I|o|1039|-4987|-38848
+Pedras Brancas|l|3251|-22142|-42930
+Lagoa da Pedra|o|2196|-10611|-40047
+Alto de Pedra|l|1730|-10114|-36752
+Pedras|o|1045|-4772|-38051
+Pedras I|o|1045|-4780|-38055
+Fazenda Pedras|o|1929|-11634|-39263
+Pedras|o|1929|-11621|-39267
+Fazenda Pedra Branca|o|1578|-8122|-39937
+Pedras|o|476|-3023|-42764
+Pedras II|o|476|-3005|-42776
+Pedras|o|2642|-14984|-44371
+Pedra Branca I|o|922|-2969|-40578
+Pedras II|o|1007|-5026|-38247
+Pedra Branca|o|1953|-10624|-39027
+Pedras|o|2704|-20286|-43189
+Pedra Branca|o|1074|-3449|-41143
+Pedra Branca|o|992|-5105|-38054
+Pedra Branca I|o|992|-5111|-38058
+Pedra Branca II|o|992|-5108|-38057
+Pedra Branca III|o|992|-5103|-38050
+Fazenda Pedra Grande|o|2012|-16916|-39658
+Pedra do Sono|o|1567|-7832|-35455
+Pedra Onça|o|1994|-12151|-39545
+Fazenda Pedra|o|2175|-12373|-38831
+Pedra Branca|o|954|-3095|-40516
+Pedra Branca|o|2177|-12472|-39361
+Pedra Branca|o|3790|-23271|-46334
+Pedras Grandes|o|920|-5129|-39705
+Fazenda Pedras|o|2220|-11088|-38875
+Lagoa da Pedra|o|2134|-14507|-40515
+Lagoa da Pedra|o|1852|-11156|-39025
+Pedra de Coco I|o|1051|-4025|-40904
+Lagoa de Pedra 2|l|1510|-7806|-35730
+Fazenda Pedra d'Água|o|2086|-10363|-39436
+Pedra|o|2086|-10436|-39302
+Pedra do Pepedo|o|2086|-10415|-39390
+Pedra Preta|o|977|-3705|-39650
+Pedra d'Água|o|977|-3755|-39485
+Pedra d'Água I|o|977|-3761|-39483
+Pedra d'Água II|o|977|-3761|-39486
+Pedra da Letra|o|999|-7394|-38681
+Pedra de Ferro|o|2035|-13571|-39832
+Sítio Pedra|o|1352|-6838|-35159
+Lagoa da Pedra|o|2060|-13791|-41902
+Pedra Lisa|o|4094|-25632|-49992
+Pedra Branca|o|894|-6102|-39884
+Pedra Branca|o|1795|-10259|-37481
+Pedra Grande|o|1795|-10131|-37751
+Pedra Preta|o|510|-6315|-44114
+Pedra Lisa|o|2340|-20186|-44172
+Pedra Branca|o|2198|-10216|-41920
+Pedra Branca|o|1029|-3822|-39170
+Pedras|o|1951|-11880|-37995
+Sítio Pedra do Navio - Centro|o|1488|-7806|-35614
+Assentamento Pedra Branca|o|823|-4558|-41460
+Pedra Branca|o|3119|-20329|-40733
+Pedra Preta|o|5494|-15552|-48220
+Pedra d'Água|o|1681|-9712|-36929
+Pedra Solta|o|2027|-10786|-39824
+Pedra Branca|o|5125|-19003|-52728
+Pedra Branca|o|2088|-11843|-41125
+Pedras|o|2178|-13069|-45047
+Pedras de Santana|o|3079|-17596|-44985
+Pedra Grande|o|660|-3408|-43314
+Povoado Pedra de Areia|o|483|-3584|-45622
+Pedra d'Água|o|1762|-9696|-37847
+Pedras Brancas|o|4779|-27383|-53356
+Pedra|o|564|-5412|-43046
+Pedra Branca|o|1743|-9969|-36554
+Lagoa de Pedra|o|1321|-7013|-35889
+Pedra Branca|o|1899|-9517|-43263
+Povoado Pedras|o|664|-3539|-44866
+Pedra Branca|o|2515|-14837|-42912
+Fazenda Pedra Comprida 2|o|2117|-12793|-42968
+Comunidade das Pedras|o|3057|-18007|-45114
+Morro das Pedras|o|3498|-24497|-47563
+Pedra Grande|o|829|-3935|-41674
+Pedras|o|2173|-10747|-44421
+Pedra do Manso 1|o|1556|-7876|-35525
+Pedra do Manso 2|o|1556|-7871|-35527
+Pedra do Manso 3|o|1556|-7873|-35526
+Pedra do Manso 4|o|1556|-7872|-35524
+Pedra do Manso 5|o|1556|-7871|-35526
+Pedra do Manso 6|o|1556|-7871|-35529
+Lagoa das Pedras I|o|988|-2928|-40521
+Pedra Corcunda|o|2946|-20013|-45076
+Pedra Nova|o|1934|-12135|-38877
+Pedra Furada|o|731|-10432|-45242
+Povoado Pedra Preta|o|652|-4313|-43929
+Pedra Miúda|o|689|-3995|-42028
+Pedra Amarela|o|2637|-22277|-46578
+Pedra Aguda|o|904|-4443|-38785
+Pedra Aguda I|o|904|-4433|-38793
+Pedra Aguda II|o|904|-4421|-38807
+Pedra Aguda III|o|904|-4422|-38799
+Pedras|o|535|-2362|-43678
+Pedra Redonda|o|1907|-15233|-41345
+Pedra d'Água|o|2144|-10959|-39148
+Pedra Redonda|o|2242|-13556|-39763
+Pedra do Sino|o|2242|-13540|-39666
+Pedra d'Água|o|1835|-17513|-39335
+Pedra d'Água 1|o|1835|-17532|-39259
+Pedra da Onça|o|2221|-10032|-39527
+Pedral|o|280|-667|-48515
+Pedra d'Água|o|957|-4089|-38673
+Lagoa da Pedra|o|2232|-11331|-39407
+Pedras|o|179|-1596|-48135
+Pedra Ferrada|o|974|-3741|-39742
+Pedra Menina Chave|o|2514|-20591|-41893
+Pedra do Calhau|o|2397|-20259|-44727
+Lagoa da Pedra|o|1683|-9495|-36680
+Lagoa da Pedra 2|o|1683|-9508|-36680
+Lagoa de Pedra|o|1717|-9674|-37357
+Pedra Branca|o|2299|-20191|-45905
+Pedra d'Água|o|1749|-9867|-37069
+Sítio Pedra d'Água|o|1749|-9722|-36928
+Pedras|o|2453|-18368|-44564
+Pedra Rural|o|1587|-8511|-36862
+Pedra Bonita|o|2595|-19498|-42115
+Pedras Brancas 2|o|3251|-22140|-42937
+Pedra Redonda|o|3032|-18655|-43455
+Pedra de Cal|o|2149|-11847|-44849
+Pedra Miúda|o|1703|-9113|-37667
+Pedra Grande|o|2216|-11467|-38920
+Pedra do Coxo|o|2216|-11497|-38900
+Pedra Branca|o|2634|-19541|-43856
+Pedra Maria|o|3358|-23882|-48449
+Sítio Pedra Alta|o|1527|-7997|-38048
+Fazenda Pedra|o|2097|-13230|-39527
+Pedra Vermelha|o|2113|-10743|-41011
+Pedra Branca|o|1878|-12651|-42616
+Pedras|o|715|-8050|-43043
+Sítio Pedra da Água dos Vieira|o|1506|-7761|-37713
+Lagoa da Pedra 2|o|1694|-9770|-36722
+Pedra Preta|o|1808|-11005|-37734
+Pedra Branca 1|o|1276|-7481|-36200
+Pedra Branca 2|o|1276|-7494|-36202
+Pedra Furada|o|521|-6411|-46397
+Pedra Pintada|o|63|-9376|-72716
+Pedra Redonda|o|1389|-7111|-36031
+Lagoa das Pedras|o|1069|-3700|-39434
+Lagoa das Pedras I|o|1069|-3703|-39423
+Fazenda Pedras|o|912|-5401|-39083
+Pedra Fixe|o|1643|-8613|-36763
+Pedra da Igreja|o|1937|-10231|-37914
+Pedra de Fogo|o|1932|-14924|-41980
+Povoado Pedra|o|544|-5280|-45674
+Pedra d'Água|o|1339|-7000|-36507
+Pedra Lisa 1|o|1984|-11568|-41939
+Pedra Negra|o|2328|-21112|-44936
+Pedra Negra Velha|o|2328|-21110|-44936
+Pedra Branca|o|1049|-7141|-39713
+Pedra Vermelha|o|2084|-10710|-41007
+Pedra Branca|o|1012|-7139|-39707
+Pedra Branca I|o|1012|-7133|-39708
+Lagoa da Pedra|o|1559|-8679|-36392
+Fazenda Pedras|o|1789|-10694|-37068
+Sítio Pedra Branca|o|1030|-6122|-38528
+Sítio Pedra Branca II|o|1030|-6121|-38527
+Pedra Vermelha|o|1842|-10327|-40042
+Pedra Branca|o|3771|-23586|-45893
+Pedra de Amolar|o|5538|-14524|-47509
+Pedra Grande|o|2126|-14532|-42643
+Pedra Branca|o|3188|-21385|-41847
+Pedra Branca|o|3155|-21145|-41147
+Pedra que Mela|o|3155|-21129|-40992
+Lagoa das Pedras|o|1003|-3452|-39965
+Pedra Branca|o|1003|-3661|-39992
+Pedra Branca|o|2355|-21967|-46388
+Pedra Grande|o|573|-3466|-43962
+Lagoa da Pedra|o|2050|-14127|-42090
+Pedra Preta|o|1071|-3306|-40622
+Lagoa da Pedra|o|1978|-12761|-42423
+Lagoa da Pedra|o|2072|-13946|-40707
+Pedra Branca|o|772|-3472|-42204
+Pedra Vermelha|o|2562|-20824|-45958
+Pedra d'Água|o|1813|-11430|-37448
+Pedra d’Água|o|895|-6699|-40149
+Pedra de Fogo|o|1010|-3948|-40764
+Pedra de Fogo I|o|1010|-3940|-40748
+Pedra da Camisa|o|2652|-17002|-41268
+Pedra Branca|o|3158|-20043|-40506
+Fazenda Pedra Linda|o|2624|-20241|-44428
+Pedra de Santa Terezinha|o|2624|-20259|-44441
+Pedras|o|2624|-20251|-44433
+Pedra Branca|o|2078|-15740|-39372
+Pedra Lisa Recanto|o|2092|-11949|-41586
+Fazenda Pedra Corrida|o|1872|-14348|-40341
+As Pedras|o|1988|-13860|-39078
+Lagoa de Pedra 1|o|1510|-7798|-35731
+Lagoa de Pedra 3|o|1510|-7798|-35736
+Pedras|o|814|-6095|-43043
+Pedra Lisa 1|o|1612|-8843|-35931
+Pedra Lisa 2|o|1612|-8846|-35930
+Pedra do Carmo|o|3555|-22976|-46164
+Pedra Branca|o|3342|-21916|-48402
+Pedra d'Água|o|1727|-9357|-37366
+Pedra da Bola|o|1727|-9243|-37234
+Pedras|o|3844|-24219|-47889
+Pedras|o|452|-3061|-42183
+Pedra Preta|o|2349|-22453|-45863
+Pedra Redonda|o|1947|-13791|-41758
+Fazenda Pedra Furada|o|1859|-10564|-38630
+Lagoa da Pedra|o|1859|-10663|-38739
+Pedra Branca|o|964|-4883|-38576
+Pedra Branca|o|905|-4750|-40870
+Pedra Furada|o|2841|-21723|-42294
+Pedra Negra de Baixo|o|2586|-20058|-44730
+Lagoa das Pedras|o|1891|-14317|-40816
+Pedra Fina|o|1569|-7743|-35506
+Pedra de Santônio|o|1322|-7345|-35798
+Fazenda Pedra Negra|o|5247|-10820|-54733
+Pedra Furada|o|1773|-10047|-37025
+Pedra Vermelha|o|1964|-11047|-42735
+Pedra Redonda|o|2454|-18557|-42308
+Pedra Branca|o|590|-2595|-44885
+Pedra Alta|o|2853|-17032|-41376
+Lagoa da Pedra|o|1670|-9596|-36616
+Recanto das Pedras|o|5361|-18153|-48873
+Pedra Redonda|o|1033|-4225|-40571
+Pedra Branca|o|2109|-10381|-38368
+Pedra Batista|o|2816|-22191|-45401
+Pedra Preta|o|2816|-22287|-45396
+Pedrão de Baixo|o|2816|-22310|-45424
+Pedras de Madueiras|o|2157|-13069|-42216
+Pedra Lisa|o|4345|-26876|-49437
+Lagoa da Pedra|o|2080|-13762|-42842
+Sítio Pedra d'Água|o|1611|-7399|-37448
+Pedras|o|2563|-20568|-43124
+Pedras|o|1021|-4770|-38051
+Pedra Velha|o|1794|-10412|-37513
+Alto da Pedra|o|4283|-25465|-50356
+Fazenda Pedra Negra|o|1688|-9081|-35296
+Centro do Pedrão|o|487|-4278|-45622
+Sítio Pedra d'Água|o|1324|-7609|-35745
+Sítio Pedra d'Água|o|1264|-7576|-36011
+Sítio Pedras Pretas|o|1264|-7567|-35950
+Pedra Branca|o|1408|-7749|-35857
+Sítio Pedra Branca 1|o|1645|-7753|-35869
+Sítio Pedra Branca 2|o|1645|-7751|-35862
+Sítio Pedra Branca 3|o|1645|-7758|-35870
+Lagoa de Pedra|o|3082|-15556|-43734
+Pedra Branca|o|2812|-20362|-42422
+Pedra Vermelha|o|908|-6152|-40231
+Pedra Branca|o|4695|-29758|-50343
+Pedra Branca|o|2570|-21165|-42798
+Pedra Formosa|o|2412|-17367|-41579
+Morro da Pedra|o|3629|-23329|-45502
+Pedra Preta|o|2391|-22038|-45673
+Sítio Pedra d'Água|o|1297|-6773|-35847
+Pedra Grande|o|2587|-20272|-45717
+Pedra Branca|o|2103|-13811|-39566
+Pedra Furada|o|1797|-10056|-37027
+Pedra|o|2255|-22047|-44624
+Pedra Branca|o|1771|-10280|-37289
+Pedrão|o|1996|-13275|-40000
+Pedras Brancas|o|4658|-29292|-52358
+Pedra Branca|o|2649|-19243|-43947
+Lagoa de Pedra|o|1429|-7252|-35346
+Lagoa de Pedra 2|o|1429|-7252|-35341
+Bairro Pedra Branca|o|4068|-22917|-50374
+Pedra Branca|o|4068|-22913|-50407
+Pedra Branca|o|2788|-15476|-43028
+Sítio Pedra d'Água 2|o|1300|-7459|-36044
+Pedra Furada|o|1312|-6744|-35313
+Pedra Furada 2|o|1312|-6735|-35305
+Pedra Vermelha|o|2732|-20317|-44005
+Pedra Branca|o|1780|-10055|-37184
+Pedra Branca|o|1274|-6510|-37909
+Recanto das Pedras|o|2251|-20933|-45475
+Pedra Branca|o|2914|-18872|-42348
+Morro das Pedras|o|4741|-29362|-49864
+Pedras|o|2798|-19366|-43183

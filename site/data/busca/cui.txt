@@ -1,0 +1,38 @@
+Cuiabá|b|3531|-23432|-46315|28128
+Cuiá|b|1337|-7184|-34861|13530
+Parque Cuiabá|b|5219|-15662|-56044|9337
+Cuités|b|1293|-7192|-35904|2840
+Jardim Cuiabá|b|5219|-15595|-56117|1384
+Cuieté Velho|d|2446|-19230|-41647
+Cuiambuca|d|1530|-8594|-35447
+Cuiabá Paulista|d|3606|-22283|-52103
+Cuiú-Cuiú|p|208|-5942|-56556
+Fazenda Cuiabá|n|3610|-23413|-46198
+Cuiabá|p|3630|-23253|-46362
+Comunidade Cuiuanã|p|77|-4233|-61735
+Cuité|p|1181|-6414|-35281
+Vila do Cuia|p|76|-3583|-61323
+Cuiabá Mirim|p|5196|-16352|-55960
+Cuiupeua|q|156|-1847|-54906
+Cuiubi|i|125|950|-69169
+Cuiteua|q|232|-1907|-55514
+Cuiarana|n|255|-655|-47269
+Cuia|i|80|-3503|-59210
+do Cuia|i|80|-3500|-59209
+Cuiabá|a|1762|-9699|-37825
+Fazenda Cuita|o|1990|-15029|-39112
+Cuitininga|o|151|-1796|-49047
+Cuiabá Filhos|l|1762|-9695|-37828
+Cuiabá|o|2704|-20325|-43175
+Cuiabanas (Sítio)|o|3828|-23841|-47891
+Cuiabá 2|o|3630|-23240|-46356
+Cuiabá de Cima|o|3630|-23220|-46362
+Cuiuiú|o|1265|-6697|-36038
+Cuiuiú 1|o|1265|-6692|-36028
+Cuiuiú de Cima|o|1265|-6703|-36022
+Sítio Cuité dos Bitus|o|1254|-6861|-35696
+Centro das Cuias|o|485|-4336|-45053
+Cuiabá|o|2557|-18403|-43786
+Sítio Cuité|o|1399|-6677|-35304
+Sítio Cuité 2|o|1399|-6692|-35303
+Sítio Cuité 3|o|1399|-6673|-35304

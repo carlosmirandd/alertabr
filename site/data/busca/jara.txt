@@ -1,0 +1,34 @@
+Jaraguá|b|2309|-19857|-43951|4670
+Jaraguá|b|3067|-18924|-48305|6097
+Jaraguá Esquerdo|b|4444|-26500|-49098|7024
+Jaraguá 99|b|4444|-26505|-49147|6648
+Jaraguá|b|3700|-22737|-47667|3413
+Jaraguá|b|3833|-23730|-45443|4386
+Jaraguá 84|b|4444|-26510|-49161|2798
+Jaraguá|b|1696|-9674|-35724|1502
+Jaraguá|d|3829|-23455|-46741
+Jaraguá|d|5183|-14005|-52513
+Vila do Jaraqui|i|111|-2964|-60422
+Jararaca|p|185|-1694|-47012
+Jaranápolis|p|5507|-16020|-49113
+Jarandeua|p|218|-921|-47679
+Jararaca|p|1515|-7572|-35083
+Jaracatiá|p|1262|-6679|-35659
+Jarauaca 2|q|234|-1336|-56094
+Jaraguaia|q|589|-3205|-45316
+Jaracatiá|n|4036|-24193|-52976
+Jaraguá|i|1405|-6798|-35062
+Jarará|i|5149|-22922|-54607
+Jaranduba|o|303|883|-50064
+Jararaca|o|2490|-20076|-45082
+Jaraguazinho|o|4444|-26586|-49274
+Comunidade Jararaca|o|212|-2235|-56059
+Jaracatia|o|1614|-8208|-36114
+Jaracatiá de Cima|o|1262|-6673|-35656
+Sítio Jaracatiá de Baixo|o|1262|-6681|-35656
+Jararaca|o|1621|-7548|-35519
+Assentamento Jaracatia|o|1335|-6610|-35258
+Jaramataia|o|1773|-10072|-37217
+Jaraguá|o|2058|-12430|-41170
+Sítio Jararaca|o|1367|-7556|-35524
+Jaracatiá|o|3948|-25633|-53300

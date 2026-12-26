@@ -1,0 +1,117 @@
+São Caetano|b|2162|-12934|-38479|40303
+Caetetuba|b|3314|-23130|-46611|26508
+Caetés I|b|1465|-7917|-34924|18196
+São Caetano|b|4701|-29208|-51213|7948
+São Caetano|b|2003|-14811|-39273|8908
+São Caetano|b|2315|-19938|-44112|6222
+Caetés III|b|1465|-7915|-34910|7817
+Caetés II|b|1465|-7925|-34920|7049
+Jardim Caetés|b|1465|-7907|-34911|4670
+Jardim São Caetano|b|3812|-23638|-46580|3709
+Novo São Caetano|b|2003|-14816|-39274|3495
+São Caetaninho|b|3753|-23696|-46418|3650
+Parque São Caetano|b|3191|-21759|-41343|2048
+São Caetano|b|4626|-29382|-51918|3679
+São Caetano|b|3237|-22461|-44483|1924
+São Caetano|b|4931|-30193|-51085|733
+Caetano|b|9|-10768|-65328|2100
+Caetano Furquim|b|2309|-19903|-43887|458
+Caeté|b|3353|-22994|-46548|960
+São Caetano|b|4753|-27619|-52271|672
+Caetés|b|3175|-23042|-44179|443
+Caetano Branco|b|4446|-27150|-51486|505
+Caetanos|b|3353|-22904|-46575|162
+Parque dos Caetes|b|3434|-23631|-46900|105
+São Caetano|b|4779|-27336|-53419|100
+Caetés de Minas|d|2663|-21813|-43263
+São Caetano da Serra|d|2377|-17577|-42671
+Caetano Mendes|d|4288|-24623|-50639
+São Caetano do Navio|d|1484|-8189|-37982
+Caeté-Açu|d|2115|-12609|-41501
+Caetano Lopes|d|2645|-20536|-43931
+São Caetano|d|2468|-20825|-43893
+São Caetano|d|4607|-28221|-52065
+Caetés|p|1543|-8486|-35061
+Caetano|p|918|-4216|-38076
+Caetezal|p|3692|-23767|-47453
+Caetano|p|899|-3078|-39564
+Caema|p|611|-2239|-45280
+Caetano|p|1908|-10615|-39498
+Caetá|p|3248|-21722|-41150
+São Caetano|i|264|-2811|-55194
+Caeté|p|3206|-21703|-42056
+Vila Caetano|n|3871|-23021|-45680
+Caeté|p|260|-1304|-47098
+Caeté|p|3232|-20945|-42005
+Caetano|p|953|-3974|-40757
+Caeté|p|604|-2553|-43377
+Parque Caeté|n|3353|-23025|-46541
+Caeté|q|151|-1710|-48612
+Caete|q|168|-1670|-48627
+Caeté|q|2445|-20625|-43893
+Caetano Josão|p|2329|-20272|-44209
+Caeté|n|3832|-23611|-47062
+Caetetus|q|2641|-15778|-43324
+Caetano|i|1588|-8325|-36742
+Caetano 2|i|1588|-8321|-36777
+Caetano 3|i|1588|-8299|-36734
+Caetano 4|i|1588|-8295|-36725
+Caeira|q|2175|-12563|-38697
+São Caetano|q|621|-2778|-45020
+São Caetano|q|661|-3731|-44037
+Caetano|q|1520|-8078|-37602
+São Caetano|q|1520|-8063|-37593
+São Caetano|q|563|-3037|-45004
+São Caetano 2|q|563|-3030|-44998
+São Caetano|q|628|-2947|-44858
+Caetana|i|133|-3032|-65193
+Caetano|q|569|-2074|-44787
+São Caetano|n|3939|-25466|-49585
+São Caetano|q|578|-3028|-44997
+Sítio São Caetano de Baixo|q|1484|-8202|-38003
+São Caetano|n|2384|-20192|-42241
+São Caetano|a|2204|-12965|-43497
+Caetano Preto|o|2794|-19925|-44632
+São Caetano|o|593|-2516|-45185
+São Caetano|a|722|-3474|-41897
+São Caetano|o|1074|-3378|-41114
+Caetanos|o|918|-4221|-38083
+Caetezal Bateia Miguel|o|3692|-23825|-47490
+Caetezal de Baixo|o|3692|-23779|-47468
+Caetezal de Cima|o|3692|-23790|-47453
+Caetanos I|o|899|-3079|-39554
+São Caetano|o|2377|-17831|-42474
+Caetano|o|465|-2968|-41954
+São Caetano|o|622|-3288|-42302
+Caetezinho|o|274|-800|-47270
+Caetés|o|2306|-21139|-43950
+São Caetano|o|1924|-11072|-38540
+Caenda|o|1810|-10417|-37411
+Cael|o|631|-4923|-43676
+Caetano de Baixo|o|1030|-6052|-38493
+Caetano de Baixo I|o|1030|-6052|-38489
+Caetano de Cima|o|1030|-6060|-38500
+Caetano de Cima II|o|1030|-6059|-38499
+Caetano de Cima III|o|1030|-6062|-38500
+Caetano do Meio|o|1030|-6056|-38497
+Caetano do Meio II|o|1030|-6054|-38497
+Fazenda Caetê|o|3781|-23380|-45805
+Caetano I|o|953|-3969|-40754
+Caetano II|o|953|-3971|-40749
+Caetano|o|901|-3920|-39449
+Caetano I|o|901|-3918|-39450
+Caetés|o|2894|-18172|-42975
+São Caetano|o|2009|-10681|-41902
+Comunidade Caetana|o|2249|-17875|-42426
+Caeiras|o|803|-5425|-42919
+Caeté|o|2855|-20666|-43118
+Caetés|o|3092|-18894|-42648
+Caetano|o|2154|-15359|-40536
+São Caetano|o|5456|-16688|-48927
+Caeté|o|3091|-22376|-45104
+Caeté / Pompéu|o|2248|-18970|-42571
+Bairro dos Caetano|o|3882|-22871|-46676
+Assentamento São Caetano|o|1037|-5708|-38191
+São Caetano da Moeda (ou Moeda Velha)|o|2732|-20265|-43995
+São Caetano|o|2459|-21024|-44186
+Caenda|o|1820|-10421|-37403

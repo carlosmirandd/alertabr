@@ -1,0 +1,203 @@
+Laranjeiras|b|3242|-22935|-43188|39982
+Laranjeiras|b|3067|-18964|-48241|23224
+Laranjal|b|3247|-22813|-42986|19869
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Laranjeiras|b|3368|-23386|-46715|21367
+Laranjeiras|b|2315|-19945|-44128|11120
+Largo da Batalha|b|3222|-22907|-43070|9637
+Parque Residencial Laranjeiras|b|3166|-20199|-40250|7254
+Jardim das Laranjeiras|b|4120|-23391|-51961|3551
+Parque das Laranjeiras|b|308|-12|-51175|4887
+Jardim Lar Paraná|b|3972|-24050|-52404|4387
+Laranjinha|b|4385|-28653|-49414|2499
+Laranjeiras Velha|b|3166|-20185|-40273|1723
+Laranjeiras|b|3519|-24171|-46781|2973
+Laranjeiras|b|4528|-27234|-49642|3361
+Largo da Ideia|b|3247|-22825|-42911|1377
+Jardim Lara|b|131|-3352|-64705|3189
+Laranjal|b|3266|-22518|-44098|1739
+Parque das Laranjeiras|b|3112|-20845|-41142|1940
+Laranjeiras|b|4897|-29895|-50304|2168
+Largo da Idéia II|b|3247|-22824|-42922|612
+Laranjal|b|72|-10657|-68491|2167
+Laranjal|b|633|-2558|-44147|809
+Jardim das Laranjeiras|b|3335|-20939|-48472|1205
+Laranjal|b|3314|-23054|-46620|894
+Laranja Azeda|b|3346|-23120|-46485|1712
+Laranjeiras|b|3263|-22254|-43699|1065
+Laranjal|b|3209|-22682|-43565|927
+Novo Lar|b|4611|-29810|-55808|897
+Laranjeiras|b|909|-6867|-39872|1001
+Laranjeiras|b|4657|-29588|-51936|965
+Laranja Azeda|b|3314|-23142|-46515|316
+Vila Novo Lar|b|3335|-20959|-48486|404
+Lara|b|4611|-29803|-55805|345
+Das Laranjeiras|b|110|-3431|-60461|474
+das Laranjeiras|b|4553|-26276|-48661|270
+Laranjeiras|b|4473|-26771|-53061|336
+Laranjeiras|b|1051|-4046|-40852|84
+Laranjeira|d|4849|-28378|-52150
+Laras|d|3565|-22926|-47896
+Laranjais|d|3206|-21758|-42173
+Laranjeiras|d|912|-5291|-38866
+Largo|d|2131|-11747|-40745
+Vila Laranjeira|d|4985|-27803|-54827
+Laranjeiras de Caldas|d|2355|-21830|-46451
+Vila de Laranja da Terra|d|3138|-19903|-41014
+Laranjeira|d|5091|-27210|-53361
+Lara|d|4759|-27310|-53989
+Fazenda Laranjeiras|d|4871|-28418|-51296
+Laranjal|p|1652|-9854|-36575
+Laranjeiras|p|653|-5023|-42852
+Laranjeiras|p|3105|-19973|-40264
+Laranjeiras|p|476|-2727|-42812
+Laranjeira|p|541|-3435|-44392
+Laranjal|p|662|-3134|-45157
+Laranjeira do Abdias|p|1207|-6157|-35317
+Laranjeira do Cosmo|p|1207|-6115|-35280
+Laranjal|p|510|-6001|-44407
+Recanto do Laranjo|p|2850|-18902|-44791
+Largo Novo|p|1999|-11971|-38767
+Larginhas|p|986|-7631|-39258
+Laranjeira|q|2239|-14862|-41024
+Laranjeira|p|2216|-11489|-39058
+Condomínio Laranjal|n|3570|-22561|-47311
+Laranja Azeda|n|3570|-22652|-47354
+Largos|p|1885|-10590|-44028
+Sítio Laranjeira|n|3502|-23039|-47266
+Larga dos Tapiocas|p|2046|-11087|-42002
+Largo do Cruzeiro|p|2046|-11106|-42007
+Largo do Elói|p|2046|-11090|-42014
+Larga dos Mendes|p|1921|-11107|-42026
+Larguinha|p|1921|-11100|-42150
+Laranjal|n|5457|-16482|-48050
+Fazenda Larga|a|5569|-15548|-47452
+Laranjeira|p|2225|-11529|-42059
+Laranjituba|q|151|-1735|-48592
+Laranjituba e África|q|151|-1717|-48609
+Laranjal|p|4421|-28104|-48780
+Laranjo|p|2174|-12586|-39599
+Laranjeira|p|649|-6312|-44208
+Laranjal|i|208|-4255|-55975
+Laranjeiras|p|3402|-20292|-48720
+Laranjeira|i|533|-5970|-45711
+Laranjal|n|2534|-20576|-45609
+Sítio Laranjal|i|125|-368|-66298
+Condomínio Residencial Laranjeiras|n|3227|-23338|-44670
+Laranjeira|i|70|-10549|-69899
+Morro dos Largos|q|872|-9273|-42787
+Laranjeira Nhanderu|i|5167|-21885|-54531
+Chácara Laranjeiras|n|3552|-23077|-46725
+Laranjal|i|87|-3999|-58953
+Laranjeiras|q|4664|-30319|-53217
+Laranjeiras|q|2151|-13664|-42878
+Largo da Vitória|q|2151|-13611|-42939
+Laranjeira|q|1898|-13938|-39115
+Laranjal|q|5272|-15937|-56713
+Largo|q|2117|-12761|-43226
+Laranjeiras|n|3563|-23844|-47072
+Largo|q|2056|-11460|-41805
+Largo do Miranda|q|1902|-11629|-41671
+Laranjal|i|5147|-21569|-56168
+Laranjal|q|304|-288|-51813
+Laranjeiras 2|q|454|-4353|-43404
+Laranjeiras|q|454|-4365|-43403
+Laranjeiras|q|2738|-15239|-43075
+Parque Laranjeiras|n|3704|-23400|-47021
+Laranjal|q|628|-2978|-44797
+Bairro da Laranjeira|n|3667|-23397|-45669
+Laranjal|i|5200|-11338|-58314
+Laranjal|i|74|-3238|-64777
+Largo dos Mendes|q|1921|-11107|-42029
+Laranjeira|i|136|4004|-64491
+Lar Feliz|i|79|-5212|-71967
+Laranja Azeda|n|3533|-24278|-47185
+Laranjeiras|q|1988|-13905|-39211
+Laranjinha|i|142|617|-59334
+Laranjeira|i|4945|-27526|-53632
+Laranjeiras|i|1261|-6686|-34977
+Laranjeira|i|53|-10552|-69906
+Laranjeiras|l|3700|-22735|-48010
+Larwanam|i|410|-10545|-50520
+Laranjinha|i|3912|-23287|-50408
+Laranjo|q|694|-8126|-40837
+Largos|i|735|-8824|-44843
+Laranjinha|i|4230|-23282|-50409
+Laranjeiras|o|1293|-7261|-35808
+Laranjeiras|q|42|-13332|-62012
+Lar de Idosos|l|1535|-8270|-35641
+Sítio Laranjal|o|1652|-9846|-36580
+Sítio Laranjal 2|o|1652|-9843|-36580
+Sítio Laranjal 3|o|1652|-9830|-36590
+Fazenda Laranjal|o|2848|-21751|-46618
+Laranjeira|o|501|-5039|-43400
+Laranjeiras|o|4181|-25518|-49099
+Laranjeiras|o|2604|-19560|-43444
+Sítio Laranja|o|1622|-7969|-38566
+Laranjeiras|o|1064|-3763|-40917
+Assentamento Laranjeiras|a|3628|-22623|-51577
+Fazenda Laranjeira|o|1929|-11608|-39221
+Fazenda Larga Grande|o|5393|-16349|-47547
+Fazenda Laranjeira|o|2012|-17120|-39950
+Sítio Laranjeira|o|1396|-7342|-35841
+Laranjeira|o|1852|-11323|-38993
+Comunidade Laranjeira|o|108|-7251|-64952
+Laranjeira|o|2194|-12434|-41839
+Laranjeiras|o|1352|-6739|-35219
+Laranjeira|o|2189|-12428|-38525
+Laranjeiras|o|2189|-12430|-38525
+Laranjeira|o|2185|-12487|-38930
+Bairro Laranjal|o|4078|-23095|-49861
+Larga Nova|o|1862|-14824|-40559
+Laranjeiras|o|2075|-12774|-39004
+Largo|o|1991|-11895|-38366
+Larga|o|2178|-12903|-44805
+Sítio Laranjeiras|o|1067|-3821|-40917
+Laranjeira|o|1962|-13796|-39476
+Laranjeiras|o|1898|-13973|-39107
+Alto da Laranjeira|o|1739|-9547|-37408
+Laranjeiras|o|488|-3888|-43051
+Laranja da Terra|o|3134|-20234|-41689
+Laranjeiras|o|1888|-12552|-38910
+Laranjeiras|o|2096|-12642|-39055
+Largo|o|1999|-11970|-38774
+Laranjeiras|o|2890|-15696|-42385
+Das Laranjeiras|o|3563|-23842|-47047
+Laranjeiras|o|1632|-8726|-35206
+Fazenda Laranjeiras|o|2650|-16274|-40973
+Laranjeiras|o|1693|-9788|-36453
+Laranjeiras|o|3032|-18593|-43248
+Laranjeira|o|1583|-8233|-39950
+Laranjeira|o|2200|-12015|-39380
+Laranjeiras|o|2029|-13708|-41264
+Laranjeiras|o|2685|-21796|-43852
+Largo dos Mendes|o|2046|-11094|-42025
+Larges|o|2152|-11086|-38369
+Fazenda Largo Danta|o|2156|-14269|-42179
+Laranjeiras|o|1612|-8841|-35943
+Laranjeiras|o|2671|-20813|-44063
+Laranja Azeda|o|3686|-24269|-47198
+Sítio Laranjeiras|o|1322|-7343|-35835
+Sítio Laranjeiras 2|o|1322|-7349|-35829
+Laranjo|o|2115|-12628|-41677
+Laranjeira|o|2085|-14162|-40676
+Larguinha|o|1995|-11854|-42515
+Laranjeiras|o|2563|-20470|-43056
+Laranjeira|o|2055|-11812|-38943
+Sítio Laranjeira|o|1571|-8860|-35724
+Laranjal|o|2048|-13514|-41682
+Laranjo|o|2048|-13469|-41605
+Lagoa do Laranjo|o|699|-9173|-42942
+Laranjeiras|o|1312|-6746|-35226
+Laranjeiras 2|o|1312|-6743|-35227
+Laranjeira|o|844|-9017|-44056
+Laranjeira|o|2576|-21500|-44038
+Larginha|o|371|-5639|-47509
+Laranjeiras|o|1657|-9589|-36494
+Fazenda Laranjeira|o|2913|-20324|-42877
+Laranjeiras|o|2374|-18538|-42642
+Laranjeira|o|5096|-30354|-53958
+Larginha|o|888|-7590|-41490
+Laranjão|o|2552|-16945|-43621
+Fazenda das Laranjeira|o|4871|-28401|-51341
+Laranjal|o|4735|-28197|-55109

@@ -1,0 +1,123 @@
+Exposição|b|4701|-29172|-51176|6542
+Extrema|b|882|-5123|-42758|5226
+Expedicionários|b|1337|-7124|-34853|3946
+Da Expectativa|b|1057|-3674|-40349|4737
+Extrema|b|4931|-30207|-51055|2360
+Parque de Exposições|b|1110|-5898|-35261|3848
+Santo Expedito|b|3203|-22755|-42883|2834
+Expedito|b|3113|-20325|-40369|2053
+Parque de Exposição|b|826|-7085|-41435|3022
+Exposição|b|5111|-20453|-55758|3673
+Parque de Exposições|b|4379|-27224|-52003|2658
+Exposição|b|1784|-10924|-37664|2302
+Parque de Exposições|b|3077|-21603|-45440|1964
+Expedicionário|b|5042|-28828|-52495|3165
+Expansão|b|3187|-22600|-42746|1194
+Santo Expedito|b|1064|-3711|-41007|892
+Santo Expedito|b|3976|-25680|-53813|1143
+Expansão|b|923|-7073|-40364|1064
+Parque de Exposição|b|3121|-18385|-40814|539
+Expansão 3|b|3393|-21133|-48937|255
+Vila Expedicionário|b|4654|-28667|-50431|309
+Expodireto|b|4873|-28493|-52808|141
+Expansão 2|b|3393|-21114|-48985|65
+Expansão 1|b|3393|-21174|-48984|24
+Exposição|b|5158|-22227|-53338|24
+Extrema|d|16|-9770|-66364
+Parque Exapicor|b|3237|-22482|-44476
+Extração|d|2483|-18284|-43523
+Expedicionário Alício|d|2254|-19643|-41298
+Lagoa do Exú|p|1716|-9435|-36719
+Extrema|p|1578|-7955|-40375
+Extrema|p|1004|-7399|-39147
+Extrema|p|786|-3604|-42292
+Santo Expedito|p|304|-10|-51676
+Exu|p|1703|-8961|-37527
+Lagoa do Exú|p|1677|-9438|-36724
+Extremas de Santa Luzia|p|953|-4105|-40792
+Centro do Expedito|q|508|-4750|-44177
+Extrema (Boa Morte)|p|1252|-6823|-38012
+Extrema|i|57|-8002|-72826
+Exu|q|5201|-15952|-57661
+Nova Extrema|i|129|-4191|-69632
+Extrema|p|788|-8059|-43811
+Extrema|p|770|-7092|-43736
+Santo Expedito|i|125|388|-69318
+Santo Expedito (Rio Tiquié)|i|125|281|-69787
+Sítio Expedito|i|125|-303|-66663
+Santo Expedito|q|1860|-11602|-43375
+Exu Queimado|p|1178|-5072|-35849
+Extrema|i|108|-7462|-65155
+Extrema|n|999|-7383|-38753
+Extrema|i|70|-10653|-70135
+Extrema do Caeté|i|70|-9191|-69180
+Santo Expedito|n|1005|-5724|-39603
+Extrema|i|59|-9237|-70901
+Extrema|i|95|-7067|-70124
+Santo Expedito - Sangradouro|i|5280|-15555|-53980
+Extrema|q|600|-3147|-44063
+Comunidade Extrema|i|106|-2909|-66081
+Extrema|q|5429|-14050|-46647
+Nova Extrema|i|60|-9242|-72000
+Expansão Urbana de Mostardas (Eco VW Empreendimento)|n|3616|-22735|-46623
+Extrema|i|53|-10654|-70119
+Extremo|i|68|-9295|-70340
+Extrema|q|2443|-18910|-43665
+Lagoa do Exu|o|1509|-8255|-36042
+Lagoa da Extrema 1|l|1618|-7829|-38805
+Fazenda Experimental|o|3843|-21162|-48091
+Extrema/Regalo|o|2201|-11677|-38960
+Extensão|o|234|-1538|-56306
+Extrema|o|1007|-5281|-38622
+Extrema II|o|1007|-5280|-38614
+Extrema III|o|1007|-5282|-38617
+Extrema IV|o|1007|-5264|-38584
+Extrema|o|966|-6194|-38731
+Extrema I|o|966|-6269|-38792
+Fazenda Experimental de Três Pontas|o|3058|-21340|-45482
+Extrema|o|2321|-17175|-43737
+Exu|o|883|-4481|-42820
+Sítio Extremo|o|894|-6188|-39532
+Exu|o|1795|-10192|-37621
+Sítio Exu|o|1073|-6746|-39161
+Sítio Exu I|o|1073|-6746|-39158
+Fazenda Experimental|o|2352|-19840|-43664
+Exu|o|808|-7041|-42387
+Extrema|o|1005|-5703|-39824
+Lagoa da Extrema 2|o|1618|-7825|-38816
+Fazenda Extrema|o|5514|-14137|-46446
+Extrema|o|518|-6851|-47390
+Sítio Extrema|o|1365|-7930|-37195
+Extrema|o|785|-3247|-41414
+Extrema|o|2117|-12501|-43221
+Santo Expedito|l|2749|-22666|-46268
+Extrema|o|1861|-13607|-41184
+Sítio Extrema|o|928|-7033|-39329
+Sítio Extrema I|o|928|-7032|-39336
+Exu|o|1001|-7267|-38999
+Exu I|o|1001|-7265|-38998
+Exu - Jucá Grosso|o|1468|-8443|-35988
+Exu|o|914|-4248|-38587
+Exu I|o|914|-4252|-38585
+Exu II|o|914|-4250|-38577
+Extrema|o|581|-6327|-44037
+Extrema|o|947|-6813|-39604
+Exu|o|2210|-13437|-42561
+Extrema I|o|929|-6555|-39313
+Extrema II|o|929|-6555|-39301
+Extremas|o|1012|-7135|-39650
+Extrema|o|1002|-5682|-39177
+Extrema|o|772|-3532|-41921
+Extrema dos Furtados|o|953|-3992|-40748
+Fazenda Exu|o|1992|-12382|-39318
+Extrema|o|962|-4836|-38619
+Extremas|o|716|-4462|-41885
+Fazenda da Extrema|o|1353|-7797|-38297
+Santo Expedito|o|875|-4976|-41796
+Expansão Urbana de Mostardas (Sítio São Pedro)|o|3616|-22751|-46646
+Exu|o|753|-7225|-41234
+Extrema|o|2701|-19443|-44670
+Sítio Extrema|o|1426|-6955|-38107
+Santo Expedito|o|770|-7074|-43476
+Extrema|o|863|-7454|-42549
+Extrema|o|2747|-18489|-44582

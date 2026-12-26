@@ -1,0 +1,25 @@
+São Lázaro|b|111|-3141|-59994|9719
+São Lázaro|b|303|70|-51057|6038
+São Lázaro|b|135|-3133|-58149|3764
+de Lazzer|b|4701|-29149|-51147|1091
+Lázaro (Domingas Dias)|b|3888|-23505|-45131|916
+Vila São Lázaro|b|3870|-23363|-47848|319
+São Lázaro|d|1581|-8718|-36064
+Sítio de Lazer Tarumã|n|5555|-16659|-49560
+Praia do Lázaro|n|3888|-23502|-45132
+Lázaro do Timbó|q|2034|-11273|-40471
+Chácaras do Lazer|n|2259|-21452|-46056
+Recanto do Lazer|n|2340|-20136|-44044
+Residencial Lazer Costa Esmeralda|n|3516|-23283|-49124
+Residencial Lazer Porto Taquari|n|3866|-23477|-49179
+São Lazaro do Bacuri|i|84|-4763|-62689
+São Lázaro|i|132|-2755|-67614
+São Lázaro|n|3630|-23173|-46380
+São Lázaro|q|81|-2052|-62109
+Recanto do Lazer|n|4944|-28796|-53133
+Chácaras de Lazer Rio das Antas|n|3577|-22431|-49511
+Loteamento de Lazer|o|5114|-21650|-52288
+São Lázaro|o|304|-108|-51613
+Lazaro 1|o|1554|-8116|-36628
+Lazaro 2|o|1554|-8121|-36632
+São Lázaro|o|2555|-22634|-45778

@@ -1,0 +1,44 @@
+Carmary|b|3224|-22725|-43450|17489
+Carmo|b|2309|-19943|-43932|3813
+Morro do Carmo|b|3175|-23003|-44315|3487
+Carmo|b|1575|-8016|-34849|1554
+Do Carmo|b|817|-2899|-41777|1817
+Jardim do Carmo e LT 40|b|4120|-23404|-51969|986
+Carmelita Veras|b|916|-3018|-41128|1908
+Vila Carmelo|b|3352|-22867|-48448|676
+Carmo|b|3236|-22122|-41488|420
+Parque do Carmo|d|3829|-23582|-46471
+Vila do Carmo do Tocantins|d|182|-2447|-49437
+Senhora do Carmo|d|2604|-19513|-43373
+Carmo|d|1618|-7756|-38725
+Carmelópolis|d|923|-6894|-40160
+Carmo|d|4862|-28746|-50754
+Vila do Carmo|p|259|-1409|-48090
+Vila Carmelo|p|4959|-30254|-54893
+Carmo do Maruanum|q|303|54|-51060
+Vila do Carmo|p|275|-5500|-48410
+Carmo|p|1442|-7682|-36708
+Carmelândia|p|896|-3595|-40514
+Vila do Carmo|q|182|-2447|-49437
+Carmo do Cedro|p|5379|-15427|-49771
+Carmo do Macacoari|p|301|509|-50749
+Carmo da União|p|2661|-19644|-43582
+Carmo|n|3832|-23631|-47063
+Carmo Messias|n|3492|-23765|-47034
+Residencial Carmen do Prado Leite|n|1770|-11292|-37449
+Carmo|q|541|-3489|-44133
+Chácara do Carmo|n|3900|-23621|-47052
+Carmolândia|p|5390|-16477|-50569
+Vila do Carmo|q|467|-3471|-44818
+Carmelita|a|5318|-10059|-51919
+Carmo de Cima|o|509|-4163|-43075
+Chácaras dos Carmos|l|3002|-20228|-45011
+Vila do Carmo|o|3371|-24824|-48210
+Carmo|o|3563|-23934|-47128
+Povoado Carmo|o|636|-4342|-44577
+Carmo|o|562|-3542|-43190
+Carmerindo|o|2213|-11816|-40740
+Carmona|o|2115|-12466|-41574
+Carmona I|o|2115|-12457|-41585
+Carmos|o|3002|-20222|-45003
+Chácaras dos Carmos II|o|3002|-20227|-44990

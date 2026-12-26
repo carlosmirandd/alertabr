@@ -1,0 +1,361 @@
+Canabrava|b|2162|-12926|-38420|17211
+Jardim Canaã|b|3067|-18964|-48329|18073
+Canaã|b|2600|-19451|-42551|26569
+Vila Canária|b|2162|-12911|-38443|10430
+Canasvieiras|b|4398|-27435|-48460|11983
+Canafístula|b|1652|-9769|-36623|13729
+Canaã|b|1696|-9605|-35738|4929
+Canadá|b|3980|-24930|-53464|6663
+Canabarro|b|5053|-29508|-51804|14699
+Canaã|b|2309|-19795|-43948|1980
+Nova Canaã|b|138|2815|-60740|2944
+Nova Canaã|b|3113|-20288|-40374|2843
+Canaã|b|3077|-21568|-45443|3282
+Residencial Canaã|b|2630|-18985|-49437|3166
+Canaã|b|1511|-8669|-35739|2901
+Chácaras Canaã|b|2558|-18845|-41877|1230
+Canarinho|b|138|2834|-60657|801
+Canadá|b|2309|-19897|-43945|401
+Vila Canaã|b|3535|-23101|-48605|1552
+Canavieira|b|633|-2531|-44067|557
+Canaã|b|219|-1380|-48284|505
+Nova Canaã|b|22|-11713|-62719|807
+Jardim Canadá|b|3335|-20933|-48508|448
+Jardim Canaã|b|5194|-14467|-56850|446
+Cana Brava|d|1152|-5983|-35407
+Canafístula|d|1716|-9403|-36713
+Canaan|d|1065|-3217|-39367
+Canabrava|d|2655|-17391|-45831
+Canatiba|d|2064|-13086|-42854
+Cana Brava|d|5465|-13505|-48363
+Canafístula|d|990|-6418|-39449
+Canabrava|d|2540|-16332|-43422
+Canabravinha|d|2116|-13526|-42174
+Canadá|d|5454|-15598|-51263
+Canal|d|1893|-11823|-41597
+Canabrava|d|2084|-10674|-40793
+Canabrava|d|2070|-14556|-43763
+Canaã|d|1640|-7892|-38086
+Canafístula|d|901|-3969|-39243
+Canaúna|d|970|-6782|-38799
+Cana Brava|d|326|-12847|-46808
+Canastrão|d|3051|-18564|-45737
+Canabrava dos Ferreiras|d|955|-6905|-39259
+Canas|d|4972|-30443|-54178
+Comunidade Nova Canaã|p|111|-2620|-60036
+Canaã|p|501|-4932|-43121
+Comunidade Canaã do Membeca|p|109|-3134|-61145
+Canafístula|p|475|-5063|-44889
+Sítio Canafístula|p|1508|-7774|-35394
+Canapum|p|903|-4627|-37778
+Vila Canarana|p|114|-3424|-57849
+Vila Canaã|p|1953|-10422|-38943
+Cana Brava|p|1065|-3281|-39213
+Canafístula|p|1675|-9283|-38152
+Canabrava|p|2220|-11104|-38720
+Canafístula dos Morais|p|599|-5269|-44393
+Cana Brava|p|465|-3080|-42232
+Canárias|p|465|-2766|-41848
+Canabravinha dos Candis|p|2040|-10065|-38405
+Canabrava I|p|1004|-7328|-39149
+Canafístula|p|1681|-9794|-36792
+Canafístula de Baixo|p|1681|-9812|-36792
+Cananeia|p|3265|-22353|-43571
+Canabravão|p|2178|-12416|-44851
+Cana Brava|p|1952|-11766|-38128
+Sítio Canastra|p|1544|-7587|-40218
+Canabrava|p|1915|-13886|-43820
+Canadá|p|1043|-4185|-38836
+Canaã|p|206|-2947|-47816
+Nova Canaã|p|466|-4850|-45715
+Canabrava|p|1985|-12210|-43110
+Cana Brava|p|1961|-11307|-45031
+Canafístula|p|1244|-6991|-35561
+Canadá|p|500|-1511|-46147
+Canabrava|p|1998|-12223|-41712
+Sítio Canabrava|p|1262|-6764|-35630
+Canauini|p|141|-990|-61925
+Canabrava|p|2110|-11445|-38309
+Cana Brava|p|2111|-12050|-43085
+Cana-Brava|p|2738|-15249|-42965
+Vila Canaã|p|1476|-7765|-35048
+Canavieiras|p|1894|-13562|-38987
+Canabrava II|p|581|-6439|-43935
+Canaã|n|1652|-9712|-36706
+Canafístula|p|596|-4850|-44755
+Canafístula|p|1253|-6812|-35370
+Canabrava|p|1987|-13913|-42728
+Canas|p|546|-4920|-44749
+Canaã|p|528|-5366|-44215
+Canatubiá|p|1829|-11706|-38013
+Canabrava|p|2736|-14382|-44566
+Canaã do Brasil|p|2295|-17980|-41205
+Cana Brava|p|452|-3072|-42236
+Vila Canaã|p|338|-5366|-48175
+Canabravinha|p|1901|-13071|-44103
+Centro das Canas|p|526|-5030|-44189
+Cana-Brava|p|1188|-5308|-35582
+Canaã|i|158|-9473|-54468
+Canada Residencial/Residencial Santa Mônica/Jardim do Lago|n|3304|-22325|-47358
+Jardim Canadá|n|2763|-20062|-43986
+Cana Brava|p|704|-5148|-41152
+Cana Brava|p|560|-4742|-45619
+Canadá Village|n|3587|-23289|-46577
+Sítio Cana Brava|p|1311|-6943|-35200
+Canafístula do Valdir / Canafístula 2|i|475|-5710|-45228
+Canavial|i|475|-5727|-45227
+Canavieira dos Pinheiros|n|961|-4096|-38429
+Cana Brava|i|1588|-8307|-36682
+Canaã|i|1588|-8380|-36775
+Fazenda Canaã|i|1588|-8390|-36770
+Canavial|i|99|-6411|-62026
+Canavial 2|i|99|-6416|-62034
+Canadá|i|125|1209|-69015
+Canaã|i|125|546|-67254
+Canaã (Alexandre Gusmão)|l|5569|-15815|-48214
+Cana-Brava|p|1815|-10620|-37240
+Canarana|q|662|-3182|-45009
+Canarina|q|2194|-12415|-41787
+Cana Brava|p|5486|-13711|-46859
+Chácara Canaã - Parque UE - Yramaia - Recanto Campo Verde|n|3552|-23174|-46769
+Fazenda Nova Canaã Itaita|q|1951|-12305|-37904
+Canada Corrente|q|808|-6881|-42172
+Canarinho|q|657|-1657|-45438
+Canaã|i|460|-5325|-46577
+Novo Canaã|i|126|-4270|-69465
+Cana Brava|q|2088|-11411|-41374
+Cana Brava das Mocas|q|564|-5299|-43483
+Cana Brava|n|1743|-9991|-36561
+Nova Canaã|i|124|-2953|-69138
+Canarana|q|467|-3521|-44667
+Jardim Cananeia|n|3693|-23782|-47816
+Nova Canaã|i|116|-3621|-58791
+Nova Canaã Iuaka|i|116|-3638|-58777
+Cana Brava|i|466|-5149|-46214
+Nova Canan / Abade Nova Canan|i|210|-6337|-57485
+Canabrava|q|615|-3512|-42611
+Loteamento Canaã|n|0|-11923|-61967
+Canavial 1|i|132|-2850|-67777
+Canavial 2|i|132|-2850|-67766
+Nova Canaã|i|132|-2769|-67489
+Jardim Canaã|n|3437|-22476|-47169
+Cana Fista|q|1958|-10652|-40079
+Canavieira|q|453|-2182|-44538
+Nova Canaã|i|5215|-13601|-59733
+Canafé|i|81|-415|-64283
+Novo Canaã|i|81|1370|-63047
+Canabrava|q|675|-6652|-42845
+Fazenda Cana Brava|q|1932|-14952|-42175
+Cana Brava|i|544|-5386|-45668
+Canabrava II|i|544|-5430|-45622
+Canafístula|i|544|-5440|-45699
+Canafístula Br|i|544|-5500|-45543
+Canaã|i|544|-5411|-45628
+Canaã BR-226|i|544|-5580|-45687
+Nova Canadá|n|155|-6709|-50133
+Canavial|i|145|3979|-60202
+Nova Canaã|i|145|4143|-60480
+Canawapai|i|150|4813|-60027
+Nova Canaã|i|5202|-14261|-53272
+Nova Canaã|i|5250|-14194|-55477
+Canaã|o|5569|-15861|-48114
+Condomínio Nova Canaã|o|5569|-15978|-48090
+Canabrava|q|1839|-11336|-41381
+Cana Brava|q|1983|-12519|-42140
+Canarina|q|1863|-12212|-42021
+Cana Brava|q|5409|-14758|-46674
+Canastra|n|1682|-8944|-35847
+Canapum|q|600|-3290|-44036
+Canarana|q|590|-2582|-44829
+Canavial|q|502|-1940|-44578
+Canafístula|i|60|-9377|-72091
+Nova Canaã|i|105|-1811|-67028
+Canaã|i|444|-9693|-48041
+Canamari|i|68|-9355|-70415
+Nova Canaã|i|68|-9136|-70107
+Chácara Canaã|n|3301|-23228|-48997
+Canarisco|q|2103|-13811|-39592
+Canaã I|n|3549|-23317|-45764
+Canaã II|n|3549|-23323|-45771
+Canavial|q|2944|-18520|-43366
+Canabrava dos Amaros|q|815|-7130|-41712
+Vila Nova Canaã|a|2147|-9623|-41938
+Canal das Flechas|o|3191|-22039|-41218
+Canaã II|a|1903|-15609|-39162
+Canafístula|a|582|-5482|-43464
+Canabrava|o|2743|-16406|-43767
+Nova Canadá|a|1804|-9719|-37784
+Canaã 1|a|1089|-5200|-37664
+Canadá|a|1961|-10969|-45200
+Jardim Canadá|o|3452|-20531|-47327
+Canafístula|u|1041|-4991|-39344
+Residencial Canaã|o|3570|-22682|-47444
+Canabarro|o|4970|-29668|-53969
+Nova Canaã|a|2127|-10738|-40318
+Canabrava|a|1873|-13037|-40750
+Canaã|a|558|-3363|-42191
+Recanto dos Canários|o|2804|-18685|-46556
+Canafístula|a|1188|-5448|-35594
+Cana-Brava|l|1233|-5306|-35583
+Canário|o|1778|-10657|-37393
+Canarana|o|469|-3991|-44688
+Canaã|o|469|-4200|-44578
+Canaã II|o|469|-4194|-44568
+Canafístula dos Freitas|o|967|-6256|-39319
+Sítio Canafístula|o|967|-6266|-39316
+Canafístula|o|1622|-8009|-38521
+Fazenda Canadá|o|1039|-4903|-39009
+Canarana|o|593|-2489|-45129
+Cana Brava|o|475|-5742|-45230
+Canastra|o|1064|-3745|-41125
+Canavieira|o|2034|-11255|-40526
+Fazenda Canafístula Velha|o|1041|-5005|-39346
+Cana Verde|o|2201|-11555|-38904
+Canabrava|o|2475|-18878|-44624
+Canavieira|o|961|-4094|-38416
+Canavieira do Muniz|o|961|-4113|-38427
+Comunidade Canama|o|131|-3426|-64808
+Canavieira|o|2196|-10361|-40129
+Canavieira|o|1900|-10493|-40291
+Canafístula|a|1687|-8872|-35499
+Canafístula 2|a|1687|-8877|-35488
+Canafístula do Moreira|o|1716|-9482|-36610
+Canadá|a|1091|-5680|-35813
+Canaã|a|783|-6461|-41596
+Canafístula de Baixo|o|992|-5070|-38156
+Canafístula de Baixo II|o|992|-5046|-38168
+Alto da Cana|o|512|-4130|-44028
+Fazenda Canaã|o|1750|-9173|-36048
+Cana Brava|o|1994|-12164|-39682
+Canau|o|294|-7011|-49371
+Canavieira de Cima|o|2153|-10942|-38520
+Canavieiras|o|2153|-10934|-38537
+Vila Canária|u|1988|-13870|-39211
+Sítio Canafístula|o|1636|-7457|-35365
+Canafístula|o|2243|-10783|-42735
+Canabrava|o|2060|-13592|-41994
+Canafístula|o|1821|-10742|-37863
+Cana Brava|o|2064|-12976|-42848
+Sítio Canabrava|o|1027|-5505|-39865
+Canaã|o|510|-6146|-44043
+Canabrava do Eugenio|o|2170|-13239|-44582
+Canabravinha da Quixabeira|o|2040|-10015|-38348
+Canaã|o|808|-6971|-42040
+Cana Brava|o|1748|-9934|-36367
+Canarinho|o|3119|-20413|-40897
+Canastra|o|2125|-9546|-43467
+Canafístula 2|o|1681|-9790|-36791
+Canafístula|o|656|-5458|-44894
+Fazenda Cana Brava|o|656|-5637|-44616
+Chácaras Canaã|o|2662|-19967|-44338
+Cana Mansa|o|1523|-7493|-39821
+Cana Brava|o|564|-5509|-43374
+Canafístula|o|1048|-3549|-40194
+Canafístula|o|1013|-4699|-40620
+Canaã|o|1381|-7378|-35033
+Canabrava|o|2117|-12628|-43017
+Canafístula 1|o|2117|-12511|-43188
+Chácara Canaã|o|3740|-22274|-50938
+Canabravinha|o|2173|-11345|-44949
+Canabrava|o|1934|-12192|-38728
+Fazenda Canabrava|o|1934|-12173|-38714
+Canabrava|o|731|-10161|-45212
+Comunidade Nova Canaã|o|116|-3621|-58792
+Cana Brava|o|689|-4165|-42013
+Canabrava|o|1835|-17504|-39531
+Canabrava|o|2171|-13072|-44092
+Canabrava|o|2797|-19182|-44523
+Sítio Canário|o|1332|-7178|-38166
+Sítio Canafístula|o|990|-6380|-39632
+Sítio Canafístula I|o|990|-6380|-39635
+Canafístula do Moreira|o|1683|-9486|-36616
+Cana do Reino|o|2387|-20882|-43803
+Canaã|o|304|-532|-51547
+Canara de Cima|o|1678|-9879|-36704
+Cana Brava|o|489|-5755|-43848
+Cananhede|o|591|-4287|-44323
+Canaã|o|1812|-11057|-37424
+Canaã 1|o|1812|-11064|-37419
+Canaã II|o|1812|-11041|-37418
+Sítio Canafístula|o|1467|-8607|-40980
+Sítio Canafístula|o|1747|-9630|-36470
+Fazenda Canaa|o|1982|-14033|-39596
+Canabrava|o|2697|-14602|-44318
+Canabrava|o|2190|-12747|-39250
+Fazenda Cana Brava|o|1482|-8673|-39185
+Canabrava I|o|581|-6438|-43949
+Lagoa da Canafístula|o|1808|-11097|-37752
+Canabrava de Venilson|o|947|-6965|-39575
+Cana Brava|o|525|-5103|-44051
+Canafistola|o|2199|-12794|-43910
+Centro das Canas|o|631|-5091|-43636
+Canastras|o|929|-6681|-39519
+Canastras I|o|929|-6694|-39523
+Canavieira|o|929|-6644|-39512
+Sítio Cana Brava|o|929|-6498|-39450
+Sítio Cana Brava I|o|929|-6500|-39453
+Canaã|l|642|-5005|-45154
+Canaã|o|505|-2419|-46376
+Canabrava|o|1928|-12829|-39340
+Canastro dos Brandões|o|1030|-6158|-38518
+Canastro dos Brandões II|o|1030|-6158|-38521
+Canastro dos Brandões III|o|1030|-6159|-38523
+Sítio Canastro dos Ciprianos|o|1030|-6165|-38510
+Sítio Canastro dos Ciprianos II|o|1030|-6166|-38513
+Cana Brava|o|2979|-18446|-42810
+Cana Brava|o|1871|-11652|-38769
+Canarama|o|550|-3986|-44845
+Canabravinha|o|1942|-12274|-44345
+Canabravinha 1|o|1942|-12282|-44340
+Canabravinha 2|o|1942|-12274|-44345
+Canafístula|o|1555|-9273|-38171
+Canabravinha|o|2382|-16127|-43675
+Canabrava dos Barbosa|o|1863|-11916|-42144
+Canabrava|o|1857|-12375|-44388
+Assentamento Canaã|o|871|-5744|-42804
+Canabrava Dois|o|2736|-14379|-44572
+Canabrava|o|2155|-13670|-41607
+Fazenda Canabrava|o|2155|-13668|-41606
+Cana do Reino|o|2823|-19862|-45087
+Canajuba|o|366|-7919|-47235
+Cana Verde|o|2894|-18311|-42992
+Nova Cana|o|627|-6152|-43034
+Canafístula|o|962|-4680|-38769
+Canavieira|o|1825|-11342|-37831
+Canavieira de Baixo|o|1825|-11342|-37835
+Cana Bravinha|o|969|-4992|-40968
+Sítio Cana Brava|o|1606|-7862|-38162
+Condomínio Cana Brava|o|2846|-20128|-48598
+Canafístula|o|716|-4477|-41968
+Canabrava|o|1964|-11479|-42707
+Canaranas|o|590|-2585|-44832
+Canaã|o|530|-3469|-46092
+Canabrava|o|2218|-12334|-38564
+Canabrava|o|1901|-13075|-44098
+Fazenda Canabrava|o|2193|-10862|-40373
+Canafístula|o|796|-5545|-42730
+Cana Brava|o|2236|-12987|-39348
+Canabrava|o|2236|-12978|-39353
+Comunidade Canavial|o|105|-1670|-66207
+Canavieira de Cima|o|1729|-9100|-35419
+Cana Brava|o|405|-12476|-48913
+Assentamento Canaveral|o|571|-5796|-47284
+Canabrava|o|2087|-11659|-42892
+Canabrava|o|1949|-12906|-39515
+Canaã|o|4294|-23908|-52955
+Canavieira|o|2112|-11980|-38668
+Cana Brava|o|362|-7322|-47658
+Cana Brava|o|2439|-15261|-44648
+Canabrava 3|o|2215|-12318|-38555
+Cana do Reino|o|2931|-19126|-43742
+Cana Bolsa|o|2788|-15472|-43120
+Canafístula|o|1447|-6728|-35442
+Cana Brava|o|2541|-17979|-41981
+Canabrava dos Ferreiras I|o|955|-6914|-39275
+Canabrava dos Ferreiras II|o|955|-6913|-39271
+Canabrava dos Gregórios|o|955|-6884|-39250
+Canabrava dos Gregórios I|o|955|-6889|-39249
+Canabrava|o|777|-9105|-43173
+Canabrava|o|2808|-18471|-42814
+Canaã|o|818|-6031|-42324
+Canalina|o|5373|-13725|-48699

@@ -1,0 +1,32 @@
+Vaz Lobo|b|3242|-22859|-43328|10995
+Jardim Vazame|b|3434|-23658|-46801|2926
+Vazante|b|951|-3766|-40803|697
+Vazante do Curú|d|924|-4417|-39611
+Vazantes|d|904|-4406|-38687
+Vazante|d|1317|-7422|-38351
+Vazamor|p|3081|-17764|-46852
+Vazante|q|2642|-15493|-44381
+Vazates|n|904|-4415|-38677
+Vazante|q|1876|-12700|-41841
+Vazante|q|5413|-13290|-46601
+Vaza Barris|a|1802|-10612|-37748
+Vazante|o|924|-4444|-39404
+Vazante do Ipu|o|924|-4439|-39400
+Vazinha|o|1900|-10485|-40568
+Vazante|o|883|-4472|-42690
+Comunidade Vazanteira Nova Veneza|o|230|-7169|-55362
+Vazante|o|656|-5434|-44715
+Comunidade Vazanteira Água Branca|o|570|-3577|-45186
+Fazenda Vazinhas|o|1785|-10802|-37215
+Fazenda Vazante|o|2209|-14328|-41105
+Vazante|o|2111|-12481|-42841
+Comunidade Vazante Vila do Bonito|o|3073|-16115|-45545
+Vazante|o|942|-4321|-40900
+Vazante|o|767|-7438|-41182
+Vazante dos Quintinos|o|1032|-5875|-39534
+Vazante|o|1460|-6467|-38372
+Fazenda Vazante|o|2050|-14131|-42187
+Vazante I|o|2208|-12711|-44054
+Vazante|o|1454|-6563|-35522
+Vaza Barris|o|1800|-10636|-37697
+Vazes|o|2615|-19382|-43280

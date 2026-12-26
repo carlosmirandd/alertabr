@@ -1,0 +1,443 @@
+Salgado|b|1509|-8271|-35958|35947
+Salgado Filho|b|2309|-19944|-43982|14152
+Salgueiro|b|3247|-22781|-43021|9135
+Jardim do Salso|b|4931|-30051|-51167|6576
+São Salvador|b|2309|-19893|-44014|5304
+Salesianos|b|989|-7211|-39323|10425
+Salto do Norte|b|4347|-26872|-49108|9586
+Salinas|b|949|-3764|-38500|4837
+Salgado Filho|b|4970|-29675|-53828|9729
+Lagoa Salgada|b|1957|-12265|-38912|7032
+Salgadinho|b|1575|-8031|-34867|8391
+Salto Weissbach|b|4347|-26898|-49128|7376
+Salgado Filho|b|4701|-29194|-51185|5869
+Saltinho|b|4102|-23381|-51142|4857
+Salseiros|b|4436|-26874|-48731|5721
+do Salto|b|4347|-26886|-49103|5132
+Salinas|b|1543|-8508|-35011|7224
+Salgadeira|b|2176|-12972|-39252|7097
+Salobrinho|b|1990|-14790|-39204|5223
+Saltinho|b|3677|-22739|-47198|5018
+Salgado Filho|b|1754|-10929|-37056|2790
+Parque Salo Brand|b|3191|-21762|-41305|2763
+São Salvador|b|2315|-20020|-44230|2735
+Salgadinho|b|1377|-7028|-37259|3841
+Salobro|b|501|-4886|-43370|2500
+Salatiel|b|2389|-19776|-42135|2819
+Parque São Salvador|b|3191|-21747|-41348|1410
+Nossa Senhora Salete|b|4359|-26761|-51004|2457
+Salomão Drummond|b|2287|-19569|-46941|2045
+Salomé|b|2315|-19959|-44208|1286
+Salinas|b|1163|-5775|-35229|1042
+Jardim Salles|b|3393|-21117|-48971|1895
+Salgadinho|b|989|-7197|-39324|1333
+Salete|b|4566|-26731|-53537|2259
+Salinas|b|4338|-26497|-48640|2653
+Salé|b|264|-2420|-54742|849
+Salvaterra|b|2663|-21809|-43377|720
+Jardim Salaco|b|3260|-22372|-42972|763
+Salso de Baixo|b|5079|-29792|-57079|719
+Vila Salete|b|1005|-5748|-39630|1059
+Jardim do Salso|b|5079|-29787|-57052|632
+Salinas Ribamar|b|1283|-7091|-34856|667
+Salto Pilão|b|4459|-27134|-49543|920
+Salgados|b|3525|-22443|-46840|466
+Saltinho|b|4333|-26972|-49373|973
+Vila Salete|b|4401|-27033|-50931|603
+do Salto|b|4537|-26911|-51406|1113
+Salto Grande|b|4440|-27400|-49609|354
+Salgado|b|4648|-29137|-51490|136
+Salgado|b|1588|-8360|-36695|150
+Salfner|b|4386|-26883|-53179|273
+Saltinho|b|4516|-27246|-49928|158
+Salomé|b|955|-6888|-39215|175
+Salgado|b|1584|-7977|-35570|73
+São Salvador|d|3980|-25059|-53377
+Salgado dos Machados|d|1057|-3776|-40344
+Salitre de Minas|d|2805|-19070|-46796
+Salgadália|d|1929|-11452|-39188
+Salobro|d|1588|-8610|-36689
+Salutaris|d|3226|-22166|-43287
+Saldanha|d|2125|-10424|-42573
+Salto da Alegria|d|5267|-13064|-54083
+Salema|d|1405|-6820|-35105
+Salgado dos Mendes|d|948|-3919|-40295
+São Salvador|d|3922|-25959|-53420
+Salles de Oliveira|d|3965|-24717|-52773
+Saltinho do Oeste|d|3919|-23939|-53416
+Salitre|b|701|-4148|-41785
+Salto dos Marianos|d|4561|-27586|-50738
+Salva Vida|d|1156|-6056|-37861
+Vila Salete|d|4815|-27273|-53276
+Salão|d|1056|-3427|-40546
+Saltinho|d|4953|-27422|-53177
+Salto|d|3374|-23548|-48515
+Saltinho|d|4821|-27249|-52450
+Salto|d|4660|-28354|-53699
+Salobro|p|882|-5230|-42807
+Condomínio Salomão Elias|n|5569|-15941|-48241
+Salgadinho|p|2120|-9388|-38335
+Salobro|p|2120|-9558|-38054
+Salgado dos Borges|p|1052|-3515|-39212
+Salvaterra|p|921|-7474|-39085
+Salgado|p|1675|-9438|-38038
+Salgado II|p|1051|-4041|-40921
+Salgado|p|2086|-10519|-39326
+Salobra|p|1821|-10763|-37738
+Recanto do Salto|n|4102|-23373|-51219
+Salgadinho|p|998|-3506|-40337
+Salvador|p|1781|-10994|-37343
+Lagoa do Sal|p|1233|-5151|-35540
+Salgadinho|p|1546|-8925|-37461
+Salgado|p|1546|-8888|-37369
+Salobro|p|1743|-9954|-36595
+Sítio Salgadinho|n|1293|-7273|-35957
+Salgadinho|p|1739|-9620|-37385
+Salgado 2|p|1537|-8520|-37521
+Sales|p|928|-7042|-39352
+Sítio Salgado|p|2144|-10717|-39024
+Saleiro|p|2076|-14023|-38960
+Salgado|p|536|-2677|-43872
+Salvinópolis|p|2971|-15852|-44059
+Salitre|p|1281|-7458|-34913
+Salobro|p|1597|-8174|-35910
+Salinas|p|2116|-13493|-42418
+Salgueira|p|586|-4535|-45270
+Salomezinho|p|1730|-10119|-36732
+Lagoa do Salitre|q|2044|-9489|-40616
+Salomão|p|2016|-17086|-40177
+São Salvador|p|596|-4734|-45028
+Salgadinho|p|993|-4801|-39525
+Salina da Cruz|p|1124|-5126|-36415
+Salgado dos Benícios|p|1965|-9145|-38363
+Salinas|p|2228|-14835|-42639
+Nova Salém|q|186|-1356|-47953
+Salgado 1|p|1455|-7313|-36843
+Salgado|p|2072|-14233|-40411
+Salamin|p|2202|-11352|-40274
+Salinas|p|2235|-11221|-40941
+Salgadinho|p|452|-3055|-42161
+Salgadinho|p|485|-4299|-45081
+Salgado|p|1859|-10623|-38705
+Salvador|p|555|-4617|-44487
+Salgado|p|907|-4428|-38983
+Salitre|p|933|-4737|-40247
+Lagoa São Salvador|p|329|-5647|-47737
+Salgado|p|742|-8723|-42000
+Salva Vidas|p|1156|-6056|-37861
+Salgado de Melão|p|2065|-9297|-38689
+Salinas|p|879|-7014|-41371
+Salvador|i|5198|-15384|-52930
+Salgado|q|1900|-10320|-40748
+Salobro de Arara 4|p|1601|-7926|-35556
+Salinas|p|853|-6993|-42521
+Salgado|q|234|-1751|-55861
+Salto de Pedras|p|770|-7246|-43642
+Sítio Salvador|i|125|49|-67288
+Salinas|p|838|-8103|-42569
+Salão|i|70|-10513|-69831
+Salão|i|59|-9346|-71038
+Salaminas Putumuju|q|2075|-12798|-38864
+Fazenda Salgado|i|1944|-8543|-39403
+Fazenda Salão Velho|i|1589|-9099|-38257
+Vila Nova / Salão Velho|i|1589|-9107|-38261
+Salinas|q|486|-3833|-42779
+Salto da Mulher|i|5304|-13908|-58265
+Salinas|q|513|-1828|-44883
+Jardim do Salto|n|3842|-22548|-46618
+São Salvador|i|124|-3095|-67934
+Salto|i|697|-9084|-45165
+Saltinho|i|5267|-13884|-53886
+Salsa|i|107|-2851|-67155
+Salgada|q|2056|-11483|-41812
+Salobra|n|5153|-20195|-56506
+Salinas|q|2043|-11077|-41473
+Salvá|q|256|-710|-48652
+Salina|i|100|-6935|-71095
+Sítio Salobro|i|1631|-9110|-38126
+Centro do Salviano|i|654|-4535|-44626
+Salomé|n|1974|-14863|-39628
+Salto Botelho|n|3576|-21453|-50921
+Salvador|i|120|-7822|-67044
+Lagoa da Salina|q|2100|-10844|-39449
+Salinas|q|2100|-10840|-39448
+Salgadinho|i|1650|-9158|-37923
+Salaminho|q|1893|-11608|-41577
+Salgado|i|1006|-4980|-40046
+Salva-Vidas|q|1977|-11415|-42262
+Comunidade Salbau|i|145|3817|-59646
+Salvador|i|150|4729|-60225
+São Salvador|i|79|-5621|-72024
+Salvador|i|5202|-14238|-53077
+Salinas|q|877|-7868|-41904
+Lagoa do Sal|q|1850|-14294|-41422
+Residencial Salobro|n|1560|-8731|-36172
+Salineiros|q|2295|-17975|-41151
+Condomínio Salto das Bananeiras I e II|n|4014|-23661|-52206
+Salto Saudades|n|4522|-26675|-52619
+Salgado|q|1846|-12392|-39147
+Salto do Borrachudo|q|2331|-15192|-44687
+Saltinho (Ytu Porã) / Tekoá Porã (Abordagem) / Salto Grande do Jacuí|i|4962|-29061|-53228
+Vila Salu|l|1590|-9355|-40380
+Saltinho|i|444|-9483|-48346
+Saltinho II|i|444|-9486|-48348
+Salto Kripre|i|444|-9486|-48352
+Loteamento Salvan|n|4584|-28556|-49165
+Lagoa Salgada|l|934|-3664|-38754
+Salão Branco|i|68|-9319|-70360
+Salto de Pedra|q|694|-8128|-40776
+Salinas II dos Gorutubanos|q|2788|-15412|-43156
+Salinas IV dos Gorutubanos|q|2788|-15428|-43108
+Salinas V dos Gorutubanos|q|2788|-15369|-43165
+Salto do Avanhandava Empr. e Part.|n|3324|-21247|-49947
+Salinas|q|709|-7731|-41811
+Salinas V|q|2413|-15389|-43115
+Salvador|i|5254|-14322|-52115
+Salto Donner|n|4392|-26757|-49458
+Fazenda Lagoa Salgada|o|1957|-12097|-38998
+Saltinho|n|3746|-24650|-48937
+Lagoa Salgada|o|1509|-8197|-35938
+Lagoa Salgada - Coimbra|o|1509|-8198|-35941
+Salgadinho|l|469|-4297|-45080
+Bairro do Saltinho|n|3877|-23235|-48177
+Salgado|l|940|-5216|-40906
+Salgadinho|a|703|-3206|-41748
+Salitre|o|2044|-9553|-40642
+Salobro|a|675|-6416|-42794
+Novo Salvador|a|1335|-6662|-35234
+Salinas|o|3223|-22321|-42652
+Salinas 2|o|3223|-22316|-42640
+Salinas 3|o|3223|-22308|-42629
+Salgado|a|1236|-5664|-37163
+Saltinho|o|4046|-25284|-51388
+Salobrinho|a|1841|-12916|-41236
+Nova Salvação|a|555|-4531|-44515
+Salto Rio Verde|o|3077|-21581|-45512
+Salgado dos Pires|o|978|-3419|-39528
+Salgado dos Pires I|o|978|-3429|-39536
+São Salvador|o|3115|-19418|-40716
+Salgado|o|2604|-19568|-43334
+Lagoa do Sales|o|508|-4321|-43767
+Salto Osório|u|4202|-25525|-53024
+Fazenda Salgadinho|o|1622|-8030|-38397
+Salgado|o|1039|-4815|-39069
+Salgado|o|1064|-3836|-40987
+Povoado Lagoa Salgada|o|826|-7116|-41420
+Lagoa do Sal|o|1041|-5310|-39159
+Salgado|o|2201|-11581|-38946
+Bairro do Salto|o|3492|-23791|-47294
+Saltinho|o|3492|-23774|-47287
+Salgado Ingá|o|924|-4255|-39539
+Salão|o|924|-4412|-39303
+Salão I|o|924|-4406|-39324
+Salgadinho|o|931|-4410|-38297
+Salvação|o|156|-2052|-54627
+Fazenda Salitre|o|1900|-10397|-40811
+Salto|o|533|-6197|-46463
+Salão Dourado do Emiliano|a|775|-5007|-41666
+Salto Ventoso|o|4768|-29283|-51416
+Sítio Salgado 2|l|1747|-9669|-36528
+Salinas|o|2002|-12681|-40400
+Salgado|o|830|-4348|-41806
+Sítio Salão|o|1007|-4786|-38576
+Salgado|o|1062|-5993|-40552
+Salgadinho|o|1953|-10645|-39102
+Sítio Salgadinho|o|966|-6410|-38805
+Sítio Salgadinho I|o|966|-6400|-38801
+Sítio Salgadinho II|o|966|-6409|-38803
+Salgado do Nicolau|o|1065|-3241|-39467
+Saltinho 2|o|3409|-22641|-47122
+Salto de Baixo|o|2523|-22846|-46198
+Salto de Cima 01|o|2523|-22849|-46263
+Salto de Cima 02|o|2523|-22849|-46250
+Salto do Meio|o|2523|-22851|-46222
+Salgado|l|1842|-10367|-39826
+Salseiro|o|4369|-26286|-50341
+Salgadinho|o|2153|-10912|-38522
+Salgado da Pedra|o|954|-3044|-40843
+Loteamento Saleiro|o|5432|-16433|-49459
+Sítio Salobro|o|1494|-8473|-37083
+Saltinho|o|3967|-25286|-49109
+Fazenda Salgado|o|2220|-10985|-38976
+Salgado|o|1051|-4038|-40925
+Salgado I|o|1051|-4040|-40922
+Salgado III|o|1051|-4037|-40913
+Salgado|o|977|-3740|-39605
+Salgado I|o|977|-3741|-39607
+Salvador|o|999|-7317|-38570
+Salobra|o|2060|-14002|-41909
+Sítio Salgadinho – Lagoa de São José|o|1487|-9279|-36736
+Saltinho|o|3996|-23297|-50617
+Salina|o|2064|-13040|-42901
+Salinas|o|2064|-13059|-42688
+Salgadinha|o|2147|-9592|-42005
+Salgado|o|1520|-8279|-37730
+Assentamento Salvaterra|o|608|-2974|-44257
+Salobro|o|823|-4459|-41385
+Salobro|o|2854|-15768|-43160
+Salinas|o|1862|-14984|-40637
+Salinas Dois|o|1862|-14968|-40632
+Assentamento Salão|o|1005|-5687|-39935
+Assentamento Salão I|o|1005|-5699|-39932
+Assentamento Salão II|o|1005|-5704|-39929
+Fazenda Saltinho|o|3827|-22652|-48597
+Salobro Grande|o|1681|-9794|-36851
+Salgadinho|o|2158|-11545|-37944
+Salgado Grande|o|2158|-11493|-37983
+Salvadorzinho|o|1781|-10989|-37346
+Lagoa do Salviano|o|1486|-7626|-39948
+Salgado|o|2150|-11929|-39467
+Salinas|o|919|-3122|-40178
+Salinas I|o|919|-3121|-40174
+Salinas II|o|919|-3123|-40176
+Sítio Salgado|o|1067|-3903|-40941
+Sítio Salgado I|o|1067|-3902|-40945
+Sítio Salgado II|o|1067|-3903|-40940
+Salto|o|1938|-13356|-44681
+Salto do Santo Antonio|o|1938|-13187|-44687
+Salgadinho|o|2612|-17988|-43029
+Fazenda Lagoa Salgada|o|1624|-8081|-37317
+Salinas|o|1762|-9772|-38024
+Salgado|o|1025|-6143|-40565
+Lagoa do Sal|o|1899|-9535|-43363
+Salgada|o|785|-2988|-41598
+Salgado|o|1528|-8627|-38434
+Salgadinho 2|o|1739|-9612|-37387
+Salamanca|o|488|-4051|-42962
+Salina|o|2117|-12620|-43008
+Salinas|o|1915|-14060|-44022
+Salgado|o|829|-3729|-41357
+Salgadinho|o|1804|-9965|-37786
+Salitrado|o|1804|-9849|-37543
+Salininha|o|2173|-11029|-44628
+Salgado 1|o|1537|-8512|-37518
+Salgadinho|o|2118|-10687|-37898
+Salto|o|2507|-21576|-45531
+Salto 2|o|2507|-21562|-45548
+Lagoa Salgada|o|1806|-9922|-37285
+Povoado Salgado|o|1674|-9650|-36796
+Salgadinho|o|1631|-9069|-38034
+Bairro dos Sales|o|4154|-24206|-50975
+Salgadinho|o|2397|-20076|-44802
+Sítio Salgadinho|o|990|-6387|-39590
+Sítio Salgadinho I|o|990|-6386|-39586
+Salgado|o|2387|-20949|-43755
+Saltinho I|o|4277|-23646|-49851
+Saltinho II|o|4277|-23661|-49849
+Salto I|o|2971|-15972|-44145
+Salvinópolis II|o|2971|-15862|-44048
+Salgado Grande|o|914|-4298|-38686
+Salgado do Lino|o|1703|-9011|-37708
+Lagoa de Salsa|l|1195|-4853|-37293
+Lagoa Salgada|o|1597|-8191|-35938
+Salobro 1|o|1597|-8160|-35900
+Salobro 2|o|1597|-8166|-35903
+Salva Vidas|o|939|-3555|-40608
+Salina Branca|o|2116|-13510|-42348
+Salininha|o|2116|-13510|-42327
+Sítio Salgado|o|938|-4319|-38547
+Comunidade São Salvador|o|130|-5620|-63814
+Comunidade São Salvador|o|61|-7418|-73225
+Salgadinho|o|1753|-10250|-37073
+Salito|o|2722|-16278|-41366
+Vila Salomão|o|4288|-24613|-50644
+Salgado|o|1941|-11490|-38267
+Salomezinho 2|o|1730|-10118|-36736
+Sítio Salitre|o|906|-7280|-40147
+Salão|o|1878|-12681|-42782
+Sítio Salgado|o|1747|-9667|-36524
+Salgado|o|2200|-12178|-39443
+Saltinho|o|4289|-25919|-49251
+Lagoa Salgada|o|950|-4489|-37884
+Salto|o|3515|-23857|-49295
+Comunidade São Salvador|o|63|-8976|-72748
+Salomé|o|2810|-18673|-42393
+Salina|o|767|-7397|-41143
+Salobro I|o|675|-6395|-42752
+Salto|o|648|-5998|-46585
+Salgado|o|1810|-10460|-37433
+Salobro|o|1873|-12673|-40428
+Salgadinho I|o|993|-4801|-39525
+Saltinho|o|3467|-24102|-48602
+Salsa|o|1040|-6216|-39079
+Salsa I|o|1040|-6212|-39082
+Salto Grande|u|2338|-19120|-42719
+Salgado|o|1554|-7986|-36445
+Salobro|o|1554|-8084|-36608
+Lagoa Salgada|o|1286|-6607|-35811
+Lagoa Salgada 1|o|1286|-6611|-35808
+Salgadinho dos Leite|o|1965|-9387|-38341
+Salgadinho|o|1677|-9283|-36737
+Salobrinho|o|1677|-9301|-36705
+Saldanha|o|1871|-11655|-38803
+Salgado|o|1871|-11667|-38757
+São Salvador|o|3155|-21141|-41001
+Lagoa Salgada|o|916|-2922|-41149
+Sítio Salvador Gomes de Baixo|o|1335|-6649|-35226
+Salina|o|1850|-14438|-41191
+Salobro|o|2169|-15404|-39115
+Salgado|o|1455|-7319|-36858
+Sítio Salgado|o|1493|-7704|-35324
+Saldanha|o|2823|-19922|-45096
+Salgado|o|901|-3864|-39415
+Salgado I|o|901|-3869|-39414
+Salgado II|o|901|-3852|-39414
+Salto dos Pretos|o|3555|-22954|-46187
+Salema|o|2894|-18361|-42890
+Sítio Salgado|o|1563|-9152|-36419
+Salitre|o|1947|-13976|-41651
+Salinas|o|831|-3911|-42683
+Comunidade Saltinho|o|4014|-23817|-52360
+Salão|o|964|-5022|-38583
+Salão I|o|964|-5022|-38583
+Salto|o|3064|-16314|-44810
+Sítio Salgada 1|o|1606|-7793|-38162
+Sítio Salgada 2|o|1606|-7803|-38168
+Sítio Salvador|o|1322|-7367|-35756
+Salgado|o|1670|-9579|-36591
+Salgada|o|764|-7481|-41452
+Salobro|o|2080|-13769|-42899
+Salobo|o|2331|-15296|-44691
+Sítio Salto da Onça|o|1517|-8410|-35582
+Sítio Salgado|o|1688|-9073|-35245
+Salgado|o|2055|-11880|-38907
+Salobo|o|2342|-17964|-44096
+Salobro|o|779|-4535|-42669
+Fazenda Salto da Pedra|o|2102|-11661|-39678
+Sítio Salgado|o|1665|-9925|-36781
+Sítio Salgadinho|o|1408|-7732|-35855
+Sítio Salvador 1|o|1645|-7792|-35788
+Sítio Salvador 2|o|1645|-7785|-35789
+Salinas|o|2048|-13357|-41678
+São Salvador|o|2427|-20827|-42743
+Saltinho do Café|o|4614|-27280|-52983
+Povoado Salina|o|634|-5016|-44498
+Salgado|o|1297|-6793|-35894
+Sítio Salgadinho|o|1292|-7832|-36763
+Fazenda Salto Matão|o|3429|-22486|-50129
+Sítio Salgadinho|o|1429|-7213|-35307
+Salto do Doquinha|o|5444|-19162|-50736
+Sítio Salvador|o|847|-6819|-41194
+Salgadinho|o|1300|-7376|-36027
+Salto Dollmann|o|4599|-26864|-49789
+Salobro 1|o|1601|-7906|-35638
+Salobro 2|o|1601|-7900|-35632
+Salobro 3|o|1601|-7895|-35631
+Salobro 4|o|1601|-7925|-35546
+Salobro de Arara 2|o|1601|-7924|-35561
+Salobro de Arara 3|o|1601|-7917|-35558
+Sítio Salobro 1|o|1601|-7910|-35638
+Sítio Salobro 2|o|1601|-7908|-35635
+Sítio Salobro 3|o|1601|-7908|-35632
+Assentamento Salina|o|886|-9355|-42943
+Salina|o|813|-8740|-44197
+São Salvador|o|642|-5034|-44957
+Salininha|o|730|-9190|-42238
+Sítio Salgada|o|1431|-7686|-38116
+Salvador Gomes|o|2638|-19613|-42722
+Vila Salobra Grande|o|5279|-15627|-57252
+Povoado Salobro|o|5486|-13890|-46907
+Salé|o|807|-5281|-41970
+Saltinho|o|2406|-18502|-47841
+Salobro|o|2949|-18352|-44184
+Salão|o|3096|-22542|-45411

@@ -1,0 +1,700 @@
+Cidade Nova|b|111|-3030|-59980|124935
+Nova Cidade|b|111|-2998|-59980|73330
+Nova Lima|b|5122|-20386|-54566|41131
+Nova Parnamirim|b|1110|-5887|-35208|60960
+Vila Nova|b|4931|-30117|-51201|32217
+Nova Descoberta|b|1596|-8005|-34928|28697
+Lagoa Nova|b|1163|-5825|-35212|35725
+Vila Nova|b|4447|-26284|-48907|32270
+Nova Brasília|b|2162|-12920|-38406|18746
+Nova Esperança|b|111|-3084|-60058|19326
+Nova Petrópolis|b|3811|-23708|-46540|25585
+Nova Esperança|b|2162|-12845|-38375|16376
+Nova Campo Grande|b|5122|-20471|-54701|20950
+Nova Suíssa|b|2309|-19933|-43977|14683
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Cidade Nova|b|2162|-12965|-38486|13292
+Cidade Nova|b|4436|-26923|-48696|27827
+Cidade Nova|b|2309|-19889|-43925|13225
+Nova Esperança|b|1110|-5947|-35278|22993
+Vila Nova de Colares|b|3166|-20181|-40210|16721
+Nova América|b|3224|-22725|-43438|14623
+Nova Metrópole|b|934|-3771|-38657|19301
+Nova Sussuarana|b|2162|-12936|-38434|9815
+Nova Constituinte|b|2162|-12862|-38463|9368
+Cidade Nova|b|303|55|-51046|16103
+Nova Brasília|b|4447|-26340|-48873|14301
+Cidade Nova|b|1163|-5842|-35235|12894
+Nova Gameleira|b|2309|-19941|-43993|8563
+Jardim Nova Era|b|3224|-22761|-43502|12309
+Nova Aurora|b|3183|-22721|-43399|14264
+Nova Rússia|b|4186|-25084|-50179|15801
+Nova Rosa da Penha|b|3113|-20256|-40383|15075
+Nova Mirim|b|3726|-24023|-46500|15101
+Nova Cidade|b|3247|-22807|-43024|10656
+Nova Vista|b|2309|-19888|-43899|7478
+Cidade Nova|b|3353|-22917|-46555|17815
+Nova Descoberta|b|1163|-5827|-35198|10359
+Cidade Nova|b|1754|-10890|-37071|10949
+Cidade Nova|b|3242|-22910|-43202|4745
+Nova Era|b|2663|-21711|-43422|11017
+Nova Granada|b|2309|-19942|-43969|6628
+Cidade Nova|b|4701|-29172|-51235|11667
+Vila Nova|b|4347|-26906|-49089|11830
+Nova Carapina I|b|3166|-20157|-40269|10197
+Nova Betânia|b|1162|-5173|-37371|12941
+Nova Santa Marta|b|4970|-29683|-53858|12716
+Vila Nova|b|3224|-22764|-43425|8603
+Nova Carapina II|b|3166|-20151|-40271|9483
+Nova Brasília|b|1293|-7216|-35858|10340
+Nova Piam|b|3183|-22740|-43393|9564
+Cidade Nova|b|1957|-12226|-38958|8546
+Nova Gerti|b|3812|-23642|-46567|13246
+Nova Cidade|b|138|2765|-60735|8956
+Jardim Nova República|b|3416|-23920|-46427|14053
+Nova Porto Velho|b|16|-8766|-63879|8187
+Jardim Nova República|b|3247|-22851|-43005|6563
+Nova Cintra|b|2309|-19949|-43991|4544
+Nova Brasília|b|882|-5051|-42829|6365
+Vila Nova|b|5180|-20781|-51693|11765
+Nova Piracicaba|b|3700|-22717|-47667|7712
+Nova Floresta|b|16|-8787|-63889|7200
+Cidade Nova|b|4030|-25466|-54548|8665
+Nova Caruaru|b|1509|-8245|-35981|7674
+Nova Esperança|b|2309|-19900|-43960|4087
+Nova Esperança|b|3211|-22356|-41779|8857
+Nova Cachoeirinha|b|2309|-19884|-43955|4057
+Morro Nova Cintra|b|3809|-23946|-46353|7405
+Nova América|b|3700|-22740|-47634|7290
+Nova Uberlândia|b|3067|-18961|-48299|5805
+Nova Marituba|b|219|-1383|-48315|11084
+Nova Brasília|b|11|-10887|-61916|10474
+Nova Esperança|b|16|-8725|-63887|6606
+Nova Floresta|b|2309|-19893|-43934|3813
+Nova República|b|264|-2468|-54719|7042
+Nova Belém|b|3209|-22652|-43653|10884
+Cidade Nova|b|16|-8811|-63879|6154
+Nova Cidade|b|3203|-22751|-42850|7862
+Vila Nova|b|3416|-23896|-46426|10035
+Nova Esperança|b|5219|-15644|-55964|5246
+Cidade Nova|b|653|-5109|-42876|8305
+Nova Cidade|b|3221|-22797|-43413|8792
+Nova Angra|b|3175|-22973|-44292|7761
+Nova Palestina|b|3174|-20270|-40326|6118
+Vila Nova|b|4102|-23298|-51167|4840
+Cidade Nova|b|882|-5109|-42789|4135
+Vila Nova|b|3182|-22521|-44184|7207
+Nova Caiçara|b|1057|-3669|-40378|6721
+Nova Conquista|b|239|-2996|-47378|8351
+Nova Brasília|b|3113|-20324|-40389|5387
+Vila Nova|b|3759|-22394|-47546|6484
+Nova Esperança|b|4337|-27030|-48612|7220
+Vila Nova|b|4463|-26139|-49833|9949
+Nova Corumbá|b|5128|-19048|-57653|8242
+Parque Nova Brasília|b|3191|-21744|-41359|4445
+Nova Bethânia|b|3170|-20372|-40416|8321
+Nova Alvorada|b|3067|-18930|-48209|3761
+Nova Esperança|b|5079|-29768|-57093|7063
+Vila Nova|b|4892|-29667|-51119|5564
+Vila Nova|b|174|-1071|-46785|6621
+Nova Altamira|b|158|-3175|-52190|6467
+Vila Nova|b|4444|-26499|-49080|5674
+Nova Esperança|b|3113|-20262|-40394|4452
+Nova Itaparica|b|3173|-20376|-40318|3968
+Cidade Nova|b|3077|-21558|-45423|5968
+Nova Esperança|b|303|31|-51081|3788
+Nova Era|b|3368|-23359|-46730|6603
+Nova Caxias|b|501|-4868|-43344|5514
+Nova Brasília|b|308|-39|-51163|6145
+Nova Esperança|b|4347|-26888|-49052|4030
+Nova Parnaíba|b|817|-2915|-41777|5363
+Nova Floresta|b|2804|-18575|-46497|5311
+Nova Humaitá|b|99|-7503|-63036|7421
+Nova Esperança|b|2003|-14847|-39350|4977
+Nova Esperança|b|1957|-12265|-38997|3239
+Nova São Vicente|b|3836|-23988|-46490|4075
+Nova Valverde|b|3113|-20319|-40391|3916
+Vila Nova|b|3173|-20365|-40314|3366
+Nova Suíça|b|3223|-22277|-42497|4622
+Nova Esperança|b|3139|-19359|-40045|4747
+Nova Holanda|b|3211|-22356|-41775|4185
+Nova Esperança|b|2044|-9438|-40523|4163
+Vila Nova Cachoeirinha I|b|2309|-19884|-43953|1795
+Cidade Nova|b|182|-2247|-49515|4738
+Nova Califórnia|b|2003|-14765|-39259|4200
+Nova Brasília|b|4422|-28209|-48711|6296
+Nova Santa Cruz|b|1607|-7944|-36209|5116
+Nova Terra|b|633|-2575|-44153|3723
+Nova Canaã|b|138|2815|-60740|2944
+Nova Escada|b|1522|-8373|-35228|6109
+Vila Nova|b|3809|-23941|-46322|3084
+Nova Aldeota|b|978|-3479|-39569|4548
+Nova Manacá|b|109|-3283|-60649|4774
+Nova Itabuna|b|2003|-14812|-39304|3919
+Nova Esperança|b|1652|-9773|-36640|3526
+Cidade Nova|b|5079|-29764|-57063|4477
+Vila Nova|b|4032|-26078|-53040|4669
+Vila Nova Esperança|b|4385|-28708|-49435|3456
+Nova Itaituba|b|208|-4250|-55999|4062
+Cidade Nova|b|3972|-24025|-52400|4459
+Nova Canaã|b|3113|-20288|-40374|2843
+Vila Nova II|b|4648|-29157|-51485|4115
+Nova Itanhaém - Interior|b|3519|-24162|-46773|4143
+Nova América|b|1953|-10520|-39009|4988
+Nova Brasília|b|4444|-26485|-49092|3333
+Nova Cigana|b|934|-3746|-38658|2644
+Nova Cidade|b|2304|-21232|-43736|3823
+Nova Baden|b|2315|-19953|-44140|2488
+Nova Brasília|b|4358|-27081|-48875|3526
+Vila Nova|b|4451|-27829|-50326|3417
+Cidade Nova|b|232|-1904|-55513|5072
+Nova Pimenta Bueno|b|15|-11686|-61160|5701
+Nova Vida|b|1392|-6778|-37791|5989
+Cidade Nova|b|5229|-9952|-54919|6099
+Nova Guará|b|3475|-22808|-45182|3708
+Nova Cametá|b|182|-2256|-49509|3466
+Cidade Nova|b|940|-5170|-40664|4254
+Cidade Nova|b|3202|-22836|-42212|5865
+Vila Nova|b|3105|-19814|-40270|3663
+Nova Vinhedo|b|3903|-23021|-46986|4005
+Nova Ituiutaba I|b|2630|-19014|-49453|3591
+Nova Glória|b|1532|-8000|-35300|5529
+Nova Aquidauana|b|5111|-20448|-55794|4679
+Cidade Nova|b|5244|-13068|-55910|3625
+Nova Pirapora|b|2842|-17332|-44918|4329
+Nova Esperança|b|1795|-10205|-37430|4748
+Nova Vitória|b|264|-2443|-54750|2252
+Vila Nova|b|4419|-28756|-49266|4098
+Cidade Nova|b|5111|-20457|-55779|4515
+Cidade Nova|b|2558|-18834|-41967|2435
+Nova Caieiras|b|3368|-23380|-46749|3442
+Nova Cidade|b|1522|-8379|-35245|3962
+Cidade Nova|b|3759|-22410|-47553|2431
+Nova Era|b|5201|-16101|-57666|3249
+Vila Nova Gameleira II|b|2309|-19940|-43992|1034
+Nova Tiuma|b|1620|-7992|-35053|2923
+Vila Nova|b|4422|-28262|-48687|3676
+Cidade Nova|b|2626|-20105|-44591|2967
+Vila Nova|b|4611|-29775|-55786|3275
+Nova União|b|308|-30|-51158|2723
+Vila Nova|b|4684|-31407|-52674|3577
+Vila Nova|b|3175|-22982|-44306|2269
+Nova Descoberta|b|1522|-8357|-35235|3283
+Nova São Pedro|b|3252|-22841|-42089|2681
+Nova Aldeota|b|1062|-5982|-40293|3131
+Nova Tatuí|b|3870|-23344|-47859|2452
+Nova Esperança|b|3060|-18605|-48681|4218
+Nova Jaboticabal|b|3543|-21263|-48311|2894
+Vila Nova Mariana|b|3836|-23954|-46449|1678
+Nova Tramandaí Plano A|b|5058|-30038|-50155|3108
+Vila Nova|b|2754|-17854|-40331|3633
+Vila Nova|b|4530|-26246|-49511|3458
+Nova Vila Bretas|b|2558|-18869|-41968|1770
+Nova Três Corações|b|3056|-21737|-45293|2699
+Nova América|b|3173|-20345|-40355|1398
+Vila Nova Alvorada|b|4422|-28216|-48672|2980
+Nova Alegria|b|3237|-22477|-44497|2126
+Vila Nova|b|4648|-29160|-51492|2150
+Vila Nova Gameleira I|b|2309|-19941|-43997|752
+Nova Esperança|b|3182|-22566|-44163|1854
+Cidade Nova|b|4991|-30331|-54335|2705
+Nova Ouro Preto|b|14|-10720|-62266|3127
+Nova Brasília|b|4573|-29105|-49644|3340
+Nova Conquista|b|1377|-7062|-37281|2179
+Cidade Nova|b|1990|-14788|-39031|1782
+Nova Primavera|b|3266|-22487|-44054|1553
+Vila Nova Liberdade|b|3237|-22463|-44463|1937
+Vila Nova|b|4671|-30848|-51802|2531
+Nova Veneza|b|3677|-22760|-47188|2039
+Vila Nova Conquista|b|883|-4570|-42856|2787
+Nova Guarapari|b|3125|-20726|-40535|1899
+Cidade Nova|b|1784|-10899|-37687|2037
+Nova Suíça|b|2304|-21225|-43735|1822
+Vila Nova Paraíso|b|2309|-19978|-43986|647
+Vila Nova|b|5267|-14426|-54060|3005
+Jardim Nova Rio Claro|b|3759|-22431|-47597|1477
+Nova Ponta da Fruta|b|3173|-20524|-40370|1082
+Cidade Nova|b|713|-4842|-42180|2480
+Nova Califórnia|b|2663|-21794|-43402|1035
+Vila Nova|b|4978|-29178|-54876|2415
+Vila Nova Botucatu|b|3352|-22867|-48457|1638
+Vila Nova|b|4806|-29573|-50813|2624
+Nova Colatina|b|3105|-19571|-40185|1770
+Vila Nova|b|189|-8283|-49270|2332
+Vila Nova|b|131|-3355|-64719|1925
+Nova Zelândia|b|3166|-20183|-40223|961
+Vila Nova|b|15|-11685|-61170|2468
+Vila Nova|b|4959|-30237|-54922|2448
+Cidade Nova|b|5085|-29624|-52205|1912
+Nova Itanhaém - Praia|b|3519|-24170|-46762|1566
+Nova Esperança|b|21|-12726|-60109|1607
+Nova Esperança|b|4412|-26475|-49012|2087
+Cidade Nova da Serra|b|3166|-20040|-40389|885
+Parque Vila Nova|b|231|-4242|-49957|1890
+Nova Odessa|b|3560|-23156|-46824|938
+Vila Nova|b|4883|-29579|-50912|2759
+Nova Divinéia|b|4506|-26860|-52983|2590
+Vila Nova Cachoeirinha IV|b|2309|-19884|-43947|514
+Vila Nova|b|2309|-19803|-43947|495
+Lagoa Nova|b|1628|-7834|-35774|1680
+Nova República|b|90|-4869|-66897|2189
+Nova União III|b|1|-9886|-63042|1399
+Cidade Nova|b|946|-3901|-38478|1521
+Cidade Nova|b|5201|-16096|-57681|1468
+Nova Bela Vista|b|5116|-22094|-56530|2422
+Nova Campo Grande|b|3113|-20330|-40442|869
+Nova Tramandaí Zona Norte|b|5058|-30027|-50161|1689
+Nova Vicenza|b|4768|-29213|-51347|1543
+Cidade Nova|b|4823|-29623|-51148|2287
+Vila Nova|b|3121|-18390|-40826|2311
+Vila Nova|b|4440|-27437|-49592|2117
+Vila Nova|b|3202|-22812|-42226|2095
+Nova Conquista|b|3105|-19828|-40251|1344
+Cidade Nova|b|80|-3578|-59118|1773
+Nova Brasília|b|1795|-10214|-37412|1808
+Vila Nova dos Milionários|b|2309|-19982|-44001|443
+Nova Conquista|b|5219|-15547|-56036|683
+Vila Nova|b|5184|-9834|-56084|1569
+Nova Jerusalém|b|1039|-4996|-39009|1374
+Vila Nova|b|4696|-29291|-51510|1962
+Vila Nova|b|5062|-29528|-50782|2143
+Nova York|b|4400|-28757|-49439|1861
+Nova Ladário|b|5150|-19009|-57595|2070
+Nova Mauriti|b|999|-7386|-38777|1638
+Vila Nova|b|5155|-23047|-54212|1560
+Nova Betânia|b|3139|-19343|-40073|1000
+Nova Barra|b|3108|-18769|-40906|1633
+Parque Residencial Nova Almeida|b|3166|-20051|-40222|662
+Cidade Nova|b|1051|-4043|-40861|1552
+Nova Brasília|b|3112|-20848|-41130|958
+Parque Nova Friburgo|b|3203|-22669|-42769|868
+Nova Cidade|b|877|-7861|-41905|2310
+Nova Vila Mozart|b|2626|-20084|-44567|1157
+Vila Nova|b|5201|-16057|-57662|1197
+Vila Nova|b|4819|-29149|-56561|1648
+Nova Esperança|b|129|-4237|-69927|1236
+Nova Roma|b|4773|-29021|-51146|1658
+Cidade Nova|b|204|-1974|-48966|1255
+Nova Tramandaí Plano B|b|5058|-30047|-50159|1328
+Nova Petrópolis|b|4032|-26090|-53067|1070
+Nova Vacaria|b|5215|-13660|-59798|1947
+Vila Nova|b|4435|-26352|-49907|1782
+Cidade Nova|b|83|-4391|-70020|1416
+Cidade Nova|b|4515|-26240|-51084|1519
+Vila Nova|b|4064|-25455|-50636|1212
+Vila Nova|b|3933|-25582|-49407|856
+Nova Catende|b|1511|-8673|-35732|1502
+Vila Nova Itatinga|b|3535|-23110|-48608|1804
+Nova Corrente|b|731|-10432|-45181|1548
+Vila Nova Esperança|b|3870|-23343|-47853|884
+Nova Pampulha|b|2309|-19832|-44016|309
+Nova Era|b|5183|-14045|-52159|1359
+Nova Brasília|b|4379|-27259|-52014|956
+Nova Itapira|b|3525|-22435|-46835|1013
+Cidade Nova|b|2804|-18618|-46515|742
+Cidade Nova|b|1038|-5853|-40706|1553
+Vila Nova|b|929|-6529|-39493|1649
+Nova Esperança|b|3659|-21493|-51698|2116
+Vila Nova|b|5194|-14460|-56845|1895
+Vila Nova|b|5183|-14063|-52173|1270
+Nova Almeida Centro|b|3166|-20054|-40195|457
+Nova Morada|b|1007|-5100|-38362|983
+Nova Miritituba|b|208|-4299|-55948|748
+Nova Vila|b|5508|-17309|-48284|1198
+Vila Nova|b|5318|-10017|-51106|1453
+Vila Nova|b|4378|-28585|-49314|1483
+Vila Nova|b|4873|-28454|-52821|1464
+Nova Esperança|b|947|-6932|-39569|1461
+Nova União I|b|1|-9907|-63017|777
+Vila Nova|b|1025|-6213|-40706|1158
+Vila Nova|b|4902|-28300|-53497|1028
+Nova Esperança|b|3049|-19529|-42615|817
+Nova Iguaba|b|3202|-22824|-42210|1136
+Nova Esperança|b|99|-7510|-63041|862
+Vila Nova|b|78|-7194|-59885|1255
+Vila Nova|b|5109|-22184|-55950|1630
+Nova Hidrolândia|b|960|-4402|-40397|1301
+Cidade Nova|b|3346|-23143|-46464|1193
+Nova Brasília|b|4611|-29803|-55766|777
+Nova Madalena|b|993|-4847|-39579|1229
+Cidade Nova|b|514|-5577|-47434|1281
+Vila Nova|b|731|-10431|-45155|1010
+Nova Itália|b|4593|-28506|-49320|1113
+Nova Vida|b|1636|-7515|-35301|835
+Vila Nova|b|3115|-19540|-40634|581
+Nova Esperança|b|96|-7434|-70020|1114
+Nova Camela|b|1543|-8514|-35119|583
+Vila Nova|b|4355|-28266|-49177|845
+Nova Paulínia|b|3677|-22768|-47151|559
+Cidade Nova|b|59|-8168|-70350|813
+Cidade Nova II|b|80|-3581|-59121|753
+Cidade Nova|b|70|-9059|-68660|752
+Vila Nova|b|976|-3943|-38532|604
+Nova Catanduva|b|3393|-21128|-48949|508
+Nova Copacabana|b|2851|-20426|-42913|632
+Nova Germânia|b|4680|-29677|-52791|801
+Vila Nova|b|4925|-31441|-53097|955
+Vila Nova|b|4846|-29581|-55488|1306
+Vila Nova|b|917|-4324|-38887|723
+Vila Nova|b|4586|-27312|-49794|1258
+Nova Esperança|b|117|-2633|-60944|953
+Vila Nova|b|5140|-23680|-54567|1012
+Nova Esperança|b|5197|-15073|-57185|775
+Vila Nova Esperança|b|5140|-23688|-54559|986
+Nova Almeida|b|2851|-20414|-42898|591
+Nova Acopiara|b|894|-6084|-39451|639
+Nova Canaã|b|22|-11713|-62719|807
+Vila Nova|b|4454|-27211|-49728|1110
+Vila Nova|b|4663|-30124|-51959|806
+Nova América|b|2309|-19796|-43989|147
+Vila Nova|b|1065|-3276|-39273|529
+Vila Nova Gameleira III|b|2309|-19934|-43993|144
+Vila Nova|b|4459|-27180|-49535|866
+Nova Terra|b|940|-5189|-40674|469
+Nova Stettin|b|4418|-27054|-49559|733
+Nova Esperança|b|2229|-14582|-39293|719
+Residencial Nova Jacuí|b|4962|-29087|-53225|899
+Nova Morada|b|1042|-5078|-37981|685
+Nova Guajará|b|98|-7544|-72597|781
+Nova Floresta|b|194|-1889|-55113|767
+Nova Esperança|b|131|-3360|-64723|423
+Nova Morada|b|19|-11703|-61774|455
+Vila Nova|b|3134|-20338|-41539|580
+Alto Vila Nova|b|3115|-19541|-40634|346
+Nova Redenção|b|23|-10412|-65329|586
+Cidade Nova|b|2851|-20423|-42894|453
+Nova Esperança|b|829|-3915|-41709|546
+Nova Brasília|b|669|-5896|-42632|647
+Nova Brasília|b|2160|-12283|-40495|546
+Cidade Nova|b|53|-10932|-69552|831
+Vila Nova|b|4989|-29572|-55124|645
+Vila Nova Cachoeirinha II|b|2309|-19889|-43956|112
+Vila Nova|b|5006|-28408|-54982|484
+Nova Alvorada|b|2810|-18552|-42562|615
+Cidade Nova|b|23|-10417|-65336|500
+Nova Tijuca|b|2456|-19511|-42619|313
+Cidade Nova|b|194|-1886|-55125|584
+Vila Nova|b|5024|-29646|-50986|312
+Nova Nordeste|b|4809|-29933|-50114|440
+Nova Bonita|b|1209|-6450|-36883|783
+Vila Nova|b|5083|-29392|-51241|709
+Vila Nova|b|2160|-12306|-40518|389
+Nova Alemanha|b|5016|-29613|-54187|476
+Vila Nova|b|4526|-27198|-49803|599
+Nova Esperança|b|106|-3476|-66058|482
+Jardim Nova Era|b|5155|-23052|-54192|266
+Nova|b|4786|-28042|-54360|402
+Vila Nova|b|839|-7567|-45234|549
+Nova Brasília|b|4435|-26370|-49904|330
+Vila Nova|b|4977|-33533|-53381|287
+Nova Alegre|b|3100|-20758|-41531|291
+Vila Nova|b|4964|-29442|-51505|469
+Nova Santa Teresinha Norte|b|4809|-29893|-50092|258
+Nova Brasília|b|2787|-20371|-45665|358
+Nova Trento|b|4773|-29032|-51202|205
+Vila Nova|b|4427|-26996|-53539|263
+Nova Esperança|b|4391|-27002|-49767|340
+Nova América|b|3535|-23098|-48623|191
+Nova Ibaretama|b|962|-4817|-38822|224
+Nova Londrina|b|1|-9902|-63052|103
+Vila Nova|b|4535|-26968|-50003|252
+Jardim Nova Anhembi|b|3292|-22793|-48130|276
+Nova Prata|b|5307|-12576|-55714|91
+Nova Rheata|b|3345|-23314|-47749|116
+Nova Brasileira|b|701|-4124|-41780|218
+Vila Nova|b|4461|-27125|-51469|230
+Vila Nova|b|4333|-26944|-49432|193
+Nova Tramandaí Zona Sul|b|5058|-30079|-50167|99
+Vila Nova Era|b|5115|-22293|-53274|159
+Jardim Nova Pirambóia|b|3292|-22937|-48165|192
+Nova Esperança|b|4472|-27197|-50070|247
+Vila Nova|b|4472|-27202|-50074|236
+Vila Nova|b|4640|-27685|-51462|171
+Nova Itabaiana|b|1331|-7335|-35320|92
+Nova Esperança|b|4583|-28502|-49458|142
+Nova Suíça|b|2851|-20413|-42934|50
+Nova Aparecida|d|3375|-22861|-47155
+Nova Esperança (Pequizeiro)|d|5219|-15729|-56045
+Nova Almeida|d|3166|-20155|-40185
+Nova Brasília|d|5341|-16763|-49289
+Nova Califórnia|d|16|-9757|-66614
+Vila Nova de Campos|d|3191|-21444|-41406
+Nova Esperança|d|2743|-16579|-43937
+Vila Nova de Minas|d|2743|-16461|-43868
+Nova Veneza|d|3850|-22807|-47220
+Nova Galiléia|d|5295|-16607|-54292
+Vila Nova Brasília|d|2558|-18693|-41643
+Vila Nova Floresta|d|2558|-18958|-42245
+Vila Nova|d|4290|-24577|-53802
+Nova Colina|d|11|-10791|-61693
+Nova Londrina|d|11|-11068|-62009
+Nova Verona|d|3164|-18777|-40363
+Nova Mocajuba|d|174|-1287|-46881
+Nova Cruz|d|1539|-7852|-34843
+Nova Concórdia|d|4032|-25978|-53003
+Nova Cáceres|d|5201|-16089|-57286
+Vila Nova dos Poções|d|2641|-15644|-43305
+Nova Milano|d|4768|-29275|-51338
+Nova Sardenha|d|4768|-29242|-51412
+Nova Estrela|d|19|-11726|-61551
+Nova Tramandaí|d|5058|-30045|-50159
+Fazenda Nova|d|1492|-8172|-36194
+Nova Casa Verde|d|5158|-21758|-53267
+Nova Santa Cruz|d|999|-7298|-38551
+Nova Matrona|d|2905|-15956|-42300
+Nova Fátima de Salinas|d|2905|-16175|-42073
+Nova América|d|3527|-21517|-48690
+Nova Fátima|d|972|-4501|-40819
+Nova Graça|d|972|-4533|-40872
+Nova União|d|1005|-5870|-39556
+Nova Floresta|d|984|-5950|-38905
+Vila Nova|d|4182|-24530|-51807
+Nova Veneza|d|1067|-3843|-40996
+Nova América|d|5120|-22498|-54865
+Nova Esperança|d|8|-11504|-61129
+Vila Nova de Bananal|d|3107|-19687|-41126
+Nova Petrópolis|d|4446|-27113|-51603
+Nova Betânia|d|1013|-4630|-40519
+Nova Guarita|d|4573|-29075|-49627
+Nova Alexandria|d|3381|-22698|-50292
+Nova Aurora de Minas|d|2890
+Nova Dimensão|d|23|-10367|-64800
+Nova Marechal Rondon|d|23|-10135|-65180
+Fazenda Nova|d|986|-7677|-39236
+Lagoa Nova|d|1055|-5579|-39582
+Nova Gease d'Oeste|d|0|-11918|-62317
+Nova Lídice|d|2081|-17436|-39938
+Nova Cultura|d|4495|-26689|-50143
+Nova Teutônia|d|4570|-27163|-52425
+Nova Represa|d|2136
+Nova Alvorada|d|5215|-13651|-59913
+Nova Betânia|d|947|-6895|-39560
+Nova Brasília do Itararé|d|3979|-23545|-49738
+Nova Massangana|d|1307|-7214|-35119
+Nova Cardoso|d|3517|-21333|-49163
+Nova Esperança|d|261|-8440|-50043
+Nova Altamira|d|4019|-23892|-51358
+Nova Santa Helena|d|4062|-24119|-53722
+Nova Pátria|d|3729|-22218|-51641
+Nova Lourdes|d|4252|-25787|-52841
+Nova-Vida|d|962|-4755|-38564
+Vila Nova de Florença|d|4251|-23592|-50869
+Nova Cruz|d|2062|-12140|-40252
+Nova Brasília|d|2154|-15514|-40621
+Nova União|d|5218|-9369|-58951
+Nova Maracanã|d|198|-2164|-56602
+Nova Amoreira|d|4117|-23838|-51320
+Nova Minda|d|2644|-15971|-44380
+Nova Itaípe|d|2132|-13122|-40205
+Nova Limeira|d|2809|-17468|-41130
+Vila Nova|d|4787|-29837|-50799
+Vila Nova|d|1061|-6767|-39713
+Nova Itapirema|d|3634|-21077|-49543
+Nova Santa Luzia|d|2465|-17279|-41090
+Nova Esperança|d|5168|-19291|-54964
+Nova Bilac|d|4024|-23294|-52398
+Nova Estrela|d|4327|-27151|-52205
+Nova Catanduva|d|5290|-16564|-54302
+Comunidade Nova Canaã|p|111|-2620|-60036
+Comunidade Nova Esperança|p|111|-2951|-60137
+Comunidade Nova Jerusalém|p|111|-2669|-60610
+Nova Esperança das Barreiras|p|169|-1147|-48325
+Nova América|n|3829|-23869|-46676
+Nova Aliança do Ituqui|p|264|-2644|-54315
+Vila Nova|p|264|-2509|-54822
+Vila Nova do Aruaí|p|264|-2279|-55304
+Condomínio Residencial Nova Betânia|n|5569|-15937|-48232
+Condomínio Vila Nova - Nova Colina Sobradinho|n|5569|-15659|-47759
+Nova Esperança|p|2039|-14026|-40139
+Comunidade Nova Esperança Kokama (Coordenaçao Indígena Kokama de Manaus)|i|111|-3016|-59872
+Nova Brasília|p|4164|-25535|-48310
+Nova Canindé|p|174|-1369|-46853
+Nova União|p|4298|-23549|-53323
+Nova Conquista|p|21|-12985|-60287
+Vila Nova|p|995|-3987|-38715
+Vila Nova|p|469|-4200|-44930
+Nova de Carli ou Botavo|p|473|-8520|-46735
+Nova Glória|p|251|-8222|-50015
+Nova Ponta Branca|p|593|-2447|-45094
+Lagoa Nova|p|1152|-5943|-35392
+Vila Nova|p|1483|-8234|-36304
+Fazenda Nova|p|2000|-11348|-41965
+Nova Assis|p|184|-1207|-47092
+Nova Conquista|p|533|-5587|-45987
+Nova Palestina|p|281|-2990|-48753
+Vila Nova Esperança|p|1905|-12713|-38479
+Vila Nova|p|284|-2848|-48231
+Nova Sacuri|p|234|-1744|-55939
+Vila Nova|p|2002|-12318|-40218
+Nova Trindade|p|1953|-10508|-38931
+Vila Nova Nazaré|p|225|-2080|-54255
+Vila Nova ou Km 19|p|225|-1604|-54090
+Nova Zelândia|p|231|-4939|-50591
+Nova Esperança ou Parque Vitória|p|153|-1642|-48366
+Nova Vida|p|153|-2496|-48505
+Nova Vida|p|270|-5987|-52452
+Vila Nova do Piquiá|p|292|-1920|-46776
+Nova Alegria|p|2012|-16870|-39908
+Vila Nova|p|185|-2023|-47208
+Nova Contendas|p|1325|-6903|-35453
+Fazenda Nova|p|1076|-5413|-36885
+Nova Brasília|p|1994|-12056|-39694
+Nova Conquista|p|2175|-12483|-38769
+Nova Esperança|p|2153|-10739|-38508
+Nova Brasília|p|1824|-11052|-38052
+Nova Dolabela|p|2321|-17395|-44004
+Vila Nova|p|2086|-10487|-39236
+Vila Nova|p|162|-1065|-46598
+Lagoa Nova|p|2035|-13519|-40075
+Nova Contagem|n|2448|-19829|-44150
+Nova Brasília|p|1466|-7720|-37617
+Nova Conquista|p|666|-3243|-46222
+Nova França|p|2170|-13357|-44515
+Nova Brasília|p|2091|-18139|-39735
+Nova Campinas|p|2168|-11246|-39735
+Vila Nova|p|1029|-3851|-39324
+Fazenda Nova 1|p|1520|-8232|-37726
+Nova Vida|p|616|-3127|-44360
+Nova Holanda|p|2125|-10119|-43489
+Nova|i|16|-9521|-66222
+Nova Mutum Paraná|n|16|-9297|-64546
+Vila Nova Teotônio|n|16|-8872|-64055
+Nova Vista|p|5514|-14257|-46384
+Nova Descoberta - Canecão|p|1781|-11063|-37290
+Vila Nova Palestina|p|165|-1903|-50300
+Lagoa Nova|p|624|-5498|-44424
+Lagoa Nova|p|2088|-11765|-41153
+Vila Nova Conceição|p|2178|-12552|-44872
+Vila Nova|p|483|-4130|-46864
+Comunidade Nova Jerusalém|p|121|-1476|-60272
+Comunidade Nova União II|p|121|-1736|-60039
+Nova Galileia|p|5213|-10580|-55525
+Nova Suíça|n|3700|-22760|-47727
+Nova Suíça 2|n|3700|-22743|-47708
+Comunidade Nova Esperança|p|90|-5090|-67171
+Nova Divinéia|p|4179|-25994|-51605
+Nova Descoberta|n|1590|-9143|-40324
+Nova Vida|p|484|-4315|-46586
+Nova Conquista|p|2160|-12168|-40906
+Nova Barreira do Campo|p|263|-9229|-50213
+Nova Fernandópolis|p|5197|-14952|-57615
+Nova Aurora|p|2890|-15905|-42671
+Nova Fronteira|p|220|-3429|-52805
+Vila Nova Esperança|p|220|-3362|-52819
+Vila Nova União|p|570|-3411|-45260
+Comunidade Nova Esperança|p|97|-2496|-66015
+Nova Esperança|p|622|-3412|-42500
+Nova Canaã|p|466|-4850|-45715
+Lagoa Nova|p|1907|-15209|-41308
+Condomínio Nova Floresta|n|3452|-20536|-47275
+Nova Brasília|p|457|-3732|-45832
+Nova Olinda|p|457|-3815|-45809
+Nova Pedeira|i|264|-2454|-55194
+Nova Sociedade|i|264|-2468|-55168
+Nova Vista do Ituqui 2|q|264|-2515|-54528
+Nova Vista do Ituqui|q|264|-2519|-54538
+Lagoa Nova|p|1674|-9609|-36794
+Vila Nova|p|262|-1314|-47508
+Vila Nova|p|245|-1375|-48832
+Nova Glória|p|2171|-12963|-44073
+Vila Nova|p|279|-2876|-51893
+Comunidade Nova Jerusalém|p|122|-2628|-59739
+Lagoa Nova|p|1015|-4443|-38576
+Vila Nova dos Luzias|p|1015|-4613|-38598
+Nova Roma|p|1060|-4971|-40515
+Nova Vila|p|1504|-8850|-36132
+Vila Nova|p|1902|-11877|-41716
+Vila Nova|p|272|-6346|-48648
+Nova Esperança|p|1568|-7496|-35420
+Nova Esperança|p|31|-8685|-63184
+Vila Nova|p|163|-2014|-47687
+Lagoa Nova|p|914|-4353|-38569
+Vila Nova|p|531|-2149|-45795
+Nova Ipelândia|n|3851|-23641|-46286
+Lagoa Nova|p|1726|-9425|-37717
+Nova Minação|p|2110|-11552|-38293
+Nova Zelândia|p|2081|-17311|-40062
+Vila Nova|p|935|-6553|-39161
+Fazenda Nova|p|594|-3752|-45122
+Fazenda Nova|p|1684|-10055|-36643
+Nova Ponte|p|5441|-15016|-49578
+Nova Taquari|p|1913|-17657|-39436
+Nova Tribuna|p|1913|-17616|-39866
+Lagoa Nova|n|3570|-22655|-47413
+Vila Nova|p|274|-806|-47193
+Nova Baden|p|2676|-21948|-45325
+Nova Olinda|p|586|-4449|-45403
+Vila Nova|p|144|2720|-61583
+Nova Mossoró 2|n|1162|-5123|-37327
+Vila Nova|p|480|-2479|-44835
+Fazenda Nova|p|715|-8033|-43017
+Nova Grama|n|3813|-21611|-47835
+Lagoa Nova|p|2184|-11190|-41915
+Nova Esperança|p|170|-2717|-54900
+Nova Araçatuba|p|5269|-16742|-54353
+Vila Nova|p|2697|-14796|-44133
+Nova Barra de Santana|p|1141|-6157|-37104
+Condomínio Nova Praia|n|3285|-22748|-47246
+Jardim Nova Aliança / Condomínio Santa Lúcia|n|3285|-22732|-47250
+Nova Olinda|p|675|-6287|-42805
+Vila Nova|q|3213|-22655|-43036
+Nova Esperança|p|2199|-12864|-43688
+Nova Veneza|p|648|-6471|-46511
+Nova Vista|p|1921|-11189|-41989
+Vila Nova Esperança|p|139|2938|-60296
+Nova Brasília|p|1867|-11597|-39094
+Nova Concórdia|p|4003|-26081|-51256
+Nova Vida|p|546|-5038|-44773
+Nova Salém|q|186|-1356|-47953
+Nova Aliança|q|186|-1383|-47974
+Fazenda Nova|p|550|-3984|-44958
+Nova Roma|p|550|-3935|-44836
+Nova Brasília|p|646|-5399|-47225
+Nova Suiá-Missu|p|5303|-11702|-51631
+Fazenda Nova|p|1831|-11725|-38783
+Vila Nova|p|1002|-5690|-39253
+Lagoa Nova|p|619|-4934|-44410
+Vila Nova|p|1936|-14006|-44448
+Nova Betânia|p|2169|-15487|-39222
+Vila Nova dos Intrigantes|p|2233|-11593|-40077
+Nova Capivara|p|1529|-7981|-35845
+Nova Esperança|p|2078|-15577|-39409
+Nova Vila|p|558|-3264|-42179
+Nova Almacega|p|2005|-13015|-40960
+Nova Vista|p|1841|-12591|-41125
+Nova Esperança|p|814|-5613|-43028
+Nova Caraíva|n|2137|-16798|-39152
+Nova Jerusalém|p|5374|-14161|-49121
+Fazenda Nova|p|1799|-10532|-36669
+Cidade Nova 1|n|3539|-23385|-47334
+Cidade Nova 2|n|3539|-23387|-47349
+Vila Nova|p|495|-6093|-47383
+Lagoa Nova|p|1882|-12042|-42525
+Nova Santana|p|1882|-11910|-42686
+Nova Vista|p|1882|-11882|-42729
+Lagoa Nova|p|803|-5465|-42871
+Nova Aparecida|p|2584|-16230|-45027
+Vila Nova|p|4542|-29096|-49818
+Nova América|q|182|-2256|-49516
+Nova Esperança|q|182|-2269|-49636
+Nova Palmira|p|3460|-20715|-50398
+Vila Nova|p|534|-2093|-44688
+Nova Esperança|i|11|-10731|-61594
+Nova Vida|q|168|-1540|-48655
+Nova Passai|i|158|-3750|-52490
+Comunidade Vila Nova|p|1102|-5389|-36872
+Vila Nova|p|76|-3614|-61448
+Vila Nova|p|5230|-16224|-53601
+Nova União|i|208|-3715|-56951
+Nova Betânia|i|208|-3958|-57007
+Nova Vista I e 2|q|3164|-18629|-40033
+Nova Vista|q|3164|-18684|-39869
+Nova Aliança|p|5226|-13544|-53137
+Vila Nova|p|5456|-16478|-48953
+Condomínio Nova Suíça - Monte Acrópolis|n|3534|-23072|-46844
+Jardim Nova Esperança|n|3534|-23093|-46842
+Nova Suiça / Monte Acrópolis|n|3534|-22948|-46900
+Parque Nova Xampirra|n|3534|-23058|-46847
+Vila Nova|p|3410|-20411|-49690
+Vila Nova|p|5459|-14422|-46180
+Nova Vila|q|508|-4704|-44074

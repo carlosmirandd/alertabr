@@ -1,0 +1,29 @@
+Bem Morar|b|4486|-27485|-50129|612
+Alto do Bem-Ti-Vi|b|1032|-5809|-39413|240
+Bemposta|d|3262|-22140|-43097
+Bem-Bom|d|1916|-9620|-41800
+Bem-Querer|d|2879|-16176|-43174
+Bem-Te-Vi|p|1716|-9450|-36592
+Bem Bom|i|158|-4346|-53514
+Bemposta|n|2698|-20287|-42060
+Bem Fica|q|593|-2498|-45167
+Bem Viver de Vila Nova das Poções|q|2641|-15645|-43305
+Bem-te-vi|i|1588|-8337|-36744
+Bem Posta|q|2377|-17684|-42525
+Bem-Te-Vi|i|82|-3387|-56956
+Bem Posta|q|2726|-17481|-42519
+Bem Posta|q|602|-2499|-45370
+Bem Querer de Baixo|i|1555|-9152|-38229
+Bem Querer de Cima|i|1555|-9140|-38222
+Bem Bom|q|746|-9429|-42675
+Bem Bom Ii|q|746|-9441|-42681
+Bem Te Vi|n|3931|-24241|-51802
+Bem Ti Vi|o|1057|-3668|-40500
+Bem-te-vi|a|753|-7121|-41174
+Bemposta Vale do Itajoana|o|3262|-22107|-43008
+Bem Posta|o|2060|-13930|-41844
+Comunidade Bemposta|o|86|-8766|-67440
+Bem Quer|o|474|-6701|-42955
+Bem-te-vi|o|767|-7542|-41236
+Bem Te Vi|o|1932|-14930|-41987
+Bem-Te-Vi|o|1800|-10655|-37689

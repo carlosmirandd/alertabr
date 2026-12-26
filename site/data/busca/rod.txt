@@ -1,0 +1,127 @@
+Rodolfo Teófilo|b|949|-3745|-38551|16067
+Rodilândia|b|3224|-22736|-43513|14373
+Rodoviária|b|817|-2928|-41751|3574
+Rodeio|b|5201|-16095|-57696|1944
+Conjunto Residencial Rodolpho Bernardi|b|4120|-23389|-51904|879
+Distrito Rodoviário|b|5079|-29772|-57040|1053
+Vila Rodrigues|b|4977|-33527|-53379|1465
+Vila Rodrigues|b|3393|-21135|-48982|799
+Rodrigues|b|4836|-28213|-51513|1299
+Rodeio 12|b|4533|-26842|-49325|1578
+Parque dos Rodeios|b|5080|-28489|-50920|777
+Rodoviária|b|697|-9080|-44354|952
+Vila Rodrigues Alves|b|3352|-22892|-48430|501
+Parque dos Rodoviários|b|3191|-21756|-41347|292
+Rodoviário|b|96|-7440|-70036|874
+Rodeio 32|b|4533|-26865|-49336|800
+Rodoviário|b|1001|-7311|-38937|515
+Rodovia das Primaveras|b|4454|-27236|-49707|754
+Rodeio 50|b|4533|-26881|-49350|552
+Rodrigues|b|4386|-26889|-53178|278
+Parque Rodoviário|b|5280|-15834|-54393|187
+Vila Rodrigues|b|4654|-28676|-50436|141
+Rodrigo Silva|d|2782|-20420|-43613
+Rodeador|d|2734|-18292|-44054
+Rodagem|p|501|-4696|-42991
+Sítio Rodeador|p|941|-7104|-39440
+Rodeio|p|506|-4162|-43530
+Sítio Rodrigues|p|1483|-8394|-36449
+Comunidade Roda Velha|i|5122|-20479|-54748
+Rodovia PA-252 Km-34|p|153|-1970|-48478
+Sítio Rodeadouro 5|p|1489|-8512|-35744
+Rodovilândia|p|5514|-14240|-46353
+Roda Velha II|p|2178|-12679|-45841
+Rodeador|p|1923|-10446|-38567
+Rodagem|p|2056|-11569|-41769
+Rodovia Translago|i|264|-2316|-55211
+Rodrigues|p|563|-3101|-44958
+Rodolpho Lube|p|3142|-20454|-40787
+Rodeadouro|q|2044|-9472|-40572
+Rodrigues Mendes|p|675|-6376|-42699
+Centro dos Rodrigues|p|619|-4896|-44585
+Rodeador|p|1407|-7350|-35421
+Rodão|p|2089|-14984|-42454
+Bairro do Rodeio|p|3837|-23635|-47781
+Rodeador|i|475|-5713|-45222
+Rodeador 2|i|475|-5719|-45224
+Rodeador|p|2900|-16468|-42451
+Rodeador|q|2642|-15482|-44353
+Sítio Rodeadouro|i|1602|-8241|-38890
+Rodeador|q|1602|-8242|-38894
+Comunidade Rodrigo Cibele|i|125|353|-66634
+Rodrigo e Sibele|i|125|346|-66636
+Vila Rodrigues|n|2153|-10694|-38535
+Rodovia Br 307|i|83|-4434|-70071
+Rodamonte|n|3499|-23898|-45457
+Roda Velha de Baixo|n|2178|-12700|-45832
+Rodeio|q|5272|-15924|-56889
+Roda d'Água|q|3116|-18598|-39805
+Rodiador|n|1760|-10730|-37507
+Roda d'Água|o|5569|-15909|-48192
+Rodagem|n|3189|-22160|-41584
+Rodeador|q|2172|-12059|-38849
+Nova Rodeio|n|4392|-26760|-49476
+Rodovia|i|4855|-28287|-52169
+Roda d'Água|o|3113|-20323|-40470
+Fazenda do Rodeio|o|3522|-23644|-48272
+Rodovia BR-101|o|3164|-18899|-39957
+Rodovia Governador Mario Covas|o|3164|-18888|-39950
+Rodeador|a|802|-6889|-42662
+Rodovia BA-411|o|2201|-11632|-39013
+Rodrigues|o|2534|-20638|-45366
+Rodovia RJ-116 Km-25|o|3187|-22580|-42717
+Rodovia MA-119|o|613|-3923|-45748
+Roda d'Água|o|2483|-18337|-43680
+Chácaras da Rodovia Ângelo Cavalheiro|o|3841|-21234|-47644
+Rodela|o|899|-3144|-39703
+Rodela I|o|899|-3145|-39700
+Sítio Rodeadouro 1|o|1489|-8507|-35746
+Sítio Rodeadouro 2|o|1489|-8524|-35739
+Sítio Rodeadouro 3|o|1489|-8503|-35747
+Sítio Rodeadouro 4|o|1489|-8508|-35751
+Rodovia BR-364|o|14|-10745|-62173
+Roda Velha|o|2178|-12875|-45997
+Roda Velha 2|o|2178|-12709|-45848
+Rodovia BA-001|o|1903|-15392|-38999
+Rodovia BA-270|o|1903|-15539|-39099
+Fazenda Roda d'Água|o|2662|-19929|-44415
+Rodovia BR-222|o|664|-3555|-44835
+Rodrigues|o|2358|-22623|-46103
+Rodovia Presidente Dutra - Rua Vista Alegre|o|3231|-22607|-43933
+Rodovia Benjamin Constant|o|3230|-22557|-44007
+Rodovia Presidente Dutra – Km-252|o|3230|-22580|-44020
+Rodão|o|1902|-11819|-41624
+Rodeador|o|615|-3411|-42674
+Rodeio Bonito|o|5062|-29492|-50741
+Rodovia BA-251|o|1896|-15478|-39592
+Vila Rodrigão|o|140|1987|-60688
+Lagoa da Roda|o|2116|-13608|-42273
+Rodovia MA-020|o|591|-4348|-44312
+Rodovia SE-472|o|1812|-11088|-37472
+Rodeiozinho|o|4495|-26435|-50095
+Roda d'Água|o|2212|-13520|-39295
+Rodovia João Henrique Schultz Km-1|o|3431|-23031|-47334
+Rodeador|o|2093|-12051|-40862
+Rodrigues|o|1518|-8071|-35667
+Dos Rodolfo|o|2355|-21830|-46462
+Rodeio Chapada|o|3939|-25516|-49582
+Rodeiozinho|o|3939|-25542|-49647
+Rodoleiro|o|2226|-10622|-41461
+Rodovia Nilo Itubera|o|2099|-13628|-39114
+Rodeador 1|o|1407|-7345|-35411
+Rodrigues|o|2341|-22448|-46408
+Rodeador|o|1832|-13339|-42148
+Rodovia Nelson Ferreira Pinto – Km-13,1|o|3826|-23139|-45243
+Rodeio Grande I|o|4476|-26460|-50212
+Rodeio Grande II|o|4476|-26468|-50210
+Rodeio Grande III|o|4476|-26469|-50216
+Rodeio Grande IV|o|4476|-26466|-50210
+Rodeio Grande V|o|4476|-26458|-50206
+Rodeio Grande VI|o|4476|-26472|-50208
+Rodeio Grande VII|o|4476|-26465|-50204
+Rodeio Grande VIII|o|4476|-26472|-50207
+Rodovia Jorge Luis-Lixão|o|3820|-20574|-47624
+Rodovia|o|3324|-21277|-49985
+Rodovilândia|o|371|-5901|-47624
+Rodrigues|o|2961|-18906|-42298
+Comunidade do Rodo|o|2761|-18507|-41039

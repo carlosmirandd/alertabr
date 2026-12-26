@@ -1,0 +1,111 @@
+Vila Augusta|b|3479|-23478|-46541|35319
+Autran Nunes|b|949|-3754|-38596|18710
+Austin|b|3224|-22720|-43525|23216
+Nova Aurora|b|3183|-22721|-43399|14264
+Augusta|b|5090|-30060|-51076|17673
+Auxiliadora|b|4931|-30021|-51191|8909
+Augusta|b|4005|-25472|-49373|7399
+Vila Áurea|b|3478|-23947|-46281|12291
+Autonomista|b|5122|-20442|-54590|6239
+Parque Aurora|b|3191|-21778|-41329|3602
+Santa Augusta|b|4385|-28697|-49409|3877
+Aurá|b|169|-1424|-48384|2016
+Aurora|b|4419|-28750|-49297|3009
+Autódromo|b|4398|-27686|-48511|1312
+Aurélio Caixeta|b|2804|-18578|-46511|1902
+Jardim Aurora|b|5307|-12550|-55740|2067
+Parque Aurora|b|3203|-22749|-42936|1487
+Santa Augusta|b|4355|-28268|-49161|2610
+Nossa Senhora Auxiliadora|b|112|-5802|-61286|2094
+Jardim Áurea|b|3077|-21543|-45459|1416
+Vila Auxiliadora|b|3352|-22889|-48433|1344
+Setor Augusto José Valente I|b|5514|-14088|-46363|2068
+Auxiliadora|b|4975|-27882|-54499|1571
+Aurora|b|4696|-29299|-51491|1684
+Autódromo|b|946|-3894|-38463|1074
+Aurílio Cardoso|b|915|-7175|-38774|1425
+Nossa Senhora Auxiliador|b|2851|-20408|-42890|937
+Auxiliadora|b|4764|-29521|-51959|1114
+Augusto Melo|b|1554|-7983|-36500|1109
+Setor Augusto José Valente II|b|5514|-14082|-46363|785
+Nossa Senhora Auxiliadora|b|117|-2620|-60950|952
+Auxiliadora|b|4950|-29983|-52372|707
+Nossa Senhora Auxiliadora|b|917|-4337|-38873|661
+Augusto Kempfer|b|4386|-26905|-53167|648
+Aurora|b|4494|-27078|-53155|472
+Chacaras Aurora|b|3434|-23657|-46875|172
+Nossa Senhora Auxiliadora|b|962|-4818|-38817|295
+Vila Augusto Chaves|b|2626|-20068|-44588|96
+do Autódromo|b|4463|-26134|-49800|41
+AU|b|3345|-23322|-47681
+Aurora do Iguaçu|d|4264|-25371|-54161
+Nova Aurora de Minas|d|2890
+Augusto Montenegro|d|135|-2765|-57760
+Auriverde|d|5395|-14843|-50001
+Aurizona|d|524|-1274|-45769
+Aurora|d|944|-5854|-39231
+Nossa Senhora Auxiliadora|p|2611|-22390|-45429
+Aui-Açu|p|281|-2663|-48832
+Auxiliadora|p|1700|-9726|-35867
+Centro do Augustinho|p|548|-4607|-45132
+Auferville e Residencial Alta Vista|n|3823|-20704|-49335
+Loteamento Aufervile 2 e 4|n|3823|-20894|-49364
+Loteamento Auferville 3 e Estância Vila Azul|n|3823|-20899|-49363
+Nova Aurora|p|2890|-15905|-42671
+Aurora|p|2113|-10821|-41211
+Nossa Senhora Auxiliadora|p|5140|-23166|-54519
+Residencial Aurora das Mansões|n|5546|-16791|-49122
+Jardim Augusto Coimbra|n|3587|-23298|-46564
+Centro do Aureliano|p|641|-5089|-45121
+Augusto Groh|n|4406|-26879|-49041
+Nossa Senhora Auxiliadora|i|5198|-15252|-52909
+AUI 1|n|5080|-28443|-50881
+AUI 2|n|5080|-28537|-50963
+Auxiliadora|n|99|-6253|-61838
+Vila Aurora|n|4671|-30793|-51831
+Santo Augusto|n|3720|-23339|-47491
+Auxiliadora|i|125|533|-67403
+Nossa Senhora Auxiliadora|i|125|388|-67298
+A`Ukre|i|236|-7695|-51881
+Aurí|i|175|-3598|-52713
+Bairro Augusta Alves Menezes|n|3565|-23107|-47815
+Auzilândia|n|457|-3725|-46093
+Ausente|q|3032|-18515|-43488
+Ausente Margem Direita do Jequitinhonha|q|3032|-18501|-43491
+Santo Augostinho|i|130|-5641|-63176
+Chácara Aurora|n|3713|-22089|-50162
+Auwêupsibimédze|i|5202|-14400|-53458
+AUI 1|n|4962|-29071|-53206
+AUI 2|n|4962|-29008|-53205
+Auto Posto BPA Ltda|n|3672|-23141|-48448
+AUI 1|n|4618|-30833|-52324
+AUI 1|n|4876|-28686|-52158
+Aurora da Serra|a|1084|-5560|-37865
+Aurora|a|3418|-21972|-47661
+Aurora|o|4377|-27203|-52679
+Nossa Senhora Auxiliadora|a|1873|-12918|-40700
+Auaris|l|136|4004|-64497
+Fazenda Aurora 1|o|2175|-12401|-38816
+Áurea|u|2889|-19269|-46511
+Aupercata|o|872|-8943|-42827
+Nova Aurora|o|4806|-29558|-50733
+Nova Aurora|o|1381|-7349|-35135
+Nova Aurora|o|190|-1966|-47963
+Povoado Auto da Paz|o|456|-4297|-44466
+Auxiliadora|o|4747|-29205|-51937
+Fazenda Auxiliadora|o|1896|-15429|-39424
+Augustinho|l|959|-4224|-38974
+Auto da Boa Vista|o|1710|-9566|-37189
+Fazenda Augusta|o|3358|-23736|-48671
+Vila Aurora|o|3603|-24331|-47557
+Assentamento Auto Riso|o|828|-6647|-40948
+Aureliano Mourão|o|2328|-21116|-44776
+Aurora|o|2609|-20425|-44613
+Aurora|o|1593|-8348|-35365
+Sítio Ausente|o|1326|-7100|-35378
+Morro da Aurora|o|3047|-20643|-42804
+Centro dos Augosto|o|487|-4313|-45499
+Aubasa|o|835|-9481|-44717
+Augusto Pinto|o|2443|-18812|-43709
+Augusto Pestana|o|2684|-22112|-44295
+Comunidade do Augustinho|o|2987|-18470|-41416

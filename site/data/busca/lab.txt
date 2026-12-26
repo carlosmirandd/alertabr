@@ -1,0 +1,7 @@
+Labino|p|817|-2852|-41773
+Labino|p|760|-2850|-41774
+Morro Laboeaux|q|2604|-19639|-43229
+Morro Laboreaux|o|2604|-19639|-43176
+Labirinto|o|917|-4296|-38915
+Labirinto I|o|917|-4299|-38913
+Labirinto II|o|917|-4301|-38911

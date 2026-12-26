@@ -1,0 +1,20 @@
+Moenda|b|4398|-27696|-48517|2588
+Vila Moema|b|4587|-28477|-48995|3884
+Moeda|b|909|-6897|-39864|653
+Moema|d|3829|-23588|-46658
+Moema|d|4435|-26548|-49809
+Chácaras Moenda|n|3534|-22972|-46767
+Sítio da Moenda|n|3534|-22985|-46770
+Moenda|n|2142|-13390|-39401
+Nova Moema|i|68|-9110|-70070
+Condomínio Moema|o|3570|-22567|-47318
+Moendas de Dentro|l|1812|-11099|-37468
+Centro das Moedas|o|613|-3877|-45736
+Moenda|o|2064|-12960|-42684
+Moenda|o|2074|-13353|-40290
+Moendas|o|1812|-11092|-37468
+Moendas de Fora|o|1812|-11091|-37472
+Moenda|o|3555|-22968|-46341
+Moenda Seca|o|2188|-13029|-39476
+Moeda|o|2417|-18738|-49093
+Moenda|o|3616|-22729|-46660

@@ -1,0 +1,29 @@
+IAPI|b|2162|-12954|-38481|19941
+Iapi|b|3654|-23514|-46788|12803
+Jardim Iate Clube|b|4337|-27014|-48632|2403
+Iara|b|3314|-23220|-46691|599
+Iate|b|5061|-29460|-49917|456
+Iata|d|9|-10588|-65385
+Iapi|d|968|-5693|-40348
+Iara|d|915|-7056|-38783
+Iatecá|d|1603|-9011|-36759
+Bairro do Iara|n|3314|-23211|-46700
+Iate Clube e Conde de Parnaíba|n|3304|-22290|-47186
+Comunidade Iabi|i|125|751|-67243
+Comunidade Iamado|i|125|-156|-67086
+Iauretê|i|125|607|-69194
+Iawara|i|147|-557|-60633
+Iamyda Syna|i|121|-1204|-60297
+Iarazu|i|466|-5281|-46328
+Iawa|i|293|-3435|-51737
+Iana|i|117|-1736|-61035
+Iarywa|i|117|-1658|-61221
+Iahá|i|123|-416|-64602
+Iate Clube Pedregal|n|3470|-20464|-48915
+Iate Clube Salto Santiago e Condomínios (Vila Verde, Ilhas do Iguaçu e Santiago)|n|4272|-25644|-52600
+Iaco Agrícola S.A.|u|5125|-18770|-52922
+Bairro Iandara|o|3426|-21454|-51625
+Bairro Iara|o|3940|-23040|-50450
+Iaco|o|5129|-18657|-53030
+Iaco Agrícola S.A. - Fazenda Ribeirão|u|5160|-18843|-52893
+Iati Baixo|o|1536|-9261|-36913

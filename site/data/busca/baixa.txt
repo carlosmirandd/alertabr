@@ -1,0 +1,558 @@
+Cidade Baixa|b|4931|-30040|-51223|13014
+Baixa Grande|b|1652|-9734|-36672|4716
+Baixa de Quintas|b|2162|-12964|-38492|1459
+Baixão|b|1652|-9749|-36670|2902
+Baixa União|b|16|-8773|-63906|1441
+Baixa Grande|b|1588|-8348|-36677|2206
+Baixa da Ema|b|829|-3927|-41720|2827
+Baixa Verde|b|182|-2253|-49502|1311
+Baixada da Itapuca|b|3237|-22473|-44484|1249
+Cidade Baixa|b|4663|-30104|-51948|1671
+Cidade Baixa|b|4992|-29953|-51716|1343
+Baixa Verde|b|1511|-8662|-35721|1009
+Baixão|b|760|-2843|-41812|1457
+Baixada|b|4168|-26237|-52672|566
+Baixada Fluminense|b|4593|-28515|-49325|944
+Centro Cidade Baixa|b|4657|-29608|-51940|892
+Baixão dos Paivas|b|673|-5044|-42480|492
+Baixão do São José|b|673|-5050|-42480|482
+Baixada|b|5041|-29406|-53034|718
+Cidade Baixa|b|4643|-30301|-51308|396
+Baixada do Pimenta|b|2762|-19727|-43004|336
+Cidade Baixa|b|225|-2009|-54071|82
+Baixão|d|2039|-13692|-40093
+Baixa Grande|d|977|-3664|-39670
+Baixa Fria|d|1048|-3352|-40254
+Baixa Quente|d|2726|-17316|-42303
+Baixa do Palmeira|d|2190|-12741|-39217
+Baixa Verde|d|1002|-5743|-39214
+Baixa Grande|d|987|-7740|-38916
+Baixa Verde|d|2485|-19828|-42634
+Baixão dos Carlos|p|882|-4966|-42747
+Baixa Grande|p|1590|-8758|-40523
+Baixa do Covão|p|1590|-9204|-40559
+Baixa das Carnaúbas|p|934|-3580|-38828
+Baixa do Capim 2|p|1652|-9677|-36653
+Baixa da Carnaúba|p|817|-3062|-41777
+Baixão da Cana Brava|p|501|-4674|-43017
+Baixa d'Água|p|476|-3071|-43033
+Baixão dos Júlios|p|476|-2848|-42936
+Baixão dos Paulinos|p|476|-2855|-42954
+Baixa Grande|p|992|-5241|-37948
+Baixa das Antas|p|2153|-10764|-38381
+Baixão do Murici|p|659|-2972|-42264
+Baixa Verde|p|1396|-7366|-35866
+Baixa da Areia|p|1919|-12349|-38412
+Baixadão|p|2483|-17478|-43269
+Baixa Escura|p|774|-4899|-42708
+Baixa da Toca|p|2064|-12931|-42684
+Baixa Larga|p|971|-4281|-40784
+Baixão do Estreito|p|465|-3095|-42080
+Baixa da Pedra|p|2040|-10194|-38262
+Baixa da Volta|p|2040|-10311|-38485
+Baixa do Frade|p|972|-4544|-40865
+Baixa do Juá|p|972|-4652|-40976
+Baixa Fechada|p|1084|-5677|-37763
+Baixa Grande|p|1991|-11913|-38219
+Baixão Grande|p|624|-5702|-44345
+Baixão Leocadio|p|624|-5714|-44383
+Baixão da Lagoa|p|624|-5750|-44384
+Baixa Nova|p|2150|-11887|-39487
+Baixa do Coqueiro|p|2178|-12488|-44921
+Baixa Grande|p|1739|-9627|-37397
+Baixa do Mocambo|p|1915|-14006|-43879
+Baixa Grande|p|1641|-8694|-37358
+Baixa Seca|q|2239|-15298|-41072
+Baixa do Cedro|q|2239|-14694|-40693
+Baixão|q|2239|-14833|-40933
+Baixa Funda|q|2239|-14801|-40989
+Baixa Grande do Meio|p|622|-3262|-42469
+Baixa Grande dos Messias|p|622|-3277|-42510
+Baixão|p|2118|-10657|-37961
+Baixão da Jiboia II|p|466|-5081|-46067
+Baixa do Meio|p|996|-3151|-40078
+Baixa da Luva|p|2144|-10712|-39049
+Baixa|n|3066|-19939|-47947
+Baixa Grande|p|1015|-4432|-38532
+Baixa da Areia|p|1695|-9690|-36440
+Baixa do Vigário|p|1902|-11766|-41685
+Baixa Grande|p|1085|-4937|-37072
+Baixa Fria|p|1693|-9840|-36401
+Baixa da Onça|p|1678|-9820|-36668
+Baixa Grande|p|1678|-9896|-36697
+Baixão|p|2216|-11475|-38863
+Baixão|p|2614|-17963|-41779
+Baixa Grande|p|1764|-10324|-37669
+Baixa do Zé Félix|p|2113|-10807|-41264
+Baixão dos Honoratos|p|2184|-11131|-41838
+Sítio Baixas|q|2044|-9451|-40501
+Baixa do Frio|p|1808|-11046|-37772
+Baixa Grande|p|1643|-8475|-36829
+Baixão do Pará|p|525|-5034|-43998
+Baixa da Onça|n|1652|-9813|-36664
+Baixa das Pedras|p|1965|-9157|-38423
+Baixa Verde|p|2140|-11271|-41946
+Baixa Fria|p|511|-3759|-45003
+Baixa do Maranhão|p|761|-6727|-41519
+Baixão dos Adão|p|761|-6713|-41538
+Baixa da Coxa|p|1791|-10076|-37513
+Baixa Funda|p|1876|-12811|-41942
+Baixa Funda dos Isidios|p|1866|-11952|-41752
+Baixão de Aureliano|p|2225|-11406|-42073
+Baixa da Salsa|p|558|-3302|-42168
+Baixão do Romão|p|452|-2952|-42224
+Baixa do Cedro|p|1910|-11734|-39867
+Sítio Baixa do Imbé|q|1531|-8970|-36570
+Baixão dos Moisés|p|718|-9296|-43361
+Baixão dos Ribeiros|p|796|-5691|-42602
+Baixa Grande|p|796|-5644|-42592
+Baixão do Coco de Cima|p|645|-5323|-44074
+Baixa Grande|p|2145|-11293|-40063
+Baixão da Gameleira|p|677|-9274|-43006
+Baixão dos Santos|p|677|-9129|-43016
+Baixa da Areia|p|2023|-13328|-39977
+Baixa Grande|p|1803|-10623|-36822
+Baixão do Centrão|p|543|-5794|-44377
+Baixa Grande|p|1580|-9027|-36353
+Baixa da Areia|p|2103|-13779|-39570
+Baixão do Peixe|i|475|-5774|-45367
+Baixão do Peixe 2|i|475|-5824|-45371
+Baixão das Panelas|i|475|-5644|-45341
+Baixa do Meio|p|1180|-5256|-36356
+Baixa do Mateus|p|1230|-6167|-36711
+Baixão do Moacir|p|481|-4696|-44746
+Baixa do Fogo|p|1140|-6347|-38298
+Baixão de Zé Preto|q|2000|-11271|-41918
+Baixão|q|2000|-11293|-41893
+Baixa Grande|q|1900|-10065|-40736
+Baixa da Areia|i|1716|-9363|-36600
+Baixa da Ovelha|i|1953|-10429|-38784
+Baixa da Linha|q|1943|-12649|-39086
+Baixa Grande|p|777|-9279|-43116
+Lagoa do Baixão|p|758|-9329|-43693
+Baixão das Caraíbas|p|768|-6120|-42655
+Baixa da Palmeira|i|1494|-8609|-37216
+Baixa Grande|q|1494|-8510|-37185
+Baixa Grande 2|q|1494|-8534|-37126
+Baixão Velho|q|2194|-12558|-41903
+Baixãozinho|q|2194|-12647|-41861
+Lagoa do Baixão|q|2194|-12630|-41874
+Baixa Grande|q|621|-2905|-45181
+Baixa Grande 2|q|621|-2896|-45170
+Baixa do Cipó|q|2243|-10728|-42663
+Baixão Boi|q|872|-9259|-42774
+Baixa de Onça|q|2170|-13341|-44411
+Lagoa da Baixa|q|1908|-10739|-39471
+Baixa da Lagoa|q|2040|-9990|-38434
+Baixão de Baixo|q|2040|-10258|-38414
+Baixão de Cima|q|2040|-10268|-38442
+Baixão do Félix|q|2040|-10265|-38430
+Baixa Grande|q|616|-3252|-44332
+Baixa do Quim-Quim|q|1233|-5218|-35618
+Baixa Grande|q|658|-2221|-45306
+Baixa Grande|q|2096|-12602|-39137
+Baixa Pequena|q|2096|-12612|-39154
+Baixa do Arroz|q|570|-3518|-45180
+Baixa da Alexandra|i|1541|-8678|-37854
+Baixão do Cacau|i|466|-5074|-46099
+Baixa das Cabaças|q|2043|-11163|-41505
+Baixa do Lero|i|1631|-9079|-38174
+Baixa Funda|i|445|-6355|-47536
+Baixa do Galo|i|1703|-9184|-37770
+Baixa do Galo 2|i|1703|-9193|-37767
+Baixa Grande|q|1967|-12592|-39147
+Nova Baixa Verde|i|132|-2582|-67351
+Baixa Grande|q|643|-2907|-45185
+Baixa do Caldeirão|q|1467|-8575|-41079
+Baixa Grande|q|453|-2369|-44556
+Baixa Funda|q|2029|-13954|-41330
+Baixa do poço 2|q|828|-6709|-40942
+Baixa Fria|i|1006|-4801|-40107
+Baixão|q|1932|-14952|-42192
+Baixa Funda|q|1047|-7234|-40372
+Baixa Bateia|q|1877|-11994|-41412
+Baixa Vistosa|q|1877|-11976|-41408
+Baixa do Cheiro|q|1877|-11911|-41320
+Baixa do Meio|n|1124|-5253|-36355
+Baixa do Chico|i|1965|-9493|-38617
+Baixão|i|5202|-14410|-53315
+Baixão de Zé Preto|q|2140|-11267|-41928
+Baixa Fresca - Koiupanká|i|1685|-9242|-37786
+Baixa Cinza|q|1983|-12523|-42017
+Baixa da Mina|q|1831|-11859|-38791
+Baixa da Vaca|n|1651|-9697|-36302
+Baixão Velho|q|1876|-12713|-41833
+Lagoa do Baixão|q|1876|-12700|-41843
+Baixa da Cainana / Umbuzeiro|q|2092|-11965|-41674
+Baixão|i|1507|-8314|-38842
+Baixa da Cangalha|i|1859|-10676|-38666
+Baixa do Juá|i|1859|-10700|-38647
+Baixão 2|q|1859|-10581|-38566
+Baixão dos Nego|q|1859|-10591|-38563
+Baixa Verde|i|25|-12580|-61907
+Baixa da Raposa|q|1851|-12168|-38179
+Sítio Baixas do Meio 1|q|1484|-8213|-37980
+Sítio Baixas do Meio 2|q|1484|-8223|-37982
+Sítio Baixas do Meio 3|q|1484|-8232|-37987
+Sítio Baixas|q|1484|-8187|-37982
+Baixa do Quinquim|q|1211|-5125|-35644
+Baixão das Coivaras|n|801|-3330|-42079
+Baixa Alegre|q|2172|-12061|-38852
+Baixa da Onça|q|834|-8410|-41396
+Baixa Funda|i|444|-9649|-47997
+Baixas|q|1707|-9617|-37275
+Baixa do Mel|q|864|-6819|-41480
+Baixão|q|694|-8156|-40752
+Baixão Angical|q|746|-9486|-42784
+Baixão da Secao|q|746|-9440|-42705
+Baixão Grande|a|533|-5899|-46057
+Baixão do Florencio|q|886|-9364|-42854
+Baixas|q|1686|-9690|-37210
+Baixão|o|882|-4957|-42711
+Baixada de Salinas|l|3223|-22346|-42671
+Baixão|l|1865|-12210|-44991
+Lagoa da Baixa do Nascimento|a|872|-8915|-42904
+Baixa do Novilho|a|1138|-5344|-35927
+Baixão Grande|a|582|-5481|-43427
+Baixão do Coco|a|582|-5516|-43435
+Baixa Alegre|o|1590|-8769|-40519
+Baixa do Covão 2|o|1590|-9193|-40578
+Baixão do Inhobim|o|2239|-15279|-40981
+Baixa da Légua|a|1726|-9572|-37700
+Baixa da Onça 2|o|1652|-9812|-36659
+Baixa do Capim|o|1652|-9680|-36656
+Baixa Funda|o|1057|-3806|-40703
+Baixão|a|2005|-13136|-41063
+Baixa Bonita|o|653|-5031|-42901
+Baixa Fria|o|1865|-12075|-44912
+Baixadinha|o|2804|-18648|-46536
+Baixão|o|501|-4656|-43407
+Sítio Baixa do Maracujá|o|941|-7187|-39528
+Sítio Baixa do Maracujá 1|o|941|-7196|-39529
+Baixa Verde|o|1954|-16318|-39702
+Baixa da Onça|o|2120|-9646|-38306
+Baixa do Boi|o|2120|-9513|-38215
+Baixada Grande|o|2604|-19690|-43215
+Baixa de Areia|o|2176|-13040|-39212
+Baixa do Morro|o|2176|-13055|-39218
+Baixa Fria|o|1778|-10783|-37384
+Sítio Baixas|o|967|-6328|-39152
+Baixa Verde|o|1477|-7682|-40481
+Baixa do Angical 1|o|1477|-7674|-40489
+Baixa do Angical 2|o|1477|-7676|-40494
+Baixão Unha de Gato|o|475|-5508|-45304
+Baixão do Buriti|o|475|-5814|-45205
+Baixa do Couro|o|2034|-11295|-40223
+Baixa Funda|l|2110|-11589|-38311
+Baixa Fria|o|2201|-11589|-39004
+Baixa Nova|o|2201|-11729|-38990
+Baixão|o|506|-3751|-43414
+Baixa Verde|o|903|-4663|-37667
+Baixa Fria|o|924|-4516|-39367
+Baixa Fria I|o|924|-4520|-39368
+Fazenda Baixa do Umbuzeiro|o|1900|-10484|-40512
+Fazenda Baixão|o|1900|-10492|-40562
+Baixão Fundo|o|533|-5667|-45863
+Baixa da Colônia 1|o|2641|-15854|-43324
+Baixa da Pedra|o|1716|-9457|-36703
+Baixa - Sítio Juá|o|1578|-7724|-40209
+Baixão dos Julhos|o|476|-2851|-42930
+Baixão dos Romoaudos|o|476|-2852|-42976
+Baixa dos Tuges|o|830|-4460|-41692
+Baixão|o|830|-4224|-41651
+Baixa do Major|o|922|-2945|-40877
+Baixa do Major I|o|922|-2951|-40878
+Baixa do Curral|o|1953|-10340|-38656
+Baixa do Enxu|o|1953|-10436|-38906
+Baixas|o|1953|-10480|-38977
+Fazenda Baixa do Curral|o|1953|-10340|-38656
+Baixa Verde|o|966|-6280|-38717
+Baixa das Dias|o|966|-6309|-38630
+Baixa Grande|o|1074|-3643|-41072
+Baixa Grande I|o|1074|-3647|-41071
+Baixa da Seriema|o|1074|-3660|-41119
+Baixa Grande|o|1052|-3539|-39229
+Baixão da Alegria|o|613|-4601|-46130
+Baixa do Cedro|o|954|-3407|-40952
+Baixa Funda|o|659|-2869|-42246
+Baixa da Madeira|o|659|-2833|-42269
+Baixão do Moia|o|659|-2874|-42254
+Baixa Grande|o|1860|-10787|-42946
+Baixão da Aparecida|o|1860|-11033|-43863
+Baixão de Arcanja|o|1860|-10917|-43640
+Baixão de Malaba|o|1860|-10947|-43910
+Baixa da Jurubeba|o|1824|-10980|-37995
+Baixão|o|1824|-11011|-38028
+Sítio Baixa Verde|o|1396|-7374|-35859
+Baixa Grande|o|1051|-4021|-40885
+Baixa Grande I|o|1051|-4023|-40886
+Baixa de Areia|o|1919|-12344|-38411
+Fazenda Baixa Funda|o|1919|-12406|-38514
+Fazenda Baixão|o|1919|-12409|-38412
+Assentamento Baixa Fria|o|686|-4217|-42364
+Baixão da Liberdade|o|686|-4221|-42544
+Baixa do Arroz|o|2194|-12274|-41777
+Baixa Grande|o|883|-4463|-42826
+Baixa da Quixaba|a|1201|-5072|-35998
+Baixa Torta|o|999|-7309|-38794
+Baixa Alegre|o|2035|-13404|-40020
+Baixão|o|2035|-13576|-39867
+Baixa do Arroz|o|3245|-21338|-41077
+Baixa do Paulo|o|2060|-13830|-41960
+Baixão Pedra Salgado|o|2079|-12387|-38134
+Baixa Fria|o|958|-4212|-40785
+Baixa Fria I|o|958|-4213|-40787
+Baixa Fria II|o|958|-4217|-40789
+Baixa Fria III|o|958|-4220|-40791
+Baixa Fria IV|o|958|-4195|-40798
+Baixa Limpa|o|1795|-10216|-37477
+Baixa da Casca|o|1795|-10182|-37723
+Baixa do Algodoeiro|o|1795|-10174|-37629
+Baixa dos Bois|o|1795|-10196|-37627
+Baixa do Cajueiro|o|2064|-12902|-42682
+Baixa Grande|o|2905|-16103|-42103
+Baixa do Baé|o|2905|-15889|-42376
+Baixão do Sítio|o|872|-9099|-42651
+Baixas|l|764|-7370|-41457
+Baixa Funda|o|2168|-11254|-39319
+Baixão das Vassouras|o|465|-3113|-42150
+Baixão do Capim|o|465|-3160|-42255
+Baixão do Centro|o|465|-3113|-42033
+Baixão do Arvoredo|a|807|-5212|-41961
+Baixão|o|1951|-12107|-38011
+Baixa da Laje|o|1908|-10719|-39388
+Baixa da Mata|o|2040|-9935|-38355
+Baixa do Quaresma|o|1004|-7260|-39189
+Baixa de Trás|l|705|-4422|-42203
+Sítio Baixa Verde|o|1005|-5824|-39674
+Baixa Fria|o|587|-4660|-44592
+Baixão do Leonel|o|2125|-9757|-43269
+Baixãozinho|o|2125|-9659|-43492
+Baixão do Gato|o|656|-5636|-44508
+Baixa|o|1618|-7832|-38901
+Baixa da Mangaba|o|2158|-11479|-38007
+Baixão da Fartura|l|677|-9143|-43025
+Povoado Baixão do Meio|o|624|-5721|-44371
+Baixão do Feijoal|o|2178|-12347|-44944
+Baixa Grande|o|660|-3268|-43431
+Baixa do Cocal|o|660|-3265|-43228
+Baixão|o|660|-3127|-43303
+Baixão II|o|660|-3144|-43306
+Baixa Grande|o|1952|-11827|-37917
+Baixa da Areia|o|1962|-13785|-39450
+Baixa do Sapo|o|1962|-13721|-39396
+Sítio Baixa do Silva|o|1365|-7914|-37071
+Baixa Fria|o|564|-5404|-43332
+Baixa da Pindoba|o|2021|-11190|-38136
+Baixa do Tanque|o|2021|-11416|-38073
+Baixão Grande|o|1899|-9328|-43457
+Baixão Novo|o|1899|-9356|-43456
+Baixão Seco|o|1899|-9548|-43067
+Baixão da Fadiga|o|1899|-9705|-43324
+Baixão do Sabino|o|1899|-9461|-43183
+Baixão dos Bois|o|1899|-9481|-43129
+Baixãozinho|o|1899|-9365|-43468
+Sítio Baixa Velha 1|o|1639|-7732|-40283
+Sítio Baixa Velha 2|o|1639|-7730|-40289
+Baixa Carpino|o|785|-3129|-41376
+Baixa Funda|o|785|-3128|-41454
+Baixa da Pedra|o|785|-3117|-41378
+Baixa do Cedro|o|785|-3029|-41629
+Baixa|o|1739|-9643|-37441
+Baixa Grande 2|o|1739|-9624|-37401
+Baixa do Capim|o|488|-3956|-42901
+Sítio Baixa Dantas|o|1498|-8873|-36629
+Baixa Riscosa|o|2142|-13495|-39419
+Vila Baixão do Meio|o|484|-4523|-46586
+Baixa do Câmara|o|723|-3420|-41555
+Baixão do Segundo Campo|o|723|-3465|-41522
+Baixa do Burru|o|1804|-9896|-37562
+Baixa Grande|o|622|-3271|-42481
+Baixa Funda|o|2118|-10701|-37928
+Baixa do Juá|o|2118|-10723|-37931
+Baixão da Jiboia I|o|466|-5054|-46095
+Baixa Funda|o|1985|-12238|-43201
+Baixa do Rio Verde|o|5388|-15633|-48385
+Baixa Verde|o|689|-4136|-42026
+Baixa da Roça|o|689|-4145|-41979
+Baixa do Cedro|o|689|-4162|-41939
+Baixão do Coco|l|560|-4633|-45563
+Baixa Funda|o|2171|-13015|-43804
+Baixão|o|2171|-12954|-44122
+Baixa Grande I|o|1015|-4446|-38527
+Baixa Funda|o|957|-4141|-38774
+Baixa da Urina|o|2082|-11445|-40622
+Baixa Grande|o|1902|-11755|-41727
+Assentamento Baixa do Juazeiro|o|1565|-8812|-40226
+Baixa das Caraíbas|o|1565|-8790|-40321
+Baixa da Juriti|o|1998|-12150|-41600
+Baixa do Cedro|o|1998|-12301|-41682
+Baixa da Candeia|o|2106|-11346|-38577
+Fazenda Baixa Funda|o|2106|-11442|-38541
+Baixa do Facão|o|2133|-14732|-40383
+Baixa Verde|o|2540|-16358|-43600
+Baixa Dantas|o|1975|-13423|-41302
+Fazenda Baixão|o|1975|-13296|-41232
+Baixa Queimada|o|2216|-11494|-38871
+Fazenda Baixadão 1|o|2362|-21690|-46159
+Fazenda Baixadão 2|o|2362|-21693|-46154
+Baixada|o|2116|-13561|-42186
+Baixa da Malagueta|o|2182|-12803|-39108
+Baixa Fria|o|1812|-10998|-37469
+Baixa Preta|o|938|-4305|-38546
+Baixa Preta I|o|938|-4303|-38542
+Baixa Preta II|o|938|-4302|-38539
+Baixa Preta III|o|938|-4301|-38534
+Baixa da Abelha|o|938|-4269|-38519
+Baixa da Abelha I|o|938|-4275|-38516
+Baixa Fria|o|586|-4427|-45163
+Baixa do Augusto|o|2114|-14384|-43278
+Sítio Baixa Mão|o|1616|-8397|-35892
+Baixão|o|1885|-10628|-43946
+Baixão dos Oliveiras|o|1885|-10469|-43983
+Baixa|o|1016|-6284|-39040
+Baixa das Tabuas|o|1878|-12788|-42720
+Baixa Verde|o|721|-5340|-41529
+Baixa do São José|o|715|-8158|-42940
+Baixas|o|715|-8231|-43034
+Sítio Baixa do Pico|o|1650|-9253|-37945
+Baixa da Lagoa Suja|o|1870|-15041|-41113
+Alto da Baixa do Frio|o|1808|-11045|-37768
+Baixa Fria|o|5340|-16343|-49972
+Baixa do Poco|o|828|-6745|-40973
+Baixa do Cedro|o|930|-4117|-40926
+Baixa do Cedro II|o|930|-4126|-40919
+Baixa Verde|o|2210|-13532|-42637
+Baixa dos Morros|o|767|-7538|-41231
+Baixa das Caxoeira|o|585|-2922|-42576
+Baixão|o|585|-2986|-42770
+Baixão Grande|o|525|-5176|-44360
+Baixão dos Periquitos|o|525|-5255|-44196
+Baixa da Jurema|o|1932|-14833|-42014
+Baixa Grande|o|1049|-7046|-39759
+Baixa da Palmeira|o|523|-5469|-43916
+Fazenda Baixadão|o|3365|-21642|-46582
+Baixada Schimidt 1|o|4112|-25820|-52186
+Baixada Schimidt 2|o|4112|-25826|-52185
+Baixa da Boa Vista|o|2219|-15246|-41471
+Baixa do Cedro|o|2230|-12018|-40917
+Baixa Preta|o|2191|-11641|-38449
+Baixa da Areia|o|1782|-10474|-36886
+Baixa Grande|o|1965|-9026|-38504
+Baixa de Areia|o|1928|-12914|-39266
+Baixa Grande|o|1000|-3544|-40484
+Fazenda Baixa Funda|o|1705|-9368|-35848
+Fazenda Baixa Grande|o|1705|-9368|-35838
+Baixa Funda|o|1871|-11591|-38813
+Baixa Queimada|o|1871|-11496|-38861
+Baixão|o|1871|-11481|-38854
+Baixão|o|2164|-9769|-38232
+Baixa do Mel|o|1685|-9219|-37804
+Baixa do Mel 2|o|1685|-9230|-37802
+Baixada|o|2268|-20050|-43221
+Comunidade Baixada|o|2268|-20049|-43223
+Baixa da Vereda|o|761|-6784|-41728
+Sítio Baixa Grande|o|1640|-7856|-38100
+Baixa Verde|o|1791|-10071|-37528
+Povoado Baixão do Barbosa|o|619|-4904|-44537
+Baixa do Salgado|o|2152|-10969|-38460
+Fazenda Baixa do Ico|o|2152|-11057|-38354
+Baixa Vermelha|o|1830|-10565|-38086
+Baixa da Umburana|o|898|-5671|-38122
+Baixão do Curralinho|o|772|-3483|-42175
+Baixão Verde|o|528|-5370|-44087
+Baixa da Areia|o|1701|-9538|-36335
+Baixa Funda dos Rebolas|o|1866|-11982|-41696
+Baixa da Areia|o|1988|-13880|-39171
+Baixa Preta|o|1939|-11878|-44267
+Assentamento Baixa Grande|o|814|-5966|-42940
+Baixão da Canoa|o|814|-5568|-42978
+Baixa das Porteiras|o|1582|-8921|-36681
+Baixão do Poço|o|452|-2908|-42124
+Baixão|o|1825|-11425|-37797
+Baixa das Favas|o|969|-4923|-40800
+Baixa Grande|o|896|-3558|-40493
+Baixão dos Caboclos|o|553|-4874|-45330
+Baixa Funda|o|2108|-12723|-42123
+Povoado Baixão|o|555|-4624|-44414
+Baixa Fria|o|1846|-12356|-39219
+Baixa Grande|o|907|-4403|-39033
+Baixa Grande I|o|907|-4404|-39030
+Baixa Grande II|o|907|-4375|-39045
+Baixa da Gia|o|1773|-10023|-37064
+Baixa Grande|o|1964|-11474|-42490
+Baixar dos Marjor|o|520|-6158|-44891
+Baixão do Coco dos Carlos|l|778|-5858|-42659
+Baixão de Areia|o|803|-5479|-42866
+Baixão do Riacho|o|683|-10088|-44113
+Sítio Baixa da Lama|o|1713|-9519|-37136
+Baixão|o|2760|-15240|-41676
+Baixa Funda|o|2157|-13005|-42186
+Baixa do Mel|o|1890|-11137|-40187
+Baixa da Casca|o|1901|-13179|-44232
+Baixa da Umburana|o|718|-9328|-43297
+Baixão do Limoeiro|o|718|-9305|-43367
+Baixa de Irineu|o|1995|-11783|-42607
+Baixão do Coxo|o|801|-3321|-41991
+Sítio Baixa Danta|o|891|-7318|-39035
+Baixa Alegre|o|1875|-14393|-40711
+Assentamento Baixão dos Tucuns|o|875|-4751|-41735
+Baixa|o|875|-4899|-41750
+Baixão do Tambório|o|875|-4771|-41729
+Baixa da Manda Saia|o|677|-9213|-43011
+Baixão|o|762|-6825|-41900
+Baixa Grande de Baixo|o|1284|-6912|-38645
+Baixa Grande de Cima|o|1284|-6932|-38642
+Baixa Grande do Meio|o|1284|-6921|-38644
+Sítio Baixa Grande|o|1284|-6924|-38647
+Sítio Baixa Grande 1|o|1284|-6930|-38646
+Baixa da Areia|o|2055|-11740|-38870
+Baixa do Lago|o|566|-3433|-42776
+Baixa Grande|o|2068|-15663|-40348
+Baixa Verde|o|1404|-6454|-37636
+Sítio Baixa Verde|o|1358|-6522|-35039
+Baixa Verde|o|519|-6937|-46617
+Baixa Larga|o|2104|-12998|-40146
+Baixa Grande|o|1949|-12903|-39478
+Baixão do Santiago|o|797|-6797|-41072
+Assentamento Baixa Verde|o|682|-5681|-41150
+Assentamento Baixa da Bola|o|728|-7405|-42196
+Baixão do Cedro|o|610|-5547|-44628
+Baixão do Coco|o|610|-5611|-44694
+Baixão do Coco I|o|610|-5603|-44692
+Povoado Baixão do Cedro|o|610|-5549|-44634
+Baixão de Baixo|o|725|-3601|-41512
+Baixa Grande|o|740|-6999|-41654
+Baixão dos Mocós|o|699|-9105|-42896
+Assentamento Baixa do Sedro|o|847|-6763|-41154
+Baixa do Rocha|o|698|-3132|-41488
+Baixa Grande|o|755|-7105|-41366
+Baixa do Buriti|o|853|-7020|-42425
+Baixa Verde|o|737|-7745|-40830
+Assentamento Baixas|o|720|-7620|-40980
+Baixa Aripuá|o|1314|-6591|-35954
+Baixada da Cruz|o|2725|-19178|-42608
+Assentamento Baixa Redonda|o|736|-5680|-42942
+Sítio Baixas 3|o|1274|-6497|-37958
+Baixa Grande|o|4951|-29667|-50429
+Baixas|o|783|-6556|-41571
+Assentamento Baixa da Areia|o|747|-7843|-42949
+Assentamento Baixa da Pinicada|o|747|-7836|-43023
+Baixa do Recreio|o|747|-7848|-42907
+Baixa|o|681|-6552|-42515
+Baixão do Mel|o|777|-9331|-43146
+Baixão da Mandassaia|o|799|-9767|-43884
+Baixão Fundo|o|758|-9396|-43729
+Baixa Fria|o|856|-6749|-41344
+Baixa da Queda|o|730|-8823|-42449
+Baixada do Romão|o|2653|-19185|-42713
+Baixão|o|825|-8100|-42052
+Baixa Verde|o|1390|-6397|-38453
+Baixão|o|1768|-10257|-37270
+Baixão|o|1787|-10327|-36926
+Assentamento Baixa Funda|o|849|-7404|-41973
+Baixa Grande|o|1820|-10356|-37409
+Baixa Grande|o|888|-7605|-41606
+Baixa das Covas|o|771|-8553|-42323
+Baixão do Chupe|o|851|-5969|-42234
+Baixas|o|1296|-7022|-38333

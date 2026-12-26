@@ -1,0 +1,38 @@
+Pequis|b|3067|-18973|-48381|11654
+Lagoa Pequena|b|4398|-27660|-48478|3183
+Morro do Pequi|b|731|-10429|-45166|1754
+Pequiá|d|3134|-20275|-41777
+Pequi|p|830|-4325|-41832
+Pequis|p|823|-4512|-41489
+Pequaria|p|606|-7386|-46647
+Pequi|p|2697|-14711|-44157
+Pequizeiro|p|329|-5699|-47741
+Recanto dos Pequis|n|2626|-20178|-44564
+Povoado Pequizeiro|q|506|-3614|-43602
+Pequia|i|112|-5756|-60794
+Pequeri|n|2442|-20585|-43894
+Pequena Aldeia|i|71|-8397|-71770
+Pequi,|i|2139|-17121|-39209
+Pequi|i|5207|-13654|-51933
+Pequizeiro 1|q|536|-2785|-44045
+Pequizeiro 2|q|536|-2783|-44042
+Pequi|q|584|-6624|-44121
+Pequizal|i|5303|-11048|-53278
+Pequi|q|600|-3100|-44017
+Pequizeiro|i|444|-9580|-48274
+Pequi|i|5254|-14563|-52298
+Comunidade Pequizeiro|o|5219|-15716|-56099
+Pequizeiro|a|570|-3528|-45393
+Pequizeiro|o|612|-3701|-45411
+Condomínio dos Pequis|l|2868|-19481|-44134
+Pequi|o|616|-3235|-44164
+Pequeno|o|2450|-16427|-44401
+Pequitito|o|2699|-20364|-41940
+Comunidade Pequizeiro|o|5302|-15750|-56025
+Pequi|o|871|-5744|-42912
+Pequi|o|814|-5675|-43079
+Fazenda Pequena Holanda|o|458|-9010|-46147
+Pequizeiro|o|551|-6108|-43376
+Pequi|o|765|-7523|-42880
+Os Pequenos|o|755|-7194|-41298
+Pequi|o|575|-6696|-43775

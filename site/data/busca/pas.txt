@@ -1,0 +1,332 @@
+Passaré|b|949|-3813|-38532|54870
+Passarinho|b|1596|-7979|-34921|24306
+Passo da Areia|b|4931|-30014|-51171|22530
+Passo das Pedras|b|4931|-30022|-51126|14435
+Passagem de Areia|b|1110|-5911|-35281|17661
+Passo Manso|b|4347|-26912|-49150|12086
+Passo dos Fortes|b|4377|-27083|-52611|12978
+Pascoal Ramos|b|5219|-15640|-55984|5723
+Passo D'Areia|b|4970|-29685|-53837|7327
+Alto dos Passos|b|2663|-21777|-43347|5077
+Passo do Vigário|b|5090|-30090|-50990|6904
+Passarinho|b|1575|-7990|-34912|5404
+Passo|b|4987|-28628|-56031|9755
+Passagem|b|4587|-28469|-48982|6311
+Jardim Passaredo|b|5219|-15640|-56008|3076
+Passo Fundo|b|4793|-30161|-51342|5390
+Passaúna|b|3933|-25570|-49424|4294
+Recanto dos Pássaros|b|5219|-15611|-56037|1745
+Passo do Gado|b|4587|-28487|-48989|2926
+Passagem das Pedras|b|826|-7091|-41471|2288
+Passo dos Ramos|b|4981|-29844|-50498|1929
+Passagem das Pedras|b|958|-4186|-40748|1898
+Pastoril|b|3753|-23715|-46407|1345
+Recanto dos Pássaros|b|5307|-12533|-55719|1274
+Passo Fundo|b|4451|-27793|-50315|948
+Passo D'Areia|b|4992|-29975|-51735|1514
+Passo da Aldeia|b|5048|-29808|-51857|1407
+Alto dos Passos|b|3237|-22473|-44449|612
+Pastor Milton Pereira Circunscrição|b|12|-9427|-61995|960
+Passagem|b|3263|-22227|-43721|517
+Passagem|b|933|-4659|-40202|860
+Jardim Passamani|b|3162|-18999|-40529|567
+Passo de Estrela|b|4732|-29499|-51978|597
+Fazenda Passos|b|4955|-29669|-50660|336
+Passo do Manduca|b|4864|-29697|-51449|211
+Passo da Vila|b|4925|-31454|-53123|193
+Recanto dos Pássaros|b|5234|-11013|-55251|278
+Passo de São Roque|b|4400|-28755|-49431|107
+Passo da Porteira|b|5080|-28444|-50881|43
+Recanto dos Pássaros|b|3677|-22754|-47123|12
+Passagem da Conceição|d|5316|-15566|-56143
+Passo do Verde|d|4970|-29923|-53724
+Passo da Areia|d|5090|-30183|-50993
+Passo do Sabão|d|5090|-30068|-51106
+Passagem|d|1041|-5159|-39479
+Pascoal|d|1017|-4224|-38574
+Passé|d|1905|-12731|-38531
+Passagem dos Teixeiras|d|1905|-12741|-38447
+Passo Novo|d|4611|-29679|-55539
+Passagem de Mariana|d|2704|-20395|-43450
+Passagem da Onça|d|1074|-3436|-41146
+Passinhos|d|4897|-30031|-50393
+Passo da Areia|d|4950|-29946|-52466
+Passo do Adão|d|4950|-30093|-52202
+Passo Liso|d|4096|-25292|-52300
+Passo Raso|d|5068|-29896|-51487
+Passo das Pedras|d|4690|-31814|-52630
+Passo Manso|d|4575|-27050|-50114
+Pasta|d|1058|-5674|-38910
+Passa Três|d|3239|-22697|-44001
+Passagem do Tó|d|1554|-8098|-36504
+Passa Dez|d|2326|-19692|-42305
+Passagem|d|936|-3132|-41174
+Passo Taquara|d|4692|-29656|-51344
+Passo Real de Candiota|d|4682|-31468|-53663
+Passo Real|d|4962|-29041|-53172
+Passo Burmann|d|4700|-28162|-54020
+Passo do Mendonça|d|4728|-31022|-52077
+Passo do Goulart|d|4844|-29104|-55369
+Passo da Cruz|d|4642|-30218|-57287
+Passo do Carro|d|4862|-28602|-50746
+Passo do Faxinal|d|4954|-28202|-54828
+Passo do Quaresma|d|4954|-28226|-54918
+Passagem de Pedra|p|1162|-5157|-37284
+Passagem de Pedras|p|1578|-8055|-40315
+Passagem Florida|p|1074|-3500|-41216
+Passagem Florida I|p|1074|-3501|-41216
+Passagem|p|1860|-10686|-42708
+Passagem de Cavalos|p|1207|-6031|-35242
+Passagem Funda|p|2194|-12529|-41801
+Pastinho|p|1821|-10773|-37849
+Passagem do Magu|p|465|-3092|-42305
+Sítio Passagem de Pedra|p|1004|-7270|-39222
+Passagem|p|2125|-10069|-42434
+Parque dos Pássaros|n|3823|-20859|-49294
+Passagem de Santana|p|1861|-13827|-40773
+Sítio Pascoal|p|2144|-10705|-39042
+Passagem|q|264|-2254|-54465
+Pascoalzinho|p|914|-4243|-38578
+Passarinho|p|445|-6356|-47489
+Passagem das Canoas|p|703|-3202|-41955
+Pascoal|p|643|-2828|-44849
+Recanto dos Pássaros|n|3813|-22054|-47792
+Recanto dos Pássaros|n|3544|-23230|-46071
+Páscoa|p|267|-870|-48023
+Pasmado|p|2628|-16579|-41656
+Pastor Poço|p|1727|-9251|-37262
+Passo da Estância|p|4643|-30353|-51427
+Passagem|p|1947|-13837|-41723
+Passa Sede|p|1033|-4300|-40666
+Nova Passai|i|158|-3750|-52490
+Centro dos Passarinhos|p|487|-4293|-45734
+Passagem de Pedra|p|1635|-8200|-39396
+Recanto dos Passarinhos|n|1817|-10956|-37212
+Recanto dos Pássaros|n|2626|-20121|-44548
+Passagem Boa|p|554|-6110|-46822
+Passagem Velha|q|2196|-10507|-40160
+Pasisiento|i|234|1510|-55738
+Passará|i|234|-1142|-57196
+Recanto dos Pássaros|n|3609|-21537|-47080
+Passagem|q|2642|-15455|-44355
+Passagem|i|1588|-8267|-36738
+Passagem de Caraúbas|p|1295|-7713|-36552
+Pasisiento|i|232|1509|-55736
+Passagem|n|2322|-19748|-45139
+Condomínio Pássaros e Flores|n|3865|-21499|-48559
+Passagem|i|920|-4929|-39951
+Recanto dos Pássaros|n|3586|-23426|-47258
+Passo do Lourenço|q|4684|-31567|-52931
+Passagem|q|621|-2834|-45103
+Passagem 2|q|621|-2813|-45085
+Pastovale|q|661|-3580|-43730
+Passagem Grande|i|460|-5562|-46708
+Recanto dos Pássaros|n|3299|-23591|-47667
+Passaúna|n|3971|-25390|-49366
+Passagem de Carro|q|5272|-15817|-56809
+Recanto dos Pássaros|n|3699|-23048|-46392
+Passarinho|i|5153|-20259|-56366
+Pastor|n|1758|-11164|-37621
+Passo Liso|i|3998|-25940|-52406
+Pastinho|q|2209|-13899|-41234
+Passo Liso|i|3986|-25934|-52400
+Passos dos Brum|q|5018|-30084|-53465
+Passos dos Maias|q|5018|-30015|-53261
+Passarinho|q|2100|-10843|-39392
+Passagem do Vigário|q|1747|-9535|-36538
+Passa Bem|q|602|-2479|-45334
+Passo das Antas|n|4312|-26604|-52347
+Passagem|i|1006|-4931|-39964
+Recanto dos Pássaros|n|3280|-23516|-47304
+Passagem do Meio|q|1932|-14817|-42136
+Passagem da Pedra|q|1987|-13859|-42589
+Recanto dos Pássaros|n|3707|-22346|-49244
+Loteamento Passo das Tunas|n|4947|-29922|-53417
+Recanto dos Pássaros|n|3578|-21537|-47660
+Passo Grande Ponte|i|4643|-30268|-51409
+Passo Grande|n|4643|-30282|-51412
+São pascoal|q|468|-2842|-44097
+Passagem Branca|q|3064|-16390|-44847
+Recanto dos Pássaros|n|3719|-23178|-48161
+Passagem|i|2095|-12190|-43230
+Recanto dos Pássaros II|n|3344|-23193|-48249
+Passagem|q|2817|-15505|-44357
+Povoado Passa Olhando|q|647|-1729|-44971
+Passo da Entrada|n|4956|-27737|-52764
+Novo Passarão|l|138|3206|-60558
+Passarão|l|138|3209|-60571
+Passo do Araçá|q|4700|-28137|-54060
+Bairro Nova Pastora|n|1914|-11978|-37962
+Passo do Umbu|n|5023|-29804|-54654
+Pasta Cavalo|q|2439|-15436|-44351
+Passa Quatro|n|2516|-22014|-45930
+Bairro do Passa Três|n|3882|-22855|-46718
+Passagem|q|2538|-16993|-42358
+Loteamento Nova Passa e Fica|n|1143|-6419|-35648
+Passos dos Brum 2|q|4776|-29985|-53509
+Passos dos Brum|q|4776|-29988|-53513
+Passos dos Maias|q|4776|-30030|-53435
+Recanto dos Pássaros|n|3275|-23553|-47823
+Sítio Passatempo|n|3668|-21081|-48788
+Passagem Nova|q|2788|-15231|-43306
+Passagem da Serra|o|882|-5462|-42772
+Passo Grande do Rio Forquilha|i|4668|-27854|-51742
+Passagem Velha|a|1480|-8833|-35180
+Passagem Velha - Sítio Sapé|a|1480|-8831|-35186
+Sítio Páscoa|l|941|-7211|-39462
+Recanto dos Pássaros|o|3700|-22730|-47861
+Recanto dos Pássaros|n|3784|-21292|-47453
+Pasto Limpo|l|2782|-20550|-43540
+Assentamento Passa Vinte|l|5198|-15629|-52694
+Passagem do Sargento|o|2044|-9881|-40643
+Passagem|o|2490|-20248|-44831
+Fazenda Passo Fundo|o|1865|-11861|-46245
+Passagem Funda|o|1865|-12194|-45056
+Passo Amarelo|o|4020|-25700|-49268
+Passagem Grande|o|501|-4747|-43771
+Passagem da Ema|o|501|-5082|-43508
+Pascoal|l|2198|-9805|-42060
+Pasto do Governo|o|3048|-17809|-41412
+Sítio Páscoa I|o|941|-7211|-39458
+Sítio Páscoa II|o|941|-7212|-39461
+Sítio Páscoa III|o|941|-7212|-39465
+Passagem do Juazeiro|a|1217|-6040|-35735
+Passo da Cruz|o|5024|-29698|-50990
+Passo dos Bois|o|3981|-24842|-50038
+Lagoa do Pastoreador 1|o|1900|-10424|-40282
+Lagoa do Pastoreador 2|o|1900|-10436|-40287
+Passagem do Sargento|o|1900|-9888|-40644
+Passagem Molhada|o|1883|-14184|-41621
+Passo dos Rodrigues|o|4611|-29865|-55871
+Passagem do Carro|o|830|-4223|-41691
+Passagem do Jatobá|o|2642|-15631|-44674
+Pastinho|o|1770|-11275|-37465
+Passagem|o|922|-2900|-40748
+Passagem II|o|922|-2924|-40746
+Passa Lição|o|1065|-3322|-39431
+Passa Lição I|o|1065|-3327|-39431
+Povoado Passeio|o|512|-4247|-44135
+Passagem|o|1325|-6858|-35403
+Passatempo|o|2851|-20415|-42999
+Sítio Passassunga|o|1567|-7810|-35492
+Balneário Passo do Julião|l|5016|-29492|-54228
+Fazenda Passagem de Areira|o|1892|-13899|-42327
+Sítio Passagem de Pedra|o|921|-7528|-38852
+Passagem do Moleque 1|o|1492|-8034|-36280
+Passagem do Moleque 2|o|1492|-8029|-36279
+Passa Tudo|o|686|-4282|-42226
+Pastorador|o|2060|-13990|-41860
+Passa Dois|o|4094|-25786|-49779
+Passagem Nova|o|899|-3078|-39683
+Passo dos Baios|o|5005|-31374|-52020
+Parque dos Pássaros|o|2938|-22260|-45666
+Passagem das Pedras|o|1023|-3461|-39109
+Passagem do Meio|o|1027|-5612|-39917
+Pastorinhas|o|2340|-20129|-44175
+Passo Real|l|4682|-31597|-53627
+Chácaras Passagem das Garças|o|3012|-20043|-44171
+Passagem da Areia|o|2125|-10412|-42515
+Nova Passagem|o|917|-4488|-38830
+Balneário Passo do Silvestre|o|4819|-29422|-56437
+Praia Passo do Silvestre|o|4819|-29229|-56280
+Passagem da Goiaba|o|2280|-16986|-41990
+Passaroto|o|1938|-13743|-45490
+Passo do Lajeado|o|4664|-30652|-53411
+Passagem da Moita|o|985|-4913|-37805
+Pasta Branca|o|985|-4824|-37848
+Pasta Branca I|o|985|-4830|-37852
+Pasta Branca II|o|985|-4833|-37849
+Pasta Branca III|o|985|-4812|-37843
+Pasta Branca IV|o|985|-4812|-37852
+Pasta Vermelha|o|985|-4838|-37851
+Pasta Vermelha I|o|985|-4842|-37860
+Passarinho|o|664|-3717|-45039
+Condomínio do Pastor / Fazenda da Mata|o|2433|-20119|-48288
+Passa Bem|o|467|-3582|-44786
+Passagem Funda|o|723|-3332|-41650
+Condomínio dos Pássaros|o|2946|-20113|-45293
+Fazenda Passagem|o|1934|-12174|-38859
+Passinho|o|5068|-29923|-51657
+Passo Fundo|o|5068|-29871|-51538
+Passo do Gil|o|5068|-29706|-51610
+Passagem das Pedras|o|1541|-8823|-37604
+Sítio Passo Firme|o|3563|-24011|-47029
+Pastorador|o|461|-3301|-44569
+Pasta|o|1633|-7948|-36053
+Passarinha|o|1060|-4877|-40481
+Passagem do Meio|o|1055|-5529|-39549
+Passarinho|o|1565|-9017|-40208
+Passagem Funda|o|615|-3426|-42629
+Recanto dos Pássaros|o|3688|-20611|-51154
+Recanto dos Pássaros|o|3385|-23505|-47747
+Passagem de Pedra|o|1975|-13306|-41334
+Passagem da Manga|o|2111|-12077|-42835
+Passa Bem|o|591|-4322|-44219
+Pastinho|o|2097|-13251|-39532
+Passagem|o|2738|-15155|-42839
+Passo do Ouro|o|3994|-25781|-49472
+Passa Sete|o|4136|-25520|-48799
+Pasmado|o|2620|-16584|-41649
+Recanto dos Pássaros|l|2549|-19293|-44083
+Nova Passagem|o|925|-4479|-38847
+Nova Passagem I|o|925|-4476|-38844
+Pasmado|o|925|-4401|-38953
+Passagem Grande|o|585|-2759|-42663
+Passagem do Lago|o|585|-2935|-42759
+Passa Quatro|o|3443|-23331|-49566
+Passagem da Gameleira|o|2219|-14878|-41507
+Passagem do Lemo|o|2191|-11715|-38598
+Passo Saint Clair|o|4608|-29540|-53310
+Passagem do Tó 1|o|1554|-8110|-36527
+Passagem do Tó 2|o|1554|-8082|-36483
+Passo da Pedra|o|4786|-28080|-54352
+Passagem de Pedra|o|2213|-11971|-40771
+Pastinho|o|1928|-12828|-39244
+Fazenda Passeio|o|1867|-11559|-39105
+Passeio|o|1867|-11559|-39106
+Lagoa do Pascoal|o|619|-4911|-44501
+Passagem|o|1942|-12302|-44317
+Pascoal|o|892|-4233|-38579
+Passa Tempo|o|2903|-18718|-43134
+Pastinho|o|1876|-12705|-41803
+Fazenda Passagem|o|1992|-12395|-39356
+Passo Salseiro|o|4655|-29521|-51390
+Fazenda Passagem|o|1841|-12844|-41318
+Passinhos|o|4073|-25022|-50820
+Passagem do Lajedo|o|2090|-12723|-41544
+Passagem|o|2894|-18352|-43146
+Passo dos Pires Esquerda|o|4922|-31654|-53445
+Passo da Limeira|o|4319|-27644|-49435
+Pastinho|o|2760|-15251|-41756
+Passagem de Areia|o|1481|-8651|-35792
+Passagem Funda|o|2996|-16430|-45615
+São Pascoal I|o|4433|-26263|-50710
+São Pascoal II|o|4433|-26267|-50711
+São Pascoal III|o|4433|-26258|-50716
+São Pascoal IV|o|4433|-26255|-50714
+Centro dos Pastores|o|549|-4564|-45027
+Balneário Passo do Angico|l|5056|-29512|-54273
+Passo Magnus|o|4557|-29221|-49879
+Passo da Laje|o|4646|-29157|-52658
+Fazenda Passagem de Pedra|o|1635|-8206|-39390
+Pascoal|o|2342|-17945|-44058
+Passagem do Castro|o|1366|-6951|-35394
+Passagem|o|2879|-15852|-43079
+Passagem Funda|o|2644|-16007|-44256
+Comunidade Passo da Felicidade|o|4576|-27121|-51087
+Passo Grande|o|4787|-29858|-50714
+Passa Quatro|o|4476|-26490|-50206
+Passa Cinco da Estação|o|2566|-21333|-43128
+Passa Cinco da Estação 2|o|2566|-21321|-43143
+Passa Três|o|3882|-22846|-46729
+Passagem Boa|o|2596|-19543|-44372
+Pasto Velho|o|3275|-23532|-47935
+Passo da Mangueira|o|4909|-29805|-52288
+Passo do Tatu|o|4343|-26282|-50518
+Passo Grande|o|5032|-30652|-51597
+Passagem Funda|o|650|-6459|-43418
+Fazenda Passa Mal|o|2269|-18785|-43460
+Passo da Areia|o|4851|-30359|-51482
+Passo da Laje|o|4804|-28634|-52421
+Morro dos Passarinhos|o|4741|-29335|-49855
+Passa Vinte Velho|o|2801|-22224|-44266

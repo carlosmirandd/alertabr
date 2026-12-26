@@ -1,0 +1,57 @@
+Caminho das Árvores|b|2162|-12982|-38459|13612
+Vila Camilópolis|b|3801|-23621|-46528|19228
+Caminho de Areia|b|2162|-12931|-38505|8906
+São Camilo|b|3560|-23176|-46865|11818
+Caminho Do Sol|b|1590|-9380|-40501|1945
+Caminho Novo|b|2304|-21210|-43760|2761
+Caminho da Praia|b|1757|-10914|-37029|2874
+Caminhos da Eulália|b|4648|-29142|-51549|1213
+Camifra|b|3989|-26403|-52348|429
+São Camilo|b|4573|-29119|-49657|318
+Caminho do Índio|b|3434|-23658|-46887|139
+Caminho Pequeno|b|4383|-26416|-49266|214
+Caminho do Mar|b|3416|-23851|-46437
+Camilo Prates|d|2321|-17041|-43763
+Camisão|d|5111|-20484|-55635
+São Camilo|d|4161|-24193|-53914
+Camirim|d|2088|-10883|-41593
+Camilos|d|1000|-3615|-40484
+Caminhoá|p|1943|-12694|-39134
+Lagoa da Camisa|q|1957|-12148|-38989
+Lagoa do Caminho|p|582|-5400|-43630
+Caminhos São José|n|3452|-20526|-47488
+Caminho Velho|p|632|-6511|-43821
+Caminho Velho|p|584|-6515|-43825
+Caminho Velho|p|581|-6512|-43827
+Camilo|p|511|-3738|-45013
+Caminho do Icatu|q|166|-2706|-49575
+Camicua|i|86|-8736|-67408
+Caminho Novo|q|486|-3845|-42769
+Caminho Novo|q|589|-3187|-45221
+São Camilo|n|904|-4447|-38658
+Camila|q|580|-2657|-44962
+Caminho da Serra|n|2634|-19503|-43888
+Camirim|q|2184|-10888|-41595
+Camiranga|q|180|-1805|-46276
+Camiranga|q|628|-2997|-44783
+Camiranga|q|482|-1798|-46306
+Camilo Torres|a|1784|-10859|-37591
+Caminho Novo|o|882|-5008|-42642
+Caminho Velho|o|2445|-20607|-43741
+Camiranga|o|2201|-11635|-38914
+Camiranga, Ba-233 Porteira e Lagoa Grande|o|2201|-11640|-38913
+Caminho para o Sítio|o|2177|-12433|-39304
+Fazenda Caminho Velho|o|2220|-11126|-38583
+Bairro dos Camilos|o|3847|-22656|-46528
+Caminho das Tropas|o|2340|-20237|-43996
+Caminho dos Emboabas|o|2352|-19790|-43662
+Caminho Velho|o|622|-3406|-42544
+Caminho de Jenipapo|o|1678|-9875|-36725
+Lagoa do Caminho|o|1650|-9330|-37918
+Caminho Velho de Baixo|o|584|-6520|-43822
+Caminho Novo|o|1808|-11079|-37764
+Caminho do Rio|o|1335|-6551|-35297
+Condomínio Caminho da Cachoeira Saldanha|o|2823|-19928|-45111
+Caminho Grande|o|503|-2232|-44910
+Caminho Pinhal|o|4391|-26986|-49861
+Caminho do Rio|o|1800|-10636|-37697

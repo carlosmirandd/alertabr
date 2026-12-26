@@ -1,0 +1,22 @@
+Marimbá|b|2315|-19921|-44278|5711
+Marimar|b|653|-5059|-42874|2268
+Marimari|p|169|-1138|-48367
+Bairro Marimbondo|p|3304|-22387|-47263
+Novo Marimbondo|p|1824|-10913|-38087
+Marimbondo|p|2158|-11476|-37906
+Marimbondo|p|610|-5394|-44573
+Marimbondo|p|2049|-13587|-40234
+Marimbondo|q|1898|-13982|-39222
+Marimbu|i|5280|-15464|-53948
+Marimari|i|145|3989|-60047
+Marimbondo|q|3090|-16798|-42339
+Marimbondo|q|1803|-10668|-36910
+Marimbondo|o|5370|-18034|-48544
+Marimbondo|o|3491|-21821|-48829
+Marimba|o|2220|-11186|-38859
+Marimbondos|o|2397|-20185|-44651
+Mariminteua|o|274|-804|-47327
+Marimbu|o|2212|-13598|-39198
+Marimba I|o|738|-5350|-42705
+Marimbi|o|2470|-20364|-44397
+Marimbondo|o|2884|-20221|-42892

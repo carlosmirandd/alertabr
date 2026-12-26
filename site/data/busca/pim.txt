@@ -1,0 +1,58 @@
+Pimentas|b|3479|-23457|-46418|168232
+Pimenteiras|b|3260|-22414|-42986|3464
+Nova Pimenta Bueno|b|15|-11686|-61160|5701
+Pimentel Marques|b|3185|-21126|-41681|4840
+Pimenta|b|941|-7240|-39417|1449
+Pimentas|b|2315|-19930|-44297|779
+Pimenteiras|b|1051|-4029|-40861|515
+Pimenteira|d|1990|-14569|-39441
+Pimentel|d|592|-3703|-45503
+Pimenta|d|2078|-15485|-39407
+Pimenta de São Serafim|d|2773|-17413|-43339
+Pimenta|p|882|-5004|-42699
+Pimenta 1|p|1613|-8537|-36341
+Pimenteiras|p|1903|-15754|-39208
+Vila Pimenta|p|483|-4171|-46465
+Vila Pimenta II|p|483|-4106|-46413
+Pimental|p|467|-3577|-44717
+Pimentel|p|2152|-10957|-38367
+Sítio Pimentas|p|1222|-6237|-35476
+Pimenta|p|655|-3810|-45594
+Povoado de Pimentel|q|2819|-19639|-44083
+Pimenteira|q|2134|-14527|-40577
+Pimantea|i|15|-11496|-60486
+Pimenteira|q|1898|-14015|-39249
+Fazenda Pimenteira|q|1931|-11806|-37608
+Pimenteiras|q|260|-1702|-46888
+Pimentinha|q|602|-2598|-45390
+Pimentas|q|2210|-13553|-42481
+Pimental|i|286|-4570|-56261
+Pimentel Barbosa|i|5285|-13319|-51677
+Pimenta|q|2779|-20490|-42219
+Pimenta|n|2305|-20202|-43083
+Fazenda Pimenteira Sede|u|918|-4559|-38062
+Fazenda Pimenteira Sede II|u|918|-4560|-38075
+Sítio Pimenteira|l|1051|-4028|-40897
+Pimenteira|u|509|-4288|-42994
+Pimenta|o|2851|-20415|-42999
+Pimenteira|o|919|-2959|-40272
+Pimenteiras|o|919|-2966|-40269
+Pimentas|o|2398|-18972|-46066
+Alto da Pimenta|o|1695|-9699|-36513
+Pimenteira|o|1758|-11167|-37611
+Pimenteira|o|2051|-13217|-39336
+Pimenteira|o|1049|-7164|-39887
+Pimenteira 1|o|1049|-7166|-39887
+Pimenteira 2|o|1049|-7166|-39884
+Pimenteira|o|1549|-7295|-37225
+Pimenteira|o|1719|-9467|-35558
+Pimentas|o|2373|-20812|-45386
+Pimentas|o|3951|-25232|-49029
+Bairro dos Pimentas|o|3826|-23228|-45291
+Pimenteira|o|2103|-13741|-39598
+Sítio Pimenta|o|1348|-6569|-35416
+Pimentas|o|2251|-21056|-45381
+Pimentinha|o|2251|-20923|-45394
+Fazenda Pimentas|o|1725|-9501|-36239
+Pimentas|o|2615|-19449|-43297
+Pimentas de Cima|o|2615|-19448|-43311

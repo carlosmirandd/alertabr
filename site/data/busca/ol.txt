@@ -1,0 +1,628 @@
+Olaria|b|3242|-22848|-43270|51222
+Jardim das Oliveiras|b|949|-3781|-38504|26351
+Olavo Bilac|b|3199|-22764|-43321|34543
+Olavo Oliveira|b|949|-3730|-38590|11153
+Olaria|b|1754|-10903|-37099|17677
+Olaria|b|4685|-29920|-51125|16264
+Olaria|b|2309|-19991|-44028|6599
+Olaria|b|3223|-22309|-42540|15160
+Olímpico|b|3812|-23629|-46560|15964
+Olho D'Água dos Cazuzinhas|b|1652|-9774|-36679|12991
+Olímpico|b|4102|-23324|-51225|8288
+Olarias|b|4186|-25110|-50143|9016
+Centro de Olinda|b|3221|-22817|-43412|9512
+Olhos d'Água|b|2309|-19985|-43960|3023
+Olhos D'Água|b|1957|-12270|-38961|4299
+Olho D'Água|b|1205|-5767|-35297|6140
+Vila Olavo Costa|b|2663|-21775|-43333|3599
+Jardim das Oliveiras|b|5306|-11827|-55506|4669
+Olaria|b|16|-8755|-63906|3193
+Vila Olinda|b|3434|-23646|-46803|4017
+Olímpica|b|4763|-29858|-51150|5102
+Olaria|b|4671|-30861|-51804|5231
+Olarias|b|882|-5042|-42838|2014
+Olaria|b|3173|-20333|-40300|1802
+Olarias|b|4837|-29438|-51987|2915
+Parque Oliveira Botelho|b|3191|-21761|-41312|1542
+Olenka|b|5203|-13649|-57901|3343
+Olímpico|b|138|2805|-60735|1487
+Olimar|b|1757|-10899|-37036|3409
+Olho D'Água do Pitaguari|b|994|-3920|-38621|1763
+Olaria|b|2626|-20065|-44547|2391
+Olímpico|b|19|-11712|-61770|2795
+Jardim dos Oliveiras|b|3434|-23633|-46819|1663
+Chácaras Oliveira|b|2600|-19428|-42573|1546
+Olaria|b|3833|-23769|-45410|1923
+Oliveira|b|4836|-28219|-51522|2694
+Olho D'água|b|633|-2551|-44054|1196
+Olaria|b|3125|-20670|-40512|1487
+Olaria|b|131|-3349|-64704|1640
+Olaria II|b|3049|-19549|-42638|1516
+Olarias|b|4046|-25416|-51503|1130
+Jardim das Oliveiras|b|1034|-4747|-40938|2289
+Olívio Zanotelli|b|3115|-19555|-40631|981
+Jardim Das Oliveiras|b|15|-11677|-61200|1479
+Olaria|b|2456|-19505|-42633|1031
+Olaria|b|4864|-29683|-51436|1180
+Olímpio Nunes|b|2805|-18940|-47010|1006
+Jardim das Oliveiras|b|5260|-14785|-57274|1851
+Oliverio Ramos de Vasconcelos|b|4959|-30263|-54917|1262
+Olhos D'Água|b|2245|-19155|-45457|1447
+Oliveira|b|4671|-30837|-51811|983
+De Olinda|b|80|-3581|-59128|907
+Olho D'água|b|946|-3871|-38420|692
+Jardim Oliveiras|b|5184|-9909|-56092|743
+Olaria|b|731|-10438|-45171|876
+Olaria|b|4229|-25777|-53315|1053
+Olho D’Água|b|829|-3919|-41716|768
+Alto da Olaria|b|713|-4816|-42179|472
+Jardim Oliveira|b|5262|-14665|-52361|534
+Jardim das Oliveiras|b|4589|-28924|-49671|580
+Olhos d'Água de Natal|b|4611|-29810|-55804|297
+Olaria|b|5048|-29799|-51875|402
+Vila Oliveira|b|2851|-20380|-42905|261
+Jardim Olinda|b|5291|-13463|-56717|428
+Olhos D'água|b|5201|-16031|-57656|215
+Olga Prates Corrêa|b|3048|-17885|-41517|166
+Jardim das Oliveiras|b|3162|-19005|-40535|274
+Olaria|b|3060|-18598|-48679|283
+Olavo Napoleão de Araújo|b|986|-7593|-39269|243
+Olaria Norte|b|189|-8243|-49260|198
+Olaria|b|4550|-27084|-53019|309
+Vila Oliveira|b|5016|-29620|-54184|231
+Olarias|b|20|-11911|-61780|294
+Jardim Das Oliveiras|b|20|-11908|-61768|172
+Olho d'Água de São Félix|b|851|-5929|-42117|81
+Oliva|d|4701|-29223|-50890
+Olivença|d|1990|-14918|-39021
+Olinda|d|3221|-22815|-43405
+Olho D'Água do Bezerril|d|920|-4859|-39836
+Olho d'Água dos Facundos|d|920|-4955|-39747
+Olhos d'Água do Oeste|d|2655|-17595|-45889
+Olho D'água|d|999|-7254|-38741
+Olho-d'Água da Bica|d|1059|-5388|-38014
+Olhos D'Água|d|5330|-16022|-48593
+Oliveiras|d|1060|-5063|-40292
+Olho d'Água de Dentro|d|1504|-8820|-36230
+Olímpio Campos|d|2971|-15823|-44016
+Oliveira Barros|d|3603|-24319|-47544
+Oldemburg|d|4494|-27139|-53125
+Olhos d'Água do Seco|d|1983|-12543|-42118
+Oleiro|d|1846|-12366|-39236
+Olho D'Água de Pedras|d|891|-7391|-39045
+Olegário Maciel|d|2840|-22322|-45582
+Olhos D'Água da Canastra|d|2478|-20435|-46731
+Olho D'Água do Serrão|d|1294|-6895|-35191
+Olhos D'Água do Bom Jesus|d|2439|-15363|-44443
+Olaria do Angico|d|5444|-19239|-50820
+Jardim das Oliveiras|n|3829|-23852|-46697
+Chácaras Oliveira|p|3067|-18946|-48381
+Olho d'Água dos Martins|p|539|-5336|-47595
+Olaria|p|3298|-21092|-50478
+Vila Olímpio|p|1990|-14660|-39152
+Olho d'Água|p|817|-2996|-41704
+Comunidade Olivença|p|57|-7632|-72641
+Vila Olho d'Água|p|223|-3210|-48973
+Olhos d'Água|p|2034|-10986|-40715
+Olaria|p|1900|-10443|-40434
+Olho d'Água do Bonifácio|p|1716|-9452|-36534
+Olhos d'Água|p|893|-2885|-39960
+Olho d'Água|p|476|-2929|-42955
+Olho d'Água do Bentos|p|476|-3107|-42767
+Olho d'Água Grande|p|830|-4290|-41639
+Olho d'Água do Piató|p|1076|-5518|-36922
+Oliveira dos Campinhos|p|2175|-12408|-38807
+Olho d'Água|p|662|-3103|-45272
+Olaria|n|3824|-23162|-45946
+Olho d'Água do Púlcaro|p|1492|-8033|-36213
+Sítio Olho d'Água Salgado 1|p|1396|-7407|-35910
+Olhos d'Água|p|2220|-11075|-38645
+Olhos d'Água de Antônio Francisco|p|2194|-12307|-42089
+Óleo|p|1735|-9313|-37158
+Olhos d'Água|p|2079|-12481|-38023
+Olho d'Água|p|958|-4195|-40935
+Olho d'Água Grande|p|509|-4328|-43050
+Óleo|p|2271|-22046|-46665
+Olho d'Água|p|1566|-8708|-36308
+Olaria|p|2780|-20554|-43646
+Olho d'Água Comprido|p|1004|-7261|-39093
+Olho d'Água do Meio|p|823|-4479|-41430
+Olhos d'Água|p|2854|-15696|-43014
+Olho d'Água|p|616|-3148|-44360
+Olhos d'Água|p|1653|-9482|-36005
+Olho d'Água|p|972|-4607|-40956
+Olhos d'Água|p|2158|-11458|-37955
+Olho d'Água|p|486|-3733|-42787
+Olhos d'Água do Fagundes|p|2088|-10926|-41274
+Olhos d'Água|p|2036|-10322|-40173
+Jardim Olinário|n|3560|-23146|-46861
+Olho d'Água dos Carneiros|p|592|-3702|-45434
+Olho d'Água|p|1619|-7422|-37272
+Olho d'Água do Nôga|p|582|-5862|-43486
+Olho d'Água do Manoel Luís|p|665|-4262|-45284
+Santa Olímpia|n|3700|-22615|-47745
+Oloana|p|5427|-17116|-49409
+Olho d'Água|p|570|-3537|-45376
+Olho d'Água|p|1043|-4259|-38774
+Olho d'Água do Constantino|p|1043|-4249|-38770
+Olho d'Água Comprido|p|1001|-7263|-39087
+Olho d'Água Comprido I|p|1001|-7264|-39087
+Olho d'Água|p|461|-3264|-44589
+Nova Olinda|p|457|-3815|-45809
+Sítio Olho d'Água 2|p|1695|-9793|-36481
+Olhos de Água|p|1998|-12208|-41442
+Olhos d'Água|p|1693|-9900|-36440
+Olho d'Água do Campo|p|1749|-9892|-36973
+Olho d'Água do Lima|p|1749|-9790|-36956
+Olho d'Água|p|914|-4255|-38645
+Olho d'Água|p|445|-6339|-47471
+Olho d'Água do Mandacaru|p|1678|-9944|-36630
+Olho d'Água do Meio|p|1678|-9893|-36706
+Sítio Olho d'Água dos Dadanhos|p|1678|-9858|-36619
+Olho d’Água|p|965|-4730|-37329
+Nova Olinda|p|586|-4449|-45403
+Sítio Olho d'Água do Luís Carlos|p|1747|-9662|-36426
+Olho d'Água|p|3080|-15586|-44041
+Olinda dos Aranhas|p|628|-3016|-44841
+Jardim Olimpia|n|3544|-23327|-45954
+Olho d'Água do Zé Branco|p|636|-4335|-44614
+Olho d'Água|p|927|-3838|-40668
+Olho d'Água de Góis|p|1516|-9073|-36427
+Nova Olinda|p|675|-6287|-42805
+Olho d'Água Seco|p|525|-5102|-44022
+Olho d'Água|p|5302|-15706|-55745
+Olhos d'Água dos Souza|p|1965|-9367|-38314
+Olho d'Água|p|511|-3810|-44710
+Olho d'Água|p|1335|-6598|-35280
+Olho d'Água|p|619|-4775|-44445
+Olhos d'Água de José Geraldo|p|1863|-11997|-42057
+Olho d'Água|p|2225|-11382|-42102
+Olho d'Água|i|1990|-15020|-39005
+Olho d'Água|p|2241|-12018|-44032
+Olho d'Água|p|491|-5511|-47226
+Olho d'Água|p|2208|-12682|-43965
+Olho d'Água dos Miranda|p|485|-4392|-44995
+Olho d'Água do Raposo|q|501|-5153|-43435
+Olho D'água|q|1834|-12134|-38437
+Olhos d'Água do Serafim|p|2108|-12771|-42055
+Olho d'Água do Coco|p|438|-5588|-47604
+Olho d'Água dos Pombos|p|1499|-8668|-36359
+Olho d'Água de Baixo|p|1670|-9661|-36539
+Olhos d'Água do Cruzeiro|p|1997|-13525|-40947
+Olhos d'Água|p|1910|-11616|-39810
+Olho d'Água|p|1188|-5489|-35510
+Olho d'Água Comprido|p|891|-7262|-39090
+Olho d'Água Comprido I|p|891|-7265|-39087
+Comunidade Olho d'Água|p|1102|-5286|-36805
+Olho d'Água|p|875|-4893|-41827
+Olho d'Água do Zé Codó|p|549|-4680|-45040
+Olhos d'Água|n|1784|-10782|-37685
+Olho d'Água II|p|682|-5887|-41105
+Olho d'Água|i|3105|-19852|-40186
+Nova Olinda|p|704|-5341|-41286
+Olho de Água|p|1368|-6995|-38309
+Sítio Olho D'Água|p|1109|-6121|-38454
+Olho d'Água|n|3587|-23308|-46580
+Olho d'Água / Cruzeiro|n|3587|-23311|-46588
+Olho d'Água / Nigéria|n|3587|-23307|-46586
+Olho d'Água|p|700|-4591|-42071
+Olho d'Água|q|593|-2311|-45082
+Olho d'Água Novo|p|1658|-9811|-37144
+Parque das Oliveiras|n|4979|-28256|-54336
+Olaria|q|2196|-10473|-40199
+Jardim das Oliveiras|i|5198|-15410|-52845
+Olho d'Água|i|533|-5885|-45891
+Olho d'Água Grande|p|775|-5163|-41732
+Olarias|p|862|-3786|-41914
+Olho d'Água das Pedras|q|830|-4417|-41786
+Olho D´água|q|2642|-15467|-44373
+Olho d’Águinha|i|1602|-8296|-38870
+Oleiro|q|541|-3284|-44338
+Olho d'Água|q|541|-3529|-44198
+Chácaras Santo Olívio|n|3409|-22612|-47224
+Olho d'Água Pequeno|p|1712|-10049|-36832
+Olho d'Água|q|1892|-13999|-42684
+Oliveiras I|n|3692|-23753|-47390
+Olho d'Água 2|q|662|-3154|-45220
+Olho D’água dos Costas|q|662|-3153|-45219
+Olhos d'Água|n|3586|-23441|-47272
+Oliveira|i|5175|-20939|-54979
+Olaria|n|2655|-17696|-46312
+Olhos d'Água do Basílio|q|2194|-12613|-41922
+Olho d'Água dos Gomes 2|q|621|-2803|-45067
+Olho d'Água dos Gomes|q|621|-2807|-45082
+Olho d'Água 2|p|1406|-7066|-36768
+Olho d'Água|q|2060|-13909|-41927
+Olhos D’água do Meio|q|2060|-13935|-41906
+Olho d'Água dos Pires|q|745|-3850|-42371
+Olho D'água|q|745|-3888|-42236
+Olho D’água dos Pretos|q|745|-3880|-42379
+Olho D'água|q|509|-4335|-43045
+Olho d'Água|q|608|-3019|-44196
+Olhos d'Água dos Negros|q|2040|-10146|-38298
+Olho d'Água|p|381|-6163|-47867
+Olho d'Água|i|460|-5308|-46709
+Nova Olinda|i|59|-9102|-70718
+Olho D´água da Lapa|q|5514|-14208|-46435
+Olho D'água|q|513|-1829|-44882
+Fazenda Olho da Agua da Caraiba|i|1528|-8677|-38169
+Olho d'Água|q|1641|-8797|-37207
+Olaria|q|1999|-12011|-38800
+Olho d'Água|q|536|-2636|-43989
+Olho d'Água do Julião|i|1631|-9143|-38143
+Olho d'Água do Julião 2|i|1631|-9143|-38151
+Olho d'Água do Julião 3|i|1631|-9133|-38144
+Olhos d'Água|n|1758|-11157|-37596
+Olho d'Água do Pedro Paulo|q|1749|-9962|-36872
+Olho d'Água da Cerca|n|1749|-9897|-36987
+Olho d'Água do Pedro Paulo 2|q|1749|-9963|-36878
+Povoado Olho D'Água|i|445|-6339|-47472
+Olho d'Água|n|4443|-28729|-49168
+Olho d'Água dos Gomes|q|580|-2804|-45087
+Vila dos Oleiros|n|140|2785|-60608
+Olga Benário|a|1162|-4980|-37389
+Olho d'Água|q|480|-2584|-44790
+Olaria|q|1650|-9246|-37920
+Olho d'Água Bodes|q|628|-2933|-44817
+Olho d'Água dos Bungas|q|628|-2953|-44880
+Olho D'água|q|628|-2930|-44810
+Olho Daguinha|i|1006|-4828|-40083
+Olho Daguinha 1|i|1006|-4830|-40074
+Olho Daguinha 2|i|1006|-4841|-40073
+Olho d'Água dos Canutos|i|1006|-4756|-40055
+Olho d'Água|q|562|-3693|-43238
+Olho d'Água do Badu|q|1977|-11503|-42210
+Olhos d'Água|q|1977|-11442|-42238
+Olho D'água|q|1977|-11500|-42215
+Olho d'Água|i|145|4117|-60464
+Olho D'água|q|2084|-10950|-40575
+Olho D'água|q|2181|-13744|-44030
+Comunidade Nova Olinda|i|113|-2831|-64703
+Chácara Oliveira Topado|o|5569|-15990|-48181
+Olho d'Água|i|404|-9443|-48158
+Olhos D’água Novo|q|1983|-12490|-42113
+Fazenda Olho d'Água|i|1572|-8292|-38607
+Olho d'Água|q|892|-4244|-38634
+Olho D´água|q|576|-2805|-45714
+Olho d'Água|q|1876|-12740|-41910
+Olhos de Aguinha|q|1876|-12754|-41629
+Olho D’água do Basílio|q|1876|-12700|-41839
+Olho d'Água 2|q|578|-2990|-45022
+Olho d'Água|q|578|-2989|-45023
+Olinda Nova|q|578|-3010|-45006
+Olhos d'Água 1|i|2972|-14853|-44369
+Olhos d'Água 2|i|2972|-14862|-44207
+Old City|n|3951|-25223|-49121
+Olho d'Água da Santa|i|1507|-8280|-38822
+Olho d'Água do Muniz|i|1507|-8455|-38754
+Olho d'Água do Muniz 2|i|1507|-8455|-38759
+Olho d'Água dos Padres|i|1507|-8278|-38830
+Fazenda Olho Dagua|i|1507|-8389|-38824
+Olho d'Água do Santo|i|1507|-8337|-38713
+Sítio Olho D'Água|i|1507|-8307|-38605
+Nova Olinda|q|498|-4588|-44382
+Olho d'Água|i|5132|-20863|-55201
+Oliveira|i|5132|-20843|-55188
+Nova Olinda|q|555|-4605|-44400
+Olaria|q|555|-4576|-44485
+Olho d'Água|q|647|-1899|-45069
+Olhos d'Água|q|1853|-12058|-38558
+Olhos d'Água|q|2312|-16897|-42492
+Olaria|n|4330|-28289|-49027
+Olaria|q|2172|-12010|-38811
+Olaria|i|4428|-26745|-52456
+Condomínio Olhos d'Água|n|2982|-20795|-46196
+Olho D'água|q|2274|-17661|-42262
+Olho d'Água|a|223|-2252|-48794
+Jardim das Oliveiras|n|3549|-23251|-45685
+Olho d'Água Grande|q|859|-6957|-41960
+Olho d'Água 1|a|153|-2328|-48771
+Jardim das Oliveira e Pontal do Juá|n|2633|-21335|-44636
+Olhos d'Água|o|3191|-21965|-41180
+Vila Oliva|o|4701|-29161|-50922
+Olho d'Água do Chapéu|l|1205|-5772|-35439
+Comunidade de Olhos d'Água|o|2743|-16893|-43896
+Olhos d'Água|o|2743|-16622|-43996
+Olho d'Água|a|723|-3370|-41562
+Assentamento Olho d'Água do Félix|o|1509|-8039|-36112
+Olho d'Água da Cana|o|1509|-8334|-35939
+Olho d'Água|o|2239|-15390|-40994
+Olho d'Água da Serra|o|2239|-14847|-41082
+Olho d'Água dos Monteiros|o|2239|-14958|-41078
+Olavo Bilac|a|175|-3199|-52476
+Olho d'Água Cercado|a|786|-3662|-42473
+Vila Nova Olinda|l|223|-2914|-49122
+Olga Benário / Lagoa Comprida|a|1726|-9497|-37738
+Olaria|o|2490|-20128|-45004
+Comunidade Olho d'Água|o|653|-5297|-43006
+Olhos d'Água|o|1834|-12246|-38409
+Olga Benário|a|1816|-10764|-36993
+Olho d'Água do Canto|a|765|-7581|-42890
+Olho d’Água|o|978|-3617|-39615
+Olho d’Água I|o|978|-3617|-39621
+Olhos-d'Água|o|5381|-18404|-47910
+Olhos d'Água|o|2120|-9497|-38337
+Oliveira Castro|o|2604|-19682|-43116
+Sítio das Oliveiras|o|2768|-19874|-44944
+Sítio Óleo|l|1804|-9947|-37613
+Sítio Olho d'Água Cercado 5|l|1556|-7855|-35629
+Olho d'Água do Inco|o|1969|-14134|-42855
+Olho d'Água dos Amarelos|o|1535|-8261|-35581
+Olinda|a|1095|-5194|-36090
+Olinda 2|a|1095|-5211|-36096
+Olhos d'Água de Cima|o|2034|-11308|-40576
+Nova Olinda|o|1041|-5223|-39357
+Sítio Olho d'Água|o|1483|-8280|-36382
+Olaria|l|140|2789|-60651
+Olho d'Água dos Félix|o|940|-5320|-40863
+Óleo Grande|o|4406|-26978|-48855
+Olaria|o|931|-4231|-38231
+Olhos d'Água|o|3981|-25020|-49792
+Fazenda Olho d'Água do Almeida 2|o|1900|-10596|-40904
+Olho d'Aguinha|o|1900|-10465|-40402
+Olho d'Água das Pombas|o|1900|-10121|-40600
+Olhos d'Água das Pombas|o|1900|-10121|-40601
+Oliveira|o|1900|-10166|-40314
+Fazenda Olaria|o|1929|-11567|-39209
+Fazenda Olho d'Água|o|1929|-11577|-39217
+Olhos d'Água|o|1929|-11574|-39214
+Olhos d'Água|o|2642|-15051|-44324
+Sítio Olho da Água|o|1289|-6944|-38478
+Sítio Olho d'Água 1|o|1485|-8266|-35785
+Sítio Olho d'Água 2|o|1485|-8272|-35788
+Olho d'Aguinha|o|1062|-5746|-40026
+Olho d’Água|o|966|-6498|-38658
+Olaria|o|1074|-3595|-41070
+Olaria I|o|1074|-3597|-41074
+Olaria II|o|1074|-3599|-41070
+Olaria III|o|1074|-3601|-41069
+Olaria IV|o|1074|-3602|-41067
+Povoado Olho d`Água|o|512|-4209|-44284
+Olho d'Água dos Coelhos|l|1965|-9201|-38381
+Olho d’Água|o|1052|-3582|-38921
+Fazenda Olho d'Água|o|2153|-10900|-38536
+Olho d'Água dos Costas|o|954|-3408|-41018
+Olho d'Água|o|659|-3089|-42311
+Olhos d'Água|l|2710|-19468|-45008
+Olhos d'Água|o|1860|-10807|-43358
+Olho D’água do Púlcaro 2|o|1492|-8023|-36219
+Olho D’água do Púlcaro 3|o|1492|-8029|-36219
+Sítio Olho d'Água Salgado|o|1396|-7406|-35907
+Sítio Olho d'Água Salgado 2|o|1396|-7414|-35914
+Olhos d'Água|o|1919|-12387|-38491
+Olho d'Água|o|2321|-17041|-43798
+Olho d'Água dos Moraes|o|621|-2830|-45031
+Olho D'Água Grande|o|1735|-9339|-37162
+Olho d'Água do Amaro|o|1735|-9414|-37324
+Olho d'Água|o|661|-3489|-43827
+Olhos d'Água|o|1795|-10213|-37456
+Olaria|o|2064|-13042|-42671
+Olho d'Água dos Barcelos|o|2064|-12958|-42596
+Olho d'Aguinha|o|971|-4383|-40722
+Olho d'Aguinha I|o|971|-4381|-40725
+Olho d'Aguinha II|o|971|-4386|-40724
+Olho d'Aguinha III|o|971|-4381|-40732
+Olho d'Água|o|971|-4238|-40715
+Olho d'Água I|o|971|-4237|-40713
+Olho d'Água das Palmeiras|o|745|-3831|-42095
+Olho d'Água Grande 2|o|509|-4335|-43046
+Olho d'Água|o|510|-5941|-44225
+Óleo|o|2319|-21054|-45512
+Oliveira Costa|o|2091|-18287|-39693
+Olho d’Água|o|1029|-3800|-39379
+Olaria|o|1951|-12327|-37927
+Sítio Olhos d'Água|o|1488|-7755|-35503
+Olho d'Água de Fora|o|1004|-7376|-39106
+Olho d'Água dos Paulinos|o|823|-4422|-41576
+Olho d'Água II|o|616|-3148|-44365
+Assentamento Olga Benário|o|460|-5674|-46411
+Olho d'Aguinha dos Freires|o|972|-4609|-40955
+Olho d'Água dos Barroso|o|972|-4570|-40902
+Olho d’Água dos Dalvões|o|972|-4480|-40840
+Olho d’Água dos Dalvões I|o|972|-4480|-40846
+Olho d'Água|o|1005|-5628|-39683
+Sítio Olho d'Água dos Vieiras|o|1005|-5815|-39647
+Olho d'Água|o|587|-4555|-44580
+Olho d'Água|o|1681|-9823|-36759
+Olho d'Água 1|o|1486|-7568|-40068
+Olho d'Água 2|o|1486|-7572|-40071
+Sítio Olho d'Água – Araúna|o|1486|-7706|-39825
+Povoado Olho d`Água|o|624|-5833|-44521
+Olhos d'Água|o|2088|-10945|-41332
+Olho d'Água|o|589|-3277|-45439
+Olho d'Água do Zé Codó|l|552|-4679|-45038
+Olivania|o|3103|-20563|-40672
+Olho d'Água|o|658|-2182|-45413
+Olhos d'Água|o|2021|-11281|-38217
+Olho d'Água Azevedo|o|793|-4069|-42751
+Olivença|o|793|-4279|-42639
+Olho d'Água|o|592|-3715|-45445
+Olho d'Água|o|582|-5829|-43293
+Olho d'Água de Cima|o|582|-5711|-43489
+Olho d'Água do Padre|o|1739|-9555|-37414
+Olho d'Água|o|488|-3791|-42985
+Olho d'Água 1|o|1641|-8811|-37406
+Olho D’água de Bengalas 1|o|1584|-7988|-35461
+Olho D’água de Bengalas 2|o|1584|-7988|-35466
+Olho D’água de Bengalas 3|o|1584|-7998|-35469
+Olho D’água de Bengalas 4|o|1584|-8001|-35469
+Olho d'Água de Figueira|o|1584|-7980|-35631
+Olaria|o|2142|-13483|-39388
+Sítio Olho d'Água 1|o|1592|-8133|-35437
+Sítio Olho d'Água 2|o|1592|-8125|-35435
+Sítio Olho d'Água 3|o|1592|-8128|-35433
+Olho d'Água|o|986|-7609|-39293
+Olho d'Água I|o|986|-7609|-39298
+Olho d'Água II|o|986|-7603|-39289
+Olho d'Água III|o|986|-7604|-39296
+Olho d'Água IV|o|986|-7601|-39298
+Olho d'Água V|o|986|-7601|-39289
+Sítio Olho d'Água|o|986|-7578|-39179
+Sítio Olho d'Água Cercado 1|o|1556|-7851|-35641
+Sítio Olho d'Água Cercado 2|o|1556|-7858|-35631
+Sítio Olho d'Água Cercado 3|o|1556|-7858|-35641
+Sítio Olho d'Água Cercado 4|o|1556|-7867|-35645
+Olho d'Água 1|o|1541|-8829|-37981
+Olho d'Água 2|o|1541|-8821|-37983
+Olho d'Água dos Cavalos I|o|1001|-7245|-39052
+Olho d'Água do Vital|o|1840|-14794|-41064
+Olaria|o|2450|-16677|-44412
+Oliveira do Norte (Borrachudo)|o|2450|-16397|-44370
+Nova Olinda I|o|200|-2346|-47132
+Olho d'Água do Veado|o|1633|-7934|-36066
+Comunidade Nova Olinda|o|118|-5504|-60409
+Olho d'Água|o|948|-3934|-40190
+Olhos d'Água|o|2082|-11321|-40546
+Olho d'Água do Luiz Carlos|o|1695|-9666|-36420
+Sítio Olho d'Água|o|1695|-9800|-36487
+Sítio Olho d'Água de Baixo|o|1695|-9674|-36532
+Olho d'Água 1|o|1504|-8828|-36207
+Olho d'Água 2|o|1504|-8822|-36188
+Olho d'Água 3|o|1504|-8834|-36190
+Olho d'Água 4|o|1504|-8842|-36256
+Povoado Santa Olga|o|4001|-23622|-53067
+Assentamento Olho d'Água|o|588|-2847|-45469
+Olho d'Água dos Marinhos|o|500|-1634|-46038
+Olaria|o|2397|-20308|-44692
+Olhos d'Água|o|2397|-20268|-44612
+Olhos d'Água de Angicos|o|2397|-20163|-44672
+Sítio Olho d'Água do Eusébio|o|990|-6472|-39639
+Olho d'Água|o|1693|-9896|-36424
+Sítio Olho d'água|o|910|-6964|-38990
+Olhos d'Água|o|2971|-15852|-43954
+Olheiros|o|1009|-3259|-39989
+Olheiros I|o|1009|-3272|-39984
+Olheiros de Cima|o|1009|-3269|-39980
+Sítio Olho d'Água|o|1587|-8466|-37002
+Olho d'Água|o|515|-4995|-44484
+Olho d'Água de Baixo|o|445|-6340|-47449
+Olho d'Água|o|1678|-9936|-36633
+Olho d'Água dos Dandanhas|o|1678|-9857|-36612
+Olho d’Água do Meio|o|1726|-9592|-37741
+Olho d’Água I|o|965|-4716|-37311
+Olho d’Água II|o|965|-4722|-37305
+Sítio Olho d'Água|o|935|-6674|-39141
+Olho d’Água Seco|o|1703|-9150|-37713
+Olaria|o|2116|-13529|-42181
+Olhos d'Água|o|1812|-10998|-37469
+Comunidade Nova Olinda|o|130|-5583|-64337
+Sítio Olho d'Água|o|1527|-7990|-37836
+Olho d'Água 1|o|1616|-8392|-35844
+Olho d'Água 2|o|1616|-8396|-35848
+Olhos d'Água|o|1941|-11500|-38179
+Olho d'Água do Taboado|o|1730|-10029|-36652
+Olho d'Água|o|1878|-12768|-42826
+Olhos d'Água|o|2127|-10664|-40287
+Olho d'Água do Mato|o|474|-6733|-42995
+Olho d'Água Grande|o|915|-7203|-38815
+Olho D'Água dos Freires|o|1747|-9607|-36503
+Olho d'Água do Luiz Carlos|o|1747|-9658|-36428
+Olho d'Água do Luís Carlos|o|1747|-9643|-36431
+Olho d'Água|o|1505|-8752|-36581
+Sítio Olho d'Aguinha|o|1301|-7443|-38497
+Olhos d'Água|o|2400|-20598|-44639
+Nova Olinda|o|581|-6341|-43934
+Olho d'Água|o|581|-6374|-43998
+Olhos d'Água|o|1808|-11129|-37786
+Olaria|o|2691|-19713|-45665
+Nova Olinda|o|979|-4511|-39034
+Povoado Olho d`Água Seco|o|636|-4425|-44585
+Olho d'Água I|o|927|-3840|-40673
+Olho d'Água - Venturosa|o|1643|-8561|-36852
+Sítio Olho d'Água|o|1643|-8550|-36850
+Olho d'Aguinha|o|1339|-7032|-36568
+Olho d’Água|o|1047|-7083|-40217
+Olho d'Água dos Barros|o|993|-4745|-39648
+Olho d'Água|o|1621|-7562|-35517
+Olho d'Água|o|1887|-12556|-39170
+Olho d'Água 1|o|1887|-12555|-39161
+Olho d'Água 2|o|1887|-12554|-39168
+Olhos d'Água 2|o|1887|-12559|-39157
+Olho d'Água|o|494|-3373|-45125
+Olho d'Água|o|2219|-15254|-41416
+Olhos d'Água|o|1782|-10554|-36843
+Olhos d'Água|o|1848|-11659|-38265
+Sítio Olho d'Água de Figueira|o|1518|-7991|-35637
+Olhos d'Água|o|2084|-10716|-40853
+Olho d'Água|o|1012|-7143|-39630
+Nova Olinda|o|113|-2831|-64703
+Fazenda Olho d'Água|o|2126|-14425|-42612
+Nova Olinda|o|550|-4062|-44961
+Olho d'Água|o|1455|-7204|-36985
+Olho d'Água 2|o|1455|-7205|-36996
+Sítio Olho d'Água do Padre|o|1442|-7514|-36850
+Olho d'Água do Cosmo|o|953|-4010|-40795
+Oliveira|o|2667|-17692|-41876
+Olhos d'Água|o|4875|-27282|-52709
+Olho d'Água|o|871|-5748|-42867
+Olhos d'Água|o|1813|-11338|-37625
+Olaria / Nova Itapeva|o|2623|-22781|-46216
+Olaria|o|3951|-25199|-49152
+Olho d'Água|o|814|-5853|-42901
+Fazenda Oliveira|o|1612|-8791|-35883
+Assentamento Olho d'Água|o|901|-4030|-39374
+Assentamento Olho d’Água I|o|901|-4036|-39373
+Olho d’Água|o|901|-3957|-39225
+Nova Olinda|o|936|-3115|-41184
+Olho d'Água 1|l|1406|-7075|-36780
+Óleo|o|2466|-20827|-45462
+Olhos d'Água|o|1799|-10463|-36692
+Olho-d`Água|o|452|-3084|-42301
+Olho d'Aguinha|o|2208|-12449|-44236
+Olaria|o|2349|-22322|-45790
+Olho d'Água do Nezinho|o|485|-4314|-45060
+Sítio Olho d'Água|o|1606|-7868|-38179
+Olaria|o|2517|-22464|-46029
+Oliveira|l|3746|-24611|-49069
+Olhos d'Água do Juazeiro|o|2108|-12952|-42098
+Olho d'Água I|o|905|-4797|-40829
+Olho d’Água|o|905|-4794|-40829
+Assentamento Olga Benário I|o|803|-5514|-42904
+Assentamento Olga Benário II|o|803|-5485|-42965
+Olheiros|o|1033|-4258|-40617
+Olheiros I|o|1033|-4253|-40624
+Olheiros II|o|1033|-4268|-40631
+Olhos d'Água|o|2760|-15362|-41757
+Olho d'Água|o|526|-5058|-44187
+Povoado Olho d`Água|o|516|-4159|-42985
+Fazenda Oliveira|o|1854|-15256|-39404
+Olho d'Água|o|1995|-11806|-42591
+Olaria|o|2286|-19962|-45153
+Olho D'Água do Negro|o|1699|-9256|-37361
+Olhos d'Água da Fazenda|o|875|-4850|-41822
+Olhos d'Água|o|3002|-20191|-45019
+Olho d’Água da Cruz|o|1668|-9478|-37344
+Fazenda Olaria 2|o|2112|-11984|-38681
+Fazenda Olho d'Água|o|2112|-12005|-38680
+Olaria 1|o|2112|-11983|-38669
+Olaria 2|o|2112|-11985|-38692
+Olhos d'Água|o|2112|-12033|-38692
+Olhos d'Água|o|3082|-15689|-43604
+Olho d'Água|o|1454|-6573|-35543
+Olaria|o|2048|-13534|-41610
+Olhos d'Água|o|2048|-13414|-41564
+Centro do Olimpio|o|560|-4635|-45760
+Sítio Olho d'Água|o|1580|-9041|-36348
+Olho d'Água|o|897|-6982|-39734
+Olhos d'Água|o|1797|-10081|-37021
+Sítio Olho d'Água|o|1292|-7952|-36814
+Olho d'Água|o|451|-4211|-43385
+Olho d'Água dos Órfãos|o|451|-4341|-43232
+Olho d'Água|o|766|-7967|-41200
+Fazenda Olho d'Água|o|479|-7035|-44282
+Oliveira Justino|o|2723|-18612|-41340
+Olho d'Água 1|o|1312|-6721|-35233
+Olho d'Água 2|o|1312|-6724|-35237
+Oliveiras|o|2651|-22080|-45341
+Olho d'Água|o|1348|-6557|-35416
+Olhos d'Água|o|2549|-19383|-44142
+Olho d'Água|o|874|-7498|-43854
+Assentamento Olho d'Água do Canto|o|747|-7643|-42866
+Olaria Providência|o|3709|-20940|-49931
+Olhos d'Água|o|2814|-20321|-45132
+Olaria da Fumaça|o|5440|-19366|-50984
+Olho d'Água|o|878|-7943|-42524
+Olaria|o|3462|-21269|-50176
+Assentamento Olho d'Água|o|838|-7653|-42720
+Olho d'Água Velho|o|888|-7534|-41543
+Olho d'Água|o|748|-7499|-41734

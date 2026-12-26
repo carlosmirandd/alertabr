@@ -1,0 +1,31 @@
+Cordovil|b|3242|-22820|-43294|34668
+Cordeiro|b|1596|-8050|-34927|37660
+Cordeiros|b|4436|-26886|-48702|49769
+Cordoeira|b|3223|-22290|-42528|5556
+Cordeiro de Minas|d|2389|-19546|-42367
+Cordilheira|d|4666|-30256|-52802
+Chácara dos Cordeiros|d|2311|-20481|-44119
+Cordeiro|d|4728|-30926|-51982
+Cordão|p|2040|-10173|-38278
+Cordoaria|q|1897|-12812|-38312
+Cordoaria|q|2057|-12841|-38329
+Jardim Cordeiro|n|1675|-9407|-38188
+Cordão de Sombra|a|1162|-5327|-37225
+Cordeiro de Deus|i|75|-3393|-68246
+Cordeiro|a|594|-3897|-45073
+Cordeiros|o|2321|-17389|-43270
+Cordeiros|o|3384|-24155|-48452
+Cordeiro Velho|o|1470|-8936|-37004
+Cordeiro|o|95|-6813|-70622
+Cordeiro|o|1934|-12173|-38744
+Comunidade do Cordeiro|o|97|-2081|-66340
+Vila Cordeiro|o|2344|-15672|-46786
+Sítio Cordeiro|o|1333|-6825|-35226
+Cordeiro|o|485|-4153|-44985
+Cordeiros|o|1832|-13413|-42114
+Cordeiro|o|2920|-19506|-43140
+Sítio Cordeiro 1|o|1448|-7179|-35241
+Sítio Cordeiro I|o|1448|-7179|-35241
+Cordeiro|o|1380|-6753|-36317
+Cordeiros|o|4307|-24686|-49403
+Cordeiro|o|782|-5459|-42720

@@ -1,0 +1,673 @@
+Bela Vista|b|3479|-23435|-46512|19248
+Belval|b|3331|-23514|-46901|30014
+Bela Vista|b|949|-3752|-38561|14648
+Bela Vista|b|4931|-30033|-51190|11819
+Belém Velho|b|4931|-30114|-51169|10893
+Bela Vista|b|882|-5134|-42771|12345
+Belém Novo|b|4931|-30209|-51175|9851
+Belvedere|b|2309|-19976|-43945|7825
+Bela Vista|b|3654|-23550|-46781|11248
+Vila Bela|b|4046|-25402|-51496|15444
+Jardim Bela Vista|b|3801|-23664|-46537|9125
+Bela Vista|b|4701|-29179|-51150|10415
+Parque Belém|b|3175|-22961|-44287|14504
+Bela Vista|b|1607|-7941|-36219|16057
+Bela Vista|b|4559|-27575|-48623|10472
+Vila Belmiro|b|3809|-23952|-46338|9049
+Bela Parnamirim|b|1110|-5925|-35289|10139
+Bela Vista|b|1648|-8107|-35298|10732
+Bela Vista|b|3048|-17842|-41508|10372
+Belmonte|b|3266|-22511|-44134|7761
+Nova Belém|b|3209|-22652|-43653|10884
+Bela Vista|b|138|2771|-60726|6045
+Belo Horizonte|b|1162|-5212|-37360|7183
+Bela Vista|b|1293|-7220|-35901|6040
+Bela Aurora|b|3113|-20352|-40367|5989
+Bela Vista|b|4377|-27078|-52631|6515
+Belém|b|3871|-23050|-45554|6131
+Bela Vista|b|653|-5084|-42884|7046
+Bela Vista|b|3223|-22298|-42538|6584
+Jardim Belvedere|b|3266|-22532|-44069|5605
+Belmonte|b|2309|-19847|-43902|2606
+Belo Horizonte|b|3209|-22677|-43587|7562
+Jardim Bela Vista|b|3166|-20115|-40311|3846
+Bela Vista|b|4406|-26898|-49002|7396
+Bela Vista|b|208|-4266|-55987|6038
+Bela Vista|b|3759|-22403|-47546|5190
+Bela Vista|b|1539|-7822|-34927|5895
+Bela Vista|b|1620|-8016|-35012|5812
+Bela Vista|b|158|-3206|-52249|5435
+Bela Vista|b|3174|-20304|-40348|3959
+Bela Vista|b|3113|-20368|-40372|3818
+Belo Horizonte|b|1377|-7020|-37284|5894
+Bela Vista|b|3105|-19832|-40271|5898
+Bela Vista|b|3125|-20639|-40512|5220
+Bela Vista|b|5219|-15582|-56067|2856
+Bela Vista|b|2802|-20714|-46593|5325
+Belas Artes|b|3519|-24187|-46809|5083
+Belo Horizonte|b|2802|-20732|-46603|4717
+Bela Vista|b|4753|-27645|-52257|4730
+Vila Bela|b|1622|-7995|-38324|4850
+Bela Vista|b|5079|-29755|-57099|4504
+Bela Vista|b|5307|-12545|-55734|4403
+Belo Horizonte|b|4130|-25278|-54086|5728
+Bela Vista|b|5122|-20470|-54594|2130
+Bela Vista|b|2600|-19508|-42546|3178
+Bela Marina|b|5219|-15634|-56070|2078
+Parque Bela Vista|b|3191|-21799|-41295|2157
+Praia de Belas|b|4931|-30051|-51231|1522
+Belvedere|b|4377|-27040|-52635|2580
+Bela Vista|b|1377|-7015|-37281|3628
+Bela Vista|b|3115|-19538|-40623|3255
+Residencial Vila Bela|b|5307|-12565|-55710|3069
+Bela Vista|b|924|-4344|-39308|3532
+Jardim Bela Vista|b|4367|-27405|-51217|4339
+Belvedere|b|3181|-22456|-43837|3118
+Belvedere|b|3166|-20103|-40340|1646
+Bela Vista|b|3475|-22792|-45197|2848
+Jardim Bela Vista|b|3393|-21129|-48958|2573
+Bello|b|4359|-26778|-50996|2949
+Bela Vista|b|913|-7329|-39301|2868
+Bela Vista|b|1474|-8370|-35457|4863
+Jardim Belmonte|b|3266|-22528|-44140|1839
+Bela Vista|b|3203|-22762|-42888|1921
+Bela Vista|b|5180|-20781|-51719|2228
+Bela Vista II|b|999|-7376|-38763|3238
+Bela Vista|b|501|-4872|-43334|2093
+Bela Vista|b|5259|-13821|-56093|2848
+Alto da Bela Vista|b|2967|-19303|-46048|3255
+Bela Vista|b|4515|-26271|-51075|3371
+Beleza|b|1025|-6201|-40688|3395
+Cidade Bela|b|5184|-9854|-56082|2683
+Belo Horizonte|b|3182|-22504|-44202|1836
+Belvedere|b|2456|-19513|-42637|2157
+Bela Vista|b|3888|-23443|-45103|2241
+Belo Horizonte|b|3266|-22491|-44121|1514
+Bela Vista|b|4762|-29659|-51188|2747
+Bela Vista|b|1953|-10518|-39025|2442
+Bela Vista|b|4626|-29383|-51954|3502
+Belo Horizonte|b|958|-4158|-40755|2743
+Bela Aliança|b|4528|-27192|-49584|2239
+Bela Vista|b|1628|-7828|-35761|2351
+Bela Vista|b|5275|-15237|-59324|2459
+Bela Vista|b|1522|-8359|-35240|2370
+Bela Vista|b|3077|-21552|-45453|1749
+Bela Vista|b|826|-7081|-41480|2025
+Bela Vista|b|5085|-29627|-52216|2176
+Bela Vitória|b|2309|-19857|-43890|630
+Bela Vista|b|3112|-20861|-41102|1491
+Bela Vista|b|59|-8159|-70347|2660
+Jardim Bela Vista|b|5307|-12539|-55742|1686
+Belchior Central|b|4406|-26852|-49034|1940
+Bela Vista|b|4506|-26834|-52983|2845
+Alto da Bela Vista|b|1465|-7912|-34896|1660
+Bela Vista|b|4768|-29212|-51359|1856
+Bela Vista|b|3252|-22828|-42096|1539
+Belveder|b|2626|-20075|-44588|1567
+Bela Vista|b|4974|-30897|-55496|1648
+Bela Vista|b|4864|-29690|-51469|1807
+Bela Vista|b|4161|-24271|-53838|2121
+Belvedere|b|4768|-29205|-51359|1679
+Bela Vista|b|2804|-18557|-46491|1245
+Bela Vista|b|1|-9879|-63029|1424
+Belvedere|b|4969|-29719|-52407|1295
+Bela Vista|b|2606|-20252|-43798|1766
+Bela Vista|b|4418|-27047|-49530|2491
+Nova Bela Vista|b|5116|-22094|-56530|2422
+Bela Vista|b|958|-4169|-40763|1851
+Bela Vista|b|177|-3781|-49564|1812
+Bela Vista|b|3049|-19587|-42639|1455
+Bela Vista|b|4168|-26239|-52696|1360
+Bela Vista|b|1330|-7294|-35608|2440
+Bela Vista|b|219|-1343|-48311|1182
+Jardim Bela Vista|b|3346|-23129|-46468|2076
+Bela Vista|b|4530|-26253|-49525|1685
+Bela Vista|b|921|-7500|-38992|1498
+Bela Vista|b|4467|-26769|-53165|1729
+Belchior Alto|b|4406|-26831|-49031|1246
+Bela Vista|b|3266|-22523|-44110|802
+Belo Horizonte|b|3263|-22246|-43709|1273
+Bela Vista|b|2630|-18958|-49452|1085
+Bela Vista|b|4663|-30125|-51964|1927
+Bela Vista|b|4603|-26953|-52522|1525
+Bela Vista|b|4902|-28286|-53508|1387
+Bela Vista|b|4601|-26889|-52387|1281
+Vila Bela Vista|b|3056|-21689|-45244|1129
+Bela Vista|b|1026|-4094|-39246|2281
+Bela Vista|b|896|-3583|-40545|2140
+Bela Vista|b|4355|-28291|-49154|1419
+Bela Vista|b|5194|-14464|-56836|2167
+Bela Vista|b|3185|-21130|-41683|1392
+Belizário|b|4978|-29199|-54879|1219
+Bela Vista|b|4563|-28332|-49182|1805
+Vila Bela|b|3393|-21119|-48967|849
+Bela Vista|b|4992|-29961|-51715|1533
+Bela Vista|b|232|-1903|-55505|1088
+Bela Vista|b|1824|-11173|-37998|1103
+Bela Vista|b|4401|-27023|-50931|1253
+Bela Vista|b|4883|-29595|-50895|1492
+Bela Vista|b|4780|-29270|-51521|1201
+Bela Vista|b|5318|-10011|-51108|1478
+Bela Vista|b|4991|-30358|-54325|995
+Bela Vista|b|4696|-29292|-51491|1163
+Bela Vista|b|4451|-27822|-50358|637
+Bela Floresta|b|14|-10725|-62256|998
+Belvedere|b|2558|-18842|-41932|506
+Belvedere|b|2804|-18602|-46492|591
+Jardim Bela Vista|b|3230|-22509|-44012|1080
+Bela Vista|b|2883|-20227|-42659|1365
+Bela Suíça|b|4102|-23335|-51164|332
+Bela Vista|b|5052|-29589|-50076|1354
+Vila Bela Vista|b|3870|-23335|-47852|559
+Bela Vista|b|933|-4653|-40205|1327
+Bela Vista|b|564|-5525|-43212|889
+Bela Vista I|b|999|-7385|-38765|745
+Vila Bela II|b|3056|-21697|-45238|620
+Bela Vista|b|987|-7698|-39015|1313
+Bela Vista|b|839|-7568|-45253|1403
+Jardim Belém|b|3393|-21137|-48984|490
+Bela Vista|b|2787|-20371|-45658|1221
+Bela Vista|b|3182|-22576|-44159|404
+Alto da Bela Vista|b|926|-4226|-39199|940
+Bairro Bela Vista|b|3870|-23333|-47819|452
+Bela Vista|b|4593|-28542|-49321|842
+Belo Vista|b|12|-9434|-61997|698
+Belvedere|b|4568|-26921|-53001|1019
+Bela Aliança|b|4548|-26210|-49349|488
+Bela Vista|b|53|-10936|-69554|1089
+Bela Vista|b|3677|-22754|-47165|434
+Bela Vista|b|4964|-29445|-51515|1111
+Bella Ville|b|303|41|-51135|245
+Bela Vista|b|5061|-29453|-49912|909
+Bela Vista|b|2371|-18719|-49201|924
+Belvedere|b|2850|-19231|-44984|625
+Bela Vista|b|3988|-23392|-52950|892
+Bela Vista|b|8|-11536|-61032|621
+Fazenda Bela Vista|b|3223|-22300|-42483|310
+Jardim Bela Vista|b|3532|-24107|-49318|518
+Bela Vista|b|10|-10856|-62796|478
+Alto Bela Vista|b|1584|-7981|-35593|590
+Bela Vista|b|4474|-27108|-53402|842
+Bela Vista|b|1053|-5275|-38269|1039
+Bela Vista|b|3525|-22432|-46834|411
+Bela Vista|b|46|-11767|-63029|737
+Alto da Bela Vista|b|4629|-30081|-51726|699
+Bela Vista|b|3989|-26409|-52367|686
+Jardim Bella Vista|b|4788|-29375|-50862|475
+Vila Bela III|b|3056|-21694|-45236|374
+Belo Horizonte|b|4364|-26187|-49254|692
+Bela Vista|b|4630|-29331|-53088|690
+Bela Vista|b|4925|-31446|-53098|592
+Belchior Baixo|b|4406|-26879|-49001|338
+Bela Vista|b|2470|-20399|-44342|851
+Bela vista|b|237|-3827|-50637|413
+Jardim Bela Vista|b|2287|-19587|-46927|289
+Bela Vista|b|4576|-27097|-51240|741
+Bela Vista|b|2737|-18873|-48871|525
+Bela Vista|b|5280|-15814|-54409|486
+Belo Horizonte|b|4314|-27270|-49701|786
+Conjunto Residencial Bela Vista|b|3936|-24382|-53528|393
+Bela Vista|b|5018|-30174|-53567|480
+Parque Bela Vista|b|2398|-18997|-46294|401
+Bela Vista|b|4442|-29000|-49753|566
+Bela Vista|b|4299|-26270|-51111|297
+Bela Vista|b|2398|-18997|-46299|368
+Bela Vista|b|4386|-26885|-53173|513
+Bel Recanto|b|4593|-28544|-49315|366
+Bela Vista|b|986|-7598|-39271|313
+Chácara Bela Vista|b|3203|-22708|-42803|144
+Jardim Bela Vista|b|4378|-28603|-49331|349
+Bela Vista|b|4779|-27378|-53399|273
+Bela Vista|b|2577|-19475|-46526|295
+Bela Vista|b|4535|-26977|-49994|424
+Bela Vista|b|4803|-28375|-51635|422
+Bela Vista|b|915|-7187|-38776|283
+Bela Vista|b|891|-7350|-39047|345
+Bela Vista|b|4494|-27064|-53156|296
+Bela Vista|b|4455|-28396|-49391|292
+Bela Vista|b|4440|-27439|-49548|227
+Bela Vista|b|4526|-27200|-49794|350
+Bela Vista|b|2456|-19521|-42636|132
+Belém|b|2309|-19913|-43901|42
+Lagoa Bela|b|4773|-29019|-51196|182
+Bela Vista|b|4944|-28744|-53102|365
+Bela Vista|b|2449|-21235|-45414|268
+Bela Vista|b|4730|-28628|-53630|136
+Jardim Bela Vista|b|5291|-13444|-56714|225
+Bela Vista|b|4594|-26890|-52165|342
+Bela Vista|b|5007|-28938|-51090|163
+Alto da Bela Vista|b|962|-4819|-38822|196
+Chácara Bela Vista|b|3609|-21485|-47012|97
+Alto da Bela Vista|b|1112|-6940|-36725|201
+Bela Vista|b|876|-7597|-40825|136
+Bela Vista|b|4380|-26990|-52598|166
+Bela Vista|b|4804|-28614|-52519|165
+Bela Vista|b|4606|-31862|-54170|128
+Belmiro|b|4579|-28819|-49863|116
+Belvedere|b|4880|-29211|-52029|124
+Bela Vista|b|3234|-22424|-44260|18
+Bela Vista|d|3829|-23561|-46656
+Belém|d|3829|-23541|-46595
+Jardim Belval|d|3331|-23513|-46899
+Bela Vista São-Carlense|d|3813|-22031|-47907
+Bela Vista|d|4910|-28179|-52540
+Bela Vista|d|941|-7179|-39387
+Belmonte|d|941|-7264|-39452
+Bela Vista|d|978|-3228|-39631
+Belvedere do Lago|b|3677|-22752|-47195
+Belisário|d|2750|-20926|-42459
+Bela Vista|d|1064|-3659|-40919
+Belém|d|1041|-5290|-39149
+Bela Vista|d|5080|-28410|-50862
+Belo Monte do Pará|d|231|-4557|-50324
+Bela Vista do Sul|d|4463|-26178|-49978
+Bela Flor|d|1919|-12401|-38463
+Alto Belo|d|2321|-16933|-43737
+Bela Vista|d|4367|-27253|-51241
+Bela Vista de Covas|d|2027
+Belém da Cachoeira|d|1888|-12555|-38942
+Bela Vista|d|5066|-27479|-53900
+Beltrão|d|2453|-18082|-44532
+Bela Vista|d|199|-7486|-49389
+Belo Monte|d|89|-6251|-64253
+Beluno|d|4989|-29432|-54973
+Bela Vista|d|929|-6727|-39523
+Bela Vista do Tapiracuí|d|4281|-23589|-52939
+Bela Vista do Piquiri|d|3965|-24684|-52883
+Belo Campo|d|1839|-11477|-41694
+Bela Vista|d|4045|-25158|-52698
+Bela Vista|d|5029|-29271|-52933
+Bela Alvorada|d|5160|-19242|-53162
+Bela Vista|d|4843|-27656|-51684
+Belo Horizonte|d|1091|-5685|-35900
+Bela Vista do Ivaí|d|4021|-23849|-52030
+Bela Vista do Fão|d|4853|-29197|-52232
+Vila Belo Jardim|p|66|-9970|-67736
+Alto Bela Vista|p|1865|-12167|-44860
+Bela Vista|p|1205|-5797|-35416
+Belo Horizonte|p|1205|-5781|-35393
+Vila Jardim Bela Vista|p|450|-4829|-47270
+Bela Vista|p|469|-4092|-44812
+Bela Vista|p|612|-3762|-45353
+Bela Vista|p|2201|-11703|-39096
+Sítio Belo Horizonte|p|961|-4073|-38397
+Vila Belenzinho|p|153|-1750|-48200
+Bela Vista|p|292|-1744|-46843
+Bela Vista|p|4114|-24517|-54216
+Belágua|p|659|-3006|-42451
+Bela Vista|p|1852|-11234|-39043
+Bela Forte|p|883|-4675|-42829
+Condomínio Bela Vista|n|2448|-19905|-44152
+Beldroega|p|1470|-9140|-37055
+Bela Vista|p|2107|-17823|-39795
+Bela Vista de São Francisco|p|3094|-21013|-42891
+Belo Cruzeiro|p|2091|-18010|-40053
+Sítio Bela Vista 1|p|1488|-7779|-35530
+Bela Vista|p|147|-1291|-61636
+Belém|p|656|-5757|-44617
+Belo Monte do Pontal|p|161|-3120|-51697
+Alto da Bela Vista|p|1781|-10946|-37402
+Bela Vista|p|483|-4353|-46710
+Alto da Bela Vista|p|2135|-12443|-38312
+Bela Vista|p|1743|-9949|-36610
+Belisca Pau|p|1743|-9887|-36558
+Belazinha|p|269|-1966|-47649
+Vila Belém|n|3700|-22637|-47694
+Belém|p|488|-3996|-43062
+Bela Vista|p|2106|-11388|-38475
+Bela Vista|p|1009|-3320|-40054
+Bela Vista|p|2110|-11506|-38454
+Belém (Petrobras)|p|965|-4708|-37494
+Belas Águas|p|563|-3064|-45030
+Bela Vista|p|1684|-10189|-36673
+Bela Sombra|p|2124|-12898|-41782
+Loteamento Bela Vista|n|1162|-5180|-37393
+Bela Vista|p|2866|-17891|-46324
+Bela Vista|p|1870|-15007|-41151
+Bela Vista|p|517|-4971|-44937
+Belém de Fátima|p|1955|-10602|-38167
+Bela Vista|p|244|-3885|-54378
+Bela Vista|n|3544|-23296|-46026
+Jardim Bela Vista|p|1389|-7136|-36050
+Chácaras Belo Horizonte|n|2490|-20185|-44804
+Belém dos Lajes|p|596|-4758|-44629
+Belo Monte II|p|293|-3128|-51699
+Bela Vista|p|2191|-11569|-38494
+Condomínio Bela Vista - Corumbá III|n|5457|-16448|-48034
+Bela Vista|p|1983|-12706|-42515
+Belém|p|1456|-7576|-37917
+Belo Oriente|p|1638|-7769|-35142
+Bela Vista|p|1830|-10580|-38066
+Fazenda Bela Vista|i|1990|-14964|-39111
+Belvedere|n|3314|-23078|-46566
+Belvedere - Panorama|n|3314|-23083|-46562
+Parque Bela Vista|n|3314|-23235|-46619
+Belém|p|468|-2814|-44065
+Beleza do Rio Verde|p|5119|-21168|-51977
+Bela Vista|p|2089|-15017|-42292
+Bela Vista|p|464|-3067|-45640
+Belo Prazeres|q|182|-2223|-49265
+Bela Sombra|p|1995|-11862|-42671
+Bela Vista|p|1102|-5242|-36798
+Bela Vista|p|2286|-19803|-45155
+Bela Vista|n|3870|-23342|-47781
+Bela Vista|q|508|-4618|-43924
+Belenzinho|q|508|-4731|-44156
+Bela Vista-Makira|i|102|-3196|-58828
+Bela Vista|p|2749|-22652|-46227
+Belo Alto|p|1904|-11908|-39198
+Bela Vista|p|4029|-24400|-53303
+Bela Vista|n|1543|-8419|-35073
+Bela Vista|p|459|-1606|-45997
+Chácara Bela Vista|n|3587|-23348|-46658
+Chácara Belverde|n|3587|-23352|-46587
+Parque Bela Vista|n|3587|-23238|-46614
+Residencial Belópolis|n|3587|-23364|-46614
+Bela Vista|p|3328|-24937|-48309
+Belém|p|725|-3550|-41429
+Belo Monte|q|593|-2330|-44948
+Nova Belém 2|i|475|-5649|-45505
+Loteamento Belo Sul|n|826|-7097|-41465
+Residencial Vila Bela|n|1483|-8338|-36384
+Bela União|n|4975|-27819|-54402
+Chácara Belvedere|n|3540|-23183|-47028
+Belém do Solimões|i|129|-4041|-69527
+Parque Bela Vista|n|3622|-22926|-47250
+Loteamento Bela Vista|n|1770|-11256|-37453
+Belo Horizonte|i|114|-3754|-57275
+Condomínio Belvedere|n|3687|-21289|-50127
+Assentamento Bela Vista|i|2012|-16949|-39753
+Bela Vista do Piató|q|1076|-5522|-37004
+Bela Vista|i|112|-7974|-62031
+Bela Vista|i|125|1415|-68605
+Bela Vista (Cué Cué/ Marabitanas)|i|125|904|-67051
+Belém do Rio Içana|i|125|1388|-68018
+Sítio Belém|i|125|89|-69666
+Bela Villa|l|5569|-15850|-48220
+Bela Vista do Jeju|n|276|-1477|-47645
+Parque Belbancy|n|3900|-23627|-47045
+Loteamento Cidade Bela|n|1207|-5976|-35247
+Bela Vista|i|108|-7756|-64883
+Bela Vista|p|2484|-20455|-43107
+Bela Vista|p|759|-6009|-42558
+Belém 2|q|621|-2789|-45053
+Belas Águas|q|621|-2820|-44972
+Belém|q|621|-2796|-45025
+Bela Vista|n|3214|-22862|-44000
+Bela Vista|n|1908|-10616|-39736
+Bela Vista do Tietê|n|3645|-21621|-49262
+Bela Vista|i|460|-5302|-46717
+Belo Monte|i|59|-8097|-70337
+Bela Vista do Oeste|n|4039|-24305|-54155
+Fazenda Bela Vista 1|q|1496|-8503|-39347
+Fazenda Bela Vista 2|q|1496|-8500|-39350
+Recanto Belo|n|3319|-20897|-49435
+Bela Vista|i|5207|-13622|-51786
+Belém|i|5207|-13739|-51952
+Bela Vista|q|1556|-7816|-35521
+Bela Vista do Tararazinho|i|107|-2463|-66475
+Bela Vista|p|4825|-28984|-52983
+Bela Vista|i|466|-4990|-46066
+Bela Vista|n|689|-3914|-42227
+Belo Monte / Korap Biatpu|i|210|-6435|-58198
+Belo Campo|n|2056|-11479|-41696
+Belém|i|1060|-4853|-40194
+Belo Horizonte 2|q|1749|-9965|-36847
+Belo Horizonte|q|1749|-9957|-36854
+Belontra|i|115|-1650|-57530
+Belo Vale (ou do Km 16)|a|216|-5330|-49240
+Bela Vista|i|130|-5776|-63327
+Belizarios|q|3037|-20029|-42065
+de Belterra|i|170|-2632|-54941
+Bela Aurora|q|180|-1771|-46327
+Bela Vista|q|628|-2969|-44789
+Belém|q|453|-2442|-44624
+Jardim Belo Horizonte|n|3917|-23887|-53894
+Bela Vista do Chibarro|a|3303|-21916|-48196
+Bela Vista|n|1231|-6231|-35128
+Belmonte|q|595|-3653|-44084
+Bela Vista|n|3667|-23374|-45727
+Bela Cor|q|5246|-15012|-59969
+Residencial Praia Bella|n|3359|-21101|-50168
+Belmonte|i|1006|-4815|-40123
+Nova Belém|i|544|-5547|-45619
+Bela Vista|n|1536|-9011|-36865
+Bela Vista|i|376|-11354|-49992
+Vila Belém|n|3366|-21802|-49585
+Bela Vista|q|494|-3390|-45158
+Bela Vista|i|79|-5498|-72071
+Bela Vista|i|5202|-14299|-53397
+Bela Vista|n|1030|-6041|-38468
+Bela Vista|n|3399|-22539|-47757
+Chácara Bela Vista - Targino|o|5569|-15669|-48120
+Chácara Belo Horizonte|o|5569|-15697|-47613
+Condomínio Residencial Bella Arte|o|5569|-15988|-48076
+Bela Vista do Caracol|n|286|-5016|-56186
+Belmonte|q|876|-7505|-40895
+Vila Bela Vista|n|3528|-23702|-49517
+Bela Vista|n|3109|-18553|-40223
+Bela Vista|n|895|-6567|-40132
+Bela Vista|i|62|-9154|-69826
+Bela Vista|n|4364|-26219|-49278
+Fazenda Belmonte|n|3178|-22303|-43166
+Bela Vista|q|3090|-16708|-42453
+Fazenda Bela Vista|q|458|-9060|-46172
+Bela Vista|i|76|-3667|-61504
+Bela Vista|i|60|-9305|-72057
+Belo Monte|i|60|-9502|-72131
+Belo Horizonte|n|3413|-20410|-47392
+Belvedere dos Cristais I|n|3413|-20454|-47416
+Belvedere dos Cristais II|n|3413|-20456|-47419
+Condomínio Praia Bela|n|5469|-15940|-51327
+Bela Vista|a|109|-3296|-60441
+Bela Vista|i|444|-9359|-48358
+Bela Aurora|q|482|-1799|-46308
+Beleza|q|503|-2173|-44867
+Condomínio Bela Vista I|n|2998|-22124|-45818
+Bela Vista|n|4152|-24516|-51952
+Loteamento Bella Vista|n|1222|-6285|-35495
+Loteamento Bela Vista|n|3429|-22439|-50203
+Belo Horizonte|q|598|-1980|-44674
+Bela Vista|n|1300|-7409|-36023
+Condomínio Belvedere|n|4105|-22662|-51631
+Bela Vista|a|2012|-16949|-39753
+Bela Vista|a|2175|-12585|-38769
+Belo Monte|a|1824|-10857|-38104
+Bela Vista|n|1823|-10218|-36883
+Vila Bela Vista|a|290|-3746|-53829
+Bela Vista|n|3604|-19966|-50187
+Bela Vista|o|3191|-22018|-41226
+Bela Conquista|a|2027|-10712|-39842
+Belém|a|564|-5249|-43289
+Bela Vista|a|985|-4906|-37661
+Bela Vista|o|3700|-22688|-47742
+Belo Monte|o|934|-3914|-38955
+Belo Monte I|o|934|-3917|-38952
+Condomínio Bela Vista|o|3452|-20553|-47497
+Sítio Bela Vista|o|3570|-22586|-47308
+Bela Vista|a|2620|-16654|-41630
+Bela Vista|a|180|-1680|-46561
+Bela Vista|a|4312|-26632|-52099
+Bela Vista|a|1777|-11442|-37568
+Fazenda Belém|o|2003|-14833|-39400
+Belvedere - Atibaia|o|3314|-23083|-46563
+Belém|o|501|-5093|-43342
+Bela Flor|a|2058|-12420|-41164
+Bela Manha|o|2214|-17510|-39644
+Belinda|o|3352|-22932|-48581
+Vila Bela Vista|l|3507|-23348|-47723
+Bela Vista|o|3915|-25282|-49270
+Residencial Belarmino|o|2763|-20058|-43818
+Fazenda Belo Horizonte|u|1664|-9804|-36340
+Bela Vista|o|2061|-12112|-46290
+Alto da Bela Vista|l|1584|-7981|-35540
+Bela Vista|o|995|-3993|-38738
+Bela Vista I|o|995|-3993|-38732
+Bela Vista II|o|995|-3990|-38738
+Fazenda Bela Vista|o|3657|-22975|-49820
+Bela Vista|l|786|-3696|-42322
+Bela Vista|o|3815|-21944|-46924
+Condomínio Bela Vista|o|2513|-19788|-44404
+Beltrão Rural|l|2453|-17968|-44546
+Belo Monte|o|1041|-5217|-39337
+Bela Porcina|o|2201|-11623|-38941
+Belém|l|965|-4715|-37533
+Fazenda Belém|u|965|-4761|-37476
+Sítio Bela Vista|o|2259|-21442|-46014
+Comunidade Bela Conquista|o|131|-3740|-64112
+Belém|o|940|-5058|-40581
+Comunidade Bela Vista I|o|156|-1577|-54943
+Comunidade Bela Vista II|o|156|-1580|-55026
+Bela Vista II|o|1916|-9349|-40797
+Sítio Bela Vista|o|1916|-8868|-41178
+Bela|o|1900|-10430|-41183
+Bela Estrela|o|533|-5481|-46210
+Comunidade Bela Vista|o|101|-3244|-60179
+Bela Vista|o|1770|-11171|-37370
+Sítio Bela Vista|o|1602|-7812|-39097
+Belo Alto|o|1062|-6179|-40451
+Sítio Belamarte|o|966|-6369|-38789
+Vila Residencial Belo Monte|u|293|-3118|-51739
+Bela Vista|o|613|-3901|-45632
+Beleza|o|921|-7459|-38929
+Comunidade Bela Vista|o|212|-2305|-55912
+Belos|o|1494|-8733|-37097
+Loteamento Bela Vista|o|5155|-23087|-54258
+Bela Fonte|o|883|-4520|-42838
+Beleza|o|999|-7298|-38669
+Nova Belém|o|3245|-21428|-41101
+Nova Belém 2|o|3245|-21399|-41125
+Sítio Belo Horizonte|o|894|-6105|-39682
+Beleza|a|678|-7249|-44179
+Bela Vista|o|2271|-22038|-46523
+Beloto|o|2271|-22101|-46564
+Belo Monte|o|510|-6092|-44162
+Belenzinho|o|3847|-22563|-46564
+Belizário|o|3847|-22566|-46503
+Belém|o|3847|-22554|-46573
+Bela Vista|o|3899|-21945|-46926
+Bela Joana|o|3246|-21717|-41735
+Belo Monte|o|1908|-10907|-39267
+Belmonte - Macambira|o|1488|-7771|-35646
+Belmonte - Varjão 1|o|1488|-7769|-35638
+Belmonte - Varjão 2|o|1488|-7764|-35638
+Belmonte 1|o|1488|-7769|-35642
+Belmonte 2|o|1488|-7773|-35648
+Belmonte 3|o|1488|-7767|-35634
+Sítio Bela Vista 2|o|1488|-7777|-35532
+Bello Monte|o|460|-5586|-46348
+Bela Vista|o|656|-5325|-44790
+Beleza de Baixo|o|2178|-12437|-44916
+Beleza de Cima|o|2178|-12441|-44906
+Bela Vista|o|919|-3001|-40267
+Belmonte|o|2561|-19073|-42827
+Belo Horizonte|o|3103|-20702|-40667
+Assentamento Bela Vista II|o|985|-4858|-37692
+Bela Moda|o|793|-4386|-42600
+Belisca Pau 2|o|1743|-9885|-36553
+Belisca Pau 3|o|1743|-9890|-36566
+Belém|o|943|-2947|-40216
+Belém I|o|943|-2932|-40214
+Belém II|o|943|-2942|-40216
+Belém III|o|943|-2931|-40220
+Bela Rosa|o|1381|-7321|-35177
+Bela Rosa 1|o|1381|-7346|-35150
+Sítio Bela Rosa|o|1381|-7351|-35165
+Bela Aurora|o|3100|-20869|-41614
+Condomínio Vila Bela|o|3381|-22904|-50416
+Bela Vista|o|829|-3921|-41658
+Belo Horizonte|o|2142|-13399|-39484
+Bela Vista|o|4050|-23855|-50233
+Belo Monte|l|3210|-21282|-42107
+Belchior|o|3563|-23972|-47108
+Bela Vista (Chácara Boa Vista)|o|2507|-21585|-45603
+Residencial Bela Vista|o|3699|-22983|-46347
+Bela Rosa 1|o|1647|-7701|-35336
+Bela Rosa 2|o|1647|-7696|-35339
+Sítio Bela Vista|o|1647|-7704|-35362
+Belénzinho|o|1796|-10461|-37183
+Comunidade Bela Vista|o|118|-5256|-60706
+Sítio Bela Vista|o|1695|-9732|-36468
+Chácaras Bela Vista|o|2397|-20107|-44840
+Bela Aurora|o|499|-7297|-47448
+Bela Vista|o|914|-4285|-38591
+Alto da Bela Vista|o|2030|-13696|-39132
+Bela Vista|o|580|-2769|-45075
+Belvedere|o|4593|-28497|-49413
+Bela Vista 1|o|2111|-12014|-43090
+Bela Vista 01|o|2796|-22497|-45781
+Bela Vista 02|o|2796|-22501|-45791
+Bela Vista|o|586|-4476|-45155
+Sítio Bela Vista|o|1038|-5822|-40746
+Belém|o|1753|-10337|-37132
+Belo Horizonte|o|1599|-8656|-35284
+Alto Bela Vista|o|4209|-25723|-53539
+Bela Vista|o|1885|-10570|-43852
+Condomínio Bela Vista|o|3924|-22960|-50241
+Assentamento Bela Vista|o|3145|-18210|-40246
+Belo Monte|o|1583|-8079|-39582
+Fazenda Bela Vista - Fazenda Campo Alegre|o|1583|-8098|-39551
+Bela Aliança|o|1858|-12017|-40234
+Comunidade Belfort|o|63|-9191|-72712
+Belo Monte|o|925|-4415|-38974
+Belo Monte I|o|925|-4441|-38962
+Bela Vista|o|2210|-13437|-42562
+Belo Horizonte|o|585|-2871|-42564
+Bela Vista|o|675|-6298|-42814
+Assentamento Belém|o|648|-6002|-46645
+Belmonte|o|523|-5419|-43958
+Bela Paisagem|o|3443|-23444|-49457
+Condomínio Bela Vista|o|2767|-21103|-46446
+Jardim Bela Vista|o|3696|-22817|-46555
+Belo Monte|o|113|-2741|-64555
+Bela Vista|o|3155|-21223|-41146
+Belo Monte|o|1791|-10057|-37458
+Sítio Belo Monte|o|1002|-5640|-39170
+Bela Vista|o|4113|-24529|-51611
+Belém|o|2205|-10344|-38085
+Vila Bela|o|537|-3703|-45216
+Loteamento Bela Vista|o|2264|-21307|-46086
+Belmonte|o|528|-5417|-43957
+Belo Horizonte|o|1843|-12034|-44837
+Bela Lagoa|o|2226|-10437|-41184
+Bela Vista|o|1895|-11017|-40224
+Assentamento Belém|o|491|-5553|-47209
+Belo Monte|o|627|-6231|-43094
+Sítio Belém|o|896|-3603|-40580
+Bela Vista|o|2108|-12860|-42147
+Fazenda Bela Vista|o|1960|-14777|-39723
+Bela Vista|o|1773|-10033|-37248
+Bela Vista|o|756|-9811|-45370
+Belchior|o|933|-4791|-40144
+Bela Vista|o|2816|-22230|-45470
+Belo Ramo|o|2816|-22249|-45423
+Bela Vista|o|603|-3333|-44002
+Belas Flores|o|983|-5704|-38489
+Beleza|o|2469|-22287|-45298
+Belágua|o|493|-2808|-44760
+Bela Vista|o|816|-10498|-44617
+Belém|o|891|-7357|-39095
+Belém II|o|891|-7355|-39095
+Fazenda Bela Vista|o|4301|-23233|-50801
+Bela Vista|o|3689|-23126|-47957
+Bela Mansão|o|2478|-20234|-47030
+Belo Monte|o|2248|-19063|-42591
+Belo Ar|o|835|-9536|-44640
+Belmonte|o|753|-7076|-41181
+Morro dos Belos|o|4912|-29546|-51790
+Sítio Beleza|o|987|-7659|-39028
+Condomínio Bela Vista|o|3950|-25493|-53426
+Bela Vista|o|1801|-11202|-37666
+Fazenda Bela Vista|o|3394|-21094|-49082
+Comunidade Belmiro|o|2953|-19509|-42028
+Chácaras Bela Vista|o|3406|-21316|-50299
+Bela Vista|o|2732|-20328|-43980
+Assentamento Belo Horizonte|o|729|-7958|-41691
+Belo Monte|o|813|-8672|-44298
+Alto Belo|o|825|-8189|-42106
+Belamento|o|825|-8046|-42071
+Bela Vista|o|2537|-19573|-44457
+Belo Centro|o|4893|-27548|-54631
+Belo Monte|o|706|-6754|-42512
+Bela Vista|o|2734|-18334|-44141
+Bela Vista|o|2277|-21012|-42193

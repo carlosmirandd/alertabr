@@ -1,0 +1,60 @@
+Lavras|b|3479|-23408|-46438|17759
+Lavapés|b|3353|-22947|-46546|6513
+Lavadouro de Areia|b|3871|-23027|-45576|3576
+Lavapés|b|5201|-16076|-57672|1473
+Vila Dos Lavradores|b|3352|-22871|-48448|1048
+Jardim Lavorato|b|3434|-23641|-46830|789
+Jardim Lavínia|b|3609|-21477|-47007|734
+Lavapés|b|3352|-22902|-48442|367
+Lavandeira|d|1798|-10855|-37229
+Lavras Novas|d|2782|-20475|-43519
+Lavouras|d|5188|-14904|-56651
+Lavrinha|d|4177|-23893|-50069
+Lavrinha de Jaguaraçu|d|2638|-19617|-42652
+Lavras|p|3238|-22667|-42581
+Lavras de Baixo|p|3847|-22546|-46512
+Lavajinha|p|465|-3029|-42088
+Lavadeira|p|624|-5758|-44408
+Lavrinha|p|2622|-20357|-44954
+Lavagem dos Patos|p|452|-3035|-42133
+Lavras|q|501|-5164|-43446
+Lavandeira|q|541|-3385|-44352
+Lavrinha|p|2653|-19285|-42714
+Lavrinha|q|3090|-16605|-42314
+Lavrinha|q|2457|-16614|-42186
+Lavras|q|2886|-20834|-43416
+Lavrinha de São Sebastião|n|5541|-14966|-49274
+Bairro de Lavras|o|3824|-22962|-46001
+Lavaginha|o|2743|-16410|-43905
+Chácaras Lavapés|o|2490|-20137|-44967
+Lavapés|o|2490|-20136|-44978
+Lavras|o|1865|-11858|-45324
+Lavras de Cima|l|3847|-22530|-46471
+Lavrinha|o|2304|-21269|-43791
+Lava|o|1778|-10710|-37359
+Lavagem|o|1585|-7860|-35159
+Lavras 2|o|3238|-22671|-42591
+Lavra|o|1860|-11101|-43197
+Fazenda Lavador|o|2220|-11136|-38577
+Lavras de Cima 2|o|3847|-22558|-46489
+Lavras do Meio|o|3847|-22562|-46494
+Lava Boca|o|465|-2943|-41962
+Lavras|o|3371|-24776|-48216
+Chácaras Lavrinha|o|2622|-20358|-44966
+Lavrama|u|3997|-26264|-51908
+Lavras|o|1810|-10543|-37365
+Lavras|o|3467|-24239|-48574
+Lavrinha|o|2847|-21739|-46067
+Lavarinto|o|951|-3717|-40789
+Lavarinto I|o|951|-3720|-40785
+Lavra|o|2617|-22281|-44829
+Lavra dos Caianas|o|2295|-18128|-41276
+Lava Pés|o|2760|-15170|-41775
+Lavrinha|o|2115|-12575|-41583
+Lavrinha|o|1832|-13413|-42050
+Lavandeira|o|549|-4394|-44884
+Lavras / Macaco|o|2531|-19150|-42847
+Lavrinha|o|2276|-19520|-42866
+Lavra do Urubu|o|2412|-17343|-41489
+Lavrinha|o|2708|-19610|-42649
+Lavrinha|o|2928|-20882|-45051

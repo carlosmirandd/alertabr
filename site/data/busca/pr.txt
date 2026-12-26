@@ -1,0 +1,61 @@
+Praça Seca|b|3242|-22900|-43352|63158
+Prefeito José Walter|b|949|-3836|-38548|53455
+Presidente Dutra|b|3479|-23427|-46433|44017
+Jardim Primavera|b|3199|-22689|-43266|40270
+Presidente Kennedy|b|949|-3731|-38570|22685
+Praia da Costa|b|3173|-20333|-40280|38352
+Prazeres|b|1552|-8197|-34975|32177
+Pratinha|b|169|-1365|-48477|22916
+Praia de Itaparica|b|3173|-20371|-40304|28676
+Presidente Roosevelt|b|3067|-18898|-48285|20198
+Prado|b|2309|-19925|-43963|12922
+Praia do Futuro II|b|949|-3762|-38445|12389
+Presidente Kennedy|b|1509|-8287|-36001|23043
+Parque Presidente Vargas|b|949|-3826|-38600|10906
+Prado|b|1696|-9670|-35750|14884
+Promorar|b|882|-5149|-42785|15281
+Vila da Prata|b|111|-3108|-60047|10635
+Praça da Bandeira|b|3242|-22911|-43213|7215
+Prado|b|1596|-8060|-34917|11412
+Progresso|b|2663|-21728|-43343|16191
+Presidente Altino|b|3654|-23528|-46768|13699
+Promissão|b|239|-2981|-47348|25910
+Praça 14 de Janeiro|b|111|-3122|-60013|8481
+Prados Verdes|b|3224|-22837|-43620|12063
+Progresso|b|4347|-26982|-49078|14704
+Praia do Canto|b|3174|-20299|-40293|15109
+Praia da Bandeira|b|3242|-22810|-43179|5153
+Providência|b|2309|-19855|-43925|6957
+Praia Grande|b|2162|-12873|-38476|5780
+Primavera|b|882|-5063|-42811|8230
+Vila Praiana|b|2057|-12901|-38314|12586
+Presidente Vargas|b|111|-3119|-60030|5287
+Primeiro de Março|b|5219|-15549|-56034|7973
+Presidente Médici|b|4377|-27093|-52604|10282
+Praia do Morro|b|3125|-20651|-40480|13083
+da Prata|b|3224|-22759|-43418|6933
+Praia das Gaivotas|b|3173|-20376|-40313|8219
+Presidente Médici|b|1293|-7253|-35912|8203
+Prado Velho|b|4005|-25454|-49253|4907
+Primavera|b|2239|-14850|-40770|8329
+Praia do Futuro I|b|949|-3740|-38456|4329
+Vila Progresso|b|3560|-23206|-46872|7302
+Pricumã|b|138|2810|-60697|7022
+Primavera|b|1652|-9765|-36660|9030
+Jardim Primavera|b|138|2827|-60736|6772
+Parque Prazeres|b|3191|-21745|-41300|6527
+Vila Príncipe de Gales|b|3801|-23662|-46552|5389
+Primavera|b|5316|-15696|-56142|7309
+Presidente|b|4102|-23314|-51180|5897
+Vila Primeiro de Maio|b|2309|-19862|-43931|3431
+Presidente Médice|b|3113|-20303|-40371|6528
+Praia Brava|b|4436|-26946|-48638|6790
+Praia de Iracema|b|949|-3721|-38516|3033
+Presidente Costa e Silva|b|1162|-5215|-37310|6315
+Profipo|b|4447|-26369|-48840|4606
+Vila Progresso|b|3801|-23680|-46501|4288
+Primeiro de Maio|b|3173|-20344|-40336|4933
+Princesa|b|3726|-24057|-46565|5510
+Professora Araceli Souto Maior|b|138|2789|-60726|4937
+Praia da Baleia|b|3166|-20174|-40191|4660
+Assentamento Pr de Julio|o|736|-5582|-42829

@@ -1,0 +1,366 @@
+Jacarepaguá|b|3242|-22944|-43426|217462
+Jacintinho|b|1696|-9642|-35719|73139
+Jacarezinho|b|3242|-22887|-43257|35458
+Jacarecanga|b|949|-3720|-38545|13063
+Jacaré|b|3242|-22893|-43257|8088
+Jacarecica|b|1696|-9599|-35696|9660
+Jacinta Andrade|b|882|-4985|-42813|9055
+Jacutinga|b|3217|-22772|-43417|10904
+Parque Jaçatuba|b|3801|-23650|-46517|5319
+Residencial Jacaraípe|b|3166|-20135|-40206|5653
+Jacy|b|5122|-20489|-54639|4303
+Jacaré|b|3222|-22926|-43041|4878
+Jaconé|b|3255|-22922|-42611|8807
+Jaçanaú|b|994|-3826|-38637|5689
+Conjunto Jacaraípe|b|3166|-20161|-40191|3867
+Parque Jacaraípe|b|3166|-20152|-40189|3549
+Jardim Jacarandas|b|5306|-11881|-55506|4566
+Jacuacanga|b|3175|-22997|-44240|4442
+Lagoa Jacaraípe|b|3166|-20129|-40209|2801
+São Jacó|b|5024|-29627|-50993|5480
+Jacaré|b|1283|-7033|-34853|5384
+Jaçanã|b|2003|-14820|-39287|3593
+São Jacinto|b|3048|-17853|-41493|3013
+Jacupemba|b|3105|-19587|-40194|3359
+Jardim Jaçanã|b|2003|-14811|-39286|1922
+Vila Jacob Biezus|b|4379|-27240|-51958|2486
+Parque Jacinta|b|882|-5170|-42765|1056
+Jacuhy|b|3166|-20222|-40327|1058
+Jacarezinho|b|102|-3104|-58448|1472
+Alto Jacu|b|3203|-22690|-42812|901
+Jacinto|b|4977|-33524|-53355|1134
+São Jacó|b|4805|-28633|-53097|1133
+Jacomildes Barreto|b|1758|-11137|-37610|1068
+Jacareacanga|b|119|-2651|-56751|507
+Residencial Nova Jacuí|b|4962|-29087|-53225|899
+Vila Jacinto das Neves|b|2456|-19519|-42613|392
+Jacarandá|b|2883|-20220|-42644|666
+Jacarezinho|b|4747|-29203|-51914|473
+Jaciandi|b|4902|-28260|-53497|227
+Jacobsen|b|4459|-27149|-49540|234
+Jaçanã|d|3829|-23467|-46583
+Vila Jacuí|d|3829|-23500|-46452
+Jaci Paraná|d|16|-9254|-64404
+Jardim Jacira|d|3521|-23750|-46794
+Jacutinga|d|4032|-26059|-53275
+Jacaúna|d|902|-3943|-38294
+Jacarecoara|d|931|-4101|-38154
+Jacampari|d|920|-4784|-39921
+Jaciaba|d|4197|-24841|-51297
+Jacaré|d|3362|-23249|-47054
+Jaciporã|d|3426|-21597|-51584
+Jacuípe|d|2189|-12488|-38627
+Jacurici da Leste|d|2027
+Jacutinga|d|4074|-24247|-51562
+Jacumã|d|1303|-7285|-34805
+Jacynópolis|d|23|-10273|-64288
+Jaciguá|d|3168|-20703|-41017
+Jacuruna|d|2037|-13038|-38846
+Jacu|d|1554|-8070|-36561
+Jacutinga|d|4237|-25733|-53467
+Jacaré|d|2628|-16468|-41991
+Jacarandira|d|2875|-20759|-44417
+São Jacinto|d|3165|-19721|-40610
+Jacu|d|2218|-12331|-38608
+Jacareí|d|5145|-23807|-54526
+Jacuba|d|3306|-22050|-49037
+Jacilândia|d|5442|-15608|-50934
+Jacu das Piranhas|d|2551|-14904|-43111
+Jacamim|p|635|-2700|-44380
+Alto do Jaceguava|n|3829|-23782|-46753
+Jaceguava|n|3829|-23776|-46735
+Jaceruba|p|3224|-22602|-43566
+Jacarezinho|p|1509|-8267|-35910
+Jacaré Grande|p|1509|-8014|-36005
+Jacurutu Jiquiri|p|501|-4991|-43387
+Jacarequara|p|184|-1087|-47063
+Jacaré|p|1883|-14109|-41599
+Jacaré|p|1578|-8076|-40218
+Jacarecapa|p|225|-2196|-54373
+São Jacinto|p|189|-8334|-49643
+Jacarandá|n|2448|-19850|-44117
+Jacunicaua II|p|611|-2545|-45581
+Jacaré da Vermelha|p|745|-3724|-42102
+Jaciobá|p|1681|-9772|-36895
+Jacurici|p|2027|-10850|-39718
+Jacaré|p|589|-3324|-45294
+Jacaré|p|665|-4064|-45405
+Jacaranda II|p|723|-3515|-41430
+Jacupiranguinha|p|3371|-24777|-48203
+Jacurici da Ponte|p|2143|-10918|-39619
+Jacurutu|i|934|-3670|-38777
+Jacó Felix|p|1001|-7287|-38984
+Jaca|i|264|-3035|-55229
+Jacaré|i|264|-3062|-55224
+Jacamin|n|264|-2573|-54639
+Jacaré 2|p|1695|-9783|-36515
+Jacunicaua I|p|614|-2487|-45602
+Jacaré|p|1683|-9559|-36659
+Jacarezinho|p|1717|-9788|-37342
+Jaciobá|p|1749|-9772|-36899
+Jacy|p|559|-2110|-46075
+Jacu|p|2100|-10831|-39470
+Jacaré|p|1583|-8264|-39846
+Residencial Jacy|n|3285|-22697|-47382
+Jacaré|p|2210|-13639|-42461
+Jacarezinho|p|544|-5297|-45607
+Jacaré|p|544|-5291|-45594
+Jacaré|p|836|-6494|-42509
+Jacuí|p|4947|-29934|-53138
+Jacutinga|n|3298|-21301|-50570
+Jacaré|p|1831|-11729|-38739
+Jacaré|p|772|-3615|-42066
+Jacaré|p|1246|-6934|-35501
+Jacaremanha|p|188|-945|-48227
+Jacaré|p|1384|-7303|-35303
+Jacaré|p|1973|-14307|-42290
+Jacu|p|834|-8447|-41335
+Residencial Jacarandá|n|3340|-21314|-50372
+Jacinto Leça|n|3587|-23373|-46604
+Jacoquinha|p|1786|-10616|-37616
+Jacunday|q|223|-1835|-48479
+Jacumirim dos Segundos|p|1222|-6261|-35538
+Jacu I|i|475|-5731|-45229
+Jacarequara|q|259|-1493|-48142
+Jacobina|p|722|-3391|-41875
+Jacarezinho|n|2641|-15724|-43310
+Jacararezinho 1|q|2641|-15741|-43308
+Jacaré Grande|q|2641|-15461|-43288
+Comunidade Jacitara|i|93|-4202|-63101
+Jacarequara|p|1402|-7124|-35283
+Jacarequara 2|q|153|-1542|-48302
+Jacarequara 3|q|153|-1550|-48301
+Jacarequara 1|q|153|-1517|-48297
+Jacarequara|q|153|-1562|-48303
+Jacaré|q|541|-3377|-44349
+Jacamim|n|185|-2261|-47336
+Jacilândia|p|323|-6847|-48518
+Jacuí|i|112|-8098|-61858
+Jacaré Banco|i|125|401|-69223
+Jacaré Branquinho|i|125|390|-69229
+Povoado Jacaré|i|125|1047|-69413
+Jacunday|q|166|-2806|-49668
+Jacaúna|n|920|-5140|-39719
+Jacamim|i|108|-7422|-64854
+Jacaré|q|872|-9263|-42801
+Jacare Y|i|460|-5060|-46178
+Jacu|i|460|-4919|-46031
+Sítio Jacu|p|1118|-6071|-38039
+Jacaré|i|87|-3938|-58925
+Jacundá|i|87|-4553|-59192
+Jacunã|n|2036|-10232|-40099
+Jacaré|i|5282|-12007|-53399
+Lagoa do Jacaré|q|2117|-12798|-43234
+Jacó Pataxó|i|3116|-18409|-39699
+Jacareí|q|570|-3428|-45130
+Jacareí|i|466|-5070|-46183
+Jacareacanga 1|i|210|-8966|-57143
+Jacareacanga 2|i|210|-8766|-57430
+Jacaré Velho|i|210|-6237|-57705
+Jacareí dos Pretos|q|536|-2788|-44034
+Jacaré|q|497|-3549|-44370
+Jacu Cangurito|q|1931|-11953|-37695
+Jacarezinho|n|1683|-9546|-36652
+Jacaré|i|137|2891|-63638
+Jacaré|i|445|-6368|-47528
+Jacuica|q|563|-3025|-45126
+Jacareci|n|1896|-15323|-39597
+Jacaré|i|260|-1827|-46976
+Jacarequara|q|260|-1605|-46977
+Jacaperí Perpétua|i|132|-2630|-67383
+Jacaretiua|q|480|-2337|-44725
+Jacu|q|584|-6626|-44147
+Jacarequara|q|235|-1544|-47108
+Jacaré|q|1958|-10740|-40126
+Jacaré|q|453|-2545|-44633
+Jacaré|i|5215|-13414|-60030
+Nova Jacaré Central|i|5215|-13425|-60037
+Jacobina|i|63|-9468|-72560
+Jacinto|i|1006|-4889|-40077
+Jacarezinho 2|q|631|-4870|-43784
+Jacarezinho|q|631|-4861|-43804
+Jacarezinho|i|145|3798|-59735
+Jacu|i|5202|-14262|-53286
+Jacutinga|n|3476|-23415|-48193
+Jacu 2|q|1727|-9336|-37426
+Jacu 4|q|1727|-9337|-37458
+Jacu 5|q|1727|-9343|-37454
+Jacu|q|1727|-9340|-37436
+Jacu 3|q|1727|-9337|-37484
+Jacaré|i|1507|-8283|-38757
+Jacaré de Cima|q|5252|-15551|-56787
+Jacaré|i|106|-3504|-66113
+Jacarequara|q|205|-1536|-48101
+Jacarezinho|q|2817|-15560|-44342
+Jacarequara|q|502|-2000|-44577
+Jacuí|q|4962|-29095|-53224
+Jacobina|i|60|-9538|-72307
+Jacaré de Cesar|i|1354|-6732|-34989
+Jacaré de Cezar|i|1354|-6722|-34967
+Jacaré de São Domingos|i|1354|-6749|-35053
+do Jacu|q|2538|-17114|-42388
+Loteamento Jacema|n|3779|-20009|-50796
+Jacutinga|q|2541|-18004|-42055
+Jacutinga I|q|2541|-18030|-42034
+Jacutinga Ii|q|2541|-18040|-42017
+Jacu / São José|a|476|-2988|-42974
+Centro de Jacu|o|882|-4890|-42776
+Jacarandá|n|3268|-21298|-49637
+Jaceruba 2|o|3224|-22609|-43587
+Jacutinga|o|2663|-21887|-43572
+Jacaré Valente|a|5216|-10536|-51866
+Fazenda Jacu|o|1293|-7279|-35816
+Jacaré|a|723|-3491|-41454
+Jacarandá|a|2171|-13212|-43778
+Jacu|a|562|-3588|-43162
+Fazenda Jacaju|u|918|-4591|-38187
+Jacaré Fonte Nova - Coqueiro|a|1791|-10040|-37668
+Jacu|o|3112|-20720|-41342
+Fazenda Jacaraúna|o|1416|-6980|-35017
+Alto São Jacinto|o|3048|-17822|-41481
+Jacaré|o|978|-3128|-39513
+Jacaré I|o|978|-3131|-39525
+Jacó|o|2304|-21195|-43832
+Condomínio Jacutinga|o|3963|-23222|-51202
+Jacubinha|o|2626|-20214|-44567
+Jacaré|l|1695|-9767|-36520
+Jacobina|a|1658|-9896|-37140
+Jacobina 2|a|1658|-9870|-37127
+Jacobina 3|a|1658|-9895|-37142
+Jacobina 4|a|1658|-9861|-37109
+Jacarandá|o|3170|-20454|-40477
+Jacuba|o|5466|-17887|-53002
+Vila Jaco|o|533|-5615|-45769
+Jacaquá|o|4611|-29722|-55131
+Povoado do Jacaré|o|1578|-8079|-40216
+Jacaré|l|525|-5207|-44187
+Jacaré|o|1994|-11992|-39831
+Jacundá|o|3238|-22777|-42471
+Jacarequara|o|1052|-3560|-38936
+Chácaras Jacaré|o|2669|-20015|-45460
+Jacutinga|o|2365|-20828|-45315
+Jacaré|o|1824|-11016|-38063
+Jacaré I|o|1824|-11016|-38062
+Jacaúna I|o|920|-5146|-39712
+Jacu|o|1852|-11307|-38922
+Jacu|o|883|-4669|-42927
+Jacuípe de Baixo|o|2079|-12569|-38256
+Jacaré|o|774|-4582|-42494
+Jacaré|o|1821|-10813|-37888
+Jacaré|o|5057|-29317|-49841
+Jacaranda|o|2189|-12568|-38493
+Jacuipinho|o|2189|-12549|-38528
+Jacaré|o|2185|-12381|-38940
+Jacarandá|o|510|-6300|-44041
+Jacaré|o|4220|-24930|-49488
+Jacaré 1|o|1614|-8308|-36172
+Jacaré 2|o|1614|-8305|-36173
+Jacaré da Volta|o|1614|-8309|-36184
+Sítio Jacu|o|1005|-5813|-39781
+Jacinópolis|o|5435|-16366|-51112
+Jacuba|o|5435|-16498|-51185
+Jacu de Baixo|o|2125|-9684|-43466
+Jacu de Cima|o|2125|-9672|-43464
+Jaciobá 2|o|1681|-9764|-36893
+Jacaré|o|2088|-10907|-41564
+Jacaré|o|2178|-12714|-44867
+Jacu|o|660|-3060|-43254
+Jacu|o|1392|-6739|-37744
+Vila Jacutinga|o|483|-4131|-46591
+Jacutinga|o|2561|-18767|-42833
+Jacarandá|o|564|-5373|-43313
+Jacarandá|o|2426|-20406|-44785
+Jacobina|o|785|-3145|-41457
+Jacarandá|o|723|-3523|-41416
+Jacaré|o|1804|-9694|-37648
+Jaci|o|1014|-5571|-40874
+Da Jacubá|o|3563|-23953|-46984
+Jacuri da Ponte Dois|o|2143|-10914|-39609
+Jacamim|o|652|-4056|-43890
+Jacuba|o|1980|-13912|-39383
+Jacaré|o|2980|-21569|-43076
+Jacaré 3|o|1695|-9777|-36519
+Jacarandá|o|2397|-20124|-44711
+Jacobina|o|963|-3943|-40850
+Jacobina I|o|963|-3941|-40851
+Jacu|o|1931|-11906|-37678
+Jacaré|o|2971|-15943|-43807
+Jacutinga|o|3998|-26017|-52499
+Jaciobá 2|o|1749|-9760|-36893
+Jacu 1|o|1646|-7850|-35937
+Jacu 2|o|1646|-7853|-35938
+Jacu 3|o|1646|-7845|-35920
+Jacu 4|o|1646|-7849|-35919
+Jacozinho|o|2149|-11733|-44951
+Jacuba|o|3396|-23085|-49197
+Jacareci Taquari|o|1896|-15347|-39613
+Jacaré|o|861|-8393|-42225
+Jacaranda|o|1974|-14808|-39589
+Fazenda Jacaranda|o|2030|-13817|-39295
+Fazenda Jacare|o|2209|-14130|-41302
+Jacaré|o|2051|-13232|-39227
+Jacuba|o|2622|-20487|-45115
+Jacarezinho|o|1967|-12580|-39143
+Jacurutu|o|2111|-12231|-42946
+Jacintos|o|2796|-22567|-45877
+Jacutinga|o|3168|-20604|-41043
+Sítio Jacu|o|1309|-6614|-36149
+Jacioca|o|480|-2525|-44742
+Jacoça|o|1333|-6829|-35281
+Jacu|o|2200|-12030|-39311
+Sítio Jacaré|o|1398|-6949|-35818
+Jacinta|o|2210|-13572|-42537
+Jacaranda|o|2207|-12057|-41588
+Jacu Fazenda|o|562|-3578|-43146
+Jacu II|o|562|-3633|-43152
+Jacaré|o|1932|-15048|-42078
+Jacarandá|o|1047|-7138|-40268
+Jacu|o|2838|-20627|-43256
+Jacarezinho|o|1887|-12568|-39171
+Jacarará 1|o|1554|-8095|-36467
+Jacarará 2|o|1554|-8113|-36479
+Jacarará 3|o|1554|-8108|-36475
+Fazenda Jacu|o|2126|-14517|-42735
+Jacaratia|o|3729|-21936|-51429
+Fazenda Jacaré|o|1831|-11738|-38742
+Jacutinga|o|2006|-14157|-40030
+Jacaranda|o|2169|-15561|-39216
+Jacaré 2|o|1246|-6930|-35502
+Jacó|o|491|-5580|-46974
+Fazenda Jacaré|o|2647|-20360|-42672
+Jacaré|o|2647|-20360|-42672
+Jacarandá|o|2349|-22345|-45740
+Jacaré|o|2964|-19973|-44907
+Jacaré de Cima|o|1322|-7421|-35755
+Jacaré 1|o|2760|-15391|-41799
+Jacutinga|o|4568|-26946|-52941
+Sítio Jacaré|o|1334|-7415|-35725
+Jacaré|o|326|-12816|-46782
+Sítio Jacaré|o|1676|-9388|-37062
+Jacutinga|o|2563|-20619|-42969
+Lagoa do Jacaré|o|2401|-19809|-50975
+Comunidade de Jacu|o|2420|-17109|-42367
+Jacaré|o|3689|-23116|-47909
+Jacuba|o|391|-11675|-47719
+Jacutinga|o|2248|-18992|-42384
+Jacay do Amanhecer|o|5334|-14554|-46560
+Jacutinga|o|2867|-20401|-41911
+Jacutinga / Estouros|o|2283|-20576|-42454
+Jacome 1|o|2428|-18190|-42835
+Jacutinga|o|1949|-12944|-39487
+Condomínio Fazenda Jacuba|o|2329|-20230|-44182
+Jacutinga|o|2103|-13879|-39575
+Jacarandá|o|725|-3525|-41417
+Jacaré|o|2957|-20768|-45031
+Jacaré|o|472|-2756|-44732
+Jacu|o|2778|-20450|-42782
+Jacaúna|o|782|-5465|-42673
+Jacus|o|859|-6972|-41843
+Jacutinga|o|3408|-22320|-47639
+Jacarandá|o|741|-4228|-41383
+Comunidade do Jacu|o|2471|-19015|-46670
+Jacaré|o|759|-6026|-42551
+Jacurizinho|o|2544|-18187|-42781
+Vila São Jacó / Cambraia|o|4845|-29244|-49902
+Jacarandá|o|809|-5854|-42596
+Jacaré|o|2948|-19226|-43201

@@ -6,3 +6,5 @@ Allow: /
 
 User-agent: Google-adstxt
 Allow: /
+
+Sitemap: https://alertabr.arimtech.com.br/sitemap.xml

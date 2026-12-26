@@ -1,0 +1,60 @@
+Serrinha|b|949|-3785|-38541|27889
+Serraria|b|1696|-9601|-35718|26590
+Serra|b|2309|-19940|-43920|19239
+Serraria|b|3419|-23704|-46610|29633
+Serraria|b|4559|-27544|-48633|30170
+Serrotão|b|1293|-7230|-35941|24731
+Serra Verde|b|2309|-19790|-43956|12268
+Serrano|b|2309|-19882|-44011|10382
+Serpa|b|3368|-23347|-46752|27210
+Serra Grande|b|3222|-22927|-43018|10152
+Serrano|b|4701|-29110|-51146|9915
+Sertão do Maruim|b|4559|-27602|-48673|8726
+Serra Alta|b|4548|-26280|-49393|12167
+Alto da Serra I|b|5219|-15580|-56025|5770
+Serraria|b|4931|-30168|-51217|4385
+Serraria Brasil|b|1957|-12266|-38959|5604
+Serra Dourada II|b|3166|-20140|-40245|5288
+Serra Dourada III|b|3166|-20136|-40255|4897
+Seriema|b|501|-4846|-43361|7394
+Serra Negra|b|2805|-18920|-46955|8318
+Serramar|b|3166|-20052|-40204|3845
+Serra Dourada I|b|3166|-20133|-40241|3723
+Serrano|b|1778|-10695|-37431|5543
+Serra Centro|b|3166|-20124|-40310|2743
+Jardim das Seringueiras|b|11|-10917|-61922|3794
+Sertão do Bracuí|b|3175|-22914|-44402|3059
+Sertão da Quina|b|3888|-23529|-45248|3145
+Serra Verde|b|3048|-17845|-41481|2604
+Parque Residencial Serra Negra|b|3352|-22865|-48431|1992
+Serraria|b|5111|-20472|-55775|2883
+Jardim da Serra|b|3166|-20117|-40321|1075
+SERRAS DO VALE|b|1509|-8258|-35942|1082
+Recanto da Sereia|b|3125|-20573|-40405|1556
+Serra Ocidental|b|225|-2007|-54076|1801
+Serraria do Rocha|b|4164|-25517|-48527|1300
+Sertãozinho|b|4437|-27080|-48612|1531
+Serra do Curral|b|2309|-20025|-44001|437
+Sertãozinho|b|4349|-27164|-48521|1917
+Sertão do Perequê-Mirim|b|3888|-23478|-45116|1222
+Serraria|b|9|-10782|-65331|1607
+Sertão dos Correias|b|4587|-28498|-49053|1088
+Serrano|b|4683|-29356|-50816|1454
+Serenata|b|3049|-19544|-42641|1207
+Serra D'Água|b|3175|-22894|-44265|867
+Alto da Seriema|b|564|-5518|-43208|1556
+Serra de Mato Grosso|b|3255|-22883|-42628|1039
+Seringal|b|15|-11678|-61174|1318
+Sertão do Arariba|b|3888|-23541|-45256|914
+Serradinho|b|5116|-22128|-56546|1531
+Serrinha|b|4158|-26494|-52005|1079
+Conjunto Serra Verde|b|2309|-19793|-43954|261
+Serrinha|b|1065|-3283|-39258|886
+Jardim Seresta|b|3263|-22284|-43918|790
+Serraville|b|1051|-4048|-40860|852
+Sertão do Rio Bonito|b|4355|-28283|-49139|920
+Lagoa da Serra|b|4329|-28950|-49432|685
+Vila da Serra|b|4897|-29886|-50247|793
+Serrano|b|4902|-28306|-53495|787
+Serra Oriental|b|225|-2006|-54068|671
+Serra do Mar|b|3726|-24007|-46559|277

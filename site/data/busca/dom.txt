@@ -1,0 +1,257 @@
+Dom Pedro I|b|111|-3087|-60042|20627
+Dom Avelar|b|1590|-9355|-40491|28157
+Dom Lustosa|b|949|-3753|-38588|12370
+Dom Avelar|b|2162|-12904|-38446|9627
+Dom Bosco|b|2309|-19916|-44000|8311
+Dom Luciano|b|1754|-10883|-37078|11240
+Dom Aquino|b|5219|-15611|-56094|10419
+Dom Jaime Câmara|b|1162|-5231|-37313|9653
+Dom Hélder Câmara|b|1531|-8858|-36497|11790
+Dom Silvério|b|2309|-19855|-43905|4456
+Dom Bosco|b|4436|-26920|-48679|9035
+Dom Bosco|b|2315|-19956|-44156|6705
+Dom Constantino|b|1722|-10285|-36550|12439
+Dom Cabral|b|2309|-19922|-43997|3267
+Dom Joaquim|b|2309|-19877|-43918|3254
+São Domingos|b|4479|-26881|-48669|8887
+Dom José|b|1057|-3694|-40371|6196
+São Domingos|b|3222|-22899|-43130|4415
+Dom Rufino|b|817|-2948|-41773|6477
+Dom Bosco|b|2663|-21778|-43363|4187
+São Domingos da Angélica|b|151|-1718|-48866|6255
+Jardim Dom José|b|3434|-23669|-46804|4777
+Dom Aristides|b|219|-1354|-48345|6034
+São Domingos|b|4261|-25536|-49218|4088
+Dom João Batista|b|3173|-20336|-40319|3533
+Dom Bosco|b|5219|-15586|-56067|2587
+Dom José Rodrigues|b|2044|-9455|-40514|3445
+Dom Joaquim|b|4358|-27138|-48961|3849
+Dom Expedito|b|1057|-3697|-40346|3280
+Domingos Olímpio|b|1057|-3684|-40365|3235
+Parque São Domingos|b|3191|-21726|-41305|2155
+Chácara São Domingos|b|3609|-21454|-47009|4355
+São Domingos Sávio|b|99|-7491|-63026|4300
+São Domingos|b|2456|-19500|-42637|3519
+Dom Bosco|b|5128|-19007|-57669|3382
+Dom Bosco|b|3113|-20334|-40391|2024
+São Domingos|b|5307|-12555|-55704|2830
+Dom Bosco|b|3266|-22476|-44059|2117
+Dom Bosco|b|11|-10870|-61942|2631
+Dom Timóteo|b|1064|-3739|-40986|2950
+Dom Antônio Reis|b|4970|-29717|-53805|1911
+Dom Malan|b|1590|-9384|-40496|1630
+Dom Thiago Postma|b|1531|-8873|-36494|2186
+São Domingos|b|3166|-20121|-40305|1198
+Parque Dom Pedro|b|976|-3908|-38511|2243
+Parque Dom Bosco|b|3191|-21761|-41338|1092
+Conjunto Novo Dom Bosco|b|2309|-19917|-44008|633
+Dom Rodrigo|b|4261|-25546|-49063|1044
+São Domingos|b|2287|-19593|-46959|1394
+Parque Dom João VI|b|3223|-22305|-42511|1116
+Jardim São Domingos|b|3393|-21139|-48952|1278
+São Domingos|b|2455|-18483|-47199|1942
+São Domingos|b|1990|-14739|-39065|1005
+Dom Tomaz|b|2044|-9437|-40490|830
+Dom Bosco|b|112|-5805|-61298|1265
+Domingos Zema|b|2287|-19578|-46934|871
+Dom Bosco|b|5185|-17324|-53218|1689
+Dom Daniel|b|4451|-27789|-50299|733
+Dom Bosco|b|999|-7394|-38772|1034
+Vila São Domingos|b|2456|-19521|-42612|747
+Dom Bosco|b|2304|-21249|-43768|695
+Dom Expedito|b|1000|-3540|-40460|1430
+Dom José Adelino Dantas|b|1101|-6559|-36585|1678
+São Domingos|b|3182|-22558|-44200|497
+Vila São Domingos|b|3535|-23111|-48613|961
+Dom Benedito|b|939|-3553|-40653|870
+Dom Pompeu|b|898|-5518|-38267|862
+Dom Pedro II|b|4626|-29385|-51941|666
+Setor Dom Prudêncio|b|5514|-14093|-46360|528
+Dom Gerônimo|b|4377|-27056|-52630|230
+Vila São Domingos|b|4385|-28819|-49378|233
+São Domingos Sávio|b|112|-5835|-61292|340
+Dom Pascoal|b|4377|-27133|-52611|185
+Dom Pedro II|b|4164|-25506|-48508|72
+São Domingos|b|3677|-22744|-47186|74
+Dom Timóteo|b|4606|-31868|-54164|226
+Dom Bosco|b|2455|-18494|-47203|83
+São Domingos|d|3829|-23501|-46736
+Dom Quintino|d|941|-7042|-39473
+Dom Corrêa|d|2698|-20048|-42182
+Dom Lara|d|2389|-19772|-42227
+Dom Modesto|d|2389|-19742|-42170
+Dom Maurício|d|1039|-4916|-39150
+São Domingos|d|4299|-26145|-51115
+Domingos da Costa|d|920|-5112|-39604
+São Domingos|d|1492|-7962|-36208
+Domélia|d|3274|-22722|-49310
+Dom Serafim|d|2612|-17888|-42994
+Domiciano Ribeiro|d|5433|-16919|-47708
+São Domingos da Bocaina|d|2685|-21828|-44009
+Dom Leme|d|1049|-7308|-39770
+São Domingos|d|926|-4235|-39279
+Dom Carloto|d|3046|-19298|-42084
+São Domingos do Guaporé|d|7|-12077|-64027
+Dom Armando|d|4134|-25033|-54243
+São Domingos|d|2942|-21681|-42783
+São Domingos|p|264|-2276|-55316
+São Domingos|p|1057|-3797|-40530
+Domingos Petrolini|p|4949|-31992|-52306
+São Domingos|p|208|-6423|-56052
+São Domingos|p|2750|-20961|-42475
+Vila São Domingos da Terra Preta|p|101|-2959|-60958
+São Domingos|p|1821|-10776|-37908
+Dom João Pimenta|p|2377|-17778|-42457
+São Domingos|p|582|-5513|-43748
+Jardim São Domingos|n|4120|-23358|-52012
+São Domingos|p|2514|-20553|-41851
+Comunidade Dombe|p|2387|-20961|-43716
+Dom Viçoso|p|2512|-20780|-42513
+Domus Tangará|n|3411|-23629|-46954
+São Domingos|p|703|-3280|-41854
+São Domingos|p|1583|-8070|-39433
+São Domingos|p|5103|-19879|-53260
+São Domingos|p|2207|-11957|-41802
+Chácaras São Domingos|n|2490|-20196|-44786
+Dom Vital|p|1049|-7251|-39655
+São Domingos|p|4273|-24344|-49340
+Vila São Domingos II|n|4385|-28828|-49375
+São Domingos|p|573|-3458|-43900
+São Domingos|p|297|677|-52193
+São Domingos|p|1872|-14292|-40310
+São Domingos|p|7|-12073|-64028
+Vila Dom Pedro|n|3314|-23093|-46631
+São Domingos|p|2817|-15561|-44094
+Dom Marcolino|p|1157|-5456|-35399
+Vila Dom Pedro II|n|3970|-25429|-49414
+São Domingos|p|487|-4235|-45731
+São Domingos|p|763|-7680|-41549
+Dom Silvério|p|2572|-20930|-42665
+São Domingos|q|2793|-17202|-46859
+Chácara Dom Bosco|n|3587|-23305|-46563
+São Domingos|p|722|-3282|-41854
+Domingues|n|3492|-23728|-47125
+Dom Romeiro|i|5198|-15429|-52859
+São Domingos|i|533|-5337|-46207
+São Domingos|i|129|-4076|-69609
+São Domingos|p|2579|-15561|-44092
+Jardim São Domingos|n|3622|-22949|-47261
+Conjunto Residencial Dom Manuel Palmeira da Rocha|n|1588|-8382|-36728
+Dom Quer dos Martins|q|541|-3430|-44143
+Dom Bosco de Bucucuri|i|125|904|-67223
+São Domingos|i|125|-9|-68916
+Residencial Domingo Juvenil|n|291|-864|-48100
+São Domingos|q|662|-3144|-45207
+São Domingos|i|108|-7736|-64671
+São Domingos|q|621|-2780|-45034
+São Domingos|q|509|-4284|-43133
+Dom João|q|2183|-12613|-38648
+São Domingos|q|587|-4578|-44537
+São Domingos|i|87|-4109|-59110
+São Domingos|q|3116|-18478|-39927
+Dom Bosco|i|5280|-15289|-53800
+São Domingos|n|5044|-28094|-52059
+São Domingos|q|580|-2611|-44964
+São Domingos|i|132|-2766|-67522
+São Domingos 2|i|132|-2794|-67460
+São Domingos I|i|132|-2757|-67627
+São Domingo Três|i|132|-2768|-67565
+São Domingos e Morada Nova Deusdeth|q|636|-4379|-44672
+Dom Pedro II|i|81|-1114|-62665
+São Domingos|i|139|2696|-60125
+São Domingos Sávio|i|5202|-14391|-52978
+Chácara Dom Philipe|o|5569|-16035|-48110
+São Domingos|q|1983|-12566|-42267
+Sítio Domingos Ferreira|q|1456|-7637|-37919
+São Domingos|q|2903|-18660|-43072
+Bairro Dom Walter|i|123|-418|-65009
+São Domingos 1|i|2972|-14766|-44199
+São Domingos 2|i|2972|-14773|-44182
+Fazenda São Domingo|i|1507|-8399|-38753
+São Domingos|i|142|711|-59690
+São Domingos|i|75|-3342|-67951
+São Domingos|q|555|-4574|-44519
+São Domingos / Arraial|q|555|-4574|-44504
+São Domingos|q|2089|-15033|-42311
+São Domingos|i|5285|-13468|-51868
+São Domingos|q|2331|-15268|-45013
+São Domingos|q|5383|-13578|-47628
+Dom José Brandão de Castro|q|1759|-10431|-36466
+São Domingos|q|2788|-15535|-43113
+São Domingos|q|2713|-18542|-43073
+São Domingos|a|774|-4835|-42629
+São Domingos|n|4004|-23995|-51504
+São Domingos|i|5245|-11245|-50664
+Dom Helder Câmara|a|1781|-11051|-37328
+Dom José Brandão de Castro|a|1804|-9767|-37639
+São Domingos|o|2239|-14829|-40706
+Loteamento Dom Pedro II|l|3181|-22446|-43945
+Dom Hélder Câmara|a|1708|-9254|-35910
+Dom Hélder Câmara 2|a|1708|-9262|-35914
+São Domingos I|o|1057|-3793|-40536
+São Domingos|o|174|-1030|-46691
+São Domingos|o|5381|-17978|-47754
+Dom Tomás Balduíno|l|4202|-25491|-53017
+Dom Bosco|o|2782|-20421|-43658
+Domingos|o|1929|-11642|-39328
+São Domingos|o|2409|-21377|-42641
+São Domingos|o|3790|-23324|-46324
+São Domingos|o|883|-4699|-42928
+Santa Doménica|o|2035|-13619|-39981
+São Domingos|o|3245|-21516|-41194
+Vila São Domingos|o|548|-4585|-45075
+Domínio dos Deuses|o|2079|-12489|-37996
+São Domingos|o|1795|-10226|-37389
+São Domingos|o|2289|-20273|-45476
+São Domingos|o|2189|-12547|-38632
+Domingos Aguiar|l|603|-3417|-44036
+São Domingos|o|1908|-10722|-39469
+Domquerque|o|616|-3232|-44284
+Sítio São Domingos|o|1005|-5729|-39998
+São Domingos|o|658|-2326|-45514
+Domingo Velho|o|1899|-9651|-43348
+São Domingos|o|785|-3059|-41382
+São Domingo|o|1861|-13650|-41342
+São Domingos|o|2507|-21659|-45689
+São Domingos|o|1806|-10005|-37462
+Jardim São Domingos|o|3699|-23045|-46327
+São Domingos|o|497|-3626|-44314
+São Domingos|o|2344|-15086|-46538
+Assentamento São Domingos|o|861|-8300|-42075
+Assentamento São Domingos II|o|861|-8279|-42080
+São Domingos|o|61|-7553|-72983
+São Domingos|o|628|-2972|-44855
+São Domingos|o|2810|-18464|-42605
+Domingo do Izidio|o|525|-5183|-44217
+Sítio São Domingos|o|1032|-5768|-39427
+São Domingos|o|2230|-12126|-40978
+Lagoa de Dominguinhos|o|2126|-14499|-42666
+São Domingos|o|2073|-11244|-44028
+São Domingos|o|604|-2730|-43399
+São Domingos|o|3111|-20121|-41339
+São Domingos Pequeno|o|3111|-20164|-41367
+São Domingos|o|1510|-7703|-35689
+São Domingos|o|2009|-10831|-42458
+São Domingos|o|2359|-21889|-45218
+São Domingos|o|969|-4922|-40675
+São Domingos|o|1964|-11518|-42423
+São Domingos|o|590|-2596|-44973
+Dom Pedro|o|530|-3456|-46095
+São Domingos|o|2816|-22205|-45387
+São Domingos|o|2469|-22205|-45375
+São Domingos|o|538|-4501|-44775
+Fazenda São Domingos|o|3001|-18136|-42610
+São Domingos|o|492|-3015|-43947
+Domingas|o|1729|-9164|-35337
+São Domingos|o|4058|-25650|-51327
+Povoado São Domingos|o|487|-4232|-45721
+São Domingos|o|932|-6342|-39894
+Dom Bosco|o|362|-7340|-47665
+São Domingos|o|3078|-18454|-45935
+São Domingos|o|1771|-10228|-37382
+Assentamento Dom Luciano|o|2906|-16124|-39971
+Sítio São Domingos|o|1370|-7493|-38011
+Dom Edilberto|o|859|-6966|-41828
+Dom José|o|4373|-27134|-52912
+São Domingos|o|2643|-20166|-45529
+São Domingos|o|783|-6541|-41513

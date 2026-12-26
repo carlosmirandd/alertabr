@@ -1,0 +1,678 @@
+Água Verde|b|4005|-25455|-49282|49573
+Água Fria|b|1596|-8017|-34897|39012
+Águas Claras|b|2162|-12891|-38435|32961
+Água Chata|b|3479|-23434|-46393|22978
+Água Branca|b|3700|-22766|-47629|27296
+Águas Lindas|b|169|-1411|-48392|17108
+Agulha|b|169|-1305|-48472|16853
+Água Quente|b|3871|-23002|-45534|22568
+Água Verde|b|4347|-26911|-49120|19346
+Água Santa|b|3242|-22911|-43311|6419
+Águas Compridas|b|1575|-7989|-34897|17170
+Águas Negras|b|169|-1303|-48443|9795
+Água Mineral|b|882|-5047|-42807|10586
+Água Boa|b|169|-1255|-48455|8290
+Aguazinha|b|1575|-8000|-34885|11002
+Água Limpa|b|3266|-22508|-44067|10558
+Água Fria|b|1337|-7160|-34856|6996
+Águas Claras|b|4358|-27140|-48903|8869
+Águas Claras|b|2309|-20013|-44022|2493
+Água Doce|b|3560|-23144|-46952|4113
+Água Azul|b|3479|-23362|-46403|2200
+Água Santa|b|2304|-21202|-43752|4322
+Águas Belas|b|4261|-25532|-49188|2784
+Água Verde|b|4444|-26474|-49108|3126
+Água Santa|b|4388|-27307|-50575|4369
+Água Branca|b|3499|-23829|-45360|4065
+Residencial Agudo Romão 2|b|3393|-21144|-49001|2648
+Água Verde|b|4096|-25417|-52424|4064
+Água Branca|b|1648|-8100|-35281|2357
+Parque das Águas|b|4974|-30869|-55551|2758
+Água Branca|b|4553|-26264|-48631|2786
+Águas Fervidas|b|3990|-25273|-49197|1457
+Aguapeú|b|3519|-24124|-46769|1698
+Água Comprida|b|3353|-22982|-46458|1385
+Água Verde|b|4369|-26194|-50376|2052
+Água Bela|b|2044|-9423|-40518|1109
+Parque Residencial Agudo Romão|b|3393|-21147|-48991|1437
+Água Branca|b|4032|-26109|-53048|1275
+Águas Brancas|b|5062|-29513|-50769|1686
+Água Doce|b|5116|-22077|-56513|1521
+Morro do Agudo|b|3353|-22857|-46493|706
+Águas Claras|b|4444|-26500|-49053|674
+das Águas|b|2600|-19498|-42539|622
+Água Santa|b|1059|-5252|-38117|1103
+Água Azul|b|5144|-22299|-53837|1113
+Água Branca|b|3255|-22893|-42426|683
+Água Espraiada|b|3314|-23228|-46559|557
+Água das Pedras|b|3700|-22773|-47685|371
+Água Fria|b|3263|-22231|-43705|664
+Água Santa|b|3175|-23006|-44229|472
+Parque da Água Fria|b|3263|-22233|-43706|569
+Água Verde|b|4598|-27031|-51140|486
+Água Boa|b|1013|-4692|-40562|578
+Águas Belas|b|969|-4891|-40763|742
+Parque das Águas|b|5259|-13840|-56085|339
+Água Espraiada|b|3434|-23672|-46860|180
+Água Espalhada|b|3234|-22402|-44247|277
+Água Morna|b|3434|-23643|-46841|95
+Águas do Prado|b|5091|-27169|-53396|287
+Água Santa|b|4604|-27449|-51550|264
+das Águas|b|4762|-29637|-51138|96
+Das Águas|b|4585|-26994|-51401|151
+Cidade D'água|b|4853|-29324|-52105|137
+Águas Claras|r|5569|-15835|-48009
+Água Santa|b|4377|-27059|-52648|6
+Água Rasa|d|3829|-23555|-46579
+Aguaçu|d|5219|-15282|-56130
+Água Santa|b|3700|-22670|-47585
+Águas Boas|b|4657|-29608|-51927|2
+Água Vermelha|d|3813|-21897|-47892
+Águas Claras|d|5090|-30142|-50886
+Agulhas Negras|d|3237|-22456|-44435
+Parque das Águas|b|4176|-25440|-49139
+Água Fria|d|1483|-8398|-36479
+Águas Belas|d|920|-4876|-39903
+Água Boa|d|4157|-23501|-52151
+Aguaí|d|977|-3696|-39516
+Aguapés|d|4897|-29755|-50211
+Água Azul|d|4094|-25816|-50145
+Águas Claras|d|5239|-11069|-57571
+Águas do Paulista|d|2117|-12483|-43046
+Águas de Miranda|d|5118|-20762|-56095
+Água Verde|d|957|-4154|-38680
+Águas de São João|d|5419|-15645|-50585
+Água Fria|d|1042|-5036|-38009
+Água Fria|d|5210|-15180|-55750
+Água Quente|d|2252|-17036|-41047
+Aguapeí|d|5246|-16098|-59963
+Água da Prata|d|5200|-11865|-58248
+Aguti|d|4482|-27317|-49118
+Água Doce|d|1976|-14772|-39838
+Águas de Contendas|d|2437|-21897|-45020
+Água Branca|d|969|-4887|-40848
+Águas Brancas|d|4591|-27955|-49582
+Águas de Jurema|d|4065|-24294|-52079
+Água Boa|d|1026|-4146|-39325
+Águas Claras|d|3098|-18894|-40821
+Água Bela|d|1875|-14338|-40693
+Águas Altas|d|2272|-15925|-41395
+Água Santa de Minas|d|3055|-20875|-42159
+Águas Férreas|d|2994|-20092|-42623
+Água Branca de Minas|d|2430|-16193|-41726
+Água Limpa de Chalé|d|2419|-20046|-41642
+Agulha|d|3445|-21369|-48744
+Morro D'Água Quente|d|2410|-20112|-43406
+Água Boa|d|5170|-20138|-54798
+Águas Virtuosas|d|3872|-23400|-49347
+Água Boa de Santa Cruz|d|2912|-16096|-41929
+Água Viva|d|2518|-21677|-42546
+Lagoa d'Água 2|p|1652|-9651|-36651
+Água Amarela|p|322|-7149|-48251
+Água Quente|p|3260|-22157|-42779
+Águas Claras|p|4181|-25494|-49097
+Águia|p|239|-3732|-48007
+Comunidade Águia|p|109|-3279|-60925
+Águas Claras|p|223|-3408|-48937
+Santa Aguida II|p|1103|-5506|-35449
+Águas Belas|p|940|-5373|-40690
+Água dos Pássaros|p|1900|-10519|-40477
+Água Branca|p|284|-2417|-48095
+Água Verde|p|284|-2506|-48458
+Água Bonita|i|5122|-20373|-54577
+Águas Claras|p|2704|-20254|-43225
+Água Branca do Paulino|p|225|-1570|-53902
+Água Boa dos Sanches|p|1065|-3441|-39307
+Água Fria|p|294|-6993|-49761
+Água Doce|p|291|-918|-48134
+Água Boa|p|1824|-11140|-37829
+Água Limpa|p|3149|-18868|-40669
+Aguassú|q|5219|-15279|-56126
+Água Fria|q|5219|-15540|-56070
+Água Grande|n|1957|-12157|-39028
+Água Fria|p|713|-4701|-42021
+Água Fria|p|2079|-12560|-38325
+Condomínio Água dos Periquitos|n|4102|-23357|-51081
+Águas Verdes|p|2319|-21037|-45766
+Água de Menino|p|1748|-9963|-36429
+Água Branca do Jauarí|p|248|-1506|-53675
+Água Branca do Cajari|p|302|-549|-52180
+Água Azul|p|254|-4171|-55353
+Água Boa|p|1781|-11097|-37266
+Água Boa|p|665|-3899|-45348
+Água Fria|p|2004|-14351|-39213
+Águas Boas|p|570|-3529|-45499
+Água Verde|p|1907|-15331|-41156
+Aguada|p|2797|-19260|-44453
+Água de Rega|p|1998|-12173|-41775
+Água das Pedras|p|4154|-24135|-50989
+Água Branca|p|1468|-8529|-35903
+Água Branca 2|p|1468|-8545|-35912
+Água Comprida 2|p|2966|-21900|-45656
+Morro Agudo|p|3251|-22139|-42793
+Água Fria|p|1975|-13284|-41365
+Água Espraiada|n|3570|-22532|-47250
+Vila do Aguiar|p|140|2055|-60690
+Águas Belas|p|496|-1805|-45794
+Agudos|p|4288|-24763|-50525
+Água do Carmo|p|1926|-14041|-44446
+Bairro Água Grande|p|4302|-23757|-49763
+Assentamento Água Azul|p|89|-8575|-63995
+Águas de Iguaratá|n|3544|-23217|-46089
+Recanto das Águas|n|3285|-22718|-47206
+Lagoa d'Água|p|1810|-10570|-37410
+Água Branca|p|596|-4762|-44973
+Água Doce de Cima|p|1518|-8057|-35706
+Condomínio Águas Claras|n|5457|-16594|-47992
+Águas Claras|p|2140|-11335|-42034
+Chácaras Água Limpa|n|3298|-21278|-50471
+Aguada|p|1983|-12718|-42204
+Água Viva|p|514|-5576|-47335
+Água Rica|p|462|-3693|-43019
+Água Boa|p|4538|-28671|-49086
+Água Comprida 2|n|3353|-22964|-46449
+Lagoa d'Água de São Francisco|p|1879|-13376|-42461
+Lagoa d'Água dos Costa|p|1879|-13340|-42554
+Água Branca|p|2193|-10927|-40285
+Água Branca|p|649|-6331|-44202
+Água Quente|p|5429|-13934|-46642
+Água Azul|p|492|-3108|-43922
+Água Branca|p|1102|-5296|-36816
+Água Limpa|p|2045|-16794|-39872
+Água Limpa|p|3002|-20194|-45126
+Centro do Aguiar|p|549|-4487|-44953
+Água Limpa|p|487|-4298|-45469
+Sítio Agudo|p|1461|-7725|-35792
+Balneário Água Limpa|n|2763|-20217|-43959
+Água Suja|i|5309|-14534|-58946
+Aguilhadas|p|1803|-10699|-36857
+Água do Sobra|n|3657|-23022|-49896
+Água da Pinga|n|3313|-22619|-50459
+Condomínio Águas do Rio Verde|n|5244|-12886|-55981
+Água Branca|p|560|-4631|-45720
+Água Preta|q|612|-3871|-45357
+Água Bela|p|655|-3854|-45533
+Residencial Águas Claras|n|2196|-10489|-40162
+Águas Claras|q|2196|-10489|-40162
+Água Limpa|i|129|-4133|-69541
+Água Branca|p|788|-8137|-43825
+Água Limpa|q|2641|-15801|-43347
+Água Fria|q|234|-1510|-56017
+Morro Agudo I|p|3327|-24482|-49112
+Morro Agudo II|p|3327|-24485|-49112
+Água Branca|p|295|939|-51995
+Água Viva|q|2642|-15317|-44260
+Água Branca|i|1588|-8359|-36773
+Loteamento Águas do Jaguari|n|3547|-22694|-47026
+Centro de Aguida|q|541|-3300|-44439
+Água Brava|p|758|-9251|-43564
+Água Viva|i|125|454|-69307
+Recanto das Águas|n|3310|-22556|-47142
+Aguiar|q|662|-3046|-45202
+Água Branca|i|108|-7280|-65190
+Águas Claras|n|2930|-19435|-42521
+Água Fria|i|5240|-11141|-59228
+Água Branca|i|5111|-20276|-56049
+Água Viva|i|71|-8353|-71223
+Água Branca|n|5560|-14446|-49060
+Água Boa|i|70|-10548|-69913
+Água Boa|n|2905|-16092|-41931
+Águas Claras|n|3830|-22618|-47900
+Água Branca|n|2040|-10006|-38603
+Águas Claras|n|3645|-21581|-49249
+Água Santa|n|3875|-23084|-47682
+Água Viva|i|460|-5499|-46625
+Águas Belas|i|2139|-16933|-39257
+Lagoa d'Água|p|809|-5915|-42500
+Água Fria|q|2197|-13679|-43569
+Águas Claras / Portal do Sol|n|3788|-20263|-50970
+Água Branca|i|483|-3931|-46216
+Água Quente|i|5183|-14277|-52159
+Água Limpa|n|3135|-18933|-39972
+Água Vermelha|q|5272|-16265|-56642
+Águas Paulista|q|2117|-12498|-43073
+Água Viva|a|1590|-9322|-40696
+Água Viva II|a|1590|-9326|-40709
+Água Vermelha|q|2004|-14308|-39105
+Águas Correntes|i|5197|-15041|-57089
+Água Doce|q|5197|-15247|-56970
+Água Clara|q|222|-2632|-49444
+Água Branca|i|466|-5326|-46213
+Água Branca II|i|466|-5313|-46235
+Água Boa|i|884|-7510|-44700
+Aguada Nova|n|2056|-11456|-41810
+Água Nova|q|2056|-11456|-41812
+Água Doce|q|1840|-14518|-40704
+Nova Água Preta|n|1469|-8689|-35522
+Recanto das Águas|n|3501|-20392|-51328
+Água do Aranha|n|3516|-23306|-49012
+Água Boa|q|256|-849|-48515
+Água Azul|i|118|-8587|-61183
+Água Branca|n|3405|-22462|-47436
+Águas do Rio Miranda|q|5118|-20763|-56095
+Água Limpa|q|5419|-15946|-50140
+Águas das Pedras|n|3991|-22856|-51887
+Água Limpa|i|445|-6310|-47601
+Águas Lindas|i|445|-6234|-47497
+Água Fria|i|84|-4413|-61878
+Vila Aguiar|i|140|2031|-60712
+Água Preta|i|227|-2230|-46878
+Aguazinha|q|1710|-9511|-37375
+Água Fria|n|1812|-11001|-37518
+Água Branca|q|2114|-14260|-43171
+Águas Belas|q|480|-2442|-44890
+Água Limpa|q|643|-2880|-44808
+Aguada|q|1958|-10681|-40184
+Águas do Capivari|n|5431|-17094|-50070
+Águas Brancas|n|3979|-23377|-49717
+Água Branca e Jorges|q|2810|-18642|-42520
+Água Preta|q|1069|-3611|-39386
+Águas Belas|q|471|-1676|-45125
+Águas Pretas|q|1066|-3614|-39393
+Água Branca|q|2084|-10958|-40573
+Água Cristal|i|5202|-14554|-53230
+Água Quente|i|5202|-14433|-53449
+Água da Faca|n|3707|-22343|-49180
+Aguadinha|q|1685|-9221|-37728
+Sítio Águas Claras|q|1640|-7805|-38066
+Águas Claras|q|1640|-7803|-38064
+Chácara Aguiar|n|3729|-22055|-51530
+Loteamento Água e Sol|n|2715|-21833|-43370
+Água Doce|n|1942|-12222|-44280
+Aguada|n|1765|-10681|-36944
+Águas do Velho Chico|q|1577|-8586|-39503
+Água Preta|q|2295|-18001|-41228
+Água Morna|q|4006|-24038|-50600
+Água Branca|i|5156|-21153|-55767
+Condomínio Águas Claras|n|4214|-23293|-49709
+Água Branca|i|366|-8415|-47523
+Água Grande|i|1507|-8408|-38703
+Água Limpa|n|2964|-20043|-44799
+Água Vermelha|q|5252|-16159|-56358
+Água Azul|i|5132|-20875|-55201
+Água Doce|q|1964|-11307|-42427
+Água da Saúde|l|4102|-23218|-51180
+Recanto das Águas|n|3497|-23222|-46163
+Águas Mortas|q|647|-1678|-44912
+Águas de São Pedro|n|3920|-22817|-51209
+Água Branca|i|4279|-23790|-50959
+Loteamento Águas Claras|n|4956|-27714|-52760
+Água Limpa|q|2312|-16955|-42463
+Água Limpa de Baixo|q|2312|-16987|-42463
+Água Limpa de Cima|q|2312|-17025|-42459
+Água Suja|q|2312|-16947|-42462
+Água Limpa|q|2420|-17048|-42450
+Água Suja|q|2420|-17039|-42492
+Água Vermelha|i|2119|-15354|-39679
+Aguazinha|q|1668|-9510|-37379
+Água Preta|i|53|-10564|-69922
+Água Branca|i|4428|-26734|-52515
+Águas Santas|n|3050|-21090|-44205
+Águas do Verê|n|4305|-25763|-52953
+Recanto Água Fria|i|444|-9715|-48078
+Água da Estiva|n|3494|-22708|-51074
+Água Limpa|q|5406|-15580|-50178
+Água Fria|i|370|-8463|-47661
+Águas da Ribalta|n|2444|-19983|-47744
+Recanto das Águas|n|3769|-21327|-49560
+Água Limpa|q|2783|-18093|-41323
+Água Preta de Cima|q|2783|-17981|-41271
+Água Preta de Baixo|q|2783|-18064|-41268
+Água Boa|n|3146|-17982|-40397
+Lagoa d'Água|l|1652|-9647|-36646
+Água Viva|i|5254|-14357|-52121
+Água Preta|a|541|-3440|-44412
+Águas Claras|q|3093|-18507|-42284
+Água Limpa|i|41|-12388|-61361
+Água Limpa|i|5301|-14440|-53481
+Condomínio Águas de Jaguara|n|3756|-20022|-47447
+Condomínio Água Azul|n|3451|-22941|-50779
+Água Limpa|o|3067|-19118|-48361
+de Água Limpa|q|2944|-18494|-43194
+Água Limpa|q|2944|-18491|-43190
+Água Branca|q|350|-12256|-47431
+Loteamento Águas de Itaju|n|3518|-21929|-48893
+Fazenda Água Grande|o|1957|-12140|-39027
+Lagoa d'Água|o|1957|-12078|-39156
+Água do Boi|n|4190|-25555|-52393
+Água Fria|a|465|-2963|-41911
+Água Branca|a|289|-4061|-47423
+Água Tirada|l|5180|-20616|-51856
+Condomínio Águas Claras|n|4267|-22735|-53146
+Água Santa|o|138|2905|-60577
+Água Fria|a|1698|-8902|-35193
+Morro do Agudo / Lagoa do Norte|a|1013|-4554|-40439
+Bairro Água Santa|o|3700|-22647|-47580
+Condomínio Água Bonita|o|3700|-22739|-47763
+Comunidade Água Santa|o|2743|-16912|-43851
+do Vila Água Amarela II|a|484|-4720|-46539
+Água Limpa|a|484|-4459|-46535
+D'Água|a|1541|-8869|-37936
+Água Fria|a|542|-4085|-47247
+Água Boa|o|539|-5161|-47598
+Água Limpa|a|496|-1726|-45809
+Água Branca|a|1594|-8851|-36074
+Águas Vermelhas|a|1793|-10340|-36624
+Águas Vermelhas 2|a|1793|-10345|-36633
+Águas Claras|a|2181|-13614|-44160
+Fazenda Água Doce I|o|1057|-3789|-40023
+Água Branca|a|638|-5161|-48280
+Água Limpa|o|653|-5104|-42983
+Águas Lindas|o|3175|-22883|-44256
+Água Quente 2|o|3260|-22183|-42764
+Águas Claras 1|o|3260|-22177|-42754
+Águas Claras Claras 2|o|3260|-22169|-42760
+Água Vermelha|o|1865|-12159|-44840
+Chácara das Águas|o|2804|-18640|-46580
+Morro Agudo|o|501|-4523|-43077
+Água Branca|o|501|-4720|-43388
+Água Fria|o|501|-5023|-43266
+Águas Lindas|l|3214|-22949|-43888
+Águas Turvas 1|o|1416|-7245|-34944
+Águas turvas 2|o|1416|-7255|-34947
+Água Branca|a|393|-7748|-48326
+Água Boa|o|3915|-25278|-49347
+Fazenda Água Branca|o|3340|-21250|-50376
+Água Fria II|a|444|-9774|-48174
+Água Fria|a|444|-9751|-48197
+Água Fria|o|469|-3996|-44774
+Água Preta|o|469|-4021|-44623
+Comunidade Água Branca|o|473|-7481|-45860
+Água do Baixadão|o|3313|-22644|-50480
+Água dos Paulistas|o|3313|-22648|-50452
+Lagoa Aguiar Santo Ruy|o|3105|-19588|-40051
+Água Limpa|o|2611|-22469|-45367
+Água Comprida 1|l|2966|-21900|-45650
+Água Limpa dos Antunes - Vila dos Gatos|o|2389|-19473|-42304
+Cidade das Águas|o|593|-2518|-45121
+Água Branca-Matinadas|l|1576|-7673|-35618
+Sítio Água Fria|o|913|-7351|-39343
+Sítio Água Fria II|o|913|-7357|-39338
+Água Boa|o|924|-4447|-39113
+Loteamento Águas Quentes|o|5198|-15878|-52189
+Assentamento Água Branca|o|1770|-11199|-37440
+Água Fria|o|1007|-4879|-38395
+Água Fria I|o|1007|-4870|-38401
+Sítio Água Branca|o|966|-6437|-38797
+Sítio Água Branca II|o|966|-6432|-38797
+Sítio Água Branca III|o|966|-6429|-38798
+Sítio Água Branca IV|o|966|-6434|-38797
+Sítio Água Branca V|o|966|-6431|-38794
+Água Branca II|o|966|-6432|-38797
+Água Branca III|o|966|-6429|-38798
+Água Branca IV|o|966|-6434|-38797
+Água Boa dos Baés|o|1065|-3455|-39305
+Água Boa dos Baés I|o|1065|-3454|-39303
+Água Boa dos Baés II|o|1065|-3450|-39303
+Água Boa dos Baés III|o|1065|-3447|-39301
+Água Azul|o|541|-3261|-44376
+Água Santa|o|2548|-19924|-49057
+Água Clara|o|4064|-25566|-50930
+Água Limpa|o|613|-3896|-45705
+Águas do São Francisco|o|2842|-17450|-44951
+Água do Engenho de Pau|o|4052|-23223|-50970
+Água Boa II|o|1824|-11140|-37829
+Água Branca|o|1824|-11079|-38010
+Águia Branca|o|3149|-18905|-40736
+Águia Branca 2|o|3149|-18908|-40736
+Águia Branca 3|o|3149|-18910|-40733
+Água Emendada|o|2740|-18801|-47606
+Água das Pedras|o|3786|-22936|-49723
+Sítio Água Fria|o|1735|-9337|-37246
+Sítio Água Fria|o|1352|-6658|-35129
+Água Branca do Meio|o|2243|-11012|-43053
+Águas Belas|o|980|-2935|-39861
+Agua Fria|a|5335|-13741|-49871
+Aguada|o|2064|-13005|-42739
+Água Branca|o|4263|-25769|-50339
+Água Suja|o|4263|-25913|-50378
+Água Branca|o|2189|-12581|-38440
+Água Preta|o|2189|-12516|-38532
+Águas Claras|o|4127|-25730|-48599
+Água Nova|o|1779|-11164|-37780
+Água Bela|o|2261|-16192|-40736
+Agudo|o|3847|-22661|-46600
+Águas Claras|o|2340|-20214|-44214
+Água Branca|o|4220|-24937|-49472
+Aguadinha|o|2775|-20622|-44744
+Água Vermelha|o|2632|-19848|-50362
+Água Quente|o|2170|-13195|-44302
+Aguazinha|o|1951|-11920|-38143
+Fazenda Água Salgada|o|1908|-10907|-39267
+Água Limpa|o|2352|-19907|-43541
+Agulha dos Leais|l|3243|-22050|-41791
+Aguapé|o|4367|-27563|-51235
+Fazenda Agudo|o|3653|-20716|-47965
+Água Fria|o|3248|-21882|-41066
+Água Preta|o|3248|-21868|-41082
+Água Branca|o|2854|-15644|-43064
+Água Preta|o|460|-5488|-46878
+Água Branca|o|2158|-11390|-38020
+Água Fina|o|2197|-13656|-43815
+Água Bonita|o|1781|-10978|-37348
+Lagoa d'Água|o|1991|-11907|-38308
+Água Suja|o|2088|-11384|-41012
+Águas Belas|o|1067|-3860|-41094
+Águas Belas I|o|1067|-3861|-41101
+Águas Belas II|o|1067|-3872|-41017
+Águas Belas III|o|1067|-3861|-41101
+Águas Belas IV|o|1067|-3804|-40865
+Povoado Água Branca|o|564|-5278|-43240
+Água Branca|o|2021|-11243|-38139
+Água Fria|o|2021|-11279|-38099
+Águas Belas|o|1048|-3427|-40217
+Condomínio Águas de Corumbá|o|2426|-20407|-44691
+Água Salgada|o|1739|-9495|-37573
+Água Branca|o|2358|-22634|-46049
+Água Comprida|o|2358|-22589|-46078
+Água Branca|o|2117|-12561|-43098
+Água Funda|o|3381|-22927|-50522
+Água do Queixada|o|3381|-22889|-50478
+Água Limpa dos Veados|o|2398|-18847|-46218
+Águas Claras|o|3184|-22128|-42404
+Água Três Olhos|l|4091|-24438|-52844
+Água Branca|o|2074|-13712|-40666
+Água Clara|o|4110|-25755|-49353
+Água da Piúna|o|3740|-22663|-50943
+Fazenda Água Branca|o|1934|-12177|-38803
+Água Boa|o|1934|-12252|-38781
+Água Doce|o|3693|-23785|-47684
+Água Limpa|o|3126|-20274|-41540
+Água Suja|l|3831|-22834|-49818
+Água Emendada|o|2637|-22284|-46565
+Água Potável|o|1980|-13903|-39480
+Sítio Água Vermelha|o|1001|-7408|-38932
+Sítio Água Vermelha I|o|1001|-7407|-38922
+Água Parada|o|2369|-21147|-45623
+Sitio Águas Perdidas|o|1647|-7624|-35410
+Água Salgada|o|1674|-9622|-36699
+Água Branca|o|2082|-11378|-40604
+Água Cristalina|o|2082|-11459|-40805
+Aguapeí|o|3897|-21204|-50950
+Água Branca|o|2978|-15411|-41998
+Chácaras Fazenda Água Sumida|o|2397|-20168|-44744
+Água Espraiada|o|2397|-20148|-44780
+Águas Claras|o|2397|-20074|-44764
+Águas Sumidas|o|2397|-20172|-44748
+Sítio Água Branca|o|1468|-8542|-35917
+Agudo|o|963|-3973|-40882
+Agudo I|o|963|-3971|-40885
+Bairro da Aguinha|o|3291|-23473|-48348
+Água Branca|o|456|-4302|-44471
+Lagoa d’Água|o|1683|-9510|-36716
+Água Branca|o|1693|-9849|-36422
+Fazenda Água Fria|o|1704|-9097|-35673
+Bairro Água da Pedreira|o|4277|-23714|-49824
+Água das Palmeiras|o|4277|-23666|-49842
+Água Preta|o|3206|-21715|-42083
+Água do Jaú|o|3962|-22903|-50046
+Água do Vieira|o|3962|-22926|-50097
+Água da Cachoeira|o|3991|-22863|-51972
+Água Branca|o|2110|-11510|-38438
+Morro Agudo 2|o|3251|-22133|-42798
+Água Limpa|o|3618|-20733|-49723
+Água Limpa|o|2081|-17381|-40036
+Água Branca|o|1576|-7681|-35621
+Água da Fartura|o|3396|-23220|-49214
+Água Preta|o|1896|-15506|-39573
+Assentamento Água Vermelha|o|861|-8322|-42325
+Água Vermelha|o|1989|-14685|-40119
+Sítio Água Branca|o|1659|-9719|-36185
+Aguada|o|2622|-20465|-45176
+Condomínio Águas de Trindade|o|2622|-20292|-44933
+Água Limpa|o|2622|-20440|-45135
+Sítio Água Fria 1|o|1514|-8196|-35475
+Sítio Água Fria 2|o|1514|-8194|-35456
+Água Fria|o|2097|-13405|-39495
+Água Quente|o|3081|-18049|-46897
+Água Boa Vista|o|3922|-25861|-53515
+Fazenda Água Boa|o|5143|-23588|-54125
+Comunidade Água Verde|o|283|-2081|-56555
+Água da Mexerica|o|3664|-22931|-50242
+Água Clara|o|4205|-25992|-49401
+Água Clara de Cima|o|4205|-26012|-49398
+Águas Claras|o|3147|-20269|-41314
+Sítio Água Branca|o|1604|-8303|-36526
+Água Branca|o|2190|-12756|-39165
+Recanto das Águas|o|2400|-20580|-44692
+Água Santa|o|5345|-15884|-52000
+Sítio da Água Vermelha|o|3603|-24336|-47374
+Água Branca|o|1250|-6598|-38378
+Fazenda Água Santa|o|2824|-19391|-47332
+Água Branca / Félix|o|2810|-18726|-42490
+Água Branca / Jorges|o|2810|-18649|-42521
+Água Branca / Xavier|o|2810|-18684|-42512
+Água Branca|o|1767|-11428|-37774
+Água Limpa dos Antunes|o|2598|-19434|-42330
+Água Limpa dos Gonçalves|o|2598|-19434|-42331
+Água Grande|o|525|-5111|-44118
+Água Branca|o|648|-5906|-46583
+Água Viva|o|596|-4776|-44692
+Povoado Água Branca|o|523|-5652|-43938
+Alto da Água Fria|o|631|-4959|-43697
+Fazenda Águas Virtuosas|o|3278|-21196|-47524
+Assentamento Águas Boas|o|1877|-12081|-41237
+Água Parada|o|3546|-24656|-48081
+Água Doce de Baixo 1|o|1518|-8035|-35689
+Água Doce de Baixo 2|o|1518|-8033|-35690
+Água Salgada|o|1518|-8037|-35719
+Água Branca|o|2224|-14136|-39529
+Sítio Aguada|o|1685|-9210|-37725
+Água do dourado|o|3869|-22805|-50626
+Fazenda Água Branca|o|1667|-9284|-36078
+Água Quente dos Luz|o|4210|-25595|-50772
+Água Boa|o|1002|-5704|-39225
+Água Boa I|o|1002|-5698|-39222
+Água Fria|o|2169|-15380|-39280
+Aguiada|o|1863|-11770|-42085
+Água Boa|o|2233|-11627|-40159
+Aguada|o|2792|-19419|-44750
+Água Boa|o|1857|-12439|-44585
+Águas Claras|o|1857|-12372|-44422
+Águas Belas|o|2667|-17684|-41786
+Aguiar|o|2562|-20766|-45871
+Fazenda Água Comprida|o|1720|-9248|-35458
+Água Fria Fábrica|o|2628|-16572|-41786
+Fazenda Águas Claras|o|5140|-23331|-54508
+Água Comprida|o|4255|-25606|-50183
+Águas Belas|o|2005|-13041|-40949
+Águas Claras|o|3951|-25197|-49170
+Assentamento Água Azul|o|814|-5857|-43069
+Assentamento Água Branca|o|814|-6064|-42855
+Água da Limeira|o|4215|-23336|-50473
+Água da Estiva|o|3590|-22735|-50846
+Água Branca|o|2009|-11027|-42348
+Fazenda Água Limpa|o|2647|-20384|-42676
+Água Limpa|o|2965|-19807|-43245
+Chácaras Água Limpa|o|2964|-20038|-44802
+Morro Agudo|o|2964|-19933|-44824
+Condomínio Água Grande|o|4014|-23648|-52228
+Água Verde|o|1882|-11832|-42785
+Lagoa d'Água|o|962|-4728|-38574
+Lagoa d'Água I|o|962|-4728|-38575
+Água Branca de Cima|o|969|-4878|-40857
+Água Alva|o|556|-7199|-45122
+Condomínio Água Viva|o|2846|-20130|-48597
+Sítio Água Fria|o|1736|-9105|-36159
+Água Limpa|o|827|-6225|-41383
+Lagoa d'Água|o|1879|-13331|-42557
+Água Branca|o|1731|-9357|-36463
+Água Branca|o|3497|-23195|-46201
+Água Bela|o|530|-3414|-46065
+Água Preta|o|530|-3466|-45754
+Assentamento Água Verde|o|764|-7446|-41600
+Água Branca|o|2174|-12836|-39626
+Água do Tenente|o|3983|-22867|-51483
+Bairro Água Santa Maria|o|4240|-23106|-50503
+Água do Pote|o|4251|-23608|-50873
+Fazenda d'Água|o|1973|-14226|-42251
+Parque das Águas|o|5391|-15775|-48653
+Água Comprida|o|2236|-12967|-39363
+Água Fria|o|492|-3021|-44040
+Água do Bonitão|o|4196|-22836|-51164
+Condomínio Recanto Água Viva|o|3413|-20446|-47454
+Água Limpa|o|3758|-21675|-50743
+Loteamento Água dos Bugres/Sítio São João|o|3776|-22872|-49968
+Água Branca|o|3689|-23178|-47947
+Aguapaba|o|1367|-7601|-35583
+Aguadinha|o|2800|-20576|-44562
+Água Branca|o|2644|-15899|-44361
+Água Limpa|o|2477|-22450|-45350
+Água Boa|o|1803|-10620|-36838
+Água Branca|o|4041|-25225|-50762
+Água Limpa|o|3029|-21523|-46067
+Água Branca|o|482|-1763|-46238
+Água Azul|o|3494|-22704|-51138
+Água Branca|o|1935|-15122|-42003
+Sítio Águas Belas|o|1368|-6942|-38393
+Água do Camilo|o|3831|-22785|-49754
+Água Amarela de Baixo|o|3927|-25886|-50180
+Água Amarela do Meio|o|3927|-25886|-50123
+Aguada|o|2836|-20547|-44437
+Água Limpa|o|2538|-16970|-42338
+Águas da Gruta de Santo Antônio|o|2631|-21195|-44852
+Água Emendada|o|2520|-18796|-47611
+Água Branca de Baixo|o|2430|-16207|-41869
+Loteamento Água do Formoso|o|3490|-22757|-50053
+Água Limpa|o|2255|-21986|-44596
+Fazenda Água Branca|o|2122|-12159|-38638
+Água Branca|o|2122|-12156|-38638
+Água Verde|o|2122|-12169|-38692
+Água Sumida|o|2957|-20728|-45072
+Água Limpa|o|2937|-19499|-41505
+Águas Paradas|o|3287|-20305|-49804
+Águas Negras I|o|4354|-27182|-49020
+Água Limpa|o|2470|-20408|-44371
+Água Fria|o|2305|-20244|-43067
+Água do Horácio|o|4275|-22961|-50802
+Morro Agudo|o|3327|-24413|-49191
+Águas Férreas|o|2778|-20500|-42833
+Sítio Água Grande 1|o|1413|-7613|-38190
+Sítio Água Grande 2|o|1413|-7615|-38191
+Águas de São Francisco|o|4033|-25730|-52193
+Água Boa|o|736|-5614|-42868
+Água Azul|o|4921|-27219|-53661
+Água Santa|o|2251|-20998|-45445
+Água Branca|o|1940|-13452|-39783
+Água Preta|o|2986|-22351|-45466
+Condomínio Águas da Jaguara|o|3756|-20021|-47449
+Água Limpa da Mata|o|3462|-21411|-50209
+Água Limpa|o|2459|-21045|-44237
+Águas Bela|o|2053|-12470|-41097
+Comunidade Águas Termais|o|4278|-25670|-52706
+Água da Laranjeira|o|4207|-23034|-50889
+Água do Congonhas|o|4207|-23044|-50930
+Povoado Água Emendada|o|2898|-18801|-47612
+Água da Queixada|o|4230|-23241|-50470
+Comunidade Água Santa (Bom Jesus da Floresta)|o|2999|-21006|-42607
+Chácara Água do Café|o|3710|-22558|-50324
+Água do café|o|3710|-22609|-50216
+Comunidade Águas Claras|o|5225|-15482|-58601
+Água Doce|o|5486|-13874|-46995
+Água Boa|o|5550|-14667|-46290
+Água Boa|o|2949|-18341|-44234
+Águas da Ponte Velha|o|3355|-21122|-50251
+Fazenda Água Comprida|o|2250|-19954|-48047
+Bairro Água Parada|o|3018|-22172|-46147
+Comunidade Águas Claras|o|5231|-15485|-58599
+Água Fria|o|2798|-19343|-43148

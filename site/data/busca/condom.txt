@@ -1,0 +1,775 @@
+Condomínio Maracanã|b|3801|-23693|-46492|12435
+Condomínios Portal das Torres, Cidade Campo e Ana Rosa|b|4120|-23371|-51932|1735
+Condomínios Santa Marina, Bela Vista I e II|b|4120|-23360|-51948|1185
+Condomínio Residencial Buritis|b|2630|-18979|-49436|1005
+Condomínio Portal de Tatuí|b|3870|-23333|-47861|303
+Condomínio Lagamar|b|3077|-21535|-45510|211
+Condomínio Ilha das Orquídeas|b|3077|-21589|-45485|193
+Condomínio Green Park Residence|b|5155|-23055|-54177|240
+Condomínio dos Professores (AFEMI)|b|3532|-24109|-49317|238
+Condomínio Morada das Agulhas|b|3237|-22490|-44492|107
+Condomínio Elias Júlio Matuck|b|3056|-21674|-45260|119
+Condomínio Bosque dos Ipês|b|2287|-19544|-47017|75
+Condomínio Horizontal Tácito|b|3237|-22471|-44456|71
+Condomínio Via Verde|b|2287|-19549|-47018|40
+Condomínio Industrial Dagoberto Liebl|b|4539|-26976|-50405|43
+Condomínio Zeus Closed Village|b|5155|-23051|-54189|15
+Condomínio Serra Verde|p|5569|-15704|-47756
+Condomínio São Fernando|n|3829|-23873|-46759
+Condomínio Ribeirão do Carmo|p|2663|-21760|-43571
+Condomínio Guarapari|n|5569|-15940|-48238
+Condomínio Jardim Oriente|n|5569|-15752|-47658
+Condomínio Mansões Bouganville|n|5569|-15720|-47778
+Condomínio Monte Verde|n|5569|-15807|-48217
+Condomínio Montes Claros|n|5569|-15901|-48007
+Condomínio Quintas Santa Bárbara|n|5569|-15977|-47817
+Condomínio Quintas do Amarante|n|5569|-15819|-48215
+Condomínio Residencial Asa Branca|n|5569|-15950|-48168
+Condomínio Residencial Imperial (INCRA 7)|n|5569|-15757|-48111
+Condomínio Residencial Nova Betânia|n|5569|-15937|-48232
+Condomínio Salomão Elias|n|5569|-15941|-48241
+Condomínio Santa Mônica|n|5569|-15990|-47825
+Condomínio São Francisco|n|5569|-15941|-48225
+Condomínio Vale da Benção|n|5569|-15880|-47982
+Condomínio Varandas Residencial Clube IV|n|5569|-16049|-47960
+Condomínio Vila Nova - Nova Colina Sobradinho|n|5569|-15659|-47759
+Condomínio Vivenda Nova Petrópolis|n|5569|-15628|-47720
+Condomínio Pirapitinga|p|2281|-18513|-47999
+Condomínio Sol Nascente|p|2281|-18441|-48582
+Condomínio Chácaras Buriti|p|2768|-19926|-44969
+Condomínio Paraíso Tropical|n|5417|-16519|-49254
+Condomínio Chácaras Havaí|p|2805|-19132|-47215
+Condomínio Bosque de Notre Dame|n|3375|-22829|-46967
+Condomínio Estância Paraíso|n|3375|-22798|-47039
+Condomínio Parque das Veredas|n|3375|-22901|-47163
+Condomínio Portal da Mata|n|3375|-23021|-47182
+Condomínio Solar do Bosque|n|3848|-23556|-47531
+Condomínio Associação Mil Pássaros|n|3754|-21158|-47711
+Condomínio Chácaras Patrimonial Campestre|n|3754|-21157|-47692
+Condomínio Estância Ouro Verde|n|3754|-21276|-47760
+Condomínio Recreio Panorama|n|3754|-21317|-47820
+Condomínio Vale do Piripau|n|3754|-21305|-47808
+Condomínio Cajuru 2|n|3824|-23225|-45792
+Condomínio Inovação|n|3824|-23244|-45832
+Condomínio Tom Jobim|n|3824|-23245|-45831
+Condomínio Verana|n|3824|-23231|-45848
+Condomínio Flor da Mata|n|5219|-15547|-55992
+Condomínio Flor do Cerrado|n|5219|-15492|-56069
+Condomínio Bela Vista|n|2448|-19905|-44152
+Condomínio Paraíso das Águas|n|4102|-23591|-51199
+Condomínio Residencial Sun Lake|n|4102|-23360|-51208
+Condomínio Água dos Periquitos|n|4102|-23357|-51081
+Condomínio Fazenda Monte Alegre|n|2663|-21779|-43269
+Condomínio Praças Golfe|n|3823|-20842|-49418
+Condomínio Residencial Aruã|n|3610|-23470|-46261
+Condomínio Residencial Aruã Brisas|n|3610|-23480|-46270
+Condomínio Irene|n|3560|-23136|-46865
+Condomínio Colinas de Piracicaba|n|3700|-22664|-47787
+Condomínio Quinta de Santa Helena|n|3700|-22795|-47689
+Condomínio Reserva Taquaral I|n|3700|-22779|-47587
+Condomínio Vida Nova|n|3700|-22681|-47726
+Condomínio Alphaville Bauru|n|3334|-22372|-49048
+Condomínio Boa Vista|n|3452|-20553|-47498
+Condomínio Nova Floresta|n|3452|-20536|-47275
+Condomínio Paiolzinho|n|3452|-20462|-47302
+Condomínio Recanto Aprazível|n|3452|-20514|-47497
+Condomínio Recanto da Colina|n|3452|-20582|-47340
+Condomínio Renascer|n|3452|-20438|-47314
+Condomínio Santa Marcelina|n|3452|-20463|-47314
+Condomínio Villagio do Sol|n|3452|-20543|-47311
+Condomínio Residencial Solar das Paineras|n|2880|-19717|-44135
+Condomínios da BR-010 e Entorno|n|443|-10237|-48283
+Condomínio Altos da Colina|n|3570|-22705|-47427
+Condomínio Amoreiras|n|3570|-22703|-47453
+Condomínio Beira d'Água|n|3570|-22690|-47386
+Condomínio Encanto da Natureza|n|3570|-22691|-47471
+Condomínio Estância Ouro Verde|n|3570|-22677|-47489
+Condomínio Estância Paraíso|n|3570|-22591|-47314
+Condomínio Laranjal|n|3570|-22561|-47311
+Condomínio Recanto|n|3570|-22543|-47220
+Condomínio Recanto dos Laranjais|n|3570|-22527|-47321
+Condomínio Santa Mônica|n|3570|-22708|-47470
+Condomínio São Bernardo|n|3570|-22573|-47328
+Condomínio Vale do Sol|n|3570|-22665|-47376
+Condomínio Vale dos Ipês|n|3570|-22596|-47321
+Condomínio Anápolis Country Club|n|3229|-22304|-43202
+Condomínio Fazenda Capim Roxo e Condomínio Sítio Pedra Roxa|n|3229|-22362|-43190
+Condomínio Vilarejo das Cachoeiras e Concomínio Ventura|n|3229|-22352|-43191
+Condomínio Casas da Montanha|n|4377|-27249|-52685
+Condomínio Espelho das Águas|n|4377|-27007|-52691
+Condomínio Villagos|n|4377|-27239|-52697
+Condomínio Monte Athos|n|3813|-21968|-47928
+Condomínio Monte Berlim|n|3813|-21968|-47928
+Condomínio Recanto do Jequitibá|n|3813|-21896|-47903
+Condomínio Vale da Ternura|p|3254|-21920|-42695
+Condomínio Lagoinha|n|3544|-23298|-46014
+Condomínio Nova Praia|n|3285|-22748|-47246
+Condomínio Vida Nova I|n|3285|-22736|-47239
+Condomínio Vida Nova II|n|3285|-22737|-47239
+Condomínio Recanto das Águas|n|2490|-20114|-44935
+Condomínio Residencial Ecoville Prudente|n|3731|-22149|-51433
+Condomínio Balneário Esmeralda|n|5090|-30325|-50922
+Condomínio Recanto da Lagoa|n|5090|-30118|-50929
+Condomínio Paraíso do Teles Pires|n|5306|-11599|-55655
+Condomínio Bela Vista - Corumbá III|n|5457|-16448|-48034
+Condomínio Pôr do Sol|n|5457|-16739|-47948
+Condomínio de Chácaras Laginha|n|5457|-16332|-48361
+Condomínio de Chácaras Mato Grande|n|5457|-16340|-48339
+Condomínio de Chácaras Pirapitinga|n|5457|-16358|-48303
+Condomínio Águas Claras|n|5457|-16594|-47992
+Condomínios Cedro, Maniratuba Corumbá III e Recanto do Tucunaré|n|5457|-16729|-48028
+Condomínios Horizonte Dourado/Recanto do Lago/Recreio do Pescador|n|5457|-16335|-48144
+Condomínio Residencial Morada Além do Horizonte|n|4910|-28303|-52347
+Condomínio Residencial Gan Éden Maricá|n|3215|-22862|-42779
+Condomínio Paquetá II|n|3298|-21048|-50522
+Condomínio Porto Seguro|n|3298|-21100|-50544
+Condomínio Residencial Córrego Azul|n|3298|-21090|-50562
+Condomínio Santa Fé|n|3298|-21061|-50369
+Condomínio Sítio Copacabana|n|3298|-21050|-50439
+Condomínio Ventura|n|3298|-21044|-50528
+Condomínio Villa Toscana|n|3298|-21243|-50449
+Condomínio Stucky|n|3223|-22330|-42480
+Condomínio Cilos|n|3780|-22784|-47364
+Condomínio Cidadelle House|n|1990|-14789|-39237
+Condomínio Aeronáutico Vale Eldorado|n|3353|-23006|-46638
+Condomínio Campo do Conde|n|3353|-22963|-46579
+Condomínio Jardim das Palmeiras|n|3353|-22870|-46531
+Condomínio Quinta da Baroneza|n|3353|-22983|-46694
+Condomínios Panorama, Jardim Caledônia e Morada da Serra|n|3353|-22983|-46433
+Condomínio Alto da Boa Vista|n|5546|-16762|-49103
+Condomínio Chácara Santa Cruz I|n|2848|-21775|-46499
+Condomínio Recanto dos Amigos|n|2848|-21756|-46450
+Condomínio Clube da Montanha|n|3314|-23229|-46543
+Condomínio Figueira Garden|n|3314|-23034|-46573
+Condomínio Green Village|n|3314|-23080|-46510
+Condomínio Rancho Maringá II|n|3314|-23212|-46618
+Condomínio Recanto dos Palmares|n|3314|-23227|-46621
+Condomínio Serra da Estrela|n|3314|-23107|-46486
+Condomínio Terras de Atibaia I|n|3314|-23078|-46617
+Condomínio Village d'Atibaia|n|3314|-23047|-46604
+Condomínio Vitória Régia|n|3314|-23193|-46613
+Condomínio Aldeinha|n|3521|-23784|-46905
+Condomínio Petrópolis|n|3521|-23755|-46859
+Condomínio Ecológico Santa Rita|n|3352|-22954|-48409
+Condomínio Dona Ivone|n|3235|-22748|-43549
+Condomínio Felicidade 1|n|3235|-22745|-43553
+Condomínio Felicidade 2|n|3235|-22746|-43552
+Condomínio da Anta|n|3077|-21592|-45393
+Condomínio da Barra|n|3077|-21603|-45386
+Condomínio Palmeiras Imperiais|n|3774|-23226|-47323
+Condomínio São Vicente do Campo Alegre|n|3177|-22779|-42275
+Condomínio Moretti|n|3553|-22324|-48605
+Condomínio Primavera|n|3553|-22264|-48579
+Condomínio Lajeado/Recanto das Grevilhas|n|3304|-22316|-47349
+Condomínio Vale Verde e Residencial Primavera|n|3304|-22318|-47347
+Condomínio Santo Antônio|n|3907|-23566|-47332
+Condomínio Zaúna|n|4271|-23402|-51835
+Condomínio Colina das Estrelas|n|3870|-23372|-47798
+Condomínio São Marcos|n|3870|-23377|-47793
+Condomínio Resort|n|4181|-25438|-49037
+Condomínio Beija-Flor|n|3534|-22941|-46727
+Condomínio Cachoeiras do Imaratá|n|3534|-23000|-46771
+Condomínio Morada das Fontes/Jardim das Laranjeiras|n|3534|-22977|-46847
+Condomínio Nova Suíça - Monte Acrópolis|n|3534|-23072|-46844
+Condomínio Parque da Fazenda|n|3534|-23079|-46849
+Condomínio Residencial|n|3534|-23007|-46875
+Condomínio Residencial Sete Lagos|n|3534|-22953|-46842
+Condomínio Summertime|n|3534|-22957|-46707
+Condomínio Terras de Savion/Condomínio Village das Palmeiras|n|3534|-22999|-46866
+Condomínio Ville de Chamonix|n|3534|-22983|-46870
+Condomínio Ville de Chamonix - Res. 2|n|3534|-22983|-46870
+Condomínio de Chácaras Ribeirão|n|5381|-18092|-47989
+Condomínio Chácaras Villa Verde|n|3340|-21286|-50392
+Condomínio Miguelão|n|2763|-20120|-43965
+Condomínio Morro do Chapéu|n|2763|-20103|-43934
+Condomínio Serra dos Manacás|n|2763|-20084|-43986
+Condomínio Vale dos Pinhais|n|2763|-20203|-43899
+Condomínio Ville des Lacs|n|2763|-20208|-43967
+Condomínio Morada Nobre do Itiquira|n|5410|-15330|-47428
+Condomínio Vista das Paineiras|n|3475|-22777|-45212
+Condomínio Estrada Real|n|2604|-19664|-43380
+Condomínio Porto Alegre|n|3677|-22787|-47114
+Condomínio Luciana|n|2802|-20688|-46648
+Condomínio Santa Maria do Meio|n|5446|-18310|-49166
+Condomínio Rural|n|239|-3008|-47410
+Condomínio Estância Cabral|n|3963|-23359|-51255
+Condomínios Encontro das Águas e Pôr do Sol|n|5370|-17670|-48611
+Condomínio Arthur Rezende|n|3313|-22617|-50453
+Condomínio Chácara Alvorada|n|3313|-22619|-50396
+Condomínio Quinta dos Flamboyants|n|3313|-22615|-50435
+Condomínio Fazenda da Penhora|n|2626|-20181|-44555
+Condomínio Village Jardins|n|2626|-20072|-44669
+Condomínio Paraopeba|n|2794|-19729|-44466
+Condomínio Portal da Mata|n|3363|-23109|-45695
+Condomínio Águas do Rio Verde|n|5244|-12886|-55981
+Condomínio Capital Ville|n|3370|-23289|-46875
+Condomínio Alpes de Caieiras|n|3368|-23373|-46677
+Condomínio Parque do Alto|n|3368|-23395|-46682
+Condomínio Jardim Brisa de Atibaia|n|3587|-23229|-46608
+Condomínio Santa Clara|n|3587|-23335|-46451
+Condomínio Bougainville|n|4166|-23109|-52507
+Condomínio Santa Isabel|n|3612|-22431|-46905
+Condomínios Solar dos Ventos e Vale das Aroeiras|n|2475|-18748|-44393
+Condomínio Heliópolis|n|1483|-8312|-36390
+Condomínio Porta do Sol|n|3832|-23427|-47186
+Condomínio Fazenda Real|n|259|-1312|-48204
+Condomínio Vale da Santa Fé|n|3903|-23033|-46920
+Condomínio Aprovale|n|3492|-23689|-47238
+Condomínio Chácara das Águas|n|3492|-23725|-47161
+Condomínio Mirim Açu|n|3492|-23624|-47238
+Condomínio Nascentes do Parurú|n|3492|-23702|-47329
+Condomínio Patrimônio do Jahú|n|3492|-23660|-47182
+Condomínio Veleiros|n|3492|-23634|-47320
+Condomínio Village|n|3492|-23738|-47109
+Condomínio West Lake|n|3492|-23652|-47167
+Condomínio Residencial Pousada das Garças|n|3572|-21532|-49655
+Condomínio Vista Alegre|n|3572|-21554|-49625
+Condomínio da Rua Dourado|n|3572|-21546|-49663
+Condomínio Eco Vale|n|3415|-22582|-44990
+Condomínio Reserva do Vale|n|3415|-22575|-44980
+Condomínio Vales das Emas|n|5466|-17593|-52617
+Condomínio Eldorado|n|5535|-16055|-48094
+Condomínio Santa Rosa|n|5535|-16209|-48304
+Condomínios Cantinho do Pescador e Portal do Sol|n|5535|-16210|-48182
+Condomínio Horizonte Azul II|n|3540|-23152|-47119
+Condomínio Terras de Santa Tereza|n|3540|-23064|-47043
+Condomínio Village Ambiental Horizonte Azul|n|3540|-23141|-47122
+Condomínio Vivendas do Japi|n|3540|-23201|-47032
+Condomínio Bica d'Água|n|3525|-22387|-46845
+Condomínio Chácara Duas Pontes|n|3525|-22389|-46805
+Condomínio Julieta|n|3525|-22470|-46809
+Condomínio Recanto do Rio do Peixe|n|3525|-22459|-46730
+Condomínio Parque Real|n|3690|-24262|-47035
+Condomínio Orquídea Bela Vista|n|101|-3195|-60156
+Condomínio Apolinário|n|3609|-21532|-47100
+Condomínio Seranila|n|3622|-22924|-47256
+Condomínio Guaratuba|n|3338|-23771|-45951
+Condomínio Morada da Praia|n|3338|-23728|-45867
+Condomínio Cajazeiras|n|1289|-6866|-38584
+Condomínio de Chácaras Aeroporto|n|3883|-21894|-50499
+Condomínio Antiqueira I, II e III|n|3687|-21255|-50103
+Condomínio Belvedere|n|3687|-21289|-50127
+Condomínio Haras Patente|n|3547|-22714|-47022
+Condomínio Long Island|n|3547|-22736|-47050
+Condomínio Blue Clube de Morar|n|3744|-24516|-47868
+Condomínio Bosque das Águas|n|1585|-7918|-35041
+Condomínio Haras de Aldeia|n|1585|-7908|-35074
+Condomínio Privê das Jaqueiras|n|1585|-7927|-35148
+Condomínio Cachoeira dos Cayapós|n|3333|-20927|-47560
+Condomínio Residencial West Country Residence|n|1573|-8102|-35168
+Condomínio Monte Clair|n|3790|-23256|-46234
+Condomínio Santa Isabel|n|3790|-23239|-46219
+Condomínio Itaúna|n|4052|-23342|-51039
+Condomínio João Minussi|n|3822|-21611|-46919
+Condomínio Pássaros e Flores|n|3865|-21499|-48559
+Condomínio Porta do Sol|n|3586|-23447|-47197
+Condomínio Vale dos Pêssegos|n|3586|-23592|-47191
+Condomínio das Paineiras|n|3819|-20564|-47857
+Condomínio São João do Caí e Condomínio Jacaré|n|3362|-23279|-47090
+Condomínio Iporanga/Residencial Gran Ville|n|3377|-22696|-45513
+Condomínio Recanto do Jordão|n|3377|-22754|-45558
+Condomínio Residentiel YY Été Et Hiver e Condomínio Villa Real|n|3377|-22707|-45574
+Condomínio Sobre As Nuvens|n|3377|-22737|-45605
+Condomínio Residencial Laranjeiras|n|3227|-23338|-44670
+Condomínio Boa Vista|n|3551|-21020|-47691
+Condomínio Pingo d'Ouro|n|3551|-21060|-47842
+Condomínio Recanto do Rio Pardo|n|3551|-21058|-47828
+Condomínio Savassol|n|3551|-21067|-47820
+Condomínio Fazenda Alta Vista / Condomínio Reserva São José|n|3775|-23622|-47549
+Condomínio Serra da Mesa Park|n|5560|-14100|-48781
+Condomínio Thynana|n|5560|-14384|-48999
+Condomínios e Ranchos Lago Serra da Mesa|n|5560|-14484|-49051
+Condomínio Tiradentes|n|2340|-20184|-44132
+Condomínio Terra Fértil|n|2714|-19934|-44451
+Condomínio Serra Verde|n|3830|-22571|-48004
+Condomínio Paraiso da Serra|n|2352|-19779|-43652
+Condomínio Morada do Sol|n|3653|-20749|-47866
+Condomínio Nossa Senhora das Graças|n|3715|-21025|-48017
+Condomínio Portal do Cerrado|n|5354|-16856|-49018
+Condomínio Recanto das Matas|n|5354|-16909|-48962
+Condomínio das Palmeiras|n|5354|-16896|-48982
+Condomínio Haras Residence|n|1930|-12360|-38819
+Condomínio Porto Belo|n|1781|-11243|-37299
+Condomínio Estância Amália|n|3733|-21406|-49719
+Condomínio Estância Primavera|n|3733|-21406|-49731
+Condomínio Maurício Aparecido da Silva|n|4108|-23322|-52101
+Condomínio Residencial Riviera Garden|n|4108|-23369|-52080
+Condomínio Residencial Ana Carolina|n|3412|-21316|-47743
+Condomínio Residencial Village da Serra|n|3299|-23571|-47704
+Condomínio Palmeiras e Pouso Alegre|n|5480|-14267|-48308
+Condomínio Três Barras|n|5480|-14194|-48536
+Condomínio de Ranchos - Tupiraçaba|n|5480|-14412|-48963
+Condomínio Granja Virgínia|n|3474|-23474|-46030
+Condomínio Colinas de Santa Izabel|n|3760|-22780|-47538
+Condomínio Balneário Quintas do Lago|n|2426|-20271|-44752
+Condomínio Veredas Tropical|n|2426|-20259|-44766
+Condomínio Veredas do Lago|n|2426|-20264|-44774
+Condomínio Fazenda Real|n|1381|-7217|-35148
+Condomínio Prime Ville|n|2433|-20100|-48315
+Condomínio Paraíso das Águas|n|3381|-22935|-50436
+Condomínio Portal das Águas|n|3381|-22906|-50537
+Condomínio Vale das Águas|n|3381|-22903|-50402
+Condomínio Rural Magnatas Clube de Lazer e Preservação Ecológica|n|4110|-25754|-49296
+Condomínio Estância Beira Rio|n|5330|-16098|-48371
+Condomínio Interlagos|n|5330|-16194|-48456
+Condomínio Recanto das Garças e Outros|n|5330|-16147|-48587
+Condomínios Estância Canaã, Estância Ligeirinho e Caxambu|n|5330|-16209|-48379
+Condomínios Interlagos, Summer Lake e Vila do Pescador|n|5330|-16117|-48358
+Condomínio Luminosa e Chácaras|n|5388|-15784|-48404
+Condomínio Nova América e Chácara Córrego 3 Pontes|n|5388|-15772|-48471
+Condomínio Green Village|n|3699|-23078|-46425
+Condomínio Náutico Piracaia|n|3699|-23012|-46403
+Condomínio Porto Laranjeiras|n|3699|-23001|-46394
+Condomínio Vereda Jatobá|n|3699|-23013|-46415
+Condomínio Privê Vila Velha|n|1547|-7789|-34863
+Condomínio Reserva do Valle|n|3230|-22570|-44052
+Condomínio Maria Vitória I|n|3423|-22585|-48313
+Condomínio Maria Vitória II|n|3423|-22582|-48315
+Condomínio Maria Vitória III|n|3423|-22579|-48315
+Condomínio Monte Belo|n|3803|-22596|-46942
+Condomínio Village Paraíso|n|3385|-23548|-47757
+Condomínio Balneário Mangaba|n|2245|-18996|-45350
+Condomínio Alpes d'Ouro|n|3346|-23168|-46457
+Condomínio MARF 2|n|3346|-23122|-46457
+Condomínio Vale do Sol|n|3346|-23130|-46452
+Condomínio Vista Alegre|n|3346|-23115|-46456
+Condomínio Real Village|n|3297|-23414|-47056
+Condomínio Villa Verde|n|3297|-23417|-47053
+Condomínio Residencial Eco Ville|n|3332|-21911|-50736
+Condomínio Morada do Lago|n|2634|-19564|-43886
+Condomínio Recanto da Serra|n|5422|-16847|-49488
+Condomínio Residencial Garden Village|n|3742|-22204|-51293
+Condomínio Caribe|n|3392|-20753|-51598
+Condomínio Ipê|n|3392|-20745|-51600
+Condomínio Beira Rio|n|3601|-20156|-48071
+Condomínio Cidade Praiana|n|3601|-20156|-48032
+Condomínio Maria da Glória|n|3601|-20156|-48052
+Condomínio Marina Clube|n|3601|-20172|-48059
+Condomínio Portal do Rio Grande|n|3601|-20110|-47977
+Condomínio do Elvis|n|2691|-19804|-45723
+Condomínio Quinta dos Lagos|n|3667|-23445|-45615
+Condomínio Vila Camargo|n|3667|-23376|-45670
+Condomínio Porto do Lago/Vaca Brava|n|5324|-16302|-48499
+Condomínio Lago Azul e Condomínio Recanto Shangri-lá|n|3359|-21107|-50160
+Condomínio Lagoa Country Club|n|4714|-30166|-50255
+Condomínio Itambé|n|2407|-20387|-46994
+Condomínio Farol de Itaipu|n|267|-744|-48036
+Condomínio Industrial|n|5545|-18920|-50655
+Condomínio Ilha do Sol|n|3443|-23302|-49590
+Condomínio Lago Azul|n|3443|-23398|-49576
+Condomínio Santa Ruth|n|4276|-23060|-50991
+Condomínio Filhos do Sol|n|3483|-22618|-47064
+Condomínio Alpha Residence|o|5569|-15983|-48049
+Condomínio Boa Esperança|o|5569|-15758|-47694
+Condomínio Flamboyant III|o|5569|-15982|-48084
+Condomínio Nova Canaã|o|5569|-15978|-48090
+Condomínio Park Brasília|o|5569|-16024|-47769
+Condomínio Residencial Bella Arte|o|5569|-15988|-48076
+Condomínio Rural Vivendas da Serra|o|5569|-15668|-47802
+Condomínio Vale do Sol|o|5569|-15738|-47700
+Condomínio Marinheiro|n|2765|-19201|-47655
+Condomínio Gran Reserva|n|2545|-20193|-49100
+Condomínio Lago do Sol|n|2545|-20281|-49155
+Condomínio Marina Complexo Náutico|n|2545|-20187|-49095
+Condomínio Reserva Rio Grande|n|2545|-20193|-49102
+Condomínio Rio Grande|n|2545|-20302|-49221
+Condomínio Beira Rio|n|4286|-22640|-52710
+Condomínio Pietro Patrocínio / Nossa Senhora de Fátima / Santa Giana|n|3675|-20604|-47311
+Condomínio Eldorado|l|3067|-18994|-48447
+Condomínio Lago Verde|l|3067|-19075|-47934
+Condomínio Morada das Flores|n|2355|-21821|-46473
+Condomínio Estância do Espírito Santo|n|3350|-21621|-49178
+Condomínio Piracema / Praia Pio XI|n|3350|-21621|-49183
+Condomínio Agro Industrial|n|3189|-22167|-41741
+Condomínio Estação|n|2290|-21328|-46118
+Condomínio A Montanha|n|3624|-22920|-46768
+Condomínio Sétimo Céu|n|3835|-21454|-47551
+Condomínio Estrela Dourada|n|4151|-25544|-53336
+Condomínio Sombra da Mata|n|4151|-25533|-53382
+Condomínios e Chácaras Rio Araguaia|n|5483|-13573|-50763
+Condomínio Águas Claras|n|4214|-23293|-49709
+Condomínio Professor Henrique José de Souza|n|2437|-21881|-45065
+Condomínio Salto das Bananeiras I e II|n|4014|-23661|-52206
+Condomínio Fazenda das Roseiras|n|3178|-22295|-43149
+Condomínio Sítio Roseiral|n|2868|-19500|-44128
+Condomínio Morada Paraíso das Águas|n|3489|-21086|-49223
+Condomínio Monte Carlo / Água Viva|n|4026|-23676|-52124
+Condomínio Sete Lagos|n|2379|-19615|-44205
+Condomínio Doce Mar|n|3602|-22550|-48384
+Condomínio Porto das Águas|n|4188|-22695|-51351
+Condomínio Pontal das Garças/Condomínio Águas de Igaratá|n|3497|-23212|-46103
+Condomínio Portal de Igaratá|n|3497|-23214|-46122
+Condomínio Entre Serras e Águas|n|3898|-22919|-46398
+Condomínio Chácaras Centenário|n|3983|-22699|-51570
+Condomínio Cachoeiras do Tangará|n|2882|-20112|-43733
+Condomínio Nova Itália|n|5487|-16379|-49281
+Condomínio do Marco|n|4956|-27728|-52752
+Condomínio de Chácaras|n|5456|-16596|-48941
+Condomínio Areal|n|5469|-15855|-51464
+Condomínio Macaúba|n|5469|-15533|-51728
+Condomínio Paraíso|n|5469|-15880|-51430
+Condomínio Praia Bela|n|5469|-15940|-51327
+Condomínio Orypaba|n|3616|-22696|-46708
+Condomínio Chácaras São José|n|3804|-21009|-50443
+Condomínio Claito Bistafra|n|3804|-20943|-50552
+Condomínio Estância Oggi|n|3804|-20950|-50522
+Condomínio Fazenda das Paineiras Gleba D|n|3804|-21035|-50463
+Condomínio Itapuã Residencial Park|n|3804|-21014|-50440
+Condomínio Parque Recreio Beira Rio|n|3804|-21024|-50445
+Condomínio Rancho Amigos do Rio|n|3804|-21027|-50450
+Condomínio Riviera da Barra|n|3804|-21009|-50436
+Condomínio São José dos Macaúbas|n|3804|-20997|-50429
+Condomínio Rio dos Bois|n|5385|-16969|-49744
+Condomínio Recanto Sonhado II|n|5534|-16455|-49220
+Condomínio Olhos d'Água|n|2982|-20795|-46196
+Condomínio Gran Royalle|n|2440|-19650|-43997
+Condomínio Recanto do Lazer|n|5107|-22273|-52791
+Condomínio Nasa Park|n|5146|-20278|-54514
+Condomínio Ipanema|n|4118|-22679|-53087
+Condomínio Boa Vista - Wadson|n|3104|-21143|-41644
+Condomínio Green Ville|n|1437|-7209|-35155
+Condomínio Parque Aquático I|n|3571|-22516|-46626
+Condomínio Bela Vista I|n|2998|-22124|-45818
+Condomínio Lago Azul|n|3769|-21348|-49478
+Condomínio Santa Bárbara|n|3549|-23324|-45725
+Condomínio Vivenda dos Pescadores|n|4012|-23589|-52285
+Condomínio do Ivaí|n|4012|-23576|-52299
+Condomínio Vilage Colombo|n|3598|-21202|-49503
+Condomínio Portal dos Pássaros|n|3275|-23555|-47887
+Condomínio Alto da Serra|n|5523|-16594|-49643
+Condomínio Chácaras do Bosque|n|5288|-11987|-55260
+Condomínio Ilha Bela|n|5407|-16064|-51136
+Condomínio Paraíso do Rio Claro|n|5407|-15994|-51217
+Condomínio Praia Grande|n|5407|-16029|-51213
+Condomínio Alphaville|n|4054|-23262|-51880
+Condomínio Recreio Pousada da Garça|n|3324|-21251|-49921
+Condomínio Tamanduá|n|3792|-22619|-48156
+Condomínio Morada da Praia|n|3767|-21407|-49597
+Condomínio Vale do Sol|n|3767|-21406|-49600
+Condomínio Xangrilá|n|3767|-21443|-49569
+Condomínio Belvedere|n|4105|-22662|-51631
+Condomínio Sítio Sinhá|n|5371|-16723|-49045
+Condomínio Lagoa Nova|l|3033|-19345|-44208
+Condomínio Portal da Serra|n|2486|-21013|-42984
+Condomínio Sobradinho|n|3268|-21304|-49693
+Condomínio Beira Rio|n|4066|-22576|-51957
+Condomínio Rural Esplanada de Viamão|l|5090|-30188|-50912
+Condomínio Rural Laredo|l|5090|-30189|-50941
+Condomínio Lago Azul|n|5421|-18653|-50185
+Condomínio Enseada da Fronteira|n|3756|-20059|-47447
+Condomínio Águas de Jaguara|n|3756|-20022|-47447
+Condomínio Areia Branca|n|3462|-21162|-50160
+Condomínio Novo Paredão|n|3462|-21204|-50149
+Condomínios: Paraíso I e II, Guarujá, Castelamare I e II|n|3462|-21240|-50151
+Condomínio Pouso Alto|n|5492|-16311|-49268
+Condomínio Recanto das Águas|n|3451|-22906|-50693
+Condomínio Água Azul|n|3451|-22941|-50779
+Condomínio Babilônia|o|3067|-18969|-48429
+Condomínio Beira Rio|o|3067|-18889|-48046
+Condomínio Chácaras Recanto das Árvores|o|3067|-19068|-48360
+Condomínio Vale do Miranda|o|3067|-18903|-48047
+Condomínio de Chácaras El Colorado|o|3067|-19007|-48445
+Condomínio de Chácaras Peroba|o|3067|-19032|-48520
+Condomínio Santa Rosa|n|5462|-15525|-50710
+Condomínio Aspen|o|3754|-21300|-47810
+Condomínio Chácara Bejui|n|5373|-14032|-48552
+Condomínios de chácaras Jacaré / Irara Preta / Salve a Natureza|n|3518|-21899|-48781
+Condomínio Costa da Serra|n|4523|-27706|-49106
+Condomínio Fazenda Vitória|n|3734|-23232|-48066
+Condomínio Rural Tasso Jereissati|a|999|-7392|-38695
+Condomínio Estância da Mata|o|2448|-19834|-44109
+Condomínio Vista Alegre|o|2448|-19827|-44116
+Condomínio Pádua Diniz|n|3604|-19973|-50186
+Condomínio Vale dos Pássaros|n|3604|-19931|-50182
+Condomínio das Palmeiras|n|3604|-19943|-50141
+Condomínio Retiro das Palmeiras|l|5180|-20646|-51798
+Condomínio Ilha Bella|n|4267|-22745|-53189
+Condomínio Royal Garden|n|4267|-22749|-53203
+Condomínio Águas Claras|n|4267|-22735|-53146
+Condomínios Pousadas do Rio Paraná e Eldorado|n|4267|-22759|-53234
+Condomínio Residencial Vitória|n|3355|-21151|-50172
+Condomínio de Chácaras Aldeia dos Pilões|n|5390|-16503|-50600
+Condomínio Água Bonita|o|3700|-22739|-47763
+Condomínio Rural Hollywood|o|2743|-16798|-43749
+Condomínio Vila Nevada|n|4490|-27920|-50128
+Condomínio Mansões do Lago|o|5338|-16323|-49028
+Condomínio Náutico|n|2250|-20075|-48174
+Condomínio Asas da Paz|o|3452|-20494|-47472
+Condomínio Bela Vista|o|3452|-20553|-47497
+Condomínio Bom Jardim|o|3452|-20519|-47519
+Condomínio Sol Nascente|o|3452|-20517|-47239
+Condomínio Vale do Sol|o|3452|-20579|-47442
+Condomínio Chácaras Rio Claro|o|3066|-19113|-47849
+Condomínio Eldorado|l|2805|-19121|-47241
+Condomínio Ecológico Portal Serra do Carmo|o|443|-10180|-48293
+Condomínio Sião|o|443|-10147|-48299
+Condomínio Alvorada|o|3570|-22539|-47319
+Condomínio Cleonice Sanches|o|3570|-22559|-47311
+Condomínio Moema|o|3570|-22567|-47318
+Condomínio Park Green Ville|o|3570|-22551|-47357
+Condomínio Ponderosa|o|3570|-22561|-47345
+Condomínio Pôr do Sol|o|3570|-22557|-47339
+Condomínio Renascer|o|3570|-22535|-47251
+Condomínio Sol Nascente|o|3570|-22569|-47337
+Condomínio São Gerônimo|o|3570|-22652|-47494
+Condomínio São Marcos|o|3570|-22557|-47315
+Condomínio Vitoria|o|3570|-22688|-47450
+Condomínio Cachoeira|l|3003|-20853|-46991
+Condomínio Campo Alegre|l|3003|-20961|-46973
+Condomínio Sucuri|n|3893|-21693|-49303
+Condomínio Sol Nascente|o|3544|-23267|-46122
+Condomínio Aerovilas|o|2490|-20241|-44805
+Condomínio Morada do Jacarandá|o|2490|-20096|-44944
+Condomínio Canto das Águas|o|2600|-19430|-42634
+Condomínio de Chácaras Canto da Mata|o|5306|-11775|-55586
+Condomínio Zanata|o|5457|-16517|-48002
+Condomínios Águas do Corumbá III|o|5457|-16507|-48008
+Condomínio Rural e Clube Naútico Toledo|l|4114|-24507|-54318
+Condomínio Paquetá I|o|3298|-21049|-50523
+Condomínio Santa Fé I|o|3298|-21064|-50370
+Condomínio Recanto das Maravilhas|o|2581|-20029|-44085
+Condomínio Arantes|u|5161|-19626|-51039
+Condomínio Morada do Sol|l|2775|-20718|-44920
+Condomínio Quintas da Serra|l|2352|-19846|-43681
+Condomínio Boa Vista|o|3077|-21584|-45514
+Condomínio Villaggio Portofino|o|3387|-23572|-45301
+Condomínio Monteville|o|2445|-20622|-43771
+Condomínio Portal São José|o|3553|-22347|-48625
+Condomínio Araguaia|o|3304|-22267|-47218
+Condomínio Fazenda Real Residence|l|1781|-11269|-37280
+Condomínio Cedro|o|2902|-19804|-43691
+Condomínio Greengolf|o|3896|-22930|-46978
+Condomínio Santa Helena|o|5381|-18100|-47938
+Condomínio Estância Alpina|o|2763|-20208|-43908
+Condomínio Quintas do Morro|o|2763|-20110|-43925
+Condomínio Recanto dos Coqueiros|o|2287|-19510|-47035
+Condomínio das Acácias|o|2802|-20713|-46655
+Condomínio dos Ipês|o|2802|-20757|-46622
+Condomínio Jacutinga|o|3963|-23222|-51202
+Condomínio Novo Horizonte|o|3963|-23221|-51209
+Condomínio Recanto Recreio dos Pioneiros|o|3963|-23236|-51188
+Condomínio Pontal do Lago - Barreiro de Cima|o|2680|-21146|-45015
+Condomínio Esmeralda do Lago|o|5370|-17916|-48535
+Condomínio Vale do Lago|o|5370|-17767|-48527
+Condomínios das Nações|o|5370|-17716|-48777
+Condomínio das Acácias|o|3657|-23056|-49878
+Condomínio Vargem Grande|o|2794|-19714|-44501
+Condomínio 1 dos Irrigantes Entre Ribeiro|o|2793|-16967|-46367
+Condomínio Capitanias|o|3888|-23508|-45197
+Condomínio Bela Vista|o|2513|-19788|-44404
+Condomínio Estância Campo Alegre|o|2513|-19765|-44356
+Condomínio Paraíso das Taquaras|o|2513|-19762|-44417
+Condomínio Sela Dourada|o|2513|-19753|-44346
+Condomínio do Matuto|o|2513|-19770|-44390
+Condomínio Rural - Lajeado Bonito|l|4154|-24156|-50785
+Condomínios Parque do Calhau e Estância das Águas|l|2397|-20261|-44734
+Condomínio Rural Lagoas da Serra|o|2389|-19764|-42097
+Condomínio Rural Recanto das Águas|o|2389|-19759|-42098
+Condomínio Chácara Alvorada|o|3311|-23353|-46311
+Condomínio Vale do Sol|o|3049|-19536|-42614
+Condomínio São Pedro|a|320|-8852|-49561
+Condomínio Lagoa Prateada|o|2259|-21456|-45995
+Condomínio Monjolinho|o|2259|-21373|-45849
+Condomínio Recanto Feliz|o|2259|-21435|-46020
+Condomínio Recanto de Fama|o|2259|-21461|-45839
+Condomínio Vale do Luar|o|2259|-21400|-45839
+Condomínio Cantagalo|o|3087|-20806|-42879
+Condomínio Arapongas|o|3492|-23785|-47189
+Condomínio Monte Serrat|o|3492|-23769|-47108
+Condomínio West Village|o|3492|-23682|-47084
+Condomínio Reserva do Corumbá|o|5535|-16215|-48316
+Condomínio Volta Grande|l|3601|-20043|-48243
+Condomínio Esperança|o|3609|-21565|-47032
+Condomínio Porto do Rio Pardo|o|3609|-21620|-47060
+Condomínio Família Rocha|o|3883|-21965|-50480
+Condomínio São Mateus|o|3883|-21935|-50447
+Condomínio Chácara Paraíso|o|3687|-21277|-50053
+Condomínio Ipê|o|3687|-21296|-50110
+Condomínio Moinho de Vento|o|3687|-21236|-50113
+Condomínio Lago da Barra|o|3547|-22667|-46965
+Condomínio de Ranchos São José|o|3491|-21768|-49043
+Condomínio de Ranchos (Ranchos Bedori)|o|2548|-20322|-48934
+Condomínio Park Aquático|o|1573|-8114|-35146
+Condomínio Floresta|o|3058|-21474|-45580
+Condomínio Buriti da Cascata|o|2322|-19733|-45202
+Condomínio Pica Pau|o|2322|-19762|-45230
+Condomínio Recanto da Cascata|o|2322|-19748|-45195
+Condomínio Jardim dos Ipês|o|3721|-21871|-47500
+Condomínio Recanto Dourado|o|4052|-23206|-50972
+Condomínio Residencial Gran Royalle|o|2930|-19440|-42500
+Condomínio Village dos Lagos Eco Park|o|2930|-19341|-42514
+Condomínio dos Pequis|l|2868|-19481|-44134
+Condomínio Ferreira|o|5560|-14256|-48966
+Condomínio Linda Vista|o|5560|-14236|-48977
+Condomínio Vale do Rio Grande|o|2632|-19843|-50367
+Condomínio Branco Peres|o|3527|-21556|-48824
+Condomínio Flamboyant|o|5526|-17775|-50742
+Condomínio Naomi|o|2693|-21647|-45909
+Condomínio Rio Claro|o|5435|-16490|-50998
+Condomínio Estância Lamonato|o|3733|-21427|-49740
+Condomínio Namá|o|3733|-21503|-49739
+Condomínio Santo André|o|3733|-21504|-49743
+Condomínio Vale do Sol|o|3733|-21519|-49749
+Condomínio Campo Ville|o|4108|-23331|-52740
+Condomínio Flor de Laranjeiras|o|4108|-23329|-52708
+Condomínio Residencial Solar das Palmeiras|o|4108|-23330|-52716
+Condomínio Solares|o|2561|-18753|-42916
+Condomínio Caramujo|o|5480|-14397|-48181
+Condomínio Ouro Fino|o|5480|-14590|-48974
+Condomínio Rio do Peixe|o|5480|-14286|-48920
+Condomínio Meneses|o|2850|-19100|-45085
+Condomínio Recanto da Sucupira|o|2850|-18923|-44798
+Condomínio Hípica da Lagoa|o|2426|-20331|-44673
+Condomínio Recanto das Garças|o|2426|-20326|-44717
+Condomínio Recanto do Sossego|o|2426|-20337|-44706
+Condomínio Águas de Corumbá|o|2426|-20407|-44691
+Condomínio Estância do Lago|o|2433|-20033|-48189
+Condomínio Recanto do Lago|o|2433|-20033|-48188
+Condomínio do Pastor / Fazenda da Mata|o|2433|-20119|-48288
+Condomínio Jardim das Flores|o|3381|-22929|-50488
+Condomínio Vila Bela|o|3381|-22904|-50416
+Condomínio Bosque das Seringueiras|o|2860|-19211|-48778
+Condomínio Parque dos Ipês|o|3605|-21145|-51079
+Condomínio Aldeia do Lago|o|2946|-19971|-45294
+Condomínio Monte Verde|o|2946|-20066|-45292
+Condomínio Paraíso|o|2946|-20068|-45332
+Condomínio dos Buritis|o|2946|-20117|-45295
+Condomínio dos Pássaros|o|2946|-20113|-45293
+Condomínio das Nascentes|o|5330|-16011|-48561
+Condomínio Vau dos Angicos|o|5388|-15674|-48282
+Condomínio Primavera|o|3565|-23088|-47896
+Condomínio Vivendas de Taruaçu|o|2980|-21594|-42938
+Condomínio Porto do Gato|o|5465|-13790|-48394
+Condomínio Rosa de Saron|o|4244|-25391|-54407
+Condomínio Balneário do Lago Residence Club|o|2397|-20243|-44756
+Condomínio Estiva Grande|o|2397|-20210|-44733
+Condomínio Estâncias do Lago|o|2397|-20250|-44753
+Condomínio Mirrage Náutico Club|o|2397|-20293|-44725
+Condomínio Monte Verde|o|2397|-20172|-44771
+Condomínio Pé da Serra|o|2397|-20102|-44775
+Condomínio Recanto das Pedrinhas|o|2397|-20299|-44718
+Condomínio Recanto do Beija Flor|o|2397|-20156|-44741
+Condomínio Recanto dos Pássaros|o|2397|-20308|-44709
+Condomínio Residencial Real Ville|o|2397|-20293|-44715
+Condomínio Sossego do Sena|o|2397|-20301|-44707
+Condomínio Santa Helena|o|4277|-23564|-49655
+Condomínio Madrugada|o|3385|-23532|-47726
+Condomínio Mirante do Tietê|o|3495|-22511|-48612
+Condomínio Ecoville|o|3297|-23446|-47028
+Condomínio Rota do Sol|o|4990|-29081|-50898
+Condomínio Portal do Lago|o|2825|-21110|-45161
+Condomínio Barra do Rio Pintado|o|5542|-13550|-50247
+Condomínio Pousada das Garças|o|2399|-20861|-46165
+Condomínio Campo Grande|o|2622|-20322|-44932
+Condomínio Águas de Trindade|o|2622|-20292|-44933
+Condomínio Talismã|o|5422|-16886|-49620
+Condomínio Nova Alphaville|o|2742|-21220|-46956
+Condomínio Recanto das Araras|o|5169|-18939|-54916
+Condomínio Bela Vista|o|3924|-22960|-50241
+Condomínio Canoas II|o|3924|-22951|-50251
+Condomínio Encontro das Águas|o|3630|-23176|-46408
+Condomínio Santa Cecília|o|3630|-23190|-46397
+Condomínio Portal do Sol|o|4289|-25786|-49140
+Condomínio Village Parahybuna|o|3667|-23456|-45595
+Condomínio Sombra da Mata|o|5324|-16266|-48491
+Condomínio Rio Tesouras|o|5395|-14759|-50431
+Condomínio Náutico Riviera do Lago|o|2328|-21171|-44883
+Condomínio Rio Pardo|o|3278|-21163|-47627
+Condomínio Ipês Amarelos|o|3365|-21599|-46568
+Condomínio Bela Vista|o|2767|-21103|-46446
+Condomínio Chácaras Bom Jardim|o|2706|-20085|-44161
+Condomínio Chácaras Habitat|o|5538|-14706|-47497
+Condomínio Lago Azul|o|3974|-25626|-51934
+Condomínio Pôr do Sol|o|4286|-22624|-52656
+Condomínio Terra Rica|o|4286|-22600|-52566
+Condomínio do Sossego|o|2294|-21309|-42915
+Condomínio Lagoa da Garça|o|2326|-19603|-42435
+Condomínio Quatro Estações|o|2326|-19604|-42420
+Condomínio Recanto Verde|o|2326|-19615|-42433
+Condomínio Balneário da Lagoa|o|2710|-19498|-45011
+Condomínio Beira Rio|o|2710|-19517|-45005
+Condomínio Buritizinho|o|2710|-19402|-45347
+Condomínio Vicente de Paula|o|2710|-19234|-45176
+Condomínio Estância das Graças|o|2529|-18791|-44995
+Condomínio Praia Nova|o|2529|-18808|-44973
+Condomínio Praia Rica|o|5561|-15482|-49683
+Condomínio Varandas do Guapore|o|7|-12440|-63697
+Condomínio Alto do Canjicas|o|2823|-19930|-44985
+Condomínio Caminho da Cachoeira Saldanha|o|2823|-19928|-45111
+Condomínio Condado do Canjicas|o|2823|-19941|-44992
+Condomínio Residencial Palmas do Paiol|o|3555|-22962|-46371
+Condomínio Clube Náutico Sucuri|l|3714|-21691|-49318
+Condomínio Cantos da Mata|o|2575|-19444|-42245
+Condomínio Vivendas dos Lagos|o|2575|-19447|-42244
+Condomínio Rural da Maity|o|495|-6145|-47330
+Condomínio Portal da Prata|o|2964|-20065|-44828
+Condomínio Residencial Casa e Campo|o|2964|-19999|-44847
+Condomínio Rural La Plata|o|2964|-20038|-44838
+Condomínio Vista Alegre|o|2964|-20012|-44855
+Condomínio Mota|o|4014|-23690|-52122
+Condomínio Água Grande|o|4014|-23648|-52228
+Condomínio Cana Brava|o|2846|-20128|-48598
+Condomínio Gran Rio|o|2846|-20157|-48667
+Condomínio Água Viva|o|2846|-20130|-48597
+Condomínio Portal dos Nobres|o|3389|-20039|-49859
+Condomínio Pôr do Sol|o|2395|-20562|-44838
+Condomínio Vista Linda|o|2395|-20556|-44843
+Condomínio de Chácaras Ribeirão Sozinho|o|5357|-16562|-49007
+Condomínio às Margens da BR 457 / GO 010|o|5357|-16613|-48990
+Condomínio Vale da Mata|o|2882|-20097|-43827
+Condomínio Residencial Eco Paraíso|o|3902|-22215|-49860
+Condomínio Lago Azul|o|4196|-22811|-51144
+Condomínio Sonho Dourado|o|4196|-22801|-51147
+Condomínio Jardim Sereno|o|5487|-16355|-49302
+Condomínio Roldão|o|5487|-16331|-49299
+Condomínio Santa Bárbara|o|5487|-16344|-49294
+Condomínio Morada do Sol|o|2286|-19971|-45158
+Condomínio Cachoeira das Pedras|o|3002|-20218|-44935
+Condomínio São Francisco|o|3002|-20188|-45020
+Condomínio Vale do Itapecerica|o|3002|-20222|-44919
+Condomínio Vivendas da Serra Negra|o|3002|-20185|-45014
+Condomínio Recanto Água Viva|o|3413|-20446|-47454
+Condomínio Cascaeiras|o|2746|-18617|-45323
+Condomínio Frente da Ilha|o|4552|-26565|-52468
+Condomínio Pôr do Sol|o|5469|-15858|-51427
+Condomínio Engenho Velho|o|3757|-21606|-47875
+Condomínio Rancho|o|2533|-19836|-44399
+Condomínio dos Professores|o|2533|-19908|-44409
+Condomínio Florata|o|5534|-16490|-49264
+Condomínio Mina Encantada|o|5442|-15776|-50888
+Condomínio Bela Vista|o|3950|-25493|-53426
+Condomínio Ecológico Amigos da Natureza|o|3950|-25491|-53427
+Condomínio Pontal do Lago|o|3950|-25496|-53427
+Condomínio Sol Nascente|o|5067|-27566|-52746
+Condomínio Fazenda Jacuba|o|2329|-20230|-44182
+Condomínio Vale do Luar|o|2329|-20319|-44218
+Condomínio Sinted|o|5107|-22261|-52781
+Condomínio das Ameixas|o|2323|-22019|-44180
+Condomínio dos Borges|o|2631|-21204|-44839
+Condomínio Morada do Sol|o|3745|-20631|-47508
+Condomínio Clube Náutico Porto Britânia|o|4167|-24677|-54237
+Condomínio Sucuriú|o|5160|-19058|-53021
+Condomínio Sol Nascente|o|2958|-19916|-49765
+Condomínio Rio dos Bois - Quinhentos Réis|o|5558|-17922|-50300
+Condomínio Village Tietê III|o|3767|-21413|-49589
+Condomínio Aliança|o|5327|-14756|-47674
+Condomínio Piovesana|o|3349|-22213|-48775
+Condomínio Lagoa Bonita|o|5421|-18615|-50242
+Condomínio Recanto do Aporé|o|5440|-19393|-51007
+Condomínio Mangueira|o|3756|-20020|-47447
+Condomínio Ranchos Rifaina-Igarapava|o|3756|-19999|-47439
+Condomínio Águas da Jaguara|o|3756|-20021|-47449
+Condomínio Reserva Rio dos Bois|o|5403|-17301|-49651
+Condomínio Rural Residencial da Paz|o|4097|-22906|-50654
+Condomínio Nelson Longati|o|2459|-21033|-44171
+Condomínio Prainha|o|5352|-16129|-52468
+Condomínio Aroeira|o|3604|-19918|-50151
+Condomínio Recanto dos Eucaliptos|o|3604|-19920|-50173
+Condomínio Mato Seco - Lago Azul|o|5554|-18387|-47831
+Condomínio Recanto do Dourado|o|2583|-21117|-44781
+Condomínio Paia|o|5464|-15042|-48633
+Condomínio Boa Vista do Frutal|o|3655|-22321|-50301
+Condomínio Santa Izabel|o|3784|-21294|-47478
+Condomínio Fazenda São Pedro Rio Piracanjuba|o|5328|-17992|-48862
+Condomínio Privê Água Viva|o|5328|-18153|-48862
+Condomínio Rio Turvo|o|5539|-16808|-50284

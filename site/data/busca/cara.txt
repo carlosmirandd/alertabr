@@ -1,0 +1,337 @@
+Cara Cara|b|4186|-25164|-50108|42594
+Jardim Carapina|b|3166|-20232|-40286|14596
+Carandá|b|5122|-20440|-54572|10391
+Caranã|b|138|2842|-60721|12448
+Carapina Grande|b|3166|-20225|-40278|11738
+Nova Carapina I|b|3166|-20157|-40269|10197
+Nova Carapina II|b|3166|-20151|-40271|9483
+Balneário de Carapebus|b|3166|-20221|-40211|8304
+Caramujo|b|3222|-22889|-43065|8457
+Carananduba|b|169|-1096|-48406|5963
+Caranazal|b|264|-2435|-54734|8579
+Caravelas|b|2600|-19458|-42537|8957
+Praia de Carapebus|b|3166|-20233|-40218|4640
+Caratoíra|b|3174|-20316|-40353|4898
+Jardim Caranã|b|138|2854|-60724|4240
+Carapina|b|2558|-18847|-41945|5113
+Caramujos|b|3209|-22688|-43607|6626
+Lagoa de Carapebus|b|3166|-20224|-40219|3157
+Carajás|b|3067|-18931|-48250|2369
+Conjunto Carapina I|b|3166|-20244|-40268|2061
+Caramuru|b|2804|-18568|-46525|3064
+Caravágio|b|4451|-27818|-50303|2457
+Caravagio|b|4897|-29897|-50250|3600
+Cararu|b|946|-3823|-38425|2020
+Carambita|b|3263|-22226|-43714|1834
+Carapió|b|976|-3977|-38558|1726
+Caracanga|b|976|-3950|-38549|1376
+Caraúbas|b|934|-3712|-38823|667
+Carajá|b|4974|-30857|-55494|1003
+Carajás|b|2805|-18941|-46968|735
+Carazinho|b|5080|-28503|-50928|756
+Carazal|b|4788|-29399|-50945|528
+Caravággio|b|4887|-28754|-51612|470
+Caracol|b|4683|-29329|-50845|255
+Caramuru|b|4623|-30899|-51491|261
+Carapina|d|3166|-20195|-40256
+Carapanantuba|d|303|188|-50856
+Carapotós|d|1509|-8012|-36050
+Caracará|d|1057|-3716|-40018
+Caraíva|d|2137|-16807|-39147
+Carapajó|d|182|-2278|-49379
+Caratateua|d|174|-995|-46721
+Caravágio|d|5307|-12970|-55436
+Caramujo|d|5201|-15845|-57863
+Caraparu|d|259|-1372|-48155
+Caraíbas|d|1609|-8634|-39709
+Carabuçu|d|3185|-21216|-41590
+Carajá Seival|d|4664|-30699|-53666
+Caratuva|d|3930|-24007|-50135
+Caraibeiras|d|1631|-9106|-38083
+Caraípe|d|2182|-12761|-39091
+Caraíba|d|4570|-27216|-52325
+Caraíba|d|5565|-16908|-48399
+Caraíba do Norte|d|627|-6422|-42880
+Carajá|d|4088|-24463|-53420
+Caraguataí|d|2048|-13402|-41643
+Caraibuna|d|1933|-13750|-41151
+Carariacá|p|264|-2189|-54879
+Caramuru|p|1508|-7794|-35326
+Caraúba Torta|p|1508|-7781|-35368
+Caraíbas|p|1478|-8424|-36960
+Caraíbas velha 2|p|1478|-8433|-36960
+Caraíba Torta|p|1716|-9476|-36693
+Cara Branca|p|1578|-8015|-40525
+Carapanã|p|270|-6720|-51595
+Caraparu|p|185|-1777|-47238
+Carapina|p|1722|-10176|-36522
+Jardim Carandá|n|3848|-23418|-47513
+Caraíbas do Lino|p|1675|-9359|-38084
+Caratateua|p|195|-667|-47774
+Carapuça|p|1466|-7853|-37627
+Caraíba de Santa Teresa|p|2125|-9668|-43655
+Caracol|i|16|-9362|-64221
+Caraíba dos Ferros|p|1681|-9778|-36807
+Caraíba dos Brás|p|1899|-9581|-43380
+Carapebas|p|785|-3007|-41475
+Carambola|p|665|-4370|-45273
+Caraibeira|p|1541|-8909|-37879
+Carangola|p|3126|-20211|-41482
+Caraúbas I|i|934|-3645|-38771
+Caraíbas|p|689|-4085|-41970
+Povoado Caracará|p|181|-1086|-48745
+Caraíbas|p|2171|-13170|-44024
+Caratacá|p|2221|-9932|-39326
+Caranadeua|p|500|-1437|-46135
+Caraibinha|p|1683|-9488|-36691
+Carada|p|1749|-9837|-36984
+Sítio Caraíbas|p|1703|-9185|-37836
+Carão|p|1473|-8588|-36093
+Carás|p|947|-6926|-39490
+Caracol|p|525|-5124|-44178
+Caramuru 1|p|1610|-7806|-35904
+Caraíbas de Umburanas|p|2226|-10461|-41221
+Nova Caraíva|n|2137|-16798|-39152
+Caraíbas|p|1922|-9363|-39085
+Bairro Caratuva|p|4251|-23641|-50762
+Vila de Carapajó|q|182|-2279|-49378
+Carapuça|p|1242|-7436|-37654
+Lagoa das Caraibas|p|566|-3414|-42868
+Caracolzinho|p|1324|-7495|-35839
+Carau|p|1214|-5760|-36809
+Caracol|p|529|-5442|-44072
+Caraguatá|n|3587|-23380|-46647
+Caracóis de Baixo|n|2513|-19778|-44243
+Caracóis de Cima|n|2513|-19759|-44236
+Caraíbas|p|806|-6544|-42040
+Caraguatá|p|4307|-24707|-49530
+Caraíbas|q|1900|-10470|-40440
+Caramonas|p|2503|-21068|-43208
+Caravaggio|n|4768|-29175|-51344
+Alto Caracol|p|5123|-21736|-56879
+Carazinho|i|4694|-28259|-52745
+Carananduba|q|153|-1571|-48413
+Caracaraí|i|112|-6168|-61533
+Carangueijo I (Ilha das Flores)|i|125|-13|-67205
+Carapanã|i|125|82|-67275
+Carawatana|i|125|143|-67839
+Carará|q|166|-2805|-49666
+Lagoa do Carão|p|1815|-10610|-37265
+Caraíbas 2|q|2956|-15637|-45024
+Caranguejo|q|662|-3052|-45237
+Parque Caravelas|n|2930|-19456|-42528
+Caracas|p|3520|-24667|-48894
+Caramuru|n|3159|-20097|-40676
+Carará|q|233|-2715|-49853
+Carará 2|q|233|-2706|-49848
+Caraíbas|q|1546|-9037|-37255
+Caraguata Poty|i|4187|-25613|-48475
+Caraíbas / Caraíba|i|1528|-8665|-38143
+Carapina|q|2117|-12990|-43057
+Caranã|q|285|-1142|-46900
+Carari|q|222|-2583|-49501
+Carão|a|66|-9940|-68195
+Caratatiua|q|536|-2629|-43932
+Carangueijo|i|146|4053|-60590
+Caranguejo|q|563|-2988|-45073
+Caraíbas|n|2116|-13628|-42157
+Caraíbas|q|1753|-10231|-36951
+Carara-Mirim|q|496|-1460|-45686
+Carará|q|496|-1452|-45725
+Carão|q|628|-2957|-44768
+Caranda|i|5215|-13705|-59565
+Carajás|i|261|-8869|-49707
+Cararuau|i|145|4065|-60167
+Caracanã|i|150|4700|-60266
+Caraparu 2|i|150|4580|-60380
+Caraparu 3|i|150|4586|-60394
+Caraparu 4|i|150|4550|-60463
+Carão|q|494|-3376|-45176
+Caraíbas|i|1965|-9351|-38508
+Caraíbas|q|1983|-12567|-42074
+Carapina|i|1555|-9120|-38210
+Praia de Carapebus|n|3189|-22249|-41588
+Caranguejo|q|578|-2980|-45069
+Fazenda Caraiba|q|2202|-11507|-40210
+Caramuru|n|4067|-25156|-54277
+Caraíbas|i|1484|-8452|-37964
+Carapuca|q|3006|-20906|-44659
+Caraibeiras dos Teodósios|i|1718|-9247|-38094
+Caraíbas|q|2817|-15681|-44522
+Caraúbas|n|1157|-5457|-35291
+Carapira|q|534|-2071|-44565
+Caramuru|i|2119|-15427|-39700
+Caramuru Catarina Paraguaçu|i|2119|-15450|-39691
+Caracarás|q|1036|-7035|-40125
+Caracarás 1|q|1036|-7033|-40124
+Caracarás 2|q|1036|-7030|-40119
+Carapitanga|q|1759|-10510|-36494
+Caraíbas 1|q|763|-7720|-41702
+Caraíbas|q|763|-7736|-41679
+Caracaxá|a|1152|-5910|-35470
+Carás do Umari|l|989|-7159|-39274
+Caraíba|q|746|-9475|-42675
+Lagoa da Caraíba|q|746|-9377|-42821
+Lagoa da Caraíba|q|886|-9285|-42783
+Carapinas|q|2443|-18893|-43688
+Caraíbas|q|1761|-10227|-36958
+Cara Torta|a|686|-4114|-42489
+Caraíbas|q|1819|-10352|-36880
+Vila Caraguatá|n|4963|-28040|-54838
+Caramuru|n|3765|-21423|-50827
+Carapotos 1|o|1509|-8034|-35960
+Carapotos 2|o|1509|-8055|-35990
+Carapotos 3|o|1509|-8007|-35984
+Fazenda Caraça|o|3066|-19327|-47887
+Caracangas|l|976|-3942|-38549
+Caracangas 2|l|976|-3941|-38544
+Caracangas 3|l|976|-3948|-38548
+Carajás|l|231|-4566|-50277
+Caraíbas|a|1782|-10431|-36890
+Caraúbas|o|1057|-3641|-40244
+Carão|a|55|-9917|-68163
+Caracol|o|322|-7291|-48500
+Caraíbas|l|1821|-10725|-37756
+Carassu|u|1480|-8835|-35275
+Caraíbas|o|1784|-10933|-37572
+Comunidade Caramujo|o|5201|-15872|-57783
+Caraúna I|o|1041|-5317|-39445
+Caracol|o|2201|-11597|-38918
+Caraíba|o|2201|-11620|-38959
+Caraíbas Velha|o|1478|-8449|-36984
+Sítio Caraco|o|903|-4559|-37692
+Praia Carara|l|496|-1322|-45468
+Caraúbas|o|1045|-4881|-38002
+Caracatinga|o|1905|-12695|-38440
+Caraíbas|o|2641|-15796|-43351
+Caraibinhas|o|1716|-9484|-36685
+Fazenda Caraíbas|o|1578|-7977|-40121
+Sítio Caraíbas|o|1578|-8159|-39949
+Caraúbas|o|830|-4325|-41617
+Caraúna|o|1007|-5053|-38340
+Caraíbas II|o|1065|-3236|-39355
+Caraúbas|o|1065|-3236|-39356
+Caraúbas I|o|1065|-3233|-39363
+Carapiranga|o|3744|-24482|-47898
+Caratuva|o|4064|-25420|-50689
+Carapeba|o|1052|-3550|-38953
+Caraúbas|o|1052|-3581|-39212
+Alto das Caraúbas|o|918|-4367|-38082
+Caraíbas|o|1824|-10885|-38048
+Caranguejo|o|1051|-4097|-40873
+Sítio Caracol|o|1735|-9306|-37137
+Comunidade Carapina|o|80|-3627|-59189
+Caraíbas de Baixo|o|1821|-10724|-37768
+Caraíbas|o|661|-3518|-43836
+Caraíbas|o|2064|-13178|-42537
+Sítio Caraíbas|o|1073|-6734|-39156
+Sítio Caraíbas I|o|1073|-6737|-39160
+Caraíbas|o|2170|-13365|-44446
+Caravelas|o|1681|-9809|-36812
+Caraíbas|o|2088|-11514|-41224
+Sítio Caracará|o|984|-5850|-38626
+Sítio Caracará II|o|984|-5854|-38624
+Sítio Caranguejo|o|984|-5990|-38662
+Sítio Caranguejo III|o|984|-5997|-38658
+Carambola|o|564|-5525|-43078
+Condomínio Caramujo|o|5480|-14397|-48181
+Caraíba|o|2021|-11263|-38342
+Fazenda Caraíba|o|793|-4065|-42843
+Alto Caraíba|o|1899|-9471|-43419
+Caraíba|o|1899|-9468|-43423
+Caraíba do Brás|o|1899|-9587|-43376
+Caraconha|o|1888|-12541|-38903
+Caraúbas|o|1014|-5604|-40733
+Caraúbas II|o|1014|-5608|-40729
+Sítio Caraíbas|o|1537|-8406|-37685
+Caracol I|o|1001|-7388|-38880
+Caracol II|o|1001|-7388|-38875
+Caracará|o|181|-1148|-48744
+Caracol|o|2171|-12967|-43978
+Carauno|o|948|-3943|-40243
+Caraibinha dos Guilherminos|o|1683|-9609|-36650
+Caranã|o|304|-19|-51891
+Sítio Caraíbas|o|1587|-8811|-36904
+Caraíba|o|1805|-10766|-37986
+Caraíbas de Cima|o|1805|-10764|-37988
+Fazenda Caraíbas|o|2163|-11953|-38945
+Carapotos|o|1597|-8009|-35917
+Caranguejo|o|567|-6097|-44355
+Caraxio|o|274|-716|-47334
+Caracol|o|1473|-8452|-36122
+Carais|o|2182|-12880|-39130
+Caraíbas|o|2114|-14025|-43316
+Carão|o|906|-7175|-40247
+Carambiu 1|o|4136|-25575|-48820
+Carambiu 2|o|4136|-25574|-48832
+Carapuça|o|1482|-8735|-38874
+Caraíbas|o|1250|-6725|-38486
+Sítio Carás|o|947|-6910|-39503
+Sítio Carás I|o|947|-6911|-39501
+Sítio Carás II|o|947|-6918|-39501
+Caracui|o|1035|-7547|-39092
+Fazenda Caraúba de Cima|o|912|-5197|-38760
+Sítio Caraíba|o|1767|-11436|-37803
+Caracol|o|1594|-8836|-36049
+Caraíbas|o|631|-4828|-43800
+Fazenda Caraíba|o|2191|-11721|-38503
+Caraíba|o|1848|-11793|-38219
+Caraíbas|o|1987|-13748|-42637
+Caraúbas|o|926|-4313|-39176
+Caracol|o|2181|-13498|-43979
+Caraíbas Dantas|o|1677|-9439|-36718
+Caraíba|o|1871|-11493|-38839
+Caramuru 2|o|1610|-7808|-35899
+Caraúbas|o|898|-5443|-38417
+Caraúbas I|o|898|-5441|-38414
+Caratininga|o|953|-4010|-40744
+Caratininga I|o|953|-4013|-40740
+Caraúbas|o|953|-4019|-40775
+Caraúbas I|o|953|-4024|-40773
+Caraúbas II|o|953|-4027|-40773
+Caraíbas|o|1857|-12459|-44657
+Caraíba|o|2559|-16489|-42954
+Alto Caramuru|o|3158|-20185|-40746
+Caramuru|o|3158|-20123|-40679
+Caraúna|o|2623|-22725|-46251
+Assentamento Caraíbas|o|743|-5977|-42336
+Caracol|o|2226|-10607|-41028
+Caraíbas|o|2155|-13726|-41593
+Fazenda Caraitá|o|3430|-24531|-48124
+Caraibeira de Baixo|o|1265|-6705|-35962
+Caraça|o|2894|-18329|-43069
+Sítio Caranguejo 1|o|1479|-8376|-35599
+Sítio Caranguejo 2|o|1479|-8374|-35589
+Caraíba|o|1825|-11430|-37806
+Sítio Caracol|o|1438|-7083|-35827
+Sítio Caracol 1|o|1438|-7096|-35840
+Fazenda Caraíba|o|1847|-10522|-40262
+Caravagio|o|5061|-29523|-50003
+Caravaggio|o|4309|-26296|-52721
+Caraíbas|o|718|-9293|-43246
+Caraíbas|o|765|-7547|-43008
+Povoado Caraibas|o|516|-4087|-42862
+Caraíbas|o|1811|-10728|-37032
+Carajazinho|o|4750|-28522|-54374
+Caraíbas|o|566|-3417|-42882
+Caraíba|o|1036|-7090|-40133
+Caraíbas 1|o|2234|-11600|-40285
+Caraíbas|o|1252|-6768|-38079
+Caraíbas|o|2087|-11951|-43020
+Caraá Central|o|4695|-29819|-50395
+Caraíbas|o|2439|-15307|-44485
+Carapuce|o|2013|-13695|-39640
+Povoado de Carapã|o|5151|-22442|-55018
+Caraúbas|o|952|-4085|-39485
+Caraíbas|o|810|-7326|-40938
+Carazeiro|o|2509|-17281|-43891
+Caraíbas|o|2696|-15010|-42926
+Caraíbas Pedra Redonda|o|2696|-14972|-42918
+Caraíbas de Baixo|o|2696|-15011|-42926
+Assentamento Caraíbas|o|766|-7854|-41025
+Fazenda Caraça|o|2501|-19042|-42897
+Caraíbas|o|782|-5379|-42569
+Bairro do Carapeba|o|3741|-23187|-45406
+Caraíbas|o|777|-9279|-43141
+Caraibinha|o|411|-12057|-46658
+Caraibinha|o|685|-6604|-42098

@@ -1,0 +1,282 @@
+Honório Gurgel|b|3242|-22844|-43356|18213
+Novo Horizonte|b|2162|-12941|-38438|14985
+Novo Horizonte|b|3560|-23143|-47000|23004
+Novo Horizonte|b|303|95|-51047|19697
+Novo Horizonte|b|882|-5112|-42746|15252
+Jardim Holanda|b|3067|-18960|-48316|15529
+Horto Florestal|b|2162|-13001|-38487|8342
+Novo Horizonte|b|3166|-20217|-40246|13840
+Novo Horizonte|b|3700|-22757|-47680|13072
+Novo Horizonte|b|219|-1353|-48323|19579
+Hortolândia|b|3560|-23170|-46909|10719
+Novo Horizonte|b|16|-8810|-63894|9976
+Horto Florestal|b|2309|-19896|-43914|5414
+Horto|b|882|-5066|-42777|7392
+Vila Homero Thon|b|3801|-23667|-46502|5396
+Novo Horizonte|b|3203|-22782|-42923|8125
+Novo Horizonte|b|3221|-22800|-43408|8767
+Novo Horizonte|b|2663|-21795|-43394|5499
+Novo Horizonte|b|3211|-22389|-41794|7110
+Horto|b|2309|-19910|-43916|3089
+Novo Homero Thon|b|3801|-23662|-46504|4356
+Novo Horizonte|b|2315|-19945|-44204|4956
+Horto|b|3191|-21764|-41293|4566
+Hospitalidade|b|308|-51|-51171|7560
+Horto|b|989|-7187|-39329|4889
+Novo Horizonte|b|1798|-10838|-37076|5557
+Novo Horizonte|b|3139|-19382|-40061|5438
+Novo Horizonte|b|1957|-12193|-38971|3321
+Novo Horizonte|b|1784|-10918|-37660|5944
+Horto Florestal|b|3560|-23165|-46896|3482
+Nova Holanda|b|3211|-22356|-41775|4185
+Novo Horizonte|b|1377|-7012|-37295|5103
+Novo Horizonte|b|5219|-15577|-56032|2478
+Novo Horizonte|b|177|-3785|-49573|6275
+Novo Horizonte|b|3113|-20335|-40423|3009
+Jardim Horizonte|b|5309|-14606|-57486|4505
+Horto|b|3211|-22366|-41842|3266
+Novo Horizonte|b|2804|-18583|-46494|3382
+Honório Fraga|b|3115|-19531|-40668|3486
+Horto|b|2600|-19506|-42576|2659
+Novo Horizonte|b|308|-58|-51164|3314
+Parque Hortência II|b|4120|-23394|-51978|1782
+Jardim Novo Horizonte II|b|4120|-23444|-51936|1630
+Novo Horizonte|b|1652|-9744|-36645|1954
+Novo Horizonte|b|3|-11433|-61459|2648
+Novo Horizonte|b|4168|-26253|-52668|2632
+Novo Horizonte|b|264|-2450|-54748|1668
+Parque das Hortências|b|3346|-23124|-46475|4410
+Jardim das Hortências|b|4701|-29138|-51121|1502
+Novo Horizonte|b|3048|-17849|-41503|2270
+Novo Horizonte|b|3115|-19525|-40669|2308
+Horto (Morro das Moças)|b|3888|-23418|-45121|2500
+Parque Hortência I|b|4120|-23400|-51972|1399
+Jardim Novo Horizonte I|b|4120|-23444|-51931|1393
+Novo Horizonte|b|941|-7255|-39431|1758
+Novo Horizonte|b|2558|-18882|-41988|1387
+Novo Horizonte|b|3049|-19553|-42628|1956
+Novo Horizonte|b|2304|-21209|-43769|1580
+Jardim Novo Horizonte|b|14|-10714|-62271|2399
+Novo Horizonte|b|5267|-14426|-54042|2177
+Vila Novo Horizonte|b|3532|-24117|-49355|1856
+Jardim Horizonte|b|3972|-24033|-52381|1313
+Horta|b|1784|-10928|-37654|1143
+Novo Horizonte|b|1584|-7979|-35588|1775
+Horto Florestal|b|5158|-22240|-53353|1379
+Vila Horizonte|b|4164|-25535|-48530|920
+Novo Horizonte|b|2630|-18976|-49444|971
+Do Hospital|b|100|-7053|-71688|1598
+Vila Holanda|b|920|-5141|-39736|1099
+Residencial Novo Horizonte|b|2626|-20085|-44588|845
+Novo Horizonte|b|2851|-20416|-42883|1000
+Hortêncio|b|4786|-28040|-54342|1520
+Novo Horizonte|b|11|-10848|-61973|702
+Honório Roldão|b|121|-2055|-60027|1109
+Horizonte|b|5024|-29626|-50979|804
+Jardim das Hortências|b|4991|-30337|-54338|874
+Novo Horizonte|b|49|-11128|-62370|1532
+Horácio Alves Noronha|b|1025|-6215|-40685|927
+Jardim Novo Horizonte|b|5291|-13449|-56727|1198
+Holandino|b|973|-5809|-38299|1171
+Horto|b|2315|-19956|-44198|354
+Jardim Novo Horizonte|b|3870|-23396|-47849|509
+Horácio Fernandes Fontes|b|1758|-11148|-37627|881
+Novo Horizonte|b|4991|-30325|-54347|638
+Novo Horizonte|b|2996|-16374|-45077|1159
+Novo Horizonte|b|8|-11527|-61026|733
+Novo Horizonte|b|23|-10410|-65343|757
+Honório Lemos|b|4611|-29797|-55769|522
+Homero Amante|b|3121|-18366|-40834|779
+Hortênsias|b|4683|-29356|-50840|586
+Horizonte|b|4378|-28593|-49319|831
+Novo Horizonte|b|117|-2637|-60946|821
+Novo Horizonte|b|4252|-25845|-52729|865
+Novo Horizonte|b|237|-3845|-50643|555
+Jardim das Hortênsias|b|4526|-27188|-49815|995
+Novo Horizonte|b|2917|-19317|-47531|734
+Novo Horizonte|b|12|-9426|-61990|546
+Novo Horizonte|b|5262|-14661|-52360|585
+Novo Horizonte|b|31|-8795|-63697|548
+Hospital|b|59|-8172|-70363|466
+Novo Horizonte|b|1795|-10217|-37423|419
+Novo Horizonte|b|4316|-27072|-52979|823
+Novo Horizonte|b|3263|-22237|-43708|334
+Novo Horizonte|b|1107|-6414|-36788|696
+Novo Horizonte|b|5194|-14456|-56839|623
+Jardim das Hotências|b|3056|-21677|-45266|294
+Novo Horizonte|b|4626|-29376|-51923|452
+Horizonte II|b|5229|-9950|-54897|376
+Jardim das Hortências|b|4401|-27028|-50930|360
+Jardim Novo Horizonte|b|5280|-15821|-54406|317
+Jardim Novo Horizonte|b|5260|-14781|-57284|348
+Jardim Novo Horizonte|b|5229|-9948|-54902|274
+Novo Horizonte|b|5251|-14450|-56802|472
+Horizonte|b|4804|-28618|-52524|474
+Horto|b|3174|-20309|-40310|83
+Novo Horizonte|b|5230|-16354|-53760|282
+Novo Horizonte|b|1192|-6264|-38310|341
+Horto Florestal|b|1051|-4048|-40876|131
+Horto|b|2962|-18914|-41361|338
+Setor Hortifrutigranjeiro|b|23|-10411|-65324|140
+Hollywood|b|999|-7391|-38760|108
+Condomínio Horizontal Tácito|b|3237|-22471|-44456|71
+Novo Horizonte|b|2720|-19222|-45965|225
+Chácara Horizonte|b|3535|-23098|-48622|74
+Horizonte do Oeste|d|5201|-15841|-58046
+Novo Horizonte|d|4114|-24516|-54120
+Novo Horizonte|d|1015|-4463|-38547
+Holanda|d|1060|-4720|-40378
+Horizonte Alegre|d|1587|-8487|-36895
+Novo Horizonte de Inhapim|d|2595|-19370|-41928
+Honorópolis|d|2363|-19565|-50012
+Novo Horizonte|d|2295|-18296|-41144
+Novo Horizonte|d|908|-6117|-39945
+Núcleo Hortifrutigranjeiro|p|4377|-27196|-52677
+Horto|p|2044|-9548|-40642
+Vila Hollândia|n|3375|-22776|-47089
+Novo Horizonte|p|1929|-11675|-39180
+Novo Horizonte|p|231|-4369|-50518
+Jardim Novo Horizonte II|n|3811|-23750|-46622
+Horizonte Novo|p|2086|-10344|-39712
+Novo Horizonte|p|3227|-23310|-44717
+Novo Horizonte|p|611|-2246|-45181
+Novo Horizonte|p|872|-9016|-42871
+Novo Horizonte|p|465|-3024|-42064
+Nova Holanda|p|2125|-10119|-43489
+Novo Horizonte|p|1962|-13814|-39519
+Hotel Vale das Vinhas|n|3560|-23125|-46941
+Novo Horizonte|p|1980|-14077|-39393
+Comunidade Novo Horizonte|p|122|-2625|-59748
+Horto|i|994|-3907|-38618
+Alto dos Honórios|p|927|-4014|-40591
+Horácio|p|2876|-19301|-41223
+Novo Horizonte ou Cacete|p|261|-8566|-49859
+Hospital Psiquiátrico Bezerra de Menezes|n|3731|-22173|-51395
+Novo Horizonte|p|1793|-10306|-36677
+Vila Novo Horizonte|n|5457|-16230|-47954
+Hotel Fazenda Estância Lago Dourado|n|3298|-21051|-50509
+Novo Horizonte|p|2736|-14523|-44634
+Novo Horizonte|p|2078|-15568|-39409
+Novo Horizonte|n|322|-7187|-48340
+Chácaras Santa Hortência|n|3539|-23416|-47180
+Novo Horizonte|p|1882|-11870|-42723
+Horto Ivan|n|3314|-23076|-46654
+Chácaras Horizonte Azul|n|3611|-22273|-46979
+Holofote|p|3198|-22103|-42412
+Horizonte Azul|n|3534|-23005|-46799
+Novo Horizonte|p|1008|-3519|-40608
+Novo Horizonte|p|519|-7035|-46776
+Novo Horizonte|p|1849|-13749|-39786
+Chácara Hortolândia|n|3587|-23356|-46536
+Novo Horizonte|q|2231|-13466|-39164
+Novo Horizonte I|q|2231|-13449|-39164
+Novo Horizonte Ii|q|2231|-13481|-39173
+Jardim Novo Horizonte|n|3573|-22752|-45090
+Novo Horizonte|q|2201|-11674|-39013
+Condomínio Horizonte Azul II|n|3540|-23152|-47119
+Comunidade Novo Horizonte|i|129|-4173|-69905
+Vila Novo Horizonte|p|4033|-25674|-52125
+Novo Horizonte|p|422|-9959|-47673
+Novo Horizonte|i|125|-112|-67087
+Novo Horizonte|p|374|-12838|-48578
+Sítio Novo Horácio|n|3552|-23151|-46720
+Hortigranjeira|n|1164|-5974|-35157
+Jardim Horizonte|n|3299|-23527|-47628
+Novo Horizonte|i|5304|-13254|-58423
+Novo Horizonte|p|4825|-29106|-53020
+Novo Horizonte|n|3699|-23006|-46412
+Novo Horizonte|q|1902|-11728|-41625
+Novo Horizonte|n|4370|-27399|-51569
+Hokomaiu|i|137|3263|-62842
+Horoxohwi 1|i|137|2975|-63874
+Horoxohwi 2|i|137|2977|-63878
+Hoxeanatheri|i|137|3289|-63848
+Novo Horizonte|n|227|-2361|-47066
+Novo Horizonte|i|132|-2768|-67494
+Bairro Novo Horizonte|n|3192|-21931|-42368
+Holambra II|n|3669|-23445|-48880
+Novo Horizonte|i|164|-3825|-56807
+Novo Horizonte|q|2207|-12036|-41666
+Homologação|i|145|3589|-60365
+Hokolasimu|i|136|3854|-64440
+Hoiwapredzawi|i|5202|-14591|-53099
+Hortbrasilia|o|5569|-15671|-48138
+Sítio Novo - Hotel Fazenda e Agropecuária Águas Emendadas Ltda - Nuc. Rural Sarandy|o|5569|-15519|-47564
+Novo Horizonte|n|1851|-12240|-38112
+Hospital Ademar de Barros|n|3421|-21668|-46742
+Hortigranjeiro|n|803|-5369|-42825
+Hokosiu|i|143|2665|-63157
+Homoxi|i|143|2507|-63701
+Horto Florestal Kaingang|i|4962|-29086|-53221
+Jardim Novo Horizonte|n|4053|-23379|-53622
+Novo Horizonte|i|444|-9363|-47900
+Horotory Hawa|i|410|-10567|-49952
+Honórios|n|2489|-18818|-42610
+Novo Horizonte|n|2015|-12247|-38118
+Novo Horizonte|n|5382|-16424|-49467
+Novo Horizonte|a|1722|-10221|-36386
+Novo Horizonte 2|a|1722|-10204|-36409
+Vila Novo Horizonte|n|5513|-17399|-52675
+Hortência|n|4702|-27790|-52038
+Novo Horizonte|a|1952|-11861|-37795
+Recanto das Hortências|o|3452|-20491|-47480
+Novo Horizonte|a|2242|-13538|-39786
+Novo Horizonte II|a|588|-3110|-45586
+Novo Horizonte|a|1970|-16460|-39919
+Chácaras Novo Horizonte|o|2490|-20186|-44814
+Novo Horizonte|a|1691|-9057|-35787
+Novo Horizonte|a|491|-5530|-47196
+Horizonte Alegre|o|2804|-18666|-46060
+Novo Horizonte|a|2058|-12395|-41148
+Novo Horizonte II|a|1157|-5482|-35330
+Novo Horizonte|a|571|-5803|-47158
+Loteamento Novo Horizonte|o|1817|-10972|-37212
+Condomínio Novo Horizonte|o|3963|-23221|-51209
+Novo Horizonte|a|1180|-5306|-36344
+Horto Florestal|o|3335|-20892|-48478
+Assentamento Novo Horizonte|l|5154|-24001|-54326
+Sítio Novo Horizonte|o|1289|-6808|-38571
+Fazenda Horizonte|o|1700|-9657|-36016
+Horti Fruti|o|2012|-16925|-39495
+Novo Horizonte|l|2007|-14360|-39900
+Fazenda Horizonte|o|2175|-12375|-38823
+Novo Horizonte|o|232|-1626|-55621
+Assentamento Holanda|o|920|-5205|-39934
+Assentamento Holanda I|o|920|-5207|-39927
+Fazenda Novo Horizonte|o|2220|-10841|-38858
+Horta|o|2060|-13738|-41952
+Fazenda Horizonte Belo|o|2340|-20172|-44178
+Novo Horizonte|o|616|-3202|-44198
+Vila Holanda|o|972|-4461|-40836
+Novo Horizonte|o|1944|-8872|-39879
+Horizonte|o|3228|-22336|-43472
+Novo Horizonte 2|o|2142|-13432|-39442
+Novo Horizonte|o|986|-7492|-39361
+Novo Horizonte I|o|986|-7498|-39361
+Comunidade Novo Horizonte|o|116|-3621|-58302
+Novo Horizonte|o|2206|-9492|-40991
+Fazenda Horto Santa Fé|o|3357|-22267|-48042
+Novo Horizonte|o|938|-4296|-38439
+Novo Horizonte|o|2113|-10878|-41159
+Vila Homero Ecard|o|3192|-21858|-42394
+Comunidade Novo Horizonte|o|63|-8941|-72577
+Santo Honório|o|595|-3789|-44201
+Novo Horizonte|o|2046|-10794|-41836
+Assentamento Horizonte Azul|o|505|-4074|-46915
+Fazenda Horizonte|o|1682|-8954|-35902
+Honorato|o|1866|-11902|-41826
+Fazenda Horacinópolis|o|2090|-13051|-41433
+Holandina|o|1019|-4184|-38884
+Holofotinho|o|3198|-22110|-42418
+Novo Horizonte|o|2855|-20675|-43099
+Novo Horizonte|o|2817|-15836|-44292
+Alto dos Honórios|o|718|-9260|-43309
+Lagoa do Honorio|o|718|-9293|-43260
+Novo Horizonte|o|801|-3390|-42036
+Novo Horizonte|o|2687|-15840|-44294
+Assentamento Novo Horizonte|o|644|-3856|-45295
+Fazenda Novo Horizonte|o|2023|-13532|-39794
+Novo Horizonte|o|2023|-13532|-39794
+Novo Horizonte|o|676|-6155|-42713
+Novo Horizonte|o|2646|-17076|-42264
+Nova Holanda|o|1053|-5390|-38264

@@ -1,0 +1,475 @@
+Parada de Lucas|b|3242|-22816|-43301|22069
+Parangaba|b|949|-3778|-38567|28060
+Paranaguamirim|b|4447|-26347|-48777|33545
+Paratibe|b|1337|-7205|-34829|20920
+Jardim Paraíso|b|4447|-26213|-48823|23169
+Paracuri|b|169|-1316|-48478|16220
+Paraíso|b|3066|-19748|-47893|25587
+Paraíso|b|2309|-19922|-43905|12139
+Parada Angélica|b|3199|-22619|-43204|16259
+Paraíso|b|3224|-22829|-43591|16177
+Paraventi|b|3479|-23454|-46525|11071
+Parati|b|5122|-20511|-54629|11538
+Paratibe|b|1586|-7929|-34967|13642
+Recanto Paraíso|b|3759|-22391|-47588|14634
+Novo Paraíso|b|1754|-10911|-37084|9002
+Paraviana|b|138|2859|-60662|8180
+Jardim Paraíso|b|3249|-22763|-43344|7975
+Paraíso|b|5219|-15543|-56056|6208
+Paraíso|b|3247|-22833|-43079|5313
+Paraíso|b|308|-29|-51176|10356
+Chácara do Paraíso|b|3223|-22266|-42514|6150
+Jardim Paraíso|b|994|-3859|-38574|5343
+Paraíso|b|4377|-27090|-52585|5039
+Vila Paraíso|b|501|-4890|-43327|6129
+Paraíso|b|3801|-23675|-46532|3426
+Paraíso|b|3237|-22454|-44435|6003
+Paranapungá|b|5180|-20769|-51687|5373
+Parada Morabi|b|3199|-22669|-43226|2851
+Parada Quarenta|b|3247|-22830|-43066|2704
+Jardim Paraíso|b|5306|-11869|-55519|4374
+Paraíso|b|3112|-20863|-41124|3862
+Jardim Paraíso|b|3352|-22862|-48441|3535
+Paraíso|b|3182|-22550|-44127|3317
+Vila Paraíso|b|129|-4234|-69920|4479
+Parada Cristal|b|4701|-29070|-51091|2256
+Vila Paraíba|b|3475|-22806|-45191|2910
+Paraibinha|b|826|-7088|-41405|3268
+Jardim Paraíso|b|5155|-23056|-54220|3658
+Paraíso li|b|3352|-22852|-48443|1906
+Paraboi|b|4987|-28671|-56005|2571
+Vila Paranaguá|b|4164|-25524|-48529|1823
+Paranaíba|b|2398|-19005|-46318|3064
+Vila Nova Paraíso|b|2309|-19978|-43986|647
+Jardim Paraná|b|3936|-24414|-53529|2452
+Paraná|b|967|-6347|-39300|1739
+Residencial Paraíso|b|3393|-21163|-48953|1559
+Paranapiacaba|b|3801|-23779|-46304|784
+Paranapanema|b|3434|-23665|-46805|1148
+Paraíso|b|4385|-28688|-49404|1128
+Morro do Paraíso|b|3181|-22474|-43826|1512
+Paraíso|b|1716|-9410|-36624|1606
+Paraíso|b|4359|-26783|-51018|1545
+Residencial Parati II|b|3335|-20927|-48486|1425
+Jardim Paraíso|b|5201|-16083|-57702|1329
+Paraíso da Barra|b|1757|-10906|-37025|1519
+Paraíso|b|169|-1071|-48380|420
+Jardim Paraíso|b|3335|-20946|-48490|1130
+Jardim Paranaguá|b|4164|-25572|-48573|890
+Vila Paraíso|b|2309|-19919|-43904|322
+Jardim Paraíba|b|3266|-22509|-44097|685
+Jardim Paraíso|b|4959|-30262|-54926|1241
+Paraíso|b|2398|-19007|-46310|1337
+Residencial Parati I|b|3335|-20920|-48494|882
+Alto Paraíso|b|4902|-28303|-53491|1023
+Paraíso|b|5259|-13835|-56094|879
+Paraíso|b|928|-7048|-39285|1154
+Jardim Paraíso|b|2804|-18584|-46506|561
+Jardim Paraíso IV|b|5155|-23055|-54216|819
+Novo Paraíso|b|177|-3775|-49563|848
+Alto Paraná|b|4485|-28356|-49283|970
+Jardim Paraná|b|5250|-14727|-56341|1119
+Paraíso|b|3659|-21492|-51706|1354
+Paraíso|b|3263|-22216|-43658|569
+Vila Paraíso|b|3352|-22889|-48455|415
+Paraíso|b|749|-6782|-43037|556
+Jardim Paraíso|b|3056|-21724|-45261|515
+Centro de Parapeúna|b|3263|-22094|-43831|471
+Novo Paraíso|b|134|-2525|-57758|730
+Jardim Paraguai|b|4902|-28309|-53519|430
+Paraíso|b|2851|-20395|-42878|388
+Fazenda Paraíso|b|2315|-19905|-44242|193
+Alto Paraguaçu|b|4435|-26386|-49917|519
+Paraíso|b|3230|-22522|-43998|489
+Paraguai|b|4442|-28995|-49764|653
+Paraíso|b|3162|-19017|-40534|382
+Chácaras Parati|b|3335|-20915|-48490|269
+Alto Paraíso|b|3234|-22401|-44255|484
+Paraíso|b|3175|-23022|-44222|188
+Paraíso|b|2850|-19240|-45011|333
+Paranaíba|b|2630|-18947|-49461|141
+Jardim Paraíso|b|4779|-27375|-53413|174
+Paranaíba|b|2804|-18614|-46535|91
+Paranoá|r|5569|-15779|-47780
+Paranhos|b|3416|-23910|-46446
+Pará|d|1607|-7842|-36372
+Parapeúna|d|3263|-22093|-43830
+Parajuru|d|918|-4383|-37859
+Parazinho|d|954|-3040|-40680
+Paraty-Mirim|d|3227|-23243|-44637
+Paraoquena|d|3244|-21527|-42206
+Paraju|d|3119|-20317|-40804
+Paranabi|d|3499|-23861|-45289
+Paranorte|d|5239|-10397|-57717
+Novo Paraíso|d|4764|-29495|-51922
+Novo Paraíso|d|8|-11800|-61474
+Parapuí|d|1048|-3347|-40172
+Paraíso do Tobias|d|3219|-21429|-42101
+Paraíso do Leste|d|5280|-16067|-54162
+Paraguassú|d|2146|-12583|-39518
+Paraisolândia|d|3399|-22535|-47714
+Parateca|d|2070|-13896|-43541
+Paracuá|d|1071|-3232|-40795
+Vila Paraíso|d|4252|-25763|-52768
+Paraná d'Oeste|d|4135|-24110|-52892
+Paraíso|d|933|-4512|-40171
+Paranagi|d|4275|-22850|-50875
+Paraíso da Piedade|d|2831|-21410|-44164
+Paraguai|d|2354|-20760|-42750
+Paraíso Garcia|d|2936|-21532|-43862
+Paraíso|d|4672|-28651|-52273
+Jardim Paraíso|n|3829|-23796|-46712
+Parapama|p|1495|-8268|-35060
+Paraíso|q|2162|-12867|-38458
+Paraná Miry|p|208|-4319|-56009
+Parada Bom Jesus|p|174|-1078|-46861
+Novo Paraná|p|2061|-12325|-45857
+Paragonorte|p|239|-2533|-46958
+Condomínio Paraíso Tropical|n|5417|-16519|-49254
+Vila Paraná (ou Capituba)|p|2611|-22458|-45488
+Paraíso|p|593|-2766|-45282
+Parada Mil|p|1041|-5349|-39484
+Sítio Paraíso|p|1045|-4998|-38035
+Parava|i|5122|-20460|-54709
+Parada|p|476|-2847|-42909
+Sítio Pará|p|1074|-3556|-41131
+Paranápolis|p|3290|-20867|-51436
+Parada do Gavião|p|613|-4007|-45724
+Paraíso do Araguaia|p|294|-7055|-49318
+Vila Parafuso|p|490|-4700|-46350
+Paraíso|p|3201|-22499|-42904
+Paraíba|p|1919|-12297|-38359
+Novo Paraíso|p|713|-4851|-42088
+Vila Parati|p|980|-3177|-39904
+Condomínio Paraíso das Águas|n|4102|-23591|-51199
+Paraíso do Sobral|p|666|-3352|-46070
+Assentamento Paraíso|p|1084|-5517|-37920
+Sítio Paraíba|p|1067|-3797|-40910
+Paraíso|p|1740|-9204|-35651
+Vila Paraíso|p|996|-3127|-40093
+Paraiso|i|264|-2417|-55184
+Parauá|i|264|-2839|-55182
+Paraterra Taquaril|p|2344|-15673|-46703
+Parafuso|p|2133|-14790|-40415
+Vila Novo Paraíso|p|141|1225|-60385
+Vila Novo Paraíso 2|p|141|1478|-60332
+Paraitinga|p|3417|-22997|-45041
+Recanto do Paraná|n|3570|-22585|-47306
+Parada Miriti|p|274|-812|-47221
+Jardim Vila Paradiso|n|3502|-23075|-47241
+Novo Paraíso|p|244|-3725|-54819
+Vila Paraguasul|p|155|-7045|-50426
+Condomínio Paraíso do Teles Pires|n|5306|-11599|-55655
+Paranazinho|p|2084|-10814|-40644
+Novo Paraíso|p|1928|-12793|-39182
+Paraná|p|1460|-6490|-38309
+Paraíso|p|3205|-21373|-41695
+Para Roke (Mbyá-Guarani)|i|4949|-32004|-52300
+Paraíso|p|540|-5217|-45854
+Vila Paraná|p|1220|-5263|-37041
+Vila Paraíba|p|1220|-5109|-36997
+Vila Pará|p|1220|-5054|-36942
+Recanto Chácaras Paraíso|n|3780|-22740|-47469
+Pará|i|2137|-16883|-39164
+Paramajo|q|151|-1732|-48894
+Paranaguá|p|2218|-12441|-38603
+Paraíso do Sul|p|3941|-24209|-52091
+Parati|p|502|-1927|-44586
+dos Paraguais|q|3048|-17608|-41152
+Parakatu|i|158|-4603|-52684
+Paratatim|i|158|-4701|-52725
+Paraíso|q|3164|-18684|-39870
+Paraíso dos Animais|n|3534|-23066|-46757
+Residencial Paradiso|n|3534|-22933|-46816
+Alto Paraíso|p|5322|-9941|-57133
+Paraíso|i|5309|-14586|-59023
+Paraná|n|2768|-19931|-44939
+Recanto Paranaíba|q|5446|-18499|-49244
+Paraíso das Águas / Recanto do Lago / Sol Nascente|n|5446|-18382|-49060
+Loteamento Paraíso Sul|n|1817|-10976|-37107
+Condomínio Paraopeba|n|2794|-19729|-44466
+Paraíso|p|2215|-12299|-38548
+Paraíso da Cantareira|n|3587|-23359|-46558
+Paraguaçu-Colonização 1|p|2766|-15644|-43282
+Paraná|q|2231|-13440|-39205
+Paraíso do Gama|q|593|-2352|-45030
+Paraíso|i|475|-5731|-45320
+Paraíso|n|2034|-11283|-40277
+Novo Paraná|p|5277|-11619|-57234
+Paranoá|i|5198|-15214|-52511
+Parapampo|i|234|2310|-55948
+Paraíso|i|234|-915|-57635
+Paraná do Abuí|q|234|-1312|-56905
+Paraíso das Garças|n|3609|-21374|-47019
+Pará Batins|p|735|-8765|-44417
+Paraná Pukahu|i|99|-7836|-62294
+Paranatinga|i|231|-4484|-49965
+Paranoawe|i|231|-4665|-50351
+Paranoema|i|231|-4743|-49921
+Paranoita|i|231|-4825|-50380
+Paranowaona|i|231|-4590|-50169
+Paraíso|q|153|-1500|-48325
+Paranomokoa|i|270|-5786|-52567
+Paranopiona|i|270|-5487|-52631
+Paranopitonga|i|270|-5660|-52652
+Novo Paraíso|p|769|-4853|-42085
+Jardim Paraná|n|3744|-24521|-47828
+Parada|n|1052|-3555|-38894
+Parawa|i|125|176|-67345
+Parawa II|i|125|-332|-66636
+Sítio Paraná Juca|i|125|408|-69103
+Parazinho|q|276|-1586|-47680
+Paraná de Baixo|q|232|-1901|-55518
+Parada|n|3310|-22523|-47187
+Paranoá|i|209|-5023|-50426
+Paraxotinga|i|209|-5194|-50208
+Novo Paraíso|i|108|-7294|-64782
+Parati-Mirim|i|3227|-23265|-44667
+Paracuuba|i|80|-3546|-59092
+Paraiso|i|80|-3619|-59185
+Paramirim das Crioulas|q|2060|-13668|-41854
+Paramirim|n|2183|-12652|-38598
+Novo Paraíso|i|83|-4326|-69987
+Parada Braga|p|2422|-22044|-43060
+Condomínio Paraiso da Serra|n|2352|-19779|-43652
+Parakaruty|i|302|1470|-53056
+Parapará|i|157|487|-54102
+Parana Novo|i|95|-6872|-70297
+Novo Paranapara|i|126|-3560|-69188
+Paraná do Ribeiro|i|126|-3693|-69407
+Paranaquara|i|87|-4429|-60088
+Paraua|i|87|-4126|-59166
+Paraua 10|i|87|-4069|-59119
+Paraua 11|i|87|-4073|-59121
+Paraua 12|i|87|-4080|-59124
+Paraua 13|i|87|-4086|-59127
+Paraua 14|i|87|-4088|-59130
+Paraua 15|i|87|-4093|-59133
+Paraua 2|i|87|-4117|-59156
+Paraua 3|i|87|-4111|-59151
+Paraua 4|i|87|-4099|-59149
+Paraua 5|i|87|-4101|-59141
+Paraua 6|i|87|-4100|-59140
+Paraua 7|i|87|-4098|-59137
+Paraua 8|i|87|-4061|-59118
+Paraua 9|i|87|-4063|-59118
+Sítio Paraíso|i|82|-3287|-57048
+Paraná do Massauari 1|q|82|-3063|-57271
+Paraná do Massauri 6|q|82|-3079|-57199
+Paraíso|n|2135|-12404|-38334
+Paraíso|q|513|-1830|-44880
+Paranatú|i|5282|-12587|-52606
+Paraikur|i|305|3286|-51357
+Paramuaka|i|305|3220|-51341
+Condomínio Paraíso das Águas|n|3381|-22935|-50436
+Paranã|q|1014|-5713|-40859
+Novo Paraíso|i|5207|-13558|-51919
+Paraíso|q|3116|-18438|-39931
+Novo Paraíso|i|107|-3089|-67041
+Novo Paraíso|i|97|-2614|-65542
+Parana do Mamuria|i|97|-2376|-66443
+Parawa Duk|i|210|-7134|-57787
+Paralelo 10|i|5195|-10042|-59880
+Para Quedas|q|2043|-11190|-41647
+Loteamento Paraíso Verde|n|1835|-17514|-39217
+Novo Paraíso|n|272|-6206|-49091
+Paraíso das Águas|n|3423|-22562|-48321
+Novo Paraíso|i|146|4518|-61089
+Paraná do Arumã|i|84|-4807|-62213
+Paraíso do Tamatateua|n|257|-1235|-48309
+Paraíso|i|0|-12017|-62492
+Paraíba / Ressaca da Onça|i|130|-6655|-65026
+Paracatu|q|2114|-14247|-43150
+Paraná dos Batista|i|61|-7423|-73494
+Paraná das Panelas|i|132|-2939|-67877
+Paraíso|n|3168|-20745|-40978
+Recanto do Paranapanema|n|3669|-23351|-48906
+Paraíso II|i|164|-3678|-56781
+Para Terra 1|q|3080|-15784|-43816
+Paraterra 1|q|2697|-14644|-43997
+Paraterra 2|q|2697|-14637|-44017
+Paraterra 3|q|2697|-14641|-44009
+Paraíso|q|453|-2536|-44601
+Novo Paraíso|i|5215|-13656|-59714
+Paraíso|n|3431|-23084|-47389
+Paraná do Manacauca|i|81|-1088|-62745
+Paraguai|q|2207|-12060|-41682
+Paraíso das Águas, Portal da Praia|n|3359|-21095|-50178
+Parari|i|544|-5414|-45628
+Novo Paraíso|i|145|3875|-59858
+do Paraná|i|150|4944|-60390
+Vila Paraná|q|1877|-12045|-41327
+Paracuirená|i|505|-3037|-46403
+Paraná|i|79|-6886|-72237
+Paraíso|i|79|-5876|-70938
+Novo Paraíso|i|5202|-14431|-53447
+Parabubure|i|5202|-14476|-53109
+Paraíso|q|2217|-13577|-39390
+Paraíba|i|191|-7748|-50908
+Paraíso das Conchas|n|3404|-23083|-48096
+Paranavai|i|5303|-11160|-53235
+Paranazinho|n|4175|-26153|-49388
+Pará dos Vilelas|n|2609|-20402|-44625
+Paraíso|q|569|-2170|-44898
+Paraná|i|123|-409|-65032
+Paraguaçu ou Yvykuarusu|i|5162|-23770|-55178
+Paraíso|i|366|-8466|-47491
+Paraíso|n|3129|-20795|-40817
+Paraíso|i|103|-6797|-69371
+Novo Paraíso|i|75|-3390|-68444
+Novo Paraíso 2|i|75|-3361|-68001
+Parana Camisa Preta|i|75|-3409|-68600
+Paraíso Dourado|n|3463|-21477|-49697
+Paraíso de Igaratá|n|3497|-23230|-46127
+Paramirim das Creolas|q|1832|-13477|-42042
+Paraíso|q|205|-1522|-47942
+Paranaíta|i|5224|-11097|-53514
+Paranoá|i|5224|-12025|-53661
+Parajuba|i|5218|-9398|-58556
+Condomínio Paraíso|n|5469|-15880|-51430
+Paraíso|i|444|-9631|-48195
+Paraíso de Baixo|n|5493|-18215|-47656
+Parada Sobral/ Nova Parada|i|68|-9261|-70332
+Bairro Paraíso|n|3328|-24938|-48293
+Paraíso e Pedra Preta|q|3328|-24951|-48462
+Paraíso dos Pescadores|n|2998|-22206|-45874
+Vila Paraíso|n|4905|-29671|-53143
+Paraguai|q|2528|-16529|-40776
+Paraná|q|5468|-13423|-47132
+Fazenda Paraíso|n|2649|-19153|-43977
+Condomínio Paraíso do Rio Claro|n|5407|-15994|-51217
+Novo Paraíso|n|44|-11800|-61474
+Paranaguaçu|n|3947|-24335|-52809
+Chácara Paraíso|l|3731|-22063|-51342
+Bairro Paraíso|n|3783|-22077|-47421
+Paraíso das Águas|n|3766|-20181|-51017
+Chácaras Paraíso II|o|3067|-18745|-48385
+Paraíso|a|686|-4021|-42440
+Paraíso da Serra|i|5294|-10806|-60726
+Parque Paraíso|n|3604|-19947|-50183
+Paraíso|a|2040|-10237|-38305
+Paraná|a|1681|-9844|-36904
+Parada Serrana|o|2743|-16842|-43967
+Novo Paraíso|a|1804|-9899|-37783
+Paraíso das Piabas|o|2880|-19786|-44033
+Paratinga|o|3836|-23939|-46484
+Paraíso Agrícola|a|1704|-9080|-35623
+Paraíso Agrícola 2|a|1704|-9048|-35611
+Paraguaçuzinho|a|1975|-13459|-41331
+Paragem do Tripuí|l|2782|-20321|-43687
+Bairro Fazenda Paraná III|o|2490|-19939|-44939
+Paracatu de Baixo|l|2704|-20307|-43232
+Paraíso|u|3187|-22497|-42906
+Paraíso do Norte|a|5253|-10315|-57997
+Fazenda Paraíso|o|3139|-19452|-39902
+Paracatu de Baixo|l|1821|-10750|-37880
+Paraíso|a|1077|-5420|-36590
+Novo Paraíso|a|5285|-12458|-51458
+Paraíso Agrícola 3|a|1709|-9037|-35605
+Paraíso Agrícola 4|a|1709|-9030|-35600
+Paracatu|o|978|-3618|-39656
+Paracatu I|o|978|-3615|-39665
+Paracatu II|o|978|-3614|-39638
+Paracatu III|o|978|-3611|-39641
+Paracatu IV|o|978|-3619|-39642
+Paraterra II|a|2835|-16007|-45077
+Paraterra III|a|2835|-15932|-45171
+Fazenda Paraisinho|o|3815|-22085|-46745
+Condomínio Paraíso das Taquaras|o|2513|-19762|-44417
+Paraíso|o|3087|-20819|-42884
+Comunidade Novo Paraíso|l|130|-5078|-63045
+Comunidade Paraná Pentescoste|l|61|-7521|-72895
+Parapanema|o|1946|-12609|-38360
+Sítio Paraíso I|o|1045|-5006|-38039
+Para Terra|o|2642|-15520|-45146
+Paraíso|o|2704|-20384|-43182
+Condomínio Chácara Paraíso|o|3687|-21277|-50053
+Povoado Paraíso|o|512|-4216|-44080
+Paraguai|o|1892|-14050|-42636
+Comunidade Paraíso I|o|212|-2313|-55950
+Comunidade Paraíso II|o|212|-2192|-55938
+Para Terra|o|2321|-17129|-43688
+Fazenda Paraíso|o|977|-3792|-39449
+Paraíso|o|977|-3788|-39451
+Paraíso de São Pedro|a|1820|-10389|-37357
+Comunidade Paracuuba|o|80|-3557|-59193
+Paracatu das Candeias|o|1821|-10775|-37882
+Paracatu de Cima|o|1821|-10760|-37906
+Paraibuna|o|2950|-21542|-43565
+Pará|o|1027|-5391|-39811
+Sítio Pará|o|1027|-5390|-39813
+Parada da Dona|o|2340|-20219|-44096
+Paramirim|o|465|-3001|-41899
+Paraterra IV|o|2639|-15037|-43538
+Comunidade Fazenda Paraná|o|86|-9490|-67286
+Assentamento Paraíso|o|823|-4461|-41577
+Paraguai|o|2854|-15728|-42947
+Alto Parajú|o|3119|-20346|-40861
+Paraguassu 1|o|1548|-7515|-35119
+Paraguassu 2|o|1548|-7513|-35119
+Comunidade Parauase|o|126|-3532|-69337
+Novo Paraíso|o|2027|-10664|-39716
+Sítio Paraíso|l|1688|-9079|-35280
+Comunidade Paraná do Ramos 20|o|82|-2728|-56766
+Paracatu|o|2336|-16145|-44329
+Assentamento Paraíso São Benedito|o|793|-4206|-42796
+Paraguai I|o|943|-2910|-40398
+Paraguai II|o|943|-2909|-40402
+Paraguai III|o|943|-2900|-40418
+Paraguai IV|o|943|-2885|-40407
+Pará|o|2426|-20306|-44746
+Para Mirim|o|488|-3983|-42960
+Paraná|o|829|-3966|-41518
+Paramirim|o|1999|-12090|-38778
+Paraguai|o|4110|-25880|-49378
+Condomínio Paraíso|o|2946|-20068|-45332
+Paraíso|o|3126|-20229|-41543
+Paraíso|o|2369|-21144|-45681
+Paraíso|o|2144|-10675|-38825
+Paragem|o|2076|-14264|-39189
+Fazenda Paraíso|o|2514|-20551|-41816
+Fazenda Paraíso|o|3357|-22356|-48109
+Paraguaçu|o|1975|-13475|-41356
+Novo Paraíso|o|1812|-10995|-37529
+Paraguai de Cima|o|1753|-10332|-37146
+Parafuso|o|2097|-13186|-39490
+Parain|o|1885|-10587|-44046
+Fazenda Paracatuba|o|3669|-23534|-48688
+Assentamento Para Terra II|o|3080|-15695|-43979
+Paraterra|o|3073|-16219|-45478
+Pará|o|2400|-20507|-44578
+Loteamento Paraíso|o|5179|-20162|-55071
+Paraíso|o|565|-3763|-44291
+Sítio Paraíso|o|1697|-9605|-37062
+Fazenda Paraíso|o|993|-4814|-39489
+Fazenda Paraíso|o|3562|-24372|-47746
+Comunidade Paraisópolis|o|1723|-10347|-36325
+Paraitinga|o|3771|-23509|-45878
+Parado|o|3046|-19301|-41986
+Paraíso|o|2891|-19900|-43116
+Para Poço|o|2169|-15389|-39166
+Parajú|o|3131|-19735|-40808
+Paraibinha|o|2225|-11260|-42078
+Paraíso|o|3840|-21301|-47584
+Fazenda Paraguaçu|o|2090|-13041|-41427
+Comunidade Parado|o|2575|-19453|-42189
+Paraíso|o|2974|-20429|-42173
+Parada Junqueira|o|2841|-21692|-42381
+Paraíso Dourado II|o|3463|-21479|-49698
+Paraíso do Pescador|o|3389|-19991|-50019
+Vila Paraíso|o|4926|-27354|-53068
+Paraterra Vargem Bonita|o|2996|-16333|-45374
+Paraíso|o|647|-1912|-45014
+Paranan|o|492|-3144|-43904
+Paracatu|o|2563|-20504|-43085
+Vila Paraíso|o|707|-3012|-41273
+Paraibinha|o|1264|-7518|-36025
+Sítio Paraibinha|o|1264|-7530|-36041
+Paraíso|o|1803|-10636|-36759
+Recanto Paraíso - Barreiro de Cima|o|2588|-21235|-44979
+Paraguai de Cima|o|728|-7252|-42217
+Paraterra|o|2878|-16162|-45914
+Vila Paraterra|o|2878|-16161|-45921
+Assentamento Para Terra|o|2666|-14290|-44016
+Fazenda Paraíso|o|1966|-14268|-39635
+Assentamento Para-Terra|o|2579|-15676|-44153

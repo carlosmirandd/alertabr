@@ -1,0 +1,61 @@
+Zumbi dos Palmares|b|111|-3078|-59946|35333
+Zumbi do Pacheco|b|1552|-8131|-34964|29362
+Zumbí|b|1596|-8053|-34918|4763
+Zumbi|b|3112|-20852|-41133|8261
+Zumbi|b|3242|-22821|-43176|1817
+Zumbi|b|3247|-22854|-43065|2914
+Zumbi dos Palmares|b|3173|-20351|-40335|2782
+Vila Zuque|b|5180|-20810|-51700|2773
+Vila Zuleima|b|4385|-28670|-49399|1867
+Parque Zuza Mota|b|3191|-21734|-41317|1187
+Zungu|b|3175|-22883|-44291|534
+Zumbi dos Palmares|q|2162|-12953|-38486
+Zumbi|p|1396|-7339|-35851
+Zundão|p|673|-4974|-42541
+Zumbi|p|465|-3006|-41926
+Zumbi dos Palmares|q|3191|-21719|-41319
+Zuca|p|2160|-12451|-40625
+Zumbi|p|1244|-7102|-35635
+Alto do Zumbi|p|438|-5591|-47726
+Zumbi dos Palmares|q|1953|-10561|-39037
+Zumba|i|15|-11497|-60473
+Novo Zutiwa|i|460|-4957|-46045
+Zumbi dos Palmares|q|2075|-12868|-38855
+Zumbi dos Palmares|q|1898|-14030|-39173
+Nova Zutiua|i|466|-4965|-46045
+Zutiua|i|466|-5302|-46344
+Zuruaha|i|130|-6945|-66309
+Zuruaha 11|i|130|-6955|-66315
+Zuruaha 2|i|130|-6959|-66307
+Zuruaha 3|i|130|-6965|-66316
+Zuruaha 4|i|130|-6971|-66319
+Zuruaha 5|i|130|-6976|-66320
+Zuruaha 6|i|130|-6979|-66312
+Zuruaha 7|i|130|-6983|-66322
+Zuruaha 8|i|130|-6985|-66329
+Zuruaha 9|i|130|-6979|-66336
+Zumira|i|61|-7482|-73567
+Zumbi dos Palmares|q|2123|-10038|-37802
+Fazenda Zulman|i|1507|-8287|-38665
+Zumbi|n|1172|-5338|-35364
+Zumbi|a|1824|-10901|-38132
+Zumba|o|1509|-8190|-35945
+Zumbi dos Palmares|a|1355|-7033|-35330
+Zumbi dos Palmares|a|1660|-9216|-35996
+Zueira|o|3063|-21065|-42966
+Zumbi dos Palmares|a|1786|-10687|-37637
+Zueira|o|2973|-21375|-44414
+Zumbi|o|1953|-10561|-39037
+Zumbi dos Palmares|o|2012|-16908|-39522
+Vila Zulmira|o|4299|-26184|-51129
+Assentamento Zumbi|o|1824|-10902|-38132
+Zundão dos Binhas|o|883|-4674|-42847
+Zundão dos Moreiras|o|883|-4666|-42847
+Zumbi dos Palmares|o|2091|-18036|-39680
+Zumbi dos Palmares|a|1800|-10702|-37662
+Zumbi|o|564|-5238|-43200
+Lagoa do Zuza|o|2116|-13468|-42448
+Zuador|o|1871|-11563|-38797
+Zuica|o|2843|-21233|-43087
+Assentamento Zumbi dos Palmares|o|825|-8078|-42107
+Zumbi dos Palmares|o|1451|-6765|-36208

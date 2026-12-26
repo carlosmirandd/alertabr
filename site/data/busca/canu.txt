@@ -1,0 +1,34 @@
+Canudos|b|4892|-29700|-51095|56453
+Canudos|b|169|-1452|-48460|11923
+Canudos|b|971|-4323|-40704|1472
+Canudos|b|4611|-29774|-55793|1004
+Canudinho|b|189|-8259|-49261|689
+Canudinho|b|4843|-27561|-51667|660
+Canumã|d|87|-3996|-59091
+Canudos|d|2092|-11953|-41619
+Canudos|p|1860|-10949|-43013
+Canudos|p|2149|-11602|-45072
+Canudos|p|1276|-7641|-36196
+Canudos Velho|p|1909|-9901|-39143
+Canudos|p|1122|-5328|-37436
+Canudos|q|182|-2437|-49350
+Canutama|n|171|-1357|-48264
+Canudos|q|2639|-15065|-43346
+Canudal|i|460|-5116|-46734
+Vila Canumã|i|87|-4042|-59080
+Canudinho|i|1496|-8514|-39412
+Lagoa do Canudo|q|2114|-14073|-43250
+Canuanã|i|363|-11971|-49917
+Canudos|q|2551|-15042|-43153
+Lagoa dos Canudos|q|866|-9291|-42684
+Canudos|a|1440|-7165|-35177
+Canudos|o|1057|-3749|-40308
+Alto dos Canudos|o|826|-7169|-41558
+Canudos|o|4346|-27407|-48754
+Canudos|o|1806|-9932|-37280
+Canudos|o|1009|-3288|-40016
+Canuta|o|4081|-23629|-51646
+Canudos|o|4883|-29569|-50936
+Canudos Velhos|o|1747|-9569|-36533
+Centro do Canuto|o|528|-5409|-43947
+Sítio Canudos|o|1274|-6486|-37997

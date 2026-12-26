@@ -1,0 +1,59 @@
+Peixinhos|b|1575|-8012|-34874|34865
+Peixinhos|b|1596|-8019|-34877|2915
+Peixe|d|1045|-4924|-38091
+Peixe|d|1899|-9471|-43404
+Peixe Gordo|d|1059|-5224|-38201
+Peixoto|d|2877|-21094|-43708
+Lagoa do Peixe|p|2196|-10425|-40173
+Peixoto|p|1722|-10294|-36528
+Peixe|p|2064|-13117|-42685
+Peixe de Fora|p|2173|-11006|-44854
+Peirópolis|n|3066|-19746|-47743
+Peixe Gordo|p|965|-4780|-37282
+Peixe Cru|p|3061|-17219|-42901
+Peixoto dos Botinhas|q|5090|-30091|-50678
+Lagoa do Peixe|p|1863|-11945|-42032
+Lagoa do Peixe|p|905|-4805|-40826
+Peixe|p|2054|-13429|-40301
+Peixelândia|p|351|-8367|-49267
+Lagoa do Peixe|q|1874|-13360|-43380
+Peixe do Adriano|p|750|-6404|-42261
+Peixe|q|510|-6260|-43971
+Peixe Boi|i|86|-8113|-68181
+Peixe|n|1911|-11399|-39959
+Peitudo|n|2781|-22318|-46471
+Peixe Bravo Ii|q|2890|-16129|-42706
+Lagoa do Peixe ou Puiú|i|1537|-8601|-37458
+Sítio Peitudo 1|i|1541|-8799|-37870
+Sítio Peitudo 2|i|1541|-8788|-37871
+Sítio Peitudo 3|i|1541|-8792|-37851
+Chácara Peixoto (INCRA 09)|o|5569|-15784|-48222
+Peixe Vivo|n|3757|-21492|-48051
+Peixe Bravo|q|2879|-16108|-42712
+Praia do Peixe|q|3913|-24693|-48698
+Jardim Peixoto|o|5338|-16194|-48938
+Peixe|o|508|-4731|-44157
+Lagoa do Peixe|o|1059|-5269|-38074
+Lagoa do Peixe I|o|1059|-5266|-38068
+Peixe|o|1013|-4697|-40509
+Peixe II|o|1013|-4695|-40515
+Lagoa do Peixe|o|1902|-11864|-41658
+Fazenda Peituba|o|1728|-9062|-35465
+Peixe Gordo I|o|965|-4781|-37286
+Peixe Gordo II|o|965|-4792|-37279
+Peixe Gordo III|o|965|-4791|-37274
+Peixe Gordo IV|o|965|-4791|-37270
+Peixe|o|2200|-12058|-39403
+Peixe 2|o|2200|-12068|-39389
+Lagoa do Peixe|o|2084|-10706|-40862
+Peixe|o|2050|-14110|-42239
+Lagoa do Peixe|o|1857|-12675|-44446
+Peixinho|o|2208|-12343|-44198
+Lagoa do Peixe|o|969|-4810|-40828
+Lagoa do Peixe I|o|969|-4811|-40826
+Peixoto|o|1847|-10532|-40308
+Fazenda Peixoto|o|2174|-12626|-39596
+Fazenda Peixe|o|1935|-15066|-41957
+Morro Peixoto|o|4796|-29574|-51403
+Assentamento Peixe|o|717|-8613|-41764
+Lagoa do Peixe|o|2747|-18595|-44640

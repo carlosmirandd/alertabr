@@ -1,0 +1,71 @@
+Jardim Camburí|b|3174|-20257|-40267|48286
+Cambeba|b|949|-3807|-38485|8775
+Camboinhas|b|3222|-22957|-43055|6137
+Cambará|b|138|2812|-60732|6066
+Camboatã|b|239|-3011|-47344|8152
+Camburi|b|3833|-23759|-45639|5651
+Jardim Camboinha|b|1283|-7005|-34833|5095
+Cambota|b|3263|-22219|-43693|4859
+Jardim Cambuí|b|3352|-22852|-48465|852
+Camboinha|b|1283|-7007|-34828|959
+Cambuquira|b|264|-2481|-54734|414
+Camburi|b|3888|-23370|-44808|334
+Cambixe|b|92|-3201|-59801|318
+Cambuci|d|3829|-23562|-46623
+Cambaratiba|d|3491|-21742|-49024
+Cambuinzal|d|4601|-26965|-52425
+Cambiasca|d|3246|-21716|-41925
+Cambaquara|d|3499|-23858|-45416
+Camboas|d|1024|-3404|-39117
+Cambaizinho|d|4972|-30334|-54001
+Camboa|q|635|-2524|-44291
+Camburão|p|156|-1664|-54678
+Cambucá|q|3191|-21806|-41616
+Camburão|p|1024|-3463|-39213
+Cambaitó|p|2151|-13486|-42702
+Cambaúba|p|2890|-15914|-42427
+Camboa|p|1562|-7888|-35280
+Cambuí|p|2230|-12110|-41022
+Cambuí|p|1813|-11360|-37619
+Cambirimba|q|1531|-8946|-36453
+Camboatá|p|1755|-11315|-37678
+Cambury|q|3888|-23369|-44782
+Cambará|q|4666|-30321|-53229
+Cambaúba|p|2771|-15915|-42427
+Cambuta|q|2175|-12565|-38698
+Cambute|q|662|-3170|-45183
+Cambraia|p|771|-8558|-42437
+Cambirimba|q|510|-6012|-44251
+Cambarah|n|3552|-23166|-46752
+Cambueiro|q|1911|-11187|-40042
+Camboata|i|5068|-29915|-51678
+Cambambé|q|5210|-15090|-55782
+Recanto dos Cambarás|n|3535|-23271|-48645
+Cambueiro|q|1890|-11179|-40150
+Cambaíba|u|3191|-21784|-41235
+Cambucica|n|4532|-26997|-53344
+Cambijuzinho|o|4186|-25287|-49899
+Fazenda Camboata|o|1834|-12225|-38489
+Camboatá|o|1817|-10964|-37146
+Fazenda Cambito|o|1041|-5350|-39589
+Camboa|o|1508|-7879|-35278
+Fazenda Cambuhy|o|3596|-21599|-48484
+Camboatá|l|1812|-11156|-37510
+Fazenda Cambirimba|o|1953|-10436|-38632
+Sítio Cambitos|o|894|-6104|-39489
+Sítio Cambitos I|o|894|-6105|-39491
+Sítio Cambitos III|o|894|-6104|-39494
+Cambauba|o|1837|-13115|-39545
+Camboatá|o|486|-3738|-42794
+Cambota|o|919|-2982|-40344
+Camburão I|o|1024|-3463|-39215
+Camboata|o|1934|-12243|-38723
+Cambão|o|1565|-9047|-40062
+Cambucica|o|4296|-24936|-51489
+Cambriú|o|3379|-25156|-47919
+Cambuizinho|o|1914|-12088|-37973
+Cambiocó|o|3250|-21400|-41927
+Cambumbe|o|2122|-12113|-38598
+Cambuta|o|3327|-24466|-48953
+Cambaúba|o|2549|-19350|-44109
+Cambraia de Baixo|o|771|-8546|-42431

@@ -1,0 +1,666 @@
+Assentamento Ireno Alves dos Santos|d|4218|-25546|-52664
+Assentamento Margarida Alves|p|5569|-15712|-47746
+Assentamento Marias da Terra|p|5569|-15710|-47744
+Assentamento Terra Prometida|p|5569|-15721|-47701
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Assentamento Geraldo Martins|p|1509|-8109|-36016
+Assentamento Ceci Cunha|p|1652|-9696|-36725
+Assentamento Branquinho|i|111|-2897|-60132
+Assentamento São José|p|473|-7979|-45864
+Assentamento Maria Izaltina|p|129|-4187|-69927
+Assentamento Paraíso|p|1084|-5517|-37920
+Assentamento Portal da Chapada|p|1084|-5566|-37972
+Assentamento PA Chapadinha Faixa|p|656|-5746|-44835
+Assentamento Residencial Monte Cristo|n|138|2876|-60711
+Assentamento da Antiga Estação da Passagem|p|3708|-21020|-48174
+Assentamento Luiz Carlos Prestes|p|207|-1783|-47514
+Assentamento Terra Solta|p|1089|-4908|-37530
+Assentamento Jatobá|p|1565|-9035|-40035
+Assentamento Pacu|p|1717|-9659|-37505
+Assentamento Água Azul|p|89|-8575|-63995
+Assentamento Todos os Santos|p|871|-5791|-42753
+Assentamento Castanheira|p|282|-955|-47871
+Assentamento Palmeira Boa|q|508|-4875|-44073
+Assentamento São Beneditos dos Afonsos|q|508|-4880|-44156
+Assentamento Luiz Inácio|i|239|-2695|-46882
+Assentamento Bela Vista|i|2012|-16949|-39753
+Assentamento Antônio Júlio Nogueira|l|5569|-15684|-47729
+Assentamento Carlos Marighgela|l|5569|-15938|-47619
+Assentamento Tiradentes|l|5569|-15913|-47715
+Assentamento Vitória|n|3680|-22367|-48713
+Assentamento Marajó|i|1138|-5468|-35864
+Assentamento Vão de Dentro|i|518|-6771|-47395
+Assentamento São Miguel|i|1496|-8550|-39276
+Assentamento Macambira|a|1509|-8050|-36043
+Assentamento de Sobradinho|n|2206|-9504|-40800
+Assentamento Indígena Flores|i|884|-7605|-44589
+Assentamento Indígena Santa Teresa|i|884|-7314|-44403
+Assentamento Indígena Santa Tereza|n|884|-7316|-44402
+Assentamento Queimadas|n|1398|-6945|-35793
+Assentamento Antônio Conselheiro|i|1828|-8700|-39257
+Assentamento Indígena Extrativista Cujubim|i|81|1406|-63441
+Assentamento 10 de Junho - Monjolo|o|5569|-15939|-48080
+Assentamento Palmares|o|5569|-15661|-47741
+Assentamento Mãe Maria|i|5303|-11601|-51588
+Assentamento Mata Bonita|l|5219|-15391|-55995
+Assentamento Colonia Conceicao|i|5156|-20917|-55816
+Assentamento Santa Vitória|q|1727|-9324|-37279
+Assentamento Monte Branco|l|3700|-22819|-47796
+Assento|q|1827|-13295|-41652
+Assentamento Boa Esperança|l|1162|-5159|-37392
+Assentamento Josué de Castro|a|1578|-8025|-39906
+Assentamento Diamante|a|2153|-10888|-38657
+Assentamento Associação Terra Trabalho Movimento - Miraporanga|o|3067|-18999|-48489
+Assentamento Dandara dos Palmares|o|3191|-21481|-41269
+Assentamento Dra. Mércia Andrade|o|303|91|-51180
+Assentamento Padre Josimo|o|303|266|-50921
+Assentamento Dorcelina Folador|l|3929|-23504|-51355
+Assentamento Quebra Quilos|o|1293|-7193|-36085
+Assentamento 1 de Maio - N5|o|1590|-9354|-40618
+Assentamento Cacimba dos Sonhos|o|1590|-9183|-40608
+Assentamento Curimatã|o|1590|-8893|-40723
+Assentamento Esperança|o|1590|-8920|-40731
+Assentamento Lindolpho Silva|o|1590|-9081|-40691
+Assentamento Londrina|o|1590|-9038|-40432
+Assentamento Massangano|o|1590|-9079|-40529
+Assentamento Nova Esperança|o|1590|-9234|-40622
+Assentamento Nova Vida|o|1590|-8939|-40384
+Assentamento São José do Vale|o|1590|-9066|-40292
+Assentamento São Paulo|o|1590|-9397|-40586
+Assentamento Emília Tavares|l|1817|-10990|-37114
+Assentamento do Lula|a|484|-4609|-46656
+Assentamento Irmã Dorothy|o|1509|-8091|-36031
+Assentamento Olho d'Água do Félix|o|1509|-8039|-36112
+Assentamento Preguiça|o|1509|-8224|-35943
+Assentamento Santa Maria|o|1509|-8015|-36109
+Assentamento Canto Flor|a|1469|-8783|-35604
+Assentamento Paz na Terra|o|3066|-19483|-47943
+Assentamento 40-45|a|1835|-17380|-39382
+Assentamento Passa Vinte|l|5198|-15629|-52694
+Assentamento Brejão|a|1950|-15563|-40786
+Assentamento Mumbuca Canaã|a|1950|-15615|-40706
+Assentamento Primavera|a|1950|-15612|-40845
+Assentamento Fonte Viva|o|2044|-9360|-40256
+Assentamento Fazenda São Geraldo|a|2016|-16989|-40477
+Assentamento Pedra Branca|a|1212|-5863|-35779
+Assentamento Vassoura do Pajé|o|1057|-4005|-40149
+Assentamento Conquista Nonoaiense|l|4746|-30051|-51336
+Assentamento 10 de Abril|o|941|-7098|-39523
+Assentamento Rajada|o|978|-3555|-39485
+Assentamento|o|3304|-22295|-47350
+Assentamento Vale Vitória|o|3164|-18749|-40198
+Assentamento São José I|o|3340|-21189|-50254
+Assentamento Coepe|o|1620|-7982|-35108
+Assentamento Carlos Lamarca|o|1817|-10978|-37313
+Assentamento Rosa Luxemburgo|o|1817|-10891|-37238
+Assentamento Rosa Luxemburgo II|o|1817|-10890|-37238
+Assentamento Hernani Libório|o|1784|-10924|-37781
+Assentamento Mucurepe|o|1784|-10934|-37757
+Assentamento Santa Helena|o|1607|-7826|-36342
+Assentamento|o|3105|-19591|-40067
+Assentamento Paulista|o|1622|-8366|-38501
+Assentamento Corixa|o|5201|-16396|-58342
+Assentamento Floresta|o|1039|-4859|-38989
+Assentamento São Francisco|o|1039|-4958|-38947
+Assentamento Amanaju|o|1041|-5519|-39372
+Assentamento Vila Boa Vista 2|l|594|-3903|-45088
+Assentamento Laranjeiras|a|3628|-22623|-51577
+Assentamento Apuí|o|940|-5139|-40572
+Assentamento Padre Alfredinho|o|940|-5103|-40868
+Assentamento Varzinha|o|940|-5373|-40832
+Assentamento Katu Vilany|o|903|-4696|-37703
+Assentamento Malícia|o|924|-4555|-39081
+Assentamento Estrela Oito|l|5154|-24003|-54328
+Assentamento Novo Horizonte|l|5154|-24001|-54326
+Assentamento Santa Terezinha|o|533|-6167|-46368
+Assentamento Vale do Mearim|o|533|-5748|-45782
+Assentamento Banhos|o|1045|-4701|-38344
+Assentamento Banhos II|o|1045|-4697|-38336
+Assentamento Bom Jesus|o|1045|-4832|-38438
+Assentamento Bom Jesus I|o|1045|-4821|-38438
+Assentamento Terra Nova|o|1045|-4748|-38342
+Assentamento|l|4126|-25164|-53979
+Assentamento Maria Vieira de Barros|o|1578|-8218|-39952
+Assentamento Braço Forte|o|830|-4453|-41675
+Assentamento Cascudo|o|830|-4185|-41574
+Assentamento Residência|o|830|-4448|-41814
+Assentamento Mato Grosso|o|2642|-15325|-44556
+Assentamento Água Branca|o|1770|-11199|-37440
+Assentamento Mãe Rainha|o|1289|-6977|-38520
+Assentamento Santo Antônio Agrovila 1|o|1289|-6891|-38468
+Assentamento Santo Antônio Agrovila 2|o|1289|-6894|-38482
+Assentamento Jatobá|o|922|-2975|-40937
+Assentamento Angico|o|1007|-4783|-38520
+Assentamento Lagoa da Terra|o|1007|-4875|-38538
+Assentamento Monte Moria|o|1062|-5659|-40121
+Assentamento Chico Mendes|o|966|-6155|-38739
+Assentamento Fortaleza|o|749|-7022|-43048
+Assentamento Novo Papa Pombo|o|749|-6894|-43139
+Assentamento Alegre 1|l|1530|-8549|-35448
+do Assentamento Vagusa|a|874|-7407|-43792
+Assentamento Clemente|o|1065|-3260|-39380
+Assentamento Clemente I|o|1065|-3253|-39379
+Assentamento Curralinho|o|1065|-3250|-39390
+Assentamento Ximenes|o|1750|-9138|-35901
+Assentamento Serra Queimada|o|3187|-22510|-42825
+Assentamento Sítio|o|3187|-22564|-42743
+Assentamento Mangaba da Terra|o|1994|-12332|-39994
+Assentamento Jaboatão|o|1573|-8139|-35201
+Assentamento Agrovila Itaúna|o|954|-3159|-41199
+Assentamento Riachão|o|954|-3366|-41311
+Assentamento Rainha dos Anjos|o|1440|-7094|-35174
+Assentamento Santa Helena|o|1440|-7112|-35170
+Assentamento Centro dos Batas|o|662|-3142|-45188
+Assentamento Zumbi|o|1824|-10902|-38132
+Assentamento Nova Esperança|o|1675|-9408|-37966
+Assentamento Celestino|o|3149|-18459|-40486
+Assentamento Vale Ouro|o|3149|-18411|-40583
+Assentamento Holanda|o|920|-5205|-39934
+Assentamento Holanda I|o|920|-5207|-39927
+Assentamento André Luiz|o|1492|-7968|-36348
+Assentamento União|o|2134|-14695|-40310
+Assentamento Gavião Juazeiro São Luiz|o|673|-4966|-42450
+Assentamento Poço dos Negros|o|673|-4920|-42358
+Assentamento Baixa Fria|o|686|-4217|-42364
+Assentamento Bonfim|o|686|-4141|-42431
+Assentamento Lagoa Preta|o|686|-4132|-42280
+Assentamento Mimosos|o|686|-4150|-42377
+Assentamento Segredo|o|686|-4146|-42416
+Assentamento Joaquim Lino Concórdia|o|883|-4498|-42730
+Assentamento Oitis|o|999|-7428|-38655
+Assembleia|o|2035|-13430|-40084
+Assentamento Santa Luz|o|713|-4705|-41896
+Assentamento Tangara|o|713|-5071|-41989
+Assentamento Lagoa Seca|o|774|-4794|-42387
+Assentamento Marcos|o|774|-4632|-42479
+Assentamento Santa Lia|o|774|-4698|-42364
+Assentamento Serra Azul|o|774|-4822|-42492
+Assentamento São Francisco|o|774|-4803|-42503
+Assentamento Lagoa do Jardim|o|899|-3112|-39792
+Assentamento Padre Trindade|o|661|-3614|-44020
+Assentamento Nossa Senhora da Glória|o|1795|-10155|-37739
+Assentamento Barra Nova|o|1470|-9181|-36954
+Assentamento Esperança|l|734|-10070|-44317
+Assentamento Aquarius|o|1609|-8919|-39884
+Assentamento Beingard|o|1609|-8636|-40064
+Assentamento Bom Jesus|o|1609|-8627|-39838
+Assentamento Conceição|o|1609|-8831|-39920
+Assentamento Josias Barros 2|o|1609|-8595|-39955
+Assentamento José Ivaldo|o|1609|-8890|-39908
+Assentamento São Miguel|o|1609|-8689|-39976
+Assentamento Terra Preta|o|745|-3883|-42139
+Assentamento Campo Alegre|o|510|-6024|-44180
+Assentamento Santo Antônio|o|666|-3301|-45618
+Assentamento Lagoa de Fora|o|872|-9043|-42566
+Assentamento Nova Garça|o|872|-8957|-42621
+Assentamento Nova Jerusalém|o|872|-8764|-42779
+Assentamento Porteira|o|1520|-8256|-37744
+Assentamento Salvaterra|o|608|-2974|-44257
+Assentamento Alto Bonito|o|808|-6937|-42081
+Assentamento Barriguda|o|808|-7065|-42228
+Assentamento Cruz|o|808|-6727|-42103
+Assentamento Esperança|o|808|-6988|-42558
+Assentamento Faveiro do Horácio|o|808|-7029|-42317
+Assentamento Ilheias Verdes II|o|808|-7062|-42217
+Assentamento Jabuti|o|808|-6954|-42334
+Assentamento Mocha|o|808|-7093|-42319
+Assentamento Nova Terra|o|808|-7042|-42259
+Assentamento Onça|o|808|-6959|-42171
+Assentamento Pulsar|o|808|-7015|-42269
+Assentamento Tabocas|o|808|-6978|-42265
+Assentamento Veneza|o|808|-7175|-41919
+Assentamento Vaca Brava II|l|705|-4381|-42378
+Assentamento Araras|o|823|-4520|-41419
+Assentamento Paraíso|o|823|-4461|-41577
+Assentamento Pedra Branca|o|823|-4558|-41460
+Assentamento Vila Esperança|o|823|-4548|-41680
+Assentamento Olga Benário|o|460|-5674|-46411
+Assentamento Boa Esperança|o|972|-4658|-40895
+Assentamento Nova Terra|o|972|-4502|-41181
+Assentamento Salão|o|1005|-5687|-39935
+Assentamento Salão I|o|1005|-5699|-39932
+Assentamento Salão II|o|1005|-5704|-39929
+Assentamento Gameleira|o|1618|-8072|-38677
+Assentamento Rua Nova|l|1690|-9996|-36046
+Assentamento|o|486|-3690|-42852
+Assentamento Japitacara|o|1067|-3876|-41077
+Assentamento Lagoa|o|1365|-7790|-37079
+Assentamento Sítio Louro|o|1365|-7778|-37079
+Assentamento Santo Antônio|o|1392|-6777|-37846
+Assentamento Mandacaru 2|o|1762|-9610|-37950
+Assentamento Cipoal|o|658|-2315|-45624
+Assentamento Nova Esperança|o|658|-2298|-45680
+Assentamento Santa Rita|o|1698|-8915|-35225
+Assentamento Bela Vista II|o|985|-4858|-37692
+Assentamento Lagoa da Porta|o|793|-4008|-42796
+Assentamento Paraíso São Benedito|o|793|-4206|-42796
+Assentamento São Luiz|o|793|-4240|-42663
+Assentamento Vila Matões|o|793|-4357|-42649
+Assentamento Retiro II|o|1025|-6129|-40764
+Assentamento Serra das Moças|o|1025|-6243|-40827
+Assentamento José Emílio Campinho|o|1763|-10549|-37006
+Assentamento José Emílio Chapada da Aparecida|o|1763|-10563|-36998
+Assentamento Santa Clara|o|1763|-10524|-37001
+Assentamento Jurema|o|991|-6718|-38914
+Assentamento Gangorrinha|o|1496|-8267|-39195
+Assentamento Manoel Rodrigues|o|1496|-8468|-39288
+Assentamento Riacho dos Bois|o|1496|-8422|-39396
+Assentamento Campo Alegre|o|1528|-8698|-38628
+Assentamento Lagoa|o|4505|-26785|-48696
+Assentamento Mumbaba dos Américos|o|1381|-7233|-35074
+Assentamento Nova Tatiana|o|1381|-7233|-35135
+Assentamento Frei Anastácio|o|1303|-7334|-34847
+Assentamento Recanto dos Pássaros|o|2455|-18130|-47123
+Assentamento Capela|o|4890|-29773|-51328
+Assentamento Nova Sociedade|o|4890|-29794|-51248
+Assentamento Santo Izídio|o|829|-3781|-41409
+Assentamento Vila Boa Esperança|o|484|-4671|-46542
+Assentamento Caldeirão|o|723|-3347|-41502
+Assentamento Careta|o|723|-3325|-41597
+Assentamento Terra da Paz|o|3231|-22548|-43911
+Assentamento Ananaisal|o|570|-3534|-45209
+Assentamento Centro dos Gatos|o|570|-3553|-45125
+Assentamento Margarida II|o|570|-3623|-45195
+Assentamento Severino|o|570|-3547|-45148
+Assentamento Mata do Diamante|o|2844|-19540|-44988
+Assentamento Lagoa Funda|o|1806|-9985|-37570
+Assentamento Cacimbas I|o|689|-4215|-41954
+Assentamento Deserto|o|689|-3951|-42026
+Assentamento Loreana|o|689|-4151|-42121
+Assentamento Maganos|o|689|-4028|-42023
+Assentamento Nova Vida|o|2769|-17415|-41890
+Assentamento Canoa Rachada|o|1469|-8768|-35350
+Assentamento Eldorado|o|1469|-8742|-35528
+Assentamento Severino Cassimiro|o|1244|-6988|-35607
+Assentamento Kamalau|o|786|-3646|-42442
+Assentamento 18 de Abril|o|2242|-13676|-39632
+Assentamento Candelaria|o|2242|-13710|-39487
+Assentamento Chico Mendes|o|2242|-13627|-39702
+Assentamento 7 de Setembro|o|1015|-4506|-38428
+Assentamento Quinxinxé|o|1015|-4597|-38625
+Assentamento Recanto II|o|497|-3547|-44174
+Assentamento Agroiza 1|o|1565|-9054|-40094
+Assentamento Agroiza 2|o|1565|-9057|-40087
+Assentamento Baixa do Juazeiro|o|1565|-8812|-40226
+Assentamento Beira Rio|o|1565|-9034|-40224
+Assentamento Estrela Dalva|o|1565|-8655|-40086
+Assentamento Fazenda Malhada Real 1|o|1565|-9037|-40040
+Assentamento Fazenda Malhada Real 2|o|1565|-9036|-40038
+Assentamento Fazenda Malhada Real 3|o|1565|-9041|-40044
+Assentamento Morro do Mel 2|o|1565|-8740|-40391
+Assentamento Santa Ana|o|1565|-8986|-40173
+Assentamento União|o|1565|-8643|-40252
+Assentamento Vale Verde|o|1565|-9044|-40213
+Assentamento Boa Esperança|o|588|-3020|-45362
+Assentamento Marajá|o|588|-2856|-45279
+Assentamento Olho d'Água|o|588|-2847|-45469
+Assentamento Povoado Caju|o|588|-3089|-45520
+Assentamento Rio da Pedra|o|588|-2991|-45271
+Assentamento Campinas|o|974|-3769|-39731
+Assentamento 11 de Agosto|o|3152|-18400|-40250
+Assentamento Maria Olinda|o|3152|-18341|-40384
+Assentamento Nova Vitória|o|3152|-18399|-40254
+Assentamento Vida Nova|o|2344|-15735|-46331
+Assentamento PDS Professor Luiz de David Macedo|o|3296|-24457|-48780
+Assentamento Estrela|o|4154|-24184|-50875
+Assentamento Campo Alegre|o|1826|-11440|-37678
+Assentamento Agrofaesp|o|3357|-22459|-47989
+Assentamento Rosa de Saron|o|3357|-22475|-47989
+Assentamento Recanto|o|456|-4240|-44442
+Assentamento Chatinho|o|968|-5489|-40580
+Assentamento Juazeiro|o|968|-5250|-40247
+Assentamento São Luís|o|968|-5510|-40248
+Assentamento Boiadeiro|o|1749|-9714|-36938
+Assentamento Boiadeiro 2|o|1749|-9715|-36938
+Assentamento Tomazini|o|3160|-19796|-40637
+Assentamento Cacimba Nova|o|1587|-8821|-36855
+Assentamento Angical|o|885|-6276|-41893
+Assentamento Ramalhete|o|885|-6375|-41829
+Assentamento Vereda do Meio|o|885|-6365|-41875
+Assentamento Bragança|o|489|-5713|-43627
+Assentamento Marielle|o|542|-4362|-47241
+Assentamento Monte Alegre|o|542|-4052|-47077
+Assentamento Alegre|o|606|-7407|-46973
+Assentamento Pirã de Rã|o|69|-10131|-67685
+Assentamento Santa Clara|o|594|-3914|-45113
+Assentamento Vaqueirinho|o|594|-3869|-45128
+Assentamento Chateau Fort|o|861|-8386|-42092
+Assentamento Lagoa Grande|o|861|-8345|-42312
+Assentamento Limoeiro|o|861|-8383|-42285
+Assentamento Monte Orebe|o|861|-8335|-42365
+Assentamento Primavera|o|861|-8438|-42197
+Assentamento Rocha Eterna|o|861|-8459|-42208
+Assentamento Saci|o|861|-8436|-42286
+Assentamento São Domingos|o|861|-8300|-42075
+Assentamento São Domingos II|o|861|-8279|-42080
+Assentamento Água Vermelha|o|861|-8322|-42325
+Assentamento Castro Alves|o|3151|-18223|-40035
+Assentamento Monte Sinai|l|4310|-23815|-53594
+Assentamento|o|567|-6198|-44808
+Assentamento Mariana|o|981|-4543|-39473
+Assentamento Paissandu|o|981|-4531|-39499
+Assentamento Ana Célia|o|192|-5936|-49628
+Assentamento Agroverde|o|938|-4245|-38477
+Assentamento Cafeeira|o|3392|-20911|-51556
+Assentamento Amaraji 1|o|1599|-8711|-35113
+Assentamento Amaraji 2|o|1599|-8695|-35136
+Assentamento Retiro dos Simões|o|1309|-6548|-35974
+Assentamento Retiro dos Simões 1|o|1309|-6559|-35969
+Assentamento Novo Jatobar|o|703|-3131|-41912
+Assentamento Foz do Rio Amambaí|o|5143|-23298|-53869
+Assentamento Santo Antônio|o|5143|-23234|-53976
+Assentamento Bela Vista|o|3145|-18210|-40246
+Assentamento Fazenda Nova II|o|721|-5264|-41636
+Assentamento Francisca Trindade|o|721|-5276|-41517
+Assentamento Itaúna|o|721|-5263|-41572
+Assentamento Tabocas de Zé Wilson|o|715|-8040|-42970
+Assentamento Nova Esperança|o|1467|-8465|-40873
+Assentamento Para Terra II|o|3080|-15695|-43979
+Assentamento Antônio Lindo|o|1583|-8115|-39596
+Assentamento Entremontes|o|1583|-8172|-40068
+Assentamento Miguel Bernardo 1 - Floresta de Baixo|o|1583|-8253|-40041
+Assentamento Valeriano Dias 1|o|1583|-8146|-39932
+Assentamento Valeriano Dias 2|o|1583|-8170|-39886
+Assentamento Nova Conquista|o|1482|-8373|-38960
+Assentamento Nova Esperança 1|o|1482|-8681|-39111
+Assentamento Venezuela|o|1482|-8693|-38913
+Assentamento Oziel Pereira|o|1398|-6881|-35810
+Assentamento Touro|o|979|-4541|-38969
+Assentamento Vila Nova|o|979|-4576|-38980
+Assentamento Auto Riso|o|828|-6647|-40948
+Assentamento Cachoeirinha|o|828|-6903|-40462
+Assentamento Paulo Freire II|o|828|-6751|-40791
+Assentamento Santa Fé|o|828|-6727|-40839
+Assentamento São José|o|828|-6810|-40625
+Assentamento Mandacaru 1|o|1453|-7772|-36820
+Assentamento Mandacaru 2|o|1453|-7777|-36828
+Assentamento Mandacaru 3|o|1453|-7786|-36841
+Assentamento Currais Novos|o|870|-5654|-42147
+Assentamento Pedro Paulo 1|o|1521|-8651|-40618
+Assentamento Pedro Paulo 2|o|1521|-8565|-40620
+Assentamento Santa Tereza|o|1521|-8590|-40593
+Assentamento Agrobel|o|1006|-5045|-40009
+Assentamento Chapada do Bacuri|o|675|-6486|-42788
+Assentamento Pé da Serra|o|583|-6141|-43762
+Assentamento Escuminha|o|982|-5473|-38858
+Assentamento Fazenda Nova|o|982|-5347|-38704
+Assentamento Batalha 2|o|648|-6293|-46626
+Assentamento Belém|o|648|-6002|-46645
+Assentamento Grossa|o|648|-5935|-46597
+Assentamento dos Pereira|o|523|-5729|-44207
+Assentamento Frei Godin|o|1530|-8687|-35379
+Assentamento Sítio Paul|o|1530|-8638|-35359
+Assentamento Vila Angelim|o|993|-5034|-39544
+Assentamento Andreza 1|o|1388|-7356|-34840
+Assentamento Andreza 2|o|1388|-7359|-34859
+Assentamento Corgo|o|1388|-7353|-34852
+Assentamento Engenho d'Água|o|1777|-11475|-37542
+Assentamento Sepé Tiaraju II|o|1777|-11513|-37570
+Assentamento Águas Boas|o|1877|-12081|-41237
+Assentamento Horizonte Azul|o|505|-4074|-46915
+Assentamento do Nena|o|505|-2412|-46287
+Assentamento Santa Rita|o|3884|-21423|-51660
+Assentamento Santa Clara|o|3606|-22516|-52037
+Assentamento Washington Luiz|o|3606|-22418|-51884
+Assentamento do Bóia|o|79|-4430|-70166
+Assentamento Angelim|o|34|-9355|-62372
+Assentamento Caatinga Alta|o|761|-6794|-41663
+Assentamento Antônio Chaves|o|1335|-6537|-35212
+Assentamento Jaracatia|o|1335|-6610|-35258
+Assentamento Lagoa do Junco|o|5046|-30756|-51437
+Assentamento Aragão|o|1003|-3544|-39978
+Assentamento Nova Terra|o|1003|-3581|-40049
+Assentamento Raimundo Monterio|o|1791|-10085|-37719
+Assentamento Malhada Bonita|o|876|-7559|-40903
+Assentamento Agrovilia|o|877|-7821|-42114
+Assentamento Iracema|o|877|-7649|-42035
+Assentamento Sete Lagoa|o|877|-7619|-42050
+Assentamento Várzea Grande|o|877|-7786|-42177
+Assentamento Uberaba|o|973|-5817|-38282
+Assentamento 24 de Abril|o|892|-4207|-38686
+Assentamento Boa Vista|o|1605|-8320|-40122
+Assentamento Canto dos Pássaros|o|1605|-8485|-40247
+Assentamento Maria José de Aquino|o|1605|-8400|-40328
+Assentamento Sem Terra|o|1605|-8121|-40411
+Assentamento Pé do Morro|o|772|-3665|-42087
+Assentamento Banco da Terra 2|o|3528|-23695|-49343
+Assentamento dos Pinheiros|o|1442|-7675|-36710
+Assentamento Juventude|o|1577|-8517|-39517
+Assentamento Riacho da Madeira|o|1577|-8593|-39616
+Assentamento Canaã|o|871|-5744|-42804
+Assentamento Carnaíbas|o|871|-5692|-42770
+Assentamento Palha|o|1813|-11407|-37516
+Assentamento São José|o|1813|-11381|-37527
+Assentamento Mundo Novo|o|1493|-7760|-35339
+Assentamento Serra Azul|l|5257|-14719|-54941
+Assentamento Nancy|o|2078|-15604|-39513
+Assentamento Floresta|o|672|-5376|-42282
+Assentamento Romana|o|672|-5658|-42223
+Assentamento Saquarema|o|672|-5283|-42098
+Assentamento Barreiro|o|743|-6000|-42294
+Assentamento Bebedouro|o|743|-5973|-42334
+Assentamento Caraíbas|o|743|-5977|-42336
+Assentamento Livramento|o|743|-5968|-42340
+Assentamento Várzea do Canto|o|743|-6089|-42059
+Assentamento Baixa Grande|o|814|-5966|-42940
+Assentamento Castelo|o|814|-6063|-43065
+Assentamento Ilhotas|o|814|-5632|-43070
+Assentamento Penicilina|o|814|-6012|-43046
+Assentamento Ponta d'Água|o|814|-5888|-42863
+Assentamento Prata de Cima|o|814|-5626|-42973
+Assentamento Saco|o|814|-6032|-42896
+Assentamento Serra do Burro|o|814|-5850|-42864
+Assentamento Água Azul|o|814|-5857|-43069
+Assentamento Água Branca|o|814|-6064|-42855
+Assentamento Chupa|o|901|-4023|-39373
+Assentamento Olho d'Água|o|901|-4030|-39374
+Assentamento Olho d’Água I|o|901|-4036|-39373
+Assentamento Belém|o|491|-5553|-47209
+Assentamento Padre Josino|o|491|-5544|-47036
+Assentamento|o|522|-6896|-46145
+Assentamento|o|627|-6162|-43272
+Assentamento Mororó|o|831|-3957|-42688
+Assentamento Serrote|o|962|-4665|-38796
+Assentamento Forquilha|o|964|-5022|-38490
+Assentamento Bonfim|o|1082|-5558|-36658
+Assentamento Lagoa do Mocambo|o|734|-10010|-44242
+Assentamento Vitória|o|905|-4825|-40657
+Assentamento Fortaleza|o|3343|-22051|-48485
+Assentamento Cova Donga|o|827|-6647|-41036
+Assentamento Agrícola|o|4692|-29725|-51326
+Assentamento Barra|o|716|-4673|-41804
+Assentamento Olga Benário I|o|803|-5514|-42904
+Assentamento Olga Benário II|o|803|-5485|-42965
+Assentamento São Pedro|o|530|-3340|-45731
+Assentamento Barreiro|o|764|-7433|-41544
+Assentamento Saco do Pinga|o|764|-7384|-41597
+Assentamento Água Verde|o|764|-7446|-41600
+Assentamento Novo Angical|o|733|-8902|-44161
+Assentamento Sossego Contendas|o|983|-5696|-38494
+Assentamento Sossego Contendas II|o|983|-5688|-38503
+Assentamento Várzea Grande|o|1318|-6589|-35677
+Assentamento Jerusalém|o|2901|-16412|-40553
+Assentamento Rural Unidos com Deus Venceremos|o|2817|-15645|-44453
+Assentamento Nova Zelandia|o|705|-4371|-42318
+Assentamento Satisfeito|o|705|-4423|-42296
+Assentamento Movimento Rural do Brasil - Estrada de Anuri|o|1854|-15273|-39487
+Assentamento Coqueirinho|o|816|-10126|-44487
+Assentamento Bom Futuro|o|1087|-5943|-37436
+Assentamento Ronaldo Valença|o|1087|-5803|-37244
+Assentamento União|o|630|-6271|-46725
+Assentamento Eldorado dos Carajás|o|1660|-9207|-36032
+Assentamento Baixão dos Tucuns|o|875|-4751|-41735
+Assentamento Brejinho|o|875|-5120|-41967
+Assentamento Cascavel|o|875|-5109|-41861
+Assentamento Condave|o|875|-5176|-41904
+Assentamento Santa Paz|o|875|-5160|-41811
+Assentamento Sapucaeira|o|875|-4998|-41803
+Assentamento São Raimundo|o|875|-5010|-41885
+Assentamento Mucambo|o|762|-6849|-41680
+Assentamento Veredão II|o|762|-6777|-41788
+Assentamento Abelha Rainha|o|2195|-14568|-43188
+Assentamento Irmã Dorothy Stang|o|1729|-9158|-35454
+Assentamento Serena|o|1729|-9089|-35373
+Assentamento Canaveral|o|571|-5796|-47284
+Assentamento São Benedito|o|626|-5289|-47252
+Assentamento Grupo dos 20|o|1809|-10708|-37261
+Assentamento Novo Horizonte|o|644|-3856|-45295
+Assentamento São José|o|644|-3953|-45236
+Assentamento Congo|o|701|-4057|-41907
+Assentamento Cajueiro 3|o|1147|-6201|-35536
+Assentamento Barro Vermelho|o|835|-9536|-44591
+Assentamento Jordão|o|779|-4490|-42573
+Assentamento Nova Vista|o|779|-4376|-42543
+Assentamento Cruzeiro|o|296|2000|-50961
+Assentamento Boa Vista|o|753|-7044|-41187
+Assentamento Mato Verde|o|753|-7148|-41154
+Assentamento Serra Branca|o|753|-7119|-41183
+Assentamento Trombas|o|2104|-12976|-40004
+Assentamento São Miguel I|o|975|-4732|-37779
+Assentamento Marcos Policarpio|o|797|-6892|-41072
+Assentamento Recreio|o|763|-7507|-41727
+Assentamento|o|1935|-15060|-41918
+Assentamento Baixa Verde|o|682|-5681|-41150
+Assentamento Alto do Fama|o|704|-4991|-41457
+Assentamento Angelim|o|704|-5333|-41226
+Assentamento Baixinha|o|704|-5298|-41195
+Assentamento Baixio da Serrinha|o|704|-5242|-41333
+Assentamento Baixio do Saco|o|704|-5228|-41352
+Assentamento Cacimbão|o|704|-5318|-40971
+Assentamento Jurema|o|704|-5088|-41183
+Assentamento Morada Nova|o|704|-5322|-40971
+Assentamento Teixeirinha|o|3104|-21017|-41554
+Assentamento Antônio Conselheiro|o|1437|-7208|-35193
+Assentamento Morada Nova|o|1426|-6978|-38099
+Assentamento Sarapó|o|1426|-6906|-38023
+Assentamento Casa de Pedra|o|1534|-7860|-39619
+Assentamento Nova Esperança|o|1534|-7691|-39674
+Assentamento Santa Cruz|o|529|-5669|-44153
+Assentamento do Jenipapo|o|560|-4691|-45588
+Assentamento APAE|o|728|-7310|-42144
+Assentamento Baixa da Bola|o|728|-7405|-42196
+Assentamento Coroata|o|728|-7219|-42307
+Assentamento Morada Nova|o|952|-4032|-39420
+Assentamento|o|610|-5519|-44606
+Assentamento Barra do Rio|o|795|-4697|-41531
+Assentamento Cajueiro|o|795|-4658|-41366
+Assentamento Lagoa do Mato|o|795|-4577|-41379
+Assentamento Jordão II|o|802|-6928|-42774
+Assentamento Tanque Nacional|o|802|-7023|-42808
+Assentamento Banco da Terra|o|3868|-22337|-51679
+Assentamento|o|2491|-15661|-41414
+Assentamento Terra Prometida|o|2528|-16721|-40687
+Assentamento 17 de Abril - Fazenda Boa Sorte|o|3745|-20693|-47552
+Assentamento do Gaturiano|o|740|-6965|-41767
+Assentamento São Bento|o|839|-7603|-45282
+Assentamento Boa Esperança|o|1037|-5707|-38232
+Assentamento Oziel|o|1037|-5750|-38214
+Assentamento São Caetano|o|1037|-5708|-38191
+Assentamento Dom Luciano|o|2906|-16124|-39971
+Assentamento Primavera|o|841|-7230|-41754
+Assentamento Para Terra|o|2666|-14290|-44016
+Assentamento Cachoeirinha|o|3059|-18981|-41623
+Assentamento Limeira|o|3059|-18981|-41673
+Assentamento Baixa do Sedro|o|847|-6763|-41154
+Assentamento Serra Vermelha|o|847|-7051|-41260
+Assentamento Prazeres|o|1658|-9894|-37226
+Assentamento Santana|o|840|-7752|-43044
+Assentamento Tamarindo|o|698|-3095|-41642
+Assentamento Barra das Queimadas|o|766|-7862|-41033
+Assentamento Caraíbas|o|766|-7854|-41025
+Assentamento Vereda do Curralinho|o|766|-8023|-41349
+Assentamento Baixio da Cacimbinha|o|755|-7184|-41309
+Assentamento Cacimbinha|o|755|-7195|-41314
+Assentamento Milhã|o|755|-7269|-41211
+Assentamento Recreio|o|1601|-7894|-35613
+Assentamento Imbaúba I|o|853|-7324|-42460
+Assentamento Imbaúba II|o|853|-7316|-42489
+Assentamento Angico|o|775|-4854|-41574
+Assentamento Latadas|o|780|-8370|-41565
+Assentamento Sete Lagoas|o|780|-8471|-41712
+Assentamento Baixas|o|720|-7620|-40980
+Assentamento Jequi|o|720|-7751|-40925
+Assentamento Jorge de Baixo|o|720|-7808|-40988
+Assentamento Lagoa Comprida|o|720|-7773|-41019
+Assentamento Tabuleiro|o|720|-7667|-41010
+Assentamento Lagoa da Onça|o|886|-9371|-42965
+Assentamento Salina|o|886|-9355|-42943
+Assentamento Sítio do Meio 3|o|886|-9363|-42979
+Assentamento Sítio do Meio 4|o|886|-9374|-42979
+Assentamento Macaúba|o|574|-7130|-46370
+Assentamento Curral Velho|o|791|-7563|-41213
+Assentamento Belo Horizonte|o|729|-7958|-41691
+Assentamento Para-Terra|o|2579|-15676|-44153
+Assentamento Cangalha|o|782|-5486|-42686
+Assentamento Folha Miúda|o|724|-4548|-42018
+Assentamento São José|o|724|-4640|-42014
+Assentamento Banco I|o|1176|-5754|-35749
+Assentamento Bancos II|o|1176|-5766|-35749
+Assentamento Santa Maria II|o|1176|-5761|-35754
+Assentamento Terçado|o|735|-8576|-44846
+Assentamento Mucambo|o|709|-7591|-42006
+Assentamento Baixa Redonda|o|736|-5680|-42942
+Assentamento Irajá|o|736|-5633|-42752
+Assentamento Piquete|o|736|-5687|-42940
+Assentamento Pr de Julio|o|736|-5582|-42829
+Assentamento Tição|o|736|-5559|-42790
+Assentamento Chapada do Papagaio|o|710|-8123|-41786
+Assentamento Areia Branca|o|3589|-22171|-52131
+Assentamento Bom Princípio|o|783|-6418|-41514
+Assentamento Taboca|o|751|-6650|-42705
+Assentamento Maracanã|o|887|-6580|-42223
+Assentamento Baixa da Areia|o|747|-7843|-42949
+Assentamento Baixa da Pinicada|o|747|-7836|-43023
+Assentamento Olho d'Água do Canto|o|747|-7643|-42866
+Assentamento Santa Luz|o|768|-6084|-42556
+Assentamento Rural Paraterra Fazenda Cultivar|o|2314|-15598|-41765
+Assentamento Denis Gonçalves|o|2554|-21576|-43209
+Assentamento Nova Esperança|o|2640|-18376|-41742
+Assentamento Cabaceira|o|890|-7244|-41856
+Assentamento Nova Aliança|o|878|-7956|-42560
+Assentamento Lagoinha|o|690|-8027|-41890
+Assentamento Mirante|o|690|-8093|-41812
+Assentamento Santo Antônio|o|690|-7961|-41992
+Assentamento Vereda de Dentro|o|690|-8113|-41830
+Assentamento Bugio|o|825|-8188|-41977
+Assentamento Zumbi dos Palmares|o|825|-8078|-42107
+Assentamento Marianópoles|o|838|-7989|-42654
+Assentamento Olho d'Água|o|838|-7653|-42720
+Assentamento Sossego|o|838|-8081|-42592
+Assentamento Brejo Seco|o|717|-8415|-41982
+Assentamento Capelinha do Gado Bravo|o|717|-8598|-41840
+Assentamento Carnaubinha|o|717|-8555|-41933
+Assentamento Chapada das Flores|o|717|-8407|-41921
+Assentamento Peixe|o|717|-8613|-41764
+Assentamento Vereda Brejo|o|717|-8439|-41986
+Assentamento Várzea|o|717|-8429|-41984
+Assentamento Xique Xique|o|717|-8544|-42009
+Assentamento São Pedro|o|5424|-13830|-46574
+Assentamento 5 - Monte Alegre|o|3625|-21556|-48236
+Assentamento Cachoeira|o|1428|-6814|-37345
+Assentamento Vaquejador|o|820|-5270|-42594
+Assentamento Barreirinho|o|702|-8225|-42758
+Assentamento Novo Mundo|o|702|-8150|-42794
+Assentamento São Gonçalo|o|702|-8272|-42797
+Assentamento Bom Jesus|o|1390|-6435|-38497
+Assentamento do Sobrado|o|4920|-29305|-53440
+Assentamento Palmares|o|3728|-22084|-49353
+Assentamento Baixa Funda|o|849|-7404|-41973
+Assentamento Vilão|o|849|-7428|-42131
+Assentamento Gleba Nova Esperança|o|5148|-22646|-53947
+Fazenda Assentamento|o|1918|-12238|-44668
+Assentamento Putinga|o|4361|-26653|-51229
+Assentamento Pocinho|o|714|-7529|-43647
+Assentamento 13 de abril|o|812|-8063|-42934
+Assentamento Brejinho|o|812|-7898|-42766
+Assentamento Brejo|o|812|-7966|-42745
+Assentamento Cabiza|o|812|-7948|-42955
+Assentamento Cajás|o|812|-7996|-42992
+Assentamento Cruzeiro|o|812|-7869|-42753
+Assentamento Deserto|o|812|-7858|-42761
+Assentamento Feitoria|o|812|-7863|-42699
+Assentamento Lagoa do Mato|o|812|-7943|-42799
+Assentamento Jatobá|o|869|-7497|-42332
+Assentamento Irajá|o|680|-7312|-41664
+Assentamento Santa Terezinha|o|3909|-21031|-50075
+Assentamento Tanque|o|881|-6613|-42269

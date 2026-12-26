@@ -1,0 +1,700 @@
+Dos Alvarenga|b|3811|-23748|-46591|72403
+Dos Casa|b|3811|-23735|-46572|41519
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Cidade dos Funcionários|b|949|-3794|-38499|15486
+Parque dos Ferreiras|b|3183|-22722|-43331|12575
+Dos Finco|b|3811|-23793|-46546|10163
+Sítio dos Pintos - São Brás|b|1596|-8015|-34958|7996
+Sítio dos Vianas|b|3801|-23709|-46516|9776
+Parque dos Faróis|b|1798|-10912|-37136|13724
+Cidade dos Colibris|b|1337|-7162|-34848|8103
+Jardim dos Estados|b|5316|-15633|-56179|9929
+dos Municípios|b|4337|-27007|-48640|12560
+Fazenda dos Mineiros|b|3247|-22781|-43039|5881
+Vila dos Pescadores|b|3416|-23924|-46404|9894
+Jardim dos Estados|b|5122|-20459|-54599|4299
+Alto dos Passos|b|2663|-21777|-43347|5077
+Alto dos Pinheiros|b|2309|-19931|-44004|2997
+Parque dos Jardins|b|303|14|-51148|4761
+dos Pioneiros|b|4337|-26969|-48635|7118
+dos Estados|b|138|2842|-60676|4524
+Vila dos Comerciários|b|4164|-25570|-48566|6428
+Bairro dos Estados|b|1501|-8026|-34975|5964
+dos Eucaliptos|b|3209|-22668|-43605|6605
+Jardim dos Migrantes|b|11|-10878|-61966|5149
+Jardim dos Lagos|b|4793|-30114|-51359|5752
+Sítio dos Marcos|b|1539|-7815|-34890|5093
+Dos Estados|b|4046|-25386|-51479|4282
+Cidade dos Meninos|b|3199|-22680|-43323|2440
+Parque dos Presidentes|b|5058|-30020|-50156|6289
+dos Jardins|b|4974|-30890|-55512|5251
+Jardim dos Estados|b|5128|-19034|-57658|5058
+dos Estados|b|4424|-26904|-49227|4508
+dos Municípios|b|4359|-26772|-51034|4366
+Recanto dos Pássaros|b|5219|-15611|-56037|1745
+Jardim dos Ipês|b|5219|-15626|-56016|1732
+Jardim dos Moraes|b|3434|-23659|-46821|2405
+Vila dos Montes|b|2558|-18904|-41970|2353
+Parque dos Jequitibás|b|3789|-22441|-47538|5061
+dos Industriários|b|4379|-27230|-52041|2866
+dos Estados|b|4379|-27214|-52050|2639
+dos Estados|b|4337|-26993|-48652|2138
+Jardim dos Ipês|b|5309|-14644|-57476|2358
+Chácara dos Pinheiros|b|5219|-15621|-56052|1184
+Jardim dos Oliveiras|b|3434|-23633|-46819|1663
+Vila dos Anjos|b|2309|-19820|-43995|746
+Praia dos Sonhos|b|3519|-24193|-46801|2036
+Chácara dos Poderes|b|5122|-20430|-54523|975
+Recanto dos Magnatas|b|4120|-23450|-51946|1259
+Jardim dos Calegaris|b|3677|-22757|-47153|1957
+Morro dos Pinheiros|b|3260|-22417|-42965|1691
+Jardim Chácara Dos Pinheiros|b|3352|-22859|-48450|1748
+dos Esportes|b|4601|-26869|-52399|2467
+Alto dos Caiçaras|b|2804|-18567|-46510|1629
+Dos Cocos|b|883|-4595|-42836|2423
+da Praia dos Amores|b|4337|-26961|-48633|1568
+Setor dos Funcionários|b|5514|-14087|-46371|2477
+dos Imigrantes|b|4379|-27235|-52014|1817
+Jardim dos Pampas|b|5080|-28514|-50926|1981
+Alto dos Cajueiros|b|3211|-22387|-41777|1171
+Dos Colibris|b|1062|-6005|-40300|1911
+Praia dos Recifes|b|3173|-20440|-40330|891
+Jardim dos Andrades|b|2804|-18611|-46512|1234
+dos Teixeiras|b|4684|-31384|-52676|1796
+Recanto dos Pássaros|b|5307|-12533|-55719|1274
+Vila Nova dos Milionários|b|2309|-19982|-44001|443
+Dos Cristos|b|2850|-19223|-45008|1797
+Vila Dos Lavradores|b|3352|-22871|-48448|1048
+Parque dos Meninos|b|3252|-22828|-42139|1135
+Morro dos Macacos|b|2309|-19876|-43903|368
+Jardim dos Universitários|b|2044|-9420|-40490|795
+Parque dos Imigrantes|b|4753|-27647|-52280|1066
+Alto dos Quatorze|b|971|-4339|-40720|1423
+Parque Dos Pinheiros|b|3352|-22939|-48433|843
+Vila Jardim dos Eucaliptos|b|4978|-29174|-54865|1188
+dos Trabalhadores|b|118|-5105|-60353|1475
+dos Professores|b|2456|-19521|-42626|861
+Residencial Alto dos Pinheiros|b|3532|-24124|-49351|1169
+Cidade dos Lagos|b|4046|-25345|-51470|705
+Recanto dos Açores|b|4398|-27498|-48506|458
+Parque dos Coqueiros|b|4709|-29961|-51640|1203
+Parque dos Lagos|b|3|-11416|-61489|770
+Morro dos Conventos Parte Alta|b|4329|-28936|-49373|834
+Jardim dos Monólitos|b|1039|-4952|-39008|786
+Parque dos Pinheiros|b|4773|-29044|-51168|1078
+dos Pescadores|b|189|-8278|-49263|902
+dos Estados|b|4764|-29490|-51957|1016
+Alto dos Passos|b|3237|-22473|-44449|612
+Parque dos Rodeios|b|5080|-28489|-50920|777
+dos Estados|b|4629|-30087|-51734|1285
+Nossa Senhora dos Navegantes|b|4962|-29082|-53214|1447
+Jardim dos Ipês|b|5135|-23791|-54287|1371
+Jardim dos Ipês|b|3434|-23638|-46904|453
+Nossa Senhora dos Navegantes|b|4785|-27884|-52235|1096
+Dos Ulisses|b|723|-3460|-41554|863
+dos Funcionários|b|4730|-28631|-53582|668
+Parque dos Buritis|b|298|2490|-50965|1160
+Recanto dos Magalhães|b|3203|-22806|-42891|398
+Parque dos Rodoviários|b|3191|-21756|-41347|292
+dos Lagos|b|4533|-26826|-49334|1023
+Vila dos Técnicos|b|3049|-19535|-42641|502
+Alto dos Maias|b|1032|-5808|-39419|791
+dos Pires|b|3314|-23064|-46601|342
+Dos Ipês|b|4475|-27227|-50976|699
+Parque dos Buritis|b|5244|-13092|-55924|294
+Setor dos Bancários|b|5508|-17296|-48280|385
+Lagoa dos Porcos|b|934|-3763|-38698|139
+Nossa Senhora dos Navegantes|b|3292|-22785|-48135|599
+Chácara dos Pinhais|b|3345|-23309|-47636|248
+dos Pioneiros|b|4459|-27179|-49559|404
+Jardim dos Coqueiros II|b|3393|-21184|-49005|187
+Jardim dos Coqueiros|b|3393|-21169|-49001|183
+dos Estados|b|5108|-22150|-53767|402
+Condomínio dos Professores (AFEMI)|b|3532|-24109|-49317|238
+Praia dos Padres|b|3105|-19931|-40122|174
+Jardim dos Lagos|b|4229|-25782|-53304|318
+Parque dos Caetes|b|3434|-23631|-46900|105
+Nossa Senhora dos Navegantes|b|916|-3023|-41142|277
+Dos Araújos|b|2787|-20364|-45663|340
+Jardim dos Eucaliptos|b|5140|-23662|-54561|234
+Morro dos Conventos Parte Baixa|b|4329|-28936|-49360|122
+Vila dos Pescadores|b|3175|-23037|-44179|87
+Recanto dos Pássaros|b|5234|-11013|-55251|278
+dos Moraes|b|4925|-31395|-53119|166
+Parque dos Lagos|b|5184|-9899|-56081|97
+dos Arrozais|b|4704|-29657|-52937|231
+Dos Ipês|b|4583|-28527|-49457|185
+dos Alemães|b|4433|-26252|-50809|128
+dos Motoristas|b|4803|-28369|-51643|128
+Jardim dos Ipês|b|5286|-16489|-52698|168
+Nossa Senhora dos Navegantes|b|5091|-27164|-53412|109
+Sítio dos Teco|b|3801|-23754|-46460|17
+Jardim dos Pinhais|b|3230|-22516|-44014|59
+Jardim dos Estados|b|5108|-22158|-53779|55
+Morro dos Pregos|b|3255|-22875|-42522|25
+Dos Imigrantes|b|3811|-23910|-46553|8
+Recanto dos Pássaros|b|3677|-22754|-47123|12
+Balneário Morro dos Conventos|d|4329|-28941|-49374
+Vila Nova dos Poções|d|2641|-15644|-43305
+Lagoa dos Pires|d|2221
+Dos Boêmios|d|4886|-29360|-51048
+Sítio dos Nunes|d|1527|-8048|-37835
+Lagoa dos Crioulos|d|1047|-7248|-40382
+Chácara dos Cordeiros|d|2311|-20481|-44119
+Morro dos Leffas|d|4741|-29344|-49872
+Nossa Senhora dos Navegantes|d|4770|-27299|-52683
+Jardim dos Eucaliptos|p|3829|-23913|-46765
+Recanto dos Nobres|n|3829|-23798|-46753
+Bairro dos Remédios|p|3824|-22921|-45920
+Bairro dos Mendes|p|3411|-23764|-47026
+Chácara dos Manacás|p|3411|-23716|-46916
+Dos Borges|p|1834|-11942|-38419
+Vila dos Pescadores|p|174|-854|-46603
+Recanto dos Amigos / Granville / Vale Verde|p|5446|-18357|-49071
+Parque dos Cisnes|n|5417|-16576|-49241
+Alto dos Pereiras|p|995|-4012|-38857
+Centro dos Teles|p|469|-4275|-45048
+Morro dos Ventos|p|2973|-21146|-44198
+Centro dos Ramos|p|475|-5409|-45256
+Lagoa dos Bitonhos|p|1064|-3656|-41006
+Lagoa dos Espinheiros|p|1152|-5890|-35512
+Lagoa dos Félix|p|826|-7011|-41550
+Recanto dos Dourados|n|3375|-22796|-46998
+Lagoa dos Estrelas|p|1452|-6722|-38311
+Sítio dos Remédios 1|p|1485|-8195|-35813
+Sítio Lagoa dos Milhomes|p|966|-6274|-38609
+Centro dos Brancos|p|613|-3874|-45610
+Centro dos Madeiras|p|613|-4041|-45796
+Centro dos Farias|p|490|-4115|-46403
+Lagoa dos Cabrinhas|p|659|-2774|-42396
+Bairro dos Prestes|p|3692|-23847|-47457
+Chácara dos Ferreiras|n|3824|-22916|-45968
+Recanto dos Eucaliptos|n|3824|-23229|-45843
+Recanto dos Nobres|n|3824|-23259|-45808
+Recanto dos Tamoios|n|3824|-23270|-45800
+Lagoa dos Filós|p|920|-4782|-39862
+Lagoa dos Quatis|p|2220|-11027|-39001
+Bairro dos Ferreiras|p|3384|-24065|-48387
+Vila dos Remédios|p|177|-3559|-49464
+Lagoa dos Mendoça|p|958|-4160|-40721
+Bairro dos Pereiras|p|3847|-22639|-46512
+Bairro dos Rubins|p|3847|-22665|-46545
+Alto dos Balbinos|p|1681|-9798|-36802
+Parque dos Pássaros|n|3823|-20859|-49294
+Lagoa dos Índios|q|303|10|-51121
+Lagoa dos Pinheiros|p|486|-3656|-42848
+Centro dos Casimiros|p|483|-3566|-45914
+Centro dos Morenos|p|665|-4284|-45201
+Vila dos Pescadores - Plataforma|p|1528|-8777|-38548
+dos Nogueira|q|2743|-16739|-43828
+Vila dos Neves|p|285|-1109|-46970
+Vila dos Parentes|p|3498|-24577|-47617
+Vila dos Remédios|p|266|-1089|-48193
+Vila dos Macacos|p|1592|-8129|-35355
+Lagoa dos Patos|q|2239|-14713|-40708
+Fazenda Lagoa dos Patos|q|2239|-14723|-40733
+Centro dos Sobrinhos|p|466|-4920|-45798
+Vila dos Cacos|i|934|-3742|-38738
+Lagoa dos Cágados|p|2144|-10761|-39076
+Parque dos Ypês|n|3452|-20478|-47327
+Centro dos Bidórios|p|457|-3864|-45906
+Centro dos Paulos|p|457|-3867|-45937
+Sítio dos Loiolas|p|2221|-10140|-39486
+Centro dos Carlos|p|545|-5392|-47355
+Vila Nova dos Luzias|p|1015|-4613|-38598
+Sítio dos Pintos|p|1631|-9052|-38083
+Lagoa dos Macacos|p|2133|-14682|-40527
+Morro dos Caboclos|p|654|-4619|-44715
+Centro dos Torres|p|594|-3840|-45142
+Lagoa dos Crentes|p|594|-3843|-45185
+Condomínio Recanto dos Laranjais|n|3570|-22527|-47321
+Lagoa dos Três Irmãos 1|p|1597|-8031|-35918
+Bairro dos Pires|n|3411|-23693|-47008
+Centro dos Cardosos|p|586|-4479|-45178
+Centro dos Leite|p|586|-4442|-45329
+Vila dos Crentes|p|496|-1921|-45708
+Centro dos Câmaras|p|480|-2534|-44811
+Alto dos Coelhos|p|1650|-9354|-37904
+Recanto dos Pássaros|n|3813|-22054|-47792
+Recanto dos Sonhos|n|2558|-18856|-41805
+Bairro dos Boavas|p|3748|-24175|-48805
+Centro dos Pebas|p|517|-4902|-44929
+Recanto dos Pássaros|n|3544|-23230|-46071
+Alto dos Honórios|p|927|-4014|-40591
+Praia dos Namorados|n|3285|-22734|-47238
+Centro dos Pretos|p|525|-5210|-44233
+Centro dos Caboclos|p|596|-4750|-45072
+Alto dos Barros|p|523|-5706|-44089
+Bairro dos Elias|p|3467|-24250|-48510
+Lagoa dos Patos|q|2057|-12894|-38304
+Centro dos Rodrigues|p|619|-4896|-44585
+Morro dos Cavalos|p|877|-7887|-42056
+Vila Nova dos Intrigantes|p|2233|-11593|-40077
+Sítio Lagoa dos Patos|p|1564|-8666|-35921
+Lagoa dos Porcos|p|2123|-10115|-37996
+Lagoa dos Ciganos|p|462|-3482|-43081
+Centro dos Martins|p|561|-2594|-45966
+Lagoa dos Prates|p|1906|-14435|-42892
+Recanto dos Eucaliptos|n|3539|-23256|-47170
+Condomínio Recanto dos Amigos|n|2848|-21756|-46450
+Centro dos Lima|p|485|-4479|-45046
+Condomínio Recanto dos Palmares|n|3314|-23227|-46621
+Lagoa dos Pretos|q|501|-4692|-43350
+Lagoa dos Bois|p|905|-4713|-40757
+Recanto dos Papagaios|p|1816|-10791|-36979
+Centro dos Câmaras|p|590|-2533|-44816
+Recanto dos Jatobás|n|3352|-22891|-48519
+Centro dos Ferreiras|p|338|-5357|-48105
+Morro dos Martins|p|1211|-5100|-35760
+dos Paraguais|q|3048|-17608|-41152
+Centro dos Passarinhos|p|487|-4293|-45734
+Jardim dos Estados III|n|4181|-25482|-49066
+Jardim dos Lagos|n|3534|-22964|-46891
+Comunidade dos Barros|p|2807|-20835|-42923
+Bairro Jardim dos Coqueiros|n|3393|-21176|-48999
+Lagoa dos Índios|q|308|-5|-51122
+Jardim dos Manacás|n|3677|-22783|-47103
+Vila dos Crentes ou Jacome II|p|2428|-18143|-42837
+Recanto dos Passarinhos|n|1817|-10956|-37212
+dos Wality|i|21|-12572|-60108
+Recanto dos Pequis|n|2626|-20178|-44564
+Recanto dos Pássaros|n|2626|-20121|-44548
+Bairro dos Messias|p|4145|-23471|-50488
+Dos Marmelos|n|3587|-23356|-46460
+Sítio dos Bentos|n|3587|-23312|-46496
+Sítio dos Nunes|n|3587|-23383|-46610
+Bairro dos Machado|p|3882|-22862|-46702
+Alto dos Pretos|q|593|-2552|-45143
+Lagoa dos Negros|p|879|-7007|-41364
+Lagoa dos Cavalos|p|1217|-6070|-35613
+Bairro dos Paes|n|3492|-23687|-47235
+Residencial Jardim dos Metalúrgicos|n|3415|-22573|-44987
+Parque dos Cafezais II|n|3540|-23179|-47087
+Parque dos Cafezais IV|n|3540|-23163|-47089
+Parque dos Cafezais VI|n|3540|-23176|-47095
+Parque dos Resedas|n|3540|-23159|-47091
+Vila dos Sargentos|n|3706|-21993|-47365
+Bairro dos Limas|n|3525|-22493|-46820
+Dos Pedrosos ou Jaguari|n|3288|-22843|-46774
+Recanto dos Pássaros|n|3609|-21537|-47080
+Recanto dos Pintados|p|5126|-19943|-54890
+Lagoa dos Bois|q|2642|-15667|-44527
+Vila dos Bandeiras|q|2642|-15202|-44443
+Parque dos Pinheiros|n|3644|-22800|-47337
+Bairro dos Veados|p|3526|-24480|-49197
+Bairro dos Souzas|p|3621|-22893|-45839
+Lagoa dos Marcelinos|p|845|-6935|-41484
+Centro dos Borges|p|419|-6505|-48054
+Parque dos Estados|n|3575|-23087|-46962
+Recanto dos Pássaros|n|3586|-23426|-47258
+Loteamento Recanto dos Dourados|n|3819|-20520|-47845
+Lagoa dos Tamborins|p|1820|-10458|-37324
+Vila dos Moradores das Laranjeiras|n|3227|-23331|-44665
+Lagoa dos Couros|q|2060|-13755|-42119
+Centro dos Firminos|p|343|-5385|-48051
+Alto dos Bois|q|2377|-17659|-42351
+Lagoa dos Martins|q|872|-9230|-42783
+Lagoa dos Meninos|q|872|-9200|-42725
+Lagoa dos Bois|q|872|-9221|-42685
+Morro dos Largos|q|872|-9273|-42787
+dos Pedros|q|1951|-11823|-38135
+Loteamento Recanto dos Pescadores|n|3645|-21567|-49241
+Recanto dos Nobres|n|3274|-22393|-49014
+Vila Nova dos Poções|q|2854|-15648|-43266
+Dos Rochas|p|2524|-21474|-45831
+Bairro dos Patinhos|n|3733|-21503|-49740
+Vila dos Pescadores|n|3733|-21343|-49736
+Parque dos Lagos|n|3267|-21693|-51046
+Vila dos Criolis|q|486|-3755|-42782
+Alto dos Coqueiros|n|1164|-6086|-35192
+Recanto dos Pássaros|n|3299|-23591|-47667
+dos Barbosas|q|1392|-6766|-37789
+Sítio dos Dé|q|1641|-8775|-37228
+Centro dos Pretos|q|570|-3482|-45499
+Vila dos Morenos|n|5068|-29865|-51459
+Bairro dos Camargos 1|n|3563|-23918|-47093
+Bairro dos Camargos 2|n|3563|-23920|-47103
+Lagoa dos Patos|q|2056|-11490|-41869
+Recanto dos Pássaros|n|3699|-23048|-46392
+Vila dos Pedrosos|n|3699|-23105|-46409
+Lagoa dos Lundus|q|2043|-11157|-41469
+Vila dos Caites|q|179|-1675|-48092
+Bairro dos Corrêas|n|3385|-23485|-47798
+dos Bernardos|q|2872|-19973|-42235
+Vila dos Crioulos|q|3032|-18313|-43301
+Vila dos Oleiros|n|140|2785|-60608
+Recanto dos Eucaliptos|n|3561|-21508|-51474
+Vila dos Operários|n|3392|-20768|-51595
+Lagoa dos Bois|q|2100|-10865|-39443
+Bairro dos Torninos|n|3398|-23215|-47908
+Recanto dos Tucunarés|n|3601|-20193|-48075
+Recanto dos Cambarás|n|3535|-23271|-48645
+Nossa Senhora dos Navegantes|n|2363|-19749|-50112
+Centro dos Cruz|q|636|-4312|-44587
+Lagoa dos Santos|i|1006|-4810|-40108
+Lagoa dos Venutos|i|1006|-4736|-39935
+Recanto dos Pássaros|n|3280|-23516|-47304
+Comunidade dos Miguelenos|i|45|-12294|-63398
+Lagoa dos Batatas|q|1984|-11653|-41814
+Bairro dos Paes|n|3467|-24148|-48623
+Parque Residencial dos Imigrantes|n|3483|-22616|-47065
+Recanto dos Bandeirantes|n|3707|-22393|-49147
+Recanto dos Pássaros|n|3707|-22346|-49244
+Bairro dos Mendes|n|3696|-22756|-46561
+Jardim dos Prados|n|3696|-22797|-46558
+Chácara Jardim dos Beija Flores|o|5569|-15641|-47696
+Recanto dos Ipês|o|5569|-15969|-48145
+Lagoa dos Borges|q|1839|-11397|-41535
+Nossa Senhora dos Remédios|n|3771|-23544|-45943
+Jardim dos Ipês|n|2290|-21294|-46175
+Lagoa dos Patos|q|2092|-11932|-41604
+Lagoa dos Anjos|q|1906|-14456|-42850
+Bairro dos Pintos|n|3555|-22949|-46282
+Recanto dos Pássaros|n|3578|-21537|-47660
+Sítio dos Crioulos|q|3136|-20800|-41409
+Sítio dos Arrudas|i|520|-6190|-45356
+Bairro dos Nunes|n|3719|-23171|-48112
+Recanto dos Pássaros|n|3719|-23178|-48161
+Centro dos Vieiras|q|603|-3395|-44059
+Recanto dos Pássaros II|n|3344|-23193|-48249
+Fazenda Lagoa dos Patos e Fazenda Kaagados|q|326|-12626|-46848
+Lagoa dos Pretos|q|2240|-12279|-41171
+Recanto dos Cocais|i|571|-5920|-46933
+Vila dos Pescadores|n|3776|-22926|-50000
+Recanto dos Cristãos|n|3757|-21481|-48066
+Bairro dos Góes|n|3862|-23884|-47583
+Cidade dos Cânyons|n|2968|-20658|-46289
+Alto dos Bois|q|2274|-17663|-42355
+Lagoa dos Teixeiras|q|1827|-13339|-41632
+Vila dos Corvos|q|4839|-30643|-53987
+Recanto dos 18|n|3509|-20716|-49368
+Recanto dos Nobres|n|3509|-20668|-49453
+Bairro dos Izidoros|n|3549|-23292|-45789
+dos Cafuzos|q|4448|-26880|-49581
+Loteamento Recanto dos Curimbatás|n|3598|-21198|-49497
+Loteamento Recanto dos Tucunarés|n|3598|-21203|-49509
+Recanto dos Pássaros|n|3275|-23553|-47823
+dos Currais|a|475|-5487|-45329
+Bairro dos Roque|q|3913|-24687|-48844
+Vila dos Pescadores / Marina Grandes Lagos|n|3324|-21238|-49941
+Lagoa dos Prazeres|q|886|-9303|-42790
+Dos Jatobás|l|3303|-21612|-48231
+Lagoa dos Afonsinhos|o|882|-5167|-42635
+Lagoa dos Canudos|q|866|-9291|-42684
+Bairro dos Pereiras|n|3872|-23294|-49228
+dos Ferreiras|q|2827|-18316|-41510
+Alto dos Santos|o|1957|-12031|-38951
+Lagoa dos Macacos|a|745|-3904|-42302
+Bairro dos Campos|n|2774|-22080|-45263
+Bairro dos Dini|o|3700|-22687|-47824
+Recanto dos Pássaros|o|3700|-22730|-47861
+Lagoa dos Campinhos|q|1752|-10154|-36900
+Vila dos pescadores|n|2518|-21766|-42412
+Recanto dos Pássaros|n|3784|-21292|-47453
+Lagoa dos Pintos|o|4186|-25093|-49893
+Jardim dos Eucaliptos|o|3851|-23656|-46289
+Alto dos Pinheiros|o|3570|-22572|-47314
+Recanto dos Netinhos|o|3570|-22584|-47474
+Chácaras dos Lopes|o|2490|-20088|-44972
+Recanto dos Girassóis|o|3033|-19574|-44262
+Alto dos Cinquenta|o|3223|-22349|-42426
+Recanto dos Canários|o|2804|-18685|-46556
+Bairro dos Valos|o|3454|-23298|-46667
+Vila dos Posseiros|o|3048|-17875|-41590
+Fazenda dos Prazeres|o|5025|-29827|-51079
+Bairro dos Morros|o|3907|-23526|-47378
+Sítio dos Netos|o|3534|-23054|-46769
+Sítio dos Pereiras|l|1523|-7599|-39694
+Vila dos Motoristas e Rua Brasília|u|1664|-9808|-36209
+Condomínio Recanto dos Coqueiros|o|2287|-19510|-47035
+Condomínio dos Ipês|o|2802|-20757|-46622
+Alto dos Crentes|o|469|-4255|-44722
+Centro dos Cocos|o|469|-4273|-44510
+Centro dos Farias|o|469|-4257|-44542
+Centro dos Tomés|o|469|-4251|-45014
+Alto dos Guardas|o|2794|-19779|-44686
+Lagoa dos Moreiras|o|967|-6479|-39317
+Bairro dos Mineiros|l|3516|-23406|-49181
+Bairro dos Carvalhos|o|3523|-24020|-48619
+Bairro dos Macucos|o|3523|-24120|-48689
+Bairro dos Pintos|o|3523|-24119|-48664
+Centro dos Roque|o|612|-3997|-45515
+Povoado dos Vieira|o|612|-3800|-45475
+Alto dos Canudos|o|826|-7169|-41558
+Vila dos Marques|o|3087|-20720|-42881
+Vila dos Euclides|l|115|-2312|-56838
+Lagoa dos Encantos|o|903|-4548|-37903
+Bairro dos Alves|o|3492|-23824|-47193
+Bairro dos Camargos|o|3492|-23767|-47111
+Bairro dos Cláudios|o|3492|-23836|-47138
+Bairro dos Paulos|o|3492|-23803|-47117
+Bairro dos Pires|o|3492|-23786|-47139
+Centro dos Cobrinhas|l|586|-4421|-45288
+Vila dos Felipes|o|931|-4181|-38364
+Lagoa dos Negros|o|1916|-8826|-41394
+Lagoa dos Alves|o|3981|-24711|-49585
+Lagoa dos Cavalos|o|1045|-4939|-38117
+Lagoa dos Mourões|o|1716|-9338|-36716
+Lagoa dos Veados|o|1716|-9441|-36692
+Lagoa dos Cavalos|o|1929|-11396|-39160
+Comunidade dos Ingleses|o|101|-2971|-60617
+Lagoa dos Pires|o|1452|-6702|-38312
+Lagoa dos Tanques|o|893|-2844|-40225
+Dos Borges|o|3435|-23918|-46823
+Lagoa dos Bois|o|1007|-5171|-38474
+Lagoa dos Bois I|o|1007|-5170|-38476
+Lagoa dos Bois II|o|1007|-5174|-38440
+Lagoa dos Bois III|o|1007|-5172|-38466
+Lagoa dos Bois IV|o|1007|-5173|-38477
+Lagoa dos Bois V|o|1007|-5169|-38478
+Lagoa dos Bois VI|o|1007|-5174|-38478
+Lagoa dos Bois VII|o|1007|-5182|-38438
+Sítio dos Remédios 2|o|1485|-8178|-35819
+Sítio dos Remédios 3|o|1485|-8160|-35804
+Lagoa dos Milhomes|o|966|-6261|-38608
+Sítio Lagoa dos Milhomes I|o|966|-6281|-38610
+Sítio Lagoa dos Milhomes II|o|966|-6270|-38610
+Sítio Lagoa dos Milhomes III|o|966|-6276|-38614
+Sítio Lagoa dos Milhomes IV|o|966|-6279|-38611
+Recanto dos Ipês|o|541|-3515|-44141
+Centro dos Novatos|o|512|-4128|-44444
+Centro dos Pereriras|o|512|-4263|-44266
+Centro dos Pebas|o|613|-3899|-45720
+Lagoa dos Bentinhos|o|918|-4548|-38258
+Lagoa dos Jardins|o|918|-4317|-37957
+Lagoa dos Tanques|o|918|-4310|-38026
+Lagoa dos Tanques I|o|918|-4306|-38016
+Bairro dos Cláudios|o|3692|-23836|-47264
+Bairro dos Corrêas|o|3692|-23731|-47505
+Bairro dos Pires|o|3692|-23785|-47338
+Bairro dos Prestes 2|o|3692|-23862|-47480
+Bairro dos Soares|o|3692|-23792|-47362
+Vila dos Baianos|o|2956|-16108|-45075
+Condomínio Jardim dos Ipês|o|3721|-21871|-47500
+Lagoa dos Vaqueiros|o|1860|-10934|-43623
+Fazenda dos Carneiros|o|3822|-21590|-46771
+Assentamento Centro dos Batas|o|662|-3142|-45188
+Lagoa dos Martins|o|673|-4905|-42547
+Lagoa dos Cavalos|o|1852|-11121|-38994
+Lagoa dos Novilhos|o|1852|-11297|-38903
+Centro dos Teles|o|883|-4461|-42674
+Morro dos Pires|o|883|-4529|-42829
+Bairro dos Mellos|o|3377|-22777|-45654
+Lagoa dos Laços|o|2035|-13404|-40104
+Bairro dos Gomes|o|3384|-24119|-48451
+Lagoa dos Paus|o|3245|-21518|-41115
+Lagoa dos Bois|o|2060|-13809|-41984
+Morro dos Patos|o|980|-2996|-39736
+Morro dos Patos I|o|980|-3000|-39738
+Centro dos Piaus|o|548|-4761|-45245
+Lagoa dos Luizinhos|o|894|-6028|-39689
+Condomínio dos Pequis|l|2868|-19481|-44134
+Vila dos Pescadores|o|5560|-14488|-49092
+Lagoa dos Firminos|o|958|-4135|-40825
+Lagoa dos Mendonça|o|958|-4162|-40724
+Lagoa dos Silvanos|o|958|-4199|-40777
+Lagoa dos Bois|o|899|-3111|-39590
+Parque dos Buritis|l|2351|-19355|-44365
+Lagoa dos Bois|o|1470|-9099|-36971
+Vila dos Perobas|o|2950|-21389|-43591
+Parque dos Pássaros|o|2938|-22260|-45666
+Loteamento dos Portugueses|o|2261|-16230|-40690
+Bairro dos Camilos|o|3847|-22656|-46528
+Bairro dos Cardosos|o|3847|-22515|-46536
+Bairro dos Moraes|o|3847|-22687|-46506
+Lagoa dos patos|o|872|-8992|-42747
+Vila dos Pintinhos|o|2340|-20216|-44024
+Povoado dos Gordos|o|2714|-20129|-44436
+Lagoa dos Órfãos|o|1073|-6852|-39239
+Sítio Lagoa dos Nunes|o|1073|-6741|-39204
+Bairro dos Pinto|l|3898|-22886|-46385
+Praia dos Lençóis|o|2091|-18285|-39653
+Alto dos Freires|o|465|-3088|-41903
+Vila dos Ciganos|o|2639|-15115|-43946
+Vila dos Crentes|o|2352|-19823|-43631
+Vila dos Castro II|o|657|-1610|-45546
+Vila dos Castro III|o|657|-1652|-45555
+Centro dos Gomes|o|823|-4480|-41512
+Vila dos Braganças|o|147|293|-60523
+Lagoa dos Tavares|o|972|-4531|-40808
+Lagoa dos Tavares I|o|972|-4529|-40805
+Lagoa dos Martins|o|2845|-20350|-45945
+Alto dos Balbinos 2|o|1681|-9794|-36801
+Centro dos Teixeiras|o|656|-5147|-44655
+Lagoa dos Correia|o|1618|-8011|-38760
+Chácaras dos Carmos|l|3002|-20228|-45011
+Centro dos Necos|o|486|-3649|-42948
+Centro dos Teixeiras|o|486|-3644|-42928
+Povoado Centro dos Bernados|o|624|-5508|-44400
+Povoado Centro dos Vitos|o|624|-5514|-44416
+Vila dos Ribeiros|o|919|-2975|-40188
+Recanto dos Querubins|o|5480|-14207|-48839
+Lagoa dos Caboclos|o|943|-2932|-40263
+Recanto dos Coqueiros|o|3418|-21847|-47610
+Lagoa dos Bois|o|1899|-9507|-43063
+Lagoa dos Caxias|o|1899|-9612|-43393
+Sítio Lagoa dos Bois|o|1899|-9426|-43011
+Sítio Lagoa dos Campos|o|1619|-7387|-37354
+Sítio dos Miúdos|o|1639|-7661|-40321
+Morro dos Rochas|o|1048|-3318|-40164
+Centro dos Machados|o|582|-5473|-43583
+Alto dos Mendes|o|1059|-5361|-38068
+Lagoa dos Patos|o|2426|-20340|-44697
+Centro dos Pios|o|665|-4367|-45187
+Lagoa dos Marenais|o|2515|-14873|-42782
+Lagoa dos Marruaz|o|2515|-14874|-42782
+Bairro dos Leais|o|3842|-22553|-46751
+Lagoa dos Bois|o|1915|-14059|-44023
+Assentamento Recanto dos Pássaros|o|2455|-18130|-47123
+Comunidade dos Pereiras|o|2455|-18550|-47236
+Parque dos Pinheirais|l|2749|-22647|-46245
+Lagoa dos Ferreiras|o|4110|-25929|-49353
+Lagoa dos Bichos|o|1804|-9992|-37693
+Condomínio Parque dos Ipês|o|3605|-21145|-51079
+Condomínio dos Buritis|o|2946|-20117|-45295
+Condomínio dos Pássaros|o|2946|-20113|-45293
+Assentamento Centro dos Gatos|o|570|-3553|-45125
+Residencial Parque dos Ypês|o|3693|-23831|-47780
+Bairro dos Padeiros|o|3563|-23881|-47068
+Bairro dos Soares|o|3563|-23885|-47075
+Bairro dos Vitalinos de Baixo|o|3563|-23949|-47156
+Dos Britos|o|3563|-23903|-47010
+Loteamento dos Manacás|o|3563|-23911|-47015
+Centro dos Brancos|o|466|-4884|-45678
+Bairro dos Baldins|o|3699|-23115|-46428
+Bairro dos Cubas|o|3699|-23024|-46416
+Bairro dos Mimis|o|3699|-23061|-46327
+Lagoa dos Momedes|o|1907|-15229|-41233
+Centro dos Nelson|o|457|-3854|-45878
+Vila dos Nelsons|o|457|-3953|-46190
+Vila dos Pubas|o|457|-3946|-46195
+Bairro dos Leandros|o|3516|-23440|-49184
+Lagoa Nova dos Firminos|o|1015|-4416|-38445
+Bairro dos Costas|o|3866|-23431|-49206
+Bairro dos Garcias|o|3296|-24445|-48930
+Bairro dos Basilios|o|4154|-24372|-50796
+Bairro dos Leal|o|4154|-24302|-50844
+Bairro dos Sales|o|4154|-24206|-50975
+Lagoa dos Angicos|o|2978|-15223|-41839
+Condomínio Recanto dos Pássaros|o|2397|-20308|-44709
+Parque dos Ipês|o|499|-7329|-47445
+Bairro dos Leites|o|3291|-23428|-48314
+Bairro dos Tavares|o|3291|-23492|-48365
+Centro dos Novatos|o|456|-4130|-44442
+Povoado Centro dos Messias|o|456|-4135|-44432
+Recanto dos Pássaros|o|3688|-20611|-51154
+Recanto dos Pássaros|o|3385|-23505|-47747
+Centro dos Pretos|o|515|-5050|-44396
+Comunidade dos Lopes|o|2595|-19608|-42153
+Lagoa dos Cabocos|o|2216|-11413|-38882
+Centro dos Melos|o|580|-2737|-45029
+Centro dos Pereiras|o|580|-2738|-45039
+Fazenda dos Cardosos|o|2116|-13501|-42388
+Bairro dos Campos|o|2676|-22019|-45450
+Lagoa dos Porcos|o|2124|-12838|-41922
+Lagoa dos Martins|o|938|-4322|-38421
+Centro dos Baianos|o|586|-4470|-45307
+Centro dos Pereiras|o|586|-4550|-45219
+Bairro dos Costas|o|3358|-23749|-48652
+Lagoa dos Furados|o|1878|-12837|-42706
+Morro dos Cavalos|o|715|-8136|-42932
+Bairro dos Marques|o|3748|-24311|-48715
+Chácara dos Limas|o|2400|-20568|-44586
+Recanto dos Pássaros|l|2549|-19293|-44083
+Sítio dos Morais|o|3603|-24291|-47389
+Alto dos Catarinos|o|669|-5942|-42635
+Sítio Lagoa dos Cordeiros|o|1330|-7191|-35631
+Sítio Lagoa dos Cordeiros 2|o|1330|-7193|-35627
+Bairro dos Aquinos|o|3515|-23896|-49099
+Bairro dos Bernardos|o|3515|-23838|-49260
+Praia dos Lençóis|o|2227|-15110|-38997
+Centro dos Cazuzas|o|636|-4386|-44705
+Centro dos Urus|o|636|-4418|-44823
+Lagoa dos Cágados|o|1697|-9444|-37025
+Centro dos Necos|o|544|-5203|-45461
+Vila dos Posseiros|o|2785|-16951|-41497
+Lagoa dos Paulinos|o|1047|-7071|-40224
+Lagoa dos Paulinos I|o|1047|-7066|-40223
+Centro dos Baixinhos|o|596|-4838|-45154
+Centro dos Bispos|o|596|-4780|-44870
+Assentamento dos Pereira|o|523|-5729|-44207
+Bairro dos Claudinos|o|3467|-24132|-48544
+Bairro dos Franciscos|o|3467|-24202|-48581
+Bairro dos Gomes|o|3467|-24251|-48498
+Bairro dos Motas|o|3467|-24150|-48597
+Bairro dos Limas|o|4273|-24412|-49459
+Fazenda dos Alves|o|4384|-27591|-50496
+Sítio Lagoa dos Patos|o|1012|-7079|-39657
+Sítio Lagoa dos Patos I|o|1012|-7075|-39657
+Lagoa dos Umbus|o|1867|-11570|-39036
+Bairro dos Freitas|o|3696|-22774|-46602
+Bairro dos Pintos|o|3696|-22791|-46558
+Bairro dos Pretos|o|3696|-22768|-46497
+Lagoa dos Porcos|o|1677|-9376|-36719
+Lagoa dos Porcos 2|o|1677|-9376|-36739
+Dos Tanques|o|1839|-11414|-41503
+Centro dos Medeiros|o|546|-5100|-44740
+Lagoa dos Farias|o|1791|-10061|-37450
+Lagoa dos Patos|o|1791|-10034|-37494
+Comunidade dos Bento|o|2326|-19889|-42327
+Dos Rodolfo|o|2355|-21830|-46462
+Alto dos Pires|o|1942|-12211|-44064
+Lagoa dos Ninhos|o|1830|-10675|-38048
+Lagoa dos Veados|o|892|-4191|-38631
+Lagoa dos Veados I|o|892|-4203|-38601
+Lagoa dos Veados II|o|892|-4225|-38612
+Povoado dos Carros|o|2529|-18613|-44973
+Bairro dos Narcisos|o|3528|-23731|-49462
+Bairro dos Silvas|o|3528|-23756|-49519
+Assentamento dos Pinheiros|o|1442|-7675|-36710
+Lagoa dos Vieiras|o|895|-6480|-40262
+Lagoa dos Bois|o|1010|-3874|-40747
+Vila dos Ambrósios|o|2736|-14346|-44295
+Lagoa dos Carros|o|1866|-11781|-41842
+Lagoa dos Marinheiros|o|1046|-6625|-39904
+Lagoa dos Marinheiros I|o|1046|-6628|-39906
+Lagoa dos Meninos|o|2092|-12085|-41399
+Vila dos Penedos|o|2856|-17741|-41709
+Bairro dos Alves|o|3555|-22932|-46182
+Bairro dos Azevedos|o|3555|-22927|-46248
+Bairro dos Carvalhos|o|3555|-22895|-46267
+Bairro dos Cunhas|o|3555|-22978|-46248
+Bairro dos Morettis 1|o|3555|-22937|-46267
+Bairro dos Morettis 2|o|3555|-22942|-46266
+Bairro dos Pires|o|3555|-22907|-46286
+Centro dos Machados|o|491|-5515|-47152
+Vila dos Paulistas|o|3844|-24257|-48018
+Comunidade dos Quinquins|o|2575|-19462|-42255
+Recanto dos Amores|o|2359|-21833|-45299
+Vila dos Marins|o|3698|-22539|-45146
+Alto dos Bidas|o|485|-4350|-44953
+Alto dos Bilocas|o|485|-4339|-44946
+Centro dos Marcelinos|o|485|-4342|-45012
+Povoado dos Farias|o|485|-4403|-45049
+Centro dos Moraes|o|629|-3535|-46240
+Vila dos Onofres|o|3810|-22740|-45680
+Lagoa dos Bois|o|1713|-9533|-37188
+Lagoa dos Cavalos|o|764|-7485|-41465
+Lagoa dos Cavalos|o|2584|-16192|-44821
+Bairro dos Nunes 2|o|3719|-23169|-48112
+Bairro dos Frias|o|3898|-22875|-46481
+Bairro dos Godói|o|3898|-22880|-46391
+Lagoa dos Preto|o|3914|-26048|-49372
+Lagoa dos Pretos|o|3914|-26048|-49372
+Lagoa dos Souzas 1|o|3914|-26022|-49362
+Lagoa dos Souzas 2|o|3914|-26022|-49362
+Lagoa dos Souzas 3|o|3914|-26014|-49366
+Vila dos Pescadores Pedra Preta|o|3983|-22701|-51568
+Morro dos Macacos|o|1334|-7449|-35624
+Alto dos Bahia|o|2080|-13929|-42845
+Alto dos Honórios|o|718|-9260|-43309
+Alto dos Prisilinos|o|718|-9270|-43302
+Centro dos Mineiros|o|663|-5230|-47974
+Bairro dos Alvarengas|o|3826|-23148|-45322
+Bairro dos Lobos|o|3826|-23269|-45295
+Bairro dos Pimentas|o|3826|-23228|-45291
+Centro dos Petes|o|645|-5206|-43986
+Chácaras dos Carmos II|o|3002|-20227|-44990
+Centro dos Pastores|o|549|-4564|-45027
+Lagoa dos Potes|o|677|-9150|-43085
+Centro dos Brasilinos|o|415|-5462|-47731

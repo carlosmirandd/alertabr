@@ -1,0 +1,60 @@
+Assunção|b|3811|-23719|-46570|39952
+Vila Assunção|b|3801|-23670|-46527|16433
+Vila Assunção|b|4931|-30101|-51258|3974
+Assis Brasil|b|4807|-28384|-53903|3268
+Assunção|b|4611|-29799|-55797|1902
+Vila Assunção / Vila Assunta|b|3352|-22902|-48449|757
+Assis Brasil Martins de Bitencourt|b|4989|-29568|-55119|1152
+Assunção|b|3182|-22549|-44111|502
+Assistência|d|3759|-22500|-47586
+Assunção|d|978|-3587|-39663
+Assis|d|940|-5005|-40846
+Novo Assis|d|1025|-6027|-40583
+Assari|d|5197|-14879|-57175
+Assunção|d|935|-6623|-39097
+Assunção|d|1058|-5800|-39150
+Assentamento Ireno Alves dos Santos|d|4218|-25546|-52664
+Assaraí|d|2849|-19595|-41460
+Assunção de Goiás|d|5568|-15208|-48700
+Assentamento Margarida Alves|p|5569|-15712|-47746
+Assentamento Marias da Terra|p|5569|-15710|-47744
+Assentamento Terra Prometida|p|5569|-15721|-47701
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Assentamento Geraldo Martins|p|1509|-8109|-36016
+Assentamento Ceci Cunha|p|1652|-9696|-36725
+Associação Residencial São Bartolomeu|n|5569|-15910|-47734
+Assentamento Branquinho|i|111|-2897|-60132
+Assentamento São José|p|473|-7979|-45864
+Associação São Cardoso|p|473|-7460|-46041
+Nova Assis|p|184|-1207|-47092
+Assentamento Maria Izaltina|p|129|-4187|-69927
+Condomínio Associação Mil Pássaros|n|3754|-21158|-47711
+Assentamento Paraíso|p|1084|-5517|-37920
+Assentamento Portal da Chapada|p|1084|-5566|-37972
+Assentamento PA Chapadinha Faixa|p|656|-5746|-44835
+Associação Geronto Geriátrica - Agerip|n|3823|-20793|-49294
+Assentamento Residencial Monte Cristo|n|138|2876|-60711
+Assunção|p|1138|-5508|-35805
+Assentamento da Antiga Estação da Passagem|p|3708|-21020|-48174
+Assentamento Luiz Carlos Prestes|p|207|-1783|-47514
+Assentamento Terra Solta|p|1089|-4908|-37530
+Associação Formosa ou Novo Horizonte|p|1961|-11048|-45163
+Assentamento Jatobá|p|1565|-9035|-40035
+Assentamento Pacu|p|1717|-9659|-37505
+Assentamento Água Azul|p|89|-8575|-63995
+Assentamento Todos os Santos|p|871|-5791|-42753
+Assacueira|q|151|-1642|-48973
+Assentamento Castanheira|p|282|-955|-47871
+Assentamento Palmeira Boa|q|508|-4875|-44073
+Assentamento São Beneditos dos Afonsos|q|508|-4880|-44156
+Assentamento Luiz Inácio|i|239|-2695|-46882
+Associação Residencial Le Village 1|n|3492|-23667|-47158
+Associação Trairiense Afroquilombola Negros dos Batistas|q|1065|-3487|-39275
+Assentamento Bela Vista|i|2012|-16949|-39753
+Associação dos Rancheiros do Rio Grande (Ranchos do Rochinha)|n|2548|-20288|-48896
+Assunção do Içana|i|125|1069|-67596
+Assentamento Antônio Júlio Nogueira|l|5569|-15684|-47729
+Assentamento Carlos Marighgela|l|5569|-15938|-47619
+Assentamento Tiradentes|l|5569|-15913|-47715
+Assentamento Vitória|n|3680|-22367|-48713
+Associação Ouro verde|n|2139|-17249|-39221

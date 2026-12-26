@@ -1,0 +1,62 @@
+Chapada do Rio Vermelho|b|2162|-13005|-38480|20106
+Chatuba|b|3217|-22803|-43438|30512
+Chapada|b|4186|-25076|-50219|21341
+Chã da Jaqueira|b|1696|-9617|-35748|13964
+Chácaras Arcampo|b|3199|-22661|-43272|14352
+Chapada|b|111|-3094|-60031|9668
+Chácaras Rio-Petrópolis|b|3199|-22650|-43308|13583
+Charqueadas|b|4701|-29188|-51220|16310
+Chácaras Tubalina e Quartel|b|3067|-18927|-48319|13756
+Chã de Bebedouro|b|1696|-9619|-35757|8632
+Charitas|b|3222|-22934|-43098|10509
+Chácara Cachoeira|b|5122|-20463|-54578|6869
+Charneca|b|1495|-8292|-35055|10989
+Chácara das Pedras|b|4931|-30035|-51163|5639
+Champagnat|b|4102|-23308|-51187|7584
+Chapéu do Sol|b|4931|-30177|-51160|5547
+Chapadinha|b|882|-4973|-42836|6351
+Charnequinha|b|1495|-8296|-35044|8208
+Chacrinha|b|3224|-22752|-43457|4114
+Chácara do Paraíso|b|3223|-22266|-42514|6150
+Chame-Chame|b|2162|-13004|-38521|2187
+Chã de Tábua|b|1620|-7991|-35032|6009
+Chã do Marinheiro|b|1628|-7846|-35775|7110
+Chácara São Cosme|b|1957|-12265|-38968|2961
+Chácara das Flores|b|4970|-29664|-53822|3915
+Chácara João Ferreira|b|3191|-21766|-41316|3098
+Parque das Chácaras|b|3434|-23668|-46812|3831
+Chico de Paulo|b|4444|-26481|-49122|4118
+Chácara|b|2315|-19963|-44184|3029
+Chefe Clodoaldo|b|303|-34|-51089|2806
+Chácaras Caxingui|b|3434|-23665|-46808|3496
+Chácara Urbana|b|3560|-23182|-46899|2784
+Chico de Paula|b|3809|-23932|-46368|2631
+Champirra|b|3560|-23095|-46866|2437
+Chagas Aguiar|b|93|-4085|-63136|4418
+Chácara São Domingos|b|3609|-21454|-47009|4355
+Chacrinha|b|3209|-22643|-43647|3475
+Chapéu Virado|b|169|-1137|-48453|1309
+Chácaras Madalena|b|2600|-19444|-42579|2040
+Chácara Leonina|b|2309|-19956|-43960|848
+Chácara|b|4819|-29147|-56552|3483
+Chicolândia|b|116|-3904|-59093|3664
+Chácara dos Pinheiros|b|5219|-15621|-56052|1184
+Chácara dos Poderes|b|5122|-20430|-54523|975
+Chácaras Oliveira|b|2600|-19428|-42573|1546
+Jardim Chácara Dos Pinheiros|b|3352|-22859|-48450|1748
+Chácara Parreiral|b|3166|-20206|-40247|1011
+Chácaras|b|4780|-29256|-51546|2665
+Chácara|b|4746|-29987|-51310|2470
+Chácaras Canaã|b|2558|-18845|-41877|1230
+Chaparral|b|1957|-12280|-38885|887
+Chácara Farani|b|3181|-22464|-43823|1431
+Chác Mandacarú/ Jardim Imperador/Pilar e Ícaro|b|4120|-23377|-51964|851
+Chácara Barros|b|3352|-22868|-48445|1209
+Chácaras Ana Lúcia|b|3434|-23649|-46872|924
+Charneca|b|2315|-20018|-44246|751
+Chácara Imperial|b|5180|-20808|-51744|1101
+Chacrinha|b|3263|-22252|-43726|1308
+Champanhe|b|4780|-29260|-51520|1655
+Chico Leandro|b|1027|-5454|-39729|1530
+Conjunto CH 2|p|966|-6349|-38822
+CH 3|o|1007|-5123|-38327

@@ -1,0 +1,335 @@
+Marambaia|b|169|-1402|-48451|58870
+Maracanã|b|3242|-22913|-43229|22915
+Maracangalha|b|169|-1402|-48480|28478
+Maracacuera|b|169|-1289|-48449|19674
+Maranguape II|b|1586|-7933|-34855|26548
+Marapicu|b|3224|-22807|-43570|19815
+Marapé|b|3809|-23956|-46347|25086
+Maraponga|b|949|-3795|-38569|12410
+Maranguape I|b|1586|-7949|-34865|20926
+Condomínio Maracanã|b|3801|-23693|-46492|12435
+Marajoara|b|5316|-15652|-56163|14780
+Jardim Maranguape|b|1586|-7953|-34848|12547
+Parque Marajoara|b|3801|-23668|-46491|9420
+Maravista|b|3222|-22942|-43028|10584
+Maracanã|b|3726|-24038|-46507|10720
+Maracanã|b|3066|-19794|-47920|9737
+Marambaia|b|3247|-22801|-42945|6808
+Marajó|b|3066|-19740|-47999|9525
+Maracanã|b|3990|-25365|-49179|10455
+Maravilha|b|3067|-18887|-48300|6793
+Novo Maracanaú|b|994|-3857|-38620|9815
+Marabaixo III|b|303|47|-51125|7654
+Maracanã|b|4030|-25541|-54569|9018
+Novo Maranguape II|b|995|-3877|-38667|9598
+Maracajá|b|169|-1172|-48455|3911
+Marambaia|b|3203|-22798|-42931|7189
+Marajó|b|2309|-19959|-43979|2939
+Jardim das Maravilhas|b|3801|-23622|-46517|3795
+Marabaixo I|b|303|37|-51123|3987
+Jardim Maravilha|b|1590|-9386|-40518|3721
+Novo Maranguape I|b|995|-3872|-38672|5829
+Maracanã|b|264|-2441|-54744|3689
+Alto da Maravilha|b|2044|-9422|-40504|4164
+Maracanã I|b|264|-2432|-54753|3581
+Marabaixo II|b|303|40|-51131|2857
+Marambaia|b|182|-2244|-49507|3750
+Mararú|b|264|-2494|-54686|2677
+Maracanã|b|3113|-20357|-40375|2617
+Marambaia|b|3903|-23046|-46993|4061
+Maracanã|b|3314|-23170|-46631|3030
+Marajoara|b|3209|-22705|-43631|3433
+Maranhão|b|978|-3482|-39595|2725
+Marafunda|b|3888|-23440|-45116|2878
+Maravilha|b|673|-5046|-42455|3166
+Maracanã|b|5197|-15075|-57193|3790
+Maranhão|b|1648|-8119|-35285|1749
+Maracajá|b|633|-2547|-44106|1352
+Marajoara|b|3048|-17871|-41510|1658
+Morro Marapé|b|3809|-23953|-46353|1002
+Maranhense|b|284|-2416|-48150|1714
+Marabá|b|256|-767|-48528|2388
+Jardim Marajoara|b|5201|-16089|-57684|1474
+Parque Marajoara|b|3352|-22913|-48457|1231
+Maratoan|b|940|-5192|-40664|1492
+Maracanã|b|3181|-22489|-43815|1369
+Jardim Maratá|b|5508|-17307|-48274|1879
+Maracujá|b|1522|-8371|-35237|1465
+Maracanãzinho|b|5201|-16083|-57685|1187
+Marafon|b|4598|-27002|-51151|1225
+Jardim Maravilha|b|4120|-23413|-51960|598
+Maranduba|b|3888|-23545|-45234|990
+Recanto Maravilha|b|3345|-23301|-47729|1020
+Maracaípe|b|1543|-8517|-35009|776
+Maravilha|b|3203|-22712|-42888|549
+Parque Marajoara|b|3870|-23333|-47848|623
+Jardim Marajá|b|3335|-20935|-48495|721
+Maravalha|b|4760|-28730|-52850|812
+Marahú|b|169|-1078|-48406|125
+Jardim Maranata|b|5229|-9938|-54925|319
+Maranata|b|4|-13191|-60816|379
+Maravilha|b|2309|-19936|-44017|58
+Maranhão|b|3434|-23628|-46893|7
+Maravilha|d|4102|-23463|-50999
+Maracajá|d|231|-4149|-50226
+Maralúcia|d|4130|-25203|-54140
+Alto Maranhão|d|2442|-20560|-43848
+Marangatu|d|3244|-21587|-42224
+Maracangalha|d|2189|-12605|-38569
+Maravilha|d|1520|-8277|-37842
+Maravilha|d|4209|-25713|-53482
+Marambainha|d|2385|-17159|-41565
+Maranhão|d|2385|-17243|-41379
+Marajó|d|4141|-24366|-53206
+Maravilha|d|937|-4875|-39224
+Maratá|d|4552|-26584|-52642
+Nova Maracanã|d|198|-2164|-56602
+Maratoã|d|944|-5813|-39193
+Maragogipinho|d|1855|-13054|-38964
+Marari|d|4576|-27210|-51110
+Marabá|d|4294|-23755|-52769
+Maracanã|d|4787|-29822|-50777
+Maracanã|q|2162|-12750|-38524
+Maranhão|p|151|-1669|-48820
+Maracu do Carmo|p|182|-2088|-49306
+Maravilha|p|3048|-17562|-41102
+Comunidade Marajó|p|131|-3604|-64320
+Vila da Maravilha|p|259|-1417|-48226
+Maracujá|p|2782|-20273|-43706
+Maracujá|p|476|-2952|-42939
+Marataúna|p|292|-1284|-46180
+Vila Marambaia|p|185|-2029|-47224
+Chácaras Parque Maravilha|n|3067|-18906|-48347
+Maravilha|p|212|-2400|-56222
+Maravilha|p|2086|-10589|-39358
+Maranhãozinho|p|162|-1249|-46468
+Marauá|p|195|-876|-47876
+Marajá|p|666|-3447|-45568
+Marajá|p|656|-5720|-44727
+Maranhão|p|1165|-6460|-35326
+Marajá|p|564|-5365|-43694
+Maracujá|p|1743|-9882|-36503
+Maramar|p|785|-2908|-41458
+Marambaia|p|665|-4098|-45356
+Maracujá|p|1592|-8136|-35419
+Maranhãozinho|p|218|-887|-47732
+Maracajá|p|996|-3173|-40125
+Marajá|p|689|-3682|-41994
+Maracajá|p|1633|-7970|-36156
+Maravilha|p|2344|-15491|-46310
+Vila Maravilha|p|1281|-7498|-34983
+Maraba|p|1730|-10055|-36710
+Marabinha|p|1730|-10098|-36704
+Maracanã|p|2146|-12543|-39432
+Comunidade Marajatuba|p|134|-2421|-57617
+Marajá|p|544|-5375|-45500
+Marabitanas|p|267|-954|-47985
+Maracaja II|p|267|-905|-48049
+Maracajá|p|267|-909|-48038
+Maranco|p|2164|-9870|-38160
+Maravilha|p|1791|-10101|-37726
+Maracaiá|p|1831|-11707|-38636
+Marajá|p|772|-3677|-41998
+Marajá do Encontro|p|540|-5037|-45399
+Vila Maranhão|p|1220|-5055|-36988
+Maracajó|p|188|-929|-48196
+Maravilha|p|2009|-10394|-42327
+Maracapucu|q|151|-1734|-48891
+Jardim Maracanã|n|3314|-23177|-46629
+Maranhão|q|182|-2243|-49514
+Maravilha|p|2055|-11764|-38947
+Marajá|p|860|-3794|-42419
+Marajoara|p|241|-7735|-50039
+Marambaia|n|3363|-23083|-45736
+Maranata do Rio Corda|i|475|-5721|-45313
+Alto da Maravilha|q|2196|-10464|-40218
+Marapate|i|533|-5816|-45974
+Novo Maranhão|i|129|-4082|-69558
+Marahowane / Maharawani|i|234|-872|-57202
+Maracujá|q|1929|-11663|-39339
+Marau Novo|i|114|-3674|-56994
+Maraba|i|1588|-8370|-36805
+Maracajá|i|99|-6523|-62058
+Marabá|p|1712|-10051|-36715
+Marabitana|i|125|433|-68834
+Maraca|i|125|1683|-69280
+Maracajá|i|125|214|-69639
+Maracana|i|125|-366|-66450
+Sítio Marajó|i|125|44|-67280
+Vila Maracanã|q|166|-2829|-49673
+Maracanã|q|166|-2815|-49675
+Mararia|q|166|-2800|-49668
+Maracaibo|n|3880|-22961|-45635
+Residencial Sítio Maravilha|n|3586|-23438|-47228
+Maracujá|q|2060|-13744|-42129
+Maragogipinho|q|2237|-12967|-38615
+Maracanã|n|3552|-23164|-46729
+Maraba|i|15|-11576|-60448
+Marajá|i|460|-5087|-46565
+Marajá II|i|460|-4944|-46042
+Maranuwi|i|460|-4882|-46036
+Nova Marajá|i|460|-5507|-46724
+Maracujá|q|2150|-11668|-39377
+Assentamento Marajó|i|1138|-5468|-35864
+Vila do Maratá|n|4515|-26377|-50990
+Maracajú dos Gaúchos|n|4039|-24201|-54200
+Maracujatiua|q|513|-1800|-44674
+Marajá|q|664|-3477|-44870
+Maravilha|q|1898|-14058|-39206
+Maravilha|q|5272|-16293|-56580
+Vila Marambaia|q|2004|-14315|-39025
+Marauá|i|107|-3105|-67161
+Maracati|i|210|-6690|-58466
+Maraú|q|2076|-14104|-39016
+Marapinima|n|200|-1986|-46948
+Maravilha|i|146|4130|-60504
+Maracá|q|304|-183|-51738
+Lagoa do Maracá|q|304|-294|-51659
+Sítio Maracajá|q|1070|-3610|-39534
+Maracanaú|a|1162|-5377|-37168
+Marajá|q|480|-2473|-44882
+Marapata|i|164|-3563|-56865
+Maranihawa|i|363|-12016|-49942
+Maraja|q|628|-2954|-44880
+Maraxibora|i|81|1661|-63535
+Nova Maranata|i|544|-5552|-45622
+Maravilhas do Toco d'Óleo|n|2407|-20436|-46871
+Marajai|i|74|-3178|-64828
+Maracanã 2|i|150|4357|-60007
+Marapa|i|150|4649|-60291
+Maraita|i|117|-1951|-61208
+Setor Maranata - Chácaras|o|5569|-15702|-48220
+Marambaia|n|1829|-11661|-38045
+Maracanã|i|540|-5388|-45864
+Marakae|i|297|1068|-52877
+Maracujá|n|2202|-11508|-40208
+Maravilha|i|366|-8442|-47645
+Maracacumé|i|504|-2669|-46063
+Residencial Maranho|n|3427|-22401|-49408
+Maraitá|i|75|-3296|-68351
+Maratowirenda|i|464|-3111|-45868
+Maracanã|q|205|-1450|-47842
+Maracajaú|n|1157|-5412|-35311
+Maraká|i|5224|-11295|-53780
+Maranhão Novo|q|502|-1997|-44532
+Marangatu|i|5109|-22212|-56056
+Maravilha|a|1954|-16251|-39446
+Maracuja|i|444|-9616|-48294
+Nova Marajá do Sena|n|560|-4596|-45440
+Jardim Maranata|n|3882|-22792|-46696
+Marãiwatséde|i|5186|-11899|-51682
+Comunidade Maranata|a|131|-3434|-64739
+Maracanã|o|635|-2650|-44252
+Marambaia|o|882|-4881|-42794
+Maracujá|q|2247|-20432|-43102
+Núcleo Maravilha|a|1681|-9688|-36855
+Núcleo Maranhão|u|1543|-8368|-35135
+Maravilha|a|597|-6487|-47214
+Alto da Maravilha|o|2918|-19703|-43880
+Comunidade Maravilha|l|112|-7888|-61469
+Maracajá|o|1057|-3837|-40533
+Maracaí|a|761|-6796|-41646
+Marajá|o|653|-5223|-42878
+Maracapucu Miri|o|151|-1751|-48946
+Maratauira|o|151|-1802|-48983
+Marabá|o|3522|-23610|-48119
+Maranhão|a|1773|-10069|-37259
+Maracujá|o|941|-7184|-39519
+Maracujá 1|o|941|-7182|-39525
+Sítio Maranguape|o|1064|-3763|-40914
+Sítio Maranguape I|o|1064|-3768|-40919
+Maraqueta|o|1041|-5041|-39496
+Maraqueta I|o|1041|-5040|-39493
+Maravilha|o|2201|-11561|-38925
+Marajupema|l|227|-2463|-46440
+Jardim Marajuara|o|931|-4164|-38375
+Jardim Marajuara I|o|931|-4163|-38373
+Maracanã|o|3981|-24891|-49926
+Maracaxeta|o|1045|-4817|-38078
+Vila Maracanã|l|244|-3938|-54600
+Maravilha|o|1062|-5914|-40412
+Sítio Maracanã|o|966|-6409|-38714
+Sítio Maracanã II|o|966|-6419|-38723
+Maracajá|o|992|-5144|-37965
+Marambaia|o|2842|-17418|-44943
+Fazenda Maravilha|o|2153|-10783|-38460
+Maraú|o|1440|-7152|-35200
+Sítio Maraú|o|1440|-7159|-35196
+Sítio Maracajá|l|953|-3996|-40812
+Sítio Maracajá 1|o|1396|-7331|-35916
+Sítio Maracajá 2|o|1396|-7341|-35909
+Sítio Maracajá 3|o|1396|-7335|-35929
+Fazenda Maracangalha|o|1919|-12343|-38330
+Marajá|o|883|-4447|-42695
+Marafigo|o|4094|-25801|-49756
+Marauazinho|o|195|-920|-47873
+Maracajá|o|1637|-7986|-36029
+Maracujá|o|1023|-3449|-39082
+Maracujá|o|2377|-17735|-42396
+Marajá|o|510|-5919|-44010
+Maravilha|o|510|-6164|-44234
+Maracajá|o|1029|-3779|-39362
+Maracajá I|o|1029|-3779|-39360
+Maracajá II|o|1029|-3778|-39360
+Maracajá III|o|1029|-3785|-39368
+Marajós|o|1005|-5815|-39746
+Maravilha|o|1013|-4839|-40541
+Maracajá|o|829|-3903|-41616
+Maranduba|o|1804|-9836|-37797
+Comunidade do Marajó|o|85|-3101|-57606
+Marau|o|2242|-13676|-39443
+Maracajá - Varzinha|o|1633|-7936|-36122
+Marajuba|o|545|-5343|-47421
+Marajuba 2|o|545|-5341|-47407
+Marajuba 3|o|545|-5363|-47399
+Assentamento Marajá|o|588|-2856|-45279
+Maracacueira|o|500|-1309|-46105
+Maravilha|o|2397|-20323|-44676
+Maranata|o|304|-535|-51548
+Maracaípe|o|1331|-7306|-35323
+Marajá|o|489|-5915|-44007
+Sítio Maravilha III|o|3297|-23501|-47005
+Povoado Marajá D Veloso.|o|591|-4382|-44402
+Marabinha 2|o|1730|-10105|-36706
+Marabá 2|o|1730|-10066|-36704
+Maravilha|o|628|-3037|-44845
+Marajá|o|595|-3705|-44244
+Marajá I|o|636|-4289|-44530
+Marajá II|o|636|-4297|-44543
+Marajá|o|96|-7392|-70019
+Maravilha|o|1521|-8551|-40625
+Marafunda|o|2598|-19418|-42383
+Maraqueta|o|993|-5041|-39500
+Maracuja|o|1977|-11719|-41962
+Fazenda Nova Maragogipe|o|4079|-23090|-51467
+Fazenda Maravilha|o|1671|-8848|-35795
+Sítio Maracajá|o|1395|-7153|-35988
+Maranhãozinho II|o|561|-2572|-45995
+Sítio Maracajá 1|o|1529|-7922|-35896
+Sítio Maracajá 2|o|1529|-7930|-35905
+Sítio Maracajá 3|o|1529|-7919|-35899
+Fazenda Maragogipe|o|5140|-23462|-54303
+Maracuja|o|1939|-12026|-44305
+Maracujá|o|2823|-19962|-44967
+Maracujá|o|1799|-10573|-36651
+Maravalha|o|4732|-29592|-52025
+Maravilha|o|1378|-6671|-37570
+Maravilha|o|933|-4624|-40275
+Maracajá|o|1022|-4116|-38787
+Fazenda Marajoara|o|3588|-22997|-49287
+Marambaia|o|3737|-22486|-44780
+Povoado Marajá|o|477|-3039|-43465
+Maravilha 1|o|1914|-12020|-37884
+Alto Maracanã|o|1949|-12961|-39510
+Marajá|o|370|-8396|-47822
+Marajá|o|610|-5433|-44565
+Sítio Maracujá de Baixo|o|1414|-7399|-38019
+Maranhão|o|1658|-9849|-37111
+Maravilha|o|2334|-16753|-43008
+Vila Maracujá|o|574|-7159|-46313
+Maracanã|o|4007|-22577|-52911
+Assentamento Maracanã|o|887|-6580|-42223
+Fazenda Maravilha|o|1545|-8708|-38816
+Jardim Maravilha|o|2808|-18486|-42874
+Maracujá|o|878|-7811|-42471
+Maracujá|o|2870|-20691|-43905

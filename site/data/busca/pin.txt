@@ -1,0 +1,432 @@
+Pinheirinho|b|4005|-25525|-49292|56440
+Pinheirinho|b|3823|-20745|-49433|61626
+Pina|b|1596|-8095|-34895|29195
+Pindorama|b|2309|-19912|-44022|15234
+Pinheirinho|b|3531|-23446|-46306|19964
+Vila Pinho|b|2309|-20002|-44024|6984
+Sítio dos Pintos - São Brás|b|1596|-8015|-34958|7996
+Pinheiro Machado|b|4970|-29699|-53865|13935
+Pintolândia|b|138|2809|-60746|10018
+Pinheiro|b|1696|-9632|-35742|5369
+Pineville|b|4176|-25429|-49176|9988
+PINHEIRÓPOLIS|b|1509|-8297|-35984|6046
+Alto dos Pinheiros|b|2309|-19931|-44004|2997
+Pinheirinho|b|4385|-28698|-49398|6235
+Alto de Pinheiros|b|3677|-22741|-47173|7664
+Jardim Pinheirinho|b|3434|-23681|-46853|5285
+Pinheirais|b|3353|-22974|-46525|5744
+Pinheirinho|b|4377|-27086|-52596|4545
+Pinheirinho|b|3903|-23048|-46972|5750
+Pindorama|b|817|-2912|-41758|4365
+Pinheiro|b|5004|-29763|-51123|3793
+Pinto Madeira (Barro Vermelho)|b|941|-7236|-39405|4169
+Pinheirinho|b|3801|-23677|-46540|2178
+Pinheirão|b|4032|-26042|-53071|4288
+Pintos|b|1162|-5183|-37318|2563
+Pinhão|b|3259|-22742|-42737|5331
+Pinheirinho|b|4290|-24755|-53699|2279
+Pinheiro|b|1824|-11177|-38009|3165
+Pingo de Ouro|b|3475|-22782|-45252|2251
+Chácara dos Pinheiros|b|5219|-15621|-56052|1184
+Pinheirinho|b|4168|-26248|-52681|2332
+Pindaí|b|633|-2563|-44127|1513
+Morro dos Pinheiros|b|3260|-22417|-42965|1691
+Pinheiros|b|3252|-22797|-42117|1981
+Pinheirinho|b|4032|-26047|-53057|2018
+Pinhão|b|3871|-23019|-45607|1316
+Pindorama|b|4807|-28392|-53937|1979
+Jardim Pinheiros I|b|4120|-23409|-51897|1094
+Pingo D'Água|b|2315|-19975|-44245|1089
+Vila Pinto|b|3077|-21557|-45444|1568
+Pinhal do Miranda|b|3416|-23883|-46459|1667
+Pinheiros|b|4764|-29497|-51943|2307
+Vila Pinheiro Machado|b|3352|-22864|-48451|1155
+Jardim Pinheiros|b|3434|-23670|-46853|914
+Pinheirinho|b|4794|-28855|-51885|2008
+Pindorama|b|5066|-27467|-53920|1933
+Pinheiro|b|4519|-27037|-49605|1923
+Pinheirinho|b|3314|-23171|-46582|859
+Pinheiro|b|957|-4040|-38638|1661
+Parque Dos Pinheiros|b|3352|-22939|-48433|843
+Pinheiros|b|4601|-26861|-52416|1177
+Jardim Pinheiros II|b|4120|-23404|-51904|566
+Pinheirinho|b|3560|-23142|-46892|528
+Pinto da Serra|b|3266|-22480|-44084|609
+Pinheiros|b|4338|-26433|-48632|1445
+Parque dos Pinheiros|b|4773|-29044|-51168|1078
+Pinheiral|b|3475|-22854|-45140|649
+Pinhos|b|993|-4843|-39570|1097
+Pindura Saia|b|2309|-19944|-43927|160
+Pinheiros|b|4168|-26220|-52663|378
+Pinheiros|b|5080|-28508|-50944|393
+Pinheirinho|b|4530|-26258|-49493|444
+Chácara dos Pinhais|b|3345|-23309|-47636|248
+Pinheiro Alto|b|4519|-27037|-49625|357
+Pinhal|b|5041|-29428|-53028|396
+Pinheirinho|b|4747|-29206|-51882|253
+Pintado|b|4515|-26277|-51054|209
+Pintos|b|3314|-23193|-46539|101
+Vila Pinto|b|4654|-28665|-50431|247
+Pindorama|b|3434|-23670|-46873|61
+Vila Pinho|b|4629|-30083|-51756|132
+Pinheiro Seco|b|4451|-27824|-50266|48
+Jardim dos Pinhais|b|3230|-22516|-44014|59
+Pinheiro Grosso|b|4683|-29354|-50836|29
+do Pingo|b|4645|-27932|-52962|60
+Pinhais|b|4364|-26180|-49254|16
+Alto de Pinheiros|d|3829|-23554|-46709
+Pinheiros|d|3829|-23567|-46696
+Pinhões|d|2044|-9579|-39891
+Pindaíbas|d|2804|-18678|-46253
+Pinheiro Grosso|d|2304|-21201|-43710
+Pindoguaba|d|1064|-3751|-41140
+Pinheiros|b|3525|-22452|-46822
+Pinheiro Marcado|d|4694|-28280|-53051
+Pinheiros|d|4369|-26357|-50623
+Pinheirinhos|d|4981|-29719|-50635
+Pintado|d|4819|-29008|-56313
+Pinhal|d|5042|-28670|-52266
+Pinhalzinho|d|4179|-25912|-51387
+Pinheiro|d|4680|-29792|-52742
+Pindotiba|d|4485|-28413|-49228
+Pinhal Alto|d|4886|-29425|-51039
+Pinhões|d|1597|-8032|-35843
+Pinheiro|d|3976|-25615|-53686
+Pinga Fogo|d|2114|-14246|-43304
+Pinhel|d|164|-3439|-56066
+Pinheiros Altos|d|2838|-20566|-43273
+Pinheirinhos|d|2799|-22418|-44980
+Pinaré|d|4003|-25910|-51128
+Pintos Negreiros|d|2703|-22303|-45208
+Pinhalzinho|d|4218|-25562|-52465
+Pinhal|d|4657|-29608|-51892
+Pinhotiba|d|2521|-20970|-42182
+Pinhal Queimado|d|4632|-28852|-52217
+Pinheiro de Minas|d|2711|-20232|-41848
+Pinheiros|d|3567|-22535|-44888
+Pindurão|d|1292|-7911|-36605
+Pinhalzinho|d|4013|-25888|-53080
+Pinheiro Machado|d|5012|-28001|-54998
+Pinhalzinho|d|4756|-27355|-52555
+Pinhalzinho|d|4840|-27505|-53089
+Pinho Fleck|d|4049|-26235|-52400
+Pinhalzinho|d|4850|-27569|-51961
+Pinheiral|d|4464|-27425|-49095
+Pindorama|p|3610|-23658|-46203
+Pindorama|p|264|-2313|-55627
+Pinhões|p|1953|-10614|-38968
+Residencial Pinheirinho dos Palmares II|n|3824|-23250|-45802
+Pindorama 2|p|1673|-10159|-36344
+Pingó|p|2086|-10192|-39459
+Pindobal|p|1352|-6846|-35096
+Pindobinha|p|1488|-7766|-35510
+Pindarezinho|p|460|-5497|-46926
+Sítio Pindoba I|p|1084|-5630|-37697
+Lagoa dos Pinheiros|p|486|-3656|-42848
+Pinhões|p|2088|-11214|-41099
+Pintado|p|1321|-7044|-35872
+Pindorama|p|1923|-10668|-38276
+Pinaré|p|1898|-13893|-39140
+Pindorama|p|2165|-16375|-39236
+Pinguela|p|1888|-12550|-38882
+Pinheirinhos|n|4186|-24993|-50361
+Pindorama|p|545|-5390|-47348
+Pindoval|p|497|-3631|-44196
+Sítio dos Pintos|p|1631|-9052|-38083
+Pindoval|p|568|-3478|-44534
+Sítio Pintada|p|1587|-8448|-37002
+Pinheirinho|n|3871|-23013|-45690
+Pinhal|n|3570|-22537|-47320
+Pinto|p|1941|-11406|-38172
+Pinheiro|p|577|-4030|-45189
+Sítio Pingo d'Água|n|3544|-23340|-46035
+Bairro Pinheiro do Amaral|p|3467|-24174|-48505
+Bairro do Pinhalzinho|p|4273|-24397|-49251
+Pindó Mirim (Itapuã) (Mbyá-Guarani)|i|5090|-30341|-50998
+Pinhões|n|2918|-19710|-43807
+Pindoba|p|1793|-10293|-36713
+Pindaúba|p|3546|-24758|-48069
+Pindaúba do Meio|p|3546|-24943|-48047
+Sítio Pintado|p|1362|-7299|-35524
+Pindoba|p|1471|-8438|-36772
+Pintada|p|540|-5329|-45826
+Pinhalzinho|p|4255|-25668|-50334
+Pindorama|n|2137|-16379|-39242
+Sítio Pindoba|p|907|-4378|-38989
+Pinguela|p|551|-5962|-43469
+Pintada|p|1995|-11829|-42694
+Pindobal|p|492|-2958|-44042
+Pinheiral|n|4969|-29688|-52341
+Pindaíba|p|651|-8317|-45968
+Pinhal|p|5040|-29355|-52652
+Pindoba|q|1784|-10971|-37835
+Loteamento Pinus de Iriguassu|n|3363|-23071|-45728
+Pino Hoshoya|i|57|-7780|-72137
+Pinheirinho|n|3587|-23357|-46631
+Sítio Pintada|p|1083|-6203|-37982
+Pintos|p|2839|-22606|-45487
+Pintado|p|2592|-15473|-42310
+Pinheiro|p|729|-7963|-41542
+Nova Pinheirópolis|n|414|-10749|-48459
+Chácaras Pindorama|n|3622|-22968|-47344
+Recanto dos Pintados|p|5126|-19943|-54890
+Pindaíba do Arroz|p|2803|-16012|-44128
+Parque dos Pinheiros|n|3644|-22800|-47337
+Pinhal I|n|3345|-23328|-47627
+Pinhal II|n|3345|-23328|-47618
+Jardim Pinheiros|n|3547|-22699|-46958
+Pindoval|q|541|-3411|-44354
+Pinatuba|i|112|-5666|-60781
+Pinto|i|125|-216|-66777
+Pintos|n|3692|-23766|-47407
+Pindoty|i|4328|-26434|-48719
+Pindorama|n|1673|-10150|-36332
+Pinhalzinho|p|3347|-24395|-49247
+Pinheiro|q|2483|-18237|-43614
+Alto Pindorama|n|255|-713|-47299
+Condomínio Pingo d'Ouro|n|3551|-21060|-47842
+Pinhão|q|1470|-9049|-37002
+Sítio Pinhão|q|1470|-9115|-37121
+Pinga Fogo|p|1774|-10692|-36949
+Povoado Pindaré|q|509|-4334|-43120
+Pinheiros|n|4788|-29399|-50945
+Pinheira|n|1004|-7424|-39128
+Pinotymiti|i|302|1255|-53194
+Pinheiro|q|2088|-11541|-41172
+Pindobal|i|82|-3107|-57151
+Pindobal de Fama|q|658|-1912|-45197
+Pindombal da Fama|q|658|-1915|-45198
+Pinhalzinho dos Góes|n|2781|-22367|-46339
+Pindoba|n|1740|-9326|-35569
+Pindobinha|n|1740|-9325|-35580
+Pinheiro|i|124|-3086|-69004
+Pinheirinho|n|4179|-25711|-51627
+Pindobal 2|i|116|-3880|-58969
+Pinguela|q|1838|-12435|-38764
+Pinheiro|q|2726|-17148|-42602
+Pintada|i|445|-6258|-47571
+Morro Pintado|n|965|-4747|-37303
+Fazenda Pinhalzinho|n|3437|-22438|-47220
+Pindobal|n|170|-2561|-54975
+Sítio Pinga|q|1330|-7180|-35628
+Pindoval|q|636|-4328|-44706
+Pindoval|q|565|-3758|-44577
+Vila Pinhal|n|3536|-22190|-47881
+Pin Maronal|i|79|-6632|-72708
+Pintiaquinho|i|79|-6612|-71878
+Bairro do Pinhal|n|3696|-22766|-46581
+Jardim do Pinhal|n|3696|-22745|-46567
+Alto Pinhal|i|3989|-26388|-52334
+Pinoty|i|297|1061|-52498
+Pinheiros|n|2624|-20179|-44379
+Pindaíbas|i|2972|-14884|-44364
+Bairro dos Pintos|n|3555|-22949|-46282
+Bairro do Pinheiro|n|3810|-22688|-45760
+Sítio Pinheira|q|1484|-8199|-38005
+Pindorama|n|2031|-14556|-43571
+Pindobal|q|647|-1643|-44873
+Pinhalzinho|i|4291|-23559|-50066
+Pinhalzinho|i|4428|-26681|-52436
+Residencial Pinheiros do Lago|n|3275|-23570|-47843
+Pindorama|n|4310|-23719|-53714
+Pindurão|n|1304|-7910|-36605
+Pinhal|i|4017|-25328|-52711
+Pinhalzinho / Rio da Várzea|i|4840|-27472|-53138
+Pindoty|i|4951|-29627|-50408
+Pindoba|a|1750|-9072|-36045
+Pindoba 2|a|1750|-9079|-36069
+Pindoba|a|2220|-10751|-38800
+Pingo da Água|i|5294|-10976|-60816
+Pindorama II|o|3610|-23644|-46205
+Pindorama III|o|3610|-23660|-46218
+Pingo d'Água|a|5282|-12553|-52460
+Pingueira|o|1509|-8211|-36096
+Pinhões|o|934|-3887|-38889
+Lagoa dos Pintos|o|4186|-25093|-49893
+Pingo de Ouro|a|545|-5173|-47021
+Bairro do Pinhal|o|3871|-23180|-45426
+Pindorama|a|2081|-17432|-40172
+Alto dos Pinheiros|o|3570|-22572|-47314
+Pinhal|o|3544|-23268|-46104
+Pindorama 3|l|1673|-10140|-36332
+Pinhal|o|3522|-23604|-48130
+Pindobal|o|1834|-12266|-38474
+Pindobal de Cima|o|1834|-12251|-38467
+Pindoba 1|l|1488|-7803|-35556
+Pinheiros|l|3265|-22404|-43636
+Novo Pindaré|l|592|-3585|-45393
+Sítio Pintada|l|1641|-8491|-37290
+Pinto Teixeira|o|469|-4313|-44799
+Pindoba|o|1543|-8462|-35067
+Bairro do Pinho|o|3657|-23052|-49906
+Pindurão|o|1607|-7836|-36290
+Pintor|o|1607|-7928|-36264
+Bairro dos Pintos|o|3523|-24119|-48664
+Pinhal Novo|o|3573|-22841|-44977
+Sítio Pintada|o|1483|-8230|-36591
+Pinheiro Seco|o|3981|-24720|-49532
+Pinheiros|o|1900|-10358|-40335
+Pindaúba 2|l|3546|-24756|-48075
+Pindoba 1|o|1567|-7781|-35463
+Pindoba 2|o|1567|-7779|-35457
+Sítio Pindoba|o|1567|-7794|-35460
+Pingo d'Água|a|435|-5282|-48388
+Pinto|o|1573|-8131|-35182
+Vila Pindaré|o|490|-4064|-46226
+Pindaíba|o|659|-2946|-42524
+Pinheiro|o|659|-2875|-42249
+Pinheiros|o|2569|-21257|-46699
+Pindorama 4|o|1673|-10087|-36322
+Vila Pinheiro|l|3193|-21490|-41508
+Sítio Pinga|o|999|-7490|-38673
+Bairro Pinhalzinho|o|3384|-24136|-48476
+Pindoval|o|611|-2556|-45476
+Sítio Pinga|o|971|-4286|-40729
+Vila Pintada|o|1466|-7710|-37575
+Pinheirinhos|o|2271|-22043|-46575
+Pinhãozeiro|o|2905|-16118|-42026
+Pintos|o|2319|-21081|-45437
+Vila dos Pintinhos|o|2340|-20216|-44024
+Pinhal|o|4220|-25207|-49222
+Bairro dos Pinto|l|3898|-22886|-46385
+Lagoa da Pindoba|o|1908|-10709|-39475
+Pindoba 2|o|1488|-7804|-35561
+Pindoba 3|o|1488|-7803|-35563
+Pindoba 4|o|1488|-7802|-35562
+Pindoba 5|o|1488|-7798|-35557
+Pindoba 6|o|1488|-7803|-35567
+Sítio Pintado|o|1004|-7262|-39256
+Pindaíbas|o|2845|-20426|-45984
+Pindoba|o|2158|-11476|-37896
+Pinheiral|o|4355|-28199|-49084
+Pintadinho|o|1944|-8698|-39514
+Pindaíba|o|2178|-13039|-44657
+Pinheiral de Baixo|o|4159|-25482|-50103
+Pinheiros|o|2561|-18854|-42809
+Pindaíba|o|1763|-10392|-37008
+Pintor|o|1763|-10523|-37075
+Pinheirinho|o|3760|-22820|-47642
+Pintada|o|488|-3912|-42753
+Parque dos Pinheirais|l|2749|-22647|-46245
+Pindobeira|o|2074|-13804|-40685
+Pindaíba|o|731|-10540|-45251
+Vila Pindorama|o|218|-823|-47783
+Pinguela|o|2357|-22792|-46194
+Pinho|o|2357|-22701|-46016
+Bairro do Pinhal|o|3699|-23020|-46387
+Pintado|o|1674|-9657|-36785
+Pindaibinha|o|2450|-16439|-44171
+Pingo d'Água|o|256|-851|-48569
+Pindoval|o|500|-1271|-46007
+Bairro Pinhalzinho|o|3296|-24392|-48797
+Pintada|o|968|-5577|-40526
+Pintada II|o|968|-5574|-40525
+Pindoval I|o|568|-3471|-44542
+Sítio Pindobal|o|1249|-7347|-34871
+Pindobas|o|3236|-22119|-41612
+Povoado Pinheirinho|o|580|-2710|-45070
+Pinheiros|o|2399|-20839|-46198
+Pinhal|o|2362|-21673|-46335
+Pinheiros|o|2362|-21656|-46098
+Pinhalzinho|o|2796|-22633|-45931
+Pinheiro Seco|o|4288|-24591|-50451
+Pindaúva|o|4136|-25545|-48765
+Pindoba|o|2222|-13272|-39631
+Bairro Pinheiros|o|3748|-24195|-48855
+Sítio Pintada|o|1694|-9800|-36717
+Sítio Pinheira|o|1301|-7415|-38481
+Pinhal dos Borges|o|4289|-25925|-49051
+Pindoba|o|2210|-13456|-42638
+Pinheiro|o|2954|-19881|-43038
+Pintos|o|2954|-19886|-42876
+Pindaíba|o|2207|-12038|-41910
+Pinhal|o|2941|-21023|-45065
+Pintadas|o|675|-6353|-42698
+Pinhão|o|1810|-10573|-37469
+Bairro Pinheiro dos Costas|o|3467|-24190|-48499
+Bairro do Pinhal|o|3467|-24133|-48595
+Pinheiro dos Nunes|o|3467|-24202|-48485
+Pinheiro dos Santana|o|3467|-24231|-48472
+Pintado|o|1040|-6183|-39177
+Pinhalzinho|o|2847|-21818|-45960
+Pindaíba|o|3052|-21190|-43067
+Pinicão|o|2618|-22328|-44908
+Pinhal da Várzea|o|4229|-25823|-53256
+Bairro dos Pintos|o|3696|-22791|-46558
+Pindoba|o|1871|-11542|-38847
+Pintos|o|3771|-23597|-45788
+Fazenda Pinvest|o|5046|-30613|-51368
+Pintado de Baixo|o|1362|-7304|-35521
+Sítio Pintado de Cima|o|1362|-7296|-35540
+Pinga Pinga|o|2169|-15439|-39107
+Pinhão|o|4061|-25044|-50496
+Assentamento dos Pinheiros|o|1442|-7675|-36710
+Pindoba|o|2123|-10176|-37802
+Pinga|o|1876|-12745|-42008
+Sítio Pindoba|o|1603|-9071|-36798
+Pindoba|o|2041|-13271|-39575
+Sítio Pintos 1|o|1529|-7875|-35890
+Sítio Pintos 2|o|1529|-7879|-35908
+Sítio Pintos 3|o|1529|-7873|-35897
+Fazenda Pindorama|o|2078|-15530|-39425
+Pinhalzinho|o|2623|-22690|-46164
+Pinga|o|1783|-10429|-36732
+Pintos|o|2894|-18280|-42997
+Pinhal|o|2517|-22484|-46098
+Pinhal Fazenda Velha|o|2517|-22431|-46078
+Pintos|o|2875|-20873|-44312
+Sítio Pindoba I|o|907|-4370|-38984
+Sítio Pinga|o|1322|-7393|-35803
+Pintos|o|2438|-22440|-45789
+Pinheiros|o|1997|-13491|-41244
+Pinheirinho Alto|o|4442|-28946|-49894
+Pinheirinho Baixo|o|4442|-28945|-49771
+Pinheirinho do Meio|o|4442|-28925|-49832
+Pinto|o|551|-6080|-43571
+Fazenda Pinhal|o|2431|-21096|-46126
+Sítio Pinhões|o|1318|-6614|-35688
+Pinchico|o|2080|-13820|-42835
+Sítio Pinheiro|o|3264|-20879|-41852
+Pinheiro|o|1022|-4126|-38830
+Pinhal|o|5082|-29643|-52657
+Pintores|o|2286|-19871|-45140
+Pinhal Redondo|o|2840|-22337|-45621
+Pinheiros|o|4557|-29215|-49819
+Pintos|o|2311|-20451|-43978
+Pinheiro|o|2172|-12064|-38827
+Pindura Saia|o|644|-3840|-45246
+Pinheiros Ralos|o|4561|-27785|-50513
+Pinhões|o|1324|-7521|-35873
+Pinto|o|787|-3602|-42486
+Pinheirinho|o|3950|-25427|-53358
+Pinhal Grande|o|3054|-22718|-46330
+Pinhal Grande 02|o|3054|-22729|-46313
+Pinheiro|o|4847|-29642|-50229
+Pinhalzinho|o|2591|-22365|-46337
+Pinhalzinho dos Góis|o|2591|-22365|-46337
+Pinheiro|o|2048|-13535|-41509
+Pinhalzinho|o|3806|-22847|-45683
+Bairro do Pinheiro|o|3629|-23335|-45480
+Pintura de Cima|o|1385|-6886|-35646
+Sítio Pintura de Baixo|o|1385|-6883|-35640
+Sítio Pintura de Baixo 2|o|1385|-6885|-35639
+Pintos|o|2489|-18763|-42504
+Pinhal|o|2255|-21905|-44686
+Pindaíbas|o|2649|-19177|-44057
+Pina|o|839|-8299|-45649
+Pinas|o|4307|-24668|-49412
+Pintada|o|1627|-7568|-37681
+Pinhalzinho|o|3327|-24422|-49065
+Pinheiro Verde|o|3327|-24455|-48964
+Pindaíba|o|3083|-17456|-42779
+Pinga Fogo|o|1542|-7743|-37485
+Pinhão|o|1463|-6588|-38318
+Pinheirinho|o|3741|-23267|-45463
+Pinicada|o|747|-7751|-43010
+Pintolândia|o|167|-7396|-50665
+Pindaíba|o|2822|-19560|-44600
+Pinhal|o|2986|-22328|-45496
+Pintada|o|822|-7928|-43213
+Pinheiros|o|2544|-18144|-42693
+Pintos|o|3021|-18852|-42996
+Pinhões|o|748|-7457|-41822

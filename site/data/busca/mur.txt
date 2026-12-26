@@ -1,0 +1,164 @@
+Muribeca|b|1552|-8182|-35033|22023
+Muribequinha|b|1552|-8155|-35050|11389
+Vila Mury|b|3266|-22499|-44103|7785
+Muriti|b|941|-7227|-39382|5269
+Muribara|b|1620|-8008|-35048|5320
+Murilo Teixeira Cidade|b|138|2833|-60751|2528
+Murubira|b|169|-1126|-48439|1648
+Murici|b|303|-47|-51108|1247
+Muriqui|b|3222|-22901|-43024|1073
+Alto do Murici|b|785|-2897|-41624|1713
+Murici|b|117|-2629|-60945|707
+Murialdo|b|4485|-28354|-49270|134
+Muro Alto|b|1543|-8436|-34981|3
+Muri|d|3223|-22344|-42511
+Murucupi|d|168|-1569|-48762
+Murutinga|d|80|-3387|-59272
+Murajá|d|195|-785|-47948
+Muriqui|d|3214|-22923|-43943
+Murupé|d|1647|-7664|-35417
+Muritiba|d|3121|-18088|-40775
+Murta|d|4908|-29389|-52821
+Murundu|p|3191|-21382|-41468
+Murici|p|1509|-8342|-36032
+Murumuru|p|216|-5160|-49087
+Murutinga|p|151|-1813|-48807
+Muriçoca|p|2061|-11883|-45801
+Murutucu 1|q|169|-1484|-48433
+Murutucu 3|q|169|-1501|-48436
+Murici / Nazário|p|2201|-11634|-39033
+Muruabeba|p|1628|-7943|-35662
+Muriti|p|1953|-10515|-38755
+Murumuru|p|225|-1989|-54392
+Muribeca|p|1065|-3324|-39306
+Muriá|p|185|-2052|-47167
+Murici|p|1722|-10317|-36433
+Muringue|p|2175|-12450|-38829
+Muricituba|p|1051|-4101|-40882
+Muru|p|177|-3561|-49606
+Muriti 1|p|1023|-3523|-38971
+Muriti 2|p|1023|-3528|-38968
+Mururu|p|665|-4395|-45197
+Murutuba|p|1888|-12573|-38892
+Muratuba|i|264|-2920|-55207
+Murici de São Pedro|i|264|-2585|-55451
+Muruary|i|264|-2456|-54701
+Murumuru|q|264|-2588|-54519
+Murumurutuba|q|264|-2572|-54560
+Muriçoca|p|1758|-11164|-37564
+Vila do Murituba|p|94|-3865|-62487
+Muruteua|p|260|-1393|-47006
+Murici|p|1747|-9614|-36520
+Murici|p|2190|-12658|-39226
+Murici|p|2210|-13509|-42676
+Murutuba|p|1887|-12621|-39230
+Murici|p|1909|-9915|-39030
+Murinele II|p|3258|-22106|-42606
+Muriçoca|p|619|-4964|-44435
+Muros|p|1362|-7371|-35502
+Murici|p|1813|-11335|-37591
+Murici dos Bragas|p|558|-3251|-42160
+Mursa|n|3901|-23229|-46820
+Murici|p|787|-3585|-42571
+Murundu|n|3492|-23784|-47215
+Murinim|n|171|-1282|-48323
+Murabi|i|125|136|-67324
+Muratubinha|q|232|-1992|-55688
+Muratuba|i|80|-3867|-59611
+Murei|i|157|1211|-54629
+Murici|q|2117|-12742|-43195
+Murtas|i|1014|-5652|-40821
+Muruteuazinho|q|260|-1646|-46948
+Muriá|i|132|-2772|-67663
+Mura Boa Vista|i|92|-3229|-59393
+Mura Gavião|i|92|-3471|-59477
+Mura Jacaré|i|92|-3237|-59332
+Mura Mutukinha|i|92|-3424|-59345
+Mura Nova Galileia|i|92|-3472|-59397
+Mura Ponciano|i|92|-3497|-59438
+Mura Sissayma|i|92|-3435|-59434
+Mura Tukumã|i|92|-3330|-59660
+Mura Tukuna|i|92|-3345|-59704
+Murici|q|453|-2381|-44413
+Murici 2|q|562|-3577|-43374
+Murici|q|562|-3583|-43382
+Muribeca|q|1863|-11739|-42068
+Murumuruty|i|297|1077|-52552
+Muriti|q|590|-2514|-44959
+Murici|q|2172|-12009|-38806
+Murici 2|l|1509|-8320|-36021
+Murici|q|425|-7150|-48684
+Murilo Honorato|n|1814|-10298|-36617
+Muruí|l|264|-2338|-55271
+Murity|a|2220|-10744|-38832
+Murici 3|o|1509|-8326|-36020
+Murici 4|o|1509|-8349|-36026
+Murici 5|o|1509|-8332|-36030
+Murici 6|o|1509|-8336|-36024
+Murici|o|4261|-25581|-49063
+Muriçoca|o|978|-3301|-39694
+Sítio Murilo|o|1543|-8423|-35115
+Muriçoca|o|967|-6423|-39405
+Murici|o|2201|-11628|-39036
+Muriti 2|o|1953|-10502|-38754
+Muriti|o|1065|-3305|-39307
+Fazenda Murici|o|918|-4402|-38211
+Murituba|o|1824|-11155|-37902
+Muricituba I|o|1051|-4096|-40887
+Muricituba II|o|1051|-4099|-40883
+Muricituba III|o|1051|-4097|-40880
+Muricituba IV|o|1051|-4098|-40897
+Muritiba|o|2243|-10424|-42494
+Muriango|o|1821|-10815|-37826
+Muriçoca|o|2064|-13079|-42874
+Murici|o|745|-3927|-42276
+Murici|o|2185|-12413|-38973
+Muriti III|o|1023|-3534|-38968
+Murici|o|510|-6197|-44016
+Muribeca|o|1050|-4413|-39826
+Muribeca I|o|1050|-4395|-39865
+Muribeca II|o|1050|-4386|-39892
+Muriti|o|2040|-9970|-38331
+Mursa|o|3507|-23406|-47626
+Sítio Muribeca|o|1067|-3815|-40908
+Murici|o|2021|-11139|-38119
+Muriqui|o|3259|-22801|-42750
+Murici|o|1763|-10402|-37051
+Murici|o|1048|-3349|-40096
+Muringue|o|1013|-4693|-40598
+Murici|o|1496|-8348|-39138
+Murici Novo|o|1496|-8339|-39137
+Murici Velho|o|1496|-8327|-39158
+Murruazinho|o|488|-3916|-42760
+Vila Murtinho|o|23|-10388|-65382
+Vila Murupe|o|1647|-7626|-35427
+Muriçoca|o|2144|-10794|-39075
+Vila Muribeca|o|245|-811|-49381
+Murici|o|2082|-11379|-40566
+Muruja|o|500|-1619|-46148
+Murici|o|1927|-12509|-39037
+Murumuru|o|274|-859|-47138
+Murzela|o|2111|-12500|-42821
+Murinho|o|2182|-12788|-39107
+Povoado Muricizal|o|480|-2402|-44808
+Murundu|o|2029|-13878|-41291
+Alto do Murici|o|2210|-13511|-42667
+Mururu|o|596|-4708|-44799
+Muriçoca|o|1777|-11507|-37480
+Muruabeba - Surubim|o|1518|-7947|-35669
+Muritibinha|o|1928|-12886|-39226
+Sítio Muritiba|o|1030|-6028|-38469
+Murinele|o|3258|-22085|-42641
+Sítio Muribeca|o|1357|-7244|-35711
+Muruim|o|638|-5277|-48623
+Sítio Muros|o|1362|-7368|-35496
+Muriçoca|o|956|-3935|-40365
+Fazenda Muritiba|o|1997|-13530|-40960
+Muribeca|o|2055|-11769|-38980
+Fazenda Murici|o|2172|-12007|-38821
+Murici 1|o|2172|-12007|-38821
+Muriçoca|o|2105|-12734|-41121
+Fazenda Murumbi|o|3469|-21043|-51238
+Muritituba|o|503|-2189|-44792
+Muriçoca|o|1986|-11711|-39099
+Vila Muruim|o|5133|-22047|-54590

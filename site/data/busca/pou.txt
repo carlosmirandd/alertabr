@@ -1,0 +1,50 @@
+Pousada Santo Antônio|b|2309|-19859|-43888|2746
+Pouso Alegre|b|3753|-23695|-46365|4294
+Pousada da Neve|b|4886|-29377|-51107|741
+Pousada do Sol|b|5041|-29414|-53034|289
+Pouso Alegre da Mata|d|2647|-20572|-42582
+Chácaras Pousadas do Vale|n|3824|-23217|-45791
+Pouso da Cajaíba|p|3227|-23273|-44565
+Pousada dos Pássaros|n|3823|-20913|-49355
+Pouso Alegre|p|1835|-17418|-39465
+Pouso Alegre|p|3251|-22132|-42902
+Pouso Alegre|p|1561|-7850|-35369
+Pouso Alto|p|5377|-13000|-46341
+Pouso Alegre - Nova América|n|3553|-22227|-48597
+Pouso Alegre|p|2068|-15819|-40323
+Pouso Alto|p|2425|-17156|-44151
+Pouso Alto|p|3629|-23528|-45421
+Loteamento Pouso Vale Verde I e II|n|3318|-23221|-48966
+Condomínio Residencial Pousada das Garças|n|3572|-21532|-49655
+Pouso Alto|p|5313|-16457|-53038
+Pouso Alegre|n|3790|-23256|-46248
+Pouso Alegre|n|3586|-23599|-47217
+Pousada da Paz|n|3788|-20260|-50980
+Pousada dos Bandeirantes|n|3297|-23447|-47128
+Pousada das Garças|n|3639|-20424|-49269
+Pousada|q|2838|-20625|-43283
+Pouso Alegre|n|3582|-22453|-48673
+Pousada das Garças|n|2621|-19969|-49349
+Pouso Alto|n|4409|-28356|-49026
+Pousada das Palmeiras do Ivaí|n|4012|-23584|-52289
+Pousada das Águas do Ivaí|n|4012|-23578|-52295
+Pousada do Ivaí|n|4012|-23577|-52296
+Pousada do Paranapanema|n|4249|-22636|-51743
+Condomínio Pouso Alto|n|5492|-16311|-49268
+Pouso Alegre|o|3452|-20524|-47225
+Pouso Alegre|o|1900|-10377|-40376
+Pouso Alegre|o|2534|-20572|-45407
+Pouso do Campo|o|2938|-22219|-45821
+Pouco Tempo|o|510|-5911|-44122
+Pouso Alto|o|3134|-20318|-41731
+Pouso Alto|o|3371|-24724|-48144
+Pousada da Ilha|o|2940|-18974|-50491
+Condomínio Pousada das Garças|o|2399|-20861|-46165
+Pouso Alegre|o|2622|-20467|-45272
+Pouso Alegre|o|4112|-25942|-52156
+Pouso Alto|o|2246|-20205|-42431
+Pouso Seco|o|3322|-22679|-44178
+Pousada do Sol|o|2758|-21310|-44589
+Pouco Tempo|o|529|-5451|-44164
+Pouso Frio|o|3629|-23527|-45454
+Pouso do Campo|o|2998|-22221|-45858

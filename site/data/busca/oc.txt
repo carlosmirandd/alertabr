@@ -1,0 +1,17 @@
+Jardim Oceania|b|1337|-7083|-34835|20651
+Ocian|b|3726|-24026|-46478|17021
+Ocupação|b|976|-3982|-38543|706
+Oceania|b|4164|-25514|-48499|224
+Ocidente|d|2751|-20013|-41465
+Ocupação Maloca|i|4398|-27603|-48521
+Ocupação Núcleo Rural Betinho|l|5569|-15596|-48125
+Ocrídio Pereira dos Santos|q|2035|-13548|-39980
+Oca Santo Antônio|i|9|-11057|-65164
+Ocaia 3|i|9|-11182|-64854
+Ocoy|i|4264|-25226|-54317
+Ocupação Orlando Bernardo de Oliveira|n|1355|-7057|-35306
+Ocupação próxima da Usina Nova União|l|3841|-21232|-47560
+Fazenda Ocidente|o|1653|-9521|-36171
+Fazenda Oceania|o|1980|-13991|-39462
+Fazenda Oceania|o|2007|-14168|-39768
+Oco d'Água|o|864|-6820|-41542

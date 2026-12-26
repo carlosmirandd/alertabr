@@ -1,0 +1,61 @@
+Das Comunicações|b|129|-4233|-69930|5064
+Comunidade Urbana de Samambaia|b|3125|-20617|-40495|1430
+Comunidade Urbana de Palmeiras|b|3125|-20527|-40437|790
+Comunidade Urbana de Lagoa Dourada|b|3125|-20554|-40456|790
+Comunidade Urbana de Andana|b|3125|-20590|-40469|608
+Comunicação|b|78|-7187|-59884|1075
+Comunidade Urbana de Taquara do Reino|b|3125|-20685|-40592|471
+Comunidade Urbana de Jaboticaba|b|3125|-20590|-40437|419
+Comunidade Urbana de Reta Grande|b|3125|-20658|-40618|143
+Comunidade Urbana de Amarelos|b|3125|-20524|-40470|142
+Comunidade Urbana de Maxinda|b|3125|-20669|-40541|140
+Comunidade São Francisco de Assis|b|3972|-24053|-52419|24
+Comunidade Indígena Nova Esperança|p|111|-2747|-60430
+Assentamento Comunidade Zona Paraíso Verde|p|111|-2849|-59964
+Comunidade Agrícola da Paz|p|111|-2945|-60166
+Comunidade Arara|p|111|-3013|-60400
+Comunidade Julião|p|111|-3009|-60208
+Comunidade Lindo Amanhecer|p|111|-2652|-60609
+Comunidade Monte Sinai|p|111|-2735|-60572
+Comunidade Nossa Senhora de Fátima|p|111|-3012|-60168
+Comunidade Nova Canaã|p|111|-2620|-60036
+Comunidade Nova Esperança|p|111|-2951|-60137
+Comunidade Nova Jerusalém|p|111|-2669|-60610
+Comunidade Ribeirinha Bela Vista do Jaraqui|p|111|-2994|-60408
+Comunidade Ribeirinha Ebenezer|p|111|-2992|-60185
+Comunidade Ribeirinha Pagodão|p|111|-2886|-60476
+Comunidade Santa Izabel|p|111|-2555|-60762
+Comunidade Santa Maria|p|111|-2929|-60466
+Comunidade São Francisco do Igarapé|p|111|-2897|-60454
+Comunidade São João Lago do Tupé|p|111|-3048|-60256
+Comunidade São Sebastião|p|111|-2815|-60486
+Comunidade do Abelha|p|111|-3017|-60151
+Comunidade do Livramento|p|111|-3028|-60179
+Comunidade Indígena Semeiam|p|16|-8695|-63913
+Comunidade Ribeirinha Santa Catarina|p|16|-8235|-63254
+Comunidade Indígena Anzol|p|138|3317|-60622
+Comunidade Indígena Campo Alegre|p|138|3228|-60544
+Comunidade Indígena Lago Grande|p|138|3435|-60353
+Comunidade Indígena Reino de Deus|p|138|3532|-60433
+Comunidade Indígena Serra da Moça|p|138|3230|-60692
+Comunidade Indígena Vista Alegre|p|138|3113|-60498
+Comunidade Indígena Vista Nova|p|138|3322|-60567
+Comunidade Indígena da Ilha|p|138|3247|-60566
+Comunidade Indígena do Milho|p|138|3387|-60412
+Comunidade Indígena do Morcego|p|138|3236|-60646
+Comunidade Estrada Velha|p|66|-9874|-67785
+Comunidade Estrada de Porto Acre|p|66|-9871|-67775
+Comunidade Vila Transacreana 2|p|66|-10009|-67905
+Comunidade Indígena Lago de Praia|p|264|-2327|-55127
+Comunidade Indígena Santa Luzia|p|264|-2317|-55134
+Comunidade Indígena Santa Luzia II|p|264|-2326|-55138
+Comunidade Indígena São Miguel|p|264|-2431|-55187
+Comunidade Estrada Nova|p|264|-2548|-54672
+Comunidade São Jorge|p|264|-2640|-54590
+Comunidade Indígena Warao Coromoto|i|5569|-15887|-47611
+Comunidade Curupere Grande|p|151|-1843|-48882
+Comunidade Barreirinha|i|111|-2665|-60327
+Comunidade Indígena Jurupari (Tarumã)|i|111|-2983|-60077
+Comunidade Indígena Kambeba|i|111|-2821|-60501
+Comunidade Indígena Loteamento Paraíso Tropical (Tarumã)|i|111|-3017|-60054
+Comun. Quilombola Malhada Vermelha|q|1718|-9215|-37974

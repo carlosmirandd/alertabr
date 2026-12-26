@@ -1,0 +1,144 @@
+Vila Isabel|b|3242|-22916|-43248|65790
+Novo Israel|b|111|-3027|-60012|17145
+Santa Isabel|b|3247|-22856|-42937|15731
+Santa Isabel|b|5090|-30065|-51109|23997
+Santa Isabel|b|882|-5076|-42758|8337
+Santa Isabel|b|5219|-15602|-56134|7817
+Vila Isaura|b|3525|-22419|-46816|10863
+Vila Isa|b|2558|-18887|-41948|5026
+Jardim Isabel|b|4931|-30127|-51236|2592
+Santa Isabel|b|817|-2897|-41789|4657
+Vila Isis Cristina|b|3434|-23652|-46824|3844
+Vila Santa Isabel|b|4120|-23406|-51961|2174
+Vila Isabel|b|3113|-20363|-40373|1614
+Vila Isabel|b|4385|-28673|-49426|1916
+Jardim Isabel|b|3972|-24013|-52359|2044
+Vila Santa Isabel|b|3237|-22475|-44471|1311
+Santa Isabel|b|3543|-21270|-48306|1609
+Israel Pinheiro|b|2754|-17833|-40365|1785
+Santa Isabel|b|4400|-28749|-49484|1706
+Vila Isabel|b|3237|-22472|-44502|927
+Residencial Isabela|b|3393|-21140|-48990|480
+Santa Isabel|b|4991|-30363|-54332|522
+Santa Isabel|b|5296|-14823|-56420|824
+Vila Santa Isabel|b|2433|-19923|-48371|501
+Isolanda|b|5018|-30174|-53571|557
+Santa Isabel|b|2309|-19943|-43924|98
+Isolina Gomes|b|4712|-33687|-53472|710
+Santo Isidoro|b|4803|-28365|-51631|420
+Vila Santa Isabel|b|4654|-28664|-50440|343
+Santa Isabel|b|4252|-25821|-52732|94
+Santa Isabel do Rio Preto|d|3263|-22228|-44067
+Santa Isabel de Minas|d|2956|-15769|-45097
+Isidoro|d|894|-6133|-39346
+Isabel|d|3119|-20382|-40624
+Santa Isabel|d|3185|-21155|-41618
+Santo Isidro|d|5011|-28072|-55402
+Ismael|d|4759|-27321|-54044
+Santa Isabel do Marinheiro|d|3682|-20165|-50075
+Vila Isabel|n|3829|-23867|-46657
+Isabel|p|2201|-11702|-38982
+Comunidade Santo Isidoro|p|131|-3404|-64590
+Santa Isabel|p|209|-5252|-49839
+Vila Isabel|p|161|-3131|-51591
+Santa Isabel|p|536|-2608|-43821
+Isidora|p|885|-6541|-41841
+Vila Isabel|p|2063|-15699|-40636
+Santa Isabel|p|3052|-21162|-43066
+Santa Isabel|p|600|-2958|-44096
+Isolados do Igarapé Ipiaçava|i|158|-4210|-52144
+Isolados do Rio Tenente Marques|i|21|-11966|-59976
+Santa Isabel|p|4318|-27700|-48950
+Santa Isabel do Araguaia|p|238|-6122|-48328
+Condomínio Santa Isabel|n|3612|-22431|-46905
+Santa Isabel|i|114|-3721|-57129
+Isolados do Rio Parauari|i|114|-5367|-57997
+Isolados do Igarapé Bom Jardim|i|270|-5424|-52177
+Loteamento Isabela|n|3491|-21825|-48912
+Santa Isabel|q|541|-3409|-44355
+Isolados Kaidjuwa|i|112|-8666|-61974
+Santa Isabel|i|125|1247|-68954
+Condomínio Santa Isabel|n|3790|-23239|-46219
+Santa Isabel|n|3310|-22596|-47096
+Santa Isabel|q|662|-2951|-45139
+Isolados do Rio Coti|i|108|-9241|-65076
+Isabel|q|1487|-9260|-36575
+Isolados Mashco do Rio Iaco|i|70|-10689|-70558
+Isolados do Igarapé Lambança|i|83|-4862|-69998
+Isolados do Igarapé São José|i|83|-6502|-70684
+Isolados da TI Pirititi|i|147|13|-60422
+Isolados Arariboia|i|460|-5139|-46435
+Isolados Mashco do Rio Envira|i|59|-9903|-71851
+Isolados do Alto Rio Humaitá|i|59|-9500|-71622
+Isolados do Rio Jaminawa|i|59|-9895|-71212
+Isolados do Riozinho do Alto Envira|i|59|-9863|-71383
+Isolados do Igarapé Alerta|i|126|-5784|-70244
+Isolados do Igarapé Inferno|i|126|-5234|-69904
+Isolados dos Igarapés Presídio e Juriti|i|483|-3709|-46349
+Novo Israel|i|124|-3083|-69178
+Isolados do Igarapé Nauá|i|107|-5969|-69862
+Isolados do Rio Boia / Rio Curuena|i|107|-4906|-68972
+Isolados do Alto Tapajós|i|210|-8119|-57133
+Isolados Karahiva do Rio Pardo|i|5214|-9052|-60061
+Isolados Piripkura|i|5214|-9629|-61085
+Santa Isabel|i|146|4468|-60863
+Isolados do Rio Cautário|i|22|-11324|-63426
+Vila Santa Isabel|n|1974|-14858|-39550
+Isolados do Igarapé Canumã|i|78|-8707|-58626
+Isolados da TI Hi Merimã|i|130|-6877|-65812
+Isolados do Igarapé Tapada|i|61|-7688|-73781
+Vila Santa Isabel|q|496|-1460|-45638
+Isolados da Serra da Estrutura (Moxihatëtë)|i|144|2579|-62784
+Isolados do Igarapé Maburrã|i|120|-7845|-68721
+Isolados do Baixo Jatapu/Oriente|i|134|-1472|-58498
+Isolados do Rio Pitinga / Nhamundá-Mapuera|i|134|-335|-59753
+Isolados Katawixi|i|89|-8582|-64465
+Isolados do Rio Massaco|i|45|-12494|-62270
+Santa Isabel do Morro|i|376|-11577|-50670
+Isolados da Ilha do Bananal|i|376|-10906|-50267
+Isolados da Cabeceira do Rio Camanaú|i|117|-680|-61079
+Isolados do Igarapé Mão de Onça|i|505|-3380|-46495
+Isolados do Igarapé Amburus|i|79|-6335|-73051
+Isolados do Igarapé Cravo|i|79|-6462|-72362
+Isolados do Igarapé Esquerdo|i|79|-4770|-71090
+Isolados do Igarapé Flecheira|i|79|-5318|-72523
+Isolados do Rio Coari|i|79|-5642|-70901
+Isolados do Rio Itaquaí|i|79|-6515|-70958
+Isolados do Rio Quixito|i|79|-5110|-71493
+Isururu|i|297|1047|-52598
+Santa Isabel|i|123|-175|-66072
+Isolados do Baixo Rio Cauaburis|i|123|315|-66308
+Isolados Kawahiva do Rio Muqui|i|24|-11376|-62720
+Isolados Mashco do Rio Chandless|i|62|-10110|-70413
+Isolados do Rio Bananeira|i|46|-11609|-63000
+Fazenda Isidoro|i|1507|-8382|-38736
+Santo Isidoro|n|4292|-25540|-53241
+Vila Isabel|q|603|-3449|-44068
+Isolados do Alto Tarauacá|i|60|-9653|-72034
+Isolados do Igarapé Papavo|i|60|-9507|-72233
+Isolados do Igarapé Pacutinga|i|5218|-8899|-59010
+Vila Santo Isidoro|q|2312|-16994|-42497
+Isolados Karapawyana|i|198|-14|-58867
+Isolados do Pontal|i|5190|-7913|-58122
+Santa Isabel|n|3306|-22117|-49003
+Santa Isabel|q|1803|-10626|-36742
+Isolados do Rio Amapari / Alto Oiapoque|i|295|1950|-52392
+Santa Isabel|a|1681|-9756|-36759
+Santa Isabel I|o|1041|-5398|-39552
+Lagoa do Isabel|a|886|-9354|-43006
+Povoado Santo Isídio|o|512|-4137|-44064
+Fazenda Santa Isabel|o|1741|-9730|-36196
+Alto Santa Isabel|o|1073|-6887|-39375
+Alto Santa Isabel I|o|1073|-6886|-39373
+Santa Isabel|o|3119|-20383|-40607
+Santa Isabel|o|582|-5590|-43569
+Vila Santa Isabel - BR 415|o|1974|-14859|-39532
+Fazenda Santa Isabel|o|3800|-22168|-51771
+Fazenda Isaura|o|1842|-10349|-39794
+Santa Isabel|o|916|-2933|-41139
+Santa Isabel|o|1564|-8727|-35884
+Santo Isidoro|o|1788|-10670|-37315
+Santa Isabel|o|2087|-11787|-43173
+Fazenda Santa Isabel|o|2047|-15153|-39484
+Isaias|o|392|-6240|-47868
+Fazenda Santa Isabel|o|3391|-21343|-47188

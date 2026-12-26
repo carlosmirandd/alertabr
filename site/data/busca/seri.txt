@@ -1,0 +1,47 @@
+Seriema|b|501|-4846|-43361|7394
+Jardim das Seringueiras|b|11|-10917|-61922|3794
+Alto da Seriema|b|564|-5518|-43208|1556
+Seringal|b|15|-11678|-61174|1318
+Seridó|d|1441|-6856|-36412
+Seringa|p|292|-1106|-46338
+Seriema|p|659|-2752|-42439
+Seringal Malagueta|p|95|-6736|-70339
+Seringal|p|180|-2185|-46570
+Seringueira|q|182|-2389|-49310
+Seringal / Cabeceira do Seringal 2|i|5203|-13631|-58094
+Seringal Praia da Vaca|i|86|-8835|-68732
+Serin|i|460|-5053|-46708
+Seringal Curralinho|i|59|-8389|-70514
+Seringal (Antônio da Dega)|i|8|-11478|-60575
+Seringal Peneri|i|120|-7871|-67124
+Seringal Vera Cruz|i|120|-8079|-67258
+Seringalzinho|q|81|-1833|-61602
+Seringal 1|i|5200|-11128|-58351
+Seringal 2|i|5200|-11120|-58349
+Seringal Soriano 2|i|103|-6604|-69215
+Seringal|i|5294|-10564|-60702
+Serinhaem|o|2176|-12958|-39302
+Seriema|o|1039|-4992|-38677
+Seridó|a|1209|-6495|-36827
+Seridó|o|1065|-3444|-39383
+Comunidade Seringal|o|212|-2228|-56086
+Seringal Passo da Pata|o|71|-8318|-72114
+Seringal Nova Olinda|o|70|-10103|-69207
+Comunidade Seringal São Salvador|o|86|-8746|-68954
+Seringal Barra Nova|o|86|-8881|-68676
+Seringal Cachoeirinha|o|86|-8785|-68743
+Seringal Campina|o|86|-9025|-68615
+Seringal Campinas|o|86|-9147|-67449
+Seringal Caridade|o|86|-9043|-68553
+Seringal Fortaleza|o|86|-8819|-67374
+Seringal Nova Vida|o|86|-8599|-67346
+Seringal Redenção|o|86|-9328|-67487
+Seringal Retiro|o|86|-8570|-67361
+Seringal Sossego|o|86|-8786|-67455
+Seringal do Paris|o|95|-6711|-69899
+Fazenda Sericora|o|1705|-9399|-35831
+Seringado|o|1863|-11772|-41978
+Seriema|o|1843|-12110|-44643
+Seringal Fazenda Modelo|o|3389|-20051|-49958
+Seringal Foz do Douro|o|60|-9433|-71881
+Seriema|o|768|-6161|-42530

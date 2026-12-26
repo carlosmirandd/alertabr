@@ -1,0 +1,8 @@
+Pechincha|b|3242|-22930|-43354|37487
+Parque Pecuária|b|3191|-21740|-41354|3440
+Praia do Pecado|b|3211|-22410|-41818|2624
+Pecém|d|1052|-3548|-38830
+Residencial Pecan|n|3540|-23187|-47041
+Fazenda Pecuária|o|1740|-9266|-35567
+Pecuária|o|1720|-9265|-35565
+Pecuária|o|2193|-10963|-40413

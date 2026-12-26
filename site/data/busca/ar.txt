@@ -1,0 +1,66 @@
+AR2 - Administração Regional de Nova Veneza|b|3850|-22821|-47231|59102
+Armando Mendes|b|111|-3089|-59940|26700
+AR3 - Administração Regional do Matão|b|3850|-22822|-47173|52806
+Areias|b|1596|-8095|-34932|26740
+AR4 - Administração Regional da Área Cura|b|3850|-22843|-47185|46172
+AR5 - Administração Regional do Maria Antônia|b|3850|-22803|-47203|44168
+Aracapé|b|949|-3830|-38587|18943
+AR1 - Administração Regional do Centro|b|3850|-22824|-47275|38861
+Parque Araruama|b|3249|-22794|-43337|30575
+AR6 - Administração Regional do Picerno|b|3850|-22803|-47265|35737
+Araturi|b|934|-3771|-38635|29750
+Araguaia|b|2309|-19989|-44000|14568
+Aracaré|b|3531|-23502|-46345|27668
+Areão|b|3871|-23002|-45559|28201
+Arenoso|b|2162|-12948|-38441|11506
+Arruda|b|1596|-8025|-34890|12797
+Bairro Aruana|b|1754|-11008|-37079|17517
+Chácaras Arcampo|b|3199|-22661|-43272|14352
+Arroio da Manteiga|b|5004|-29727|-51185|22229
+Areia Branca|b|2162|-12849|-38357|9205
+Areia Branca|b|3183|-22749|-43411|16011
+Areias|b|4559|-27556|-48637|18949
+Arthur Lundgren I|b|1586|-7935|-34892|17107
+Arsenal|b|3247|-22863|-43009|12156
+Aribiri|b|3173|-20350|-40328|13093
+Aroeiras|b|882|-5008|-42795|10231
+Arraial do Retiro|b|2162|-12943|-38467|6758
+Jardim Armação|b|2162|-12987|-38438|6591
+Arthur Lundgren II|b|1586|-7927|-34893|12228
+Parque Araxá|b|949|-3736|-38548|6100
+Arianópolis|b|934|-3772|-38647|11630
+Araçagy|b|633|-2476|-44198|13151
+Araxá|b|303|-3|-51066|9520
+Arquipélago|b|4931|-29982|-51248|6411
+Areia Branca|b|3809|-23947|-46374|9584
+Aroeira|b|3211|-22370|-41795|9591
+Areia Branca|b|1590|-9381|-40492|7391
+Arco-Íris|b|3759|-22384|-47545|8852
+Arrastão|b|3247|-22880|-43003|5118
+Vila Arens|b|3560|-23199|-46875|6547
+Arruda|b|3990|-25314|-49230|7720
+Areal|b|3203|-22726|-42856|7707
+Parque das Árvores|b|1110|-5904|-35219|6607
+Areão|b|5219|-15601|-56082|4625
+Araçás|b|3173|-20384|-40327|5111
+Areia Branca|b|1754|-11065|-37139|4368
+Área Verde|b|264|-2448|-54683|5148
+Araçá|b|3139|-19398|-40059|6513
+Arroio Grande|b|4969|-29739|-52413|7008
+Areal|b|16|-8773|-63898|4269
+Araés|b|5219|-15588|-56091|3837
+Jardim das Araras|b|208|-4263|-55975|6500
+Armação|b|4398|-27749|-48509|3870
+Areia Preta|b|1163|-5788|-35190|3349
+Arirambá|b|169|-1121|-48425|2706
+Aristocrata|b|4261|-25546|-49216|4308
+Praia da Armação do Itapocorói|b|4501|-26795|-48612|9018
+Areias|b|882|-5158|-42797|2737
+Área Urbana XXX-Corcetti|b|3077|-21533|-45451|5052
+Argemiro|b|2044|-9437|-40517|4041
+AR|b|3345|-23313|-47693|20
+AR-1 Lagoinha|a|2159|-8915|-38562
+AR-2|a|2159|-8972|-38565
+AR-3 Borda da Lagoa|a|2159|-8948|-38569
+AR-7 Oiteiro|a|2159|-8822|-38812
+AR-8 Araticum|a|2159|-8809|-38845

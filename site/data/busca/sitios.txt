@@ -1,0 +1,27 @@
+Sítios Novos|d|934|-3750|-38954
+Sítios Altos|p|1618|-7855|-38926
+Sítios Reunidos Santa Maria|n|3334|-22211|-49123
+Sítios de Recreio Vale do Sol I e II|n|3593|-22118|-49930
+Sítios Farm|n|3720|-23356|-47420
+Sítios Novos|p|1761|-10145|-37035
+Sítios Novos|n|1804|-9927|-37623
+Sítios e Recreios Vitória|n|3404|-23033|-48042
+Sítios e Recreios Estância Irene|n|3719|-23229|-48104
+Sítios e Recreios Vida Nova|n|3719|-23155|-48095
+Sítios Ribeirão do Douradinho|l|5520|-17780|-50807
+Sítios Córrego da Taboca 1|o|5520|-17641|-50757
+Sítios Córrego da Taboca 2|o|5520|-17637|-50759
+Sítios Novos|o|978|-3374|-39540
+Sitios|o|2196|-10455|-40085
+Sítios Córrego Poções|o|5393|-16065|-47438
+Sítios Novos 1|o|1602|-8200|-39261
+Sítios Novos 2|o|1602|-8198|-39264
+Sítios Novos 3|o|1602|-8196|-39266
+Sítios Novos 4|o|1602|-8191|-39267
+Sítios Novos|o|999|-7476|-38811
+Sítios Ribeirão Arapuca|o|5354|-17100|-48726
+Sítios Novos|o|915|-7061|-38826
+Sítios Novos|o|619|-4729|-44513
+Sítios Córrego Mata da Foca|o|5357|-16592|-49037
+Sítios Ribeirão Sozinha|o|5357|-16631|-49003
+Sítios Jaguaretê|o|3627|-22626|-51155

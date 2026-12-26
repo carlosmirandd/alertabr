@@ -1,0 +1,79 @@
+Barão do Retiro|b|2663|-21774|-43298|7945
+Baraúna|b|1957|-12238|-38967|6386
+Parque Barão do Rio Branco|b|3191|-21734|-41312|3587
+Barão Homem de Melo IV|b|2309|-19945|-43970|1096
+Baralho|b|1267|-7115|-34899|1880
+Centro de Barão de Juparanã|b|3263|-22345|-43681|1475
+Barão Homem de Melo I|b|2309|-19944|-43971|344
+Barão Homem de Melo III|b|2309|-19942|-43972|130
+Barão Geraldo|d|3375|-22830|-47081
+Baracho|d|1057|-3702|-40524
+Barão Ataliba Nogueira|d|3525|-22392|-46748
+Barão de Juparanã|d|3263|-22341|-43680
+Baraúnas|d|2194|-12639|-41807
+Barão de Lucena|d|4143|-23253|-52297
+Barão de Aquiraz|d|923|-6873|-40373
+Barão de Tromaí|d|496|-1472|-45567
+Sítio da Baraúna|d|1842|-10210|-39944
+Barão de Serra Branca|d|1198|-5970|-36789
+Barão Hirsch|d|4826|-27775|-52517
+Baraúnas|p|1509|-8030|-35954
+Baraúna|p|2196|-10433|-40142
+Baraúnas do Malheiro|p|2194|-12434|-41630
+Baraúna|p|1902|-11780|-41716
+Baraúna|p|141|1473|-60884
+Baraúna|p|2184|-11225|-41774
+Barão do Amparo|p|3200|-22478|-43656
+Baraúnas|n|1865|-12224|-45026
+Barão de Guaicuí|p|2557|-18355|-43738
+Barão de Pirocaua|p|524|-1342|-45766
+Baraúna|p|1920|-13175|-42259
+Baraúnas|p|1036|-7116|-40104
+Baraúnas|p|667|-8169|-41040
+Baraúnas de Dentro|q|2034|-11242|-40585
+Barão da Boa Vista|n|3540|-23074|-47035
+Barão de Ataliba Nogueira|n|3525|-22374|-46736
+Baraúna|i|1716|-9408|-36595
+Barada|i|125|-231|-66738
+Loteamento Barão de Melgaço|n|15|-11666|-61181
+Barão de Vassouras|n|3265|-22375|-43692
+Barão|i|61|-7528|-73005
+Baracatatiua|q|453|-2238|-44409
+Barão|i|110|-3710|-60499
+Baraúna|q|2092|-11951|-41573
+Baraúna Ii|q|2092|-11933|-41675
+Baraúnas|q|2155|-13577|-41648
+Barão de Antonina|i|4251|-23653|-50892
+Sítio Baraúnas|o|1590|-9314|-40346
+Baratas|o|1897|-12507|-38150
+Barandão|a|1309|-6474|-36030
+Fazenda Baraúna|o|2044|-9328|-40000
+Barão de Suassuna|u|1522|-8342|-35280
+Baraúnas|l|921|-7493|-38940
+Fazenda Baraúna|o|1916|-9332|-41134
+Baraúna|o|1883|-14055|-41914
+Sítio Baracho|o|1628|-7926|-35668
+Baraque|o|2134|-14661|-40276
+Baraúna|o|2060|-14052|-41918
+Baraúna|o|1609|-8999|-39953
+Barão de Ibitinga|o|3847|-22670|-46568
+Baraúnas|o|2117|-12868|-42948
+Baraúnas|o|2144|-10713|-39074
+Baraúna|o|2171|-12990|-43937
+Lagoa das Baraúnas|o|1565|-8735|-40334
+Povoado Baraca|o|580|-2618|-45031
+Baraúnas|o|1958|-10723|-40123
+Barauninha|o|2210|-13468|-42546
+Baraúna|o|2210|-13466|-42614
+Comunidade Bararua|o|88|-3206|-61491
+Comunidade Bararua II|o|88|-3168|-61494
+Baraúna|o|1942|-12230|-44078
+Baraúna Ferrada|o|895|-6619|-40608
+Lagoa das Baraúnas|o|2155|-13910|-41539
+Baraúna|o|1882|-11801|-42849
+Baraúnas|o|1832|-13595|-42021
+Sítio Baraúnas|o|1284|-6907|-38730
+Baraúnas|o|2048|-13444|-41594
+Sítio Baracha|o|1037|-5698|-38204
+Sítio Baracha II|o|1037|-5701|-38209
+Vila Baratão|o|167|-7429|-50863

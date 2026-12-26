@@ -1,0 +1,680 @@
+Barra da Tijuca|b|3242|-22998|-43374|151603
+Barra do Ceará|b|949|-3704|-38581|63477
+Barra de Jangada|b|1552|-8224|-34942|41214
+Barranco|b|3871|-23011|-45583|41763
+Barra|b|2162|-13006|-38528|15094
+Barramares|b|3173|-20433|-40352|15929
+Barra de Guaratiba|b|3242|-23038|-43550|5091
+Barra de Macaé|b|3211|-22345|-41775|12874
+Barra do Rio Cerro|b|4444|-26518|-49131|10605
+Barra do Pari|b|5219|-15593|-56134|6145
+da Barra|b|4337|-27010|-48601|9987
+Barra da Lagoa|b|4398|-27579|-48431|5691
+Barra do Rio|b|4436|-26888|-48675|6915
+Barracão|b|3247|-22824|-42959|3967
+Barra do Imbuí|b|3260|-22403|-42978|7132
+Barra do Jucu|b|3173|-20426|-40327|4188
+Barra do Itaípe|b|1990|-14776|-39058|4048
+Cidade da Barra|b|3173|-20436|-40339|2491
+Barragem|b|4528|-27242|-49675|4632
+Barra do Sambaqui|b|4398|-27484|-48521|1855
+Barra do Rio Molha|b|4444|-26508|-49094|2629
+Barra Velha|b|3499|-23825|-45369|4586
+Barra do Saí|b|4439|-26029|-48616|4496
+Barra Alegre|b|2600|-19436|-42594|2035
+Barra Nova|b|3255|-22929|-42562|2629
+Barra do Trombudo|b|4528|-27253|-49690|2720
+Barra do Sahy|b|3833|-23763|-45688|2364
+Barra do Una|b|3833|-23740|-45749|2258
+Barra do Sahy|b|3105|-19882|-40091|2081
+Barracão|b|4406|-26998|-48893|2154
+Barra Limpa|b|108|-7261|-64791|2513
+Barra de Gramame|b|1337|-7221|-34814|802
+Barra Nova|b|934|-3693|-38673|930
+Barra da Lagoa|b|3888|-23447|-45072|1312
+Nova Barra|b|3108|-18769|-40906|1633
+Barra do Itapocu|b|4328|-26569|-48677|1511
+Barracão|b|4648|-29161|-51476|1104
+Barracão|b|4419|-28765|-49288|1387
+Barranca|b|4329|-28927|-49491|1027
+Barra do Forqueta|b|4626|-29412|-51965|1570
+Barra do Riacho|b|3105|-19842|-40086|898
+Barra|b|5058|-29981|-50125|925
+Barra do Jacaré|b|4747|-29220|-51883|1241
+Barranceira|b|4452|-28423|-48804|934
+Barra do Furado|b|3236|-22098|-41142|1014
+Barra de Ibiraquera|b|4422|-28164|-48660|600
+Barragem|b|923|-7068|-40379|681
+Barra Seca (Praias Vermelha e Alto)|b|3888|-23415|-45037|380
+Barracão|b|4477|-28664|-49225|665
+Barra Itoupava|b|4528|-27193|-49621|327
+Barra do Rio Novo|b|4485|-28352|-49309|485
+Barra Grande|b|3478|-24008|-46317|134
+Barra do Guaporé|b|4747|-29167|-51889|218
+Barra Mar|b|1655|-9824|-35880|256
+Barra Grande|b|4535|-26968|-49999|253
+Barra|b|1051|-4056|-40853|96
+Barra Seca|b|4454|-27211|-49752|165
+Barra Funda|d|3829|-23525|-46667
+Barra Nova|d|3164|-18742|-39749
+Barranco Alto|d|2259|-21184|-45962
+Barra de São Pedro|d|1578|-7855|-40340
+Barra Nova|d|1062|-5548|-40070
+Barra do Farias|d|1492|-8136|-36306
+Barra de São João|d|3195|-22536|-41992
+Barra Seca|d|3245|-21301|-40967
+Barra do Itapemirim|d|3141|-21008|-40807
+Barra do Brejo|d|1487|-9149|-36593
+Barra do Ingá|d|894|-6212|-39534
+Barra do Sirinhaém|d|1625|-8612|-35053
+Barra Nova|d|1862|-14970|-40556
+Barra Bonita|d|4182|-24715|-52039
+Barra Grande|d|1698|-8985|-35195
+Barracas|d|1763|-10418|-37045
+Barra Feliz|d|2907|-19963|-43460
+Barra Seca|d|3135|-18982|-39993
+Barra da Parateca|d|1915|-13934|-43628
+Barra Alegre|d|3184|-22236|-42297
+Barra Nova|d|1043|-4192|-38783
+Barra do Ariranha|d|2700|-18667|-41099
+Barra do Mamanguape|d|1405|-6778|-34924
+Barracão|d|4485|-28279|-49308
+Barra do Chata|d|1468|-8500|-35926
+Barra do Jardim|d|1468|-8405|-36001
+Barra do Cuieté|d|2446|-19072|-41529
+Barra do Riachão|d|1616|-8495|-35894
+Barracas|d|2136|-11079|-40078
+Barra|d|950|-4430|-37779
+Barra do Sotero|d|942|-4340|-40948
+Barrânia|d|3365|-21541|-46514
+Barra|d|1002|-5704|-39155
+Barra Grande|d|4185|-25741|-53683
+Barra Santa Salete|d|4113|-24479|-51792
+Barra|d|895|-6596|-40320
+Barra Grande|d|4070|-25974|-52919
+Barra Grande|d|4396|-26774|-52190
+Barra São João|d|4345|-26774|-49431
+Barra Curta Baixa|d|4719|-27689|-53063
+Barra Dourada|d|3631|-20809|-49617
+Barra de Camaratuba|d|1358|-6593|-34969
+Barra da Figueira|d|2849|-19600|-41557
+Barra do Salinas|d|2457|-16615|-42308
+Barra de Delfim Moreira|d|2477|-22378|-45260
+Barra do Ouro|d|4847|-29581|-50281
+Barragem do Itú|d|4846|-29203|-55479
+Barra de Alegria|d|2592|-15501|-42058
+Barra da Prata|d|4599|-26707|-49836
+Barra Clara|d|4322|-27519|-49119
+Barra Fria|d|4395|-27270|-51541
+Barra Grande de Mesquita|d|2725|-19294|-42659
+Barragem|n|3829|-23873|-46652
+Barra do Cauípe|p|934|-3593|-38781
+Barracão dos Mendes|p|3223|-22283|-42680
+Barra das Caraíbas|p|653|-5366|-42994
+Barra Avenida|p|2039|-14030|-39905
+Barragem de Pedras|p|2039|-13869|-40227
+Barranco de São Benedito|q|111|-3122|-60012
+Barragem|p|501|-4921|-43143
+Barragem Goitá|p|1620|-7973|-35112
+Barraca do Açude|p|469|-4226|-45020
+Barra|p|967|-6307|-39291
+Barra do Tigre|p|4379|-27287|-51868
+Barradiço|p|612|-3701|-45369
+Barra Velha|p|4329|-28883|-49299
+Barra da Cruz|p|1916|-9626|-41562
+Barra da Onça|p|1628|-7843|-35711
+Comunidade Barra de São Manoel|p|114|-7341|-58153
+Barra do Rio|p|966|-6274|-38779
+Barragem do Goitá|p|1585|-7968|-35118
+Barra da Sucatinga|p|918|-4224|-38043
+Barra de Anta|p|1440|-7160|-35225
+Sítio Barra|p|1051|-4053|-40846
+Barra do Sana|p|3195|-22369|-42208
+Barra|p|3775|-23635|-47682
+Barra da Ingazeira|p|971|-4273|-40796
+Barra do Coité|p|972|-4574|-40756
+Barra do Assu|n|3191|-21917|-40987
+Barra do Pirapetinga|p|3185|-21090|-41743
+Barra Formosa|p|1546|-8977|-37394
+Barra de Cima|p|1419|-6439|-37394
+Barra do Galego|p|483|-3641|-45831
+Barra|p|1899|-9517|-43242
+Barra Verde|p|697|-9233|-44457
+Barra Nova|p|488|-3953|-42789
+Barra de Cunhaú|p|1099|-6316|-35045
+Barra Grande|p|466|-5125|-45943
+Barra do Furado|p|1907|-15255|-41339
+Barraca do Cedro|p|457|-3966|-46182
+Barra do Rio Claro|n|3066|-19094|-47862
+Barra do Riachão|p|1468|-8495|-35895
+Barra da Onça|p|615|-3370|-42721
+Barra do Itariri|p|1931|-11952|-37615
+Barra do Jacuípe|n|1897|-12686|-38124
+Barra do Pojuca|n|1897|-12592|-38052
+Barra do Riacho|p|2149|-11939|-44877
+Barra de Serinhaém|p|2030|-13843|-39008
+Barra dos Ricardos|p|1038|-5896|-40818
+Barra do Itiúba|p|1730|-10212|-36771
+Barragem|p|2113|-10948|-41066
+Barra das Melancias|p|1467|-8670|-41057
+Barra Nova|p|1970|-16678|-39678
+Sítio Barra de João Leite|p|1259|-7462|-35824
+Nova Barra de Santana|p|1141|-6157|-37104
+Barra Nova|p|979|-4602|-38923
+Barra de São Francisco|p|3194|-21967|-42690
+Barra do Sitiá|p|912|-5178|-38685
+Barra do Caxitoré|p|1063|-3817|-39573
+Barra|p|1339|-7067|-36646
+Barra do Mundo Novo|p|2093|-11867|-40515
+Barrajado|p|1848|-11686|-38126
+Barra|p|2084|-10749|-40839
+Barra do Paraguaçu|p|2161|-12844|-38793
+Barragem|p|546|-5062|-44668
+Barracas|p|2233|-11623|-40186
+Barra da Onça|p|3528|-23797|-49528
+Barra do Triunfo|p|3137|-19697|-40501
+Barra Verde|p|895|-6420|-40134
+Barracão|p|3065|-19690|-42098
+Barra da Grota|n|322|-7210|-48298
+Barra Velha|i|2137|-16862|-39150
+Barra da Tapera|p|1727|-9224|-37208
+Barra do Peixinho|p|2208|-12359|-44273
+Barra|p|2059|-14481|-42484
+Barra do Geraldo|p|1173|-6457|-35617
+Barracão de Madeira|p|530|-3433|-45985
+Barra|p|1832|-13504|-42073
+Barra de Cima|p|1832|-13521|-42070
+Barra dos Passos|p|3261|-22098|-42207
+Barra do Engano|p|2085|-14266|-40617
+Condomínio da Barra|n|3077|-21603|-45386
+Barra do Juá|p|1459|-6515|-38539
+Barra|p|1123|-4953|-37150
+Barra de Jequiá|p|1690|-10044|-36032
+Barraquinha|p|552|-4644|-44952
+Vila da Barragem – Sanchuri|n|5079|-29542|-56811
+Barra Nova|p|2234|-11586|-40252
+Barra de São Pedro|p|1221|-6444|-37385
+Barra do Luis Pereira|p|2451|-18953|-44126
+Barra de Ararapira|p|4047|-25291|-48096
+Barra do Superaguí|p|4047|-25457|-48246
+Barra do Brejo|p|695|-4324|-42108
+Barra Seca|n|3888|-23415|-45050
+Barra Grande|n|3318|-23049|-49041
+Barra|p|2596|-19435|-44396
+Barra|p|1986|-11689|-39156
+Barra Grande|p|3913|-24683|-48965
+Barra do Pacuí|p|2578|-16762|-45001
+Barra do Ipanema|p|1658|-9878|-37245
+Barra de Aroeiras|p|1247|-7701|-36063
+Barra Bonita|p|4144|-25826|-53185
+Barra Alegre|p|3755|-23873|-49557
+Barra Velha|n|931|-4077|-38180
+Barra dos Coqueiros|n|931|-4109|-38203
+Barra de Santana|p|674|-8584|-43999
+Barra das Caraíbas|p|2900|-16307|-42275
+Praia Barra do Una|n|3690|-24440|-47070
+Barra de Pindaibal|q|2642|-15493|-45156
+Comunidade Barra de São Manuel|i|114|-7341|-58154
+Barragem Amorim|q|541|-3516|-44241
+Barraquinha / Santa Cruz|i|112|-6245|-61969
+Barra de Aroeira|q|1860|-11510|-43303
+Barragem Leste|n|1675|-9368|-38190
+Barrados|n|3377|-22734|-45643
+Barra do Brumado|q|2060|-13656|-41845
+Barra do Rio Possmoser|n|3159|-20063|-40800
+Barra Grande|n|2237|-13044|-38687
+Barra do Gil|n|2237|-12994|-38637
+Barra do Pote|n|2237|-13011|-38649
+Barragem do Bezerro|n|774|-4765|-42613
+Barranquilha|i|9|-11333|-65290
+Barra Nova|q|1609|-8884|-39915
+Barra do Jacaré|q|1609|-8706|-39705
+Barra do Jardim|q|2377|-17508|-42573
+Sítio Barra|q|1520|-8006|-37622
+Barraca|q|657|-1866|-45308
+Barra do Assu|n|3248|-21899|-40990
+Barra Empueira|q|2197|-13282|-43451
+Barra 2|q|2088|-11464|-41179
+Barra|q|2088|-11544|-41165
+Barra I|q|2088|-11551|-41165
+Barra do Juá|i|1528|-8453|-38074
+Barra do Parateca|q|1915|-13934|-43629
+Barra do Ribeira|n|3498|-24649|-47384
+Barra do Gavião|i|5267|-14038|-53846
+Barra do Azeite|n|3371|-24788|-48176
+Barradas|q|570|-3452|-45152
+Barra Mansa|n|3563|-23959|-47133
+Barra Grande|n|2076|-13891|-38947
+Barra de Guaporé|n|4747|-29167|-51890
+Barranco Alto|i|0|-12047|-62544
+Barra Cega|q|3032|-18470|-43522
+Barra de Caravelas|n|1913|-17734|-39190
+Barra|q|2114|-14236|-43166
+Barra do Longá|n|703|-3151|-41927
+Barragem|n|1016|-6246|-38924
+Barracas|q|643|-2875|-44799
+Barracas 2|q|643|-2862|-44802
+Barrados|q|1650|-9248|-37907
+Barra do Rio Verde|i|363|-12392|-50146
+Barracão Queimado|i|5215|-13469|-59768
+Barranco Vermelho|i|5200|-11430|-58317
+Barra do Eme|i|2876|-19230|-41308
+Barra do Caburé 2|q|562|-3558|-43279
+Barra do Caburé|q|562|-3555|-43286
+Loteamento Barra do Abiaí|n|1388|-7412|-34810
+Fazenda da Barra|n|3404|-22832|-48101
+Barra Juazeiro|q|1002|-5686|-39123
+Barra da Buritirana|q|573|-3303|-43832
+Barra Santo Antônio|q|2903|-18778|-43114
+Barra de Santo Antônio|q|2903|-18760|-43109
+Barra de Santo Antônio 3|q|2903|-18787|-43129
+Barra do Camaragibe|n|1720|-9310|-35413
+Barra do Mangaraí|q|3158|-20156|-40457
+Barra|q|2155|-13491|-41860
+Barra do Brumado|q|2155|-13496|-41863
+Barra Bananal Riacho das Pedras|q|2155|-13583|-41807
+Barra do Sumaré 1|i|2972|-14827|-44299
+Barra do Sumaré 2|i|2972|-14843|-44297
+Barra do Silva|i|1507|-8444|-38841
+Barra dos Carvalho|n|2099|-13659|-38976
+Barra Preta|n|4085|-24163|-51625
+Barra do Mandassaia|n|4522|-26753|-52662
+Barra|q|1847|-10618|-40272
+Barragem Rio Bonito|n|4527|-26616|-49433
+Barragem do Pinhal|n|4527|-26592|-49335
+Nova Barra do Tarrachil|n|1922|-8824|-38982
+Barranca|q|4503|-28360|-48916
+Barranca 2|q|4503|-28358|-48921
+Barraco Alto|i|5224|-11552|-53532
+Barra Setubal|q|3013|-17678|-42163
+Barra do Ribeirão|q|2312|-16925|-42447
+Barra Capivari|q|2312|-16950|-42457
+Barra das Queimadas|q|742|-9042|-41913
+Bairro da Barra|n|3616|-22722|-46692
+Barra Grande|n|707|-2913|-41407
+Barra do Capão|q|2274|-17665|-42339
+Barra do Meia Ponte|n|5367|-18540|-49580
+Barra de Catolés|q|1827|-13376|-41642
+Barra do Cedro|n|4471|-28850|-49527
+Barra|i|370|-8467|-47705
+Barra Juá|q|694|-8145|-40795
+Barra do Dollmann|i|4448|-26888|-49675
+Barragem (Plipatol)|i|4448|-26896|-49679
+Barra de Oitis|q|1317|-7391|-38305
+Barra de Santo Antônio|n|2629|-19343|-41035
+Barraguem|q|2646|-17169|-42229
+Barra do Mourão|n|4204|-23709|-52111
+Barra do Aroeira|q|395|-10101|-47614
+Barra do Aroeira|q|377|-10300|-47571
+Barra do Dia|i|384|-6025|-47452
+Barra de Sambaqui|o|4398|-27469|-48524
+Barra 2|n|5397|-18428|-48094
+Barra da Aroeira|q|429|-10280|-47713
+Barra Azul|a|1489|-8552|-35702
+Barra de Jangada|a|1489|-8451|-35559
+Barra do Sucuriú|l|5180|-20673|-51760
+Barra Dois ou Jardim Refúgio|n|4076|-23637|-52260
+Fazenda Barra Verde|a|1546|-8969|-37294
+Barra do Camaragibe|l|1205|-5802|-35450
+Barra do Feijão|a|1059|-5416|-38095
+Barra do Gramame|a|1303|-7247|-34832
+Barra Seca|i|4647|-27459|-52654
+Barra de Carapotos|o|1509|-8014|-35926
+Barra Grande|o|3334|-22135|-49103
+Barra de Pojuca|o|1897|-12561|-38061
+Barra do Bonifácio|l|1716|-9452|-36537
+Barra do Sana|o|3211|-22415|-42202
+Vila da Barragem|a|1561|-7875|-35341
+Barraca da Farinha|a|180|-1837|-46524
+Barraquinha da Linha|a|577|-3937|-45067
+Chácaras da Barra|o|2490|-20095|-44886
+Barra Verde|a|1873|-12749|-40814
+Barra do Piranjí|u|1579|-8665|-35618
+Barra do Sambito|a|672|-5603|-42174
+Barraca|o|653|-5168|-43010
+Barragem da Pedra|o|2039|-13866|-40231
+Barra da Ininga|o|501|-4859|-42905
+Barra de Jangada|a|1517|-8449|-35559
+Barra do Córrego|o|978|-3154|-39528
+Barra Nova|o|3928|-23640|-51470
+Barra Nova 2|o|3164|-18886|-39752
+Barra Nova 3|o|3164|-18888|-39750
+Barra Nova 4|o|3164|-18853|-39755
+Barra Nova do Sul|o|3164|-18981|-39741
+Barra Seca|o|3164|-18847|-40226
+Barra Seca 2|o|3164|-18850|-40338
+Barragem Tapacurá 1|o|1620|-8036|-35154
+Barragem Tapacurá 2|o|1620|-8036|-35156
+Barra do Saco|o|508|-4494|-43945
+Comunidade Barragem da Corsan|o|4753|-27677|-52242
+Barra do divisório|o|2750|-21140|-42420
+Barragem|o|1784|-10956|-37672
+Barragem Benfica|o|2626|-20160|-44522
+Barranco do Mundo|a|410|-10215|-49781
+Barra II|o|967|-6305|-39296
+Barra III|o|967|-6304|-39300
+Bairro da Barra|o|3523|-24077|-48709
+Barra Bonita|o|4379|-27266|-51911
+Barragem Mesa de Pedra|l|885|-6195|-41998
+Barra Grande|o|2201|-11742|-38979
+Barra do Vento|o|2201|-11632|-39060
+Barra d'Água|o|940|-5350|-40829
+Barra d'Água dos Inácios|o|940|-5339|-40831
+Barra do Rio|o|940|-5056|-40757
+Barra do Simião|o|940|-5309|-40825
+Barra dos Bonfins|o|940|-5298|-40831
+Barra Mansa|o|3056|-21654|-45045
+Barragem|o|1916|-9302|-41612
+Barra|o|1900|-10436|-41155
+Lagoa da Barra|o|1900|-10426|-41164
+Barra Alegre|o|3609|-21571|-47017
+Sítio Barra da Onça 1|o|1628|-7847|-35719
+Sítio Barra da Onça 2|o|1628|-7836|-35714
+Barra do Mandim|o|2642|-15530|-44777
+Barra do Catolé|o|1289|-6844|-38461
+Barra do Tanque|o|1953|-10368|-38905
+Barra do Tanque I|o|1953|-10368|-38905
+Barra do Tanque II|o|1953|-10355|-38912
+Barra do Rio II|o|966|-6275|-38775
+Sítio Barra|o|1074|-3578|-41109
+Barra do Atola|o|1065|-3244|-39378
+Barraca Cercada|o|613|-4013|-45585
+Barraca da Anta|o|613|-4613|-46097
+Barra do Sairi|o|954|-3251|-40842
+Barra do Sairi III|o|954|-3260|-40855
+Barra Grande|o|3721|-21820|-47531
+Barra de Antas|o|1440|-7158|-35220
+Barra Nova|o|1494|-8525|-37139
+Sítio Barra do Pico|o|1494|-8552|-37184
+Barra Nova|o|920|-5126|-39679
+Barra Nova I|o|920|-5121|-39673
+Barra dos Moreiras|o|920|-5203|-39909
+Barra dos Moreiras I|o|920|-5200|-39907
+Barragem de Tabocas|o|1492|-8022|-36144
+Barra Mansa|a|418|-8695|-47094
+Barra do João Gomes|o|1735|-9417|-37228
+Barra do Tigre|o|1735|-9337|-37217
+Distrito Barra de São Francisco|o|3108|-18780|-40837
+Barra da Sussuanha|o|958|-4176|-40854
+Barra da Sussuanha I|o|958|-4176|-40842
+Barra da Sussuanha II|o|958|-4164|-40849
+Barra Verde|o|1795|-10244|-37564
+Barra das Almas|o|1795|-10278|-37443
+Assentamento Barra Nova|o|1470|-9181|-36954
+Barra de Baixo|o|2064|-12936|-42934
+Barra de Cima|o|2064|-13021|-42915
+Barra do Canto|o|2064|-13220|-42681
+Barra do Desterro|o|2064|-13089|-42875
+Barra|o|971|-4248|-40717
+Barra|l|1019|-4207|-38863
+Sítio Barra|o|1027|-5410|-39695
+Barra do Ipê|o|2377|-17710|-42340
+Barra São José|o|2905|-16307|-42298
+Povoado Barraquinha|o|666|-3211|-45590
+Barra do Colégio|o|3246|-21657|-41678
+Barra do Bom Jardim|o|3465|-20192|-48350
+Povoado Barra|o|637|-4076|-44621
+Barra do Mucambo|o|808|-6784|-42107
+Barra do Jacaré|o|3248|-21870|-41144
+Barra do Lino|o|972|-4540|-40931
+Barra da Empueira|o|2197|-13286|-43453
+Barra do Honorio|o|1944|-8644|-39576
+Barra|o|1991|-11920|-38382
+Barra 1|o|2088|-11473|-41190
+Comunidade Barramansa|o|87|-3919|-58794
+Barra da Tapera|o|1546|-9215|-37206
+Barra do Sítio|o|660|-3125|-43095
+Barra do Sítio I|o|660|-3142|-43107
+Barra de Cima 1|o|1419|-6442|-37399
+Barra de Cima 2|o|1419|-6439|-37402
+Barra de Cima 3|o|1419|-6436|-37402
+Barraca Comprida|o|483|-3534|-45722
+Barraca Lavada|o|483|-3505|-45683
+Barra Mansa|o|2561|-18894|-43001
+Barra da Ininga|o|564|-5512|-43024
+Barra da Piaba|o|1698|-8961|-35298
+Barra de Santa Rita|o|3971|-25299|-49411
+Barra|o|582|-5596|-43594
+Barra da Juçara|o|582|-5595|-43585
+Sítio Barra da Pendência|o|991|-6619|-38927
+Sítio Barracão|o|991|-6778|-39025
+Barra|o|664|-3540|-44894
+Barra Seca Velho|o|3135|-18945|-40131
+Barra do Breto|o|2117|-12545|-42967
+Barra do Rio de Janeiro|o|3057|-17942|-45128
+Barra do São Francisco|o|3057|-18033|-45178
+Barraca dos Negros|o|1804|-9881|-37575
+Barra|o|1014|-5618|-40833
+Barra I|o|1014|-5615|-40836
+Barra do Riacho Seco|o|1014|-5491|-40685
+Barra do Rio dos Bugres|o|4440|-27518|-49505
+Barra Longa|o|2751|-19791|-41348
+Barra Mansa|o|2751|-20017|-41492
+Barra Grande|o|3126|-20283|-41558
+Barragem|o|2143|-10983|-39667
+Barra da Conceição|o|1840|-14645|-41186
+Barra|o|2980|-21514|-42955
+Barra da Lagoa|o|1907|-15520|-41125
+Barranco|o|5000|-31864|-51922
+Barra|o|2242|-13687|-39489
+Barra do Areal|o|2242|-13680|-39587
+Barra Velha|o|280|-720|-48492
+Barra do Convento|o|1060|-4813|-40405
+Barra Azul|o|2106|-11412|-38494
+Barraginha|o|2397|-20227|-44744
+Barra do Riacho do Peixe|o|1468|-8386|-35965
+Bairro da Barra|o|3291|-23514|-48476
+Barra da Campineira|o|615|-3429|-43054
+Barra|o|1931|-11956|-37617
+Sítio Barra|o|1931|-11944|-37612
+Sítio Barra|o|1751|-9432|-36373
+Barra da Uruba|o|1693|-9806|-36438
+Barra das Canoas|o|1749|-9893|-37010
+Sítio Barracas|o|1749|-9956|-36917
+Barracão|o|2595|-19584|-42113
+Barra|o|2110|-11319|-38314
+Bairro da Barra|o|3417|-23193|-44943
+Barragem|o|1805|-10741|-38199
+Condomínio Barra do Rio Pintado|o|5542|-13550|-50247
+Barra|o|2124|-12958|-42065
+Sítio Barragem do Mel|o|1527|-8035|-38027
+Barra do Riacho|o|2114|-14360|-43281
+Barra dos Doninha|o|1038|-5784|-40710
+Barra dos Nogueiras|o|1038|-5890|-40816
+Barra Salgada|o|1753|-10195|-37110
+Fazenda Barra do Tietê|o|3392|-20673|-51524
+Barra de Simonésia|o|3037|-20139|-41998
+Sítio Barra do Quanduz|o|1616|-8540|-35858
+Barra Mansa|o|4288|-24670|-50767
+Barra|o|1016|-6164|-38931
+Barragem|o|2127|-10790|-40384
+Sítio Barra|o|1430|-7034|-38517
+Barra da Areia|o|474|-6698|-42953
+Barra|o|584|-6683|-44323
+Barra do Rio Fundo|o|3142|-20411|-40744
+Barra da Luiz Alves|o|4420|-26875|-48782
+Barra da Areia|o|620|-3321|-43663
+Barra|o|1604|-8398|-36514
+Barra Funda|o|3603|-24340|-47438
+Barra|o|2029|-13848|-41312
+Fazenda Barra 2|o|2037|-13137|-38823
+Barra de São Francisco|o|3254|-21923|-42699
+Barra do Santo Antônio|o|979|-4563|-38979
+Barra dos Frazões|o|979|-4665|-38973
+Barra dos Frazões I|o|979|-4663|-38965
+Barra do Sotero I|o|942|-4358|-40954
+Fazenda Barra Nova|o|1697|-9577|-37116
+Barra da Muquila|o|675|-6218|-42896
+Distrito da Barra|o|1339|-7061|-36651
+Barra Nova|o|2785|-17065|-41439
+Barra Nova II|o|2785|-17076|-41433
+Barra da Faustina|o|1032|-5794|-39507
+Barra do Serrote|o|1032|-5819|-39502
+Barra do Serrote I|o|1032|-5819|-39504
+Povoado Barracão|o|523|-5673|-43932
+Barra de Bravas|o|929|-6587|-39479
+Barra do Felipe I|o|929|-6637|-39690
+Barra do Felipe II|o|929|-6635|-39684
+Barra do Felipe III|o|929|-6630|-39677
+Barra do Felipe IV|o|929|-6629|-39675
+Barra do Felipe V|o|929|-6628|-39672
+Barra do Braço|o|3562|-24133|-47591
+Barra Grande|o|3443|-23491|-49555
+Barra Mansa|o|3443|-23417|-49462
+Barra Seca|o|3443|-23431|-49528
+Sítio Barra|o|1253|-6913|-35370
+Barra|o|2847|-21808|-46030
+Barra|o|2191|-11745|-38533
+Barragem|o|2361|-21922|-45450
+Barra do Soldado|o|3546|-24725|-48045
+Sítio Barra|o|1000|-3526|-40431
+Barra do Cedro|o|2007|-14290|-39898
+Barra Bonita|o|3984|-24851|-49295
+Barra das Estrelas|o|3984|-24961|-49301
+Barra do Cansanção|o|2979|-18384|-42734
+Barra do Roque|o|761|-6629|-41804
+Barracão|o|546|-4907|-44711
+Barraca Queimada|o|550|-4097|-44922
+Barra Nova|o|1791|-10093|-37636
+Sítio Barra|o|1002|-5700|-39162
+Barra|o|2710|-19278|-45234
+Sítio Barra da Cachoeira|o|1572|-8111|-38800
+Barra|o|2703|-22374|-45258
+Barra do Moxotó|o|1555|-9313|-38230
+Barra do Mel|o|1071|-3357|-40528
+Barra do Feijão|o|898|-5426|-38104
+Barracas|o|4061|-25026|-50616
+Barra Aberta|o|2264|-21203|-46124
+Barra do Macuco|o|2903|-18702|-43205
+Barra Nova|o|3500|-24864|-47718
+Bairro Barra Grande|o|3528|-23587|-49442
+Barra de Camaragibe|o|1720|-9291|-35414
+Barra do Corretne|o|2628|-16423|-41860
+Barra Bonita|o|4255|-25704|-50402
+Sítio Barra I|o|1046|-6570|-39883
+Barra de Brejões|o|1880|-13103|-39764
+Barra Nova|o|901|-4006|-39365
+Barra da Liberdade|o|3143|-19512|-40503
+Barra do Braço|o|3430|-24687|-48385
+Barra Mansa|o|2883|-20042|-42709
+Barra do Quilombo|o|2894|-18152|-43126
+Barra da Talhada|o|1745|-9404|-37449
+Barra|o|2099|-13682|-39393
+Barra|o|2349|-22340|-45846
+Barra do Bernardo|o|1947|-13887|-41707
+Barra do Paulo|o|1947|-13765|-41788
+Barrancão|o|1947|-13832|-41731
+Barracão|o|2875|-20914|-44187
+Barra de Novo Brasil|o|3123|-19150|-40486
+Barra|o|1846|-12485|-39124
+Barra Nova|o|1960|-14779|-39742
+Barra Funda|o|2586|-19899|-44683
+Barragem|o|4692|-29669|-51396
+Assentamento Barra|o|716|-4673|-41804
+Barra Nova|o|1731|-9277|-36392
+Barra do Penom|o|1600|-8294|-35644
+Barra Bonita|o|4292|-25507|-53294
+Barra do Cardoso|o|2853|-16862|-41472
+Barra do Contrato|o|798|-9651|-44836
+Fazenda Barra|o|1832|-13485|-42089
+Barra Mansa|o|2816|-22298|-45505
+Fazenda da Barra|o|4240|-22963|-50569
+Barra de Timbó 1|o|1481|-8601|-35823
+Barra de Timbó 2|o|1481|-8594|-35823
+Barra de Timbó 3|o|1481|-8598|-35829
+Barras dos Passos|o|3261|-22093|-42207
+Barracamento|o|2188|-13079|-39450
+Barra do Buriti|o|2817|-15608|-44319
+Barra do Silvestre|o|718|-9311|-43267
+Barra do Itabira|o|2605|-18633|-41262
+Barracão|o|2770|-17392|-41225
+Barra do Juá 1|o|1459|-6517|-38529
+Barra|o|1341|-7327|-35228
+Barra do Sertão|o|3098|-18909|-40784
+Barra Bonita|o|3588|-22978|-49290
+Barraca|o|692|-5355|-42539
+Barragem de Guatambu|o|4414|-27117|-52766
+Barraca|o|2531|-19333|-43071
+Barra dos Ramos|o|1342|-7520|-37812
+Sítio Barra dos Costas|o|1342|-7493|-37808
+Barra do São Domingos|o|2929|-19945|-41820
+Barra|o|944|-5936|-39282
+Barra II|o|944|-5936|-39275
+Barra III|o|944|-5939|-39274
+Barra do Sabiá|o|3161|-19066|-40533
+Barra do Cristal|o|2711|-20279|-41780
+Barracão|o|835|-9418|-44604
+Barra|o|2933|-22082|-46343
+Barra Mansa|o|4291|-23687|-49932
+Barra de Lagoinha|o|2644|-16042|-44283
+Barra de João Leite|o|1324|-7462|-35825
+Barra do Vieira|o|1315|-7302|-37132
+Barra do Vieira 2|o|1315|-7309|-37138
+Barra do Jequitibá|o|2874|-20212|-41959
+Barra Grande|o|2428|-18238|-42822
+Barracão|o|1949|-12916|-39531
+Barra|o|1904|-11983|-39277
+Barra do Sapé|o|2274|-17718|-42303
+Barra dos Targinos|o|1454|-6516|-35526
+Barra do Santo Antônio|o|2597|-18704|-44228
+Barra|o|2048|-13633|-41547
+Barra das Canoas|o|2451|-19008|-44139
+Fazenda Barra da Canoa|o|1707|-9629|-37308
+Barra Grande|o|4614|-27184|-53116
+Barra Mansa|o|3629|-23352|-45206
+Barra da Limeira|o|2013|-13705|-39667
+Barra das Tabocas|o|2013|-13714|-39679
+Barra do Jundiá|o|4471|-28914|-49536
+Barra|o|1310|-6888|-35502
+Barra do Olho da Água|o|670|-6989|-40882
+Assentamento Barra do Rio|o|795|-4697|-41531
+Barra Mansa|o|3598|-21240|-49568
+Barra|o|810|-7481|-40925
+Barra das Furnas|o|2593|-18986|-47989
+Barra de Areia|o|2592|-15532|-42305
+Barra de Umburana|o|1266|-7554|-36243
+Barraca|o|2015|-12325|-37990
+Sítio Barra|o|959|-4265|-38976
+Barra do Teixeira|o|4307|-24729|-49402
+Barra dos Melos|o|4307|-24697|-49553
+Barragem do Ibicuí|o|4816|-29560|-53834
+Assentamento Barra das Queimadas|o|766|-7862|-41033
+Barra|o|1277|-7165|-38069
+Barra do Figueiredo|o|1053|-5382|-38300
+Barra do Carmo|o|3300|-20130|-47892
+Barra Alegre|o|2975|-18748|-41205
+Sítio Barra|o|1627|-7595|-37626
+Barra do Gentio|o|2732|-20348|-44029
+Barra|o|2503|-20948|-43199
+Barra do Palmital|o|2556|-18913|-42552
+Barra Grande|o|3608|-20660|-49502
+Barra da Almecega|o|751|-6613|-42723
+Barra do Buricá|o|4744|-27451|-54287
+Barra do Tamboril|o|3030|-15979|-42754
+Barra Grande|o|3709|-21019|-49868
+Barra da Alegria|o|2741|-16913|-41260
+Barra|o|1260|-7067|-36668
+Barra de Serra Negra|o|2338|-19010|-42766
+Barra Grande|o|1712|-10092|-36761
+Barras|o|856|-6790|-41356
+Barranco Alto|o|2986|-22362|-45548
+Barra do Bonito|o|2653|-19176|-42737
+Barra da Mesa|o|2374|-18488|-42639
+Barra do Cabaçal|o|2374|-18471|-42644
+Barra Mansa|o|2267|-19446|-41654
+Sítio Barra de Piabas|o|1390|-6391|-38525
+Barra do Rio|o|2915|-16586|-45135
+Barra do Frei|o|2544|-18171|-42752
+Barragem|o|5054|-28543|-52563
+Barra dos Marins|o|2709|-22451|-45137
+Barra Bonita|o|4759|-27288|-54066
+Barra|o|863|-7499|-42544
+Barra Funda|o|4893|-27507|-54563
+Barra Mansa|o|3021|-18881|-43000
+Barra|o|2777|-19776|-44770
+Barra 1|o|5397|-18428|-48079
+Barra Alegre|o|2990|-20031|-41757
+Barra do Arroio Bonito|o|4311|-27615|-51127
+Barragem Nicolau|o|4874|-28486|-52477
+Barra dos Menezes|o|2948|-19235|-43229
+Barranópolis|o|439|-12176|-48886

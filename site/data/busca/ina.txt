@@ -1,0 +1,61 @@
+Inamar|b|3419|-23717|-46611|20249
+Iná|b|4261|-25508|-49163|17565
+Inácio Barbosa|b|1754|-10954|-37072|13755
+Jardim Santo Inácio|b|2162|-12929|-38462|6512
+Santo Inácio|b|4005|-25427|-49326|6781
+Santo Inácio|b|4969|-29701|-52425|5813
+Santo Inácio|b|4763|-29857|-51143|6683
+Santo Inácio|b|1495|-8288|-35024|4582
+Santo Inácio|b|5079|-29766|-57048|2953
+Vila da Inabi|b|1501|-8016|-34970|2059
+Santo Inácio|b|1798|-10918|-37161|1092
+Santo Inácio|b|4779|-27353|-53389|1661
+Santo Inácio|b|4964|-29436|-51512|449
+Santa Inácia|b|3263|-22175|-43719|169
+Santo Inácio|d|4654|-28514|-50168
+Santo Inácio|d|1964|-11111|-42721
+Inanú|p|264|-2298|-55335
+Inambucuir|p|174|-998|-46773
+Jardim Inápolis|i|5122|-20483|-54734
+Santo Inácio|p|476|-2580|-42750
+Lagoa do Inácio|p|2040|-10291|-38422
+Inácio|p|2133|-14627|-40516
+Residencial Inaê|n|3285|-22698|-47383
+Lagoa do Inácio|p|1066|-3445|-39432
+Inaxá|q|182|-2267|-49572
+Sítio Inácio Rodrigues da Cunha|n|3587|-23373|-46663
+Inazar|i|475|-5745|-45334
+Inajá|i|234|-1003|-57518
+Inataarona|i|231|-4640|-49777
+Inambu|i|125|1081|-69311
+Santo Inácio|q|662|-3208|-45003
+Inaxyganga|i|209|-4882|-50060
+Inácios|p|2818|-19143|-47531
+Santo Inácio|n|1740|-9297|-35564
+Bairro Santo Inácio|n|3623|-20632|-48278
+Inajá|i|466|-5014|-46082
+Inara Betel|i|466|-5053|-46127
+Santo Inácio|q|588|-3016|-45268
+Inamaty / Inamati|i|5248|-9772|-53802
+Santo Inácio|q|643|-2876|-44997
+Santo Inácio|q|453|-2390|-44583
+Nova Inajá|i|5215|-13052|-59878
+Inajatyrenda|i|505|-2515|-46294
+Santo Inácio|i|75|-3445|-68213
+Santo Inácio|q|1973|-14369|-42254
+Nova Inácia|a|190|-1866|-47901
+Santo Inácio|o|501|-4409|-42971
+Inacia|o|95|-6958|-69742
+Comunidade Santo Inácio|o|2455|-18628|-47040
+Inácio Caetano|o|2622|-20440|-45062
+Inácios|o|2796|-22587|-45772
+Inácio da Luz|o|585|-2826|-42497
+Lagoa do Inácio I|o|1066|-3448|-39429
+Lagoa do Inácio II|o|1066|-3438|-39428
+Lagoa do Inácio III|o|1066|-3435|-39429
+Inambu|o|590|-2633|-44857
+Inácios|o|2531|-19163|-43081
+Inajá|o|301|715|-50850
+Inácio|o|2886|-20868|-43551
+Inajá|o|5382|-16474|-49523
+Santo Inácio|o|2615|-19344|-43344

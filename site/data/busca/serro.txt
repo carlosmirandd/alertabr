@@ -1,0 +1,144 @@
+Serrotão|b|1293|-7230|-35941|24731
+Serrote do Urubu|b|1590|-9354|-40439|194
+Serrote|d|1052|-3529|-39149
+Serrote do Meio|d|977|-3802|-39480
+Serrolândia|d|1544|-7471|-40276
+Serrota|d|915|-7058|-38847
+Serrota|d|1056|-3184|-40453
+Vila do Serrote Pelado|p|1590|-9215|-40412
+Serrote dos Bois|p|1509|-8244|-36051
+Serrote dos Bois de Cima|p|1509|-8256|-36065
+Serrote|p|2120|-9555|-38383
+Serrote|p|967|-6321|-39186
+Serrote|p|1929|-11484|-39205
+Serrote do Padre|p|1602|-8061|-39189
+Serrote|n|3824|-23229|-45783
+Serrote|p|1618|-7778|-38878
+Serrote|p|1365|-7931|-37118
+Serrote|p|1992|-12374|-39349
+Lagoa do Serrote|p|1184|-5577|-35692
+Serrota|p|1033|-4264|-40474
+Serrolândia|p|1881|-12495|-43986
+Serrote do Cabreiro|n|903|-4632|-37835
+Serrote|i|1602|-8244|-38832
+Serrote|n|3744|-24405|-47745
+Serrote Preto|q|1494|-8521|-37190
+Sítio Serrote|q|1613|-8495|-36398
+Serrote do Gado Brabo|q|1613|-8488|-36389
+Serrote 1|q|1609|-8741|-39700
+Serrote 2|q|1609|-8746|-39698
+Serrote 3|q|1609|-8751|-39696
+Serro Azul|n|4530|-26594|-49631
+Serrote de São Bento|i|1138|-5496|-35907
+Serrote Branco|q|1624|-8021|-37515
+Serrote Comprido|i|1541|-8776|-37814
+Serrote Comprido 2|i|1541|-8775|-37798
+Serrote de Baixo|n|1015|-4427|-38510
+Serro|q|3032|-18610|-43386
+Serrota|i|1965|-9389|-38456
+Serrotinho - Pedra de Amolar|i|1572|-8121|-38721
+Fazenda Serrotinho|i|1572|-8148|-38697
+Serrotinho|q|1572|-8118|-38727
+Serrotinho|i|1507|-8282|-38833
+Fazenda Serrotinho|i|1507|-8349|-38781
+Serrote|q|1125|-5728|-35627
+Serro Doce|i|4428|-26693|-52452
+Serrote Redondo|a|1478|-8356|-36962
+Serrote dos Campos|i|1545|-8741|-38715
+Serrote do Urubu 2|o|1590|-9352|-40381
+Serrote dos Bois 2|o|1509|-8261|-36060
+Serrote dos Bois 3|o|1509|-8250|-36068
+Serrote dos Bois de Baraúna 1|o|1509|-8260|-36040
+Serrote dos Bois de Baraúna 2|o|1509|-8261|-36044
+Serrote Branco / Luiz Ferreira|a|982|-5455|-38889
+Serrote|o|1652|-9726|-36736
+Serrote Apertado|l|1492|-8030|-36398
+Serrotinho|o|978|-3548|-39410
+Serrote I|a|1214|-5904|-36832
+Serrote II|a|1214|-5909|-36851
+Serrote-Serra Branca|a|1214|-5872|-36822
+Serrote-Serra Branca II|a|1214|-5888|-36803
+Serrote Branco|o|1622|-7879|-38411
+Lagoa do Serrote|o|1039|-5002|-38765
+Serrote Branco|o|1039|-4841|-39065
+Serrote Branco I|o|1039|-4850|-39064
+Serrote das Aroeiras|a|1658|-9719|-37219
+Serrote|o|903|-4672|-37839
+Serrote|o|931|-4201|-38331
+Serrote I|o|931|-4195|-38325
+Serrote|o|1916|-9200|-40898
+Sítio Serrote|o|1602|-7996|-39187
+Serrote|o|1065|-3278|-39343
+Serrote|o|1852|-11161|-39011
+Sítio Serrote dos Bois|o|1735|-9436|-37289
+Serrote|o|899|-3427|-39997
+Serrote|o|2064|-12947|-42629
+Sítio Serrote Preto|o|1005|-5829|-39707
+Sítio Serrote Preto I|o|1005|-5826|-39709
+Sítio Serrote Preto II|o|1005|-5825|-39708
+Sítio Serrote Preto III|o|1005|-5823|-39706
+Lagoa do Serrote|o|2125|-10282|-43720
+Serrote do Japão|o|1681|-9697|-36852
+Serrote 1|o|2075|-12809|-39047
+Serrota|o|1589|-8980|-38240
+Vila do Serrote Queimado|o|1025|-6202|-40776
+Serrote|o|3565|-23125|-47901
+Serrote do Meio|o|2144|-10829|-39075
+Serrote Grande|o|1674|-9602|-36729
+Serrote do Algodão|o|1674|-9670|-36841
+Serrote do Algodão 2|o|1674|-9673|-36833
+Serrote dos Neres|o|1674|-9596|-36717
+Sítio Serrotinho|o|1674|-9583|-36729
+Lagoa do Serrote|o|1015|-4579|-38562
+Lagoa do Serrote I|o|1015|-4587|-38552
+Lagoa do Serrote II|o|1015|-4578|-38547
+Serrote de Cima|o|1015|-4405|-38522
+Serrote|o|1683|-9534|-36591
+Serrote Liso|o|1519|-8624|-35951
+Serrote Branco|o|1009|-3258|-40043
+Serrote|o|2216|-11450|-39012
+Serrote|o|1694|-9730|-36740
+Serrote dos Teles|o|1623|-7945|-39497
+Serrote Preto|o|979|-4529|-38902
+Serrote Preto I|o|979|-4530|-38883
+Serrote Preto II|o|979|-4534|-38872
+Serrote Branco|o|927|-3867|-40531
+Serrote|o|2685|-21731|-43787
+Serrotinho 1|o|1937|-10228|-37940
+Serrote Branco|o|982|-5488|-38891
+Serrote Branco II|o|982|-5488|-38893
+Serrote Branco III|o|982|-5493|-38893
+Sítio Serrote Branco|o|1339|-7067|-36530
+Sítio Serrotão|o|1339|-7054|-36655
+Serrote|o|1536|-9020|-36879
+Serrote Vermelho|o|1032|-5755|-39478
+Serrote dos Martins|o|1032|-5865|-39390
+Serrote dos Martins I|o|1032|-5862|-39387
+Serrote Apertado|o|1554|-8035|-36408
+Sítio Serrote Vermelho|o|1666|-9086|-37477
+Serrote do Vento|o|1677|-9335|-36742
+Sítio Serrote dos Flores|o|1685|-9256|-37776
+Sítio Serrotinho|o|1685|-9236|-37732
+Serrote|o|3771|-23500|-45938
+Serrote Liso 1|o|1564|-8638|-35952
+Serrote Liso 2|o|1564|-8644|-35946
+Serrote|o|3781|-23481|-45959
+Sítio Serrotinho|o|1745|-9464|-37462
+Sítio Serrote|o|970|-6809|-38707
+Sítio Serrote Grande|o|970|-6824|-38695
+Assentamento Serrote|o|962|-4665|-38796
+Serrote|o|962|-4816|-38602
+Serrote Branco|o|962|-4634|-38762
+Serrote|o|1825|-11430|-37817
+Serrotinho|o|1714|-9131|-37354
+Serrota|l|1376|-7120|-37058
+Serrote|o|1949|-12978|-39540
+Sítio Serrote|o|1061|-6659|-39734
+Sítio Serrote I|o|1061|-6655|-39725
+Serrote dos Bois|o|1368|-6949|-38273
+Serrote dos Bois 1|o|1368|-6954|-38265
+Serro|o|3015|-22573|-46264
+Serrote|o|806|-6446|-41962
+Serrote|o|1706|-9313|-36888
+Sítio Serrote Agudo|o|1251|-7599|-37044
+Serrota Vermelha|o|1397|-7025|-37176

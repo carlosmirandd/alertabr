@@ -1,0 +1,21 @@
+Cremação|b|169|-1461|-48478|28604
+Crespo|b|111|-3131|-59988|13737
+Da Creche|b|100|-7049|-71689|920
+Crescêncio|b|1051|-4032|-40865|401
+Crespo|b|4728|-31001|-52056|501
+Creporizinho|p|208|-6837|-56583
+Creguenhém|p|2220|-11032|-38718
+Comunidade Crente|p|2221|-10115|-39490
+Lagoa dos Crentes|p|594|-3843|-45185
+Vila dos Crentes|p|496|-1921|-45708
+Creporizão|n|208|-6820|-56847
+Vila dos Crentes ou Jacome II|p|2428|-18143|-42837
+Cretã|i|4158|-26464|-51974
+Santa Creuza|i|150|4643|-60320
+Alto dos Crentes|o|469|-4255|-44722
+Fazenda Cresciumal|o|3568|-22164|-47286
+Cre Cre|o|1535|-8137|-35443
+Creguenhezinho|o|2220|-11032|-38721
+Vila dos Crentes|o|2352|-19823|-43631
+Crenaque|o|2876|-19235|-41351
+Creio em Deus|o|299|1049|-50704

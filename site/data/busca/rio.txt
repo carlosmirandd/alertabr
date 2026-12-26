@@ -1,0 +1,702 @@
+Rio Comprido|b|3242|-22928|-43209|40269
+Vila Rio|b|3479|-23436|-46535|49605
+Rio Abaixo|b|3531|-23457|-46375|35490
+Rio Vermelho|b|4398|-27486|-48412|30004
+Rio Doce|b|1575|-7962|-34844|35172
+Rio Vermelho|b|2162|-13010|-38490|17526
+Rio Sena|b|2162|-12881|-38470|14553
+Rio Branco|b|4931|-30034|-51202|15710
+Rio Branco|b|4685|-29962|-51190|24578
+Rio Branco|b|2309|-19817|-43982|11836
+Jardim Rio Branco|b|3836|-23973|-46479|21497
+Chácaras Rio-Petrópolis|b|3199|-22650|-43308|13583
+Rio Branco|b|4701|-29178|-51194|12574
+Rio do Ouro|b|3247|-22885|-42989|9322
+Rio Pequeno|b|4261|-25525|-49153|12143
+Rio Marinho|b|3173|-20365|-40356|10204
+Rio Novo|b|1696|-9580|-35805|8012
+Rio Grande|b|3811|-23791|-46525|6943
+Rio Verde|b|3990|-25368|-49196|10698
+Rio Bonito|b|4447|-26159|-48904|6650
+Vila Rio Branco|b|3560|-23173|-46884|6996
+Rio Tavares Central|b|4398|-27662|-48491|5867
+Rio Madeira|b|16|-8736|-63872|6069
+Rio Pequeno|b|4362|-27048|-48627|8859
+Riozinho|b|174|-1066|-46761|7899
+Rio Branco|b|3113|-20333|-40385|5369
+Rio Marinho|b|3113|-20378|-40366|5100
+Rio Branco|b|4358|-27127|-48961|5754
+Rio Morto|b|4424|-26914|-49284|7076
+Rio do Ouro|b|3222|-22904|-43002|3619
+Rio Branco|b|5004|-29772|-51129|4647
+Rio Várzea|b|3203|-22749|-42869|4403
+Rio Branco|b|4892|-29686|-51138|4014
+Rio Tavares do Norte|b|4398|-27647|-48473|2876
+Rio Verde|b|5244|-13077|-55904|5329
+Riozinho|b|633|-2554|-44117|3680
+Rio Bonito|b|4064|-25476|-50663|5850
+Rio dos Sinos|b|5004|-29753|-51148|3582
+Rio da Praia|b|3338|-23823|-46113|5436
+Jardim Rio Preto|b|5309|-14632|-57492|4286
+Rio Abaixo|b|3314|-23065|-46637|3695
+Rio da Luz|b|4444|-26547|-49155|3311
+Rio Negro|b|4548|-26245|-49399|4262
+Rio da Areia|b|3255|-22865|-42461|3959
+Rio das Pedras|b|3560|-23200|-47014|2127
+Rio do Meio|b|1267|-7136|-34933|3661
+Rio Branco|b|4955|-29639|-50552|5285
+Rio Acima|b|3560|-23116|-46881|1569
+Rio Escuro|b|3888|-23475|-45147|2579
+Rio Comprido|b|3475|-22778|-45153|2358
+Rio Branco|b|5079|-29787|-57093|2257
+Rio Cerro I|b|4444|-26553|-49134|1801
+Rio D'Ouro|b|3209|-22665|-43566|2201
+Rio das Pedras|b|4598|-27000|-51067|2362
+Jardim Nova Rio Claro|b|3759|-22431|-47597|1477
+Rio São João|b|633|-2556|-44139|1269
+Rio D'Areia|b|4299|-26257|-51100|2025
+Rio da Onça|b|4405|-26047|-48847|2680
+Rio Seco|b|3255|-22861|-42495|1541
+Rio Purus|b|130|-5636|-63189|2292
+Rio Vermelho - Estação|b|4548|-26282|-49335|1292
+Rio Bonito|b|4355|-28275|-49139|1631
+Rio Tigre|b|4753|-27660|-52250|1089
+Rio Ferro|b|4519|-27067|-49652|1739
+Vila Rio Grande|b|3972|-24034|-52388|970
+Rio da Prata|b|3888|-23553|-45252|951
+Rio Acima|b|3314|-23219|-46645|609
+Rio Belo|b|4485|-28341|-49287|1173
+Rio das Canas|b|1757|-10903|-37027|885
+Rio Branco|b|4959|-30257|-54934|902
+Jardim Rio Claro|b|5291|-13451|-56709|1215
+Rio Cerro II|b|4444|-26579|-49141|380
+Rio das Pacas|b|4398|-27793|-48535|226
+Rio do Peixe|b|3056|-21687|-45251|435
+Rio das Pedras|b|3353|-23015|-46518|319
+Rio Branco|b|5041|-29411|-53015|772
+Rio Vermelho Povoado|b|4548|-26268|-49313|301
+Rio Bonito|b|4455|-28413|-49420|521
+Vila do Rio|b|1136|-6381|-37354|478
+Rio Bonito|b|3801|-23765|-46326|105
+Rio das Flores|b|3266|-22590|-44075|135
+Rio Morto|b|4533|-26946|-49304|383
+Parque Rio Grande|b|3801|-23777|-46421|88
+Rio Branco|b|4915|-28423|-53660|425
+Rio Novo|b|4383|-26431|-49270|217
+Rio Branco|b|4887|-28725|-51620|156
+Rio Ipixuna-Em Implantação|b|130|-5624|-63182|152
+Rio Branco|b|4704|-29636|-52951|244
+Rio Pequeno|b|3811|-23845|-46524|20
+Rio Salto|b|4584|-28559|-49130|105
+do Rio Acima|b|3519|-24145|-46798|14
+Rio do Pouso|b|4587|-28414|-49109|11
+Rio Mogi|b|3801|-23787|-46349|4
+Rio Pequeno|d|3829|-23567|-46752
+Rio Grande|b|3801|-23764|-46301
+Rio Pequeno|b|3801|-23798|-46409
+Rio do Salto|d|3980|-25137|-53334
+Rio D'Ouro|d|3213|-22595|-43084
+Rio Maina|d|4385|-28685|-49423
+Rio Quartel|d|3139|-19519|-40148
+Rio Pretinho|d|3048|-17354|-41353
+Rio Pardinho|d|4969|-29609|-52488
+Rio Calçado|d|3125|-20541|-40560
+Rio das Mortes|d|2973|-21189|-44326
+Rio Preto do Sul|d|4463|-26221|-49613
+Rio da Ilha|d|5047|-29611|-50689
+Rio Dourado|d|3195|-22468|-42070
+Rio Muqui|d|3132|-20990|-41002
+Rio XV de Baixo|d|4182|-24643|-51873
+Rio da Barra|d|1624|-8132|-37456
+Rio Bonito|d|4440|-27548|-49456
+Do Rio Urubu|d|85|-3122|-57837
+Rio Pinheiros|d|4485|-28317|-49222
+Rio das Furnas|d|4485|-28279|-49233
+Rio Novo|d|4212|-24417|-50962
+Rio Preto do Candeias|d|31|-9282|-63462
+Rio da Casca|d|5210|-15365|-55434
+Rio Toldo|d|4785|-27750|-52168
+Rio do Meio|d|2028|-15067|-39977
+Rio Tigre|d|4965|-27858|-51894
+Rio da Dona|d|1928|-12958|-39329
+Rio da Prata|d|4237|-25851|-53394
+Rio Claro do Sul|d|4106|-25954|-50680
+Rio da Prata|d|4146|-25150|-52459
+Rio d'Una|d|4421|-28134|-48787
+Rio do Terra|d|5061|-29457|-49988
+Rio Fundo|d|2218|-12454|-38615
+Rio do Tigre|d|4239|-24806|-51957
+Rio Verde de Minas|d|2716|-14922|-43507
+Rio Bonito|d|4031|-24095|-53965
+Rio Turvo|d|3862|-23900|-47522
+Rio da Anta|d|4543|-26657|-49994
+Rio Verde|d|4091|-24471|-52874
+Rio Antinha|d|4504|-27472|-49632
+Rio Azul|d|4625|-27481|-52342
+Rio Pinheiro|d|4121|-26335|-52643
+Rio Melo|d|2886|-20841|-43552
+Rio Telha|d|4802|-28138|-51861
+Rio Negro|d|4606|-31653|-54295
+Rio de Dentro|d|4845|-29240|-49973
+Rio Bonito|d|4721|-28051|-52810
+Rio do Mundo - Grumari|q|3242|-23044|-43536
+Chácara Rio Gelado|p|240|-5964|-50063
+Rio Branco|p|216|-5846|-49906
+Rio Bonito|p|3223|-22406|-42424
+Rio do Braço|p|1990|-14679|-39263
+Rio do Engenho|p|1990|-14853|-39067
+Rio Furo Grande|p|151|-1777|-49025
+Rio Guajará de Beja|p|151|-1650|-48840
+Rio Preto|p|3237|-22260|-44451
+Rio Grande|p|174|-1025|-46718
+Rio da Prata|p|1205|-5835|-35386
+Rio do Sal|p|2120|-9457|-38168
+Rio das Pedras|p|1778|-10770|-37378
+Rio Fundo|p|1784|-10827|-37713
+Rio Fundo 3|p|1770|-11154|-37352
+Rio Acima|n|3811|-23826|-46555
+Rio Acima II|n|3811|-23814|-46544
+Rio Peixe|p|1994|-12092|-39890
+Rio Novo|p|1052|-3562|-39172
+Rio do Peixe|p|2220|-11086|-38937
+Rio de Sangue|p|666|-3242|-46095
+Rio Pardo|n|16|-9632|-63966
+Rio Fundo Félix|p|1781|-11035|-37391
+Rio Pirativa|q|303|127|-50987
+Rio Pescada|q|303|164|-50949
+Rio Azul|p|483|-4310|-47082
+Rio Ubim|p|483|-4259|-47000
+Rio Pardo|p|3228|-22365|-43314
+Rio Primeiro do Cassiporé|p|305|3044|-51460
+Rio Claro|p|3134|-20363|-41846
+Rio Mocoões|p|159|-839|-49837
+Rio Pardo|q|2239|-15274|-40954
+Rio do Peixe|p|2844|-19567|-44846
+Rio Preto|p|1861|-13548|-41341
+Rio Grande|p|2144|-10662|-38991
+Rio Bonito / GO-241|p|5465|-13549|-48265
+Rio da Sé|p|181|-1008|-48645
+Rio do Banco|p|1405|-6844|-35089
+Rio Manajuí|p|536|-2613|-43924
+Rio Comprido|p|1695|-9764|-36469
+Novo Rio|p|1683|-9636|-36628
+Rio Claro|p|489|-5728|-43626
+Rio Real|p|1805|-10805|-38234
+Rio do Campo|p|2030|-13744|-39052
+Rio Salto|p|4593|-28523|-49358
+Rio Grande|p|235|-1426|-47089
+Vila Rio Vermelho|p|235|-1490|-47115
+Rio Verde|p|1756|-10812|-37315
+Rio das Pedras|p|1756|-10771|-37372
+Rio Perso|p|4378|-28571|-49356
+Rio Abaixo|n|3544|-23273|-45981
+Chácara Rio Capivari 1|p|5324|-16106|-48877
+Rio do Tigre|p|3973|-24423|-51331
+Rio Grandina núcleo 2|n|3223|-22185|-42526
+Rio Grande|p|618|-2734|-43255
+Rio Jordão|p|4572|-28585|-49492
+Vila Rio Grande do Sul|p|1220|-5263|-36951
+Vila Rio de Janeiro|p|1220|-5208|-36951
+Rio do Meio|p|1086|-6182|-35241
+Rio Preto|p|3844|-24213|-47892
+Rio Verde I|p|2009|-10977|-42356
+Rio Verde de Baixo|p|2009|-10985|-42340
+Rio Ipanema|q|151|-1840|-48956
+Rio Tauaré-Açú|q|151|-1791|-48933
+Rio Acaçu|q|151|-1603|-48948
+Rio Itacuruçá|q|151|-1733|-48858
+Rio Paruru|q|151|-1715|-48886
+Rio de Pedras|q|1865|-12192|-45488
+Rio Abaixo / Mingu|n|3314|-23046|-46643
+Rio Abaixo / Vilella|n|3314|-23056|-46654
+Fazenda Rio Seco|q|1834|-12182|-38529
+Rio Verde do Sul|p|5112|-22934|-55435
+Rio da Caixa|p|1832|-13350|-41993
+Rio Seco|p|2174|-12665|-39597
+Rio Bonito / Porto Said|n|3352|-22677|-48339
+Rio Arimandeua|q|182|-2403|-49442
+Rio Ovidio|q|182|-2086|-49395
+Rio do Meio|p|2154|-15593|-40669
+Rio das Pedras|n|3870|-23303|-47884
+Rio das Pedras|p|242|-1278|-47298
+Rio dos Macacos|q|2203|-12830|-38452
+Rio Branco Itanhaém|i|3519|-24013|-46689
+Rio Verde|i|5309|-14382|-58236
+Rio Paraná da Eva|i|102|-3150|-59342
+Rio Paraná do Limão|i|102|-3237|-58621
+Rio Urubu 10|i|102|-3150|-58871
+Rio Urubu 12|i|102|-3149|-58860
+Rio Urubu 13|i|102|-3146|-58858
+Rio Urubu 14|i|102|-3148|-58852
+Rio Urubu 16|i|102|-3136|-58816
+Rio Urubu 17|i|102|-3042|-58967
+Rio Urubu 18|i|102|-3078|-58916
+Rio Urubu 19|i|102|-3123|-58894
+Rio Urubu 21|i|102|-3069|-58930
+Rio Urubu 25|i|102|-3067|-58946
+Rio Urubu 26|i|102|-3165|-58915
+Rio Urubu 27|i|102|-3163|-58903
+Rio Urubu 29|i|102|-3116|-58897
+Rio Urubu 3|i|102|-3136|-58959
+Rio Urubu 31|i|102|-3165|-58911
+Rio Urubu 32|i|102|-3177|-58888
+Rio Urubu 4|i|102|-3135|-58945
+Rio Urubu 5|i|102|-3152|-58899
+Rio Urubu 6|i|102|-3159|-58892
+Rio Urubu 7|i|102|-3146|-58889
+Rio Urubu 9|i|102|-3151|-58875
+Rio Claro|p|2477|-22407|-45282
+Rio Quatorze|n|4032|-26114|-53215
+Rio do Mato|n|4032|-25994|-53028
+Rio Acima|n|3587|-23298|-46558
+Rio Escuro 2|n|3888|-23482|-45146
+Rio Pardinho|p|3328|-25057|-48562
+Rio da Prata|p|4525|-26818|-50035
+Rio dos Peixes 2|q|593|-2300|-45103
+Rio dos Peixes|q|593|-2298|-45108
+Rio Corda|i|475|-5673|-45269
+Vila Nova Rio Corda Dois|i|475|-5769|-45349
+Rio Grande|p|598|-1899|-44621
+Rio dos Índios|i|1103|-5591|-35347
+Rio dos Índios de Cima|i|1103|-5594|-35336
+Rio Una de Baixo|n|3492|-23675|-47250
+Rio Una de Cima|n|3492|-23709|-47253
+Rio Engano|p|4322|-27494|-49007
+Residencial Rio das Pedras|n|3540|-23136|-47078
+Rio Solimões|i|129|-4221|-69497
+Rio Caji|q|204|-2116|-49203
+Rio Caji 2|q|204|-2155|-49223
+Rio das Rãs|q|1874|-13750|-43498
+Rio das Rãs 2|q|1874|-13871|-43446
+Rio Pacajá|q|246|-2822|-50435
+Rio Acuti Pereira|q|246|-1959|-50663
+Rio do Peixe|q|2642|-15495|-44367
+Rio Maués-Açu|i|114|-3740|-57219
+Rio Pupunhal|i|114|-3514|-57653
+Conjunto Rio Madeira|n|99|-7547|-63068
+Rio Manicoré|i|112|-6162|-61556
+Rio Vermelho|n|294|-6536|-49407
+Rio Içana|i|125|1070|-67591
+Vila Nova - Rio Aiari|i|125|1177|-69110
+Rio Manin|p|4583|-28547|-49494
+do Rio Umari 1|i|108|-7758|-64532
+do Rio Umari 2|i|108|-7779|-64519
+Rio 21|i|5240|-11496|-59255
+Rio Capivara|i|5240|-11496|-59565
+Rio Seco|i|5240|-11242|-59245
+Rio Claro|p|3520|-24620|-48878
+Rio do Meio|q|621|-2794|-45000
+Loteamento Rio Uru / Fazenda Mandinha|n|5437|-15947|-49842
+Rio Pequeno (Guarani Jahape)|i|3227|-23121|-44740
+Rio Pardo|n|3551|-21064|-47801
+Rio Mutuca|i|80|-3436|-59343
+Rio Paraná|i|80|-3485|-59070
+Rio Preto|i|80|-4394|-59987
+Rio Preto do Pantaleão|i|80|-3823|-59321
+do Rio Mutuca 1|i|80|-3379|-59247
+do Rio Mutuca 10|i|80|-3380|-59232
+do Rio Mutuca 2|i|80|-3382|-59245
+do Rio Mutuca 3|i|80|-3382|-59245
+do Rio Mutuca 4|i|80|-3383|-59246
+do Rio Mutuca 5|i|80|-3377|-59243
+do Rio Mutuca 6|i|80|-3380|-59243
+do Rio Mutuca 7|i|80|-3380|-59240
+do Rio Mutuca 8|i|80|-3378|-59238
+do Rio Mutuca 9|i|80|-3378|-59231
+Alto Rio Possmoser|n|3159|-20068|-40840
+Chácaras Rio Pardo|n|3841|-21176|-47583
+Vila Rio Grande|n|3761|-23757|-46387
+Rio Taperu|q|247|-1864|-52139
+Rio Negro Ocaia|i|9|-11182|-64834
+Rio Soterio|i|9|-11616|-65135
+Rio do Peixe|q|611|-2306|-45126
+Rio do Sul|q|2107|-17783|-39721
+Rio das Pedras|p|2552|-16973|-43638
+Rio Preto|q|1951|-12032|-38137
+Rio de Janeiro|q|608|-3024|-44220
+Chácaras Rio Verdão|n|5526|-17600|-50560
+Rio do Cahy|i|2139|-16956|-39241
+Rio Verde|a|16|-8557|-63485
+Rio Mutuacá e Afluentes|q|193|-1605|-50208
+Rio Branco|q|233|-2559|-49866
+Rio das Rãs|q|2197|-13286|-43584
+Rio Jacundá|q|165|-2683|-49975
+Rio Solimões|i|126|-4264|-69455
+Rio Pucuruí|q|202|-1567|-51576
+Rio Andirá 1|q|82|-2925|-57111
+Rio Andirá 10|q|82|-2965|-57105
+Rio Andirá 12|q|82|-2973|-57101
+Rio Andirá 17|q|82|-2988|-57100
+Rio Andirá 19|q|82|-2994|-57140
+Rio Andirá 20|q|82|-3000|-57137
+Rio Andirá 23|q|82|-3003|-57120
+Rio Andirá 28|q|82|-3036|-57126
+Rio Andirá 31|q|82|-3063|-57160
+Rio Andirá 35|q|82|-3078|-57165
+Rio Andirá 5|q|82|-2927|-57091
+Rio Andirá 6|q|82|-2930|-57094
+Rio Andirá 8|q|82|-2953|-57101
+Rio de Pedras|q|513|-1826|-44879
+Rio de Peixe|q|513|-1819|-44881
+Rio+20|i|5282|-11367|-53343
+Rio das Rãs 2|q|2151|-13880|-43437
+Rio do Tanque|q|2151|-13634|-42718
+Rio das Rãs|q|2151|-13812|-43356
+Rio do Peixe|n|2358|-22546|-46052
+Rio Iça|i|124|-2942|-68563
+Rio Acima|n|3341|-23543|-46087
+Rio Arinos|n|5330|-16277|-48350
+Rio Urariá|i|116|-3918|-58460
+Rio Urucacanga|i|116|-3890|-59034
+Rio das Tropas III|i|210|-6283|-57494
+Rio das Tropas IV|i|210|-6164|-57612
+Rio das Tropas V|i|210|-6190|-57591
+Rio Roosevelt|i|5195|-10014|-60068
+Rio Baiano|q|2076|-14104|-39134
+Rio Preto|q|2242|-13604|-39495
+Rio Crairu|q|245|-1235|-48774
+Rio Crairu 2|q|245|-1221|-48775
+Rio Crairu 3|q|245|-1228|-48770
+Rio Fabrica|q|245|-1258|-48783
+Rio Ipaucu|q|245|-1213|-48853
+Rio Laranjeira|q|245|-1258|-48826
+Rio Laranjeira 3|q|245|-1242|-48828
+Rio da Fábrica|q|245|-1263|-48808
+Rio Gurupá|q|181|-1147|-48803
+Rio Novo|n|1744|-9574|-35812
+Rio das Lajes|q|588|-3008|-45398
+Rio dos Peixes|q|588|-3074|-45333
+Rio de Pedras|q|1931|-11843|-37649
+Loteamento Rio Preto|n|31|-8798|-63639
+Rio do Toldo|i|4435|-26773|-49755
+Rio Turvo|n|3466|-20755|-49142
+Rio Sucunduri|i|78|-7013|-58948
+Recanto do Rio I|n|2634|-19537|-43893
+Rio América|n|4593|-28512|-49370
+Rio de Contas|q|2124|-13124|-41675
+do Rio Pinhuã|i|130|-6908|-65196
+do Rio Sariã|i|130|-6595|-65810
+Rio das Rãs|q|2114|-14261|-43173
+Rio Tonantins|i|132|-2824|-67896
+Rio Mutuca I|i|92|-3485|-59432
+Rio Mutuquinha I|i|92|-3394|-59457
+Rio Mutuquinha II|i|92|-3384|-59468
+Rio Mutuquinha III|i|92|-3399|-59454
+Rio Mutuquinha IV|i|92|-3401|-59453
+Rio Mutuquinha V|i|92|-3409|-59440
+Rio Mutuquinha VI|i|92|-3414|-59433
+Rio Grande|q|480|-2451|-44833
+Rio Grande 2|q|480|-2444|-44840
+Rio da Várzea|n|3398|-23201|-47958
+Rio Grande|q|453|-2343|-44497
+Rio dos Pau|q|453|-2339|-44506
+Rio das Pedras|n|5324|-16210|-48830
+Rio Curuduri|i|81|274|-63693
+Rio Jurubaxi|i|81|-669|-64807
+Rio Verdinho|a|5520|-17793|-51260
+Rio Camanau 1|i|117|-1199|-61331
+Rio Camanau 2|i|117|-1402|-61270
+Rio Curiau 1|i|117|-1788|-61159
+Rio Curiau 2|i|117|-1799|-60805
+Rio Curiau 3|i|117|-1750|-60733
+Rio Curiau 4|i|117|-1749|-60929
+Rio Karatyna 1|i|117|-1507|-61038
+Rio Karatyna 2|i|117|-1462|-61230
+Rio Wanapuu Auaris|i|136|3822|-64502
+Rio das Lajes|q|1877|-12106|-41235
+Rio do Tanque|q|1987|-13770|-42716
+Rio Branco 1|i|79|-5591|-70618
+Rio Branco 2|i|79|-5591|-70611
+Rio Curuça|i|79|-5098|-71841
+Rio Novo|i|79|-5973|-71551
+Rio Kuluene|i|5202|-14522|-53383
+Rio Maria|i|5202|-14434|-53151
+Rio Piranhão|i|5202|-14229|-53244
+Rio das Tropas V|i|5202|-14277|-53311
+Rio Preto|q|2217|-13605|-39490
+Rio Novo|n|3974|-25628|-52242
+Condomínio Rio Grande|n|2545|-20302|-49221
+Rio do Curral|q|569|-2046|-44947
+Rio de Areia|q|569|-2069|-44790
+Rio do turvo|l|3824|-23076|-45990
+Rio Cedro Médio|n|4483|-28710|-49561
+Rio Felicio|i|297|1144|-52643
+do Rio Daraá|i|123|-444|-64760
+do Rio Padauari|i|123|-49|-64018
+Rio do Meio|q|4073|-24925|-50856
+Rio Preto|a|322|-7318|-48695
+Rio Represo|n|4364|-26189|-49348
+Rio Vermelho|n|4364|-26215|-49302
+Rio Vermelho II|n|4364|-26202|-49279
+Rio Vermelho|i|366|-8047|-47259
+Rio Aneba|i|128|-2915|-58477
+Rio das Minas|q|3379|-24997|-48110
+Rio das Cobras|i|4146|-25310|-52600
+Núcleo Rio Doce|n|4456|-26936|-50674
+Rio da Prata|q|590|-2554|-44997
+Rio Acima|n|3898|-22937|-46443
+Rio de Peixe|q|647|-1684|-44879
+Rio do Ouro|i|33|-12486|-60791
+Rio Areia|i|4058|-25769|-51245
+Chácaras - Rio Caldas / Córrego das Lajes|n|5456|-16542|-48910
+Bairro Rio da Várzea|n|3689|-23196|-48001
+Rio Branco|n|30|-10263|-64061
+Rio Iaco|i|53|-10649|-70109
+Rio de Ondas Vila I|a|2061|-12385|-45864
+Rio de Ondas Vila II|a|2061|-12370|-45807
+Rio de Ondas Vila III|a|2061|-12347|-45752
+Condomínio Rio dos Bois|n|5385|-16969|-49744
+Rio Paraíso|a|5450|-17817|-51501
+Rio Omere|i|6|-12899|-61103
+Rio Preto|i|444|-9627|-47970
+Rio Sono Ktekaka|i|444|-9593|-47925
+Loteamento Rio Salto|n|4584|-28568|-49147
+Rio Vargedo|n|4584|-28530|-49197
+Loteamento Rio Engano|n|4434|-27185|-52229
+Rio Verde|q|4047|-25154|-48245
+Rio das Flores|l|3980|-25266|-53330
+Rio Verde|n|2998|-22183|-45849
+Alto Rio Pequeno|n|4408|-28188|-49207
+Rio Preto|i|5292|-10942|-52940
+Rio dos Índios|i|5091|-27168|-53412
+Rio dos Bichos 2|l|1652|-9752|-36582
+Rio de Areia|o|3199|-22575|-43362
+Rio de Areia 2|o|3199|-22584|-43351
+Rio D'ouro|o|3224|-22671|-43550
+Rio do Ouro 2|o|3224|-22651|-43532
+Rio Manso|n|3621|-22943|-45838
+Rio Capivari|i|4691|-30155|-50555
+Comunidade Rio dos Peixes|o|5219|-15391|-55985
+Rio Preto|q|377|-10299|-47567
+Rio Azul|i|5294|-10472|-61078
+Rio das Almas|q|374|-12632|-48546
+Loteamento Rio Uru 1|n|5426|-15757|-49915
+Rio das Pedras|q|2527|-17993|-43412
+Rio Novo|q|383|-10555|-46763
+Rio de Areia|n|4531|-27869|-49762
+Rio do Meio|l|4362|-27017|-48687
+Rio Novo|u|508|-4526|-44034
+Rio Pontal|o|1590|-8978|-40316
+Rio Verde 1|o|1590|-9238|-40321
+Rio Verde 2|o|1590|-9236|-40329
+Rio Cristalino|a|263|-9066|-50632
+Chácaras Rio Araguari (Fazenda Aroeiras)|o|3066|-19110|-47899
+Condomínio Chácaras Rio Claro|o|3066|-19113|-47849
+Rio de Una|o|4261|-25737|-49142
+Rio Branco|a|2149|-11917|-45015
+Rio Doce Alagado|o|5520|-18027|-51194
+Rio dos Bichos|o|1652|-9753|-36587
+Rio Bonito 2|o|3223|-22390|-42368
+Rio das Flores|o|3223|-22409|-42458
+Rio das Pedras|o|4046|-25351|-51354
+Vila Rio Utinga|a|1841|-12494|-41163
+Rio Grande II|a|1939|-11784|-44211
+Rio do Norte|o|3139|-19547|-40113
+Rio Ajuaizinho|o|151|-1747|-49075
+Rio Ajuaí|o|151|-1758|-49060
+Rio Guajarazinho|o|151|-1737|-48944
+Rio Guajará de Beja II|o|151|-1660|-48819
+Rio Maúba|o|151|-1759|-49100
+Rio da Prata|o|151|-1608|-48980
+Fazenda Rio de Janeiro|o|1865|-11893|-46016
+Rio de Ondas|o|1865|-12163|-45154
+Rio Acima|o|3522|-23734|-47855
+Rio Abaixinho|o|3933|-25613|-49471
+Fazenda Rio Largo|o|501|-5194|-43604
+Rio Branco|o|1834|-12099|-38283
+Rio das Pedras|o|3611|-22187|-47027
+Rio das Pedras|o|4164|-25539|-48664
+Rio Aliança|a|1854|-15265|-39450
+Rio Manso|o|3048|-17670|-41627
+Rio Bonito|a|2240|-12367|-41162
+Vila A Rio de Peixe|o|2763|-20139|-43893
+Rio Capivara|o|2287|-19554|-47059
+Rio de Peixe|o|2604|-19687|-43279
+Fazenda Rio Formoso|o|5309|-14605|-58005
+Rio da Dona|o|2176|-13085|-39241
+Chácaras Fazenda Rio Turvo|o|3657|-22935|-49881
+Rio da Vaca|o|1784|-11006|-37568
+Rio das Vacas|o|1784|-11014|-37573
+Rio Francês|o|3105|-19587|-40080
+Comunidade Rio Tuna|o|4032|-26004|-53086
+Rio Mole|o|3255|-22824|-42537
+Rio do Meio|o|593|-2580|-45256
+Rio Carvão|l|4593|-28486|-49367
+Rio do Peixe I|o|3056|-21649|-45103
+Rio do Peixe II|o|3056|-21648|-45109
+Rio Mango|o|2782|-20400|-43711
+Rio Bonito|o|3492|-23946|-47217
+Rio dos Anjos|o|4329|-28898|-49394
+Rio Doce|a|1186|-5149|-36786
+Rio Pardo|o|2020|-15371|-40300
+Rio do Nunes|l|3926|-25343|-48762
+Rio Fundo|o|1770|-11085|-37373
+Rio Fundo 2|o|1770|-11210|-37349
+Rio Acima|o|2851|-20431|-42944
+Rio Seco|o|3238|-22791|-42649
+Rio Grandense|o|613|-4061|-45560
+Rio da Veada|o|4369|-26323|-50383
+Rio do Pinho|o|4369|-26078|-50536
+Rio do Tigre|o|4369|-26221|-50498
+Rio Abaixo|o|3967|-25299|-49120
+Rio da Areia|o|4197|-25293|-51129
+Rio Pau Pique|o|1852|-11357|-39119
+Rio Una|o|1919|-12407|-38393
+Rio Vermelho|o|1919|-12305|-38490
+Chácaras Rio Uru - GO-156|o|5437|-15865|-49796
+Rio Abaixo|o|2060|-13741|-41860
+Rio Bonito|o|3159|-20069|-40640
+Rio Claro|o|3159|-20161|-40798
+Rio Cristal|o|3159|-20059|-40906
+Rio da Várzea|o|4094|-25922|-49737
+Rio Bonito|o|4048|-25934|-48909
+Rio Santo Onofre|o|2064|-13459|-42694
+Rio do Peixe|l|3686|-24315|-47273
+Rio do Peixe|o|3457|-22327|-49674
+Rio do Peixe|o|3847|-22612|-46462
+Rio do Peixe|o|2168|-11099|-39506
+Rio Novo|o|465|-2990|-41845
+Fazenda Rio Negro|o|1951|-11981|-38087
+Rio Verde|o|1908|-10688|-39696
+Fazenda Rio Morto|o|3645|-21509|-49283
+Comunidade do Rio Acre|o|86|-9465|-67519
+Comunidade do Rio Caeté|o|86|-9048|-68647
+Comunidade do Rio Purus|o|86|-8519|-67404
+Comunidade do Rio Purus 2|o|86|-8542|-67403
+Comunidade do Rio Purus 3|o|86|-9001|-68591
+Comunidade do Rio Purus 4|o|86|-8828|-67624
+Comunidade do Rio Purus 5|o|86|-8835|-67607
+Rio Ponte|o|3119|-20195|-40832
+Condomínio Rio Claro|o|5435|-16490|-50998
+Rio Fundo da Cachoeira|o|1781|-11065|-37376
+Rio Fundo do Abaís|o|1781|-11206|-37339
+Rio Fundo do Arame|o|1781|-11070|-37352
+Rio Fundo do Felix I|o|1781|-11052|-37386
+Rio Fundo do Felix II|o|1781|-11037|-37372
+Rio Fundo do Porto|o|1781|-11051|-37386
+Rio dos Angicos|o|2178|-12964|-44592
+Rio do Meio|o|4182|-24750|-51672
+Sítio Rio dos Peixes|o|1067|-3875|-40901
+Rio Pardo|o|1903|-15662|-39055
+Rio Feio|o|518|-6732|-47479
+Chácaras Rio Corumbá - Ferrovia Esplanada|o|5508|-17362|-48246
+Rio da Onça|o|483|-3963|-46754
+Rio dos Bois|o|483|-4089|-46858
+Condomínio Rio do Peixe|o|5480|-14286|-48920
+Rio Anteiro|o|4096|-25440|-52441
+Rio Acima|o|3828|-23869|-47965
+Rio Manso|o|3228|-22335|-43321
+Rio Verde|o|2515|-14855|-42753
+Rio do Sul|o|2165|-16325|-39256
+Rio Preto|o|488|-3812|-43037
+Chácaras Rio Quitéria|o|5110|-20124|-51186
+Vila Rio Quitéria|o|5110|-20117|-51180
+Rio Seco|o|1934|-12230|-38707
+Rio das Pedras|o|2098|-12890|-38979
+Comunidade do Rio Parana do Uraria|o|116|-3847|-58846
+Rio Pracuúba Grande|o|277|-1480|-49549
+Rio Pracuúba Grande I|o|277|-1427|-49670
+Rio Pracuúba Grande II|o|277|-1455|-49653
+Rio Pracuúba Grande III|o|277|-1455|-49649
+Rio Pracuúba Grande IV|o|277|-1455|-49638
+Rio Pracuúba Grande IX|o|277|-1473|-49597
+Rio Pracuúba Grande V|o|277|-1460|-49634
+Rio Pracuúba Grande VI|o|277|-1464|-49632
+Rio Pracuúba Grande VII|o|277|-1462|-49606
+Rio Pracuúba Grande VIII|o|277|-1465|-49603
+Rio do Peixe|o|2143|-11093|-39529
+Rio Pardo|o|1980|-14033|-39478
+Rio do Meio|o|1980|-13902|-39410
+Povoado Rio Preto|o|2242|-13604|-39494
+Rio Vermelho|o|2242|-13594|-39769
+Rio Laranjeira II|o|245|-1234|-48824
+Rio da Fábrica II|o|245|-1262|-48823
+Rio Caracará I|o|181|-1101|-48727
+Rio Caracará II|o|181|-1108|-48737
+Rio do Banco 1|o|1405|-6848|-35088
+Loteamento Rio Miranda|o|5118|-20895|-56173
+Assentamento Rio da Pedra|o|588|-2991|-45271
+Rio Verde|o|1998|-12213|-41751
+Rio Grande dos Gonçalves|o|615|-3224|-42988
+Rio das Pedras|o|1931|-11845|-37650
+Chácaras Rio Vermelho|o|5548|-16690|-48889
+Rio das Pedras|o|2110|-11494|-38283
+Rio Acima|o|3297|-23465|-47087
+Rio da Posse|o|1684|-10067|-36554
+Rio de Areia|o|2051|-13109|-39327
+Rio Preto|o|1989|-14736|-40079
+Recanto do Rio II|o|2634|-19535|-43887
+Rio Vermelho|o|2634|-19444|-43767
+Rio Caeté|o|4593|-28551|-49357
+Rio do Peixe|o|2362|-21676|-46210
+Comunidade do Rio Purus|o|130|-4873|-62706
+Comunidade do Rio Purus 2|o|130|-4881|-62703
+Rio Preto|o|1869|-16029|-38939
+Rio Seco|o|2100|-10924|-39374
+Povoado Rio das Cruzes|o|1747|-9687|-36508
+Rio Sagrado|o|4136|-25552|-48802
+Rio Sagrado de Cima|o|4136|-25571|-48813
+Rio do Meio|o|4136|-25560|-48816
+Alto Rio Fundo|o|3142|-20414|-40731
+Rio Fundo|o|3142|-20428|-40751
+Rio Várzea|o|4205|-25956|-49369
+Rio da Várzea|o|4205|-25942|-49398
+Bairro Rio Apiaí|o|3748|-24249|-48694
+Rio Novo|o|4339|-29172|-49642
+Rio Araguaia|o|5345|-15843|-51977
+Rio Grande|o|2037|-13007|-38815
+Rio das Pombas|o|4516|-27289|-49937
+Rio Pequeno|o|3926|-25237|-48694
+Bairro do Rio Pardo|o|3667|-23560|-45509
+Rio Fundo|o|602|-2686|-45405
+Rio Grande|o|602|-2601|-45296
+Rio do Meio de Dentro|o|602|-2570|-45258
+Condomínio Rio Tesouras|o|5395|-14759|-50431
+Rio dos Boi 1|o|1643|-8572|-36866
+Rio dos Boi 2|o|1643|-8569|-36888
+Rio São João|o|2407|-20618|-46832
+Rio Abaixo|o|2838|-20653|-43270
+Condomínio Rio Pardo|o|3278|-21163|-47627
+Rio Claro|o|2767|-21143|-46343
+Chácaras Rio dos Bois|o|5565|-16928|-48589
+Rio Gongogi|o|2007|-14366|-39815
+Rio do Peixe|o|2007|-14256|-39818
+Rio das Antas|o|4003|-26086|-51335
+Rio Claro|o|3771|-23633|-45944
+Comunidade do Rio Bararuá 1|o|88|-3133|-61486
+Rio do Padre|o|4113|-24511|-51481
+Rio Preto do Costa|o|2042|-13912|-39905
+Rio Quente|o|2152|-11082|-38488
+Rio Seco|o|2152|-11089|-38466
+Rio Novo de Cima|o|1976|-14921|-40015
+Rio Jordão Médio|o|4572|-28588|-49528
+Rio de Pedra|o|1829|-11641|-38055
+Rio Preto 1|o|462|-3683|-43018
+Rio Cedro Alto|o|4483|-28677|-49608
+Recanto Rio Grande|o|2621|-19957|-49265
+Comunidade Rio da Prata|o|3158|-20066|-40539
+Rio do Meio|o|3158|-20204|-40515
+Rio São João|o|2624|-20264|-44505
+Rio do Ataque|o|2101|-14951|-40291
+Rio São Mateus|o|2295|-18104|-40895
+Rio Baio|o|4255|-25655|-50393
+Rio da Caixa|o|2155|-13362|-41933
+Rio do Braco|o|1988|-13931|-39348
+Rio Preto|o|1939|-11959|-44230
+Rio Batatal|o|3430|-24717|-48336
+Rio Dourados|o|5346|-16982|-49375
+Rio Verde|o|2009|-11141|-42327
+Rio Verde 3|o|2009|-10993|-42326
+Chácaras Rio Pará|o|2964|-19888|-44871
+Chácaras Rio Turvo|o|5404|-17496|-50064
+Rio Velho|o|1082|-5601|-36673
+Rio Trombudo|o|4313|-27466|-49877
+Rio Vermelho|o|1788|-10615|-37292
+Loteamento Rio Tomazinho|o|3389|-20065|-49924
+Rio do Peixe|o|3421|-21642|-46768
+Rio Rosina|o|4527|-26644|-49333
+Sítio Rio Nilo|o|1011|-4361|-38974
+Rio Vacariano|o|4591|-27962|-49679
+Rio Grande|o|2115|-12568|-41533
+Rio do Bonfim|o|2174|-12871|-39531
+Rio Centenário|o|3983|-22819|-51570

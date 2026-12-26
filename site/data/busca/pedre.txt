@@ -1,0 +1,82 @@
+Pedreira|b|169|-1426|-48471|64465
+Pedreira Prado Lopes|b|2309|-19902|-43950|4332
+Pedregal|b|1293|-7223|-35908|6528
+Pedreira|b|3531|-23491|-46340|6539
+Pedreira|b|3478|-23965|-46217|6901
+Pedregal|b|5219|-15597|-56071|5016
+Pedregal|b|903|-4578|-37806|4967
+Alto Pedregulho|b|3475|-22799|-45198|4047
+Pedreiras|b|102|-3134|-58447|4017
+Pedreira|b|4969|-29737|-52443|3710
+Pedreira|b|3475|-22827|-45189|2585
+Pedreirinha|b|219|-1362|-48354|2351
+Pedregal|b|4559|-27571|-48644|1380
+Pedregulho|b|3475|-22804|-45200|1781
+Pedregal|b|1048|-3458|-40200|2540
+Pedreira|b|3888|-23421|-45075|1153
+de Pedreiras|b|4479|-26848|-48669|1121
+Pedreira|b|3615|-24088|-46624|1128
+Pedreira|b|5006|-28401|-54975|1015
+Pedreiras|b|4611|-29807|-55817|711
+Pedreira|b|3202|-22837|-42237|807
+Pedreiras|b|135|-3125|-58157|821
+Alto Pedregal|b|4836|-28204|-51516|776
+Pedregal|b|4836|-28209|-51517|755
+da Pedreira|b|5072|-29092|-53839|796
+Pedregal|b|1453|-7667|-36877|716
+Pedreiras|b|830|-4276|-41800|282
+Pedreira|b|4579|-28826|-49858|562
+Pedreira|b|3187|-22487|-42656|199
+Pedreira|b|4806|-29590|-50799|225
+Pedreira|d|3829|-23699|-46678
+Pedreira|b|3434|-23654|-46898
+Pedregulho do Vale|d|2321|-17232|-43112
+Pedreira|d|165|-2863|-50014
+Pedreiras|d|4631|-32049|-52989
+Pedregal|d|5070|-29086|-52914
+Pedreira do Monte Bonito|p|4916|-31646|-52411
+Pedreiras|p|1817|-11063|-37193
+Pedreiras|p|1041|-5168|-39233
+Pedreiras|p|2125|-10062|-42428
+Pedreira|i|16|-9548|-66393
+Pedreira|p|564|-5404|-43480
+Pedreira|p|985|-4806|-37725
+Pedreiras|p|2738|-15317|-42934
+Pedreiras|p|721|-5196|-41705
+Sítio Pedregulho|p|1645|-7805|-35830
+Bairro Pedregulho|n|3815|-21891|-46863
+Nova Pedreira|i|156|-1540|-54799
+Pedreira|i|1588|-8350|-36682
+Pedreira do Amazonas|i|108|-8114|-65431
+Pedreira|p|378|-9924|-48266
+Pedregulho|n|3552|-23175|-46750
+Pedreira|n|4367|-27423|-51219
+Pedreiras|q|616|-3189|-44349
+Pedreiras|q|588|-3043|-45446
+Pedreira|i|146|4473|-60803
+Residencial Pedreiras|n|572|-2850|-44042
+Pedreira|q|2838|-20732|-43271
+Pedreiras Fernandes|i|1691|-9064|-35736
+Pedreiras|q|493|-2841|-44769
+Pedreiras 2|q|493|-2853|-44760
+Pedreiras|a|1648|-8167|-35281
+Chácaras da Pedreira Inderp|o|3754|-21261|-47785
+Pedreira Ramos|o|3048|-17824|-41518
+Pedreira|o|1622|-8197|-38408
+Pedreira|o|3596|-21585|-48393
+Pedreira|l|170|-2946|-55076
+Sítio Pedregulho|o|966|-6334|-38729
+Pedregulho|o|2086|-10662|-39256
+Pedreira|l|3983|-22795|-51560
+Pedreira|o|1962|-13791|-39494
+Pedrente|o|2144|-10687|-39085
+Pedregulho|o|3866|-23441|-49350
+Pedreira|o|4180|-24420|-49854
+Pedreira|o|1927|-12496|-38977
+Pedreira|o|2703|-22339|-45433
+Pedreira|o|892|-4243|-38632
+Pedreira|o|2055|-11771|-38881
+Pedreira|o|4315|-27014|-51558
+Pedreiras|o|693|-7841|-43811
+Pedregulho|o|4744|-27471|-54418
+Pedreiras|o|2808|-18459|-42818

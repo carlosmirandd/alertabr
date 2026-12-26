@@ -1,0 +1,7 @@
+Inss|b|4355|-28270|-49174|884
+Instituto Bíblico|i|125|-143|-67022
+Instituto Federal de Brasília - IFB. Campus Planaltina|o|5569|-15657|-47696
+Insurreição|n|1600|-8217|-35668
+Instituto Adventista|u|2680|-21308|-44936
+Instalações da Empresa Vale|o|2340|-20135|-44123
+Instituto Bíblico Peniel|o|2637|-22284|-46565

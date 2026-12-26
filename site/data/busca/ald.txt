@@ -1,0 +1,166 @@
+Aldeota|b|949|-3738|-38502|42580
+Aldeia|b|3331|-23512|-46854|8173
+Aldeia|b|182|-2230|-49493|7019
+Aldeia da Prata|b|3203|-22767|-42939|4933
+Aldeia dos Camarás|b|1501|-7960|-35014|5629
+Aldeia|b|264|-2421|-54723|3933
+Aldeia da Serra|b|3331|-23499|-46945|3488
+Nova Aldeota|b|978|-3479|-39569|4548
+Aldeia|b|174|-1051|-46759|4262
+Aldeia|b|1620|-7975|-35024|2537
+Nova Aldeota|b|1062|-5982|-40293|3131
+Aldeia|b|4046|-25344|-51487|1745
+Aldo Arioli|b|4753|-27649|-52286|1915
+Aldeoma|b|995|-3902|-38681|1731
+Aldeia de Baixo|b|1501|-8013|-34974|1114
+Aldeota|b|971|-4314|-40718|1473
+Aldeia da Lagoa|b|5058|-30041|-50171|1189
+Aldemar Xavier dos Santos|b|4748|-30535|-52532|1481
+Aldeota|b|921|-7477|-38984|954
+Aldeia do Lago|b|2456|-19524|-42604|294
+Aldelvidon Vieira dos Santos|b|5228|-15769|-58307|387
+Aldeia de Carapicuíba|d|3388|-23569|-46831
+Aldeia Velha|d|3257|-22463|-42307
+Aldeamento|d|2937
+Aldeia|d|5182|-15156|-56414
+Aldeia|d|2473|-19009|-41115
+Aldeia Maracanã|i|3242|-22911|-43227
+Aldeia Vertical|i|3242|-22915|-43200
+Aldeia Teko Haw dos Guajajara|i|5569|-15753|-47918
+Aldeia I|p|469|-4267|-44903
+Aldeia|p|473|-7767|-46024
+Conjunto Alda Pimentel|p|1325|-6888|-35469
+Loteamento Aldeia|p|1585|-7836|-35146
+Aldeota|p|1023|-3486|-39109
+Aldeia|p|2198|-9800|-42059
+Aldeia Indígena|i|4347|-26919|-49058
+Aldeia Nova Vista|i|264|-2587|-55406
+Aldeia Tekua Paranapuã|i|3836|-23983|-46381
+Aldeia|p|2245|-18978|-45223
+Aldeia|p|546|-5160|-44770
+Aldeia Gwarini Taba Ata|i|1990|-14970|-39006
+Condomínio Aldeinha|n|3521|-23784|-46905
+Aldeia|p|1816|-10772|-36981
+Aldeia do Lago|n|11|-10904|-61960
+Aldeia Kariri de Poço Dantas/Umari|n|941|-7120|-39515
+Aldeia Suíça/Monte Acrópolis/Nova Suíça I e II/ Parque Suíço|n|3896|-22944|-46902
+Aldeinha|i|3519|-24172|-46838
+Aldeia Nova Buriti 2|i|5309|-14041|-58780
+Aldeia Correnteza|i|102|-3146|-58899
+Aldeia Maquira|i|102|-3121|-58893
+Aldeia Nova Galileia|i|119|-3222|-56813
+Aldeias da Serra/Chácara Santo Antônio|n|3363|-23058|-45711
+Aldeia Kabam Iby - Linha 13|i|3|-11249|-61222
+Aldeia Mauiria|i|3|-11249|-61260
+Aldeia Nova Canaã|i|3|-11236|-61144
+Aldeia Paiter / Naraica / Atamoia - Linha 09|i|3|-11106|-61363
+Aldeia|p|455|-4140|-45411
+Aldeia do Pará|p|2436|-19796|-44889
+Comunidade Nova Aldeia|i|114|-3678|-57081
+Nova Aldeia|i|114|-3682|-57085
+Aldeia Pupunhas|i|99|-7465|-62940
+Aldeia|q|4422|-28106|-48678
+Aldeia Velha|q|4422|-28107|-48679
+Aldeia Indígena Comunidade Livramento 2|i|125|-280|-66175
+Aldeia Indígena Sítio Livramento 1|i|125|-290|-66150
+Aldeinha|i|108|-7753|-66457
+Nova Aldeia|i|71|-8267|-70752
+Aldeia Laranjeiras|i|9|-11079|-64076
+Aldeia Pedreiras|i|9|-11152|-64196
+Aldeia Piranha|i|9|-11191|-64757
+Aldeia Poção / Baía do Jatobá|i|9|-11000|-65220
+Aldeia Indigena Nova Aliança (TI Sururuá)|i|83|-4350|-69611
+Aldeinha Aramuzu|i|460|-5333|-46651
+Aldeia Nova|i|2139|-16917|-39415
+Aldeia Naoxora / Pataxó|i|2981|-20083|-44210
+Aldeia São Nicolau|q|4950|-29941|-52372
+Aldeia Bom Samaritano|i|82|-3348|-56980
+Aldeia Miriti|i|82|-3365|-57020
+Aldeia Nova União|i|82|-3284|-57023
+Aldeia Simão|i|82|-3406|-56934
+Aldeia São José Novo|i|82|-3451|-56925
+Aldeia Apatereej|i|8|-11205|-60738
+Aldeia Nova Crista Jiki|i|8|-11163|-60733
+Aldeia Velha|q|1898|-13965|-39015
+Aldeia Bauana|i|90|-5443|-67311
+Aldeia Mamuriá 2|i|124|-2964|-69423
+Aldeia dos Dourados|n|3057|-18155|-45224
+Aldeia|q|3498|-24627|-47471
+Aldeia Tehugungu (Pedra) / Tehugungu Pedra|i|5207|-12806|-52848
+Aldeia Kambiwá|i|1537|-8672|-37848
+Aldeia Kambiwa|i|1541|-8686|-37889
+Aldeia Pereiros|i|1541|-8686|-37889
+Aldeia São José|i|116|-4316|-58628
+Aldeia da Ponte|i|466|-4879|-46014
+Aldeia Cacique Tekoha Monkoi Joegua|i|4234|-24819|-54327
+Aldeia|q|1902|-11616|-41607
+Aldeinha|i|5106|-20490|-55797
+Aldeinha|i|445|-6334|-47549
+Aldeia Jatobá|i|0|-12195|-62609
+Aldeia Tucumã|i|0|-12208|-62617
+Aldeia da Jaguara|n|2634|-19496|-43905
+Aldeia|n|2675|-20106|-41514
+Aldeia Meia Dúzia Nukini|i|61|-7429|-73314
+Aldeia Velha|i|5210|-15444|-55755
+Aldeia Velha|q|595|-3744|-44201
+Aldeia Maracanã|i|81|1892|-63597
+Aldeia Berniz|i|544|-5469|-45567
+Aldeia Nova Barreirinha|i|544|-5504|-45549
+Aldeinha|i|5202|-14449|-53396
+Aldeiona|i|5202|-14413|-53388
+Aldeia do Lago I e II|n|3665|-21459|-51916
+Aldeia Imbaúba|i|504|-2567|-46146
+Aldeia Jacutinga|i|4146|-25257|-52720
+Aldeias do Tietê I|n|3463|-21540|-49754
+Aldeias do Tietê II|n|3463|-21546|-49756
+Aldeia Velha|i|520|-6103|-44969
+Aldeinha|i|520|-5875|-45107
+Aldeia Neo Pankararé Baixa do Penedo|i|2159|-9013|-38677
+Aldeia Indígena Bela Vista|i|76|-3674|-61509
+Aldeia Akajutibiró|i|1261|-6696|-34937
+Aldeia dos Lagos|n|3493|-20334|-49181
+Aldeinha|i|444|-9711|-48049
+Aldeia Cachoeirinha|a|475|-5884|-45377
+Aldeias|q|5182|-15121|-56253
+Aldeia|a|1994|-12337|-39956
+Aldeia Bugio|i|4392|-26780|-49637
+Aldeia Sede|i|2393|-19038|-43117
+Aldeia|a|602|-2628|-45266
+Aldeia Velha|o|2137|-16466|-39127
+Aldeia|o|1817|-10921|-37281
+Aldeia de Baixo|o|3069|-16780|-46926
+Aldeia Velha|o|1478|-8379|-37010
+Aldeia|o|613|-3832|-45706
+Aldeia|o|2170|-13377|-44444
+Aldeias|o|465|-3002|-41992
+Aldeia|o|656|-5171|-44761
+Aldeia 1|o|1991|-11921|-38361
+Fazenda Aldeia|o|1991|-11939|-38351
+Aldeia Pescador|o|5130|-18498|-54675
+Aldeia Velha|o|1059|-5269|-38153
+Aldeia Velha I|o|1059|-5263|-38152
+Condomínio Aldeia do Lago|o|2946|-19971|-45294
+Aldeia|o|1693|-9872|-36362
+Aldeia|o|489|-5959|-43937
+Aldeia|o|2622|-20412|-45084
+Aldeia|o|1967|-12565|-39058
+Aldeia|o|1599|-8655|-35278
+Fazenda da Aldeia|o|3192|-21954|-42358
+Aldeia da Pedra|o|2810|-18371|-42454
+Alto do Aldo|o|2140|-11276|-41974
+Aldeia|o|2007|-14233|-39816
+Recanto da Aldeia|o|2624|-20225|-44387
+Aldeia|o|485|-4435|-44973
+Aldeia|o|1773|-10051|-37252
+Aldeia I|o|1816|-10772|-36965
+Aldeia II|o|1816|-10760|-36948
+Aldeia do Vale|o|402|-12740|-48254
+Aldeia|o|3002|-20301|-45028
+Aldeia Ihumba|o|5226|-12783|-53248
+Aldeia Pirapitua|o|5190|-7405|-58172
+Aldeia|o|1347|-7340|-36929
+Aldeia|o|1340|-7002|-36733
+Povoado Aldeia|o|610|-5590|-44564
+Aldeia|o|802|-6906|-42637
+Aldeia dos Rabelos|o|846|-6873|-42218
+Aldeia do Peixe|o|5527|-15254|-49389

@@ -1,0 +1,66 @@
+Moinhos de Vento|b|4931|-30024|-51203|9995
+Moinhos|b|4837|-29464|-51980|6080
+Moinhos D'Água|b|4837|-29455|-52005|5110
+Moisés Gomes|b|1757|-10910|-37027|2206
+Moisés|b|3560|-23203|-46907|943
+Moinhos|b|4764|-29488|-51971|1739
+Jardim do Moinho|b|4463|-26131|-49805|1147
+Moinho de Vento|b|3182|-22581|-44120|536
+Moinho|b|4806|-29558|-50781|855
+Parque Moinho Velho|b|4902|-28294|-53512|390
+Moinho Velho|b|3434|-23629|-46846|166
+Do Moinho|b|3903|-23088|-47012|118
+Moinho Real|b|3434|-23623|-46860|55
+Moiraba|d|182|-2435|-49439
+Moitas|d|899|-3007|-39688
+Moitinga|p|1067|-3902|-40932
+Moinho|p|536|-2739|-44008
+Moita Redonda|p|1753|-10270|-37122
+Moita Verde|q|1110|-5900|-35270
+Moita Bonita de Cima|p|1790|-10564|-37347
+Vila Moiraba|q|182|-2240|-49508
+Moinho|n|3376|-23240|-46791
+Moisinho|p|472|-2748|-44752
+Moikarakô|i|270|-7436|-51818
+Moisés|q|872|-9282|-42771
+Moinoro|i|161|-4530|-51389
+Moinho Velho|q|2561|-18765|-42939
+Moitinho|i|5282|-11352|-53330
+Moitinha|q|1861|-13614|-41211
+Nova Moises|i|544|-5548|-45632
+Povoado Moinho|q|5333|-14064|-47463
+Moita|q|2038|-11548|-37613
+Moises 2|q|886|-9291|-42770
+Moisés|q|886|-9289|-42768
+Moinho Velho|q|3021|-18900|-43025
+Fazenda do Moinho - Inagro|u|2819|-19735|-44028
+Moinho|o|3340|-21125|-50320
+Moita Redonda|o|1784|-10951|-37634
+Moinho|o|3540|-23069|-47036
+Moia|o|476|-2807|-42854
+Moinho|o|1770|-11200|-37509
+Condomínio Moinho de Vento|o|3687|-21236|-50113
+Moitinga I|o|1067|-3888|-40921
+Moita Verde|o|1059|-5207|-38165
+Moitas|o|467|-3552|-44819
+Povoado Moído|o|461|-3303|-44537
+Moitinga|o|963|-3892|-40918
+Moitinga I|o|963|-3896|-40921
+Moinho Velho|o|2966|-21972|-45667
+Moinho|o|3630|-23213|-46324
+Moinho 1|o|3630|-23202|-46356
+Moinho 2|o|3630|-23227|-46321
+Lagoa do Moita|o|1276|-7486|-36180
+Sítio Moita|o|1049|-7267|-39690
+Moita do Coco|o|523|-5562|-44008
+Moitas|o|1782|-10617|-36844
+Moitinha|o|2823|-19921|-45025
+Moita dos Pulcas|o|1727|-9306|-37372
+Moinhos|o|2964|-19921|-44860
+Moinhos 01|o|3054|-22721|-46361
+Moinhos 02|o|3054|-22726|-46357
+Moinhos 03|o|3054|-22731|-46351
+Moita|o|1787|-10362|-36918
+Fazenda dos Moinhos|o|2681|-19775|-45100
+Moinhos|o|2681|-19767|-45090
+Moinho|o|2774|-22114|-45292

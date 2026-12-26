@@ -1,0 +1,59 @@
+Ernesto Geisel|b|1337|-7178|-34869|13683
+Parque Erasmo Assunção|b|3801|-23641|-46503|14131
+Jardim Nova Era|b|3224|-22761|-43502|12309
+Ernani Sátiro|b|1337|-7171|-34891|10321
+Nova Era|b|2663|-21711|-43422|11017
+Ernani|b|4102|-23329|-51112|10349
+Ermida|b|3560|-23195|-46978|6185
+Ermelinda|b|2309|-19886|-43960|2597
+Ermitage|b|3260|-22419|-42948|6145
+Nova Era|b|3368|-23359|-46730|6603
+Ernesto do Nascimento|b|2309|-20009|-44032|1852
+Ermo|b|4793|-30125|-51323|4243
+Ercina Lapenda|b|1620|-7986|-35040|3008
+Nova Era|b|5201|-16101|-57666|3249
+Praia do Ervino|b|4553|-26415|-48604|3521
+Érica|b|4902|-28301|-53518|2260
+Érico Veríssimo|b|5066|-27455|-53941|2337
+Nova Era|b|5183|-14045|-52159|1359
+Ernesto Zortea|b|4367|-27385|-51230|983
+Ernani Dias de Moraes|b|4836|-28200|-51531|883
+Ernandes Gonçalves|b|17|-11166|-61914|529
+Jardim Nova Era|b|5155|-23052|-54192|266
+Ernesto Melo|b|2176|-12966|-39270|107
+Vila Nova Era|b|5115|-22293|-53274|159
+Erni Pereira Alves|b|4925|-31447|-53125|106
+Ermelino Matarazzo|d|3829|-23490|-46479
+Ermidinha|d|2743|-16432|-44091
+Ernesto Alves|d|4978|-29364|-54733
+Alto Erval Novo|d|5066|-27514|-53953
+Ercilândia|d|3957|-24193|-53647
+Erondina|q|3829|-23659|-46729
+Vila do Erasmo|p|223|-2197|-48742
+Era Nova|p|1903|-15678|-39312
+Erval de Cima|p|4212|-24521|-50844
+Ererê|p|914|-4235|-38598
+Ermo|p|1101|-6543|-36509
+Erê|q|2034|-11182|-40499
+Erepecuru|q|234|-1767|-55859
+Ereahurupiena|i|232|-418|-55719
+Erepecuru|q|232|-1258|-56034
+Ericeira|p|2926|-22000|-43143
+Ernesto Machado|n|3246|-21629|-41622
+Erva Cidreira|q|563|-3109|-44979
+Eren Mutan Ken|i|150|4586|-60136
+Fazenda Nova Era|o|5569|-15964|-48090
+Residencial Nova Era|n|3764|-22895|-45308
+Era Nova|n|2262|-18955|-41955
+Ernesto Che Guevara|a|814|-5916|-43078
+Ermo|o|509|-4195|-43001
+Fazenda Erva Moura|o|1029|-3873|-39119
+Fazenda Erva Moura I|o|1029|-3874|-39116
+Comunidade Nova Era|o|2904|-19452|-47585
+Ererê I|o|914|-4232|-38591
+Ererê II|o|914|-4242|-38608
+Ererê III|o|914|-4249|-38615
+Ermo|o|2622|-20375|-45280
+Ernesto Che Guevara|o|1828|-8699|-39256
+Ererê|o|892|-4226|-38594
+Ererê I|o|892|-4230|-38582

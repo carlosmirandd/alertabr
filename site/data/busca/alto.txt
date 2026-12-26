@@ -1,0 +1,700 @@
+Alto Boqueirão|b|4005|-25540|-49237|51178
+Bairro Alto|b|4005|-25411|-49207|42767
+Alto Vera Cruz|b|2309|-19910|-43891|18941
+Alto do Cabrito|b|2162|-12911|-38475|15654
+Alto Maron|b|2239|-14849|-40822|28441
+Alto do Céu|b|1337|-7084|-34868|18728
+Alto da Terezinha|b|2162|-12880|-38477|12121
+Alto da Boa Vista|b|3242|-22961|-43261|8079
+Alto do Coqueirinho|b|2162|-12941|-38373|11005
+Alto do Mateus|b|1337|-7138|-34911|15348
+Alto da Balança|b|949|-3765|-38513|10407
+Alto José do Pinho|b|1596|-8022|-34908|11313
+Alto José Bonifácio|b|1596|-8013|-34913|10365
+Alto do Sumaré|b|1162|-5239|-37335|18910
+Alto da Rua XV|b|4005|-25427|-49251|8102
+Alto Caiçaras|b|2309|-19897|-43975|6729
+Alto de São Manoel|b|1162|-5211|-37333|14287
+Alto Turu|b|633|-2510|-44195|13354
+Alto Santa Terezinha|b|1596|-8016|-34908|6620
+Alto da Glória|b|4005|-25420|-49262|6242
+Alto|b|3543|-21250|-48341|18474
+Alto das Pombas|b|2162|-13001|-38514|4986
+Alto Umuarama|b|3067|-18886|-48241|7335
+Alto Branco|b|1293|-7204|-35881|8349
+Morro Alto|b|4046|-25376|-51446|11116
+Alto Tarumã|b|4176|-25412|-49176|12450
+Alto Alegre|b|3980|-24963|-53489|8473
+Alto Barroca|b|2309|-19934|-43969|4397
+Alto da Bondade|b|1575|-7985|-34910|7746
+Alto Brasília|b|1057|-3673|-40342|8690
+Alto da Serra I|b|5219|-15580|-56025|5770
+Alto do Mandu|b|1596|-8022|-34928|4221
+Alto do Santana|b|3759|-22389|-47571|8257
+Alto Alegre|b|882|-5040|-42825|4583
+Alto da Conquista|b|1575|-7981|-34899|6240
+Alto Cristo|b|1057|-3686|-40360|7250
+Alto dos Passos|b|2663|-21777|-43347|5077
+Alto Lage|b|3113|-20332|-40373|5866
+Alto Alegre I|b|994|-3832|-38607|6616
+Alto dos Pinheiros|b|2309|-19931|-44004|2997
+Alto Ribeirão Leste|b|4398|-27706|-48520|4410
+Alto de Pinheiros|b|3677|-22741|-47173|7664
+Alto de São Pedro|b|3871|-23032|-45544|5142
+Alto Guaramiranga|b|924|-4357|-39305|8139
+Alto da Mangueira|b|994|-3887|-38630|5357
+Alto José Leal|b|1648|-8113|-35303|6488
+Alto Do Cocar|b|1590|-9374|-40533|4420
+Alto do Moura|b|1509|-8293|-36028|4444
+Alto Santa Maria|b|817|-2946|-41744|5886
+Alto|b|3260|-22439|-42980|5787
+Alto do São Bento|b|4437|-27084|-48624|6719
+Alto da Conceição|b|1162|-5200|-37349|4484
+Alto do Cruzeiro|b|1652|-9748|-36655|4574
+Alto do Cruzeiro|b|2044|-9430|-40496|4432
+Alto São Francisco|b|1039|-4965|-38994|6349
+Alto da Boa Vista|b|1267|-7132|-34940|6313
+Alto da Maravilha|b|2044|-9422|-40504|4164
+Alto da XV|b|4046|-25383|-51459|4515
+Alto Ribeirão|b|4398|-27705|-48538|2985
+Alto Cascavel|b|4046|-25400|-51515|4441
+Alto do Limoeiro|b|2804|-18566|-46479|4579
+Alto da Nação|b|1575|-8001|-34854|3482
+Alto Uruguai|b|3217|-22798|-43465|4386
+Alto Santo Antonio|b|1501|-8027|-34988|4453
+Centro Alto|b|3753|-23718|-46414|4878
+Alto da Bonança|b|994|-3862|-38575|3727
+Alto de São João|b|3871|-23031|-45552|3158
+Alto das Flores|b|2315|-19935|-44186|2623
+Alto da Alegria|b|913|-7302|-39294|4675
+Alto da Aliança|b|2044|-9447|-40498|3122
+Alto Pedregulho|b|3475|-22799|-45198|4047
+Alto da Boa Vista|b|3113|-20323|-40363|2710
+Jardim Alto da Boa Vista|b|5309|-14659|-57464|4079
+Alto|b|5111|-20469|-55787|5413
+Alto Jardim do Vale|b|3475|-22775|-45190|3777
+Alto São João|b|1018|-3996|-38618|4166
+Alto da Penha|b|941|-7243|-39410|3503
+Alto São Miguel|b|1465|-7903|-34906|3841
+Alto União|b|3112|-20884|-41096|2852
+Alto do Alencar|b|2044|-9434|-40494|2582
+Alto Bonito|b|4359|-26787|-50998|3903
+Alto da Boa Vista|b|1784|-10905|-37691|3479
+Alto do Sol Nascente|b|1575|-7981|-34906|2040
+Alto do Céu|b|1539|-7806|-34931|2895
+Alto Alegre II|b|994|-3838|-38610|2233
+Alto Alegre|b|21|-12732|-60118|2982
+Alto Maron|b|2003|-14785|-39271|2372
+Alto do Garrote|b|934|-3681|-38708|1878
+Alto Amarelo|b|3112|-20860|-41113|2220
+Alto da Caixa D'Água|b|1543|-8516|-35122|2642
+Alto Arroio|b|4422|-28157|-48690|2984
+Alto da Bela Vista|b|2967|-19303|-46048|3255
+Alto das Palmeiras|b|4369|-26188|-50407|2897
+Alto Alegre|b|11|-10878|-61897|2079
+Alto|b|3352|-22886|-48433|1954
+Alto Brilhante|b|1062|-6007|-40290|2598
+Alto da Tijuca|b|4369|-26159|-50394|2691
+Alto do Cruzeiro|b|1716|-9402|-36629|2454
+Alto Monte Cristo|b|3112|-20849|-41151|1707
+Alto da Glória|b|4158|-26478|-52012|2731
+Alto Bonito|b|237|-3845|-50633|2770
+Alto da Boa Vista|b|5180|-20768|-51720|1818
+Alto Alegre|b|978|-3501|-39588|1832
+Alto Paulista|b|4677|-29664|-51055|2380
+Alto do Jucá|b|967|-6384|-39291|2008
+Alto dos Caiçaras|b|2804|-18567|-46510|1629
+Alto das Antenas|b|2309|-19997|-43989|632
+Alto Da Palmeira|b|1543|-8519|-35120|1863
+Alto da Boa Vista|b|1501|-8015|-34981|1591
+Alto da Lagoa|b|4064|-25487|-50669|2120
+Alto Alegre|b|923|-7066|-40374|2844
+Alto Independência|b|3112|-20851|-41101|1395
+Alto da Boa Vista|b|998|-3522|-40350|2411
+Alto Feliz|b|4329|-28946|-49486|1874
+Alto da Colina|b|2804|-18574|-46490|1408
+Alto da Bela Vista|b|1465|-7912|-34896|1660
+Alto dos Cajueiros|b|3211|-22387|-41777|1171
+Alto da Glória|b|4064|-25469|-50638|1939
+Alto Alegre|b|948|-3804|-40262|2609
+Alto do Surubi|b|3237|-22471|-44436|1429
+Alto da Colina|b|5259|-13832|-56089|1845
+Alto da Boa Vista|b|1013|-4709|-40578|2257
+Alto da Boa Vista|b|4978|-29210|-54859|1891
+Alto do Parque|b|4837|-29453|-51954|1488
+Alto Santa Inês|b|1584|-7972|-35580|2104
+Alto Alegre|b|1331|-7321|-35340|2247
+Alto da Esperança|b|1584|-7972|-35586|2017
+Alto da Cadeia|b|998|-3518|-40342|1744
+Alto Jacu|b|3203|-22690|-42812|901
+Alto Tiradentes|b|1007|-5106|-38356|1372
+Alto do Murici|b|785|-2897|-41624|1713
+Alto Alegre|b|1453|-7668|-36881|2096
+Alto da Liberdade|b|1048|-3451|-40210|1656
+Alto São Sebastião|b|4164|-25517|-48515|964
+Alto Novo Parque|b|3112|-20835|-41114|850
+Alto dos Quatorze|b|971|-4339|-40720|1423
+Alto da Seriema|b|564|-5518|-43208|1556
+Alto Alegre|b|994|-3832|-38623|699
+Alto do Motor|b|920|-5126|-39735|1161
+Alto do Tenente|b|1073|-6802|-39321|1244
+Residencial Alto dos Pinheiros|b|3532|-24124|-49351|1169
+Alto da Glória|b|1795|-10216|-37397|1177
+Alto Peró|b|3056|-21689|-45263|952
+Alto do Rosário|b|913|-7318|-39310|921
+Alto do Bronze|b|4764|-29510|-51960|1259
+Alto Brilhante|b|1038|-5845|-40696|1480
+Alto do Padeiro|b|935|-6609|-39057|1397
+Alto do Velame|b|1045|-4954|-37975|888
+Alto da Queiroz|b|920|-5123|-39740|993
+Alto de São Marcos|b|1655|-9836|-35902|1895
+Alto da Bronze|b|4657|-29602|-51927|1614
+Alto Alegre|b|1032|-5800|-39427|1442
+Alto da Cruz|b|749|-6763|-43004|908
+Alto Paraíso|b|4902|-28303|-53491|1023
+Alto da Boa Vista|b|1039|-4965|-39012|805
+Alto da Boa Vista|b|1006|-4797|-40059|1373
+Alto Bonito|b|785|-2889|-41661|1044
+Alto Pontes|b|1068|-6647|-38700|1777
+Alto dos Passos|b|3237|-22473|-44449|612
+Alto do Cruzeiro|b|1469|-8714|-35517|1060
+Alto da Tubiba|b|1377|-7071|-37284|641
+Alto Alegre|b|49|-11125|-62375|1335
+Alto Paraná|b|4485|-28356|-49283|970
+Alto Niterói|b|2398|-18985|-46307|895
+Alto Alegre|b|564|-5513|-43199|794
+Alto da Guia|b|749|-6791|-43017|599
+Alto Rolantinho|b|4955|-29690|-50553|866
+Alto Pedregal|b|4836|-28204|-51516|776
+Alto da Bela Vista|b|926|-4226|-39199|940
+Alto Alegre|b|3236|-22115|-41471|816
+Alto da Glória|b|4576|-27100|-51246|1049
+Jardim Alto Sol|b|2433|-19931|-48385|655
+Alto dos Maias|b|1032|-5808|-39419|791
+Alto da Colina|b|4237|-25826|-53477|783
+Alto Bela Vista|b|1584|-7981|-35593|590
+Alto Vila Nova|b|3115|-19541|-40634|346
+Jardim do Alto|b|4823|-29599|-51154|628
+Alto Jamari|b|1|-9925|-63078|351
+Alto da Olaria|b|713|-4816|-42179|472
+Alto Caturité|b|1584|-7973|-35584|550
+Alto da Bela Vista|b|4629|-30081|-51726|699
+Alto|b|5296|-14814|-56425|648
+Alto Bonito|b|4581|-26619|-50663|790
+Alto Paraguaçu|b|4435|-26386|-49917|519
+Alto da Alegria|b|891|-7375|-39050|689
+Alto Esplanada|b|2558|-18845|-41938|219
+Alto da Colina|b|4010|-25746|-53061|399
+Alto Vistoso|b|876|-7604|-40815|600
+Alto da Paz|b|990|-6521|-39518|485
+Alto da Pedra|b|4654|-28662|-50436|622
+Alto|b|4151|-25642|-53342|585
+Alto Timbó|b|4581|-26627|-50665|697
+Alto da Glória|b|4168|-26235|-52711|268
+Alto do Juazeiro|b|1112|-6949|-36719|680
+Alto Paraíso|b|3234|-22401|-44255|484
+Alto do Bom Princípio|b|969|-4912|-40750|418
+Alto da Caixa d’Água|b|1453|-7676|-36888|351
+Alto do Açude|b|669|-5885|-42632|340
+Alto Giovannini|b|2456|-19518|-42632|166
+Alto do Rosário|b|2720|-19225|-45968|517
+Vila Alto do Sumaré|b|3335|-20938|-48455|175
+Alto da Floresta|b|935|-6599|-39065|253
+Alto da Serra|b|3199|-22592|-43261|68
+Alto do Jorge|b|1453|-7675|-36880|258
+Alto da Santa Cruz|b|3870|-23359|-47862|127
+Alto do Bem-Ti-Vi|b|1032|-5809|-39413|240
+Alto da Delegacia|b|926|-4225|-39194|224
+Alto do Remédio|b|1107|-6412|-36800|248
+Alto da Bela Vista|b|962|-4819|-38822|196
+Alto da Bela Vista|b|1112|-6940|-36725|201
+Alto São Luís|b|1021|-4757|-37970|158
+Alto da Colina|b|4351|-26737|-52398|180
+Alto Gasparinho|b|4406|-26973|-48916|36
+Alto Vermelho|b|851|-5938|-42110|51
+Alto de Pinheiros|d|3829|-23554|-46709
+Alto da Serra|b|3811|-23841|-46462
+Alto da Serra|d|4377|-27031|-52788
+Alto de Santa Helena|d|2558|-18654|-41572
+Morro do Alto|d|3522|-23480|-47956
+Alto Paredão|d|4969|-29403|-52408
+Alto da Brancal|d|3523|-24110|-48808
+Alto da União|d|4807|-28454|-53859
+Alto Maranhão|d|2442|-20560|-43848
+Alto Belo|d|2321|-16933|-43737
+Alto Santana|d|5161|-19555|-51426
+Alto Bonito|d|1489|-8505|-35797
+Alto Porã|d|4074|-24353|-51692
+Alto Pongal|d|3103|-20722|-40782
+Alto Mutum Preto|d|3107|-19275|-40908
+Alto Erval Novo|d|5066|-27514|-53953
+Alto do Capim|d|2254|-19866|-41236
+Alto Caxixe|d|3169|-20404|-41086
+Alto Coité|d|5280|-15739|-54338
+Alto Lindo|d|963|-3982|-40943
+Alto Alegre|d|4370|-27382|-51669
+Alto Caldeirão|d|3160|-19955|-40743
+Alto Santa Maria|d|3160|-19899|-40762
+Alto Alegre|d|3991|-22898|-51888
+Alto Faraday|d|3976|-25585|-53647
+Alto Castelinho|d|3168|-20518|-40984
+Alto do Amparo|d|4288|-24743|-50542
+Alto Norte|d|3147|-20243|-41405
+Alto Alvorada|d|5491|-17151|-48162
+Alto Bonito|d|2093|-11723|-40407
+Alto Porã|d|3683|-20073|-47485
+Alto Alegre do Iguaçu|d|3977|-25481|-53482
+Alto Lindo|d|366|-8385|-47767
+Sítio Alto|d|4630|-29189|-53022
+Alto Calçado|d|3163|-20946|-41620
+Alto do São João|d|4223|-24551|-52105
+Alto Recreio|d|4956|-27680|-52840
+Alto Santa Fé|d|4150|-24391|-53932
+Morro Alto|d|4847|-29778|-50174
+Bairro Alto|d|3629|-23477|-45351
+Alto Pião|d|2937|-19403|-41435
+Alto Alegre|d|4703|-31730|-52828
+Alto Sucuriú|d|5160|-19319|-52702
+Alto Uruguai|d|5055|-27308|-54136
+Alto Bonito|d|380|-9207|-47050
+Alto do Jaceguava|n|3829|-23782|-46753
+Alto da Viração|p|1957|-12353|-38899
+Alto de Areias|p|3191|-21917|-41212
+Alto da Boa Vista|p|4030|-25415|-54510
+Alto Moledo|p|3112|-20742|-41106
+Alto Cruzeiro - Acupe|q|2162|-12944|-38460
+Alto Sereia|q|2162|-13011|-38500
+Alto do Tororó|q|2162|-12815|-38484
+Alto Bela Vista|p|1865|-12167|-44860
+Alto do Batista|p|817|-2916|-41797
+Alto do Araticum|p|2120|-9415|-38255
+Vila Alto Alegre|p|1|-9715|-63515
+Alto dos Pereiras|p|995|-4012|-38857
+Alto Alegre|p|469|-4173|-44962
+Alto Fogoso|p|469|-4119|-44576
+Alto Cidade Universitária|n|3375|-22787|-47064
+Alto Alegre|p|2201|-11585|-38995
+Alto da Cheia|p|903|-4581|-37724
+Alto Brasil|p|533|-5625|-45767
+Alto do Coco|p|533|-5435|-45823
+Alto da Boa Vista|p|893|-2863|-40062
+Alto Vermelho|p|2002|-12443|-40114
+Morro Alto|p|476|-2970|-42951
+Alto da Várzea|p|966|-6510|-38668
+Alto Alegre|p|512|-4033|-43929
+Alto Alegre|p|1994|-11937|-39699
+Alto São João|p|2956|-16014|-44949
+Alto Bonito|p|1675|-9377|-38066
+Alto|p|2220|-11059|-38918
+Alto Alegre ou Guloso|p|2086|-10508|-39574
+Alto Vermelho|p|999|-7308|-38806
+Alto do Meio|p|713|-4800|-42118
+Alto do Recife|p|713|-4803|-42186
+Alto Alegre|p|548|-4526|-45105
+Alto Alegre|p|971|-4327|-40636
+Alto Vermelho|p|1466|-7657|-37554
+Alto Lindo|p|1908|-10662|-39650
+Alto do Garrote|p|1748|-9899|-36337
+Alto Jatobá|p|2854|-15904|-43097
+Alto de Areia|p|587|-4786|-44584
+Alto dos Balbinos|p|1681|-9798|-36802
+Alto do Coco|p|656|-5167|-44688
+Alto da Bela Vista|p|1781|-10946|-37402
+Alto das Barreiras|p|1944|-8770|-39663
+Alto Flexa|p|483|-4157|-46700
+Alto da Bela Vista|p|2135|-12443|-38312
+Alto do Bode|p|592|-3654|-45441
+Alto Alegre|p|1639|-7834|-40324
+Alto Brasil|p|665|-4028|-45360
+Lagoa do Alto|p|986|-7636|-39266
+Alto da Cabeceira|q|2239|-14730|-40807
+Alto Bonito|p|622|-3171|-42314
+Alto Alegre|i|934|-3702|-38693
+Alto|p|2144|-10904|-39188
+Alto da Cruz|p|457|-3959|-46026
+Alto do Abel|p|614|-2489|-45787
+Alto Formoso|p|615|-3405|-42604
+Alto do Caixão|q|4916|-31486|-52484
+Alto Caixão|q|4916|-31455|-52500
+Alto do Meio|p|1581|-8562|-36004
+Alto da Boa Vista|n|3851|-23630|-46303
+Alto Bonito|p|606|-7408|-46921
+Alto da Maricota|p|586|-4471|-45548
+Comunidade Alto Pentecoste|p|61|-7466|-72957
+Alto dos Coelhos|p|1650|-9354|-37904
+Sítio Alto da Boa Vista|p|1650|-9239|-37934
+Alto da Lagoinha|p|2222|-13162|-39578
+Alto Alegre|p|1623|-7802|-39150
+Alto Feliz|p|927|-3919|-40556
+Alto dos Honórios|p|927|-4014|-40591
+Alto da Cruz|p|1984|-11756|-41910
+Vila Alto Alegre|p|26|-9714|-63514
+Alto dos Barros|p|523|-5706|-44089
+Alto Camapu|p|267|-728|-48069
+Alto Pererú|p|267|-722|-48056
+Alto Alegre|p|1777|-11428|-37545
+Alto Alegre|p|1867|-11529|-39110
+Alto Bonito|p|2070|-14323|-43708
+Alto Bonito|p|2140|-11366|-42012
+Alto do Gero|p|546|-5030|-44773
+Alto da Fumaça|p|550|-4011|-44927
+Alto de São Francisco|p|1978|-12980|-42218
+Alto do Coqueiro|p|2202|-11479|-40274
+Alto da Cruz|p|2225|-11485|-42037
+Alto do Cedro|p|558|-3271|-42259
+Condomínio Alto da Boa Vista|n|5546|-16762|-49103
+Alto Itacuruçá ou São Alto|q|151|-1891|-48926
+Chácara Alto da Boa Vista|n|2848|-21772|-46639
+Alto do Rosário|p|1947|-13716|-41739
+Alto Bonito|p|485|-4140|-45001
+Alto Amor|q|2039|-13853|-40091
+Alto Bonito|p|553|-4904|-45458
+Alto Bravo|p|3090|-16775|-42460
+Alto da Cruz|p|438|-5723|-47750
+Alto do Zumbi|p|438|-5591|-47726
+Alto da Cajazeira|p|1847|-10590|-40275
+Alto Alegre|p|645|-5278|-43867
+Alto do Acará|q|168|-1506|-48618
+Alto|n|941|-7121|-39440
+Alto Iguape|q|3125|-20576|-40524
+Alto Alegre|q|174|-1283|-46971
+Alto Bravo|p|2312|-16777|-42462
+Alto do Cândidos|p|1151|-6400|-38419
+Alto da Fumaça|p|644|-3920|-45264
+Alto Paraíso|p|5322|-9941|-57133
+Alto São Fernando|n|3677|-22742|-47205
+Alto Grande|p|1324|-7523|-35841
+Alto Guarajus|p|6|-12963|-60885
+Alto Morro|q|2176|-13049|-39247
+Alto Ferrão|p|975|-4729|-37807
+Alto do São Francisco|p|1538|-8620|-36261
+Alto do Cai Nágua|p|2013|-13729|-39613
+Alto da Luanda|q|1622|-7772|-38343
+Alto Bonito|q|593|-2529|-45115
+Alto dos Pretos|q|593|-2552|-45143
+Alto Fechado|n|1018|-3896|-38561
+Alto Alegre|q|2034|-11378|-40459
+Alto Alegre|q|961|-4138|-38497
+Alto Boa Vista|q|961|-4130|-38498
+Alto Estrela|q|961|-4140|-38490
+Alto da Boa Vista|q|961|-4132|-38494
+Alto da Serra|n|3832|-23583|-47069
+Alto do Sabiá|n|3832|-23525|-46999
+Alto do Bonito|q|2196|-10634|-40136
+Alto Cigano|q|2196|-10465|-40197
+Alto da Maravilha|q|2196|-10464|-40218
+Alto Alegre|p|857|-4001|-41439
+Alto Caracol|p|5123|-21736|-56879
+Alto Formoso|p|709|-7548|-41858
+Comunidade Alto Alegre|i|114|-3732|-57224
+Alto São Luiz|p|2434|-19945|-41624
+Alto da Esperança|q|541|-3273|-44080
+Alto de Pedra|q|541|-3231|-44113
+Alto Brejo|n|1052|-3534|-39155
+Alto do Cruzeiro-Acupe|q|2175|-12661|-38749
+Alto Jaru|i|10|-10949|-63005
+Alto de Piedade|n|3692|-23753|-47423
+Alto|p|1316|-6734|-37566
+Loteamento Alto de Campina|n|1396|-7285|-35930
+Alto Pindorama|n|255|-713|-47299
+Morro Alto|q|4897|-29899|-50246
+Alto Boa Vista|n|3377|-22731|-45618
+Alto do Tamanduá|q|1735|-9342|-37281
+Alto Vermelho|p|1285|-7089|-37227
+Alto Rio Possmoser|n|3159|-20068|-40840
+Alto Santa Maria|n|3159|-20112|-40834
+Sítio Alto|q|1821|-10751|-37752
+Alto Alegria|q|611|-2460|-45487
+Alto do Caixão|q|5005|-31260|-52321
+Alto dos Bois|q|2377|-17659|-42351
+Alto da Boa Vista|n|2714|-20100|-44406
+Alto Grande|q|637|-3945|-44363
+Alto Piquizeiro|q|608|-2960|-44203
+Alto da Tapera|q|2040|-10036|-38379
+Loteamento Alto do Taquaral|n|3645|-21487|-49239
+Alto Douro|i|86|-8835|-67701
+Alto Alegria|q|657|-1740|-45517
+Alto Supucaial|q|616|-3190|-44170
+Alto Brasil|i|460|-5299|-46720
+Alto Bonito|i|59|-9358|-71015
+Alto do Silva|q|2125|-10549|-42610
+Alto Bandeirante|p|5290|-16420|-54262
+Alto Capim|q|1911|-11379|-40015
+Alto Bonito|q|486|-3760|-42747
+Alto da Floresta|n|1164|-6083|-35198
+Alto dos Coqueiros|n|1164|-6086|-35192
+Alto de Negras|q|1546|-8986|-37486
+Residencial Alto da Boa vista|n|3412|-21332|-47717
+Alto Ipixuna|q|202|-1413|-51645
+Alto Pucuruí|q|202|-1410|-51645
+Alto do Cercado|n|3299|-23542|-47660
+Alto do Angelim|i|483|-3635|-45497
+Alto Bonito|q|589|-3229|-45164
+Alto Bonito|q|513|-1817|-44874
+Alto Gavião 1|i|1496|-8513|-39432
+Alto Gavião 2|i|1496|-8518|-39433
+Alto Gavião 3|i|1496|-8502|-39421
+Alto Gavião 4|i|1496|-8507|-39429
+Alto Estrela|q|2117|-12694|-43178
+Alto Jatobá|q|2117|-12773|-43203
+Alto do Camelo|q|1888|-12568|-38854
+Alto do Schuenck|n|3184|-22238|-42449
+Alto Alegre|q|2142|-13448|-39509
+Alto Ramalho|i|5267|-14292|-54736
+Vila Alto Alegre|n|3605|-20927|-51106
+Morro Alto|n|3565|-23016|-47846
+Bairro Alto|q|256|-734|-48586
+Alto do Mato Verde|q|1902|-11620|-41624
+Alto Bonito|q|588|-2867|-45289
+Alto do Santana|q|5419|-15930|-50139
+Alto Alegre|q|1009|-3260|-40116
+Alto Trovoada|q|2726|-17604|-42307
+Alto de Pedra 2|q|563|-2946|-45093
+Alto de Pedra|q|563|-2943|-45082
+Alto da Serra|i|22|-11904|-62518
+Alto Rolante|n|4955|-29640|-50504
+Vila Alto Bonito|a|216|-5600|-49341
+Alto Boa Vista|n|4209|-25744|-53536
+Alto Bonito|q|2184|-11096|-41669
+Alto Alegre|n|4287|-24297|-54061
+Alto do Papagaio|q|1958|-10628|-40268
+Alto da Serra do Mar|q|3239|-22877|-44222
+Alto da Fonseca|q|2838|-20624|-43316
+Alto São Mateus|n|4123|-26382|-53080
+Alto Bonito|q|1877|-11947|-41271
+Alto Arraia|i|139|2855|-60209
+Alto da Vitória|i|5202|-14270|-53377
+Alto das Negras|q|1666|-8994|-37487
+Alto de Negras 2|q|1666|-8994|-37479
+Vila do Alto|q|1871|-11686|-38684
+Alto Pinhal|i|3989|-26388|-52334
+Loteamento Alto do Tietê|n|3350|-21665|-49138
+Alto do Jitaí|q|2148|-11560|-39422
+Alto de Pedra|q|578|-2942|-45080
+Alto Capim|q|2202|-11509|-40207
+Alto do Tamanduá 2|q|1727|-9331|-37289
+Alto do Tamanduá|q|1727|-9341|-37285
+Alto do Tamanduá 4|q|1727|-9335|-37271
+Alto Boa Vista|i|1859|-10667|-38604
+Alto São José|q|3090|-16739|-42213
+Alto Cajazeira|q|1847|-10586|-40274
+Alto São José|n|3106|-20899|-41209
+Alto Jatibocas|n|3133|-20003|-40888
+Alto de Pariconha|i|1718|-9259|-38007
+Alto Benedito|n|4345|-26783|-49410
+Alto Grande|q|2817|-15541|-44364
+Alto Bonito|q|647|-1762|-44940
+Comunidade Alto Garça|n|5230|-16289|-53585
+Alto Capim|q|2145|-11483|-40178
+Alto do Tambá|i|1261|-6658|-34964
+Alto Caititu|q|2312|-16993|-42429
+Alto Alegre|q|2172|-11967|-38836
+Alto do Tanque|q|2172|-12048|-38858
+Alto da Boa Vista|q|1711|-9507|-37826
+Alto Jamari|i|35|-10709|-63455
+Alto Alegre|n|50|-9770|-62173
+Conjunto Alto da Barra|n|1655|-9821|-35928
+Alto dos Bois|q|2274|-17663|-42355
+Alto Boa Vista|q|1827|-13245|-41659
+Alto da Boa Vista|q|1827|-13243|-41659
+Alto do Sossego|n|1707|-9539|-37305
+Alto Alegre|q|503|-2216|-44909
+Alto Mosquitinho|n|4314|-27340|-49703
+Alto Rio Pequeno|n|4408|-28188|-49207
+Condomínio Alto da Serra|n|5523|-16594|-49643
+Alto São Pedro|n|766|-7930|-41195
+Alto da Madeira|q|1686|-9707|-37240
+Recanto Alto da Boa Vista|n|3749|-20463|-47505
+Morro Alto|q|866|-9299|-42632
+Alto da Conceição|n|2942|-21825|-42857
+Alto dos Santos|o|1957|-12031|-38951
+Alto Bonito|a|1908|-10948|-39268
+Alto Bonito|a|460|-5015|-46799
+Alto da Cabaceira|o|1590|-9440|-40560
+Alto dos Pinheiros|o|3570|-22572|-47314
+Alto Boa Vista|o|4030|-25414|-54495
+Alto do Bonito|a|180|-1802|-46320
+Alto Grande|a|1255|-6497|-35732
+Alto da Maravilha|o|2918|-19703|-43880
+Loteamento Alto da Glória|o|5306|-11967|-55500
+Alto de Santo Antônio|a|1793|-10378|-36586
+Alto Vieiras|o|3223|-22277|-42716
+Alto de Vieira|o|3223|-22260|-42703
+Alto dos Cinquenta|o|3223|-22349|-42426
+Alto do Bom Sucesso|o|5546|-16615|-49078
+Alto da Felicidade|a|1182|-5366|-36613
+Alto Queimado|o|4020|-25732|-49304
+Alto Alegre|o|501|-4995|-43110
+Alto|l|1779|-11238|-37791
+Alto do Cantinho|l|1566|-8708|-36271
+Alto da Felicidade|a|1077|-5447|-36652
+Alto Celeste|a|5317|-12429|-55486
+Alto Bonito|a|393|-7642|-48286
+Alto São Jacinto|o|3048|-17822|-41481
+Alto Linha Santa Cruz|o|4969|-29644|-52406
+Residencial Alto do Vale|o|3929|-23366|-51484
+Alto São João|o|2281|-18569|-48300
+Alto Novo|o|508|-4702|-43780
+Alto Novo II|o|508|-4701|-43786
+Alto da Bacabinha|o|508|-4521|-43880
+Alto da Cascalheira|o|1817|-10975|-37254
+Alto do Bernardo|o|1817|-10972|-37216
+Alto do Cristo|o|1817|-11002|-37189
+Alto Maria Gomes|l|1584|-7990|-35527
+Alto da Bela Vista|l|1584|-7981|-35540
+Alto do Morro|o|2176|-13043|-39243
+Alto da Vassoura|o|995|-4029|-38844
+Alto do Boi|o|995|-4002|-38838
+Alto do Boi I|o|995|-4003|-38823
+Alto da Taboca|o|469|-4100|-44712
+Alto dos Crentes|o|469|-4255|-44722
+Alto Alegre|a|1336|-6575|-37801
+Alto dos Guardas|o|2794|-19779|-44686
+Morro Alto|o|2973|-21350|-44494
+Alto do Caboclo|o|1535|-8250|-35586
+Alto da Colonia|o|3523|-23721|-48910
+Alto José|o|612|-4061|-45410
+Alto dos Canudos|o|826|-7169|-41558
+Alto de Fora|o|2201|-11719|-38999
+Alto do Cantinho|o|2201|-11609|-39056
+Sítio Alto de Pedra|l|1527|-7996|-38018
+Alto Vermelho|o|1017|-4217|-38421
+Alto de Pedra|l|1730|-10114|-36752
+Alto Vermelho|o|1716|-9381|-36699
+Alto do Frutuoso|o|1716|-9307|-36683
+Alto Bonito|l|1878|-12842|-42719
+Alto Bonito|o|1929|-11667|-39253
+Alto da Caixa Dagua|o|1929|-11589|-39194
+Alto da Boa Vista I|o|893|-2862|-40066
+Alto do Cheiro|l|1808|-11097|-37734
+Alto do Tamboril|o|1578|-7896|-40145
+Sítio Alto Zé de Tica - Sítio Duas Estradas|o|1628|-7962|-35730
+Alto da Tapera|o|830|-4204|-41832
+Alto Alegre|o|1007|-4515|-38359
+Alto da Bala|o|1007|-4858|-38354
+Alto Vistoso|o|1062|-5898|-39908
+Alto da Várzea dos Batistas|o|966|-6501|-38667
+Alto da Várzea dos Batistas II|o|966|-6512|-38662
+Alto da Cana|o|512|-4130|-44028
+Alto do Cedro|o|512|-4040|-43934
+Alto Bonito|o|613|-4078|-45952
+Alto São Francisco|o|613|-3885|-45683
+Alto da Cruz|o|613|-3846|-45694
+Alto do Bode|o|613|-4213|-46159
+Alto Bonito|o|490|-4285|-46381
+Alto Alegre|o|918|-4355|-38082
+Alto das Caraúbas|o|918|-4367|-38082
+Alto Alegre|o|659|-2782|-42325
+Alto Tucanos|o|5047|-29602|-50733
+Alto Alegre|o|1860|-10671|-42700
+Alto do Raposo 1|o|1492|-8100|-36339
+Alto do Raposo 2|o|1492|-8097|-36332
+Alto do Maxixe|o|2220|-11117|-38919
+Alto Grande|o|1852|-11081|-39162
+Alto Grande (da Serra dos Bois)|o|1852|-11081|-39162
+Alto do Mira|o|1852|-11208|-39044
+Alto da Graça|o|686|-4195|-42618
+Alto da Estrela|o|2194|-12487|-41722
+Alto do Mocambo|o|2194|-12409|-41869
+Alto São José|o|883|-4644|-42906
+Alto do Oriente|a|1201|-5227|-36057
+Alto Vermelho I|o|999|-7308|-38806
+Alto da Serra|o|2035|-13619|-39982
+Alto do Silva|o|2035|-13525|-39909
+Alto Grande|o|2243|-10940|-42815
+Alto do Curralinho|o|2243|-10871|-42862
+Alto do Gonçalo|o|2243|-11026|-42943
+Alto do Santa Cruz|o|2243|-11423|-43171
+Alto Alegre I|o|980|-2949|-39803
+Alto São Sebastião|o|3159|-20017|-40791
+Alto Alegre I|l|485|-4172|-44963
+Alto da Lapa|o|4094|-25804|-49653
+Alto da Serra|o|4048|-25856|-48960
+Alto Alegre|o|774|-4661|-42626
+Alto Bom Jesus I|o|958|-4131|-40753
+Alto Bonito|o|1795|-10157|-37502
+Alto da Fazenda do Campo|l|3198|-22156|-42559
+Povoado Alto Alegre|o|666|-3240|-45581
+Alto Santa Isabel|o|1073|-6887|-39375
+Alto Santa Isabel I|o|1073|-6886|-39373
+Alto dos Freires|o|465|-3088|-41903
+Alto Sereno|o|808|-6992|-42406
+Assentamento Alto Bonito|o|808|-6937|-42081
+Alto Bonito|o|823|-4450|-41601
+Alto Seco|o|1837|-13107|-39513
+Alto Alegre|o|3936|-24373|-53589
+Alto Nova Almeida|o|3119|-20304|-40837
+Alto Parajú|o|3119|-20346|-40861
+Alto Tijuco Preto|o|3119|-20220|-40941
+Alto do Galvão|o|2125|-10022|-42394
+Alto dos Balbinos 2|o|1681|-9794|-36801
+Alto da Coruja|o|1781|-10943|-37400
+Alto São de Gonçalo|o|2027|-10899|-39878
+Alto do Riachão|o|2027|-10896|-39892
+Povoado Alto das Beatas|o|624|-5634|-44268
+Alto Novo|o|2150|-11849|-39300
+Alto Santo|o|483|-3639|-45924
+Alto Bonito|l|566|-3573|-42614
+Alto Alegre|o|943|-2895|-40419
+Alto Alegre I|o|943|-2894|-40418
+Alto Alegre II|o|943|-2891|-40420
+Alto Alegre|o|1899|-9631|-43369
+Alto Caraíba|o|1899|-9471|-43419
+Alto Alegre|o|582|-5483|-43506
+Alto Floresta do Itapecuru|o|582|-5509|-43856
+Alto|o|991|-6715|-39086
+Alto I|o|991|-6715|-39084
+Alto dos Mendes|o|1059|-5361|-38068
+Alto Alegre|o|665|-4331|-45425
+Morro Alto|o|4505|-26763|-48717
+Alto da Laranjeira|o|1739|-9547|-37408
+Alto Seco|o|3228|-22352|-43466
+Alto da Vitória|o|1888|-12663|-38926
+Alto Peropava|o|3498|-24412|-47563
+Alto da Boa Vista|l|1803|-10708|-36856
+Alto da Morada Nova|o|570|-3467|-45428
+Alto Formoso|o|622|-3397|-42535
+Alto Bonito|o|466|-4930|-45954
+Alto do Caju|o|1985|-11912|-43293
+Alto das Vacas|o|1806|-9904|-37450
+Alto Vermelho|o|689|-3795|-42012
+Alto do Bom Jesus|o|2144|-10717|-38844
+Alto do Mandacaru|o|2144|-10713|-39044
+Novo Alto Alegre|o|457|-3673|-45869
+Alto Grande|o|1674|-9595|-36775
+Sítio Alto Vermelho|o|1570|-8922|-37523
+Alto Paulo Bispo|o|2242|-13612|-39550
+Alto da Boa União|o|2242|-13640|-39714
+Alto de Paulo|o|2242|-13611|-39551
+Alto Vargem Grande|o|3169|-20373|-41165
+Alto Viçosinha|o|3169|-20349|-41163
+Alto Florido|o|4248|-25986|-53588
+Alto Alegre|o|1031|-4083|-38322
+Alto da Pimenta|o|1695|-9699|-36513
+Alto do Major|o|963|-3933|-40933
+Alto do Major I|o|963|-3931|-40925
+Alto do Major II|o|963|-3934|-40923
+Alto do Major III|o|963|-3929|-40918
+Alto da Areia|o|990|-6428|-39419
+Alto da Serra|o|3291|-23532|-48382
+Alto Santo Antônio|o|3160|-19887|-40583
+Alto Grande|o|3236|-22131|-41555
+Alto Grande 2|o|3236|-22121|-41520
+Morro Alto|o|3236|-22111|-41583
+Morro Alto 2|o|3236|-22112|-41584
+Alto da Boa Vista|o|3251|-22146|-42893
+Morro Alto|o|2577|-19374|-46666
+Povoado Alto Bonito|o|594|-3947|-45205
+Alto da Bela Vista|o|2030|-13696|-39132
+Morro Alto|o|2030|-13764|-39271
+Alto Alegre|o|2216|-11485|-38927
+Alto do Bom Sossego|o|1042|-5002|-37925
+Alto do Paulino|o|2634|-19544|-43812
+Sítio Alto do Rio 1|o|1514|-8226|-35497
+Sítio Alto do Rio 2|o|1514|-8223|-35500
+Sítio Alto Guzera|o|1738|-9005|-35959
+Alto Seco|o|591|-4309|-44318
+Comunidade Alto Lourenço|o|3061|-17247|-42709
+Alto do Imigrantes|o|4883|-29597|-50858
+Alto do Leite|o|496|-1768|-45736
+Alto do Tatu|o|1616|-8473|-35851

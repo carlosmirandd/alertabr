@@ -1,0 +1,32 @@
+Bairro Aruana|b|1754|-11008|-37079|17517
+Arujá|b|4261|-25585|-49188|913
+Arumanzal|b|127|-2554|-57870|121
+Aruaru|d|1007|-4578|-38366
+Arumanduba|d|157|-1452|-52495
+Condomínio Residencial Aruã|n|3610|-23470|-46261
+Condomínio Residencial Aruã Brisas|n|3610|-23480|-46270
+Arumanduba|q|151|-1732|-48892
+Loteamento Parque Aruanã|n|3318|-23201|-48984
+Arueira|q|2231|-13434|-39139
+Arumateua Tembé|i|284|-2505|-48193
+Aruma|i|125|1005|-69202
+Arura|i|125|-357|-66336
+Comunidade de Aruti|i|125|-309|-66015
+Aru|i|87|-4371|-59250
+Aruatu|i|305|3373|-51303
+Bairro Arurá|n|3403|-22295|-47182
+Aruma|i|107|-2850|-67259
+Aruanã|n|3392|-20900|-51613
+Aruianã|i|96|-7356|-69944
+Arueira|q|3155|-21152|-40974
+Aruwaity|i|297|1364|-52726
+Arumã|n|3837|-23591|-47834
+Aruaru I|o|1007|-4517|-38358
+Aruaru III|o|1007|-4555|-38360
+Arueira|o|1007|-4692|-38394
+Arueira do Oco|l|2241|-12099|-43886
+Fazenda Aruaris|o|1919|-12350|-38456
+Arueira|o|3245|-21537|-41162
+Arueira|o|454|-4636|-43355
+Sítio Arueira|o|1661|-9375|-37015
+Arueiras|o|1665|-10000|-36760

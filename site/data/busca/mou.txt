@@ -1,0 +1,29 @@
+Moura Brasil|b|949|-3719|-38535|3029
+Alto do Moura|b|1509|-8293|-36028|4444
+Mourão|b|978|-3503|-39597|1763
+Vila Moura|b|967|-6371|-39286|1821
+Moura|b|4788|-29363|-50881|2115
+Mourão|b|3353|-22968|-46498|1166
+Moura|b|4786|-28051|-54360|184
+Mourão|d|3592|-21724|-51181
+Moura e Livramento|p|978|-3531|-39763
+Moura|p|462|-3502|-43031
+Moura|q|234|-1434|-56437
+Mourões|q|808|-7171|-42274
+Mourões|q|728|-7190|-42272
+Vila de Moura|a|81|-1458|-61635
+Mourão Rachado|o|2287|-19593|-46871
+Mourão|o|2611|-22391|-45522
+Comunidade Moura|o|131|-4447|-65483
+Mourão|o|931|-4134|-38359
+Lagoa dos Mourões|o|1716|-9338|-36716
+Vila Moura|o|893|-2881|-40020
+Vila Moura I|o|893|-2980|-40129
+Vila Moura II|o|893|-2976|-40125
+Mousinho|o|661|-3564|-43958
+Mourão|o|1782|-10506|-36944
+Lagoa do Mourão|o|1677|-9334|-36717
+Mourão|o|2624|-20138|-44346
+Moura|o|4368|-27232|-48824
+Fazenda Mourão|o|1882|-11779|-42837
+Fazenda Os Mouras|o|1854|-15248|-39532

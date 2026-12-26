@@ -1,0 +1,25 @@
+Santo Agostinho|b|111|-3093|-60066|16617
+Santo Agostinho|b|3266|-22487|-44074|24698
+Santo Agostinho|b|2309|-19930|-43951|11044
+Agostinho Porto|b|3249|-22788|-43383|11958
+Santo Agostinho|b|1607|-7931|-36195|10368
+Santo Agostinho|b|2162|-12974|-38497|2925
+Agostinho Simonato|b|3112|-20845|-41148|3553
+Agostini|b|4566|-26723|-53535|3204
+Santo Agostinho|b|2558|-18851|-41964|1462
+Agostinho Rodrigues|b|2606|-20242|-43799|1329
+Agostinho Petrone|b|4949|-32056|-52138|217
+Santo Agostinho|b|2296|-18108|-44278|534
+Santo Agostinho|d|1495|-8352|-34949
+Santo Agostinho|d|3099|-18413|-41036
+Lagoa do Agostinho|p|1893|-11777|-41520
+Santo Agostinho|n|2121|-11899|-39662
+Agosto|o|2231|-13317|-39381
+Santo Agostinho|o|2012|-16940|-39669
+Agostinho|o|1795|-10126|-37737
+Sítio Agostinho|o|990|-6408|-39626
+Sítio Agostinho|o|1524|-7960|-35340
+Santo Agostinho|o|1457|-7292|-37201
+Santo Agostinho 2|o|1457|-7292|-37194
+Santo Agostinho|o|1549|-7301|-37191
+Centro do Agostinho|o|645|-5277|-44013

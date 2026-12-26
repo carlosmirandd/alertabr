@@ -1,0 +1,65 @@
+Village da Luz|b|3112|-20825|-41117|3542
+Village do Sol|b|3125|-20542|-40398|3552
+Village Jacuacanga|b|3175|-22990|-44236|2805
+Village|b|3187|-22572|-42700|2070
+Residencial Village|b|5307|-12535|-55742|1479
+de Villa|b|4593|-28537|-49299|1931
+Village|b|4422|-28230|-48673|1194
+Village|b|3223|-22273|-42531|747
+Village Engenheiro Campos|b|3870|-23349|-47864|853
+Village da Praia|b|3125|-20640|-40475|601
+Residencial Villa Di Capri|b|3352|-22860|-48458|500
+Village Vitória|b|3870|-23357|-47865|303
+Villaggio|b|4773|-29059|-51193|436
+Village Veth|b|2398|-18998|-46309|363
+Villa Maria|b|2003|-14880|-39299|175
+Village da Serra|b|2558|-18871|-41932|76
+Village Campinas|n|3375|-22750|-47054
+Village Aplino|n|3824|-23111|-45926
+Condomínio Villagio do Sol|n|3452|-20543|-47311
+Condomínio Villagos|n|4377|-27239|-52697
+Condomínio Villa Toscana|n|3298|-21243|-50449
+Village Castelo|n|3539|-23404|-47346
+Condomínio Village d'Atibaia|n|3314|-23047|-46604
+Villajes|q|3164|-18684|-39869
+Condomínio Ville de Chamonix|n|3534|-22983|-46870
+Condomínio Ville de Chamonix - Res. 2|n|3534|-22983|-46870
+Villagio Fosuzzi|n|3534|-23000|-46861
+Ville de France|n|3534|-22984|-46853
+Condomínio Chácaras Villa Verde|n|3340|-21286|-50392
+Condomínio Ville des Lacs|n|2763|-20208|-43967
+Residencial Villa Franca|n|3677|-22789|-47111
+Condomínio Village Jardins|n|2626|-20072|-44669
+Villagio Porto Dourado|n|3318|-23251|-48989
+Ville Saint James|n|3376|-23189|-46738
+Condomínio Village|n|3492|-23738|-47109
+Chácaras Villa Real|n|5535|-15971|-48327
+Condomínio Village Ambiental Horizonte Azul|n|3540|-23141|-47122
+Village Morro Alto|n|3540|-23180|-47071
+Villas Imperiais|n|3540|-23115|-47050
+Village da Serra|n|3880|-22929|-45589
+Village Lagoinha|n|3730|-21748|-52087
+Condomínio Residencial Village da Serra|n|3299|-23571|-47704
+Residencial Village Ipanema I|n|3299|-23492|-47570
+Residencial Village Ipanema II / Saint Charbel|n|3299|-23487|-47560
+Villagio Donzellini|n|3319|-20902|-49442
+Condomínio Village Paraíso|n|3385|-23548|-47757
+Condomínio Villa Verde|n|3297|-23417|-47053
+Village Swiss|n|3669|-23296|-48884
+Loteamento Villa Feliz|n|4570|-27171|-52332
+Villa de Leon|n|3707|-22416|-49102
+Villa Triacca|o|5569|-15992|-47553
+Loteamento Village Tietê|n|3350|-21702|-49122
+Residencial Village Serrano|n|3810|-22706|-45761
+Village de Igaratá|n|3497|-23209|-46194
+Residencial Village Tietê|n|3767|-21409|-49596
+Residencial Village Tietê II|n|3767|-21410|-49595
+Condomínio Villaggio Portofino|o|3387|-23572|-45301
+Loteamento Villa Guedes|o|3547|-22670|-46976
+Condomínio Village dos Lagos Eco Park|o|2930|-19341|-42514
+Residencial Recanto Ville|o|2632|-19822|-50320
+Villas de Monte Verde|o|2357|-22853|-46082
+Villa Country|l|2649|-19277|-44070
+Condomínio Village Parahybuna|o|3667|-23456|-45595
+Village das Águas Claras|o|2478|-20392|-46842
+Condomínio Village Tietê III|o|3767|-21413|-49589

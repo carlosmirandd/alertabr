@@ -1,0 +1,199 @@
+Sapiranga / Coité|b|949|-3797|-38466|29215
+Sapucaia|b|1575|-7998|-34890|12532
+Sapê|b|3222|-22895|-43054|6465
+Lagoa do Sapo|b|3209|-22648|-43665|3181
+Do Sapatão|b|90|-4879|-66908|2568
+Sapinhatuba III|b|3175|-23006|-44290|1097
+Praia do Sapê|b|3888|-23528|-45227|1214
+Sapinhatuba I|b|3175|-22997|-44298|921
+Sapucaia|b|1636|-7506|-35299|1250
+Sapopema|b|3990|-25274|-49228|496
+Sapê|b|3203|-22780|-42887|436
+Sapopema|b|5087|-28917|-51499|584
+Sapeatiba Mirim|b|3202|-22805|-42201|421
+Sapopemba|d|3829|-23597|-46524
+Sapupara|d|995|-3958|-38695
+Sapucaia|d|2389|-19850|-42206
+Sapucarana|d|1485|-8333|-35814
+Sapezal|d|3666|-22351|-50622
+Sapucaia|d|1653|-9530|-36063
+Sapucaia de Guanhães|d|2561|-18919|-42619
+Sapó|d|1048|-3380|-40162
+Sapucaí|d|2637|-22321|-46696
+Sapucaia|d|3143|-19364|-40608
+Sapé|d|4291|-23628|-50028
+Sapiranga|d|4471|-28900|-49549
+Sapucaia do Norte|d|2550|-18842|-41512
+Sapucajuba|p|151|-1648|-49004
+Sapucaia|p|1440|-7025|-35209
+Sapé|p|1779|-11305|-37722
+Sapucaia|p|608|-2953|-44285
+Sapê|p|1781|-10973|-37397
+Sapucaia|p|483|-3600|-45856
+Sapé|p|1743|-9993|-36520
+Sapucainha|p|665|-4045|-45335
+Sapucaia|p|457|-3918|-46145
+Sapinho|p|2076|-13930|-38991
+Sapé|p|1796|-10422|-37198
+Sapé|p|4154|-24064|-50779
+Vila do Sapo/Fazenda Viaduto|n|3851|-23591|-46332
+Sapé|p|1941|-11479|-38201
+Sapucaia|p|1782|-10609|-36902
+Sapatuí|p|1928|-12833|-39169
+Sapecado|p|2140|-11270|-42006
+Sapucaia|p|546|-5124|-44708
+Sapecado|p|2609|-20453|-44555
+Sapé|p|1857|-12300|-44358
+Sítio Sapé|p|1086|-6178|-35183
+Sapecado|p|2092|-12030|-41433
+Sapucaeira|i|1990|-14960|-39138
+Sapucaeira 1|i|1990|-14984|-39082
+Sapucaiera 1|i|1990|-14981|-39064
+Sapukaí|i|3175|-22907|-44386
+Vila do Sapo|n|3521|-23720|-46802
+Sapê|p|1816|-10772|-37014
+Sapé|p|1855|-13109|-39106
+Sapucaia do Mearim|i|475|-5682|-45530
+Sapuã do Rio Corda|i|475|-5733|-45324
+Sapuã do Rio Corda I|i|475|-5758|-45343
+Sapia|i|131|-3624|-64935
+Sapucaia|i|533|-5937|-45950
+Sapucainha|i|533|-5880|-45982
+Sapotal|i|129|-4266|-69521
+Sapotal 2|i|129|-4279|-69535
+Sapateiro|n|3435|-23834|-46851
+Sapucaia|i|613|-4823|-46029
+Sapucaia|q|232|-1883|-55389
+Fazenda Sape|q|1892|-13634|-42587
+Sapesal|i|9|-11601|-65134
+Sapé|q|2340|-20276|-44075
+Sapucaial|q|616|-3190|-44170
+Sapucaia|i|87|-4490|-60351
+do Sapucaia 2|i|87|-4230|-59945
+do Sapucainha|i|87|-4495|-60396
+Sapucaia Miri|i|82|-3279|-57013
+Sapucaia Mirim|i|82|-3315|-57015
+Sapecado|i|8|-11101|-60752
+Sapezal|i|5282|-12646|-52696
+Sapan|i|146|4574|-60739
+Sapetuba|n|3385|-23400|-47694
+Sapé|q|1684|-10183|-36592
+Sapucaia|q|643|-2900|-44814
+Sapucaia|q|628|-2905|-44811
+Sapucaia|q|636|-4336|-44644
+Sapé|q|1932|-14670|-42023
+Sapucaia|i|544|-5541|-45607
+Sapucaia / Nova Aliança|i|544|-5526|-45585
+Sapucaia|o|5569|-15720|-47775
+Sapukae|i|297|866|-52498
+Sapé|i|2972|-14827|-44264
+Sapucaia|q|1988|-13899|-39238
+Sapatu|q|3430|-24601|-48362
+Sapeva|i|5276|-10803|-51287
+Sapucaia|q|468|-2833|-44056
+Sapê|q|1847|-10595|-40344
+Sapucaial|q|603|-3363|-43975
+Sapucaia do Albino|q|644|-3946|-45253
+Sapê|q|763|-7754|-41629
+Sapucaia de Minas|n|2422|-21990|-42911
+Sapucaia H|o|1652|-9827|-36636
+Sapé de Cima|l|2153|-10680|-38384
+Sapucajuba II|o|151|-1644|-48990
+Sapucaia|o|3177|-22644|-42182
+Sapucaia|a|1660|-9220|-36036
+Sapucaial|a|875|-5005|-41745
+Sapucaial 2|a|875|-5052|-41756
+Saparara|l|159|-1160|-49619
+Sapucaia|o|2176|-13033|-39286
+Sapé do Rio da Dona|o|2176|-12999|-39299
+Sapé de Baixo|o|5370|-17752|-48523
+Sapê|o|5370|-17580|-48585
+Sítio Sapupara|o|995|-3949|-38666
+Sapê Grande|o|2231|-13323|-39401
+Sapucaia|o|2034|-11224|-40395
+Sapucaia 2|l|1678|-9837|-36648
+Sapoaba|o|1946|-12595|-38144
+Sapucaia|o|2020|-15246|-40210
+Sapucaia|o|1770|-11252|-37509
+Sapucarana 1|o|1485|-8354|-35842
+Sapucarana 2|o|1485|-8345|-35864
+Sapucarana 3|o|1485|-8312|-35816
+Sapé|o|992|-5086|-38093
+Sapé I|o|992|-5089|-38098
+Sapucaia|o|512|-3895|-44305
+Fazenda Sapé 2|o|2153|-10674|-38382
+Sapê|o|1852|-11142|-39199
+Sapucaia|o|883|-4791|-42886
+Sapateiro|o|2060|-13711|-41862
+Sapato|o|2060|-13784|-42016
+Sapecado|o|2064|-13038|-42550
+Sapucaia|o|486|-3739|-43009
+Sapé|o|2561|-18870|-42748
+Fazenda Sapé|o|2135|-12387|-38349
+Sapucaia|o|2135|-12343|-38281
+Sapê de Baixo|o|2135|-12387|-38342
+Sapé 2|o|1743|-9977|-36518
+Sapé 3|o|1743|-10000|-36512
+Sapé|o|3364|-22663|-44951
+Sapo de Baixo|o|1048|-3352|-40156
+Sapo do Meio|o|1048|-3366|-40156
+Sapo do Meio I|o|1048|-3372|-40153
+Saparara I|o|159|-1209|-49627
+Saparara II|o|159|-1191|-49617
+Saparara III|o|159|-1175|-49564
+Sapucaia|o|1592|-8117|-35389
+Sapezinho|o|2369|-21148|-45650
+Povoado Sapucaia|o|535|-2730|-43637
+Sapucaia|o|2242|-13658|-39430
+Fazenda Sapucaí|o|1405|-6840|-34995
+Sapucaia|o|2082|-11448|-40525
+Sapucaia|o|2014|-15187|-40473
+Sapucaia de Baixo|o|1468|-8423|-35984
+Sapucaia de Cima 1|o|1468|-8391|-35977
+Sapucaia de Cima 2|o|1468|-8401|-35986
+Sítio Sape|o|1751|-9419|-36321
+Sapucaia|o|1678|-9832|-36645
+Sapucaia|o|1659|-9731|-36249
+Sapezinho do Bom Gosto|o|2182|-12747|-39051
+Sapucaia|o|584|-6555|-44048
+Sapitanduva|o|4136|-25409|-48874
+Sapateiro|o|2200|-12078|-39284
+Sapucaial|o|565|-3765|-44297
+Sapucaia|o|2785|-17071|-41517
+Sapucaia|o|550|-3983|-44981
+Sapé do Mariano|o|1942|-12104|-44140
+Sapucaí de Cima|o|1719|-9440|-35567
+Sapê|o|2373|-20703|-45459
+Sapecado|o|2823|-20000|-45008
+Sapucaia|o|485|-4315|-45035
+Sapucaia 1|o|716|-4483|-41929
+Sapucaia 2|o|716|-4492|-41925
+Sapo|o|2395|-20578|-44851
+Sapata|o|2635|-15981|-40481
+Sapucaia|o|792|-3677|-42659
+Sapé|o|1755|-11305|-37599
+Fazenda Sapucaia|o|1660|-9218|-36034
+Assentamento Sapucaeira|o|875|-4998|-41803
+Sítio Sapucaia|o|1461|-7680|-35634
+Sapê de Baixo|o|1855|-13108|-39085
+Sapucaia|o|1949|-12921|-39525
+Fazenda Sapucaí|o|3820|-20672|-47590
+Sapecado|o|2701|-19531|-44676
+Sapê|o|2094|-12986|-39074
+Sapé|o|2439|-15256|-44413
+Sítio Sapé|o|1368|-6935|-38304
+Sapucaia|o|1786|-10677|-37547
+Sapé|o|2645|-20611|-44073
+Sapucaí|o|3010|-22794|-45764
+Fazenda Sítio Sapucaia|o|2122|-12174|-38649
+Sítio Sapucaia|o|2122|-12178|-38650
+Sapé|o|839|-7785|-45147
+Sapê|o|2015|-12185|-38046
+Sapê|o|2696|-15020|-43004
+Sapé|o|2325|-19669|-43496
+Sapé|o|3020|-20794|-43297
+Vila do Sapo|o|2320|-22201|-44490
+Sapecado|o|2814|-20303|-45135
+Sapé|o|2977|-16447|-44466
+Sapé de Cima|o|2709|-22455|-45184
+Loteamento do Sapê|o|2250|-20103|-48142

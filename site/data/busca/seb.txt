@@ -1,0 +1,249 @@
+São Sebastião|b|882|-5108|-42726|12511
+São Sebastião|b|4931|-30004|-51144|7514
+São Sebastião|b|1377|-7016|-37270|12897
+São Sebastião|b|151|-1737|-48879|8097
+São Sebastião|b|16|-8739|-63906|4457
+São Sebastião|b|4763|-29859|-51176|8122
+São Sebastião|b|4358|-27155|-48916|5829
+São Sebastião|b|4385|-28698|-49443|4867
+São Sebastião|b|1628|-7848|-35762|6458
+São Sebastião|b|5219|-15634|-55990|2512
+São Sebastião|b|1567|-7859|-35444|5447
+São Sebastião|b|1522|-8359|-35222|4830
+Sebastião Amorim|b|2804|-18595|-46498|2677
+São Sebastião|b|3266|-22464|-44063|2100
+São Sebastião|b|2304|-21215|-43776|2471
+São Sebastião|b|1485|-8240|-35750|3095
+Sebastião Lopes da Silva|b|1795|-10208|-37436|2843
+São Sebastião|b|1466|-7746|-37637|2737
+São Sebastião|b|4299|-26221|-51031|2344
+São Sebastião|b|87|-4384|-59587|2668
+São Sebastião|b|883|-4583|-42844|2375
+São Sebastião|b|99|-7517|-63040|1901
+São Sebastião|b|1412|-6863|-36921|3080
+São Sebastião|b|978|-3502|-39576|1385
+São Sebastião|b|4367|-27395|-51216|1965
+São Sebastião|b|673|-5037|-42440|1709
+São Sebastião|b|4566|-26712|-53514|1657
+São Sebastião|b|4451|-27793|-50296|1048
+São Sebastião|b|2309|-19870|-43943|413
+São Sebastião|b|1990|-14803|-39031|918
+São Sebastião|b|4401|-27014|-50948|1648
+Alto São Sebastião|b|4164|-25517|-48515|964
+São Sebastião|b|1588|-8360|-36699|1259
+São Sebastião|b|77|-3743|-61653|1973
+São Sebastião|b|81|-971|-62930|1887
+São Sebastião|b|1171|-6679|-36656|1716
+São Sebastião|b|3986|-25856|-52520|1661
+São Sebastião|b|3182|-22540|-44118|746
+São Sebastião|b|4158|-26466|-51967|1118
+Residencial Sebastião Moraes|b|3393|-21119|-48948|799
+São Sebastião|b|4836|-28212|-51541|1248
+São Sebastião|b|3162|-19020|-40542|1117
+São Sebastião|b|78|-7207|-59892|1086
+São Sebastião|b|967|-6360|-39293|578
+Sebastião Mendes|b|3187|-22606|-42749|592
+São Sebastião|b|85|-2973|-57578|778
+São Sebastião|b|4991|-30340|-54332|489
+São Sebastião|b|112|-5817|-61287|466
+São Sebastião|b|5230|-16341|-53760|836
+São Sebastião|b|1622|-7978|-38304|361
+Jardim São Sebastião|b|3335|-20958|-48482|301
+Chácaras São Sebastião|b|2315|-19903|-44171|153
+São Sebastião|b|3989|-26410|-52355|475
+São Sebastião|b|2765|-19170|-47667|401
+São Sebastião|b|3263|-22228|-44065|199
+Sebastião César Rêgo|b|1062|-5996|-40284|192
+São Sebastião|b|3203|-22809|-42877|81
+São Sebastião|b|3071|-16060|-46252|271
+São Sebastião|b|3968|-25034|-52997|216
+São Sebastião|b|851|-5930|-42108|214
+Sebben|b|4780|-29244|-51515|48
+São Sebastião|r|5569|-15898|-47775
+São Sebastião de Campos|d|3191|-21858|-41210
+São Sebastião|d|2239|-14794|-40762
+São Sebastião dos Torres|d|2304|-21286|-43667
+São Sebastião do Sacramento|d|2698|-20102|-42152
+São Sebastião da Vitória|d|2973|-21244|-44406
+Sebastião de Abreu|d|1029|-3860|-39336
+São Sebastião|d|917|-4291|-38828
+Sebastião de Lacerda|d|3265|-22288|-43583
+São Sebastião dos Ferreiros|d|3265|-22429|-43566
+São Sebastião do Arvoredo|d|4558|-28393|-50125
+São Sebastião dos Robertos|d|2637|-22215|-46533
+São Sebastião da Vala|d|2254|-19757|-41284
+São Sebastião da Barra de Espera Feliz|d|2514
+São Sebastião do Bom Sucesso|d|2435|-18925|-43402
+São Sebastião de Braúnas|d|2310|-19247|-42454
+São Sebastião da Serra|d|3357|-22443|-48008
+São Sebastião do Óculo|d|2872|-19911|-42382
+São Sebastião de Viçosa|d|187|578|-50120
+São Sebastião do Paraíba|d|3192|-21754|-42380
+São Sebastião do Rio Claro|d|5454|-15739|-51460
+São Sebastião da Estrela|d|2941|-21003|-45044
+São Sebastião|d|929|-6611|-39632
+São Sebastião|d|3984|-24854|-49464
+São Sebastião dos Poções|d|2736|-14521|-44395
+São Sebastião do Batatal|d|3065|-19665|-42024
+São Sebastião da Barra|d|2575|-19243|-42214
+São Sebastião do Sul|d|4456|-26794|-50786
+São Sebastião de Campolide|d|2275|-21286|-43828
+São Sebastião do Bugre|d|2454|-18587|-42136
+São Sebastião do Itabira|d|2605|-18510|-41221
+São Sebastião do Pontal|d|2401|-19754|-50916
+São Sebastião da Boa Vista|d|2420|-17022|-42647
+São Sebastião das Lajes|d|2311|-20344|-44111
+São Sebastião do Gil|d|2481|-20607|-44202
+São Sebastião|d|1287|-7220|-37152
+São Sebastião|d|4803|-28463|-51677
+São Sebastião do Baixio|d|2826|-19102|-42271
+São Sebastião do Soberbo|d|2913|-20250|-42879
+São Sebastião do Barroso|d|2640|-18588|-41647
+São Sebastião de Três Barras|d|3042|-19725|-41564
+São Sebastião|d|4758|-27955|-51286
+São Sebastião do Barreado|d|2909|-22064|-43645
+São Sebastião da Vista Alegre|d|2772|-21885|-44020
+Comunidade São Sebastião|p|111|-2815|-60486
+São Sebastião|p|303|794|-50648
+São Sebastião|p|168|-1592|-48576
+São Sebastião da Boa Vista|p|3207|-21334|-42081
+Comunidade São Sebastião|p|93|-3885|-63874
+Comunidade São Sebastião|p|101|-3188|-60187
+São Sebastião|p|185|-1807|-47163
+São Sebastião|p|921|-7470|-38936
+São Sebastião|p|1675|-9301|-38195
+São Sebastião|p|209|-5112|-49985
+São Sebastião|p|2655|-17883|-45888
+São Sebastião|p|999|-7289|-38812
+São Sebastião|p|1108|-6236|-36292
+São Sebastião|p|3185|-21203|-41700
+Comunidade São Sebastião|p|121|-1765|-60148
+São Sebastião do Aguiar|p|1619|-7578|-37398
+São Sebastião|i|264|-2474|-55188
+Comunidade São Sebastião|p|118|-5210|-60052
+São Sebastião da Barra|p|2514|-20620|-41943
+Comunidade São Sebastião do Guarabi|p|115|-2295|-56824
+São Sebastião|p|1894|-13664|-38947
+Comunidade São Sebastião do Curumitá|p|74|-3799|-65095
+Bairro São Sebastião da Ilha Nova|p|3528|-23538|-49499
+Sebastião Soares|n|3447|-23577|-46355
+São Sebastião|p|229|-1178|-47440
+Sebastiana|n|3260|-22278|-42843
+São Sebastião|q|2804|-18396|-46714
+São Sebastião|a|111|-2969|-60198
+São Sebastião da Vista Alegre|p|2974|-20359|-42164
+São Sebastião das Campinas|p|2500|-21067|-43945
+São Sebastião de Burajuba|q|168|-1531|-48696
+São Sebastião do Burajuba|q|168|-1532|-48698
+São Sebastião do Formoso|p|2032|-13708|-44635
+São Sebastião dos Pretos|q|469|-4137|-44726
+São Sebastião|n|2793|-17203|-46836
+São Sebastião|q|593|-2519|-45086
+São Sebastião das Laranjeiras|p|2550|-18947|-41491
+Comunidade São Sebastião de Flores|i|93|-4282|-63397
+São Sebastião da Liberdade|i|93|-3701|-63487
+São Sebastião do Patoá|i|93|-4089|-63274
+São Sebastião 2|q|234|-1431|-56848
+São Sebastião I|q|234|-1413|-56857
+Comunidade São Sebastião da Serra Baixa|n|101|-3124|-60317
+São Sebastião das Três Orelhas|p|2555|-22697|-45846
+São Sebastião|q|246|-2797|-50462
+Vila Sebastião Lima|q|2642|-15255|-44293
+São Sebastião|i|114|-3789|-57233
+São Sebastião|q|153|-1568|-48350
+São Sebastião|q|541|-3400|-44348
+São Sebastião da Barra|p|2705|-18429|-42106
+São Sebastião|i|125|341|-69743
+São Sebastião|q|276|-1614|-47487
+Sebandilha|n|3586|-23605|-47237
+São Sebastião de Belém|n|3159|-20049|-40711
+São Sebastião|i|70|-10550|-69924
+São Sebastião da Boa Vista|q|2950|-21518|-43658
+São Sebastião|q|2189|-12509|-38493
+São Sebastião de Nova Roma|p|5486|-13862|-46982
+São Sebastião|i|83|-4408|-69895
+Sebastião|n|3552|-23136|-46738
+São Sebastião da Bela Vista|p|4111|-26066|-53352
+São Sebastião|q|165|-2739|-49978
+São Sebastião|i|126|-3462|-68922
+São Sebastão do Igarapé Tartaruga|i|87|-4285|-59751
+São Sebastião|q|202|-1405|-51643
+São Sebastião de Castro|n|4696|-29315|-51628
+São Sebastiao do Cedro|i|97|-2362|-66893
+São Sebastião|i|97|-2295|-66791
+São Sebastião|i|210|-6924|-58408
+São Sebastião do Florido|n|4248|-26027|-53642
+São Sebastião do Terra Vermelha|i|84|-4708|-62306
+São Sebastião do Campinho|n|2634|-19494|-43814
+São Sebastião - Pupunha|i|130|-5162|-62953
+São Sebastião - Pupunha II|i|130|-5338|-62860
+São Sebastião|n|3742|-22291|-51265
+São Sebastião|q|2738|-15250|-43165
+São Sebastião|i|132|-2755|-67592
+Sítio São Sebastião|i|132|-2782|-67474
+São Sebastião|i|92|-3238|-59750
+São Sebastião do Norte|n|3145|-18106|-40173
+São Sebastião|i|164|-3614|-56812
+São Sebastião|i|63|-8838|-72264
+São Sebastião|q|5302|-15798|-55762
+São Sebastião|i|79|-5862|-72083
+São Sebastião da Garganta|q|5565|-16743|-48503
+São Sebastião|i|75|-3397|-68463
+São Sebastião 1|i|75|-3380|-68421
+São Sebastião (Linha Marcoto)|i|4719|-27677|-52947
+São Sebastião|n|4304|-24978|-53984
+São Sebastião|n|4584|-28592|-49228
+São Sebastião|q|503|-2230|-44921
+São Sebastião|n|4156|-24856|-53885
+São Sebastião|n|2989|-18289|-42676
+São Sebastião|a|1103|-5707|-35523
+São Sebastião|i|5227|-15663|-53851
+São Sebastião dos Cabrestos|n|3075|-20370|-46279
+Sebastião Camargo|a|4264|-25416|-54347
+São Sebastião|a|1804|-9730|-37751
+Sebastião Andrade|a|1153|-5313|-36448
+São Sebastião|a|580|-2579|-45041
+São Sebastião|o|4491|-27631|-48712
+Sebastopol|o|1495|-8295|-35083
+São Sebastião III|a|1236|-5554|-37362
+São Sebastião|a|1125|-5728|-35489
+São Sebastião do Pantaninho|o|2857|-22347|-45976
+São Sebastião do Utinga|a|2240|-12345|-41174
+São Sebastião do Igarapé do Lago|o|308|141|-51424
+São Sebastião|o|469|-4249|-45075
+Fazenda São Sebastião|o|183|-6704|-49741
+São Sebastião|o|2475|-19116|-44577
+São Sebastião|o|1883|-14137|-41747
+São Sebastião|o|3607|-20775|-49499
+Alto São Sebastião|o|3159|-20017|-40791
+São Sebastião / Santa Cândida|o|3244|-21681|-42272
+São Sebastião|o|657|-1559|-45412
+São Sebastião do Bananal|o|3107|-19663|-41093
+São Sebastião|o|484|-4417|-46604
+Sebastião|o|2074|-13858|-40526
+São Sebastião da Encruzilhada (ou Capa Bode)|o|2254|-19494|-41161
+São Sebastião|o|497|-3666|-44355
+Vila São Sebastião|o|140|2574|-60658
+São Sebastião do Monte Verde|o|2685|-21916|-43811
+Vila São Sebastião|o|2762|-19672|-42974
+Fazenda São Sebastião|o|1667|-9243|-36148
+São Sebastião da Serra da Moeda|o|2621|-19721|-49374
+São Sebastião do Cachaço|o|297|946|-52187
+Bairro São Sebastião|o|3555|-22958|-46332
+São Sebastião|o|4214|-23277|-49750
+Sítio São Sebastião|o|4214|-23168|-49733
+São Sebastião|o|310|-877|-51931
+Bairro São Sebastião|o|3826|-23232|-45384
+Fazenda São Sebastião|o|3538|-21789|-46934
+Fazenda São Sebastião|o|1655|-9819|-35926
+Sebo|o|3082|-15717|-43786
+Sebuí|o|4047|-25295|-48207
+São Sebastião|o|2937|-19352|-41425
+São Sebastião do Indaiá|o|5407|-15993|-51054
+São Sebastião|o|2723|-18650|-41354
+São Sebastião|o|351|-8491|-49066
+São Sebastião|o|299|874|-50724
+São Sebastião|o|5477|-13768|-49500
+São Sebastião|o|5064|-29499|-50091
+São Sebastião|o|4943|-29402|-54169
+São Sebastião do Rio Claro|o|5467|-16431|-50951

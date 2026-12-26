@@ -1,0 +1,191 @@
+Campina de Icoaraci|b|169|-1294|-48470|23038
+Campinho|b|3242|-22885|-43347|8579
+Campinas de Pirajá|b|2162|-12921|-38469|9166
+Campinas|b|4559|-27594|-48609|17714
+Campina do Barreto|b|1596|-8017|-34882|8757
+Campina da Barra|b|3933|-25623|-49372|19071
+Campina do Siqueira|b|4005|-25440|-49309|6887
+Campina|b|5004|-29749|-51160|13409
+Campinhos|b|2239|-14887|-40903|9516
+Campina|b|169|-1453|-48498|5111
+Centro de Campina Grande|b|1293|-7220|-35883|6175
+Campina Grande|b|3113|-20357|-40398|3722
+Praia Campista|b|3211|-22394|-41784|3004
+Campinho da Serra I|b|3166|-20141|-40288|1881
+Campinho da Serra II|b|3166|-20146|-40294|1232
+Campina do Taquaral|b|4261|-25620|-49192|1342
+De Campinas|b|126|-3472|-68944|2801
+Campina|b|633|-2559|-44061|1326
+Campina de Feira|b|1539|-7824|-34913|1560
+Campina|b|124|-3101|-67940|2502
+Campinas|b|924|-4342|-39304|1730
+Campina|b|284|-2419|-48152|960
+Campinho|b|3353|-22953|-46636|559
+Campina|b|198|-2174|-56742|1182
+Campinas|b|1648|-8126|-35323|359
+Campininha|b|3314|-23249|-46659|128
+Campinas|b|5194|-14452|-56838|106
+Campinhos|d|2175|-12423|-38794
+Campinal|d|3730|-21574|-51980
+Campinho|d|4050|-23772|-50280
+Campinas|d|4836|-28302|-51526
+Campina de Fora|d|3748|-24313|-48947
+Campinas|d|64|-10063|-67295
+Campinas|d|3258|-22164|-42664
+Campina Redonda|d|4760|-28823|-52948
+Campinho|d|4952|-29185|-51769
+Campinas|d|4961|-28480|-53112
+Campinas|p|4377|-27232|-52685
+Campinas|p|1205|-5787|-35418
+Jardim Campina Grande|n|3375|-22957|-47217
+Sítio Campinho 5|p|1602|-7823|-39095
+Sítio Campinho 6|p|1602|-7824|-39101
+Sítio Campinho 7|p|1602|-7835|-39100
+Campinas|p|2704|-20262|-43173
+Campinas|p|2237|-13036|-38720
+Nova Campinas|p|2168|-11246|-39735
+Vila Campinho|p|236|-7273|-50769
+Campina Grande|q|303|234|-51141
+Campinas de Castro|p|1923|-10483|-38501
+Campinas|p|2151|-13948|-43121
+Campinote|p|1345|-7112|-35910
+Campinho|p|217|-874|-47543
+Campina Verde|p|1647|-7645|-35278
+Campinho|p|2076|-13915|-38985
+Praia de Campina|p|1405|-6815|-34917
+Campinas|p|974|-3766|-39728
+Campinho|p|1826|-11428|-37670
+Campinho|p|2691|-19768|-45516
+Campina dos Maias|p|4175|-26154|-49425
+Campininha|p|3951|-25255|-49149
+Campinas|p|1799|-10515|-36667
+Fazenda Campininha|n|3611|-22262|-47221
+Campinarana|p|2154|-15277|-40583
+Campinas|p|4389|-26862|-53497
+Campina Grande|q|5201|-15792|-57066
+Campinho|n|3573|-22687|-45108
+Campininha|n|3832|-23584|-47166
+Campinense|q|259|-1435|-48107
+Camping|n|3288|-22850|-46766
+Campina Nova|i|1588|-8347|-36862
+Nova Campinas|n|3409|-22596|-47217
+Comunidade Campinas|i|125|1022|-67197
+Campinho Icatu|q|166|-2707|-49574
+de Campinho|q|2442|-20485|-43862
+Campinho|q|662|-2970|-45146
+Campinho|q|621|-2862|-45125
+Campinho 2|q|621|-2851|-45103
+Campinho da Independência|q|3227|-23301|-44704
+Campinho|p|2386|-20910|-43713
+Campina do Roxo|q|657|-1858|-45286
+Campina dos Roxos|q|657|-1670|-45374
+Campinas|q|657|-1853|-45286
+Campina|q|616|-3165|-44236
+Campinhos|q|2197|-13621|-43547
+Campinho|q|1763|-10550|-37006
+Campina|q|5272|-15934|-56896
+Campina II|q|5272|-15935|-56890
+Campina de Pedra|q|5272|-16045|-56882
+Campinho do Igarapé Cururu / Campinho / Campinho do Igarapé Cadiriri|i|210|-7223|-58090
+Campinho do Rio Cururu|i|210|-6503|-57902
+Campinas|q|256|-863|-48593
+Bairro Campininha|n|3296|-24540|-48823
+Campinho|i|140|2811|-60554
+Campina do Panema|n|3358|-23571|-48496
+Bairro Campininha|n|3398|-23245|-47883
+Campina|n|4289|-25828|-49126
+Campinho|q|471|-1715|-45142
+Campina dos Índios|i|4112|-25960|-52339
+Campinas|i|79|-4201|-70673
+Campina|i|5202|-14478|-53198
+Campina Grande|n|2529|-18726|-45181
+Campina dos Morenos|q|4296|-25109|-51623
+Campina do Rio Preto|i|123|-105|-64109
+Campinas|i|123|-508|-64979
+Sítio Campinas|i|123|-504|-64981
+Campinho|q|3090|-16799|-42338
+Campina Verde|q|5252|-16203|-56416
+Campinhos|i|1718|-9288|-38015
+Campinhos 2|i|1718|-9296|-38010
+Campinho|q|647|-1859|-45095
+Campina de São Benedito|l|303|707|-50649
+Campina|i|5117|-20398|-56966
+Campina II|n|3374|-23557|-48500
+Campineiro do Sul|n|4225|-24330|-51148
+Campina Verde|n|388|-9972|-49043
+Lagoa dos Campinhos|q|1752|-10154|-36900
+Fazenda Campinhos|l|2175|-12432|-38816
+Vila de Campina|a|88|-3311|-61116
+Vila Campinhos|o|1990|-14659|-39136
+Campina das Palmeiras|o|3933|-25693|-49404
+Campina dos Martins|o|3933|-25724|-49393
+Lagoa Nova - Campina Dantas|o|1648|-8078|-35403
+Campinas|l|985|-4921|-37833
+Sítio Campininha de Vertente|o|1535|-8229|-35538
+Campininha do Bom Retiro|l|3291|-23540|-48295
+Campininha|o|3492|-23704|-47067
+Campina São João|o|3981|-24832|-50065
+Campinhos|o|1900|-10536|-40432
+Campinho|o|1452|-6695|-38251
+Sítio Campinho 4|o|1602|-7828|-39102
+Campinhos|o|1953|-10467|-38902
+Campina de Guamirim|o|4064|-25585|-50835
+Nova Campinas|o|3310|-22603|-47205
+Sítio Campinas de Cima|o|1396|-7422|-35967
+Sítio Campinas de Cima 2|o|1396|-7369|-35957
+Campinhos Beira Rio|o|2220|-10972|-38744
+Fazenda Campinhos|o|2220|-10968|-38754
+Campinho|o|2340|-20230|-43995
+Campina dos Freitas|o|657|-1745|-45468
+Campinho|o|2693|-21659|-46074
+Sítio Campinas|o|1523|-7603|-39610
+Campinho|o|2021|-11150|-38372
+Campinas|o|4057|-25193|-50625
+Campinho|o|467|-3657|-44648
+Campinote de Cima 1|o|1345|-7122|-35913
+Campinote de Cima 2|o|1345|-7122|-35927
+Sítio Campinote|o|1345|-7128|-35909
+Campininha|o|4200|-25361|-49024
+Assentamento Campinas|o|974|-3769|-39731
+Campina|o|4212|-24807|-50919
+Campinas Belas|o|4212|-24816|-50914
+Campininha da Boa Vista|o|3296|-24342|-49006
+Campina dos Pupos|o|4154|-24203|-50702
+Campinhos|o|1826|-11440|-37676
+Campinho|o|580|-2614|-45003
+Campininha|l|4242|-23701|-49581
+Campininha I|o|4582|-26205|-50245
+Campininha II|o|4582|-26190|-50250
+Campina de Dentro|o|906|-7140|-40122
+Campina de Dentro I|o|906|-7138|-40116
+Campina de Fora|o|906|-7127|-40219
+Campina Verde|o|2672|-18834|-46402
+Campina Alegre|o|982|-5541|-38851
+Campinho|o|3763|-22550|-52988
+Campina Redonda|u|4596|-26913|-51746
+Campina da Alegria|u|4596|-26871|-51795
+Campinas|o|3155|-21215|-41066
+Sítio Campinada|o|1305|-7082|-37943
+Campinho|o|2703|-22326|-45316
+Fazenda Campina|o|2042|-14008|-39870
+Campina dos Crespins|o|4175|-26087|-49395
+Campinhos|o|2152|-11019|-38503
+Campim|o|528|-5373|-43990
+Campina dos Mineiros|o|3939|-25530|-49646
+Campinhos|o|2628|-16616|-41810
+Campinho|o|2349|-22434|-45857
+Campina Velha|o|4456|-26881|-50782
+Campinhos|o|2180|-12657|-39027
+Camping El Sombrero|o|3898|-22911|-46461
+Campinho|o|2840|-22428|-45551
+Campineiro|o|1387|-6820|-35532
+Campinho|o|2329|-20362|-44249
+Campinho|o|3210|-21215|-42070
+Campinho|o|560|-4603|-45918
+Campina|o|2255|-22137|-44619
+Campina I|o|3374|-23563|-48494
+Campina da Barreira|o|4242|-23729|-49555
+Campinas|o|1312|-6741|-35277
+Fazenda Campinho|o|3459|-21824|-48561
+Campinas|o|681|-6599|-42511
+Campina|o|2256|-22140|-44629

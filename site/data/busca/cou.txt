@@ -1,0 +1,42 @@
+Fazenda Coutos|b|2162|-12848|-38462|20328
+Coutos|b|2162|-12854|-38469|17363
+Couto Fernandes|b|949|-3760|-38560|4645
+Country|b|3980|-24940|-53452|6014
+Country|b|4969|-29703|-52394|1776
+Vila Couto|b|3416|-23886|-46426|1880
+Country Club|b|2044|-9416|-40519|1069
+Jardim Country Clube|b|3972|-24051|-52370|1204
+Courhasa|b|4809|-29951|-50133|998
+Couto|b|3353|-22907|-46661|179
+Coutinho|d|3112|-20755|-41195
+Coutos|d|1990|-14871|-39051
+Coutinho União|d|5282|-11959|-52494
+Couro d'Antas|d|1597|-7990|-35810
+Couro Seco|p|2002|-12458|-40201
+Country Club|n|1817|-10958|-37241
+Couro Danta dos Matos|p|634|-4955|-44587
+Couto Velho|p|351|-8286|-49246
+Couro Dantas 1|i|1588|-8331|-36754
+Couro Dantas 2|i|1588|-8326|-36762
+Lagoa dos Couros|q|2060|-13755|-42119
+Couto Magalhães|p|5286|-16562|-52840
+Condomínio Lagoa Country Club|n|4714|-30166|-50255
+Couto Magalhães|i|5202|-14399|-53060
+Couro do Boi|o|4102|-23185|-51188
+Bairro do Couto|o|3353|-22897|-46660
+Lagoa do Couro - Sítio Mendes|o|1567|-7847|-35475
+Couto|o|2426|-20470|-44833
+Couves|o|697|-9290|-44500
+Couro Dantas|o|1597|-7988|-35830
+Country Club|o|2399|-20961|-46070
+Couro Cru|o|2146|-12382|-39398
+Povoado Couro Duro|o|511|-3850|-44831
+Coutos|o|2703|-22355|-45442
+Coutinhos|o|2441|-22180|-46007
+Couro dos Monos|o|3157|-20865|-40888
+Couro Seco|o|1773|-9944|-37165
+Couros|o|1011|-4314|-39017
+Coura|o|2266|-20975|-43546
+Couto|o|2840|-22341|-45609
+Couro Danta dos Quatis|o|634|-4979|-44587
+Coura|o|2858|-22248|-44898

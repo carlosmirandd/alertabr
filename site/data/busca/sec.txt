@@ -1,0 +1,101 @@
+Lagoa Seca|b|1163|-5807|-35211|5628
+Lagoa Seca|b|989|-7248|-39320|6349
+Lagoa Seca|b|967|-6341|-39308|89
+Seca|d|4701|-29069|-50973
+Praia Seca|d|3177|-22922|-42312
+Secção Jacaré|d|4032|-26046|-52955
+Lagoa Seca|p|1652|-9881|-36542
+Secção Progresso|p|4032|-26012|-52941
+Lagoa Seca|p|548|-4901|-45136
+Lagoa Seca|p|1821|-10783|-37745
+Lagoa Seca|p|745|-3755|-42172
+Sítio Seco do Rocha|p|510|-6080|-43965
+Lagoa Seca 2|p|2158|-11475|-37991
+Lagoa Seca|p|1165|-6467|-35462
+Lagoa Seca|p|919|-2997|-40172
+Lagoa Seca|p|1743|-9882|-36541
+Secretaria de Agricultura|p|3230|-22552|-44002
+Lagoa Seca|p|947|-6827|-39599
+Lagoa Seca|p|1124|-5133|-36356
+Lagoa Seca|p|871|-5826|-42732
+Lagoa Seca|p|566|-3470|-42792
+Lagoa Seca|n|5446|-18466|-49227
+Lagoa Seca|p|1786|-10683|-37556
+Lagoa Seca|i|1953|-10401|-38766
+Lagoa Seca|p|845|-6948|-41486
+Lagoa Seca|n|3267|-21500|-51032
+Lagoa Seca|n|3041|-15820|-42153
+Morro Seco|q|3498|-24386|-47661
+Lagoa Seca|q|2114|-14242|-43050
+Lagoa Seca|n|1767|-11470|-37789
+Lagoa Seca|n|3974|-25448|-51925
+Praia Seca|l|4398|-27548|-48461
+Seco das Mulatas|a|469|-4015|-44679
+Lagoa Seca|n|3078|-18550|-46002
+Comunidade Secretaria|l|264|-2664|-54548
+Seção|q|746|-9461|-42687
+Vila Seca|n|5013|-29430|-51537
+Vila Seca|n|4613|-28089|-52938
+Lagoa Seca|a|3152|-18355|-40400
+Secretário|o|3229|-22335|-43262
+Lagoa Seca de Cima|l|1763|-10405|-37002
+Nova Seção|o|4032|-26072|-53006
+Seção São Miguel|o|4032|-26055|-53001
+Lagoa Seca|o|2201|-11670|-38900
+Lagoa Seca e Porteira|o|2201|-11655|-38898
+Lagoa Seca|o|903|-4572|-37915
+Lagoa Seca|o|1929|-11385|-39169
+Lagoa Seca|o|1074|-3632|-41105
+Morro Seco|o|3744|-24400|-47713
+Lagoa Seca|o|2851|-20344|-42806
+Lagoa Seca|o|954|-3332|-41273
+Lagoa Seca Fazenda Pantanal|o|954|-3336|-41100
+Assentamento Lagoa Seca|o|774|-4794|-42387
+Lagoa Seca|o|774|-4729|-42473
+Lagoa Seca III|o|1821|-10791|-37740
+Lagoa Seca|o|509|-4192|-43126
+Lagoa Seca|o|510|-6163|-44078
+Sítio Lagoa Seca|o|1073|-6868|-39251
+Sítio Lagoa Seca I|o|1073|-6865|-39248
+Alto Seco|o|1837|-13107|-39513
+Seção São Paulo|l|4301|-23180|-50874
+Lagoa Seca 1|o|2158|-11473|-37963
+Lagoa Seca de Baixo|o|1763|-10526|-37060
+Lagoa Seca 2|o|1743|-9883|-36532
+Lagoa Seca|o|991|-6661|-38920
+Alto Seco|o|3228|-22352|-43466
+Lagoa Seca|o|689|-3927|-42138
+Lagoa Seca|o|2232|-11383|-39418
+Lagoa Seca|o|1998|-12319|-41577
+Lagoa Seca|o|1683|-9500|-36728
+Lagoa Seca|o|1587|-8459|-36902
+Sítio Lagoa Seca|o|914|-4279|-38590
+Seção Schneider|o|4435|-26530|-49830
+Lagoa Seca|o|2110|-11408|-38273
+Lagoa Seca I|o|935|-6542|-39221
+Seção Cascata|o|3332|-21954|-50692
+Seção Gloria I|o|3332|-21891|-50705
+Lagoa Seca|o|981|-4567|-39575
+Alto Seco|o|591|-4309|-44318
+Lagoa Seca|o|1941|-11573|-38054
+Lagoa Seca|o|715|-8034|-43005
+Lagoa Seca II|o|1767|-11459|-37788
+Lagoa Seca|o|1047|-7079|-40459
+Lagoa Seca|o|1887|-12637|-39241
+Lagoa Seca|o|1677|-9405|-36756
+Sítio Lagoa Seca|o|1651|-9684|-36261
+Seção Café Forte|o|3935|-23360|-51007
+Lagoa Seca|o|803|-5442|-42899
+Sítio Lagoa Seca|o|1591|-8215|-36645
+Seção Saúde|o|3671|-21923|-50793
+Lagoa Seca dos Leandros|o|705|-4433|-42357
+Lagoa Seca|o|649|-6432|-44148
+Lagoa Seca|o|2500|-21093|-43989
+Lagoa Seca|o|754|-7078|-40460
+Fazenda Lagoa Seca|o|1912|-14631|-41223
+Lagoa Seca|o|1853|-12066|-38538
+Lagoa Seca|o|3002|-20196|-45037
+Lagoa Seca|o|1008|-3486|-40646
+Bairro Seção Cedro|o|4140|-23284|-50751
+Seção Forma|o|4165|-22695|-52120
+Lagoa Seca|o|1752|-10141|-36905

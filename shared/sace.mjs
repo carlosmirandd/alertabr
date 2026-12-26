@@ -23,6 +23,6 @@ const texto = (h) => String(h).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ")
 // Texto visível do relatório: "1.298 Cota (cm) Última medição: 25/12/2026 18:30 Situação: Normal ... Cota de Atenção >= 1.500 ..."
 export function relatorio(html) {
   const t = texto(html), m = /(-?[\d.]+(?:,\d+)?) cota \(cm\) ultima medicao: (\d\d)\/(\d\d)\/(\d{4}) (\d\d):(\d\d)/.exec(t); if (!m) return null;
-  const sit = ((/situacao: ([a-z ]{4,40})/.exec(t) || [])[1] || "").split(" nivel ")[0], s = SIT.find(([r]) => r.test(sit)), cota = (n) => num((new RegExp(`cota de ${n} >= ([\\d.]+)`).exec(t) || [])[1]);
+  const sit = ((/situacao: ([a-z ]{4,40})/.exec(t) || [])[1] || "").split(/ (?:nivel|cota) /)[0], s = SIT.find(([r]) => r.test(sit)), cota = (n) => num((new RegExp(`cota de ${n} >= ([\\d.]+)`).exec(t) || [])[1]);
   return { nivel: num(m[1]), t: Date.UTC(+m[4], +m[3] - 1, +m[2], +m[5] + 3, +m[6]), sit: s ? s[1] : null, cotas: ["atencao", "alerta", "inundacao", "inundacao severa"].map(cota) }; // o SACE escreve a hora de Brasília
 }

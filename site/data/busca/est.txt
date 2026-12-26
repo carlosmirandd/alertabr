@@ -1,0 +1,61 @@
+Estácio|b|3242|-22917|-43204|23260
+Estância Velha|b|4685|-29917|-51144|30519
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Estados|b|4020|-25678|-49331|24847
+Estados Unidos|b|3066|-19748|-47915|17594
+Estados|b|1337|-7114|-34856|10326
+Estrela do Oriente|b|2309|-19966|-43988|6595
+Estância|b|1596|-8084|-34930|7408
+Estreito|b|4398|-27592|-48577|9290
+Estoril|b|2309|-19962|-43961|5577
+Estiva|b|3871|-23019|-45573|11253
+Jardim dos Estados|b|5316|-15633|-56179|9929
+Estrela Dalva|b|5122|-20425|-54554|6630
+Estrela|b|4186|-25112|-50172|8566
+Estrela do Norte|b|3247|-22821|-43037|4432
+Jardim dos Estados|b|5122|-20459|-54599|4299
+Estuário|b|3809|-23972|-46299|5643
+Estrada Nova|b|4444|-26471|-49127|6759
+Estufa II|b|3888|-23454|-45081|8687
+Parque Estuário|b|3478|-23941|-46293|5787
+dos Estados|b|138|2842|-60676|4524
+Estrada das Areias|b|4424|-26927|-49234|8501
+Bairro dos Estados|b|1501|-8026|-34975|5964
+Estação|b|3933|-25569|-49396|5760
+Estação|b|3531|-23483|-46341|4048
+Estância Monazítica|b|3166|-20145|-40188|3005
+Novo Esteio|b|4763|-29848|-51183|6085
+Morro do Estado|b|3222|-22899|-43120|3111
+Dos Estados|b|4046|-25386|-51479|4282
+Jardim dos Estados|b|5128|-19034|-57658|5058
+Estância Pinhais|b|4176|-25437|-49198|4400
+Estação Velha|b|1293|-7231|-35887|2824
+Estrela|b|2309|-19949|-43941|1534
+dos Estados|b|4424|-26904|-49227|4508
+Estância Lynce|b|3314|-23131|-46550|3276
+Estrelinha|b|3174|-20294|-40347|2480
+Estação Nova|b|1501|-8021|-35001|3219
+Morro Estevão|b|4385|-28736|-49359|2362
+Estufa I|b|3888|-23447|-45078|2857
+Estradinha|b|4164|-25528|-48515|2369
+dos Estados|b|4379|-27214|-52050|2639
+Estamparia|b|3182|-22549|-44163|2032
+dos Estados|b|4337|-26993|-48652|2138
+Estação|b|3252|-22832|-42103|2352
+Estrela|b|4566|-26711|-53525|2862
+Parque Estoril|b|3252|-22853|-42058|2119
+Parque das Estrelas|b|713|-4847|-42171|2790
+Estancinha|b|1770|-11291|-37449|2161
+Estância do Sereno PTB|b|2315|-20012|-44144|1110
+Estância|b|2287|-19609|-46926|1651
+Estação|b|3202|-22834|-42225|2358
+Estação|b|4864|-29699|-51506|1756
+Estação|b|978|-3495|-39583|1352
+Jardim Novo Estado|b|14|-10710|-62262|1892
+da Estação|b|4593|-28535|-49321|1903
+Estação|b|830|-4273|-41785|1043
+Estação|b|4333|-26961|-49365|2022
+Estação|b|1330|-7299|-35612|1402
+Estação|b|4819|-29135|-56558|1092
+Estação Luzerna|b|4415|-27146|-51477|1285
+Est. Monte Alegre - Est. Uberlândia - Recanto Três Lagos|n|3593|-22257|-49887

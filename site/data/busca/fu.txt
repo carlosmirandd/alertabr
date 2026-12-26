@@ -1,0 +1,249 @@
+Cidade dos Funcionários|b|949|-3794|-38499|15486
+Praia do Futuro II|b|949|-3762|-38445|12389
+Funcionários|b|1337|-7182|-34887|14606
+Funcionários|b|2309|-19932|-43928|9292
+Fundão|b|1596|-8014|-34891|7793
+Praia do Futuro I|b|949|-3740|-38456|4329
+Fundação|b|3812|-23607|-46570|8281
+Parque Fundão|b|3191|-21732|-41331|3639
+Vila Furtado de Menezes|b|2663|-21771|-43333|2192
+Fundinho|b|3067|-18924|-48283|1876
+Fundo Canoas|b|4528|-27204|-49666|3936
+Funcionários|b|2304|-21217|-43783|3201
+Setor dos Funcionários|b|5514|-14087|-46371|2477
+Furna da Onça|b|994|-3902|-38637|1006
+Funcionários|b|3049|-19546|-42647|1387
+Fumo Verde|b|501|-4918|-43351|1074
+Lagoa Funda|b|3125|-20652|-40502|972
+Jardim Fundação Manoel Guedes|b|3870|-23363|-47871|799
+dos Funcionários|b|4730|-28631|-53582|668
+Vila FUMEC|b|2309|-19944|-43925|73
+Furnas|b|4573|-29124|-49650|147
+Furnas|b|3499|-23734|-45300|27
+Fumaça|d|3237|-22297|-44312
+Furquim|d|2704|-20358|-43211
+Funchal|d|2967|-19299|-45898
+Funil|d|3188|-21623|-42094
+Lagoa Funda|d|1866|-11747|-41826
+Lagoa Funda|d|1773|-10012|-36960
+Furo das Marinhas|p|169|-1173|-48334
+Fulni-ô|i|5569|-15749|-47913
+Furo Conceição|p|168|-1365|-48548
+Comunidade do Funil|p|2680|-21139|-45017
+Fundão|p|1483|-8259|-36568
+Lagoa Funda|p|1045|-4804|-38404
+Fazenda Fundão|p|1883|-14294|-41709
+Lagoa Funda|p|1883|-14102|-41665
+Futuro das Crianças|i|5122|-20460|-54714
+Sítio Furnas 1|p|1628|-7876|-35811
+Sítio Furnas 2|p|1628|-7869|-35812
+Furnas|p|830|-4271|-41883
+Vila Fundão|p|490|-4452|-46492
+Lagoa Funda|p|918|-4277|-38061
+Sítio Furnas|p|1396|-7417|-35866
+Furtuoso|p|2086|-10593|-39346
+Furnas|p|2358|-22577|-46038
+Furamão|p|829|-4000|-41814
+Lagoa Funda|p|1556|-7851|-35550
+Furadinho|q|2239|-14989|-41078
+Fundo do Pote|p|200|-2011|-47021
+Furquilha|p|2726|-17329|-42491
+Fumal|p|885|-6445|-41796
+Funil|p|2110|-11413|-38426
+Funis|p|1975|-13321|-41336
+Fuzil|p|260|-1686|-46854
+Lagoa Funda|p|1730|-10149|-36802
+Lagoa Funda|p|1016|-6369|-38988
+Furado da Cancela|p|2219|-15157|-41392
+Fumaça|p|1666|-9032|-37527
+Alto da Fumaça|p|550|-4011|-44927
+Fundão|p|3189|-22196|-41595
+Furo Grande|q|151|-1732|-48892
+Furta-lhe a Volta|p|762|-6807|-41833
+Fumaça|p|2779|-20465|-42199
+Alto da Fumaça|p|644|-3920|-45264
+Furtado de Campos|p|2888|-21449|-43073
+Vila Furnas|n|3587|-23328|-46563
+Furado de Oliveira|p|2766|-15730|-43252
+Fujona|p|865|-7081|-40862
+Jardim Futurama|n|1946|-12669|-38371
+Jardim Futurama II|n|1946|-12659|-38365
+Furnas Iate Clube|n|2534|-20600|-45608
+Furnas Náutico Clube|n|2534|-20543|-45614
+Furquilha Grande|i|99|-7355|-62262
+Furo do Maracujá|q|153|-1538|-48482
+Funchal|n|3187|-22483|-42739
+Nova Fundação|i|125|266|-69644
+Fugido Rio Tucunaré|q|166|-2800|-49672
+Furquim|i|5240|-11017|-59242
+Furnas dos Baianos 1|q|5111|-20470|-55567
+Fundo de Pasto|q|2243|-10490|-42560
+Furo do Cedro|i|80|-3662|-59202
+Fundação|q|1487|-9272|-36615
+Fulni-ô|i|1470|-9119|-37120
+Fundão|q|657|-1851|-45285
+Funil|i|460|-5374|-46596
+Novo Funil|i|460|-5372|-46602
+Novo Futuro|i|59|-9069|-71454
+Funil|q|486|-3688|-42696
+Fundinho|i|2850|-19333|-45057
+de Furada|q|1014|-5765|-40871
+Fugido|q|570|-3503|-45333
+Funil|i|1541|-8775|-37692
+Fura Coco|q|1835|-17440|-39231
+Fazenda Fundão|q|1931|-12011|-37730
+Furna Negra|i|445|-6339|-47564
+Fundos Do Formigueiro|q|5018|-30145|-53566
+Fumaça|q|2100|-10841|-39473
+Fumaça|q|2127|-10671|-40325
+Furado Seco|q|3080|-15767|-43838
+Furado Curral|q|3080|-15748|-43823
+Furado Modesto|q|3080|-15723|-43803
+Furo Novo|q|235|-1564|-47157
+Furo Seco Yapukaka|i|293|-3482|-51775
+Fuduuwaaduinha|i|136|3992|-64491
+Fulkaxó|i|1793|-10387|-36667
+Vila Future|n|133|-2981|-65178
+Fundão|n|2891|-19952|-43199
+Fundamento|q|498|-4636|-44278
+Fundão|q|2115|-12666|-41573
+Fumaça|q|1853|-12108|-38537
+Furnas|n|2982|-20687|-46335
+Funil|i|444|-9647|-48370
+Fundão|q|2329|-20299|-44143
+Furnas do Dionísio|q|5146|-20159|-54562
+Fundão|q|4213|-25834|-52027
+Furo da Mangueira|q|472|-2737|-44734
+Funil|n|2893|-22007|-43888
+Furnas da Boa Sorte|q|5126|-19911|-55148
+Loteamento Furlaneto|n|4025|-26252|-53315
+Bairro Fundec|n|4821|-27403|-52454
+Vila Fuck|l|4181|-25493|-49034
+Fundão|o|1509|-8185|-36074
+Lagoa Funda|l|1716|-9467|-36685
+Fumal|o|2490|-20115|-44959
+Furtados|o|2490|-20071|-45034
+Furnas|o|3223|-22210|-42486
+Furnas 2|o|3223|-22227|-42481
+Furnas 3|o|3223|-22226|-42493
+Furo do paruru|o|151|-1786|-49081
+Funil|l|5560|-14691|-49223
+Fundo do Campo|o|3933|-25703|-49390
+Fumaça (RJ-151)|o|3237|-22284|-44311
+Fundamento|o|469|-4159|-44648
+Fula 1|o|1543|-8424|-35106
+Fula 2|o|1543|-8421|-35109
+Fundação Bradesco|u|5153|-20084|-56782
+Futuro|o|826|-7129|-41537
+Morro do Fundo|o|2201|-11657|-38988
+Fundo Grande|o|4329|-28994|-49530
+Fundão|o|3981|-24772|-50087
+Vila Lagoa Funda|o|1045|-4809|-38414
+Furtuoso|o|1883|-14236|-41610
+Funil|o|1716|-9478|-36601
+Fundação Bradesco|u|363|-11973|-49905
+Fazenda Fundo|o|1929|-11602|-39226
+Sítio Furnas 3|o|1628|-7883|-35814
+Sítio Fuá|o|1289|-6854|-38470
+Lagoa Funda|o|1953|-10562|-38962
+Furnas de Baixo|o|2523|-22781|-46311
+Furnas de Cima|o|2523|-22729|-46294
+Furnas do Meio 01|o|2523|-22768|-46322
+Furnas do Meio 02|o|2523|-22765|-46314
+Funchal 2|o|3187|-22524|-42724
+Furnas Vila Residencial|u|3683|-20163|-47286
+Funil|o|3692|-23727|-47490
+Fundão|o|2669|-20027|-45383
+Fazenda Furado|o|1741|-9767|-36158
+Lagoa Funda|o|999|-7321|-38643
+Lagoa Funda I|o|999|-7336|-38646
+Funil|o|3245|-21551|-41184
+Lagoa Funda|o|2060|-13783|-42027
+Sítio Fumaça|o|894|-6048|-39456
+Furnas|o|1821|-10743|-37875
+Furninha|o|971|-4239|-40739
+Fundão|o|1779|-11163|-37795
+Lagoa Funda|o|872|-9049|-42743
+Furado das Lajes|o|2854|-15695|-43115
+Recanto Furnas|l|2284|-18431|-49116
+Funil de Baixo|o|2781|-22375|-46390
+Futuro|o|829|-3791|-41452
+Fundão|o|1556|-7869|-35626
+Lagoa Funda de Baixo|o|1556|-7840|-35547
+Sítio Fundão|o|1556|-7867|-35621
+Sítio Lagoa Funda de Baixo Quizanga|o|1556|-7846|-35555
+Fundão|o|2946|-20033|-45384
+Furo da Bolívia|o|570|-3571|-45405
+Comunidade Furo do Uixi|o|116|-3677|-58830
+Fundinho|o|5086|-29715|-52562
+Assentamento Lagoa Funda|o|1806|-9985|-37570
+Fubá|o|2637|-22321|-46526
+Fundo|o|1840|-14784|-41078
+Furrier|o|2744|-22400|-46544
+Furrier 2|o|2744|-22386|-46520
+Fumo|o|974|-3739|-39918
+Lagoa Funda|o|1683|-9501|-36764
+Furnas do Cabloco|o|1331|-7419|-35378
+Furo do Ceará|o|257|-1131|-48288
+Fundo do Vale|o|1355|-6995|-35254
+Fazenda Fundãozinho|o|2209|-14215|-41352
+Furna|o|2399|-20850|-46083
+Furtado|o|1967|-12570|-39127
+Fundão dos Dias|o|2116|-13501|-42388
+Fumaça|o|3145|-18100|-40189
+Lagoa dos Furados|o|1878|-12837|-42706
+Furnas|o|915|-7016|-38814
+Fazenda Furado|o|3080|-15688|-44056
+Fugueteiro|o|2620|-16627|-41497
+Furo Novo I|o|235|-1566|-47163
+Sítio Fundão|o|1604|-8340|-36604
+Furnas de São Domingos|o|2363|-19499|-49849
+Furninhas|o|1502|-8339|-35791
+Fundo de Pasto Manoel Lourenço|o|2207|-11985|-41765
+Fundo de Pasto Quixaba|o|2207|-12040|-41752
+Fundo de Pasto São Domingos|o|2207|-11959|-41794
+Lagoa Funda|o|2207|-11945|-41832
+Novo Futuro|o|912|-5132|-38622
+Fundão|o|1767|-11515|-37662
+Funil|o|596|-4910|-45127
+Lagoa Funda|o|1040|-6237|-39137
+Fundo do Pasto|o|2084|-10843|-40786
+Comunidade do Furo Bacabal|o|110|-3426|-60467
+Fundão de Baixo|o|3483|-22655|-47097
+Furnas|o|3675|-20793|-47289
+Fazenda Furna 2|o|2169|-15465|-39340
+Funil|o|3781|-23348|-45806
+Lagoa Funda|o|1651|-9640|-36349
+Fundão de Baixo|o|1510|-7761|-35766
+Funil|o|2823|-19891|-45101
+Fundão|o|1947|-13884|-41818
+Furnas|o|964|-4951|-38544
+Furnas I|o|964|-4954|-38533
+Furo do Limão|o|310|-1056|-51699
+Furtunato|o|553|-4999|-45360
+Fundão|o|1407|-7471|-35507
+Lagoa Funda|o|2083|-12961|-39780
+Fundo de Pasto Estabelecimento Agropecuário|o|464|-3084|-45763
+Furnas|o|2341|-22389|-46334
+Furnas|o|2816|-22207|-45447
+Furtado|o|2920|-19527|-43160
+Fundação Ruralista|o|742|-8943|-42000
+Sítio Furnas|o|1668|-9453|-37342
+Povoado Funil|o|566|-3444|-42867
+Furnas|o|787|-3539|-42497
+Fundão Frio|o|2329|-20262|-44223
+Fundamento de Baixo|o|1287|-7224|-37032
+Fundamento de Baixo 2|o|1287|-7223|-37027
+Fumaça|o|2412|-17373|-41527
+Futurosa|o|2013|-13813|-39657
+Furnas II|o|2998|-22180|-45830
+Fundo do Formigueiro|o|4776|-29968|-53352
+Funil|o|2497|-20174|-42880
+Fundão|o|2985|-19631|-44514
+Fazenda Funil|o|2338|-19085|-42667
+Fundão|o|2986|-22299|-45535
+Bairro do Fundão|o|3407|-23539|-49468
+Funil|o|1918|-12348|-44695
+Fundo da Várzea|o|2864|-18512|-44138
+Fumal I|o|2820|-21670|-43766
+Fumal II|o|2820|-21664|-43768

@@ -1,0 +1,64 @@
+Serraria|b|1696|-9601|-35718|26590
+Serraria|b|3419|-23704|-46610|29633
+Serraria|b|4559|-27544|-48633|30170
+Serraria|b|4931|-30168|-51217|4385
+Serraria Brasil|b|1957|-12266|-38959|5604
+Serraria|b|5111|-20472|-55775|2883
+Serraria do Rocha|b|4164|-25517|-48527|1300
+Serraria|b|9|-10782|-65331|1607
+Serraria|b|5052|-29567|-50056|361
+Serraria|b|2787|-20376|-45666|177
+Serraria|b|3499|-23814|-45244|55
+Serraria|p|593|-2704|-45144
+Serraria|p|2639|-15321|-43925
+Vila Serraria|p|217|-984|-47584
+Serraria|p|535|-2793|-43535
+Serraria|n|3066|-20089|-47887
+Serraria|p|1684|-10176|-36644
+Serraria|p|511|-3868|-44871
+Serraria II|p|2041|-13461|-39615
+Serraria|q|3164|-18658|-40126
+Serraria e São Cristóvão|q|3164|-18658|-40110
+Serraria|p|2826|-19066|-42207
+Serraria de Cima|p|1300|-7457|-36028
+Serraria|p|1406|-7120|-36907
+Serraria|q|589|-3212|-45325
+Serraria|q|592|-3623|-45349
+Serraria|q|570|-3568|-45445
+Serraria|q|536|-2588|-43870
+Serraria|q|578|-2914|-45026
+Serraria|n|2926|-22027|-43207
+Serraria Reatto|o|4377|-27193|-52707
+Serraria|o|1648|-8091|-35323
+Vila Serraria|o|941|-7165|-39367
+Serraria|o|506|-3718|-43483
+Sítio Serraria|o|1508|-7820|-35361
+Serraria|o|2409|-21329|-42653
+Serraria|o|1007|-4751|-38411
+Serraria Água Branca|l|505|-3332|-46784
+Sítio Serraria|o|1396|-7443|-36010
+Serraria|o|548|-4942|-45071
+Sítio Serraria|o|894|-6111|-39705
+Sítio Serraria I|o|894|-6114|-39704
+Sítio Serraria II|o|894|-6103|-39725
+Serraria Velha|o|4981|-29779|-50605
+Sítio Serraria|o|1073|-6627|-39234
+Serraria|o|637|-3891|-44351
+Serraria|o|1862|-14962|-40577
+Fazenda Serraria de Cima|o|2075|-12743|-39008
+Praia da Serraria|o|3499|-23812|-45242
+Serraria|o|660|-3100|-43282
+Serraria|o|3291|-23491|-48477
+Serraria|o|489|-5894|-44028
+Serraria|o|1561|-7829|-35368
+Serraria|o|3603|-24312|-47396
+Serraria|o|2608|-15321|-43928
+Sítio Serraria de Baixo|o|1268|-6758|-35480
+Serraria|o|2703|-22334|-45265
+Povoado Serraria|o|578|-2917|-45036
+Sítio Serraria|o|1242|-7416|-37599
+Serraria|o|4291|-23744|-49956
+Serraria|o|2749|-22601|-46305
+Sítio Serraria|o|1068|-6618|-38686
+Serraria de Baixo|o|1300|-7448|-36018
+Serraria|o|1752|-10152|-36908

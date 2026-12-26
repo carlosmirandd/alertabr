@@ -1,0 +1,436 @@
+Povo Deus|b|1522|-8361|-35244|2656
+Povo Novo|d|4949|-31934|-52305
+Povoação|d|3139|-19581|-39792
+Povoado Tozzo|d|4821|-27484|-52457
+Fazenda do Povo|p|1993|-14057|-39713
+Povoado Caracará|p|181|-1086|-48745
+Povoado Santa Maria|q|469|-4199|-44648
+Povoado Onça|q|612|-3785|-45440
+Povoado Taboqueiro 1|q|593|-2738|-45273
+Povoado Taboqueiro 2|q|593|-2743|-45275
+Povoado Taboqueiro 3|q|593|-2750|-45277
+Povoado Tatuzinho|q|593|-2670|-45270
+Povoado Pequizeiro|q|506|-3614|-43602
+Povoado de Pimentel|q|2819|-19639|-44083
+Povinho|p|4844|-29147|-56033
+Povoado Panela|q|541|-3340|-44309
+Povoado Catarina|q|541|-3203|-44081
+Povoado Oiteiro dos Nogueira|q|541|-3336|-44450
+Povoado Jacaré|i|125|1047|-69413
+Povoado Deserto|q|621|-2772|-44896
+Povoado Guarapiranga|q|621|-2771|-44901
+Povoado Conserva|q|621|-2758|-44983
+Povo Junto|i|71|-8438|-71362
+Povoado Gameleira|q|661|-3655|-44023
+Povoado Ambrózio|q|1609|-8767|-39755
+Povoado Quati|q|509|-4201|-43101
+Povoado Quati 2|q|509|-4212|-43105
+Povoado Pindaré|q|509|-4334|-43120
+Povoado Galego|q|2377|-17488|-42562
+Povoado Baico|q|657|-1714|-45473
+Povoado Raia Sol|q|657|-1722|-45443
+Povoado Conceição|q|616|-3230|-44142
+Povoacao|q|193|-1606|-50208
+Povoado Ludovico|q|589|-3189|-45197
+Povoado São João|q|589|-3214|-45148
+Povoado Estiva|q|467|-3387|-44777
+Povoado Ilhota|q|467|-3370|-44771
+Povoado Juncal 2|q|467|-3364|-44780
+Povoado Gamela|q|570|-3419|-45168
+Povoado Gamela 2|q|570|-3422|-45174
+Povoado Camunhenga|q|570|-3418|-45149
+Povoado Retiro|q|461|-3204|-44450
+Povoado Cituba|q|245|-1203|-48859
+Povoado do Aranaí|q|181|-1086|-48652
+Povoado Arraial|q|536|-2677|-44001
+Povoado Centro Velho|q|536|-2704|-43864
+Povoado Olho D'Água|i|445|-6339|-47472
+Povoado Ramal de Quindiua|q|480|-2349|-44789
+Povoado Macape|q|2184|-10928|-41638
+Povoado Forras|q|1808|-10974|-37921
+Povoado Palmares|q|1808|-10927|-37931
+Povoado Boa Esperança|q|636|-4387|-44484
+Povoado Macacos|q|471|-1620|-45063
+Povoado Apui|q|494|-3345|-45064
+Povoado Indígena Tingui|i|1936|-14027|-44375
+Povoado de Santa Maria|q|5409|-14758|-46676
+Povoado Retiro|q|578|-3013|-44974
+Povoado Moinho|q|5333|-14064|-47463
+Povoado Porteira|i|520|-6095|-44997
+Povoado Passa Olhando|q|647|-1729|-44971
+Povoado Guadalupe|q|534|-2178|-44692
+Povoado Itapecuru|q|534|-2197|-44671
+Povoado Santa Rita|q|534|-2161|-44733
+Povoado Santana|q|534|-2105|-44730
+Povoado Levantado|q|5429|-14030|-46680
+Povo Vencedor|i|68|-9164|-70199
+Povoado Prazeres|q|472|-2726|-44735
+Povoado Forte|q|1768|-10379|-37148
+Povoado Chapada Alegre|o|1590|-8633|-40765
+Povoado São João 1|o|1590|-9433|-40725
+Povoado São João 2|o|1590|-9427|-40706
+Povoado Brasília|o|934|-3957|-38896
+Povoado Brasília I|o|934|-3952|-38891
+Povoado Pocinho|o|4186|-25072|-49840
+Povoado do Prata|q|432|-10140|-46498
+Povoado Brejo do Pascual|o|653|-5260|-42984
+Povoado Buriti Bravo|o|653|-4901|-42915
+Povoado Burutizinho|o|653|-4961|-42971
+Povoado Manga|o|653|-5313|-42991
+Povoado Matapasto|o|653|-4911|-42899
+Povoado São Cristóvão|o|653|-4933|-42873
+Povoado Viva Deus|o|653|-5138|-43082
+Povoado Barcelona|o|501|-4875|-43077
+Povoado Buriti Bravo|o|501|-4900|-42920
+Povoado Descanso|o|501|-4937|-43171
+Povoado Limoeiro|o|501|-4664|-43346
+Povoado Santa|o|501|-4921|-43116
+Povoado Santana|o|501|-4869|-43122
+Povoação de Baunilha|o|3115|-19629|-40555
+Povoado Santana|o|508|-4553|-43895
+Povoado Argenta|o|4753|-27679|-52236
+Povoado Canto Alegre|o|473|-7624|-46062
+Povoado Pendanga|o|473|-7602|-46033
+Povoado Renascer|o|473|-7626|-46020
+Povoado Fazenda da Ponte|o|2513|-19871|-44359
+Povoado dos Vieira|o|612|-3800|-45475
+Povoado Nova Ponta Branca|o|593|-2448|-45102
+Povoado Farinha|o|475|-5390|-45420
+Povoado Lagoa Salgada|o|826|-7116|-41420
+Povoado Riacho Vermelho|o|826|-7114|-41422
+Povoado Araca|o|506|-3641|-43554
+Povoado Angico|o|533|-5720|-45967
+Povoado Anum Novo|o|1716|-9384|-36572
+Povoado do Jacaré|o|1578|-8079|-40216
+Povoado Gamba|o|476|-2682|-42768
+Povoado Morro Grande|o|541|-3380|-44519
+Povoado Barreira|o|512|-4311|-44166
+Povoado Boa Vista|o|512|-4208|-44270
+Povoado Centro Novo II|o|512|-4260|-44174
+Povoado Estiva|o|512|-4001|-44029
+Povoado Forquilha|o|512|-4213|-44096
+Povoado Franca|o|512|-4014|-44053
+Povoado Jiquiri|o|512|-4248|-44207
+Povoado Km-09|o|512|-4183|-44183
+Povoado Matões do Jasen|o|512|-4309|-44192
+Povoado Nogueira|o|512|-4274|-44137
+Povoado Olho d`Água|o|512|-4209|-44284
+Povoado Paraíso|o|512|-4216|-44080
+Povoado Passeio|o|512|-4247|-44135
+Povoado Santa Cruz|o|512|-4300|-44159
+Povoado Santiago|o|512|-4322|-44172
+Povoado Santo Isídio|o|512|-4137|-44064
+Povoado São José|o|512|-4301|-44143
+Povoado São Luís do Bode|o|512|-4222|-44138
+Povoado Tatajuba|o|512|-4283|-44210
+Povoado Primavera|o|1567|-7766|-35455
+Povoado|o|613|-4076|-45842
+Povoado Boa Vista 2|o|613|-4228|-46173
+Povoado Maria Ferreira|o|613|-3919|-45762
+Povoado Planalto|o|613|-4126|-46142
+Povoado Capim Canela|o|1573|-8165|-35198
+Povoado Acampamento|o|662|-3125|-45098
+Povoado Cipó|o|621|-2765|-44949
+Povoado Galho|o|621|-2737|-44948
+Povoado Gurgueia|o|621|-2762|-44947
+Povoado São João|o|621|-2768|-44957
+Povoado Incra|a|714|-7593|-43648
+Povoado de São Gabriel|o|980|-3002|-39840
+Povoado Arineias|o|548|-4532|-45174
+Povoado Arroz|o|548|-4524|-45163
+Povoado Cabaça|o|548|-4553|-45095
+Povoado Cachimbo Seco|o|548|-4541|-45180
+Povoado Centro do Zé Machado|o|548|-4467|-45057
+Povoado Encruzilhada|o|548|-4460|-45066
+Povoado Zé Rita|o|548|-4589|-45087
+Povoado Trevinho|o|5560|-14078|-48891
+Povoado Campestre|o|661|-3749|-43968
+Povoado|o|666|-3312|-45555
+Povoado Agrovila do PA Bom Viver|o|666|-3247|-45606
+Povoado Agrovila do PA São Luís|o|666|-3246|-45602
+Povoado Alto Alegre|o|666|-3240|-45581
+Povoado Bacabeira|o|666|-3163|-45606
+Povoado Barraquinha|o|666|-3211|-45590
+Povoado Fortal|o|666|-3158|-45699
+Povoado Fortaleza|o|666|-3291|-45623
+Povoado Igarapé dos Índios|o|666|-3331|-45479
+Povoado Jucaral|o|666|-3339|-45475
+Povoado Nova Esperança II|o|666|-3160|-45688
+Povoado Por do Sol|o|666|-3463|-45541
+Povoado Quadra 5 Fevereiro|o|666|-3267|-45608
+Povoado Quadra 6 de Fevereiro|o|666|-3181|-45689
+Povoado Quadra Cristalina|o|666|-3188|-45687
+Povoado Quadra Dustan|o|666|-3330|-45488
+Povoado Quadra Monte Sinai|o|666|-3180|-45696
+Povoado Quadra Sete de Junho|o|666|-3208|-45693
+Povoado Quadra São João|o|666|-3375|-45518
+Povoado Quadra dos Milagres|o|666|-3167|-45681
+Povoado Rezina|o|666|-3418|-45486
+Povoado Santo Antônio|o|666|-3378|-45468
+Povoado Tirirical|o|666|-3253|-45724
+Povoado dos Gordos|o|2714|-20129|-44436
+Povoado Barra|o|637|-4076|-44621
+Povoado Barro Vermelho|o|637|-3873|-44540
+Povoado Centro Norato|o|637|-4058|-44466
+Povoado Jucareira|o|637|-3984|-44370
+Povoado Lago Verde|o|637|-3957|-44591
+Povoado Lagoinha|o|637|-4031|-44421
+Povoado Santa Rosa|o|637|-4004|-44478
+Povoado Trizidela do Bom Principio|o|637|-4084|-44687
+Povoado Veloso|o|637|-3989|-44400
+Povoado Bom de Dança|o|657|-1820|-45457
+Povoado Centrinho|o|657|-1641|-45572
+Povoado Colonia da Paz|o|657|-1838|-45454
+Povoado Tatajubinha|o|657|-1799|-45592
+Povoado Mucura|o|656|-5774|-44832
+Povoado Cachoeira|o|5514|-14227|-46509
+Povoado Alto das Beatas|o|624|-5634|-44268
+Povoado Araguaina|o|624|-5735|-44308
+Povoado Bade|o|624|-5629|-44339
+Povoado Baixão do Meio|o|624|-5721|-44371
+Povoado Bandeira|o|624|-5689|-44268
+Povoado Centro Lindor|o|624|-5675|-44290
+Povoado Centro do Cocadinho|o|624|-5659|-44206
+Povoado Centro do Mamedio|o|624|-5550|-44472
+Povoado Centro dos Bernados|o|624|-5508|-44400
+Povoado Centro dos Vitos|o|624|-5514|-44416
+Povoado Estrada Inhuma|o|624|-5581|-44269
+Povoado Inhuma|o|624|-5587|-44279
+Povoado Lagoa de Baixo|o|624|-5574|-44438
+Povoado Lagoinha|o|624|-5563|-44444
+Povoado Mature|o|624|-5520|-44311
+Povoado Olho d`Água|o|624|-5833|-44521
+Povoado Pacumã|o|624|-5552|-44374
+Povoado Santa Tereza|o|624|-5548|-44433
+Povoado Taboca|o|624|-5705|-44323
+Povoado Vale Boa Vista|o|624|-5710|-44353
+Povoado Vera Cruz|o|624|-5584|-44313
+Povoado Vila Roseana Sarney|o|624|-5676|-44245
+Povoado de são sebastião barra seca|o|3162|-18910|-40584
+Povoado Km-17|o|483|-3528|-45698
+Povoado Pedra de Areia|o|483|-3584|-45622
+Povoado Porto Seguro|o|483|-3598|-46090
+Povoado Lagoa do Mariano|o|564|-5296|-43449
+Povoado Quilômetro 97|o|564|-5265|-43635
+Povoado Solidade|o|564|-5379|-43478
+Povoado Água Branca|o|564|-5278|-43240
+Povoado Pedras|o|664|-3539|-44866
+Povoado Ubatuba|o|664|-3591|-44865
+Povoado Morada Nova|o|467|-3584|-44718
+Povoado de Candiais Placas|o|1584|-7971|-35542
+Povoado Cajueiro|o|570|-3301|-45494
+Povoado Cansado|o|570|-3423|-45434
+Povoado Jeju|o|570|-3429|-45296
+Povoado Manoel Inocenco|o|570|-3554|-45390
+Povoado Morros|o|570|-3623|-45197
+Povoado Santa Tereza|o|570|-3249|-45573
+Povoado São Benedito|o|570|-3296|-45477
+Povoado Vila Nova|o|570|-3526|-45258
+Povoado Arrendamento|o|652|-4273|-43979
+Povoado Flores|o|652|-4243|-43756
+Povoado Melancia|o|652|-4290|-43955
+Povoado Morro Branco|o|652|-4226|-43657
+Povoado Pedra Preta|o|652|-4313|-43929
+Povoado Saco|o|652|-4223|-43753
+Povoado São Tomé|o|652|-4325|-44014
+Povoado Meia Mata|o|996|-3140|-40085
+Povoado Santa Rosa|o|535|-2761|-43508
+Povoado Santarém|o|535|-2765|-43566
+Povoado Sapucaia|o|535|-2730|-43637
+Povoado Moído|o|461|-3303|-44537
+Povoado Bacuri|o|457|-3652|-45813
+Povoado Marmorana|o|457|-3658|-45686
+Povoado São Miguel|o|457|-3647|-45732
+Povoado Salgado|o|1674|-9650|-36796
+Povoado Nova Aria|o|632|-6727|-43586
+Povoado Chico Lopes|o|2242|-13622|-39589
+Povoado Rio Preto|o|2242|-13604|-39494
+Povoado Timbaúba|o|948|-3823|-40195
+Povoado Bebedouro|o|536|-2705|-43769
+Povoado Portinho|o|536|-2659|-43951
+Povoado Residência|o|1060|-4846|-40537
+Povoado Santa Olga|o|4001|-23622|-53067
+Assentamento Povoado Caju|o|588|-3089|-45520
+Povoado Lagoa|o|588|-2998|-45245
+Povoado Cajueiro|o|614|-2580|-45843
+Povoado Aninga|o|456|-4256|-44444
+Povoado Auto da Paz|o|456|-4297|-44466
+Povoado Boas Lamas|o|456|-4164|-44469
+Povoado Bom Tempo|o|456|-4243|-44415
+Povoado Caxuxa|o|456|-4193|-44478
+Povoado Centro dos Messias|o|456|-4135|-44432
+Povoado João Joca|o|456|-4210|-44323
+Povoado Mangueira|o|456|-4275|-44497
+Povoado Matinha|o|456|-4247|-44437
+Povoado Morro do Angico|o|456|-4186|-44425
+Povoado Trisidela|o|456|-4208|-44424
+Povoado Pavuna|o|968|-5459|-40509
+Povoado do Grota|o|968|-5458|-40524
+Povoado Câmara|o|515|-4962|-44369
+Povoado 3000|o|531|-2197|-45728
+Povoado Cutia II|o|531|-2035|-45861
+Povoado Sete Voltas|o|531|-2082|-45875
+Povoado Gavião|o|654|-4597|-44741
+Povoado Jiquiri|o|654|-4580|-44691
+Povoado Morcego|o|489|-5936|-43979
+Povoado Angical|o|606|-7565|-46980
+Povoado Galego|o|563|-3096|-45017
+Povoado Sumaúma|o|563|-3043|-45129
+Povoado Alto Bonito|o|594|-3947|-45205
+Povoado Milindrosa|o|594|-3932|-45194
+Povoado São Raimundo|o|594|-4013|-45212
+Povoado Taboca|o|594|-3938|-45204
+Povoado São José|o|1805|-10731|-38077
+Povoado Jatobá|o|559|-1981|-46000
+Povoado Bacurizeiro|o|580|-2686|-44988
+Povoado Baraca|o|580|-2618|-45031
+Povoado Brido|o|580|-2621|-45058
+Povoado Coroata|o|580|-2702|-45094
+Povoado Curitiba|o|580|-2550|-45038
+Povoado Ilha Terceira|o|580|-2768|-45133
+Povoado Pinheirinho|o|580|-2710|-45070
+Povoado São Carlos|o|580|-2563|-45047
+Povoado São José dos Leites|o|580|-2676|-45061
+Povoado Vila União|o|580|-2705|-45087
+Povoado Cachoeira de Minas|o|1394|-7634|-38065
+Povoado Várzea|o|1394|-7726|-38020
+Povoado Vila Nova|o|567|-6369|-44389
+Povoado Marajá D Veloso.|o|591|-4382|-44402
+Povoado Quechada|o|591|-4295|-44306
+Povoado Vila Mendes|o|591|-4332|-44302
+Povoado Muricizal|o|480|-2402|-44808
+Povoado Conceição|o|1650|-9304|-37895
+Povoado Rio das Cruzes|o|1747|-9687|-36508
+Povoado Bananeira|o|572|-3280|-43782
+Povoado Picos|o|572|-3221|-43681
+Povoado da Prata|o|2263|-20817|-46409
+Povoado Fazenda Mearim|o|521|-6596|-46157
+Povoado Bom Sossego|o|636|-4386|-44445
+Povoado Carmo|o|636|-4342|-44577
+Povoado Olho d`Água Seco|o|636|-4425|-44585
+Povoado Palestina|o|636|-4384|-44568
+Povoado Veloso|o|636|-4420|-44438
+Povoado Esperança|o|565|-3580|-44456
+Povoado Limoal|o|602|-2478|-45450
+Povoado Esperança|o|2954|-19867|-42888
+Povoado Jurara|o|544|-5268|-45558
+Povoado Patioba|o|544|-5217|-45683
+Povoado Pedra|o|544|-5280|-45674
+Povoado Traqueira|o|544|-5172|-45614
+Povoado Três Lagoas|o|544|-5344|-45665
+Povoado Siri 2|o|1594|-8867|-36093
+Povoado Baiano|o|596|-4718|-44908
+Povoado Barracão|o|523|-5673|-43932
+Povoado Água Branca|o|523|-5652|-43938
+Povoado Imbiribinha|o|1691|-9113|-35616
+Povoado Barro Branco|o|631|-5015|-43629
+Povoado Boca do Mato|o|631|-4969|-43588
+Povoado Carnaúba|o|631|-5020|-43630
+Povoado Porcos|o|631|-5000|-43646
+Povoado São Félix|o|631|-5114|-43607
+Povoado Cabeceirinha|o|471|-1611|-45076
+Povoado Mata Burro|o|1677|-9390|-36814
+Povoado de Palmeiras|o|2889|-19180|-46435
+Povoado Mato Virgem|o|2268|-20068|-43052
+Povoado Sertão|o|2268|-20125|-43009
+Povoado Bacurituba|o|511|-3845|-44803
+Povoado Couro Duro|o|511|-3850|-44831
+Povoado Mandiocal|o|511|-3815|-44853
+Povoado do Alto Paz|o|511|-3801|-44850
+Povo Unido|o|3977|-25515|-53475
+Povoado Santa Maria 1|o|1610|-7878|-35911
+Povoado Santa Maria 2|o|1610|-7877|-35910
+Povoado Santa Maria 3|o|1610|-7876|-35906
+Povoado Alto de Areia|o|619|-4792|-44587
+Povoado Baixão do Barbosa|o|619|-4904|-44537
+Povoado Barriguda|o|619|-4843|-44602
+Povoado Maribondo|o|619|-4802|-44553
+Povoado Maribondo II|o|619|-4795|-44554
+Povoado dos Carros|o|2529|-18613|-44973
+Povoado Ribeira|o|1719|-9439|-35532
+Povoado Cutia II|o|578|-2934|-45119
+Povoado Galiza|o|578|-2921|-45043
+Povoado Gruta|o|578|-2936|-45060
+Povoado Lagoa|o|578|-3019|-44969
+Povoado Loreto|o|578|-2980|-44961
+Povoado Nova Galiza|o|578|-2924|-45050
+Povoado Os Paulos|o|578|-2927|-45098
+Povoado Queluz|o|578|-2968|-44990
+Povoado Sabonetal|o|578|-3001|-44954
+Povoado Santa Rita|o|578|-2965|-44975
+Povoado Serraria|o|578|-2917|-45036
+Povoado São Francisco|o|578|-2925|-45056
+Povos|o|4869|-30842|-50681
+Povoado São Tiago|o|485|-4375|-45049
+Povoado dos Farias|o|485|-4403|-45049
+Povoado|o|629|-3519|-46314
+Povoado II|o|629|-3541|-46307
+Povoado III|o|629|-3541|-46270
+Povoado IV|o|629|-3503|-46378
+Povoado Luma|o|2249|-18023|-42198
+Povoado São Pedro|o|1882|-12081|-42198
+Povoado Bambu|o|478|-3759|-45306
+Povoado Baixão|o|555|-4624|-44414
+Povoado Centrinho|o|555|-4618|-44454
+Povoado Centro Novo|o|555|-4635|-44414
+Povoado Serrinha|o|555|-4656|-44408
+Povoado Baixio|o|1670|-9641|-36562
+Povoado Bocão|o|1670|-9690|-36576
+Povoado Coringa|o|1670|-9624|-36572
+Povoado Mumbuca 3|o|1670|-9613|-36573
+Povoado Pereira|o|1670|-9668|-36582
+Povoado Boa Vista|o|5532|-14491|-49566
+Povoado Vieira|o|1718|-9171|-38051
+Povoado Riacho|o|2193|-10862|-40403
+Povoado Barro Vermelho|o|516|-4069|-42954
+Povoado Caraibas|o|516|-4087|-42862
+Povoado Mocambo Velho|o|516|-4078|-42955
+Povoado Olho d`Água|o|516|-4159|-42985
+Povoado Santo Antônio|o|516|-4110|-42907
+Povoado Taboquinha|o|516|-4082|-42938
+Povoado Areal|o|524|-1458|-45855
+Povoado Ceará|o|534|-2135|-44729
+Povoado Jipuba|o|534|-2088|-44667
+Povoado Onça Zé Miguel|o|492|-3114|-43826
+Povoado Rio Preto|o|5383|-13989|-47928
+Povoado São Francisco|o|1242|-7554|-37709
+Morro Povoação|o|2746|-18622|-45256
+Povoado São Domingos|o|487|-4232|-45721
+Povoado Funil|o|566|-3444|-42867
+Povoado São José|o|566|-3412|-42946
+Povoado Tucuns|o|566|-3594|-42681
+Povoado Bracinho|o|477|-3194|-43581
+Povoado Centro dos Morros|o|477|-3184|-43595
+Povoado Marajá|o|477|-3039|-43465
+Povoado Pau Ferrado I|o|477|-3158|-43454
+Povoado Pau Ferrado II|o|477|-3145|-43468
+Povoado Pilões|o|477|-3019|-43450
+Povoado São Francisco|o|477|-3179|-43497
+Povoado Mororó|o|1264|-7636|-35902
+Povoado Formiga|o|459|-1607|-45838
+Povoado Vertente|o|459|-1582|-46004
+Povoado João Pedro|o|1437|-7271|-35172
+Povoado Ingá|o|634|-5112|-44516
+Povoado Salina|o|634|-5016|-44498
+Povoado Vila São Francisco|o|634|-5074|-44576
+Povoado de Carapã|o|5151|-22442|-55018
+Povoado Aldeia|o|610|-5590|-44564
+Povoado Baixão do Cedro|o|610|-5549|-44634
+Povoado Bie|o|610|-5539|-44500
+Povoado Grota de Laje|o|610|-5515|-44601
+Povoado Boa Vista|o|481|-4578|-44797
+Povoado Cantinho|o|481|-4570|-44780
+Povoado Terra Santa|o|481|-4716|-44638
+Povoado Ipê|o|5012|-27964|-54957
+Povoado Fazendinha|o|655|-3892|-45576
+Povoado José Dias|o|2694|-21427|-44257
+Povoado Mucajubal|o|472|-2744|-44717
+Povoado Garrote|o|1686|-9674|-37236
+Povoado Centro do Machado|o|642|-5021|-45045
+Povoado os Cardosos|o|815|-7075|-41616
+Povoado Água Emendada|o|2898|-18801|-47612
+Povoado Salobro|o|5486|-13890|-46907
+Povoado Espírito Santo|o|5390|-16404|-50603
+Povoado Pombal|o|2772|-21899|-43973
+Povoado São Joaquim|o|2772|-21870|-44017
+Povoado São João|o|2772|-21914|-44050

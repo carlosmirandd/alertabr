@@ -1,0 +1,467 @@
+Aracapé|b|949|-3830|-38587|18943
+Parque Araruama|b|3249|-22794|-43337|30575
+Araturi|b|934|-3771|-38635|29750
+Araguaia|b|2309|-19989|-44000|14568
+Aracaré|b|3531|-23502|-46345|27668
+Parque Araxá|b|949|-3736|-38548|6100
+Araçagy|b|633|-2476|-44198|13151
+Araxá|b|303|-3|-51066|9520
+Araçás|b|3173|-20384|-40327|5111
+Araçá|b|3139|-19398|-40059|6513
+Araés|b|5219|-15588|-56091|3837
+Jardim das Araras|b|208|-4263|-55975|6500
+Aracília|b|3479|-23426|-46373|2239
+Parque das Araras|b|5306|-11830|-55493|3193
+Araxá|b|1293|-7202|-35907|2398
+Parque das Araras|b|5244|-13094|-55905|3041
+Araucária|b|4451|-27843|-50342|2444
+Arapongas|b|4329|-28941|-49454|3039
+Jardim Araucária|b|3972|-24059|-52370|2690
+Araras|b|3260|-22435|-42970|2086
+Araujão|b|921|-7476|-38991|3065
+Jardim Araçá|b|4164|-25527|-48533|2073
+Araújo Costa|b|102|-3137|-58439|1858
+Araçá|b|910|-6938|-38976|3047
+Araras|b|4377|-27088|-52695|1175
+Novo Araguaia|b|189|-8251|-49270|2195
+Novo Araçás|b|913|-7276|-39336|1799
+Jardim Araçá|b|3936|-24407|-53498|1932
+Arariguaba|b|3112|-20863|-41100|909
+Jardim das Araras|b|5184|-9899|-56075|1339
+Parque Aratanha|b|1018|-3979|-38613|1066
+Araçatuba|b|4422|-28129|-48695|1109
+Arara Azul|b|5259|-13839|-56097|1034
+Jardim Araucária|b|4120|-23455|-51903|520
+Araruna|b|1636|-7520|-35319|970
+Aracuí|b|2057|-12891|-38309|563
+Araucária|b|3989|-26408|-52344|1244
+Arapiraca|b|821|-8134|-41152|1016
+Araçá|b|5086|-29722|-52511|906
+Araçá|b|11|-10859|-61947|508
+Arapongas|b|4424|-26880|-49274|571
+Araçatiba|b|3170|-20463|-40487|552
+Araras|b|3353|-22840|-46525|405
+Jardim Araguaia|b|5229|-9956|-54892|702
+Araçatiba|b|3175|-23153|-44322|262
+Loteamento Araxá|b|4209|-25784|-53528|426
+Aracy Furtado|b|4959|-30251|-54941|285
+Novo Araguaia|b|5185|-17292|-53246|338
+Vila Arabela Freire|b|5109|-22195|-55952|330
+Dos Araújos|b|2787|-20364|-45663|340
+Parque Araguaia|b|5286|-16491|-52691|266
+Jardim das Araucárias|b|4401|-27034|-50921|107
+Araucária|b|4473|-26782|-53056|206
+Araraú|b|3519|-24152|-46921|41
+Araucárias|b|4046|-25344|-51452|34
+Araçaúva|b|3801|-23740|-46330|11
+Arapixuna|d|264|-2233|-54849
+Aracatiaçu|d|1057|-3878|-40021
+Arapuá|d|5180|-20788|-52053
+Arapari|d|978|-3555|-39584
+Arapá|d|1064|-3622|-40906
+Arajara|d|913|-7337|-39393
+Aranaú|d|893|-2821|-40226
+Aracati de Minas|d|2409|-21414|-42602
+Aracatiara|d|899|-3190|-39756
+Aranha|d|2340|-20197|-44105
+Aracê|d|3119|-20382|-41028
+Araticum|d|1067|-3814|-40878
+Araraí|d|3100|-20593|-41557
+Araras|d|23|-10060|-65318
+Araçaji de Minas|d|2811|-15848|-41101
+Araçaíba|d|3296|-24426|-48852
+Aratama|d|909|-7058|-39879
+Araquém|d|939|-3599|-40812
+Aracaçu|d|3358|-23711|-48481
+Araguaia|d|3142|-20493|-40772
+Arariús|d|927|-3888|-40604
+Araporanga|d|1049|-7133|-39774
+Araras|d|916|-2936|-41162
+Araxãs|d|3729|-21930|-51520
+Araúna|d|2562|-20693|-45913
+Arapiranga|d|2155|-13481|-41767
+Sítio Araras|d|969|-4938|-40942
+Aramirim|d|2248|-18995|-42479
+Ararapira|d|4047|-25230|-48030
+Arapuan|d|4082|-24258|-52852
+Comunidade Arara|p|111|-3013|-60400
+Araçá|p|1509|-8354|-36030
+Aracuri|p|264|-2312|-55563
+Arapari|p|168|-1561|-48506
+Vila Arauá|p|174|-1082|-46737
+Alto do Araticum|p|2120|-9415|-38255
+Arame 2|p|1817|-10998|-37277
+Araçá|p|1114|-5651|-35286
+Araçás|p|1953|-10445|-38998
+Arapuá|p|185|-2484|-47185
+Arauaí|p|185|-2203|-47228
+Arapari|p|613|-4523|-46013
+Sítio do Aragão|p|2177|-12433|-39315
+Araçá Preto|p|212|-2242|-56134
+Residencial Araçá|n|3824|-23246|-45824
+Arapuã|p|2220|-11139|-38909
+Aratau|p|237|-3865|-50448
+Araim|p|509|-4242|-42995
+Arara|p|656|-5314|-44607
+Arara do Campo|p|656|-5324|-44610
+Arataca|p|4555|-27394|-48884
+Araticuns|p|919|-3091|-40155
+Araguanópolis|p|324|-5456|-48302
+Vila do Araçá|p|91|-3451|-60008
+Loteamento Sítio Araguary|n|3700|-22720|-47786
+Vila Araçá|p|1498|-8761|-36642
+Aranha|p|467|-3388|-44837
+Arari Açu Central|p|467|-3639|-44753
+Aranquaim|p|218|-715|-47764
+Araticumirim|p|218|-670|-47642
+Arapará|p|457|-3703|-46003
+Arapemã|i|264|-2395|-54661
+Arapiranga|i|264|-2518|-55207
+Araçazal|i|264|-2638|-55158
+Vila Aracarana|p|200|-1994|-47112
+Arapari|p|545|-5310|-47162
+Araçás|p|963|-3988|-40900
+Araújo|p|968|-5677|-40528
+Arapixi|p|187|-258|-49435
+Aracê de Santo Antônio|n|3813|-21939|-47938
+Aratycuty|i|5134|-22198|-54860
+Aramanai|p|170|-2713|-55000
+Nova Araçatuba|p|5269|-16742|-54353
+Araticum|p|2200|-12044|-39308
+Araújo|p|3630|-23200|-46395
+Araçás|p|1955|-10646|-38186
+Sítio de Araçá|p|1526|-7474|-35269
+Comunidade Araras|p|88|-3415|-61367
+Arapuá|p|1126|-5451|-36855
+Araras|p|1978|-12774|-42321
+Arariboia|p|3172|-19050|-40295
+Araticum|p|953|-4053|-40805
+Arara dos Pereiras|n|3353|-22844|-46550
+Arame|p|2671|-20953|-43986
+Aragão|p|1799|-10543|-36669
+Arapapu|q|151|-1809|-48950
+Ararapuzinho|q|151|-1823|-48939
+Arapapuzinho|q|151|-1822|-48941
+Araci|p|1882|-12090|-42563
+Arataui|p|478|-3769|-45218
+Araripe|p|2192|-12827|-38809
+Arara|q|2214|-17531|-39626
+Araçá I|p|1239|-6044|-35448
+Araçá II|p|1239|-6034|-35449
+Aradyti|i|158|-4242|-52641
+Arawete|i|158|-4329|-52691
+Ararituba|i|208|-3844|-56907
+Morro da Arara|q|3164|-18632|-39984
+Araçás|p|875|-4874|-41817
+Jardim Araújo|n|3907|-23548|-47412
+Araçaí|i|4181|-25493|-49000
+Fazenda Arado|q|508|-4715|-44176
+Arahu|i|239|-3263|-48424
+Araçá|n|1784|-10895|-37517
+Parque das Araras|p|5332|-14174|-49340
+Arariquara|q|156|-1914|-54807
+Araçá|q|156|-1768|-55050
+Araras|n|1900|-10066|-40396
+Aracari|i|129|-4369|-69779
+Araras - Arara de Salgadinho|p|1601|-7937|-35557
+Ara Zenay|i|284|-2261|-48354
+Araçá|i|234|-592|-56800
+Araçá de Dentro|q|234|-1175|-56084
+Araçá de Dentro 2|q|234|-1179|-56087
+Aracuan de baixo|q|234|-1516|-56095
+Aracuan do Meio|q|234|-1508|-56136
+Aracuan de Cima|q|234|-1504|-56174
+Araçá|q|1874|-13415|-43370
+Araçá Cariacá|q|1874|-13248|-43401
+Araçá Volta|q|1874|-13435|-43416
+Araçá e Cariacá e Pato e Pedras e Retiro|q|1874|-13422|-43373
+Ara Pyau Aguapeú|i|3615|-24080|-46654
+Arawayga|i|231|-4507|-49882
+Arapongal|n|3744|-24463|-47815
+Chácaras das Araras|n|3333|-20901|-47560
+Araguaci|p|323|-6794|-48615
+Aracu|i|125|477|-69130
+Aracu Cachoeira|i|125|1616|-68867
+Arapaço|i|125|1310|-68587
+Arara Cachoeira|i|125|1069|-69302
+Arari-Pira|i|125|1171|-69079
+Araquembaua|q|166|-2696|-49718
+Aradu'í|i|232|-418|-56040
+Arawata|i|232|2182|-55943
+Arapucu|q|232|-1869|-55576
+Araguai Juncal|i|5155|-22900|-54284
+Arapacu|i|108|-7334|-64803
+Araçá|i|108|-7316|-64932
+Arara Azul|i|5111|-20194|-56054
+Araí|n|162|-1080|-46381
+Arandu Mirim|i|3227|-23295|-44631
+Araponga (Tekoa Guyra’i Tapu)|i|3227|-23313|-44768
+Aradó|i|290|-3593|-53226
+Aratuba|n|2237|-13088|-38748
+Araquaim|n|195|-714|-47766
+Araçás|n|2064|-13205|-42687
+Aranha|q|611|-2133|-45050
+Araújo|q|611|-2409|-45359
+Arapowã Kakyá Xucuru Kariri|i|2340|-20168|-44139
+Arara|q|1520|-7947|-37618
+Araparí|i|460|-5069|-46715
+Araribóia II|i|460|-4928|-46030
+Araruna|i|460|-5079|-46723
+Aramapuku|i|157|1118|-54616
+Arawaka|i|157|1049|-54628
+Arary|i|87|-4743|-59946
+Araticum Novo|i|82|-3302|-57053
+Araua|i|82|-3253|-57090
+Arapiranga|q|513|-1818|-44874
+Aranha|q|5272|-15884|-56735
+Araras|n|1629|-7592|-37502
+Arapiranga|q|190|-1856|-48010
+Arapiranga Ii|q|190|-1843|-47998
+Arara|i|175|-3819|-52866
+Ararauna|i|5195|-9902|-59779
+Ara Porã / Takoha Yrubu Poty|i|4234|-24844|-54326
+Bairro Aracy|n|2980|-21526|-42933
+Arara Beiradão|i|5214|-9765|-59538
+Povoado do Aranaí|q|181|-1086|-48652
+Arapuá|i|137|2935|-61247
+Ararai Federal|i|137|2671|-63746
+Arasik|i|137|2857|-63587
+Araruba|q|2971|-15771|-43857
+Araquá|q|1581|-8598|-36016
+Araquá 2|q|1581|-8598|-36009
+Arantina|n|5325|-17530|-50195
+Recanto das Araras|n|2634|-19588|-43784
+Aracaré Parrancó|i|1730|-10171|-36829
+Araçá-Mirim|i|3673|-24750|-47848
+Araçá|q|1467|-8515|-41069
+Araçá - Recanto|q|1467|-8511|-41062
+Araçá 2|q|1467|-8518|-41076
+Ararengaua|q|453|-2492|-44560
+Araçá|n|4312|-26649|-52258
+Araçá|i|544|-5530|-45594
+Arapuca|q|1047|-7221|-40360
+Aramu|i|150|4322|-59914
+Arakawa|i|117|-683|-60858
+Arawyba|i|117|-1135|-61289
+Araçatiwa|i|505|-3010|-46657
+Arajaí|i|110|-3663|-60578
+Arariba da Pedra|a|1495|-8235|-35217
+Arariba de Baixo|a|1495|-8280|-35184
+Arauaçá|i|113|-2131|-65123
+Chácara Araguaia|o|5569|-15710|-47854
+Chácara Aragão|o|5569|-15772|-48190
+Fazenda Araçá Vermelho|o|5569|-15852|-47587
+Araçá|q|1572|-8222|-38713
+Aranha|q|569|-2067|-44796
+Araruna|i|540|-5383|-45898
+Aramira|i|297|1112|-52581
+Arapusi|i|123|1075|-64736
+Aratikum Pankará|i|1507|-8437|-38684
+Araro|i|504|-2581|-46083
+Araçás|i|1859|-10660|-38594
+Araçá|n|4442|-29028|-49744
+Araticum|i|1718|-9243|-38028
+Araucária Parque|n|4309|-26355|-52868
+Araçulândia|n|448|-7099|-48133
+Arabá|n|3658|-19872|-50421
+Arame Liso|q|2817|-15574|-44350
+Arapiranga|q|647|-1670|-44861
+Arayo|i|5224|-11738|-53610
+Araoca|q|534|-2052|-44502
+Araras IV|a|3304|-22347|-47322
+Aranhe|i|5226|-12862|-52824
+Arandu|q|1490|-8993|-36499
+Aracati|q|1287|-7215|-37168
+Araras do Leme|n|3681|-22819|-46513
+Araçatubinha|n|3374|-23608|-48486
+Aragominas|q|319|-7167|-48531
+Aracati|q|1285|-7214|-37171
+Arara Azul|n|3909|-21083|-50092
+Araçá 2|o|1509|-8352|-36028
+Araçá 3|o|1509|-8359|-36024
+Ararandeua Núcleo 1|a|201|-4081|-48868
+Ararandeua Núcleo 2|a|201|-4085|-48834
+Ararandeua Núcleo 3|a|201|-4117|-48835
+Ararandeua Núcleo 4|a|201|-4130|-48860
+Ararandeua Núcleo 5|a|201|-4101|-48858
+Araras|o|3229|-22424|-43313
+Comunidade Arareau|o|5295|-16414|-54570
+Araras|a|675|-6361|-42797
+Ararinha|a|675|-6363|-42794
+Arapiranga|o|151|-1691|-48757
+Arara|o|501|-4989|-43457
+Condomínio Arantes|u|5161|-19626|-51039
+Araruna|a|2058|-12274|-41286
+Comunidade Arara|o|2214|-17542|-39621
+Sítio Araçá|o|941|-7116|-39379
+Arapari I|o|978|-3580|-39552
+Arapari II|o|978|-3577|-39552
+Arapari III|o|978|-3586|-39565
+Araponga|o|978|-3390|-39529
+Arara de Cima|o|978|-3623|-39670
+Arara do Meio|o|978|-3618|-39680
+Araúna|o|3304|-22310|-47352
+Condomínio Araguaia|o|3304|-22267|-47218
+Ararapira|o|2281|-18493|-48269
+Arame|o|1817|-10997|-37278
+Fazenda Araucárias|o|3318|-22982|-48826
+Povoado Araca|o|506|-3641|-43554
+Sítio Arara 1|o|1483|-8149|-36441
+Sítio Arara 2|o|1483|-8149|-36447
+Sítio Araçá 1|o|1483|-8279|-36419
+Sítio Araçá 2|o|1483|-8276|-36413
+Comunidade Aranatuba|o|131|-3910|-65012
+Condomínio Arapongas|o|3492|-23785|-47189
+Arara|o|924|-4411|-39387
+Araguaia|a|344|-9151|-49816
+Araçá|o|2642|-15026|-44338
+Aracas|o|1770|-11133|-37355
+Araçá|o|1770|-11134|-37356
+Araguaia|a|365|-8899|-49209
+Comunidade Araçatuba|o|114|-3481|-57769
+Araca|o|1943|-12734|-39132
+Araticum|o|1074|-3548|-41187
+Araticum I|o|1074|-3547|-41181
+Araticum II|o|1074|-3552|-41179
+Arara|o|613|-4129|-45984
+Fazenda Aracaju|o|2153|-10782|-38541
+Arataca|o|918|-4364|-38089
+Arataca I|o|918|-4360|-38097
+Arataca II|o|918|-4359|-38096
+Arara|o|920|-4979|-39770
+Araras|o|1492|-8144|-36435
+Vila Arace|l|188|-1012|-48236
+Aracuã|o|2194|-12388|-41983
+Aracaré|l|1799|-10525|-36528
+Araxá|o|774|-4770|-42738
+Aracuan|o|1795|-10178|-37426
+Aragão|o|2189|-12436|-38551
+Araçás|o|465|-3073|-42196
+Fazenda Araras|o|998|-3549|-40295
+Araras|o|1614|-8340|-36167
+Assentamento Araras|o|823|-4520|-41419
+Aracas|o|972|-4601|-40833
+Aracas I|o|972|-4597|-40838
+Sítio Araçá|o|1005|-5683|-39704
+Sítio Arapiraca|o|1618|-7969|-38884
+Arame|o|1781|-11070|-37351
+Sítio Arauna 1|o|1486|-7701|-39815
+Sítio Arauna 2|o|1486|-7703|-39817
+Sítio Arauna 3|o|1486|-7706|-39821
+Arara|o|95|-7112|-69793
+Araçu|o|126|-3504|-68914
+Povoado Araguaina|o|624|-5735|-44308
+Comunidade Arara|o|87|-3978|-59325
+Araticuns I|o|919|-3088|-40157
+Araras|o|660|-3030|-43257
+Araponga|o|2135|-12405|-38223
+Arauari|o|2135|-12314|-38225
+Arari|o|513|-1871|-44721
+Araçá|o|488|-3952|-43063
+Araçá|o|1532|-8006|-35360
+Arataca|o|3498|-24773|-47780
+Arataca 2|o|3498|-24750|-47793
+Arapuca|o|1592|-8225|-35358
+Araguaia Hevea S.A.|u|5300|-10377|-50796
+Araticum|o|1043|-4166|-38778
+Araticum I|o|1043|-4167|-38775
+Araticum|o|1806|-9818|-37334
+Arara|o|689|-4032|-42048
+Vila Araras|o|1001|-7335|-38968
+Vila Araras I|o|1001|-7334|-38967
+Comunidade Aranaí|o|181|-1096|-48667
+Vila Aranaí|o|181|-1097|-48666
+Araruna|o|280|-716|-48491
+Arapiranga|o|500|-1278|-46072
+Araca|o|1998|-12272|-41644
+Araçás I|o|963|-3975|-40895
+Araçás II|o|963|-3975|-40899
+Araújo|o|910|-6879|-38896
+Araújo I|o|910|-6877|-38903
+Vila Arara Azul|o|542|-3954|-47125
+Arara|o|563|-3143|-45028
+Aratinga|o|4990|-29345|-50182
+Fazenda Arara - Piabanha|o|1896|-15492|-39562
+Lagoa Araçá|o|909|-6927|-39800
+Sítio Arapuã|o|1703|-9072|-37925
+Araquan|o|1975|-13354|-41310
+Aracas|o|2216|-11495|-38927
+Araticum|o|2216|-11477|-38930
+Fazenda Araçá|o|1659|-9605|-36237
+Arauari de Baixo|o|1812|-11133|-37500
+Arauari de Cima|o|1812|-11145|-37511
+Bairro Araçá 2|o|3398|-23221|-47857
+Araçu|o|1617|-8888|-35203
+Comunidade Araipá|o|164|-3991|-55567
+Comunidade de Aramanaí|o|170|-2699|-54998
+Araca|o|2222|-13173|-39555
+Araci|o|2222|-13266|-39693
+Araguari|o|1583|-8244|-39996
+Arapuã|o|1583|-8105|-39907
+Araçatuba|o|4289|-25903|-49252
+Araçá|o|1069|-3669|-39468
+Araçá I|o|1069|-3663|-39463
+Araçá II|o|1069|-3670|-39452
+Araim|o|583|-6047|-43751
+Aracaty|o|1594|-8843|-36049
+Araçaeiro|o|3467|-24268|-48547
+Aragolândia|o|1921|-11157|-42067
+Chácaras Araquém|o|293|-3143|-52154
+Arara|o|2230|-12106|-41017
+Lagoa da Arara|o|2230|-12106|-41017
+Araticum|o|1782|-10458|-36906
+Arara de Fora|o|1554|-8144|-36445
+Araçatuba|o|2140|-11241|-41996
+Aracas|o|1871|-11561|-38780
+Araújo|o|2164|-9868|-38119
+Aragão|o|1003|-3542|-39975
+Assentamento Aragão|o|1003|-3544|-39978
+Araújo|o|2339|-22381|-45627
+Arapongas|o|4218|-25494|-52619
+Alto Araguaia|o|1843|-12043|-44431
+Araguaia|o|1843|-12032|-44401
+Sítio Araca|o|1246|-6972|-35472
+Araras|o|895|-6625|-40221
+Araras I|o|895|-6623|-40221
+Araticum|o|1939|-11990|-44231
+Araxá|o|1939|-11750|-44478
+Araújos|o|2327|-22496|-46133
+Arapuca|o|3430|-24558|-48139
+Araripina|o|2009|-10905|-42096
+Aratingaúba|o|4421|-28242|-48874
+Araras|o|2395|-20501|-44871
+Fazenda Arauri|o|1816|-10740|-36986
+Araca|o|1995|-11796|-42621
+Araticum|o|1022|-4143|-38894
+Araticum I|o|1022|-4142|-38892
+Sítio Araçá|o|1676|-9406|-37127
+Arari|o|1794|-10414|-37511
+Arame|o|644|-3812|-45229
+Fazenda Arariba|o|2023|-13421|-39954
+Araquiçaua|o|296|1393|-49907
+Aracas|o|1935|-15112|-42036
+Araçás|o|2597|-18628|-44190
+Araruna|o|1534|-7698|-39811
+Araras|o|5406|-15413|-50621
+Araras dos Lima|o|3681|-22809|-46470
+Araras|o|1775|-10154|-37211
+Arábia|o|959|-4256|-38974
+Araçás|o|693|-7830|-43806
+Arapuá|o|852|-8025|-41510
+Aracaji|o|325|-7712|-49264
+Araçá|o|5032|-30546|-51516
+Araras|o|2886|-20858|-43597
+Araras|o|2995|-18415|-42671
+Araras de baixo|o|2995|-18423|-42672
+Araras de cima|o|2995|-18495|-42695
+Arataca|o|2496|-18949|-43280
+Morro da Arara|o|726|-4986|-42258
+Araçás|o|1768|-10399|-37144
+Araújo|o|3025|-18402|-43172
+Fazenda Araponga|o|3505|-21713|-50943
+Araxá|o|2909|-21966|-43592
+Araçás|o|2482|-21200|-43550
+Arandópolis|o|3436|-21808|-51419
+Araras|o|854|-10050|-45338
+Araras|o|824|-8204|-42183
+Vila Araújo|o|4996|-27808|-53148

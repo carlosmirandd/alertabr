@@ -1,0 +1,150 @@
+Taquara|b|3242|-22922|-43385|107809
+Conjunto Taquaril|b|2309|-19917|-43878|14019
+Taquara|b|3199|-22617|-43229|11658
+Taquarussu|b|5122|-20480|-54632|5387
+Taquaril|b|2309|-19918|-43885|3739
+Taquara I|b|3166|-20181|-40263|4253
+Taquara II|b|3166|-20179|-40254|2904
+Taquacetuba|b|3811|-23822|-46605|1806
+Taquaril|b|2967|-19306|-46057|4784
+Cidade Jardim Taquaril|b|2309|-19928|-43879|1000
+Taquaral|b|3700|-22785|-47608|1539
+Residencial Taquaril|b|2315|-19929|-44205|1532
+Taquaral|b|3888|-23397|-45077|1390
+Taquaral|b|2810|-18546|-42551|1811
+Taquaril|b|2455|-18486|-47194|1057
+Sítio Taquaral|b|3801|-23763|-46459|219
+Taquaras|b|4418|-27045|-49498|763
+Taquaruçu|d|443|-10314|-48160
+Taquara Verde|d|4359|-26767|-51202
+Taquaral|d|5005|-31270|-52398
+Taquarinha|d|2091|-17944|-40237
+Taquaral de Guanhães|d|2561|-18885|-42794
+Taquari|d|5130|-18502|-54679
+Taquari|d|986|-7663|-39294
+Taquarandi|d|2084|-10895|-40685
+Taquaral de Minas|d|2628|-16693|-41868
+Taquaral|d|4630|-29333|-53144
+Taquarichim|d|4828|-29534|-54579
+Taquaras|d|4523|-27649|-49120
+Taquaruna|p|4102|-23534|-51190
+Taquara 1|p|1509|-8314|-36040
+Taquara 2|p|1509|-8325|-36040
+Taquaraçu de Baixo|p|2918|-19614|-43790
+Taquara|n|5569|-15630|-47518
+Taquara|p|1824|-10980|-38047
+Taquari|n|3824|-23037|-45870
+Taquaral de Baixo|p|3384|-24024|-48117
+Taquarinópolis|p|2197|-13549|-43797
+Taquari|p|2027|-10632|-39755
+Taquarizinho|p|324|-5785|-48177
+Jardim Taquarussu|n|3597|-23629|-46397
+Taquara|p|2118|-10677|-37906
+Taquari|p|1835|-17656|-39438
+Taquari|p|1615|-8951|-36389
+Taquaruçu Grande|n|443|-10246|-48245
+Nova Taquari|p|1913|-17657|-39436
+Taquara de São Pedro|p|1473|-8426|-36046
+Sítio Taquara|n|1652|-9823|-36609
+Taquaral|p|5491|-16937|-48291
+Taquara|p|1388|-7496|-34850
+Vila Taquaperi|p|5162|-23918|-55387
+Taquaris|p|600|-3064|-44041
+Taquari|p|2115|-12629|-41630
+Taquara|p|4251|-23685|-50792
+Taquaral|p|3757|-21626|-47899
+Taquari|n|3340|-21387|-50411
+Taquaral|n|3475|-22752|-45356
+Taquari|i|1954|-16427|-39697
+Taquaral|p|2849|-19575|-41667
+Taquaruçu|p|5238|-15210|-58856
+Bairro Taquari|n|3568|-22106|-47292
+Bairro Taquari Ponte|n|3568|-22101|-47252
+Taquari Guaçu|n|3523|-24014|-48938
+Taquaral|q|3056|-21787|-45286
+Taquaritiua|i|662|-3117|-45090
+Taquara|i|80|-3634|-59253
+Taquaral|n|3397|-23142|-47753
+Taquaraçu|p|2961|-18924|-42267
+Comunidade Taquara|i|90|-4933|-66929
+Taquaral Central|i|5195|-10416|-59710
+Taquaral Divisa|i|5195|-10443|-59642
+Taquaral Ipê|i|5195|-10502|-59885
+Taquarituba V|n|3866|-23491|-49321
+Taquaril|q|2310|-19206|-42488
+Taquaras|n|3151|-18030|-40149
+Taquary / Cajueiro Real|i|544|-5462|-45573
+Taquaperi|i|5127|-23213|-55436
+Taquari|i|3430|-24565|-48210
+Taquara|i|4146|-25339|-52634
+Taquari|i|2119|-15390|-39636
+Taquara|i|5149|-22697|-54642
+Sítio Taquari|l|989|-7143|-39286
+Taquaraçu|q|2732|-20364|-43982
+Taquaraçu|q|2944|-18495|-43252
+Taquari (Glebas)|n|3604|-19928|-50073
+Taquaruçu|o|3610|-23723|-46284
+Taquaril|o|2743|-16854|-43745
+Taquara de Cima|o|1509|-8292|-36051
+Taquara de São Pedro 1|o|1509|-8332|-36043
+Taquara de São Pedro 2|o|1509|-8333|-36039
+Taquaruçu|q|396|-12962|-46615
+Sítio Taquari I|o|989|-7143|-39290
+Vila Taquaral|o|3539|-23386|-47232
+Taquaral|o|3970|-25420|-49630
+Taquarinha|o|3970|-25229|-49701
+Taquaral|o|3105|-19745|-40299
+Taquara Preta|o|2698|-20276|-42091
+Taquara|o|2513|-19770|-44419
+Vila Taquari|o|3523|-23961|-48945
+Taquaril|o|3069|-16414|-46838
+Taquari de Baixo|o|913|-7322|-39363
+Taquari|o|1770|-11196|-37383
+Taquaruçu|o|3744|-24533|-47969
+Taquaral|o|3058|-21323|-45623
+Taquaril|o|1892|-14177|-42462
+Taquara Branca Colonia A|o|3822|-21670|-46899
+Taquara Branca Colonia B|o|3822|-21671|-46895
+Taquari|o|3967|-25264|-48936
+Fazenda Taquarinha|u|2739|-21364|-46243
+Taquaral|o|3384|-24069|-48146
+Taquaruçu|o|3245|-21524|-41171
+Taquaralzinho|o|4245|-23251|-50124
+Taquipe|o|2189|-12441|-38524
+Taquaraçu|o|2340|-20300|-44050
+Taquarizinho|o|4950|-29870|-52379
+Sítio Taquarituba|o|1419|-6460|-37425
+Taquaral 1|o|3828|-24044|-48021
+Taquaral 2|o|3828|-24028|-48020
+Fazenda Taquarantá|o|3269|-22123|-46977
+Taquaril|o|2515|-14750|-42924
+Sítio Taquari|o|1647|-7625|-35414
+Taquara|o|963|-3960|-40859
+Taquaruçu|o|3618|-20715|-49655
+Taquara|o|2622|-20525|-45219
+Bairro Taquarussu|o|3358|-23774|-48695
+Taquara|o|1753|-10258|-37075
+Comunidade do Taquan|o|4289|-25810|-49080
+Fazenda Taquari|o|2029|-13764|-41502
+Taquari|o|947|-6989|-39625
+Taquaral|o|2954|-19967|-43004
+Taquari|o|1767|-11495|-37701
+Taquaruçu|o|2290|-21375|-46194
+Taquari|o|953|-3971|-40743
+Taquari dos Ribeiros|o|4216|-25587|-50908
+Taquarussu|o|3193|-21594|-41428
+Fazenda Taquarinha / Cerâmica|o|2739|-21365|-46248
+Taquara Branca|o|2894|-18257|-42952
+Taquara Lisa|o|3914|-26029|-49319
+Bairro Taquaruçu|o|4240|-23070|-50518
+Taquaral|o|2920|-19447|-43098
+Taquarinha|o|2248|-19156|-42411
+Taquaral|o|2758|-21146|-44609
+Taquarianos|o|3752|-24125|-48418
+Taquanduva|o|4047|-25354|-48478
+Taquarão|o|3328|-25048|-48544
+Taquari Mirim|o|4909|-29690|-52299
+Taquari|o|674|-8502|-44237
+Taquaruçu|o|2732|-20364|-43980
+Taquaraçu da Serra|o|3347|-24280|-49109
+Taquara Branca|o|3818|-21167|-51641

@@ -1,0 +1,12 @@
+Jardim Uirapuru|b|158|-3210|-52225|1916
+Parque Uirapuru|b|231|-4246|-49950|611
+Uiraponga|d|1007|-5282|-38361
+Uirapuru|p|917|-4294|-38915
+Comunidade Uixi|p|77|-4435|-62305
+Uirapuru|i|109|-3349|-60527
+Uida|i|108|-7441|-65170
+Uirapuru|i|145|3824|-59866
+Uiramutã / Pé da Serra|i|150|4600|-60163
+Uibaí|q|2225|-11330|-42132
+Uirapuru|i|5205|-14327|-59381
+Uirapuru|a|1228|-6215|-35789

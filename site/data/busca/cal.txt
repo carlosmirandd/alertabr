@@ -1,0 +1,323 @@
+Calumbi|b|1957|-12256|-38983|20679
+Califórnia|b|3331|-23497|-46895|20542
+Califórnia|b|4102|-23343|-51123|12787
+Calabetão|b|2162|-12930|-38467|7372
+Calafate|b|2309|-19925|-43979|7159
+Califórnia|b|2309|-19923|-44016|6774
+Calabar|b|2162|-13003|-38515|6046
+Califórnia|b|2003|-14767|-39265|12148
+Caladinho|b|16|-8800|-63882|7943
+Calçada|b|2162|-12943|-38499|3961
+Conjunto Califórnia I|b|2309|-19923|-44008|3490
+Califórnia|b|3224|-22759|-43434|4663
+Jardim Califórnia|b|3223|-22237|-42531|7371
+Vila Califórnia|b|2309|-19919|-44008|2934
+Califórnia|b|2802|-20697|-46625|7893
+Jardim Califórnia|b|3700|-22764|-47642|3716
+Conjunto Califórnia II|b|2309|-19919|-44011|1841
+Nova Califórnia|b|2003|-14765|-39259|4200
+Caladinho|b|2456|-19502|-42600|4939
+Caluge|b|3203|-22775|-42861|3521
+Jardim Califórnia|b|5219|-15626|-56073|2410
+Calunga|b|138|2805|-60675|2616
+Calabar|b|2176|-12967|-39252|3771
+Parque Califórnia|b|3191|-21760|-41287|1779
+Caleme|b|3260|-22399|-43010|2117
+Jardim dos Calegaris|b|3677|-22757|-47153|1957
+Nova Califórnia|b|2663|-21794|-43402|1035
+Vila Calafate|b|2309|-19925|-43975|581
+Jardim Califórnia|b|2804|-18584|-46499|1466
+Jardim Califórnia|b|4064|-25476|-50645|1740
+Calundu|b|3203|-22767|-42828|1071
+Jardim Califórnia|b|3056|-21719|-45274|1578
+Caldeirões|b|501|-4851|-43370|1168
+Jardim Califórnia|b|3335|-20939|-48507|1165
+Jardim Califónia|b|5307|-12562|-55726|769
+Caldeiras|b|4158|-26492|-51974|758
+Cal|b|760|-2837|-41818|1357
+Caladão|b|2456|-19478|-42656|549
+Califórnia|b|2315|-19913|-44267|329
+Caleira|b|5048|-29811|-51869|644
+Calcárea|b|3368|-23341|-46818|402
+Califórnia|b|713|-4816|-42167|444
+Chácara Calori|b|3352|-22872|-48453|288
+Caldeirão|b|896|-3585|-40548|104
+Calcáreo|b|4925|-31447|-53116|41
+Calhetas|b|3833|-23829|-45519|18
+Calogi|d|3166|-20041|-40386
+Calama|d|16|-8030|-62875
+Nova Califórnia|d|16|-9757|-66614
+Calumbi|d|1798|-10878|-37118
+Calugi|d|978|-3362|-39632
+Califórnia da Barra|d|3181|-22477|-44051
+Califórnia|d|1039|-4769|-39018
+Caldas|d|913|-7378|-39348
+Caldeirões de Cima|d|1716|-9324|-36636
+Caldeiras|d|1892|-13632|-42571
+Caldeirões|d|1487|-9221|-36588
+Calabaça|d|1073|-6846|-39204
+Calheiros|d|3185|-21015|-41719
+Calógeras|d|3930|-23994|-49823
+Caldeirão|d|2221|-10046|-39612
+Calcilândia|d|5419|-15899|-49911
+Alto Caldeirão|d|3160|-19955|-40743
+Calixto|d|2876|-19255|-41151
+Caldeirão|d|1047|-7081|-40319
+Alto Calçado|d|3163|-20946|-41620
+Caldeirão|d|1891|-14364|-40767
+Calengue|p|882|-4992|-42654
+Caldeirão|p|1957|-12169|-39015
+Vila Caldeirita|p|16|-8623|-63525
+Calhau|p|2743|-16670|-44098
+Caldas|p|1509|-8018|-36093
+Residencial Califórnia|n|5569|-15884|-47994
+Calucia|p|186|-1235|-47867
+Calu|p|1834|-12163|-38364
+Calango|p|612|-3782|-45462
+Lagoa do Caldeirão|p|1716|-9508|-36552
+Caldeirão|p|830|-4324|-41721
+Caldeirão 1|p|1588|-8301|-36618
+Caldeirão|p|1492|-8056|-36346
+Caldeirão Novo|p|1852|-11166|-39196
+Caldeirão|p|1852|-11292|-39007
+Caldeirão de Areia|p|2086|-10647|-39361
+Caldeirão|p|872|-9073|-42786
+Caldeirão dos Vaqueiros|p|1908|-10599|-39497
+Caldeirão|p|1681|-9827|-36791
+Calumbi 1|p|1024|-3372|-39195
+Calango|p|592|-3781|-45464
+Caldeirão do Morro|p|2160|-12221|-40317
+Calumbi|p|466|-4938|-46024
+Caldeirão do Jacó|p|2043|-11356|-41599
+Caldeirão da Serra|p|2221|-9756|-39636
+Lagoa de Caldeirão|p|1683|-9508|-36553
+Caldeirão de Baixo|p|1497|-8451|-36275
+Sítio Caldeirão dos Bois|p|1527|-8052|-38034
+Caldeirão|p|1430|-7046|-38372
+Caldeirão da Gia|p|1984|-11460|-41984
+Caldeirão da Vaca|p|1842|-10358|-39850
+Caldeirão|p|1983|-12511|-42441
+Calumbi|p|540|-5128|-45619
+Caldeirão|p|1866|-11895|-41865
+Caldeirão Negro|p|2121|-11961|-39612
+Calafate|p|298|2159|-50898
+Caldeirão da Areia|p|827|-6294|-40989
+Sítio Calenbre|p|907|-4422|-39017
+Sítio Caluete 1|q|1531|-8963|-36577
+Sítio Caluete 2|q|1531|-8961|-36571
+Califórnia|n|3352|-22881|-48515
+Califórnia|p|2085|-14119|-40925
+Vila do Calavate|p|215|-862|-47669
+Calafate|p|296|2153|-50897
+Vila Califórnia|n|1543|-8395|-35045
+Caldeirão|p|682|-5869|-41087
+Caldeirão|p|676|-6110|-42696
+Caldeirão do Luís|p|864|-6788|-41447
+Caldeirão|p|455|-4190|-45565
+Caldas Brandão (Antiga Sede Municipal)|p|1291|-7103|-35325
+Caluzeiros|q|2642|-15340|-44241
+Caldeirão das Letras|q|1602|-8245|-39139
+Caldeirão|q|1602|-8233|-39180
+Caldeirão|i|1588|-8272|-36725
+Caldeirão 2|i|1588|-8276|-36713
+Caldeirão 3|i|1588|-8284|-36715
+Caldeirãozinho|p|777|-9194|-43101
+Caleira|q|4991|-30060|-54266
+Caldeirão|p|1106|-6302|-38471
+Caldeirão|p|768|-6111|-42692
+Calados|q|166|-2904|-49659
+Caldeirão|i|1494|-8579|-37279
+Caldeirãozinho|q|1613|-8510|-36376
+Caldeirãozinho 2|q|1613|-8495|-36372
+Caldeirãozinho 3|q|1613|-8506|-36374
+Caldas do Jorro|n|2220|-11032|-38793
+Caldeirões|q|661|-3501|-43952
+Lagoa do Calango|q|872|-9324|-42719
+Caldeirão|q|1520|-7958|-37641
+Caldeirão - Cachoeira da Onça-Arara|q|1520|-7950|-37626
+Caldeirão 1|q|1520|-7955|-37630
+Sítio Caldeirão|q|1520|-7956|-37630
+Chácaras Nova Califórnia|n|3274|-22389|-49013
+Caldeirão|p|869|-7578|-42333
+Califórnia|i|59|-9277|-70942
+Caldeirão do Periquito 2|i|1528|-8553|-37921
+Caldas do Cubatão|q|4546|-27723|-48811
+Calolé|q|1888|-12638|-38895
+Calemba|q|1888|-12650|-38856
+Caldeirão|i|1641|-8575|-37282
+Lagoa do Caldeirão|a|2239|-15329|-41019
+Caldeirão|q|256|-805|-48544
+Chácaras Califórnia|n|3169|-20386|-41082
+Residencial Califórnia|n|3722|-22819|-45248
+Caldeirão do Padre|q|2100|-10875|-39464
+Caldeirão do Sangue|q|2100|-10856|-39474
+Sítio Cal|q|1650|-9318|-37863
+Novo Caldeirão|q|1467|-8579|-41057
+Caldeirão|q|1505|-8614|-36659
+Caldeirão|q|675|-6648|-42906
+Caldeirãozinho|q|1921|-11197|-42034
+Caldeirão II|i|1572|-8257|-38713
+Caldeirão|i|1555|-9163|-38214
+Caldeirão|q|1876|-12697|-41906
+Caldo Quente|q|578|-2984|-45054
+Caldeirão|q|2225|-11275|-42084
+Caldeirão|q|2092|-11990|-41613
+Caldeirão e Rosendo|q|2092|-11971|-41640
+Nova Califórnia|n|3395|-20914|-49302
+Fazenda Caldeirão|i|1507|-8262|-38712
+Caldeirão|i|1507|-8340|-38623
+Caldeirão do Mulato|q|1847|-10583|-40195
+Calumbi|q|2180|-12710|-39026
+Caluete|q|1490|-8971|-36559
+Califórnia|a|450|-5061|-47560
+Vila Calumbi-Colonização III|q|2766|-15699|-43277
+Calmaria|a|153|-2435|-48842
+Calmaria II - Vila Israel|a|153|-2438|-48838
+Calangro|o|1957|-12049|-38925
+Caldeirões|a|1740|-9231|-35698
+Caldeirões 2|a|1740|-9236|-35697
+Caldas 2|o|1509|-8022|-36097
+Caldeirão 1|o|1509|-8088|-36069
+Caldeirão 2|o|1509|-8083|-36071
+Caldeirão 3|o|1509|-8085|-36086
+Caldeirão|a|1804|-9925|-37666
+Caldeirão|o|2239|-14703|-40583
+Comunidade Caldeirão|l|101|-3217|-60217
+Calunga 1|l|1613|-8407|-36423
+Caldeirão Coberto|l|1908|-10646|-39389
+Morro do Cal|o|3970|-25391|-49564
+Sítio Caldeirão|o|941|-7088|-39360
+Caldeirões|o|978|-3396|-39701
+Sítio Calvi|o|3519|-24042|-46737
+Caldeirão|o|508|-4534|-43991
+Califórnia City|o|4793|-30213|-51413
+Calumbi|o|475|-5319|-44912
+Calumbim|o|1041|-5289|-39602
+Caldeirão|o|2201|-11587|-38965
+Caldeirão Novo|o|2201|-11577|-38965
+Caldeirão|l|1703|-9100|-37815
+Califórnia|o|184|-1050|-47065
+Calunga|o|3525|-22482|-46873
+Fazenda Caldeirão|o|1929|-11521|-39325
+Comunidade Caldeirão 1|o|101|-3211|-60194
+Comunidade Caldeirão 2|o|101|-3214|-60213
+Sítio Cal|o|1578|-8018|-40210
+Calumbi|o|1770|-11145|-37400
+Calixto|o|1289|-6846|-38478
+Sítio Caldeirão|o|1289|-6970|-38534
+Calumbi|o|1062|-5939|-40540
+Caldeirão|o|1994|-12515|-39923
+Calumbi|o|1994|-12060|-39733
+Calumbi|o|2153|-10659|-38522
+Caldeirão|o|2177|-12497|-39340
+Caldeirões|l|573|-3494|-43954
+Calunga 2|o|1613|-8414|-36416
+Fazenda Calunga|o|2086|-10276|-39493
+Sítio Caldeirão|o|999|-7454|-38714
+Sítio Calabaço|o|894|-6100|-39167
+Caldeirãozinho|o|774|-4775|-42693
+Calumbi|o|2064|-12960|-42792
+Caldeirão|o|1779|-11273|-37728
+Comunidade Caldeirões|o|2261|-16082|-40789
+Sítio Caldeirão|o|1566|-8646|-36371
+Caldeirão|o|1073|-6848|-39380
+Caldeirão I|o|1073|-6840|-39377
+Calafate|o|2775|-20756|-44575
+Calcada Nova|o|1951|-12052|-38129
+Caldeirão dos Vaqueiros 2|o|1908|-10594|-39500
+Caldeirão|o|1618|-7961|-38710
+Sítio Caldeirão dos Gatos|o|1618|-7932|-38710
+Caladinho|o|1944|-9693|-39621
+Caldeirãozinho|o|2027|-10744|-39776
+Sítio Caldeirão|o|1624|-8043|-37306
+Calumbi II|o|1024|-3367|-39195
+Calumbi III|o|1024|-3366|-39200
+Calumbi Um II|o|1024|-3377|-39195
+Caldeirões|o|1952|-11777|-38119
+Calixto|o|2781|-22203|-46475
+Calemba|o|2021|-11181|-38088
+Sítio Calda|o|1639|-7710|-40264
+Caldeirão|o|2074|-13623|-40539
+Califórnia|o|2074|-13823|-40644
+Assentamento Caldeirão|o|723|-3347|-41502
+Calixto|o|786|-3566|-42379
+Caldeirão|o|923|-7079|-40324
+Caldeirão I|o|923|-7077|-40325
+Caldeirão III|o|923|-7085|-40325
+Caldeirão IV|o|923|-7079|-40320
+Sítio Caldeirão|o|923|-7067|-40312
+Sítio Calão|o|1708|-9300|-35953
+Caldeirãozinho|o|2221|-10151|-39470
+Caldeirão|o|1902|-11717|-41693
+Calitende|o|1758|-11190|-37585
+Sítio Caldeirões|o|990|-6489|-39529
+Sítio Calumbi|o|910|-6866|-38976
+Sítio Calumbi I|o|910|-6868|-38974
+Calumbi|o|1785|-10830|-37265
+Caldeirão|o|1805|-10839|-38167
+Calunga|o|2163|-11913|-38978
+Calumbi|o|2216|-11435|-38858
+Calcário Bodoquena|o|5116|-21561|-56596
+Caldeirão|o|2111|-12044|-43081
+Sítio Caldeirão de Cima|o|1497|-8434|-36291
+Calhau|o|480|-2413|-44707
+Calumbi|o|2100|-10826|-39473
+Caldeirão|o|1878|-12731|-42672
+Caldeirão 1|o|1430|-7043|-38391
+Caldeirão dos Floridos|o|2184|-11250|-41892
+Calemba|o|2037|-13118|-38992
+Sítio Calbera|o|1389|-6966|-36127
+Sítio Calbera 1|o|1389|-6962|-36116
+Calumbi|o|1924|-11082|-38549
+Caldeiras|o|2210|-13491|-42471
+Caldeiras|o|2954|-19915|-42891
+Caldeirão|o|1063|-3869|-39494
+Caldeirão 2|o|1937|-10291|-37969
+Calumbi|o|583|-6177|-43808
+Caldeirão dos Rufinos|o|1040|-6204|-39164
+Sítio Caldeirão|o|1040|-6217|-39148
+Sítio Caldeirão I|o|1040|-6212|-39148
+Caldeirão|o|2084|-10791|-40817
+Caldeirão do Saco|o|761|-6614|-41636
+Calunga|o|2891|-19873|-43090
+Calunga (2)|o|2891|-19874|-43091
+Sítio Caldeirão|o|1603|-9057|-36783
+Caldeirão|o|2628|-16655|-41756
+Caldeirão da Prima|o|2121|-11868|-39605
+Novo Calembe|o|2241|-12228|-43916
+Fazenda Caldeirãozinho|o|2156|-14172|-42050
+Califórnia 2|o|2009|-10734|-41978
+Calango Verde|o|1745|-9451|-37441
+Califórnia|o|498|-4776|-44327
+Sítio Caldeirão - Caldeirões|o|1499|-8657|-36369
+Caldeirão|o|1512|-7780|-39186
+Fazenda Caldeirão dos Cachorros|o|1718|-9253|-38048
+Cala Boca|o|718|-9176|-43287
+Calumbi|o|765|-7560|-42843
+Caldeirão|o|645|-5196|-44030
+Calugi|o|2236|-12899|-39368
+Calista|o|1242|-7527|-37666
+Calcada|o|1914|-12072|-38018
+Caldeirão|o|753|-6896|-41112
+Caldeirão dos Brinquedos|o|753|-6845|-41133
+Sítio Calixto|o|1338|-7138|-35598
+Caldeirão de Ze Maria|o|1904|-11887|-39219
+Fazenda Calolé|o|2112|-11985|-38692
+Calhau|o|2105|-12767|-41098
+Caldeirãozinho|o|682|-5892|-40959
+Caldeirão dos Barroso|o|795|-4588|-41486
+Vila Calumbi|o|2766|-15703|-43284
+Caldeirão Grande 1|o|1627|-7604|-37736
+Caldeirão Grande 2|o|1627|-7603|-37740
+Caldeirão|o|720|-7694|-40836
+Calengue|o|724|-4580|-41924
+Calumbi|o|770|-7131|-43548
+Fazenda Caldeirão|o|2314|-15612|-41788
+Calogi|o|2928|-20934|-45091
+Caluba|o|818|-6027|-42325
+Calembre|o|702|-8246|-42882
+Fazenda Califórnia|o|3505|-21747|-50952
+Sítio Caldeirão|o|1431|-7817|-38111
+Caldeirão|o|706|-6774|-42475
+Caldeirão|o|812|-7817|-42743
+Comunidade Califórnia|o|3014|-20104|-42777

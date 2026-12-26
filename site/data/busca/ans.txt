@@ -1,0 +1,4 @@
+Anselmo|b|876|-7600|-40824|292
+Centro do Anselmo|p|613|-4081|-45653
+Anselmo|p|917|-4310|-38823
+Anselmos|o|2894|-18219|-43216

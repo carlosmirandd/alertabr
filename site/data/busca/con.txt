@@ -1,0 +1,60 @@
+Conjunto Palmeiras|b|949|-3850|-38531|28223
+Condor|b|169|-1473|-48479|34605
+Jardim Conceição|b|3654|-23578|-46801|40738
+Conceição|b|1957|-12228|-38925|39832
+Conceição|b|3419|-23696|-46617|45436
+Conjunto Ceará II|b|949|-3772|-38611|21582
+Contorno|b|4186|-25104|-50204|40173
+Conjunto Ceará I|b|949|-3765|-38606|17594
+São Conrado|b|5122|-20496|-54688|24697
+São Conrado|b|1754|-10966|-37084|26323
+Conjunto Taquaril|b|2309|-19917|-43878|14019
+São Conrado|b|3242|-22992|-43268|9739
+Conjunto Esperança|b|949|-3814|-38591|12729
+Congós|b|303|17|-51098|17777
+Nova Constituinte|b|2162|-12862|-38463|9368
+Concórdia|b|2309|-19900|-43938|8606
+Condomínio Maracanã|b|3801|-23693|-46492|12435
+Morro da Conceição|b|1596|-8020|-34914|8217
+Parque Continental|b|3836|-23955|-46458|13171
+Cidade Continental|b|3166|-20218|-40226|10852
+Conjunto Timbó|b|994|-3878|-38603|14499
+Conquista|b|1990|-14799|-39046|15327
+Conjunto Metropolitano|b|934|-3757|-38660|11153
+Conselheiro Paulino|b|3223|-22226|-42531|11905
+Consolação|b|3759|-22425|-47569|9912
+Conceição|b|16|-8798|-63890|7186
+Confisco|b|2309|-19866|-44019|4089
+Conjunto Minascaixa|b|2309|-19803|-43959|3916
+Conradinho|b|4046|-25366|-51470|8565
+Conjunto Califórnia I|b|2309|-19923|-44008|3490
+Parque Conselheiro Tomaz Coelho|b|3191|-21751|-41331|5737
+Conjunto Jatobá|b|2309|-20004|-44041|3270
+Alto da Conquista|b|1575|-7981|-34899|6240
+Conjunto Paulo VI|b|2309|-19832|-43886|3216
+Conde Vila Verde|b|4362|-27005|-48673|8478
+Nova Conquista|b|239|-2996|-47378|8351
+Conjunto Capitão Eduardo|b|2309|-19830|-43868|2668
+Conjunto Habitacional Requião I|b|4120|-23408|-51879|4864
+Conforto|b|3266|-22523|-44124|5603
+Conjunto Jardim Filadélfia|b|2309|-19910|-44008|2623
+Cônego|b|3223|-22321|-42546|5920
+Conceição|b|2003|-14790|-39268|5988
+São Conrado|b|3173|-20439|-40335|4239
+Conventos|b|4837|-29431|-52039|7542
+Conjunto Residencial Guaiapó|b|4120|-23411|-51871|4379
+Conjunto Jacaraípe|b|3166|-20161|-40191|3867
+Conjunto Celso Machado|b|2309|-19886|-44009|2238
+Alto da Conceição|b|1162|-5200|-37349|4484
+Jardim Concórdia|b|4290|-24727|-53715|5276
+Conjunto Califórnia II|b|2309|-19919|-44011|1841
+Conceição|b|1648|-8108|-35271|4680
+Conta Dinheiro|b|4451|-27791|-50306|4366
+Conceiçãozinha|b|3478|-23972|-46273|3549
+Conjunto Residencial Ney Braga|b|4120|-23394|-51968|2826
+Conjunto Santa Maria|b|2309|-19952|-43958|1507
+Conjunto Habitacional DR. Gilberto Rossetti - Cohab II|b|3609|-21495|-47011|5148
+Conceição|b|1293|-7211|-35887|2627
+Conjunto Residencial Inocente Vila Nova Júnior|b|4120|-23453|-51963|2602
+Contenda|b|4261|-25693|-49148|2609
+São Conrado|b|3113|-20345|-40374|2513

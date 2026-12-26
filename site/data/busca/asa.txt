@@ -1,0 +1,16 @@
+Asa Branca|b|1957|-12205|-39000|13663
+Asa Branca|b|138|2813|-60720|11029
+Asa Branca|b|1556|-7868|-35591|1618
+Asa Branca|b|3181|-22479|-43843|560
+Asa Branca|b|3162|-19030|-40531|585
+Condomínio Residencial Asa Branca|n|5569|-15950|-48168
+Comunidade Asa Branca|p|5278|-16203|-59033
+Asa Branca|q|2612|-17892|-43029
+Asa Branca|i|5200|-12827|-58027
+Asa Norte|i|297|950|-52412
+Asa de Águia|q|391|-11714|-47729
+Asa de Águia|q|347|-11612|-47751
+Asa Branca|a|1546|-8895|-37410
+Condomínio Asas da Paz|o|3452|-20494|-47472
+Asa|o|2134|-14559|-40301
+Asaprão|o|2113|-10793|-41314

@@ -1,0 +1,69 @@
+Coroado|b|111|-3090|-59968|53002
+Coronel Aparício Borges|b|4931|-30077|-51177|18966
+Coronel Antonino|b|5122|-20420|-54589|20457
+Coroa do Meio|b|1754|-10966|-37044|20579
+Santa Corona|b|4701|-29209|-51173|3533
+Coronel Raimundo Augusto Lima|b|991|-6755|-38970|7815
+Coroado|b|3125|-20670|-40522|4184
+Coronel Brito|b|5085|-29614|-52172|5186
+Jardim Coronel|b|3519|-24154|-46838|3797
+Coronel Jorge T. de Oliveira|b|11|-10896|-61905|3533
+Coronel Francisco Correia Lima|b|991|-6754|-38959|3986
+Coronel Nassuca|b|4793|-30121|-51330|2716
+Coronel Manoel Salustino|b|1108|-6263|-36526|2940
+Coronel Maranhão|b|1636|-7509|-35326|2822
+Coronel Borges|b|3112|-20855|-41096|1260
+Coronel Marcial Gonçalves Terra|b|5072|-29093|-53817|1866
+Coroado|b|2388|-20733|-42020|1395
+Coronel Bezerril|b|1000|-3536|-40459|1100
+Coronel Siqueira Campos|b|1478|-8436|-37056|542
+Coroados|b|4887|-28775|-51618|733
+Coronel Ênio Gouveia dos Santos|b|4611|-29800|-55805|123
+Coronel Ponce|d|5204|-15549|-55019
+Coronel Maia|d|1299|-6244|-37729
+Coronel Goulart|d|3282|-22213|-51542
+Coronel João Borges|d|2143|-11240|-39740
+Coronel Prestes|d|4748|-30893|-52526
+Coronel Firmino Martins|d|3989|-26462|-52226
+Coronel Octaviano Alves|d|2058|-12498|-41293
+Coronel Finzito|d|4757|-27575|-53536
+Coronel Teixeira|d|4850|-27406|-52039
+Coroatá|p|826|-6976|-41552
+Coroa de Areia 3|p|1693|-9802|-36412
+Coroatá|p|517|-4869|-44784
+Coronel Francisco Reis|p|838|-7860|-42647
+Coroa|n|2237|-13004|-38640
+Coronel Eurico|n|2340|-20226|-44100
+Coroados|p|5021|-27828|-53909
+Coroheira|i|1496|-8511|-39381
+Coronheiro 2|i|1496|-8520|-39381
+Coroa Vermelha|i|2165|-16333|-39015
+Nova Coroa|i|2165|-16340|-39018
+Sítio Coroa Vermelha|i|2165|-16345|-39028
+Coroatá|i|544|-5558|-45494
+Coroatá de Dentro|l|882|-4949|-42647
+Coroa Grande|i|540|-5309|-45930
+Coroatá|q|534|-2037|-44581
+Coroatá|o|882|-4948|-42636
+Coroa de Areia 2|l|1693|-9791|-36412
+Coroa Verde|a|1864|-14174|-39618
+Coroa Grande I|o|893|-2834|-40160
+Coroado|o|2365|-20941|-45259
+Coroado de Cima|o|2365|-20939|-45244
+Centro do Coroatá|o|637|-4054|-44440
+Corocas|o|1951|-12129|-38056
+Fazenda Coronha|o|1740|-9265|-35630
+Coroa de Areia|o|1693|-9786|-36408
+Coroatá|o|563|-3113|-44940
+Povoado Coroata|o|580|-2702|-45094
+Coronel|o|1006|-4810|-40128
+Coro Dantas|o|2024|-15363|-40129
+Lagoa da Coroa|o|1677|-9476|-36745
+Sítio Coronel|o|1457|-7256|-37277
+Lagoa do Coro|o|1880|-13078|-39767
+Coronel Araújo|o|2275|-21370|-43734
+Coronha|o|1773|-10061|-37061
+Assentamento Coroata|o|728|-7219|-42307
+Coronha|o|1797|-10062|-37058
+Fazenda Nova Coroa Verde|o|1864|-14204|-39640
+Coroatá|o|706|-6789|-42425

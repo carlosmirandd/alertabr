@@ -1,0 +1,15 @@
+Recanto da Sereia|b|3125|-20573|-40405|1556
+Serenata|b|3049|-19544|-42641|1207
+Jardim Seresta|b|3263|-22284|-43918|790
+Sereno|d|2409|-21316|-42650
+Sereno de Cima|d|1015|-4519|-38615
+Alto Sereia|q|2162|-13011|-38500
+Sereno de Baixo|n|1015|-4509|-38612
+Serejo|q|472|-2773|-44744
+Serelepe|n|3792|-22593|-48203
+Sereia|o|2189|-12552|-38521
+Alto Sereno|o|808|-6992|-42406
+Seremão|o|2106|-11306|-38480
+Condomínio Jardim Sereno|o|5487|-16355|-49302
+Assentamento Serena|o|1729|-9089|-35373
+Alto Sereno|o|2102|-11644|-39591

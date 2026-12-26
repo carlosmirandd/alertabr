@@ -1,0 +1,1560 @@
+Jardim Catarina|b|3247|-22791|-43000|66278
+Jardim Guanabara|b|3242|-22813|-43202|27084
+Jardim Carioca|b|3242|-22806|-43193|20374
+Jardim América|b|3242|-22810|-43323|20244
+Jardim Primavera|b|3199|-22689|-43266|40270
+Jardim Conceição|b|3654|-23578|-46801|40738
+Jardim das Oliveiras|b|949|-3781|-38504|26351
+Jardim São Paulo|b|1596|-8082|-34944|29996
+Jardim Camburí|b|3174|-20257|-40267|48286
+Jardim Botânico|b|3242|-22964|-43224|15871
+Jardim das Margaridas|b|2162|-12896|-38358|20637
+Jardim Sulacap|b|3242|-22896|-43394|14396
+Jardim Sumaré|b|3249|-22779|-43338|34755
+Jardim Iracema|b|949|-3721|-38584|19005
+Jardim Carvalho|b|4931|-30055|-51146|23405
+Jardim dos Comerciários|b|2309|-19793|-43972|19124
+Jardim Atlântico|b|1575|-7974|-34845|36245
+Jardim Santo André CDHU|b|3801|-23706|-46495|27028
+Jardim Vitória|b|2309|-19852|-43876|18163
+Jardim Cidade Universitária|b|1337|-7156|-34835|25582
+Jardim Jordão|b|1552|-8146|-34933|27337
+Jardim Iririú|b|4447|-26263|-48805|26501
+Jardim Guandu|b|3224|-22824|-43612|22143
+Jardim Paraíso|b|4447|-26213|-48823|23169
+Jardim Meriti|b|3249|-22787|-43368|26158
+Jardim Oceania|b|1337|-7083|-34835|20651
+Jardim Itu|b|4931|-30020|-51138|17565
+Jardim Felicidade|b|2309|-19828|-43928|14208
+Jardim Nova Esperança|b|2162|-12913|-38419|13827
+Jardim Roberto|b|3654|-23547|-46805|20704
+Jardim das Américas|b|4005|-25459|-49229|15059
+Jardim da Penha|b|3174|-20285|-40295|26720
+Jardim Leopoldina|b|4931|-30021|-51114|16151
+Jardim Vila Galvão|b|3479|-23466|-46560|15804
+Jardim Guanabara|b|949|-3724|-38590|12299
+Jardim Irmã Dolores|b|3836|-23970|-46448|24906
+Jardim Palmares|b|3224|-22762|-43515|17945
+Jardim Novo Osasco|b|3654|-23572|-46795|18344
+Jardim Guanabara|b|2309|-19827|-43936|12134
+Jardim Canaã|b|3067|-18964|-48329|18073
+Jardim Paulista|b|1586|-7952|-34897|23119
+Jardim Metrópole|b|3249|-22764|-43336|21157
+Jardim Carvalho|b|4186|-25053|-50137|22606
+Jardim Cearense|b|949|-3801|-38566|10898
+Jardim Brasília|b|3067|-18898|-48303|16618
+Jardim|b|3801|-23649|-46537|16122
+Jardim Europa|b|3067|-18942|-48338|16212
+Jardim Rio Branco|b|3836|-23973|-46479|21497
+Jardim Alterosas 2 Seção|b|2315|-19941|-44166|19586
+Jardim Terezópolis|b|2315|-19952|-44119|19566
+Jardim do Lago|b|3560|-23219|-46863|18888
+Jardim América|b|949|-3753|-38542|10286
+Jardim Alvorada|b|3224|-22762|-43488|15054
+Jardim Holanda|b|3067|-18960|-48316|15529
+Jardim América|b|2309|-19946|-43973|10163
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Jardim Marco Zero|b|303|-7|-51078|16700
+Jardim Limoeiro|b|3166|-20210|-40249|15677
+Vila Jardim|b|4931|-30034|-51153|11411
+Jardim Botânico|b|4931|-30053|-51181|11349
+Jardim Veneza|b|1337|-7164|-34909|13114
+Jardim Sabará|b|4931|-30036|-51142|11270
+Jardim D'Abril|b|3654|-23564|-46779|13812
+Jardim Europa|b|2309|-19802|-43967|9030
+Jardim Leblon|b|2309|-19826|-43987|9018
+Jardim Carapina|b|3166|-20232|-40286|14596
+Jardim Anhangá|b|3199|-22654|-43238|12286
+Jardim Cajazeiras|b|2162|-12917|-38450|8385
+Jardim Nova Era|b|3224|-22761|-43502|12309
+Jardim Las Vegas|b|3801|-23696|-46532|11978
+Jardim Alvorada|b|2309|-19899|-43988|8063
+Jardim das Palmeiras|b|3067|-18947|-48313|11987
+Jardim Brasil|b|1575|-8005|-34869|15318
+Jardim Atlântico|b|4398|-27581|-48596|12773
+Jardim Centenário|b|1754|-10897|-37096|12481
+Jardim Equatorial|b|138|2817|-60768|13128
+Jardim Cruzeiro|b|1957|-12244|-38980|11589
+Jardim Patrícia|b|3067|-18912|-48324|10836
+Jardim Tropical|b|3224|-22754|-43430|10345
+Jardim Pernambuco|b|3224|-22753|-43498|10297
+Cidade Jardim|b|4261|-25522|-49208|13826
+Jardim São José|b|2309|-19904|-43994|7045
+Jardim Industriário|b|5219|-15653|-55977|10860
+Jardim Elvira|b|3654|-23503|-46797|10446
+Jardim Gonzaga|b|989|-7248|-39330|14292
+Jardim Santa Cristina|b|3801|-23701|-46515|10148
+Jardim Armação|b|2162|-12987|-38438|6591
+Jardim Ipanema|b|3801|-23687|-46502|9872
+Jardim Santo Inácio|b|2162|-12929|-38462|6512
+Jardim Maranguape|b|1586|-7953|-34848|12547
+Jardim Cristiane|b|3801|-23688|-46530|9595
+Jardim Alvorada|b|3801|-23696|-46523|9550
+Jardim Vitória|b|5219|-15543|-56068|9863
+Jardim Felicidade I|b|303|85|-51061|11138
+Jardim Atlântico|b|239|-3018|-47356|18466
+Jardim Lindóia|b|4931|-30004|-51151|7587
+Jardim Telles de Menezes|b|3801|-23697|-46510|9258
+Jardim Santo André|b|3801|-23706|-46500|9235
+Jardim Iguaçu|b|3224|-22742|-43469|8978
+Jardim das Flores|b|3654|-23537|-46794|9265
+Jardim Bela Vista|b|3801|-23664|-46537|9125
+Jardim Stella|b|3801|-23683|-46538|9066
+Jardim Santo Antônio|b|3801|-23628|-46522|8956
+Jardim Tropical|b|633|-2575|-44179|12927
+Jardim Vista Alegre|b|3434|-23630|-46828|12913
+Jardim Coopagro|b|4290|-24713|-53771|14074
+Jardim do Salso|b|4931|-30051|-51167|6576
+Jardim Santo Eduardo|b|3434|-23672|-46800|11626
+Jardim Ipanema|b|3067|-18884|-48222|7790
+Jardim Amália|b|3266|-22514|-44076|10997
+Jardim Europa/América|b|4290|-24739|-53708|13260
+Jardim Alzira Franco|b|3801|-23653|-46500|7602
+Jardim da Luz|b|3434|-23674|-46812|11145
+Jardim Santarém|b|264|-2438|-54720|9656
+Jardim Alterosas 1 Seção|b|2315|-19950|-44156|9059
+Jardim Botânico|b|4005|-25443|-49245|5442
+Jardim Cipreste|b|3801|-23715|-46517|7311
+Jardim dos Estados|b|5316|-15633|-56179|9929
+Jardim Nova República|b|3416|-23920|-46427|14053
+Jardim Montanhês|b|2309|-19906|-43982|4820
+Jardim América|b|303|48|-51111|8314
+Jardim Nova República|b|3247|-22851|-43005|6563
+Jardim|b|1798|-10892|-37142|11199
+Jardim Novo/Terra Nova|b|3759|-22450|-47578|10904
+Cidade Jardim|b|3067|-18945|-48297|6933
+Jardim Irene|b|3801|-23708|-46508|6788
+Jardim Paulistano|b|1293|-7250|-35895|8154
+Jardim Paraíso|b|3249|-22763|-43344|7975
+Jardim Social|b|4005|-25419|-49235|4902
+Jardim Itália|b|5219|-15599|-56061|6764
+Jardim Pacaembu|b|3560|-23185|-46862|7667
+Jardim das Palmeiras|b|5203|-13647|-57916|16115
+Jardim Santo Alberto|b|3801|-23633|-46494|6154
+Jardim São Marcos|b|3434|-23660|-46812|8972
+Jardim Ipiranga|b|1648|-8131|-35294|10795
+Jardim Tropical|b|3166|-20206|-40274|6574
+Jardim Utinga|b|3801|-23619|-46520|5876
+Cidade jardim|b|882|-5023|-42776|5557
+Jardim Planalto|b|3700|-22745|-47672|7088
+Jardim Primavera|b|138|2827|-60736|6772
+Jardim Imperial|b|5219|-15611|-56028|6010
+Jardim Panorama|b|2600|-19465|-42547|8707
+Jardim Acácia|b|1957|-12271|-38966|6023
+CIDADE JARDIM|b|1509|-8277|-35949|7118
+Jardim Marilândia|b|3173|-20358|-40348|6545
+Jardim Amélia|b|4176|-25424|-49162|10394
+Jardim Bom Pastor|b|3801|-23679|-46551|5563
+Jardim Casqueiro|b|3416|-23930|-46404|10825
+Jardim Valo Verde|b|3434|-23655|-46808|8111
+Jardim Guarará|b|3801|-23705|-46512|5486
+Jardim Petrópolis|b|1696|-9596|-35742|5011
+Jardim Sofia|b|4447|-26240|-48841|5739
+Jardim Cláudia|b|4176|-25400|-49178|10141
+Jardim América|b|3113|-20338|-40362|6983
+Jardim Santa Helena|b|2663|-21757|-43355|6000
+Jardim Europa|b|4931|-30025|-51159|4372
+Cidade Jardim de Florianópolis|b|4559|-27571|-48627|7440
+Jardim São Paulo|b|1590|-9368|-40538|6557
+Jardim Botânico|b|3113|-20389|-40370|6703
+Jardim Santa Tereza|b|3434|-23651|-46806|7568
+Jardim Florianópolis|b|5219|-15547|-56080|5347
+Jardim Tarumã|b|5309|-14601|-57496|9982
+Jardim Gisela|b|4290|-24710|-53733|8869
+Jardim Tropical|b|138|2795|-60735|5967
+Jardim Alcântara|b|3247|-22830|-43005|4735
+Jardim América|b|4701|-29157|-51171|5967
+Jardim Floresta|b|138|2830|-60706|5856
+Jardim Bandeirante|b|994|-3877|-38592|7287
+Jardim São Francisco|b|3700|-22767|-47588|5985
+Jardim Paineiras|b|2663|-21767|-43355|5450
+Cidade Jardim|b|3759|-22431|-47559|7666
+Jardim do Colégio|b|3434|-23656|-46819|7095
+Jardim Planalto|b|1110|-5929|-35254|6966
+Jardim Ana Maria|b|3801|-23627|-46490|4813
+Jardim das Palmeiras|b|3759|-22429|-47586|7557
+Jardim Europa|b|1416|-7146|-34964|8259
+Jardim Violetas|b|5306|-11834|-55509|7255
+Jardim São Paulo|b|1337|-7150|-34848|4455
+Jardim Itália|b|4377|-27106|-52622|6611
+Jardim dos Estados|b|5122|-20459|-54599|4299
+Jardim São Paulo|b|3759|-22408|-47580|7328
+Jardim Itapuã|b|3700|-22754|-47662|5628
+Jardim Califórnia|b|3223|-22237|-42531|7371
+Jardim América|b|4690|-31764|-52426|14636
+Vila Jardim Alvorada|b|2309|-19893|-43987|3035
+Jardim Atlântico|b|3166|-20139|-40188|4945
+Jardim Elite|b|3700|-22741|-47638|5386
+Jardim Marek|b|3801|-23675|-46492|4373
+Jardim Leblon|b|5219|-15600|-56074|4533
+Jardim Ouro Preto|b|3223|-22248|-42527|6978
+Jardim Ângela|b|3434|-23679|-46802|6388
+Jardim Natal|b|2663|-21732|-43400|4781
+Jardim Karaíba|b|3067|-18946|-48266|4237
+Jardim Aeroporto|b|208|-4238|-56003|7698
+Jardim Eldorado|b|4701|-29113|-51121|4927
+Jardim Progresso|b|3478|-23932|-46288|5836
+Jardim São Pedro|b|4931|-30003|-51167|3320
+Jardim Aclimação|b|5219|-15582|-56074|4222
+Jardim Independente I|b|158|-3217|-52229|7263
+Jardim Gramado|b|5219|-15640|-56058|4132
+Jardim Pérola|b|2558|-18873|-41972|5776
+Jardim Jupiá|b|3700|-22713|-47687|4832
+Jardim Nossa Senhora de Fátima|b|3434|-23644|-46819|5816
+Jardim Casa Branca|b|3434|-23648|-46796|5807
+Jardim Tavares|b|1293|-7205|-35872|4802
+Jardim Imperial|b|5306|-11846|-55518|6018
+Jardim Belvedere|b|3266|-22532|-44069|5605
+Conjunto Jardim Filadélfia|b|2309|-19910|-44008|2623
+Jardim Novo Campo Limpo|b|3434|-23662|-46802|5669
+Jardim Santa Rita de Cássia|b|3870|-23382|-47847|7192
+Jardim Fortaleza|b|5219|-15616|-55994|3987
+Jardim Panorâmico|b|2804|-18592|-46488|6515
+Jardim Paulista (I, II, III e IV)|b|4120|-23408|-51869|4674
+Jardim das Maravilhas|b|3801|-23622|-46517|3795
+Jardim Primavera|b|1501|-8013|-34966|6658
+Jardim Lola|b|1205|-5777|-35256|7151
+Jardim Aeroporto|b|1267|-7149|-34940|8134
+Jardim Itapoan|b|3801|-23632|-46490|3669
+Jardim Caranã|b|138|2854|-60724|4240
+Jardim Primavera|b|5306|-11838|-55499|5543
+Jardim Julia|b|3434|-23657|-46796|5296
+Jardim Paraíso|b|994|-3859|-38574|5343
+Jardim Pinheirinho|b|3434|-23681|-46853|5285
+Jardim Boa Esperança|b|5306|-11834|-55523|5419
+Jardim das Araras|b|208|-4263|-55975|6500
+Jardim Pancera|b|4290|-24743|-53753|6110
+Jardim Altamira|b|158|-3198|-52225|6415
+Jardim Bela Vista|b|3166|-20115|-40311|3846
+Jardim Alvorada|b|5180|-20788|-51681|6259
+Jardim Imperial|b|3393|-21122|-49028|6658
+Jardim Esmeralda|b|5309|-14637|-57523|6663
+Jardim do Cedro|b|4837|-29474|-51988|7013
+Jardim Padre Jósimo Tavares|b|3266|-22514|-44145|4819
+Jardim América|b|3759|-22386|-47555|5287
+JARDIM PANORAMA|b|1509|-8267|-35989|4193
+Jardim Novo Wenzel|b|3759|-22408|-47603|5282
+Jardim Paris (Paris III, IV, V E VI)|b|4120|-23384|-51963|4079
+Jardim Colorado|b|3173|-20362|-40317|3845
+Jardim Monumento|b|3700|-22709|-47667|4003
+Jardim Guanabara|b|3759|-22440|-47578|5172
+Jardim Dom José|b|3434|-23669|-46804|4777
+Jardim Silvia|b|3434|-23644|-46852|4709
+Jardim Universitário|b|5219|-15618|-56034|3314
+Jardim Brasília|b|2315|-19953|-44187|3907
+Jardim Isabel|b|4931|-30127|-51236|2592
+Jardim Blumenau|b|4347|-26929|-49064|4038
+Jardim Amazonas|b|1590|-9381|-40529|3913
+Jardim Santo Antônio|b|3434|-23674|-46847|4615
+Jardim Felicidade II|b|303|95|-51059|3684
+Jardim Karla|b|4176|-25422|-49146|5769
+Jardim América|b|5004|-29781|-51130|4741
+Jardim Tarumã (PQ E RES.)|b|4120|-23468|-51928|3760
+Jardim Atalaia|b|2558|-18912|-41949|4450
+Jardim do Trevo|b|2558|-18841|-41994|4449
+Jardim das Oliveiras|b|5306|-11827|-55506|4669
+Jardim Concórdia|b|4290|-24727|-53715|5276
+Jardim Califórnia|b|3700|-22764|-47642|3716
+Jardim São Pedro|b|1648|-8113|-35310|5491
+Jardim Porto Alegre|b|4290|-24716|-53719|5239
+Jardim do Vale|b|3475|-22779|-45182|5785
+Jardim América|b|4377|-27102|-52633|4277
+Jardim Anchieta|b|3416|-23878|-46416|5911
+Jardim Celeste|b|5306|-11877|-55514|4612
+Jardim Maravilha|b|1590|-9386|-40518|3721
+Jardim Irene|b|4130|-25288|-54116|7408
+Jardim Alice|b|2558|-18888|-41959|4352
+Jardim Jacarandas|b|5306|-11881|-55506|4566
+Jardim Passaredo|b|5219|-15640|-56008|3076
+Jardim das Américas|b|4046|-25388|-51513|4841
+Jardim Residencial Planície|b|3191|-21722|-41300|3399
+Jardim Vista Alegre|b|3182|-22511|-44196|4882
+Jardim Iolanda|b|4793|-30143|-51335|6100
+Jardim Ipê|b|2558|-18902|-41948|4240
+Jardim Paulista|b|5122|-20488|-54610|2682
+Jardim Vicente de Carvalho|b|3338|-23827|-46148|6792
+Jardim Colégio de Passos|b|2802|-20722|-46583|5609
+Jardim das Laranjeiras|b|4120|-23391|-51961|3551
+Jardim Planalto|b|3677|-22749|-47172|5559
+Jardim Paraíso|b|5306|-11869|-55519|4374
+Jardim Glória|b|2663|-21753|-43358|3190
+Jardim Monte Rei|b|4120|-23377|-51954|3509
+Jardim dos Migrantes|b|11|-10878|-61966|5149
+Jardim Guarus|b|3191|-21730|-41326|3230
+Jardim Floridiana|b|3759|-22382|-47560|4395
+Jardim Monte Mor|b|3352|-22848|-48454|4921
+Jardim dos Lagos|b|4793|-30114|-51359|5752
+Parque Jardim Santanense|b|2626|-20088|-44612|5568
+Jardim Novo Encontro|b|2044|-9424|-40493|4052
+Jardim Floresta|b|4931|-30000|-51159|2228
+Jardim América|b|4120|-23422|-51891|3312
+Jardim São Francisco|b|3434|-23667|-46824|3952
+Jardim Tropical|b|3972|-24001|-52351|5423
+Jardim São Luiz|b|3434|-23642|-46814|3940
+Jardim Novo Oásis|b|4120|-23406|-51895|3294
+Jardim Presidente|b|5219|-15645|-56025|2766
+Jardim Vitória|b|2044|-9425|-40513|3920
+Jardim Eldorado|b|21|-12738|-60120|5214
+Cidade Jardim|b|1478|-8431|-37076|5732
+Jardim Esperança|b|2804|-18576|-46483|4438
+Jardim Dias (Dias I E II)|b|4120|-23379|-51920|3181
+Jardim Guassu|b|3836|-23952|-46379|3454
+Jardim das Palmeiras|b|5306|-11842|-55509|3918
+Jardim Independente II|b|158|-3250|-52240|4659
+Jardim Flórida|b|2044|-9429|-40511|3763
+Jardim Praia Grande|b|3615|-24101|-46674|6079
+Jardim Botânico|b|5306|-11867|-55507|3898
+Jardim Presidencial|b|11|-10872|-61974|4637
+Jardim das Américas|b|5219|-15608|-56070|2640
+Jardim Campo Grande|b|3113|-20365|-40391|3276
+Jardim Flórida|b|3434|-23645|-46806|3706
+Jardim Independência|b|3836|-23963|-46371|3367
+Jardim Mimas|b|3434|-23619|-46818|3659
+Jardim Inconfidência|b|3067|-18940|-48256|2489
+Jardim Mariana|b|5219|-15577|-56114|2551
+Jardim dos Estados|b|5128|-19034|-57658|5058
+Jardim Guaraituba|b|4164|-25549|-48536|4273
+Residencial Cidade Jardim|b|3393|-21170|-48964|4565
+Jardim Meudon|b|3260|-22437|-42953|3962
+Jardim Diamante|b|4120|-23374|-51944|2891
+Jardim Esperança|b|1652|-9727|-36678|3513
+Jardim Califórnia|b|5219|-15626|-56073|2410
+Jardim Horizonte|b|5309|-14606|-57486|4505
+Jardim Caetés|b|1465|-7907|-34911|4670
+Jardim Imperial|b|3203|-22741|-42853|3481
+Jardim Suarão - Interior|b|3519|-24146|-46754|4445
+Jardim Brasil|b|3352|-22878|-48427|4073
+Jardim Santa Lúcia|b|5309|-14619|-57504|4442
+Jardim São Vicente|b|3434|-23661|-46805|3340
+Cidade Jardim|b|2309|-19938|-43951|1529
+Jardim Botucatu / Jardim Bons Ares|b|3352|-22908|-48493|4028
+Jardim Santa Emília|b|3434|-23663|-46800|3330
+Jardim Primavera|b|5244|-13082|-55899|4642
+Jardim Imperial II|b|4120|-23395|-51937|2761
+Jardim Clodoaldo|b|3|-11427|-61449|4606
+Jardim Itapemirim|b|3112|-20857|-41155|3609
+Jardim Bressan|b|4290|-24751|-53741|3863
+Jardim Goiás|b|5309|-14625|-57474|4340
+Jardim Bom Pastor|b|3393|-21149|-48936|4301
+Jardim Vista Alegre|b|3|-11430|-61475|4592
+Jardim Morada do Sol|b|5309|-14623|-57518|4331
+Jardim das Palmeiras|b|5219|-15625|-56048|2293
+Jardim Camboinha|b|1283|-7005|-34833|5095
+Jardim São Paulo|b|3048|-17888|-41497|3990
+Jardim Rio Preto|b|5309|-14632|-57492|4286
+Jardim São Caetano|b|3812|-23638|-46580|3709
+Jardim Guadalajara|b|3173|-20354|-40313|2525
+Jardim Lar Paraná|b|3972|-24050|-52404|4387
+Jardim Paulista|b|5219|-15618|-56086|2245
+Jardim Rina|b|3801|-23647|-46496|2143
+Jardim Flamboyant II|b|3191|-21773|-41305|2470
+Jardim Damasco|b|3972|-24054|-52398|4315
+Jardim Vitória|b|2003|-14803|-39273|3459
+Jardim Oásis|b|967|-6359|-39315|4324
+Jardim Central|b|2973|-21142|-44239|4428
+Jardim Rogério|b|1392|-6761|-37798|6291
+Jardim Alto da Boa Vista|b|5309|-14659|-57464|4079
+Jardim Itália I e II, São Conrado e Botânico|b|4120|-23454|-51943|2568
+Jardim das Seringueiras|b|11|-10917|-61922|3794
+Jardim Santa Luzia|b|3434|-23640|-46856|3054
+Cidade Jardim|b|2842|-17355|-44920|5157
+Jardim Planalto|b|4763|-29858|-51138|4635
+Jardim Primavera|b|2003|-14819|-39281|3353
+Jardim Maluche|b|4358|-27110|-48934|3596
+Jardim Laguna|b|3139|-19376|-40053|3402
+Jardim São Silvestre|b|4120|-23455|-51908|2515
+Jardim Palmeiras|b|5244|-13082|-55909|4193
+Jardim Magaly|b|3434|-23656|-46842|2968
+Jardim São Paulo|b|3345|-23277|-47685|4805
+Jardim Paraíso|b|3352|-22862|-48441|3535
+Jardim Vazame|b|3434|-23658|-46801|2926
+Jardim Carolina|b|1416|-7161|-34985|3436
+Alto Jardim do Vale|b|3475|-22775|-45190|3777
+Jardim Coronel|b|3519|-24154|-46838|3797
+Jardim Esperança|b|3475|-22786|-45179|3758
+Jardim Mossoró|b|5219|-15651|-56047|2036
+Jardim Atlântico|b|2309|-19845|-43959|1316
+Jardim Vera Cruz|b|2558|-18901|-41956|2832
+Jardim Carioca|b|3191|-21745|-41324|2237
+Jardim Eldorado|b|5219|-15588|-56050|2008
+Jardim Sul|b|3067|-18962|-48261|1942
+Jardim Maringá|b|5306|-11858|-55521|2944
+Jardim Petrópolis|b|5219|-15618|-56073|1998
+Jardim Jamaica|b|3801|-23682|-46532|1909
+Jardim Gramado|b|5172|-19380|-54584|5776
+Jardim Maria de Queiroz|b|3191|-21754|-41336|2192
+Jardim Continental|b|1293|-7195|-35889|2282
+Jardim Vitória|b|3434|-23653|-46799|2754
+Residencial Jardim das Oliveiras|b|21|-12728|-60136|3708
+Jardim Wanderley|b|3870|-23351|-47870|3433
+Jardim La Salle|b|4290|-24728|-53753|3124
+Jardim Asteca|b|3173|-20366|-40323|2078
+Jardim Amazônia|b|5244|-13088|-55901|3685
+Jardim Caxambu|b|3700|-22750|-47635|2179
+Cidade Jardim|b|2558|-18910|-41970|2601
+Jardim Santa Rosa|b|3125|-20639|-40485|3268
+Jardim Progresso|b|3936|-24385|-53519|5028
+Jardim Presidente Kennedy|b|3434|-23664|-46798|2569
+Jardim Tanaka|b|5309|-14611|-57490|3349
+Jardim Shangri-lá|b|5309|-14632|-57486|3330
+Jardim América|b|3936|-24399|-53512|4904
+Jardim Icaraí|b|934|-3693|-38654|2198
+Jardim de Alah|b|3113|-20378|-40373|2201
+Jardim Soto|b|3393|-21151|-48973|3288
+Jardim Pio XII|b|3972|-24050|-52412|3440
+Jardim Albuquerque|b|3972|-24028|-52359|3427
+Jardim Tapajós|b|208|-4280|-56018|3121
+Jardim Gutierrez|b|3972|-24048|-52361|3388
+Jardim dos Ipês|b|5219|-15626|-56016|1732
+Jardim Reflorenda|b|3352|-22911|-48435|2922
+Jardim Guaranhuns|b|3173|-20383|-40322|1904
+Jardim américa|b|3182|-22562|-44174|2731
+Jardim Fabiana|b|3434|-23653|-46793|2407
+Jardim Santo Antônio|b|3211|-22374|-41798|2392
+Jardim Boa Vista|b|1509|-8263|-35998|2054
+Jardim dos Moraes|b|3434|-23659|-46821|2405
+Jardim Universo|b|4120|-23458|-51942|2003
+Jardim Rosa Garcia II|b|3870|-23366|-47852|3051
+Jardim das Acácias|b|303|99|-51102|1910
+Jardim Yamaguchi|b|4164|-25562|-48561|2880
+Jardim Santa Helena|b|4120|-23388|-51951|1941
+Jardim Ubirajara|b|5219|-15559|-56090|1640
+Jardim Itambi|b|3203|-22748|-42955|2378
+Jardim Aeroporto|b|14|-10731|-62250|4487
+Jardim Vila Rica|b|3801|-23713|-46503|1557
+Jardim Primavera|b|2044|-9455|-40418|2292
+Jardim Vitória|b|3211|-22380|-41797|2266
+Jardim Tropical|b|5219|-15616|-56080|1598
+Jardim Floresta|b|4032|-26047|-53047|3114
+Jardim Batista|b|3434|-23682|-46814|2247
+Jardim Bela Vista|b|4367|-27405|-51217|4339
+Jardim Esperança|b|4369|-26165|-50402|3809
+Jardim Oásis|b|4120|-23402|-51903|1874
+Jardim São Paulo|b|5309|-14592|-57478|2926
+Cidade Jardim Taquaril|b|2309|-19928|-43879|1000
+Jardim América|b|4463|-26126|-49783|3672
+Jardim Santa Maria|b|4290|-24723|-53756|2537
+Jardim Irene|b|3434|-23661|-46795|2149
+Jardim Dona Júlia|b|5309|-14612|-57505|2844
+Jardim Primavera|b|5307|-12540|-55744|2728
+Jardim Aeroporto|b|3972|-24017|-52348|2929
+Jardim Lara|b|131|-3352|-64705|3189
+Jardim do Vale|b|2309|-20005|-44032|964
+Jardim Paraíso|b|5155|-23056|-54220|3658
+Jardim Império do Sol|b|4120|-23381|-51953|1756
+Jardim Cidade Alta|b|5309|-14634|-57501|2768
+Jardim do Vale|b|3173|-20371|-40345|1648
+Jardim Equatorial|b|303|8|-51068|1667
+Jardim Itamarati|b|3352|-22859|-48463|2498
+Jardim Guairaçá|b|4120|-23386|-51971|1715
+Jardim Abaeté|b|3700|-22728|-47608|1699
+Jardim América|b|5080|-28503|-50953|3251
+Jardim Ypê|b|3677|-22781|-47162|2656
+Jardim Castilho|b|3434|-23640|-46814|2011
+Jardim América|b|208|-4240|-56014|2507
+Jardim Iate Clube|b|4337|-27014|-48632|2403
+Jardim Paulista|b|3972|-24024|-52352|2724
+Jardim das Esmeraldas|b|9|-10759|-65301|3681
+Jardim da Cidade|b|2315|-19961|-44197|1646
+Jardim Bela Vista|b|3393|-21129|-48958|2573
+Jardim Araucária|b|3972|-24059|-52370|2690
+Jardim Cuiabá|b|5219|-15595|-56117|1384
+Jardim das Avenidas|b|4329|-28947|-49463|2987
+Jardim Buriti|b|5275|-15225|-59339|3321
+Jardim Novo Horizonte II|b|4120|-23444|-51936|1630
+Jardim Cibele|b|4329|-28944|-49514|2973
+Jardim América|b|3677|-22779|-47148|2558
+Jardim Santa Clara|b|3434|-23681|-46863|1934
+Jardim|b|4807|-28383|-53895|2820
+Jardim Alvorada|b|3335|-20943|-48508|2927
+Jardim Três Lagoas Maurílio Correia Pinho|b|4120|-23389|-51973|1601
+Jardim Peabiru|b|3352|-22875|-48431|2302
+Jardim Laila|b|3434|-23654|-46803|1903
+Jardim Emílio Carlos|b|3434|-23665|-46796|1900
+Jardim Monte Carlo|b|4120|-23411|-51960|1589
+Jardim Amazônia|b|5307|-12562|-55735|2421
+Jardim Belmonte|b|3266|-22528|-44140|1839
+Jardim Tropical|b|1652|-9758|-36644|1918
+Jardim Aeroporto|b|3352|-22943|-48452|2255
+Jardim Santa Cruz|b|3972|-23998|-52364|2565
+Jardim das Hortências|b|4701|-29138|-51121|1502
+Jardim América|b|4528|-27210|-49639|2821
+Jardim Maristela|b|4385|-28693|-49347|1935
+Jardim Floriza|b|5309|-14615|-57476|2451
+Jardim do Prado|b|5047|-29649|-50790|3200
+Jardim Angélica|b|4385|-28706|-49399|1920
+Jardim Rosa Garcia|b|3870|-23362|-47855|2336
+Jardim Oriental|b|4120|-23370|-51945|1529
+Jardim das Palmeiras|b|1|-9929|-63028|2470
+Jardim Bonfim|b|3525|-22431|-46810|2831
+Jardim Flamboyant|b|3677|-22781|-47172|2399
+Jardim Campo Verde|b|5204|-15552|-55161|3191
+Jardim Boa Vista|b|4950|-29990|-52359|3605
+Jardim dos Ipês|b|5309|-14644|-57476|2358
+Jardim Europa|b|5309|-14609|-57478|2355
+Jardim Flamboyant I|b|3191|-21770|-41306|1395
+Jardim Quarenta|b|1293|-7238|-35900|1455
+Jardim Amendoeira|b|3247|-22837|-42979|1109
+Jardim Padre Paulo|b|5201|-16051|-57653|2521
+Jardim Velho|b|1586|-7943|-34893|1552
+Jardim Jaçanã|b|2003|-14811|-39286|1922
+Jardim Menino Deus II|b|3335|-20913|-48500|2639
+Jardim Tropical|b|19|-11733|-61763|2835
+Jardim Novo Alvorada|b|4120|-23385|-51906|1441
+Cidade Jardim|b|2630|-18989|-49490|2343
+Jardim Vitória|b|4120|-23385|-51939|1436
+Jardim Ouro Verde|b|5260|-14778|-57280|4544
+Jardim Araçá|b|4164|-25527|-48533|2073
+Jardim Andere|b|3077|-21570|-45435|2098
+Jardim Panorama|b|3352|-22864|-48460|2063
+Jardim Monte Líbano|b|3393|-21159|-48968|2230
+Cidade Jardim|b|3700|-22718|-47642|1408
+Jardim São Francisco|b|3416|-23883|-46415|2252
+Jardim Europa|b|5219|-15624|-56088|1186
+Jardim Nayara|b|3434|-23645|-46814|1668
+Jardim Novo Horizonte I|b|4120|-23444|-51931|1393
+Jardim dos Oliveiras|b|3434|-23633|-46819|1663
+Jardim São Vicente|b|1267|-7131|-34921|2473
+Jardim das Acácias|b|3048|-17870|-41527|2036
+Jardim Floresta|b|4168|-26252|-52693|2302
+Jardim Brasil|b|1716|-9415|-36641|2550
+Jardim de Lourdes|b|3434|-23638|-46838|1638
+Jardim Continental|b|3352|-22863|-48468|1966
+Jardim Aurora|b|5307|-12550|-55740|2067
+Jardim Imperial|b|5201|-16091|-57701|2323
+Jardim Primavera|b|3700|-22695|-47655|1337
+Jardim Campos Elíseos|b|4120|-23401|-51889|1346
+Jardim América|b|21|-12735|-60138|2163
+Jardim Shangri-lá|b|5219|-15625|-56066|1134
+Jardim Aeroporto|b|4064|-25503|-50655|2659
+Jardim Dourado|b|5180|-20767|-51702|1959
+Jardim Clube de Campo|b|3801|-23763|-46470|1083
+Jardim Monte Líbano|b|5309|-14635|-57512|2098
+Jardim Rony|b|3475|-22803|-45213|2046
+Jardim Novo Embu|b|3434|-23651|-46861|1569
+Jardim Itararé|b|1293|-7261|-35875|1296
+Jardim São Clemente|b|4120|-23464|-51957|1310
+Jardim Acácia|b|5309|-14627|-57501|2073
+Jardim Campo Novo|b|1784|-10938|-37662|2139
+Jardim Morada da Aldeia|b|3252|-22819|-42109|2108
+Jardim Brasília|b|1283|-6987|-34831|2451
+Jardim Alegria|b|3237|-22474|-44496|1944
+Jardim Imperial I|b|4120|-23391|-51937|1296
+Jardim Uirapuru|b|158|-3210|-52225|1916
+Jardim Boa Vista|b|3182|-22539|-44185|1741
+Jardim Ypê|b|5180|-20812|-51685|1876
+Jardim Copacabana|b|3972|-24039|-52397|2079
+Jardim Bom Sucesso|b|3789|-22457|-47540|3508
+Jardim Panorâmico|b|4451|-27802|-50288|1735
+Jardim Savóia|b|1990|-14768|-39063|1682
+Jardim Grapiúna|b|2003|-14794|-39287|1652
+Jardim Ciranda|b|3352|-22872|-48426|1805
+Jardim Sadie|b|3434|-23657|-46848|1494
+Jardim Veredas I e II|b|4120|-23455|-51955|1246
+Jardim Imbuí|b|3222|-22947|-43100|1170
+Jardim Elizabete|b|4419|-28723|-49292|2422
+Jardim Isabel|b|3972|-24013|-52359|2044
+Jardim dos Calegaris|b|3677|-22757|-47153|1957
+Jardim Comodoro|b|5219|-15643|-56043|1035
+Jardim Glória|b|4648|-29176|-51527|1869
+Jardim Tropical|b|5307|-12564|-55728|1863
+Jardim Planalto|b|3115|-19545|-40625|1846
+Jardim Chácara Dos Pinheiros|b|3352|-22859|-48450|1748
+Residencial Jardim Ypê|b|3352|-22855|-48460|1747
+Jardim Salles|b|3393|-21117|-48971|1895
+Jardim Casa Branca|b|2315|-19979|-44189|1202
+Jardim Panorâmico|b|4823|-29615|-51180|3326
+Jardim da Serra|b|3166|-20117|-40321|1075
+Jardim Jurema|b|3434|-23658|-46806|1422
+Jardim Nazareno|b|2315|-19999|-44134|1188
+Jardim Atlântico|b|5058|-30061|-50166|2420
+Jardim Alvorada|b|3532|-24102|-49322|2605
+Jardim Amêndola|b|3393|-21146|-48982|1833
+Jardim Mituo|b|5309|-14604|-57477|1836
+Jardim Ferma|b|3203|-22722|-42868|1421
+Jardim Taiamã|b|5307|-12540|-55753|1760
+Jardim Aclimação|b|4120|-23446|-51917|1151
+Jardim Campus Elizius|b|5219|-15624|-56079|971
+Jardim Nova Rio Claro|b|3759|-22431|-47597|1477
+Jardim Progresso|b|5155|-23045|-54192|2387
+Jardim do Rosário|b|2630|-18983|-49447|1859
+Jardim Modelo|b|3972|-24007|-52364|1856
+Jardim|b|4671|-30865|-51824|2180
+Jardim Peperi|b|4566|-26749|-53522|2380
+Jardim|b|4379|-27221|-52031|1924
+Jardim Bela Vista|b|5307|-12539|-55742|1686
+Jardim das Palmeiras|b|5275|-15245|-59308|2246
+Jardim Iguatu|b|967|-6355|-39297|1820
+Jardim Imperial|b|5244|-13089|-55905|1842
+Jardim Ipanema|b|4120|-23457|-51925|1100
+Jardim Pinheiros I|b|4120|-23409|-51897|1094
+Jardim Magnólia|b|1377|-7005|-37282|1775
+Jardim Centro|b|2804|-18588|-46507|1515
+Jardim Marina|b|3434|-23656|-46803|1306
+Jardim Céu Azul|b|2804|-18615|-46505|1513
+Jardim Iracema|b|3048|-17854|-41501|1588
+Jardim Europa|b|3936|-24414|-53515|2496
+Jardim Virgínia|b|4064|-25491|-50652|2118
+Jardim Peluzzo|b|2804|-18609|-46506|1478
+Jardim Bandeirantes|b|3972|-24020|-52367|1751
+Jardim Santa Rita|b|3434|-23683|-46804|1272
+Jardim Beira Rio|b|3237|-22473|-44499|1586
+Cidade Jardim|b|4299|-26223|-51071|2161
+Jardim das Orquídeas|b|5259|-13810|-56088|2052
+Jardim América|b|3112|-20850|-41146|1393
+Jardim Califórnia|b|2804|-18584|-46499|1466
+Jardim Paraná|b|3936|-24414|-53529|2452
+Jardim Gonzaga|b|3870|-23320|-47875|1597
+Jardim Bom Pastor|b|3352|-22885|-48452|1506
+Jardim Tóquio|b|4120|-23376|-51927|1042
+Jardim Nazaré|b|5309|-14642|-57485|1645
+Jardim Manguinhos|b|1283|-6994|-34832|1947
+Jardim Novo Horizonte|b|14|-10714|-62271|2399
+Jardim Guanabara|b|3166|-20122|-40299|924
+Jardim dos Pampas|b|5080|-28514|-50926|1981
+Jardim Alvorada|b|2558|-18904|-41958|1216
+Jardim Atami|b|4120|-23463|-51953|1026
+Jardim das Acácias|b|3252|-22811|-42111|1643
+Jardim Europa|b|4969|-29693|-52417|1514
+Jardim Santa Nilce|b|3972|-24026|-52372|1667
+Jardim Santa Clara|b|4120|-23384|-51910|1011
+Jardim Virgínia|b|4032|-26052|-53062|1659
+Jardim do Forte|b|4671|-30850|-51825|1957
+Jardim Itamarati|b|2804|-18558|-46521|1388
+Jardim Suarão - Praia|b|3519|-24157|-46739|1566
+Jardim Rachel|b|3525|-22429|-46803|1847
+Jardim Alvorada|b|3609|-21455|-47016|1890
+Jardim Santa Terezinha|b|3532|-24121|-49337|2192
+Jardim Buritis|b|5309|-14601|-57519|1571
+Jardim Industrial|b|4120|-23444|-51975|990
+Jardim Primavera|b|3252|-22846|-42050|1591
+Jardim do Carmo e LT 40|b|4120|-23404|-51969|986
+Jardim Cláudia II|b|3335|-20924|-48495|1788
+Jardim Marília|b|5275|-15229|-59313|1996
+Jardim da Colina|b|4010|-25729|-53067|2108
+Jardim Panorama|b|5184|-9913|-56072|1918
+Jardim Valença|b|3263|-22236|-43700|1828
+Jardim Guaraná|b|5184|-9839|-56071|1908
+Jardim do Éden|b|208|-4302|-55965|1451
+Jardim Áurea|b|3077|-21543|-45459|1416
+Jardim Vitória|b|5229|-9952|-54891|2406
+Jardim Planalto|b|3870|-23343|-47869|1443
+Jardim Palmira|b|3870|-23348|-47825|1442
+Residencial Jardim Copacabana|b|2630|-18986|-49495|1529
+Jardim Alvorada|b|3972|-24023|-52370|1539
+Jardim Paulista|b|1|-9892|-63041|1490
+Jardim Residencial Indaiá|b|3789|-22451|-47547|2556
+Jardim Fortaleza|b|3677|-22752|-47159|1434
+Jardim Bandeirantes|b|3|-11431|-61470|1522
+Praia do Jardim|b|3175|-23008|-44295|1235
+Jardim Ilha Bela|b|3972|-24033|-52364|1481
+Jardim Recanto|b|2804|-18591|-46498|1244
+Jardim Alvorada|b|5275|-15250|-59314|1824
+Jardim dos Andrades|b|2804|-18611|-46512|1234
+Jardim Itália|b|5307|-12555|-55730|1356
+Jardim|b|3255|-22908|-42521|1504
+Jardim Santa Teresa|b|3056|-21702|-45250|1608
+Jardim Europa|b|5307|-12553|-55735|1348
+Jardim Califórnia|b|4064|-25476|-50645|1740
+Jardim Celeste|b|5201|-16083|-57672|1504
+Jardim Indaiá|b|3434|-23633|-46869|1044
+Jardim Silvana|b|4419|-28704|-49295|1691
+Jardim Magali|b|3525|-22434|-46816|1610
+Jardim Califórnia|b|3056|-21719|-45274|1578
+Jardim Soledade|b|3252|-22822|-42088|1398
+Jardim Santa Bárbara|b|3434|-23642|-46827|1033
+Jardim Itália|b|4032|-26053|-53047|1425
+Jardim Marajoara|b|5201|-16089|-57684|1474
+Cidade Jardim|b|2805|-18943|-46984|1455
+Parque Cidade Jardim|b|2850|-19242|-44990|2098
+Jardim São Severino|b|1267|-7124|-34931|1506
+Jardim Bom Clima|b|2663|-21729|-43360|768
+Jardim Primavera|b|70|-9065|-68664|1877
+Jardim Flamboyant|b|3352|-22858|-48446|1217
+Jardim Vista Alegre|b|3677|-22760|-47149|1328
+Jardim Paulista|b|3789|-22446|-47543|2338
+Jardim da Infância|b|3162|-19013|-40539|2025
+Jardim de Itapoan|b|3677|-22767|-47143|1311
+Jardim Aeroporto|b|5229|-9960|-54912|2087
+Jardim Araçá|b|3936|-24407|-53498|1932
+Jardim Alvorada|b|5307|-12551|-55725|1264
+Jardim Cristina|b|3352|-22871|-48435|1193
+Jardim Lucianópolis|b|4120|-23408|-51961|819
+Jardim Indaiá I e Indaiá II|b|4120|-23409|-51967|816
+Jardim São Domingos|b|3393|-21139|-48952|1278
+Jardim Novo Estado|b|14|-10710|-62262|1892
+Jardim São Luiz da Ponte|b|5201|-16080|-57697|1392
+Jardim Primavera|b|21|-12728|-60144|1299
+Jardim Pauliceia|b|3532|-24116|-49309|1776
+Jardim Lírio|b|3870|-23343|-47812|1225
+Jardim de Lúcia|b|3335|-20936|-48476|1459
+Jardim América|b|1283|-7074|-34848|1504
+Jardim Horizonte|b|3972|-24033|-52381|1313
+Jardim|b|2304|-21231|-43770|1218
+Jardim Joaquim Eugênio de Lima|b|3801|-23748|-46349|645
+Jardim Hantschel|b|4530|-26250|-49534|1828
+Jardim Primavera|b|4779|-27363|-53386|1929
+Jardim Guanabara|b|5201|-16090|-57670|1355
+Jardim Conrado|b|3972|-24031|-52368|1282
+Jardim das Palmeiras|b|3346|-23135|-46471|2192
+Jardim Tome|b|3434|-23622|-46848|928
+Cidade Jardim|b|2804|-18592|-46505|1074
+Jardim Jussara|b|3936|-24400|-53502|1806
+Jardim Imperial|b|5184|-9847|-56077|1521
+Jardim Raphael|b|3338|-23815|-46090|1481
+Jardim Paraíso|b|5201|-16083|-57702|1329
+Jardim Tropical|b|3335|-20966|-48471|1403
+Jardim Maratá|b|5508|-17307|-48274|1879
+Vila Cidade Jardim|b|3352|-22899|-48438|1112
+Jardim Elizabeth|b|4378|-28604|-49335|2330
+Jardim Panorama|b|3936|-24396|-53501|1789
+Jardim Pinheiros|b|3434|-23670|-46853|914
+Jardim de Deus|b|308|-6|-51180|1201
+Jardim América|b|4401|-27017|-50916|1850
+Jardim Primavera|b|4168|-26230|-52687|1268
+Jardim Dourado|b|4120|-23408|-51906|747
+Jardim das Nascentes|b|4176|-25408|-49126|1130
+Jardim Bela Vista|b|3346|-23129|-46468|2076
+Jardim Brasil|b|4120|-23391|-51948|737
+Jardim Maria Terezinha|b|4506|-26860|-52971|2008
+Jardim Country Clube|b|3972|-24051|-52370|1204
+Jardim Europa|b|2630|-18974|-49489|1194
+Jardim São Paulo|b|3532|-24120|-49348|1608
+Jardim José Rupp|b|4415|-27178|-51486|2048
+Jardim das Paineiras|b|4385|-28720|-49365|903
+Vila Jardim Montanhês|b|2309|-19899|-43984|394
+Jardim de Maria|b|1652|-9736|-36654|863
+Jardim Del Rey|b|3393|-21147|-48995|1100
+Jardim Capricórnio|b|3972|-24054|-52379|1149
+Jardim Santa Emilia|b|3870|-23353|-47861|1064
+Jardim Lorena|b|102|-3140|-58426|1101
+Jardim Primavera|b|2456|-19475|-42645|1123
+Jardim Progresso|b|3335|-20941|-48498|1249
+Jardim Flórida|b|11|-10902|-61935|1014
+Jardim das Flores|b|5184|-9844|-56067|1341
+Jardim Valéria|b|3185|-21145|-41680|1611
+Jardim das Araras|b|5184|-9899|-56075|1339
+Jardim Guarani|b|1636|-7503|-35318|1483
+Jardim Santiago|b|4559|-27555|-48618|771
+Jardim Panorama|b|5201|-16106|-57697|1168
+Jardim do Trevo|b|5201|-16093|-57677|1166
+Jardim Brasília|b|5180|-20806|-51691|991
+Jardim Los Angeles|b|4120|-23409|-51960|675
+Jardim Moreschi, Jardim Carolina e Alto da Boa Vista|b|4120|-23404|-51953|675
+Jardim das Américas|b|5307|-12559|-55724|1030
+Jardim Parque Industrial|b|3789|-22447|-47541|1866
+Jardim Aquárius|b|2804|-18578|-46490|922
+Jardim Paulistano|b|2804|-18614|-46520|922
+Jardim Eldorado|b|3393|-21148|-48946|1043
+Jardim dos Universitários|b|2044|-9420|-40490|795
+Jardim das Laranjeiras|b|3335|-20939|-48472|1205
+Jardim Itália|b|3|-11419|-61477|1110
+Jardim Santa Eliza|b|3352|-22913|-48477|955
+Jardim das Oliveiras|b|1034|-4747|-40938|2289
+Jardim Lavorato|b|3434|-23641|-46830|789
+Jardim Primavera|b|3182|-22575|-44164|894
+Jardim Flórida|b|3972|-24046|-52367|1083
+Jardim América|b|3352|-22893|-48503|948
+Jardim Itamarati|b|5260|-14790|-57281|2076
+Jardim Europa II|b|2630|-18971|-49494|1064
+Jardim Lucila|b|3870|-23353|-47866|995
+Jardim Andrade|b|4120|-23386|-51898|650
+Jardim Parizotto|b|4290|-24746|-53743|913
+Jardim Novo Paulista|b|4120|-23409|-51864|645
+Jardim do Bosque|b|3335|-20923|-48503|1172
+Jardim Pedro Borgonovi|b|3393|-21112|-48956|1009
+Jardim Brasília|b|3237|-22475|-44455|958
+Jardim Califórnia|b|3335|-20939|-48507|1165
+Jardim Itália|b|4378|-28595|-49333|1937
+Jardim Das Oliveiras|b|15|-11677|-61200|1479
+Jardim Europa|b|3266|-22528|-44131|742
+Jardim São Pedro|b|3|-11417|-61460|1068
+Jardim Bandeirante|b|14|-10727|-62263|1481
+Jardim América|b|4164|-25548|-48544|917
+Jardim Primavera|b|4730|-28624|-53577|1251
+Jardim Imperial|b|5259|-13841|-56091|1202
+Jardim Paraíso|b|3335|-20946|-48490|1130
+Jardim Riviera|b|3352|-22916|-48467|888
+Jardim Paranaguá|b|4164|-25572|-48573|890
+Jardim Primavera|b|2558|-18903|-41943|728
+Jardim XI de Agosto|b|3870|-23355|-47869|934
+Jardim Luciana|b|3789|-22456|-47536|1692
+Jardim Brasil|b|3393|-21146|-48977|953
+Jardim América|b|3345|-23292|-47678|1181
+Jardim Egídio Labronici|b|3345|-23286|-47670|1179
+Jardim Vertoni|b|3393|-21132|-48953|947
+Jardim Ciranda|b|3335|-20939|-48486|1093
+Jardim Primavera|b|1|-9905|-63004|969
+Jardim Maravilha|b|4120|-23413|-51960|598
+Jardim Montevidéu|b|4385|-28691|-49455|742
+Jardim Taima|b|3434|-23666|-46805|708
+Jardim Cambuí|b|3352|-22852|-48465|852
+Jardim Thomas Guedes|b|3870|-23360|-47835|898
+Jardim Paraíba|b|3266|-22509|-44097|685
+Jardim das Oliveiras|b|5260|-14785|-57274|1851
+Jardim das Palmeiras|b|3345|-23286|-47666|1136
+Jardim Fronteira|b|3532|-24101|-49325|1285
+Jardim Primavera|b|4991|-30322|-54331|1152
+Jardim Santa Rosa|b|3393|-21138|-48958|901
+Jardim|b|4805|-28638|-53099|1619
+Jardim Novo Eldorado|b|5135|-23777|-54280|2026
+Jardim Menino Deus I|b|3335|-20924|-48499|1033
+Jardim Pinheiros II|b|4120|-23404|-51904|566
+Jardim São Judas Tadeu|b|3870|-23362|-47868|863
+Jardim do Moinho|b|4463|-26131|-49805|1147
+Vila Jardim dos Eucaliptos|b|4978|-29174|-54865|1188
+Jardim Salaco|b|3260|-22372|-42972|763
+Jardim Samambaia|b|4164|-25557|-48559|807
+Jardim Santa Maria|b|3434|-23635|-46842|666
+Jardim de São Brás|b|4887|-28770|-51604|1455
+Jardim Tabaetê|b|4120|-23447|-51925|543
+Jardim Diamante|b|1511|-8666|-35725|1322
+Jardim Adriana|b|102|-3134|-58423|850
+Jardim América|b|4440|-27408|-49603|1373
+Jardim das Flores|b|2967|-19323|-46062|1180
+Jardim Petrópolis|b|5250|-14719|-56313|1688
+Jardim Paraíso|b|4959|-30262|-54926|1241
+Jardim Social|b|4161|-24269|-53827|1242
+Jardim Raimundo Inácio|b|915|-7181|-38777|1556
+Jardim Fundação Manoel Guedes|b|3870|-23363|-47871|799
+Jardim América|b|3393|-21151|-48968|821
+Vila Jardim Leblon|b|2309|-19822|-43990|285
+Jardim Araucária|b|4120|-23455|-51903|520
+Jardim São Pedro|b|3532|-24102|-49316|1142
+Jardim Espanha|b|4120|-23459|-51965|515
+Cidade Jardim|b|5318|-10010|-51118|1523
+Jardim das Alterosas|b|3056|-21684|-45237|935
+Jardim Tarraf II|b|3393|-21112|-48965|805
+Jardim Aeroporto|b|3870|-23333|-47867|782
+Jardim|b|4467|-26773|-53179|1286
+Jardim Casa Grande|b|3335|-20943|-48494|932
+Jardim Tropical|b|5183|-14040|-52158|1254
+Jardim Mandacaru|b|4120|-23415|-51958|508
+Jardim Nossa Senhora de Fátima|b|3870|-23359|-47868|772
+Vila Jardim|b|4788|-29395|-50869|1146
+Jardim|b|5259|-13811|-56079|974
+Jardim Califónia|b|5307|-12562|-55726|769
+Jardim América|b|2804|-18583|-46522|697
+Jardim John Kennedy|b|3972|-24029|-52378|826
+Jardim Seminário|b|4120|-23414|-51960|500
+Jardim Da Mina/Alv.De Barra Bonita/Vila Real De Barra Bonita|b|3352|-22696|-48294|721
+Jardim Atlântico|b|1990|-14828|-39026|663
+Jardim Nossa Sra. Aparecida|b|3677|-22779|-47153|776
+Jardim São Francisco de Assis|b|2433|-19927|-48369|1241
+Jardim Ouro|b|5306|-11810|-55487|610
+Jardim Marilú|b|3182|-22578|-44182|663
+Jardim Cláudia I|b|3335|-20930|-48493|889
+Jardim América|b|3870|-23353|-47831|736
+Jardim Acapulco|b|2433|-19923|-48388|1220
+Jardim Central|b|3182|-22526|-44184|653
+Jardim Eldorado|b|2805|-18960|-47008|819
+Jardim Primavera|b|5259|-13847|-56091|922
+Jardim Monte Alegre|b|1|-9892|-63051|768
+Jardim Munique|b|4120|-23372|-51963|474
+Jardim Dona Anésia|b|3532|-24106|-49322|1044
+Jardim Arco-Íris|b|3252|-22846|-42148|757
+Jardim Alvorada|b|5262|-14680|-52351|1252
+Jardim Primavera|b|5203|-13659|-57898|964
+Jardim Cidade Alta|b|4446|-27185|-51513|1150
+Novo Jardim|b|1136|-6384|-37342|1519
+Jardim do Vale|b|1|-9918|-63067|744
+Jardim dos Monólitos|b|1039|-4952|-39008|786
+Jardim Guanabara|b|5508|-17302|-48268|1098
+Jardim Santa Maria|b|3609|-21461|-47015|851
+Jardim São Paulo|b|2044|-9437|-40499|536
+Jardim Paulino|b|3972|-24060|-52413|734
+Jardim Europa|b|3|-11462|-61425|747
+Jardim Primavera|b|3056|-21689|-45249|807
+Jardim Manoel de Abreu|b|3870|-23347|-47822|673
+Jardim|b|2577|-19482|-46549|1240
+Jardim das Hortências|b|4991|-30337|-54338|874
+Jardim|b|4873|-28459|-52808|1324
+Jardim América|b|3056|-21674|-45268|790
+Jardim Santa Rosa|b|5260|-14782|-57274|1374
+Jardim Chico Piscina|b|3609|-21481|-47005|823
+Jardim Monte Verde|b|3056|-21711|-45272|784
+Jardim Ivete|b|3525|-22430|-46819|795
+Jardim Parque Ecológico|b|3345|-23290|-47658|831
+Jardim Seresta|b|3263|-22284|-43918|790
+Jardim Guanabara|b|3182|-22552|-44110|567
+Jardim Licce|b|4120|-23384|-51919|415
+Jardim Gramado|b|3870|-23409|-47828|632
+Jardim II|b|5259|-13806|-56077|800
+Jardim América|b|4730|-28642|-53590|821
+Jardim Caparroz|b|3393|-21120|-48961|646
+Jardim Vitória|b|3162|-19013|-40547|994
+Jardim Primavera|b|5184|-9916|-56087|803
+Jardim São Francisco|b|3609|-21458|-46995|776
+Jardim América|b|1|-9898|-63051|656
+Jardim Paraíso|b|2804|-18584|-46506|561
+Jardim do Salso|b|5079|-29787|-57052|632
+Jardim Regina|b|3532|-24105|-49337|891
+Jardim União|b|5201|-16103|-57680|694
+Jardim Toscano|b|5080|-28519|-50948|776
+Jardim Juliana|b|5310|-12747|-56508|1265
+Jardim Bela Vista|b|3230|-22509|-44012|1080
+Jardim Celina|b|4451|-27776|-50307|547
+Jardim Marajá|b|3335|-20935|-48495|721
+Jardim Marcante|b|4010|-25733|-53075|855
+Jardim Paraíso IV|b|5155|-23055|-54216|819
+Jardim Lavínia|b|3609|-21477|-47007|734
+Jardim dos Ipês|b|5135|-23791|-54287|1371
+Jardim Boa Vista|b|3125|-20642|-40481|576
+Jardim Europa|b|1|-9891|-63036|622
+Jardim Maia|b|3972|-24053|-52373|631
+Jardim do Bosque|b|3393|-21127|-48964|602
+Jardim Colibri|b|3434|-23618|-46860|458
+Jardim Oreana|b|3345|-23288|-47673|747
+Jardim Carolina|b|5250|-14728|-56335|1217
+Jardim do Cedro|b|2160|-12289|-40496|975
+Jardim dos Ipês|b|3434|-23638|-46904|453
+Jardim Oliveiras|b|5184|-9909|-56092|743
+Jardim Cascata|b|3260|-22428|-42978|514
+Jardim Europa|b|3870|-23341|-47868|572
+Jardim Poxoréu|b|5280|-15828|-54392|1000
+Jardim Perimetral|b|5184|-9871|-56071|727
+Jardim Renascer|b|5184|-9907|-56075|724
+Jardim Farias|b|1330|-7286|-35604|1117
+Jardim São Paulo|b|3870|-23346|-47843|561
+Jardim Rio Claro|b|5291|-13451|-56709|1215
+Jardim Novo Horizonte|b|5291|-13449|-56727|1198
+Jardim Claudina|b|3532|-24115|-49327|798
+Jardim Fabiana|b|3056|-21727|-45266|654
+Jardim Morro Azul|b|3609|-21471|-47011|673
+Jardim Paraná|b|5250|-14727|-56341|1119
+Jardim Residencial Iporanga|b|3789|-22455|-47549|978
+Jardim Juliana|b|4452|-28443|-48806|780
+Jardim Higienópolis|b|4120|-23448|-51946|350
+Vila Jardim Aeroporto|b|5140|-23693|-54564|1161
+Jardim das Primaveras|b|2287|-19615|-46926|543
+Jardim Tropical|b|5262|-14658|-52362|919
+Jardim São Fernando|b|3335|-20917|-48502|626
+Jardim Brilhante|b|5280|-15813|-54400|919
+Jardim Buhler|b|4823|-29609|-51183|944
+Jardim Recanto da Fonte|b|3434|-23643|-46854|405
+Jardim Dona Angelina|b|3263|-22249|-43696|637
+Jardim Primavera II|b|5259|-13846|-56093|654
+Jardim Planalto|b|3056|-21695|-45244|611
+Jardim Primavera|b|4459|-27162|-49533|1116
+Jardim Talarico|b|3335|-20936|-48488|609
+Jardim Novo Horizonte|b|3870|-23396|-47849|509
+Jardim Estados Unidos|b|2630|-18979|-49492|544
+Jardim Tropical|b|14|-10718|-62253|775
+Jardim Moreschi|b|3393|-21134|-48955|518
+Jardim Ternura|b|3870|-23336|-47850|500
+Jardim Dona Marta / Jardim Neuza Maria|b|3352|-22888|-48505|470
+Jardim Suíça|b|3266|-22534|-44136|371
+Jardim Mato Grosso|b|5215|-13658|-59782|959
+Jardim Natal|b|826|-7079|-41413|553
+Jardim Mônaco|b|3936|-24417|-53511|733
+Jardim Planalto|b|4611|-29808|-55812|582
+Jardim Belém|b|3393|-21137|-48984|490
+Jardim Independência|b|3234|-22406|-44254|1030
+Jardim das Palmeiras|b|5229|-9938|-54913|779
+Jardim Europa|b|4991|-30355|-54316|618
+Jardim das Camélias|b|4451|-27770|-50330|424
+Jardim Primavera|b|3166|-20123|-40302|276
+Jardim Esperança|b|3056|-21712|-45241|559
+Jardim Estoril|b|3335|-20961|-48483|559
+Jardim Independência|b|4290|-24716|-53705|432
+Jardim Aeroporto|b|5197|-15060|-57185|781
+Jardim das Perdizes|b|3870|-23340|-47863|461
+Jardim São Pedro Horigome|b|3532|-24113|-49315|662
+Jardim Tarumã|b|5155|-23054|-54209|624
+Jardim do Sonho|b|3335|-20939|-48483|538
+Jardim Casa Nova|b|5291|-13461|-56719|977
+Jardim JB|b|2398|-18993|-46301|749
+Jardim Comodoro|b|3532|-24113|-49318|646
+Jardim Primavera|b|117|-2632|-60947|915
+Jardim Europa|b|3260|-22413|-42974|399
+Jardim Primavera|b|3609|-21470|-47024|552
+Jardim do Lago|b|3393|-21136|-48988|451
+Jardim Progresso|b|3870|-23355|-47864|436
+Jardim Tarumã|b|4601|-26878|-52428|585
+Jardim Paraíso|b|3056|-21724|-45261|515
+Jardim Aeroporto|b|5309|-14642|-57459|443
+Jardim Araguaia|b|5229|-9956|-54892|702
+Jardim Arco-Íris|b|5291|-13464|-56719|908
+Jardim Glória|b|5250|-14713|-56331|868
+Jardim Botânico|b|3560|-23168|-46902|264
+Jardim São Paulo|b|4|-13201|-60819|841
+Jardim Jamila|b|2630|-18993|-49481|438
+Jardim Redentor|b|3182|-22562|-44112|363
+Jardim Santa Rosa|b|3870|-23367|-47849|407
+Jardim Floresta|b|308|-10|-51166|419
+Jardim Paulista|b|3870|-23337|-47838|406
+Jardim Floresta|b|2804|-18581|-46506|366
+Jardim Parenti II|b|3535|-23105|-48607|778
+Jardim Três Marias|b|3335|-20961|-48490|473
+Jardim Fortunato Minghini|b|3870|-23360|-47876|395
+Jardim Alto Sol|b|2433|-19931|-48385|655
+Jardim Ipanema|b|3393|-21131|-48990|406
+Jardim Brasília II|b|3237|-22479|-44456|386
+Jardim São João I|b|5260|-14774|-57287|818
+Jardim Alvorada|b|3352|-22877|-48419|360
+Jardim Sheila / Itaipu|b|3936|-24415|-53507|581
+Jardim Panorâmico|b|4209|-25776|-53540|728
+Jardim Real|b|3346|-23143|-46467|696
+Jardim das Hortênsias|b|4526|-27188|-49815|995
+Jardim das Américas|b|4168|-26230|-52681|414
+Jardim|b|898|-5505|-38262|815
+Jardim das Flores|b|1|-9931|-63033|399
+Jardim Canadá|b|3335|-20933|-48508|448
+Jardim Alpino|b|3393|-21162|-48977|380
+Jardim Europa|b|4377|-27080|-52595|277
+Jardim Sanderson|b|3335|-20945|-48498|437
+Jardim Oasis I|b|5155|-23075|-54196|497
+Jardim Bela Vista|b|3532|-24107|-49318|518
+Jardim Itália|b|3352|-22857|-48455|337
+Jardim Primavera|b|3870|-23359|-47837|356
+Jardim Passamani|b|3162|-18999|-40529|567
+Jardim Afonso Celso|b|935|-6595|-39068|652
+Jardim Polastri|b|3234|-22413|-44265|766
+Jardim Conforto|b|3346|-23140|-46471|643
+Jardim Dona Nicota De Barros|b|3352|-22882|-48438|330
+Jardim Arizona|b|4442|-28987|-49769|828
+Jardim do Alto|b|4823|-29599|-51154|628
+Jardim São João|b|3870|-23364|-47886|340
+Jardim das Fontes|b|4683|-29327|-50782|462
+Jardim São Luiz|b|3609|-21470|-46992|413
+Jardim Santa Adélia|b|3345|-23299|-47633|424
+Jardim|b|4386|-26895|-53182|776
+Jardim das Flores|b|4585|-27002|-51423|816
+Jardim Primavera|b|182|-2250|-49513|315
+Jardim Bella Vista|b|4788|-29375|-50862|475
+Jardim Itália|b|4471|-28832|-49641|881
+Jardim Parenti|b|3535|-23102|-48609|606
+Jardim Eldorado|b|3056|-21686|-45261|370
+Jardim América|b|1060|-4940|-40528|549
+Jardim Nossa Senhora Aparecida|b|3335|-20950|-48489|369
+Jardim Alvorada|b|2433|-19927|-48383|507
+Jardim Oliveira|b|5262|-14665|-52361|534
+Jardim Diva|b|3532|-24122|-49344|440
+Jardim Itatiaia|b|3434|-23665|-46895|236
+Jardim Esplanada|b|3335|-20939|-48492|357
+Jardim Vitória|b|5234|-11013|-55238|921
+Jardim Paraguai|b|4902|-28309|-53519|430
+Jardim das Flores|b|5108|-22156|-53770|691
+Jardim Flamboyant|b|5184|-9862|-56067|375
+Jardim Tatuí|b|3870|-23358|-47877|288
+Jardim das Acácias|b|3335|-20942|-48462|337
+Jardim Esperança|b|3393|-21130|-48948|290
+Jardim Bela Vista|b|2287|-19587|-46927|289
+Jardim Vitória Régia|b|85|-2977|-57591|474
+Jardim Palmas|b|3346|-23128|-46473|502
+Jardim Brasília|b|3989|-26413|-52375|576
+Jardim Sinhá|b|3532|-24104|-49330|388
+Jardim das Oliveiras|b|4589|-28924|-49671|580
+Jardim Ferreira|b|3434|-23631|-46836|206
+Jardim das Américas|b|46|-11774|-63030|588
+Jardim Solares|b|3202|-22830|-42238|435
+Jardim Júlia Caparroz|b|3393|-21111|-48960|265
+Jardim Juliana|b|2449|-21193|-45433|644
+Jardim São Sebastião|b|3335|-20958|-48482|301
+Jardim Pedra Branca|b|3535|-23112|-48615|487
+Jardim Flamboyant|b|3345|-23283|-47654|319
+Jardim Nações Unidas|b|3393|-21153|-48965|256
+Jardim das Hotências|b|3056|-21677|-45266|294
+Jardim João Monteiro / Bouganville|b|5508|-17319|-48283|391
+Jardim União|b|4051|-25121|-53020|697
+Jardim Brand|b|4433|-26250|-50798|580
+Jardim São Luiz|b|3870|-23362|-47873|237
+Jardim Bequinha|b|3532|-24116|-49315|343
+Jardim Itália|b|4161|-24293|-53839|357
+Jardim|b|4760|-28734|-52841|483
+Jardim São João|b|3335|-20940|-48480|273
+Jardim Popular|b|5280|-15818|-54403|400
+Jardim das Hortências|b|4401|-27028|-50930|360
+Cidade Jardim|b|3115|-19509|-40638|224
+Jardim Regiane|b|3532|-24118|-49347|324
+Jardim Oriental|b|3393|-21165|-48935|230
+Jardim Santa Helena|b|3393|-21149|-48963|227
+Jardim Novo Granito|b|1534|-7715|-39617|587
+Jardim Alice|b|3182|-22554|-44142|189
+Jardim das Palmeiras|b|4378|-28622|-49340|421
+Jardim Monte Verde II|b|3056|-21717|-45276|251
+Jardim Alvorada|b|4550|-27087|-53009|503
+Jardim das Palmeiras|b|5135|-23787|-54292|482
+Jardim Nossa Senhora Lourdes|b|3263|-22250|-43704|249
+Jardim Casagrande|b|3936|-24394|-53504|306
+Jardim Olinda|b|5291|-13463|-56717|428
+Jardim das Grevílias|b|5135|-23786|-54281|456
+Jardim Nova Era|b|5155|-23052|-54192|266
+Jardim Floresta|b|4185|-25721|-53759|417
+Jardim Petrópolis|b|189|-8263|-49280|276
+Jardim Primavera|b|4229|-25791|-53307|405
+Jardim Maranata|b|5229|-9938|-54925|319
+Jardim Canaã|b|5194|-14467|-56850|446
+Jardim Alvorada|b|5155|-23052|-54209|253
+Jardim dos Coqueiros II|b|3393|-21184|-49005|187
+Jardim Primavera|b|3393|-21156|-48981|185
+Jardim Novo Horizonte|b|5280|-15821|-54406|317
+Jardim Tropical|b|5280|-15825|-54410|317
+Jardim Itamarati II|b|5260|-14789|-57278|373
+Jardim dos Coqueiros|b|3393|-21169|-49001|183
+Jardim Bela Vista|b|4378|-28603|-49331|349
+Jardim Anchieta|b|3519|-24169|-46874|179
+Jardim Sabá|b|3870|-23360|-47882|173
+Jardim União|b|5211|-11501|-54883|437
+Jardim das Oliveiras|b|3162|-19005|-40535|274
+Jardim Paulistana|b|821|-8127|-41137|320
+Jardim Vale Encantado|b|5155|-23062|-54215|229
+Jardim Novo Horizonte|b|5260|-14781|-57284|348
+Jardim Novo Horizonte|b|5229|-9948|-54902|274
+Jardim Júlia|b|3335|-20932|-48498|197
+Jardim Alvorada|b|2160|-12281|-40492|276
+Jardim das Garças|b|3870|-23342|-47860|164
+Jardim|b|4804|-28618|-52514|566
+Jardim dos Lagos|b|4229|-25782|-53304|318
+Jardim Universitário|b|2577|-19473|-46551|279
+Jardim São João II|b|5260|-14775|-57289|313
+Jardim Guaranorte|b|5229|-9956|-54903|248
+Jardim União|b|5155|-23055|-54190|200
+Jardim Carolina|b|3936|-24407|-53506|216
+Jardim D' Monet|b|4120|-23358|-52014|91
+Jardim Tropical|b|3237|-22463|-44445|136
+Jardim Primavera|b|4526|-27199|-49789|366
+Jardim América|b|4471|-28828|-49624|378
+Jardim Tropical|b|5184|-9901|-56093|175
+Jardim Tókio|b|3870|-23333|-47850|134
+Jardim Cidade Alta|b|4870|-29155|-51864|409
+Jardim da Torre|b|3393|-21108|-48954|131
+Jardim Cidade Serrana|b|3535|-23099|-48612|246
+Jardim Tropical|b|3936|-24410|-53541|192
+Jardim Elisa|b|3434|-23650|-46834|96
+Jardim das Américas|b|5280|-15828|-54400|207
+Jardim Paraíso|b|4779|-27375|-53413|174
+Jardim das Flores|b|5286|-16485|-52692|413
+Jardim dos Eucaliptos|b|5140|-23662|-54561|234
+Jardim Bela Vista|b|5291|-13444|-56714|225
+Jardim d'Itália|b|3789|-22461|-47528|180
+Jardim Residencial Butiá|b|4786|-28024|-54358|198
+Jardim Nova Anhembi|b|3292|-22793|-48130|276
+Jardim Universidade|b|3936|-24411|-53535|139
+Jardim Guaripocaba|b|3801|-23771|-46434|47
+Jardim Alvorada|b|3393|-21137|-49011|91
+Jardim Shangri-lá|b|5260|-14780|-57289|181
+Jardim da Serra|b|4606|-31864|-54165|288
+Jardim Shangri-lá|b|3393|-21136|-49003|82
+Jardim Mariana|b|4683|-29347|-50783|101
+Jardim|b|4473|-26779|-53055|239
+Jardim Itália|b|4461|-27137|-51478|201
+Jardim das Araucárias|b|4401|-27034|-50921|107
+Jardim Castanheira|b|5260|-14777|-57287|139
+Jardim do Lago|b|3060|-18608|-48697|116
+Jardim das Paineiras|b|5072|-29069|-53851|126
+Jardim Nova Pirambóia|b|3292|-22937|-48165|192
+Jardim Das Oliveiras|b|20|-11908|-61768|172
+Jardim Harmonia|b|3677|-22775|-47210|65
+Jardim do Éden|b|5058|-30068|-50168|79
+Jardim Valparaíso|b|3345|-23283|-47701|73
+Jardim das Nações|b|5190|-9564|-57386|148
+Jardim Clélia|b|3393|-21151|-48988|54
+Jardim Palmeiras|b|3230|-22523|-44012|91
+Jardim Bandeirantes|b|3292|-22785|-48129|147
+Jardim São Lourenço|b|5229|-9960|-54904|79
+Jardim Cândido|b|5280|-15828|-54406|84
+Cidade Jardim Mansões|b|2842|-17363|-44912|62
+Jardim Itália|b|4351|-26733|-52385|175
+Jardim Cruzeiro|b|3292|-22788|-48133|134
+Jardim dos Ipês|b|5286|-16489|-52698|168
+Jardim Ouro Verde|b|5108|-22165|-53777|85
+Jardim Soletti|b|5260|-14779|-57288|75
+Jardim Brasil|b|5230|-16349|-53775|88
+Jardim dos Pinhais|b|3230|-22516|-44014|59
+Jardim Cristiane|b|4474|-27099|-53400|73
+Jardim Botânico|r|5569|-15884|-47815
+Jardim dos Estados|b|5108|-22158|-53779|55
+Jardim Aeroporto|b|2433|-19925|-48368|30
+Jardim Paulista|d|3829|-23562|-46657
+Jardim Helena|d|3829|-23479|-46420
+Jardim São Luís|d|3829|-23668|-46728
+Jardim Ângela|d|3829|-23692|-46775
+Jardim Presidente Dutra|d|3479|-23452|-46440
+Jardim Monte Sião e Sinai|b|4120|-23377|-51975
+Jardim Belval|d|3331|-23513|-46899
+Jardim Silveira|d|3331|-23536|-46886
+Jardim Ingá|d|5457|-16149|-47948
+Jardim Jacira|d|3521|-23750|-46794
+Jardim Santa Luzia|d|3753|-23693|-46392
+Jardim|d|1023|-3496|-39022
+Jardimirim|d|986|-7589|-39200
+Jardim Paredão|d|3917|-23952|-53948
+Jardim Alegre|d|5001|-27801|-51584
+Novo Jardim|d|4083|-23661|-50199
+Jardim dos Eucaliptos|p|3829|-23913|-46765
+Jardim II|p|5569|-16016|-47381
+Jardim Borba Gato - Ilha do Bororé|n|3829|-23767|-46662
+Jardim Casa Grande|n|3829|-23783|-46722
+Jardim Herplin|n|3829|-23796|-46714
+Jardim Manacá da Serra|n|3829|-23796|-46708
+Jardim Marilda|n|3829|-23798|-46688
+Jardim Novo Parelheiros|n|3829|-23855|-46694
+Jardim Paraíso|n|3829|-23796|-46712
+Jardim Recanto do Sol - Ilha do Bororé|n|3829|-23808|-46641
+Jardim Represa|n|3829|-23867|-46664
+Jardim Santa Terezinha|n|3829|-23852|-46696
+Jardim Silveira|n|3829|-23850|-46712
+Jardim Vera Cruz|n|3829|-23867|-46642
+Jardim das Fontes|n|3829|-23865|-46754
+Jardim das Oliveiras|n|3829|-23852|-46697
+Jardim das Palmeiras|n|3829|-23754|-46755
+Condomínio Jardim Oriente|n|5569|-15752|-47658
+Jardim Novo|p|2214|-17370|-39799
+Jardim do Ouro|p|208|-6255|-55768
+Jardim de Laje|p|1620|-8011|-35182
+Vila Jardim Bela Vista|p|450|-4829|-47270
+Jardim Penedo|p|995|-3955|-38741
+Vila Jardim|p|1477|-7540|-40505
+Jardim Campina Grande|n|3375|-22957|-47217
+Jardim Monte Belo|n|3375|-22760|-46982
+Jardim II|p|1045|-5010|-38044
+Jardim de São José|p|1045|-5016|-38049
+Jardim Inápolis|i|5122|-20483|-54734
+Jardim Europa|n|882|-5154|-42688
+Jardim das Palmeiras|n|882|-5090|-42677
+Jardim Novo Horizonte II|n|3811|-23750|-46622
+Jardim Carandá|n|3848|-23418|-47513
+Jardim Novo Eldorado|n|3848|-23486|-47388
+Jardim Novo Mundo / Terras de São Lucas|n|3848|-23551|-47532
+Residencial Jardim|n|3848|-23434|-47526
+Jardim|p|659|-2860|-42252
+Jardim Mariana I|n|3824|-23214|-45802
+Jardim Mariana II|n|3824|-23216|-45806
+Jardim Santa Cecília I|n|3824|-23223|-45801
+Jardim Santa Cecília II|n|3824|-23228|-45816
+Jardim Santa Fé|n|3824|-23247|-45835
+Jardim Santa Júlia|n|3824|-23239|-45824
+Jardim Santa Luzia|n|3824|-23239|-45834
+Jardim Santo Onofre/Vila Iracema|n|3824|-23248|-45831
+Jardim São Judas Tadeu|n|3824|-23254|-45832
+Jardim São Leopoldo|n|3824|-23243|-45823
+Jardim Torrão de Ouro|n|3824|-23263|-45874
+Jardim do Lago|n|3824|-23242|-45841
+Sítio Jardim|p|977|-3659|-39649
+Jardim|p|1779|-11296|-37773
+Jardim Cascata|q|5341|-16824|-49342
+Jardim Felicidade|n|3823|-20757|-49357
+Jardim Vieira|n|3610|-23455|-46200
+Vila Novo Jardim|p|483|-4032|-46323
+Comunidade Jardim Floresta|p|121|-1879|-60071
+Jardim Olinário|n|3560|-23146|-46861
+Jardim Tarantela|n|3560|-23154|-46809
+Jardim São Domingos|n|4120|-23358|-52012
+Jardim Taquarussu|n|3597|-23629|-46397
+Jardim do Amor|i|934|-3733|-38711
+Jardim Monte Carlo/Recanto Fortuna|n|3452|-20486|-47366
+Jardim Sandra Maria|n|3871|-23035|-45498
+Jardim Dora|n|3851|-23630|-46302
+Jardim Ikeda|n|3851|-23621|-46317
+Jardim Mimosa|n|3851|-23609|-46280
+Jardim Chácara Morro Alto|n|3570|-22707|-47433
+Jardim Vale Verde|n|3570|-22656|-47407
+Jardim Japão|n|3411|-23667|-47076
+Jardim Petrópolis|n|3411|-23651|-46955
+Residencial Jardim Mariana|n|3266|-22518|-44051
+Jardim Brasil|n|3502|-23063|-47137
+Jardim Vila Paradiso|n|3502|-23075|-47241
+Jardim Embaré|n|3813|-21966|-47939
+Jardim Serra Azul|p|3603|-24017|-47184
+Jardim de Baixo|p|950|-4490|-37793
+Jardim de Cima|p|950|-4496|-37790
+Bairro do Jardim|n|3544|-23299|-45893
+Jardim Colônia|n|3544|-23317|-45923
+Jardim Olimpia|n|3544|-23327|-45954
+Jardim Pedramar|n|3544|-23321|-46031
+Jardim Santo Antônio da Boa Vista|n|3544|-23317|-45927
+Jardim Bela Vista|p|1389|-7136|-36050
+Jardim América|n|3285|-22750|-47258
+Jardim Mirandola|n|3285|-22749|-47285
+Jardim Nova Aliança / Condomínio Santa Lúcia|n|3285|-22732|-47250
+Jardim da Balsa II|n|3285|-22701|-47382
+Jardim Flamingo|n|3593|-22253|-49992
+Jardim|p|1063|-3822|-39547
+Jardim Morada do Sol|n|3731|-22075|-51359
+Jardim Vista Bonita|n|3731|-22147|-51354
+Sítio Jardim|p|951|-3671|-40837
+Jardim|p|2618|-22338|-44901
+Jardim|q|1057|-3631|-40259
+Novo Jardim Wenzel|n|3759|-22408|-47603
+Loteamento Jardim Roeder|n|4444|-26606|-49147
+Jardim|p|2205|-10386|-38051
+Jardim Velho|p|898|-5497|-38262
+Vila Jardim Novo|p|898|-5488|-38262
+Condomínio Jardim das Palmeiras|n|3353|-22870|-46531
+Jardim Alvorada|n|3182|-22507|-44177
+Jardim Emicol|n|3539|-23322|-47348
+Jardim Novo Mundo|n|3539|-23394|-47339
+Jardim Regina|n|3694|-22941|-45376
+Jardim Maracanã|n|3314|-23177|-46629
+Jardim Parque Real|n|3314|-23109|-46612
+Jardim São Felipe|n|3314|-23104|-46576
+Jardim|p|964|-4897|-38540
+Jardim Monte Santo|n|3522|-23588|-47981
+Jardim Novo Aeroporto|n|3522|-23588|-47974
+Jardim Renata|n|3521|-23744|-46845
+Jardim das Esmeraldas|n|3521|-23695|-46812
+Jardim|p|1011|-4279|-38991
+Jardim Sinki|n|3454|-23297|-46654
+Jardim Aliança|n|3970|-25424|-49394
+Jardim Guarany|n|3970|-25431|-49405
+Jardim Rondinha|n|3970|-25451|-49474
+Jardim Buru|n|3774|-23139|-47328
+Jardim Santa Marta|n|3774|-23197|-47269
+Jardim Apolo|n|3304|-22332|-47349
+Loteamento Jardim Manacá|n|3304|-22334|-47346
+Jardim do Ivaí|p|4011|-23330|-53332
+Jardim Araújo|n|3907|-23548|-47412
+Jardim dos Estados III|n|4181|-25482|-49066
+Jardim Esplanada|n|3534|-22994|-46810
+Jardim Leonor|n|3534|-22969|-46818
+Jardim Monte Verde|n|3534|-22997|-46803
+Jardim Nova Esperança|n|3534|-23093|-46842
+Jardim dos Lagos|n|3534|-22964|-46891
+Loteamento Jardim Ana Maria|n|3534|-23063|-46845
+Sítio Jardim de Cima|p|1366|-6988|-35463
+Jardim Canadá|n|2763|-20062|-43986
+Bairro Jardim dos Coqueiros|n|3393|-21176|-48999
+Jardim Caçula|n|3753|-23756|-46442
+Jardim Santa Rosa|n|3753|-23687|-46397
+Jardim dos Manacás|n|3677|-22783|-47103
+Cidade Jardim|n|3908|-20400|-49947
+Jardim Palmeiras/Condomínio Terras de Santa Mariana|n|3363|-23104|-45664
+Jardim Panorama|n|3363|-23067|-45718
+Jardim Planalto|n|3368|-23385|-46671
+Jardim San Diego|n|3368|-23367|-46728
+Cidade Jardim|n|3587|-23313|-46587
+Condomínio Jardim Brisa de Atibaia|n|3587|-23229|-46608
+Jardim Augusto Coimbra|n|3587|-23298|-46564
+Jardim Boa Vista|n|3587|-23367|-46599
+Jardim Cinco Lagos de Santa Maria|n|3587|-23312|-46539
+Jardim Gramado de Mairiporã|n|3587|-23293|-46551
+Jardim Lúcia|n|3587|-23269|-46579
+Jardim Maria Fernanda|n|3587|-23274|-46605
+Jardim Mon Chateau|n|3587|-23304|-46498
+Jardim Primavera|n|3587|-23319|-46599
+Jardim Prince|n|3587|-23325|-46609
+Jardim São Gabriel das Jaboticabeiras 1ª Seção|n|3587|-23324|-46616
+Jardim São Gonçalo|n|3587|-23330|-46602
+Jardim da Montanha|n|3587|-23406|-46624
+Jardim Aeroporto|n|3612|-22394|-46916
+Jardim Novo Horizonte|n|3573|-22752|-45090
+Jardim Neópolis|n|1508|-7828|-35246
+Jardim Camargo|n|3832|-23643|-47076
+Jardim Santa Vitória|n|3832|-23578|-47163
+Jardim Laura|n|3376|-23178|-46769
+Jardim Jemima|n|3492|-23650|-47204
+Residencial Jardim dos Metalúrgicos|n|3415|-22573|-44987
+Jardim Serra Dourada|n|5535|-16056|-48139
+Jardim Itália|n|3540|-23153|-47075
+Jardim Vitória|n|3540|-23141|-47087
+Jardim das Angélicas|n|3540|-23136|-47072
+Jardim do Ribeirão I|n|3540|-23166|-47109
+Jardim do Ribeirão II|n|3540|-23163|-47102
+Jardim das Oliveiras|i|5198|-15410|-52845
+Jardim Futurama|n|1946|-12669|-38371
+Jardim Futurama II|n|1946|-12659|-38365
+Jardim da Liberdade|n|281|-2948|-48980
+Jardim Cachoeira|n|3288|-22689|-46740
+Jardim Alvorada|n|3622|-22928|-47264
+Jardim Campos Dourados|n|3622|-22940|-47270
+Jardim Colina I|n|3622|-22920|-47274
+Jardim Colina II|n|3622|-22915|-47277
+Jardim Colorado|n|3622|-22942|-47250
+Jardim Itapoan|n|3622|-22929|-47252
+Jardim Moreira|n|3622|-22935|-47286
+Jardim Nova Alvorada|n|3622|-22933|-47253
+Jardim Panorama|n|3622|-22950|-47288
+Jardim Paulista|n|3622|-22933|-47264
+Jardim Progresso|n|3622|-22964|-47315
+Jardim San Remo|n|3622|-22942|-47272
+Jardim São Domingos|n|3622|-22949|-47261
+Jardim São Gabriel|n|3622|-22950|-47260
+Jardim do Engenho|n|3622|-22949|-47291
+Jardim São Lourenço|n|3338|-23793|-46000
+Residencial Cidade Jardim|n|1770|-11237|-37461
+Jardim São Francisco|n|3644|-22766|-47248
+Jardim Pinheiros|n|3547|-22699|-46958
+Jardim Brasil|n|3744|-24509|-47829
+Jardim Fernanda|n|3744|-24526|-47819
+Jardim Paraná|n|3744|-24521|-47828
+Jardim Paulistano|n|3744|-24530|-47816
+Jardim São Paulo|n|3744|-24519|-47822
+Jardim Virgínia|n|3744|-24525|-47814
+Jardim Vitória|n|3744|-24425|-47871
+Jardim Santa Efigênia|n|3333|-20895|-47562
+Comunidade Jardim do Mulato|p|768|-6111|-42644
+Residencial Jardim Europa|n|10|-10471|-62467
+Residencial Jardim Primavera|n|10|-10462|-62450
+Jardim Vista Alegre|n|3575|-23099|-46997
+Jardim Novo Éden|n|3790|-23338|-46229
+Jardim de Portugal|n|3790|-23303|-46208
+Jardim Cordeiro|n|1675|-9407|-38188
+Jardim Santa Rita de Cássia|n|3386|-22991|-47394
+Residencial Jardim de Liz|n|673|-5042|-42496
+Jardim Vitória|n|2930|-19441|-42530
+Jardim São Lucas|n|3775|-23623|-47571
+Jardim Panorama|n|3684|-22724|-46908
+Jardim São Nilo|n|3684|-22737|-46925
+Jardim Adrianita|n|3457|-22236|-49620
+Jardim Giselle|n|3457|-22234|-49649
+Loteamento Jardim Timboré|n|3653|-20741|-47874
+Jardim Alvorada|n|3507|-23435|-47564
+Jardim Vitória|n|3557|-21041|-49668
+Jardim Planalto|n|3733|-21529|-49843
+Jardim Iguatemi|n|3732|-21855|-51844
+Jardim Horizonte|n|3299|-23527|-47628
+Jardim Alvorada|q|589|-3281|-45181
+Jardim Aeroporto|n|3269|-22082|-46973
+Jardim Balneário Vale do Tietê|n|3325|-22097|-48768
+Jardim Boa Vista|n|3971|-25374|-49358
+Jardim Bom Pastor|n|3971|-25392|-49386
+Jardim Cecília|n|3971|-25381|-49365
+Jardim Pioneiro|n|3971|-25373|-49387
+Jardim Veneza|n|3971|-25376|-49392
+Jardim Viviane|n|3971|-25376|-49399
+Jardim do Salto|n|3842|-22548|-46618
+Jardim Botânico|n|3319|-20894|-49439
+Jardim|q|1999|-11990|-38746
+Jardim Cananeia|n|3693|-23782|-47816
+Jardim Panorama|n|3693|-23768|-47659
+Jardim Vitória|n|3693|-23793|-47743
+Jardim das Palmeiras|n|3563|-23930|-47008
+Jardim Kaburuá|i|210|-6479|-57751
+Jardim San Marino|n|3699|-23065|-46378
+Sítio Jardim|i|1405|-6626|-35083
+Jardim Progresso|i|5106|-20497|-55791
+Jardim Córrego Bonito|n|3803|-22625|-46914
+Residencial Cidade Jardim|n|3803|-22593|-46912
+Jardim Brejo das Almas|n|2540|-16467|-43456
+Jardim|q|1038|-5925|-40839
+Jardim Nova York|n|3392|-20852|-51483
+Jardim Canaã|n|3437|-22476|-47169
+Jardim Bom Jesus|n|3704|-23405|-46978
+Jardim Alvorada|n|3603|-24324|-47567
+Jardim Belo Horizonte|n|3917|-23887|-53894
+Jardim Europa|n|3271|-22448|-46580
+Jardim Itaparica|n|3359|-21049|-50105
+Jardim do Lago|n|3359|-21098|-50121
+Jardim|i|544|-5505|-45552
+Loteamento Jardim Novo|n|26|-9757|-63313
+Jardim Imperatriz|n|4019|-23997|-51297
+Jardim Serrano|n|3825|-23840|-46933
+Jardim Beatriz|n|3696|-22762|-46595
+Jardim Primavera|n|3696|-22744|-46560
+Jardim do Pinhal|n|3696|-22745|-46567
+Jardim dos Prados|n|3696|-22797|-46558
+Chácara Jardim dos Beija Flores|o|5569|-15641|-47696
+Jardim Adelina|n|3476|-23366|-48204
+Jardim Veraneio|n|2545|-20279|-49151
+Jardim de Alá|l|3067|-18838|-48143
+Jardim das Palmeiras|n|3695|-21176|-48926
+Jardim Nelson de Paiva|n|2355|-21921|-46416
+Jardim|q|1572|-8167|-38605
+Jardim Saco do Tingui|q|2205|-10317|-38161
+Loteamento Jardim São Domingos|n|3350|-21659|-49141
+Jardim Cidade Nova|n|2290|-21412|-46149
+Jardim dos Ipês|n|2290|-21294|-46175
+Jardim Nhá Chica|n|2396|-22126|-45085
+Jardim Maria Luiza|n|3529|-22233|-48709
+Jardim Serrinha|n|3939|-25453|-49605
+Jardim Pôr do Sol|n|2623|-22778|-46236
+Jardim Veredas do Rio Pardo|n|3840|-21243|-47491
+Jardim|i|1507|-8273|-38831
+Jardim Pankara|i|1507|-8432|-38734
+Jardim Alves de Souza|n|3427|-22423|-49401
+Jardim Renascer|n|3863|-21479|-46725
+Jardim Nova Floresta|n|4026|-23544|-52051
+Jardim Caju|n|3686|-24296|-47239
+Jardim Maria Luiza (Boa Vista)|n|3985|-25127|-53826
+Jardim Rosa Helena|n|3497|-23213|-46159
+Residencial Jardim Vivendas|n|3632|-20702|-50042
+Jardim Terezinha Rizzi / Guglielmo Rizzi|n|3428|-21233|-47983
+Jardim Novo Horizonte|n|4053|-23379|-53622
+Jardim Meridien|n|3571|-22495|-46634
+Jardim Maranata|n|3882|-22792|-46696
+Jardim Baia Bela|n|3769|-21407|-49530
+Jardim Beira Rio|n|3769|-21362|-49480
+Jardim Itália|n|3769|-21365|-49480
+Jardim das Oliveiras|n|3549|-23251|-45685
+Vila Jardim Monte Carlo|n|4012|-23525|-52201
+Jardim Primavera|n|2301|-21727|-46388
+Jardim Iracema|n|2320|-22329|-44534
+Jardim|n|2831|-21460|-44164
+Jardim das Oliveira e Pontal do Juá|n|2633|-21335|-44636
+Jardim Enseada|n|3783|-22132|-47470
+Jardim Cachoeira|o|3224|-22643|-43451
+Jardim Colina|o|3811|-23802|-46443
+Jardim Europa|o|2743|-16838|-43846
+Jardim Peixoto|o|5338|-16194|-48938
+Jardim Josely|o|3531|-23438|-46279
+Jardim Canadá|o|3452|-20531|-47327
+Jardim dos Eucaliptos|o|3851|-23656|-46289
+Vila Jardim|o|322|-7159|-48236
+Jardim Branca Flor|o|3521|-23680|-46826
+Jardim América|u|5216|-10674|-51417
+Jardim Real|o|2902|-19795|-43774
+Jardim|o|995|-3952|-38736
+Jardim I|o|995|-3952|-38732
+Jardim|o|469|-3972|-44646
+Sítio Jardim|o|1622|-7873|-38351
+Fazenda Jardim I|o|1041|-5345|-39581
+Fazenda Jardim II|o|1041|-5350|-39587
+Fazenda Jardim III|o|1041|-5352|-39586
+Sítio Jardim|o|1508|-7790|-35378
+Jardim|o|940|-5064|-40511
+Jardim|o|931|-4103|-38358
+Jardim I|o|931|-4107|-38354
+Jardim Marajuara|o|931|-4164|-38375
+Jardim Marajuara I|o|931|-4163|-38373
+Jardim Alegre|o|3540|-23124|-47014
+Jardim Elite|o|3706|-21954|-47470
+Jardim|o|1045|-5012|-38051
+Jardim|o|893|-2888|-40089
+Jardim|o|1062|-5928|-40493
+Jardim do Sol|o|3409|-22616|-47194
+Jardim 01|o|2523|-22795|-46297
+Jardim 02|o|2523|-22783|-46289
+Jardim da Luz|o|5472|-17875|-49149
+Condomínio Jardim dos Ipês|o|3721|-21871|-47500
+Jardim Boa Vista II|o|3721|-21876|-47409
+Sítio Jardim|o|1494|-8539|-37146
+Jardim I|o|686|-4285|-42500
+Jardim II|o|686|-4303|-42496
+Sítio Jardim|o|1487|-9205|-36763
+Jardim II|o|1779|-11307|-37766
+Jardim de Dentro|o|1779|-11322|-37773
+Jardim do Meio|o|1023|-3484|-39056
+Jardim|o|2714|-20048|-44418
+Jardim da Onça|o|1614|-8257|-36185
+Jardim|o|917|-4393|-38919
+Bairro Jardim|o|3364|-22653|-45048
+Sítio Jardim|o|1498|-8858|-36560
+Condomínio Jardim das Flores|o|3381|-22929|-50488
+Jardim São Domingos|o|3699|-23045|-46327
+Jardim|o|1840|-14517|-41024
+Sítio Jardim|o|963|-3940|-40872
+Sítio Jardim I|o|963|-3937|-40871
+Jardim das Flores|o|499|-7342|-47452
+Sítio Jardim|o|1256|-6966|-35760
+Jardim Meridien|o|3271|-22492|-46634
+Jardim do Baião|o|1382|-7281|-38086
+Jardim Bela Vista|o|3696|-22817|-46555
+Jardim Santa Cristina|o|3696|-22802|-46558
+Jardim Violeta|o|3696|-22786|-46556
+Jardim|o|2703|-22337|-45307
+Jardim São Lourenço|o|4061|-25012|-50465
+Jardim|o|907|-4487|-39028
+Jardim|o|997|-3236|-40616
+Sítio Jardim|o|1322|-7428|-35807
+Jardim|o|2920|-19447|-43177
+Condomínio Jardim Sereno|o|5487|-16355|-49302
+Jardim|o|762|-6865|-41788
+Sítio Jardim|o|1461|-7746|-35815
+Jardim de cima|o|1366|-6997|-35457
+Sítio Jardim|o|1645|-7753|-35817
+Jardim|o|2651|-21953|-45245
+Jardim Floresta|o|4033|-25761|-52131
+Jardim Maravilha|o|2808|-18486|-42874
+Sítio Jardim|o|1346|-6530|-38170
+Residencial Jardim Arco-Íris|o|3782|-20085|-50977

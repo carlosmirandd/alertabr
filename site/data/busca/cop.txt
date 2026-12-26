@@ -1,0 +1,34 @@
+Copacabana|b|3242|-22971|-43188|128919
+Copacabana|b|2309|-19835|-43988|14650
+Copacabana|b|4451|-27821|-50340|4372
+Copas Verdes|b|4753|-27628|-52241|3101
+Jardim Copacabana|b|3972|-24039|-52397|2079
+Copacabana|b|71|-8149|-70781|2550
+Copacabana|b|2804|-18584|-46535|1393
+Residencial Jardim Copacabana|b|2630|-18986|-49495|1529
+Vila Copacabana|b|2309|-19838|-43986|420
+Vila COPASA|b|2309|-19981|-44006|244
+Nova Copacabana|b|2851|-20426|-42913|632
+Copetti|b|5041|-29423|-53035|958
+Copacabana|b|2851|-20423|-42912|252
+Copixaba|d|2243|-11335|-43133
+Copacabana do Norte|d|4257|-23529|-52381
+Chácaras Copaíba|p|3067|-18955|-48376
+Copacabana|p|653|-4924|-42978
+Vila Copatana|p|107|-2850|-66928
+Copaíba|p|544|-5467|-45494
+Condomínio Sítio Copacabana|n|3298|-21050|-50439
+Nova Copaíba|i|475|-5698|-45542
+Copaíba|i|108|-7303|-64804
+Copaíba Dois|i|108|-7300|-64802
+Copaíba Três|i|108|-7295|-64800
+Sítio Copaoba|n|1688|-9080|-35264
+Vila Copel|n|4213|-25792|-52087
+Copra Nova|a|4312|-26657|-52169
+Copem|o|469|-4251|-44895
+Copesanto|o|3135|-18922|-40116
+Copo Sujo|o|5110|-20203|-51297
+Copa 70|o|1980|-14050|-39368
+Copa Cento e Setenta|o|2242|-13631|-39598
+Copaíba II|o|544|-5424|-45515
+Copa do Moji|o|3053|-22357|-46126

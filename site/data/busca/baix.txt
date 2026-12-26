@@ -1,0 +1,60 @@
+Cidade Baixa|b|4931|-30040|-51223|13014
+Baixa Grande|b|1652|-9734|-36672|4716
+Baixa de Quintas|b|2162|-12964|-38492|1459
+Baixão|b|1652|-9749|-36670|2902
+Baixo Grande|b|3252|-22858|-42058|3006
+Baixa União|b|16|-8773|-63906|1441
+Baixa Grande|b|1588|-8348|-36677|2206
+Baixa da Ema|b|829|-3927|-41720|2827
+Baixa Verde|b|182|-2253|-49502|1311
+Baixada da Itapuca|b|3237|-22473|-44484|1249
+Bairro Baixo|b|1757|-10913|-37037|1493
+Cidade Baixa|b|4663|-30104|-51948|1671
+Cidade Baixa|b|4992|-29953|-51716|1343
+Baixa Verde|b|1511|-8662|-35721|1009
+Baixão|b|760|-2843|-41812|1457
+Baixada|b|4168|-26237|-52672|566
+Baixada Fluminense|b|4593|-28515|-49325|944
+Centro Cidade Baixa|b|4657|-29608|-51940|892
+Baixão dos Paivas|b|673|-5044|-42480|492
+Baixão do São José|b|673|-5050|-42480|482
+Baixinha|b|501|-4851|-43335|313
+Baixada|b|5041|-29406|-53034|718
+Cidade Baixa|b|4643|-30301|-51308|396
+Baixada do Pimenta|b|2762|-19727|-43004|336
+Baixio|b|3519|-24186|-46796|146
+Baixo Amuado|b|4454|-27214|-49742|254
+Baixio Velho|b|915|-7170|-38789|191
+Baixio do Exu|b|1073|-6803|-39306|108
+Cidade Baixa|b|225|-2009|-54071|82
+Baixão|d|2039|-13692|-40093
+Baixio das Palmeiras|d|941|-7253|-39385
+Baixa Grande|d|977|-3664|-39670
+Baixa Fria|d|1048|-3352|-40254
+Baixio da Donana|d|990|-6351|-39682
+Baixa Quente|d|2726|-17316|-42303
+Baixinha|d|2222|-13114|-39605
+Baixa do Palmeira|d|2190|-12741|-39217
+Baixa Verde|d|1002|-5743|-39214
+Baixio Grande|d|898|-5452|-38120
+Baixio|d|944|-5903|-39205
+Baixa Grande|d|987|-7740|-38916
+Baixa Verde|d|2485|-19828|-42634
+Lagoa de Baixo|d|2900|-16289|-42426
+Baixão dos Carlos|p|882|-4966|-42747
+Baixa Grande|p|1590|-8758|-40523
+Baixa do Covão|p|1590|-9204|-40559
+Baixa das Carnaúbas|p|934|-3580|-38828
+Baixio do Popó|p|989|-7182|-39360
+Baixa do Capim 2|p|1652|-9677|-36653
+Baixa da Carnaúba|p|817|-3062|-41777
+Baixão da Cana Brava|p|501|-4674|-43017
+Baixio dos Ferreiras|p|967|-6394|-39434
+Baixio|p|1900|-10395|-40330
+Baixa d'Água|p|476|-3071|-43033
+Baixão dos Júlios|p|476|-2848|-42936
+Baixão dos Paulinos|p|476|-2855|-42954
+Baixa Grande|p|992|-5241|-37948
+Baixa das Antas|p|2153|-10764|-38381
+Baixão do Murici|p|659|-2972|-42264
+Baixio do Boi|p|921|-7507|-39030

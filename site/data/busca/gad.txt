@@ -1,0 +1,46 @@
+Praia do Gado|b|86|-8736|-67385|8031
+Gadelha|d|967|-6415|-39287
+Gado|d|1022|-4136|-38908
+Gados dos Rodrigues|d|1022|-4176|-38854
+Gado Bravo|p|465|-3043|-41886
+Gado Bravo|p|1743|-9964|-36526
+Gado Bravo|p|996|-3140|-40122
+Gado Bravo do Sul|p|1796|-10524|-37291
+Lagoa do Gado|p|489|-5798|-43961
+Gado Bravo|p|1747|-9665|-36467
+Gado|p|1019|-4152|-38902
+Sítio do Gado Brabo 1|q|1613|-8486|-36390
+Sítio do Gado Brabo 2|q|1613|-8480|-36395
+Praia do Gado - A|i|108|-7292|-64833
+Praia do Gado - B|i|108|-7310|-64839
+Praia do Gado - C|i|108|-7310|-64848
+Gado Bravo de Cima|n|1743|-9962|-36543
+Gado Bravo|q|461|-3252|-44562
+Gado Bravo 3|q|461|-3240|-44563
+Fazenda Gado Bravo|q|1958|-10738|-40134
+Lagoa do Gado|q|1893|-11692|-41473
+Gado Velhaco|i|1859|-10677|-38614
+Gado Bravo|q|3090|-16755|-42451
+Gado do Rodrigues|l|1043|-4176|-38849
+Gadelha I|o|967|-6431|-39312
+Sítio Gadelha|o|1289|-6914|-38488
+Gado Bravo|o|2060|-13757|-41927
+Gado Bravo|o|1488|-7760|-35666
+Gado Bravo|o|823|-4319|-41494
+Gado Bravo|o|1763|-10441|-37117
+Fazenda Gado Bravo|o|2151|-13534|-42720
+Gado Bravo|o|829|-4032|-41775
+Gado Bravo|o|723|-3447|-41533
+Gado Bravo I|o|996|-3132|-40126
+Gado Bravo Norte|o|1796|-10443|-37122
+Lagoa do Gado Bravo|o|1684|-10046|-36651
+Gado Bravo|o|2216|-11505|-39011
+Gado Bravo|o|1473|-8427|-36024
+Gado Bravo|o|2146|-12447|-39483
+Gado Bravo|o|2210|-13535|-42715
+Gado Bravo|o|1857|-12392|-44516
+Gado dos Ferros|o|1022|-4153|-38891
+Gado Bravo|o|701|-4106|-41810
+Gado Apartado|o|862|-3718|-41945
+Sítio Gado Bravo|o|1346|-6517|-38160
+Sítio Gado Bravo|o|1290|-6983|-37866

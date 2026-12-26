@@ -1,0 +1,60 @@
+Campo Grande|b|3242|-22892|-43552|352356
+Campo de Santana|b|4005|-25600|-49324|40633
+Campo Comprido|b|4005|-25455|-49331|32395
+Campo Limpo|b|1957|-12212|-38977|43175
+Campo Grande|b|1596|-8031|-34880|31783
+Campo Limpo|b|3531|-23467|-46317|50481
+Jardim Camburí|b|3174|-20257|-40267|48286
+Campina de Icoaraci|b|169|-1294|-48470|23038
+Campestre|b|3801|-23637|-46545|24856
+Camargos|b|2309|-19941|-44017|16119
+Campanário|b|3419|-23670|-46622|29403
+Nova Campo Grande|b|5122|-20471|-54701|20950
+Camaquã|b|4931|-30107|-51239|17935
+Campo Grande|b|3809|-23958|-46339|25569
+Caminho das Árvores|b|2162|-12982|-38459|13612
+Vila Camilópolis|b|3801|-23621|-46528|19228
+Campinho|b|3242|-22885|-43347|8579
+Camobi|b|4970|-29712|-53714|25891
+Campos Elíseos|b|3199|-22719|-43253|16494
+Camorim|b|3242|-22971|-43431|7037
+Sítio do Campo|b|3726|-23992|-46420|18491
+Campinas de Pirajá|b|2162|-12921|-38469|9166
+Caminho de Areia|b|2162|-12931|-38505|8906
+Cambeba|b|949|-3807|-38485|8775
+Campo Alegre|b|3224|-22771|-43593|12910
+Campinas|b|4559|-27594|-48609|17714
+Campina do Barreto|b|1596|-8017|-34882|8757
+Campina da Barra|b|3933|-25623|-49372|19071
+Campo Novo|b|4931|-30138|-51199|8743
+Campos do Iguaçu|b|4030|-25526|-54556|14790
+Campestre|b|3700|-22769|-47663|12353
+São Camilo|b|3560|-23176|-46865|11818
+Campina do Siqueira|b|4005|-25440|-49309|6887
+Campina|b|5004|-29749|-51160|13409
+Campo Pequeno|b|3990|-25366|-49204|12693
+Campo Grande|b|3113|-20341|-40386|10735
+Campinhos|b|2239|-14887|-40903|9516
+Campo Alegre|b|989|-7252|-39289|10147
+Campestre|b|5004|-29777|-51100|11186
+Campeche Sul|b|4398|-27698|-48498|7572
+Campeche Central|b|4398|-27675|-48503|7248
+Campina|b|169|-1453|-48498|5111
+Campeche Leste|b|4398|-27688|-48491|6063
+Campestre|b|882|-5068|-42755|5107
+Camboinhas|b|3222|-22957|-43055|6137
+Cambará|b|138|2812|-60732|6066
+Centro de Campina Grande|b|1293|-7220|-35883|6175
+Campo dos Velhos|b|1057|-3679|-40356|7256
+Campeche Norte|b|4398|-27676|-48485|5082
+Campo dos Afonsos|b|3242|-22878|-43383|2106
+Campo Belo|b|3175|-22984|-44300|7141
+Camboatã|b|239|-3011|-47344|8152
+Campos Elíseos|b|2315|-19980|-44143|5102
+Campo D'Água Verde|b|4369|-26177|-50373|10347
+Campo do Gado Novo|b|1957|-12221|-39001|4354
+Jardim Novo Campo Limpo|b|3434|-23662|-46802|5669
+Campo Alegre|b|2309|-19831|-43947|2469
+Campo Redondo|b|3252|-22830|-42068|7201
+Campo da Venda|b|3531|-23470|-46342|4596
+Campo verde|b|3113|-20292|-40403|4577

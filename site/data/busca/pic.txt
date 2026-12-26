@@ -1,0 +1,138 @@
+Picanço|b|3479|-23444|-46546|53313
+Pici|b|949|-3748|-38575|38377
+Piçarreira|b|882|-5061|-42764|6887
+Picadas do Sul|b|4559|-27609|-48646|4113
+Piçarra|b|882|-5095|-42798|2497
+Pico do Amor|b|5219|-15612|-56079|2558
+Picos|b|978|-3512|-39567|3105
+Piçarreira|b|308|-39|-51189|2914
+Piçarreira|b|281|-2928|-48947|3126
+Piçarreira|b|633|-2550|-44109|1719
+Picada|b|4746|-30005|-51266|1255
+Piçarra|b|743|-6208|-42133|982
+Picos|b|3203|-22757|-42801|330
+Picada|b|994|-3899|-38627|215
+Picada|b|4643|-30286|-51303|603
+Picinguaba|b|3888|-23379|-44831|267
+Picada Francesa|b|5047|-29623|-50792|164
+Picadinha|d|5134|-22134|-55140
+Picada São Jacob|d|5024|-29559|-51002
+Piçarrão|d|2198|-9689|-41140
+Picos|d|1299|-6321|-37641
+Pic Sagarana|d|2293|-16166|-46177
+Sítio Pica Pau|p|3067|-18887|-48446
+Picadinha|p|958|-4202|-40759
+Piçarreira|p|1005|-5817|-39600
+Vila Piçarreira|p|254|-3920|-54824
+Picos|p|2027|-10631|-39904
+Pico Estreito|p|1089|-4966|-37594
+Picada|p|461|-3216|-44601
+Picada|p|2100|-10788|-39409
+Picos|p|620|-3224|-43679
+Piçarra|p|1848|-11807|-38265
+Picada Nova|p|916|-2922|-41110
+Piçarreira|p|1813|-11341|-37613
+Piçarra|p|792|-3685|-42598
+Vila Picada|p|5278|-16218|-59132
+Piçarreira - Santa Luzia|p|242|-1185|-47293
+Piçarra|p|701|-4090|-41563
+da Fazenda Picinguaba|q|3888|-23345|-44839
+Picarra Dois|i|475|-5694|-45295
+Pica Pau|q|2196|-10439|-40100
+Piçarreira|p|1766|-10296|-36878
+Picarreira|i|533|-5579|-45719
+Piçarra Vermelha|i|533|-5881|-45888
+Piçarra|p|775|-5073|-41682
+Fazenda Picos|q|2642|-15374|-44947
+Picos|q|2642|-15380|-44948
+Picos 2|q|2642|-15357|-44975
+Picos 1|q|541|-3314|-44434
+Picos 2|q|541|-3305|-44420
+Piçarreira|p|1819|-10297|-36880
+Picada|q|5005|-31127|-52206
+Piçarra Preta|i|483|-3629|-45503
+Picada das Vassouras|q|4664|-30257|-53370
+Picada da Vassouras / Quebra Canga|q|4664|-30293|-53417
+Picarreira|q|589|-3278|-45178
+Nova Piçarreira|i|466|-5300|-46198
+Picadinha|q|5142|-22158|-54944
+Picos|q|861|-8291|-42057
+Picos Tomada|q|861|-8290|-42034
+Piçarra|q|643|-2885|-44917
+Piçarra|q|636|-4408|-44499
+Picadas|q|494|-3469|-45076
+Picadas|q|1126|-5531|-36805
+Fazenda Picos|q|2331|-15323|-44759
+Picadas|q|493|-2864|-44744
+Fazenda Picada|q|2112|-12042|-38611
+Picadas|q|2112|-12015|-38628
+PIC Grande Rio|a|3256|-22769|-43652
+Picada|q|2788|-15167|-43306
+Picada Schneider|n|4937|-29519|-51148
+Picos 1|o|1590|-9262|-40330
+Picos 2|o|1590|-9248|-40325
+Picada (Vitória)|a|969|-4824|-40650
+Piçarreira|o|1784|-10965|-37531
+Fazenda Picadão|o|3815|-22076|-46838
+Pico|o|3069|-16336|-46841
+Picada Verão|o|5024|-29570|-51036
+Picada Nova|o|5085|-29639|-52033
+Picada|o|922|-2913|-40648
+Piçarreira|o|490|-4288|-46448
+Condomínio Pica Pau|o|2322|-19762|-45230
+Lagoa da Picada|o|1852|-11112|-39015
+Picada|o|899|-3071|-39638
+Picada I|o|899|-3071|-39645
+Picada II|o|899|-3071|-39636
+Piçarreira I|o|1005|-5819|-39598
+Piçarreira|o|1781|-11180|-37227
+Picos|o|1762|-9667|-37888
+Piçarreira|o|1013|-4605|-40583
+Piçarras|o|4505|-26800|-48718
+Picarreira|o|467|-3501|-44754
+Picos|o|467|-3518|-44658
+Picadão|o|4890|-29803|-51239
+Picada Escura|o|4680|-29742|-52817
+Pico Branco|l|1083|-6185|-37925
+Picada|o|2453|-18436|-44611
+Picada 48 Alta|o|4823|-29576|-51144
+Picada Feijão|o|4823|-29543|-51152
+Lagoa da Picada|o|2110|-11362|-38387
+Picada Arroio do Meio|o|4626|-29358|-51987
+Pica Pau|o|2209|-14198|-41385
+Picos|o|721|-5372|-41381
+Picada dos Andrades|o|1430|-7085|-38550
+Picada dos Ferreiras|o|1430|-7045|-38404
+Povoado Picos|o|572|-3221|-43681
+Bairro do Pica Pau|o|3467|-24170|-48607
+Picadão|o|136|3558|-61913
+Sítio Picada|o|1030|-6064|-38510
+Pico Agudo|o|3771|-23559|-45745
+Picuzinho|o|2617|-22309|-44847
+Pica Pau|o|1791|-10046|-37692
+Pica Pica|o|1850|-14182|-41388
+Picada|o|953|-4093|-40800
+Picadão|o|4483|-28700|-49476
+Picada Grande|o|4740|-30713|-52001
+Piçarreira|o|969|-4813|-40822
+Piçarreira I|o|969|-4817|-40820
+Pica-Pau|o|1788|-10711|-37317
+Picos|o|1540|-7777|-37361
+Piçarra|o|764|-7359|-41527
+Piçarra II|o|792|-3684|-42589
+Picada da Cruz|o|4706|-30580|-51733
+Sítio Picadas|o|1461|-7645|-35696
+Sítio Pica-Pau / Lagoa dos Anjos|o|3757|-21587|-47886
+Picado do Bezerro|o|2172|-12023|-38835
+Picada|o|5459|-14460|-46142
+Picadas|o|1324|-7642|-35720
+Pico do Boné|o|2283|-20661|-42450
+Picadas|o|1968|-14634|-42015
+Picotes|o|1436|-7002|-37135
+Picada|o|1426|-6883|-38168
+Picarreira|o|1601|-7904|-35623
+Sítio Picadas|o|955|-6875|-39194
+Picada Café|o|4944|-28744|-53142
+Picadinha|o|2656|-17635|-44082
+Comunidade do Piche|o|2987|-18293|-41327
+Picada Felipe Essig|o|5059|-29295|-52096

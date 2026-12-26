@@ -1,0 +1,37 @@
+Humaitá|b|3242|-22955|-43201|13044
+Humaitá|b|4931|-29982|-51187|12744
+Humaitá|b|3836|-23945|-46452|11687
+Vila Humaitá|b|3801|-23674|-46504|6921
+Hugo Lange|b|4005|-25418|-49245|4177
+Nova Humaitá|b|99|-7503|-63036|7421
+Humaitá de Cima|b|4587|-28466|-49028|4423
+Humaitá|b|4648|-29161|-51516|3821
+Humaitá|b|4587|-28472|-49008|2820
+Hugo Piauilino|b|697|-9060|-44373|2795
+Parque Humaitá|b|5058|-30016|-50168|937
+Vila Huda Rocha|b|3237|-22472|-44470|130
+Humildes|d|1957|-12358|-38867
+Humaitá de Minas|d|2663|-21770|-43490
+Humaitá|p|882|-5171|-42710
+Chácara Santo Humberto|n|3829|-23833|-46759
+Vila Humaitá|p|226|-947|-49451
+Humaitá|p|2160|-12332|-40722
+Vila Humaitá|p|245|-948|-49452
+Conjunto Residencial Humaitá|n|3836|-23950|-46457
+Hubim Tuba|i|93|-4029|-63360
+Hüpdah Cachoeira Comprida|i|125|264|-70017
+Hu U Hi|i|5202|-14385|-53444
+Humaitá|a|3139|-19508|-40355
+Humaitá de Baixo|q|600|-3024|-44121
+Humaitá de Cima|q|600|-3042|-44125
+Humaitá|q|600|-3042|-44125
+Humaitá|a|978|-3151|-39497
+Humaitá|o|2663|-21755|-43511
+Humaita Vila Pia|a|73|-9889|-67443
+Hugo Heredia|a|1816|-10780|-36974
+Sítio Humaitá|o|966|-6422|-38893
+Hungria|o|3397|-23204|-47742
+Fazenda Humaitá|o|1704|-9063|-35661
+Fazenda Humaitá|o|1869|-15929|-39129
+Sítio Humaitá|o|1274|-6492|-37962
+Sítio Humaitá 1|o|1274|-6484|-37967

@@ -1,0 +1,19 @@
+Anchieta|b|3242|-22824|-43400|52569
+Parque Anchieta|b|3242|-22836|-43415|21552
+Anchieta|b|2309|-19950|-43927|11588
+Anchieta|b|3811|-23677|-46561|15975
+Ancuri|b|949|-3864|-38506|7559
+Jardim Anchieta|b|3416|-23878|-46416|5911
+Anchieta|b|4931|-29985|-51168|791
+Cidade Anchieta|b|3519|-24175|-46786|1826
+Ancuri|b|976|-3873|-38537|1569
+Anchieta|b|4168|-26225|-52686|603
+Anchieta|b|4418|-27069|-49492|749
+Jardim Anchieta|b|3519|-24169|-46874|179
+Ancorado|d|2899
+Chácaras Ancona|n|3288|-22679|-46777
+Ancorado de Baixo|p|2899|-21010|-42548
+Anchieta|i|5304|-12804|-58397
+Ancelmo|o|2027|-10865|-39643
+Ancoral|o|1988|-13853|-39073
+Ancorado de Cima|o|2899|-20997|-42554

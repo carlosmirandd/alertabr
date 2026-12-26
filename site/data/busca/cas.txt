@@ -1,0 +1,421 @@
+Cascadura|b|3242|-22885|-43330|26895
+Castelo Branco|b|2162|-12904|-38432|29534
+Dos Casa|b|3811|-23735|-46572|41519
+Castelo|b|2309|-19882|-43999|28551
+Casa Amarela|b|1596|-8026|-34917|32450
+Casa Grande|b|3419|-23705|-46597|37185
+Castanheira|b|169|-1407|-48432|19891
+Cascavel Velho|b|3980|-24976|-53419|18282
+Cassange|b|2162|-12879|-38380|8183
+Casa Caiada|b|1575|-7985|-34839|15946
+Cascata|b|4931|-30093|-51173|9234
+Castanheira|b|16|-8799|-63869|12224
+Castelo Branco|b|1337|-7135|-34845|9923
+Casa Branca|b|2309|-19900|-43887|5537
+CASEB|b|1957|-12242|-38944|8581
+Casa Forte|b|1596|-8034|-34919|6307
+Casa de Pedra|b|3266|-22542|-44071|10943
+Castanheira|b|2309|-19996|-44031|5022
+Castelo|b|3809|-23946|-46380|8810
+Castelo Branco|b|3113|-20373|-40374|8352
+Jardim Casqueiro|b|3416|-23930|-46404|10825
+Vila Casoni|b|4102|-23301|-51150|5989
+Morro do Castro|b|3247|-22863|-43065|4956
+Castanho|b|3560|-23240|-46856|6270
+Castelo Branco|b|3654|-23509|-46798|5098
+Cascatinha|b|2663|-21785|-43367|5612
+Jardim Casa Branca|b|3434|-23648|-46796|5807
+Casa Branca|b|3801|-23662|-46518|3679
+Cascata|b|3166|-20135|-40315|3618
+Castália|b|2003|-14781|-39275|4965
+Castanheiras|b|2558|-18885|-41976|4280
+Cascatinha|b|4005|-25414|-49312|2160
+Alto Cascavel|b|4046|-25400|-51515|4441
+Castelinho|b|3700|-22730|-47667|3182
+Castelo Branco|b|1293|-7212|-35864|3038
+Castro Pires|b|3048|-17866|-41486|3421
+Cascavel|b|4046|-25388|-51494|2885
+Castanhal|b|151|-1741|-48868|2815
+Casa Preta|b|11|-10873|-61948|2995
+Cascata Guarani|b|3260|-22426|-42976|2728
+Cascatinha|b|3223|-22342|-42574|2449
+Castelo|b|1798|-10849|-37122|2391
+Cascalheira|b|16|-8784|-63836|1705
+Castelo Branco|b|2044|-9438|-40495|2070
+Castelândia|b|3166|-20162|-40186|1551
+Jardim Castilho|b|3434|-23640|-46814|2011
+Casa Branca|b|4437|-27090|-48627|2871
+Castelo Branco|b|4969|-29749|-52423|2256
+Castelo Branco|b|501|-4864|-43350|1895
+Jardim Casa Branca|b|2315|-19979|-44189|1202
+Castelo Branco|b|1824|-11182|-37995|2289
+Santa Casa|b|2802|-20712|-46614|1634
+Cascatinha|b|4158|-26492|-51985|1946
+Cascata do Imbuí|b|3260|-22385|-42981|1222
+Castália|b|3187|-22431|-42647|1495
+Castelo|b|1051|-4057|-40869|1509
+Santa Casa|b|3607|-20812|-49506|1355
+Castelo Branco|b|3115|-19519|-40626|1044
+Casa Própria|b|1001|-7307|-38955|1713
+Castelo Branco|b|3237|-22453|-44429|889
+Vila Casa Branca|b|3352|-22874|-48450|760
+Jardim Casa Grande|b|3335|-20943|-48494|932
+Cascatas|b|4364|-26200|-49270|1477
+Castelo Branco|b|4601|-26880|-52384|815
+Do Castanhal|b|134|-2533|-57722|1168
+Jardim Cascata|b|3260|-22428|-42978|514
+Castanhal|b|83|-4387|-70025|838
+Casa de Pedra|b|4806|-29605|-50809|837
+Castelo|b|2600|-19489|-42514|423
+Casa Amarela|b|2315|-20004|-44221|336
+Castilhos|b|4978|-29204|-54868|642
+Jardim Casa Nova|b|5291|-13461|-56719|977
+Casa Branca|b|3560|-23176|-46929|274
+Castanheira|b|119|-2625|-56719|461
+Casco|b|2176|-12947|-39247|447
+Castanheira|b|128|-2842|-58219|835
+Cascata|b|4732|-29501|-51992|831
+Casa da Lua|b|3237|-22493|-44496|350
+Cascata dos Amores|b|3260|-22434|-42993|290
+Castelo|b|2762|-19767|-43029|583
+Castelo Branco|b|1513|-7996|-35212|601
+Cascata|b|53|-10942|-69563|681
+Casa Vermelha|b|3753|-23701|-46342|268
+Jardim Casagrande|b|3936|-24394|-53504|306
+Castilho|b|5202|-14537|-52792|324
+Castelhanos|b|3499|-23851|-45290|171
+Casan|b|4535|-26975|-49996|278
+Casa Branca|b|4486|-27483|-50116|171
+Jardim Castanheira|b|5260|-14777|-57287|139
+Cascata|b|3677|-22726|-47157|11
+Casa Verde|d|3829|-23511|-46657
+Cascata|d|4916|-31624|-52505
+Cascatinha|d|3229|-22452|-43142
+Castelo Novo|d|1990|-14656|-39190
+Castelo dos Sonhos|d|158|-8316|-55099
+Nova Casa Verde|d|5158|-21758|-53267
+Castelinho|d|4779|-27351|-53279
+Cascavel|d|1975|-13278|-41388
+Alto Castelinho|d|3168|-20518|-40984
+Cascata|d|4798|-27527|-54244
+Casa de Tábua|d|261|-8779|-50470
+Castanhão|d|898|-5467|-38408
+Casa Velha|d|4899|-30230|-50408
+Castrinópolis|d|5517|-15352|-49508
+Casa Branca|d|4654|-28533|-50338
+Sítio Cassemiro|d|4945|-27540|-53615
+Casa Branca|d|4310|-23721|-53600
+Cassununga|d|5312|-15983|-53692
+Jardim Casa Grande|n|3829|-23783|-46722
+Casa Nova|p|1957|-12109|-39011
+Casa do Índio|i|3242|-22829|-43172
+Cascata|p|3223|-22365|-42257
+Castelo|p|653|-5203|-42947
+Castanhalzinho|p|168|-1670|-48628
+Bairro Castanheira|p|109|-3261|-60656
+Castanhandeua|p|223|-1985|-48594
+Casa de Tábua|p|281|-2757|-48611
+Castelhano|p|893|-2827|-40365
+Castelo|p|1062|-6088|-40394
+Cascudo|p|966|-6412|-39033
+Castanhal|p|212|-2239|-55859
+Cascudo|p|2194|-12519|-41794
+Jardim Cascata|q|5341|-16824|-49342
+Casa Grande|q|303|191|-51008
+Centro dos Casimiros|p|483|-3566|-45914
+Comunidade Castanhal|p|121|-1826|-60084
+Cassange|p|2076|-14021|-38948
+Cascuda|p|1751|-9372|-36336
+Cassimiro|p|1684|-10155|-36549
+Residencial Castanheira|n|3570|-22695|-47448
+Lagoa da Casca|p|1042|-5131|-37929
+Condomínio Casas da Montanha|n|4377|-27249|-52685
+Cassiano de Freitas|p|586|-4440|-45158
+Castro|p|1730|-10202|-36784
+Casa Nova|p|2113|-10846|-41031
+Cascalho|p|2941|-20985|-44942
+Fazenda Cassim|p|3763|-22520|-52892
+Castanhal Grande|p|194|-1884|-55040
+Chácaras Caserta|n|3298|-21241|-50517
+Cassó|p|604|-2958|-43254
+Casa de Telha|p|2155|-13582|-41710
+Castelhano|p|814|-5748|-43078
+Cassiana|i|2137|-16842|-39373
+Cascata|n|3453|-23270|-46673
+Casa Nova|p|1947|-13776|-41756
+Castainho|q|1531|-8925|-36469
+Castanhalzinho|q|1531|-8914|-36482
+Castanhinho|q|1531|-8900|-36501
+Assentamento Castanheira|p|282|-955|-47871
+Casa Caiada|p|1755|-11219|-37568
+Castanheira|i|11|-10759|-61534
+do Cascalho Vah Paruhr|i|11|-10728|-61588
+Casca Grossa|p|492|-2988|-44042
+Comunidade Casinha|p|1102|-5329|-36830
+Recanto das Cascatas|n|3907|-23577|-47321
+Castelo Branco|p|2023|-13454|-39852
+Casa Branca|p|2543|-18503|-41873
+Castanhal|i|21|-11456|-60427
+Cassununga|p|3806|-22792|-45717
+Casa de Acolhimento São Camilo|n|3|-11403|-61466
+Sitio do Castelo|q|223|-1761|-48557
+Casa Nova|p|1986|-11773|-39226
+Casinha do Homem|p|1409|-6546|-38003
+Cascalho|n|2259|-21382|-45998
+Cascata|n|4975|-27843|-54558
+Casquilho|p|2436|-19729|-44874
+Casa Nova dos Amaros|q|1900|-10182|-40933
+Casa Nova dos Ferreiras|q|1900|-10189|-40934
+Casa Nova dos Marinos|q|1900|-10178|-40935
+Castanhal|i|234|1811|-56072
+Castanheira|i|234|2265|-55958
+Castanheiro|p|371|-5681|-47567
+Chácaras Casa Verde|n|3622|-22920|-47282
+Casa Armada|q|2642|-15593|-44721
+Casa Nova|p|2803|-16035|-44156
+Castro|q|2704|-20355|-43250
+Castanhal Taperi Queimado Diaguadira|i|99|-8078|-61976
+Casa de Pedra|p|1933|-13734|-41212
+Castanheira|i|112|-8017|-61860
+Castanherinho|i|125|-391|-66259
+Castelo Branco|i|125|1363|-67955
+Castanhanduba 2|q|232|-1940|-55359
+Castanhaduba|q|232|-1935|-55361
+Castanhanduba|q|232|-1901|-55510
+Castorina Maria da Conceição|q|4158|-26478|-51971
+Casa Nova|i|108|-7305|-65260
+Castanheira|i|108|-7437|-64731
+Castanho|n|3775|-23721|-47609
+Casa Branca|n|2340|-20101|-44043
+Casinhas|q|2340|-20311|-44077
+Casarão I, II e III|n|3552|-23197|-46687
+Casinhas|q|2040|-10257|-38398
+Castanhal|i|5239|-10604|-58110
+Castanhal Grande|q|165|-2738|-49979
+Castanhal|i|82|-3301|-57016
+Castanhal II|i|82|-3295|-57037
+Loteamento Castelão do Lago|n|5480|-14204|-48704
+Castanhal|i|8|-11086|-60759
+Castanhalzinho|q|207|-1669|-47323
+Bairro Casinhas|q|2117|-12696|-43183
+Bairro Casqueiro|n|3341|-23604|-45989
+Castanhal|i|23|-10451|-65219
+Castanhal|i|107|-2895|-67069
+Castelo|q|570|-3451|-45301
+Castanhalzinho|q|190|-1821|-48079
+Castanheira do Muiuçuzão|i|210|-6316|-57987
+Casal 1|q|2056|-11516|-41803
+Castanhalzinho|q|200|-2097|-46991
+Cascalho|n|3405|-22471|-47423
+Castanheiro|q|179|-1680|-47985
+Castelão|q|179|-1679|-47887
+Castanha|i|137|2762|-62223
+Castelo Toxaribi|i|137|3090|-63541
+Castanha|i|141|1076|-62226
+Castanheira|i|0|-12138|-62583
+Castanheirinha|i|130|-5852|-63771
+Cassia|i|130|-5909|-64427
+Castanhalzinho|i|130|-5736|-63346
+Castanheira|i|130|-6027|-63912
+Castanheira|i|120|-7633|-67067
+Casa Grande|q|643|-2892|-44895
+Cascavel|q|584|-6600|-44115
+Casinhas|n|1583|-8093|-39560
+Cascavel|q|1505|-8614|-36643
+Castelo|q|453|-2412|-44602
+Cascalheira|i|5215|-12895|-59915
+Casalvasco|q|5246|-15006|-59945
+Castanhal|i|544|-5503|-45546
+Castelo Boner / Castelo Bone|i|544|-5338|-45707
+Castanhal|i|110|-3432|-60455
+Casa Rodeador|o|5569|-15668|-48089
+Casa do Caminho|o|5569|-15718|-48184
+Castelo Branco|a|186|-1365|-47740
+Castanhão|q|1978|-12928|-42351
+Castanhal|i|297|1105|-52685
+Castanheiro|i|123|-293|-65622
+Cascavel|q|2092|-12007|-41653
+Casa Nova 1|i|1507|-8427|-38722
+Casa Nova 2|i|1507|-8426|-38727
+Casa de Telha|i|1507|-8304|-38811
+Casca|q|4869|-30600|-50512
+Comunidade Castanhal|i|142|566|-59151
+Loteamento Casa Grande / Saraca|n|3853|-20948|-49011
+Castanhal|i|5247|-11083|-53559
+Castanheira|i|106|-2855|-65845
+Cascalho|q|1832|-13421|-42137
+Recanto da Castelo|n|3719|-23249|-48111
+Casa da Quimbanda|q|4301|-23204|-50815
+Sitio Casemiro|i|4945|-27524|-53626
+Castelo|q|5334|-14495|-46678
+Castanhal|q|1822|-10599|-37078
+Cascata|n|3270|-21863|-46679
+Cassaco|o|635|-2706|-44232
+Castelo|q|5549|-14484|-46691
+Lagoa das Cascas|q|886|-9282|-42808
+Castelhanos|q|3510|-24557|-48424
+Castanhal I|l|186|-1057|-47880
+Recanto da Castelo|n|3734|-23250|-48095
+Cascata 1|l|3304|-22201|-47250
+Cascata 2|l|3304|-22204|-47229
+Cascata 3|l|3304|-22224|-47237
+Castro Alves|a|1589|-8937|-38226
+Castelo|o|1293|-7218|-36017
+Casa de Pedra|l|2120|-9614|-38266
+Casa Branca|a|542|-4143|-47169
+Castelo|a|2149|-11854|-45108
+Casulo Reviver|a|559|-2048|-46004
+Castanho Grande|l|1722|-10085|-36496
+Castanhão|o|653|-5191|-43010
+Castelo Velho|o|653|-5199|-42928
+Cascata|l|2079|-12502|-38260
+Casulo|a|603|-3396|-43997
+Casa Branca|o|2445|-20607|-43793
+Casa de Tábua|o|3340|-21204|-50269
+Alto da Cascalheira|o|1817|-10975|-37254
+Casaca de Ferro|o|2176|-12963|-39191
+Casanga|o|3888|-23397|-45051
+Castanhanduba II|o|223|-1983|-48592
+Casa Raimundo Aprisco - Estrada de Gergelim Ferrovia Lado Poente|o|1477|-7846|-40485
+Casinha|o|1041|-5139|-39225
+Fazenda Castelo I|o|1041|-5314|-39470
+Casa Nova|o|2201|-11775|-38989
+Fazenda Casa Nova|o|2201|-11714|-39074
+Sítio Casa Nova|o|1483|-8193|-36434
+Castanho Grande|l|1684|-10090|-36497
+Cascavel|a|674|-8324|-43819
+Casas Populares Mari|l|2100|-10781|-39566
+Casinhas|a|1134|-6457|-35847
+Castelhano I|o|893|-2832|-40358
+Castelhano II|o|893|-2833|-40359
+Castelhano III|o|893|-2835|-40356
+Castelhano IV|o|893|-2838|-40356
+Castelhano V|o|893|-2827|-40353
+Vila Castanhal|o|246|-2073|-50809
+Assentamento Cascudo|o|830|-4185|-41574
+Casa Nova|o|1007|-5125|-38443
+Sítio Cascudo|o|966|-6404|-39025
+Sítio Cascudo II|o|966|-6405|-39023
+Casulo|o|749|-6766|-43092
+Vila Casa Azul|o|490|-4199|-46470
+Cascalheira|o|2153|-10929|-38554
+Castanhola|o|1579|-8596|-35649
+Casa do Morro|a|419|-6487|-48152
+Casinhas|l|1071|-3337|-40798
+Casulo|l|561|-2269|-45898
+Sítio Castanho|o|1396|-7339|-35857
+Fazenda Casa Nova|o|2220|-11041|-38972
+Cassarongongo|o|1919|-12395|-38505
+Casca|o|2035|-13641|-39987
+Casa Branca|o|661|-3597|-43719
+Casa de Telha|o|1023|-3490|-38973
+Cascalho|l|1997|-13588|-40738
+Castiliano|o|2780|-20583|-43671
+Casas Velhas|o|2168|-11273|-39247
+Fazenda Castore|o|1029|-3747|-39277
+Lagoa da Casa - Sítio Aroeiras 1|o|1488|-7829|-35629
+Lagoa da Casa - Sítio Aroeiras 2|o|1488|-7827|-35627
+Lagoa da Casa 1|o|1488|-7827|-35631
+Lagoa da Casa 2|o|1488|-7821|-35630
+Vila dos Castro II|o|657|-1610|-45546
+Vila dos Castro III|o|657|-1652|-45555
+Sítio Casa Forte|o|1005|-5699|-39754
+Cassatinga|o|2027|-10539|-39780
+Fazenda Cassatinga|o|2027|-10540|-39780
+Casa Velha|o|1624|-8026|-37377
+Cassimiros|o|2426|-20354|-44680
+Castelinho|o|570|-3450|-45309
+Casa Grande|o|2844|-19554|-44894
+Casa Branca|o|2507|-21581|-45659
+Casal 2|o|2056|-11512|-41822
+Casabu|o|2144|-10659|-38891
+Cascavel|o|923|-6825|-40255
+Casa Branca|o|2242|-13553|-39786
+Castro|o|1728|-9123|-35332
+Castanhas|o|489|-5676|-43927
+Casa de Pedra|o|861|-8452|-42174
+Assentamento Castro Alves|o|3151|-18223|-40035
+Lagoa da Casca I|o|1042|-5128|-37933
+Casa de Telha|o|2634|-19459|-43684
+Casa Queimada|o|2622|-20453|-45023
+Casquilho de Cima|l|2436|-19739|-44873
+Comunidade Castanheira|o|130|-6033|-63913
+Casa Velha|o|2114|-14326|-43284
+Castanho|o|1753|-10286|-37032
+Cascavel|o|1878|-12652|-42767
+Sítio Casa Nova|o|1650|-9232|-37964
+Casa Nova|o|1870|-14998|-41139
+Casa Branca|o|2297|-21999|-44879
+Bairro Castelinho|o|517|-4849|-44870
+Cascudo|o|602|-2534|-45270
+Casinhas|o|912|-5181|-38695
+Casa Nova|o|648|-5808|-46534
+Cascavel|o|1040|-6170|-39299
+Castelo Branco|o|505|-2142|-46213
+Cascalheira|o|1848|-11711|-38189
+Casa de Telha|o|1928|-12862|-39190
+Casumba|o|511|-3790|-44934
+Castespero I|o|194|-1872|-55163
+Castanheiro|o|1845|-10462|-38383
+Castanhola|o|1610|-7841|-35914
+Cascalheira|o|2205|-10324|-38208
+Sítio Castanheira|o|1456|-7634|-37778
+Casinhas I|o|1071|-3337|-40805
+Cassiano|o|2373|-20762|-45240
+Fazenda Casa Nova 1|o|1577|-8453|-39667
+Fazenda Casa Nova 2|o|1577|-8441|-39667
+Fazenda Casado|o|1720|-9300|-35476
+Fazenda Castelo|o|1682|-9032|-35923
+Balneário Cascatinha|l|4612|-27837|-54143
+Fazenda Castelo|o|1895|-11026|-40321
+Assentamento Castelo|o|814|-6063|-43065
+Cascalheira|o|4732|-29622|-51943
+Condomínio Residencial Casa e Campo|o|2964|-19999|-44847
+Cassiano|o|831|-3997|-42739
+Cascavel|o|1825|-11432|-37832
+Castelo Branco|o|964|-5003|-38562
+Casas da Copercampos|o|4456|-26870|-50815
+Casas de Tomateiros|o|4456|-26920|-50749
+Fazenda Cascata|o|1856|-14408|-39328
+Cascata|o|2438|-22474|-45833
+Cascalheira|o|4591|-27978|-49581
+Casas Velha|o|2115|-12424|-41495
+Fazenda Cascata|o|1854|-15318|-39469
+Casa de Farinha|o|1875|-14410|-40624
+Casa Nova|o|2563|-20499|-43024
+Assentamento Cascavel|o|875|-5109|-41861
+Castro|o|3002|-20259|-45028
+Castelo|o|105|-2019|-66318
+Condomínio Cascaeiras|o|2746|-18617|-45323
+Casemiro|o|2055|-11750|-38867
+Sítio Castro|o|1366|-6935|-35380
+Castanho de Cima|o|1404|-6520|-37687
+Cascavel|o|2933|-22050|-46227
+Casas da Avícola Irakitan|o|4576|-27118|-51057
+Cascavel|o|1792|-10347|-36961
+Casas Populares Campo Grande|o|3250|-21375|-41953
+Assentamento Casa de Pedra|o|1534|-7860|-39619
+Cassianópolis|o|2425|-17099|-44255
+Castro|o|2836|-20526|-44471
+Casinhas|o|2645|-20559|-43956
+Cassununga|o|3010|-22795|-45739
+Casas Agropecuária Carboni|o|4524|-26902|-51181
+Cascalho|o|2957|-20639|-45037
+Cascalho|o|2325|-19709|-43412
+Cascabulho|o|2627|-20741|-43628
+Casa de Pedra|o|722|-3432|-41778
+Casquilho (2)|o|2436|-19722|-44881
+Cascalho|o|2651|-22070|-45317
+Casa Nova|o|737|-7883|-40753
+Casas Velhas|o|735|-8947|-44539
+Casa velha|o|3045|-19657|-43746
+Casas Velhas|o|1391|-6574|-38470
+Casas Velhas 1|o|1391|-6580|-38477
+Castanho|o|2374|-18475|-42664
+Sítio Casa de Pedra|o|1350|-7269|-37438
+Casa Branca|o|2936|-21537|-43836
+Sítio Cascão|o|1290|-6939|-37863
+Sítio Cassiano|o|1415|-6469|-38482
+Sítio Castanho|o|1360|-6532|-37687
+Sítio Cascata|o|3014|-20034|-42799
+Cascavelzinho|o|2447|-22507|-45897

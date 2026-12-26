@@ -1,0 +1,152 @@
+Sampaio|b|3242|-22903|-43261|8832
+Samambaia|b|3726|-24032|-46527|16195
+Samapi|b|882|-5055|-42760|11790
+Samarita|b|3836|-23997|-46479|11148
+Samambaia|b|3560|-23196|-46913|5510
+Samaumapara|b|174|-1072|-46770|5496
+Sambaqui|b|4398|-27487|-48531|1845
+Sambaíba Nova|b|749|-6770|-43009|2306
+Sambaíba Velha|b|749|-6766|-43011|2304
+Samuel Amaral|b|90|-4876|-66892|2858
+Sambaetiba|b|3203|-22679|-42786|1105
+Samuel Guazzelli|b|5080|-28489|-50938|1309
+Sampaio/Parque Silvana/São João/Jardim Amaral|b|5508|-17296|-48288|1649
+Sambaqui|b|4422|-28171|-48715|1150
+Jardim Samambaia|b|4164|-25557|-48559|807
+Sampaio Correia|b|3255|-22853|-42598|926
+Sambugaro|b|4168|-26226|-52682|909
+Samaúma|b|54|-11004|-68756|1204
+Samuel Sandrini|b|4485|-28372|-49288|807
+Samuara|b|4701|-29188|-51265|266
+Sambaíba|b|743|-6190|-42142|177
+Samambaia|r|5569|-15806|-48086
+Sambaituba|d|1990|-14656|-39102
+Samburá|d|4987|-28419|-55606
+Sambaíba|d|954|-3199|-40956
+Samambaia|d|1824|-10921|-38056
+Sambaíba|d|2021|-11200|-38065
+Sambaíba de Minas|d|2345|-17907|-45128
+Samambaia da Paz|d|2532|-20610|-42311
+Sampaio|d|4856|-29483|-52152
+Samaúma|p|16|-9253|-64437
+Samambaia|p|5457|-16462|-48211
+Bairro da Sambra|p|3523|-24035|-48884
+Samambaia|p|826|-7121|-41402
+Sama|p|3492|-23850|-47121
+Samambaia|p|1883|-14192|-41963
+Samaúma|p|292|-1152|-46101
+Sambaíba|p|1860|-10988|-43063
+Samambaia 1|p|1520|-8321|-37724
+Parque Residencial Samambaia|n|3851|-23615|-46316
+Samaúma|p|144|2810|-61484
+Samambaia|p|1610|-7790|-35924
+Bairro Samambaial|p|3528|-23653|-49539
+Samaúma|q|151|-1720|-48600
+Samambaia|q|1531|-8950|-36504
+Samaumeira|i|102|-3211|-58797
+Samambaia|p|1408|-7783|-35920
+Samaúma|i|57|-7776|-72194
+Sambaíba|p|700|-4611|-42043
+Samaúma|q|223|-1839|-48568
+Sampaio|p|1737|-10166|-36841
+Samambaia dos Marques|p|755|-7133|-41413
+Samambaia|i|93|-4317|-63357
+Sambaíba|p|625|-6880|-44829
+Sambaíba|q|1892|-13614|-42713
+Bairro Samambaial|p|3323|-23650|-49537
+Sampaio|i|80|-3830|-59176
+Samambaia|q|2075|-12833|-38939
+Samaúma|i|82|-3061|-57400
+Samaúma|q|589|-3188|-45303
+Samaúma|i|5282|-11383|-53359
+Sambaíba|q|2151|-13591|-42725
+Samaúma|i|305|3276|-51602
+Sampaio|i|107|-3076|-67061
+Samaúma|i|210|-7076|-58264
+Nova Samuel|n|31|-8659|-63414
+Sambaquim|q|1519|-8595|-35951
+Sítio Sambaqui|q|1519|-8604|-35954
+Samaúma|i|137|3339|-62976
+Sama 1|i|146|4412|-60950
+Samambaia|q|2726|-17286|-42356
+Samba|i|0|-12026|-62510
+Samucangaua 2|q|453|-2302|-44540
+Samucangaua 1|q|453|-2311|-44549
+Samucangaua|q|453|-2311|-44550
+Samaúma|i|81|-367|-62775
+Samaúma|i|117|-1691|-60990
+Sambaíba|q|2084|-10798|-40489
+Sambaíba|q|1987|-13768|-42723
+Samburá|n|2545|-20233|-49260
+Parque Samba|i|5303|-11029|-53287
+Fazenda Sambambira|i|1572|-8269|-38574
+Samabaia|i|297|1180|-52904
+Samaúma|i|123|-433|-64762
+Samambaia|i|1507|-8312|-38783
+Samaúma|i|142|286|-59437
+Samaúma|i|143|1790|-62274
+Samambaia|q|1875|-14380|-40596
+Sampaio|q|2312|-16947|-42459
+Samambaia|q|2420|-17228|-42340
+Sampaio|q|2420|-16988|-42543
+Sambaíba 1|q|1490|-8997|-36500
+Sambaíba 2|q|1490|-8989|-36509
+Samburá|n|4428|-26707|-52517
+Samália|n|3956|-24707|-53009
+Samba|a|1698|-9016|-35285
+Sítio Samambaia|o|1293|-7181|-35925
+Sítio Samambaia 2|o|1293|-7178|-35927
+Sítio Samambaia 3|o|1293|-7182|-35919
+Samambaia|o|2743|-16450|-43825
+Sambaíba|o|501|-4975|-43232
+Samaúma|l|147|-938|-61584
+Sambaíba|o|1778|-10628|-37450
+Samambaia 1|o|1477|-7482|-40585
+Samambaia 2|o|1477|-7507|-40574
+Samambaia 3|o|1477|-7497|-40586
+Samambaia 4|o|1477|-7502|-40583
+Samambaia 5|o|1477|-7514|-40580
+Sítio Samambaia|l|1497|-8471|-36242
+Samburão|o|918|-4587|-38122
+Samano|o|3692|-23808|-47299
+Sampaio|o|3692|-23654|-47382
+Samambaia|o|3386|-23098|-47448
+Samambaia|o|1852|-11182|-39205
+Samambaia|l|2823|-19887|-45071
+Sítio Samambaia|o|1735|-9373|-37378
+Samambaia|o|2340|-20233|-44011
+Samambaia|o|1520|-8311|-37669
+Sambaíba|o|616|-3120|-44376
+Sambora|o|656|-5520|-44852
+Samambaia|o|2178|-12323|-44911
+Sambaíba|o|793|-4346|-42867
+Sambaíba|o|1763|-10428|-37009
+Comunidade Samaria|o|116|-3878|-58812
+Fazenda Samambaia|o|2232|-11451|-39397
+Samambaia|o|2216|-11410|-38926
+Samambaia|o|1941|-11577|-38135
+Samambaia|o|1926|-14298|-44733
+Sambaqui|o|4136|-25546|-48740
+Samba Velha|o|1808|-11102|-37829
+Samambaia|o|3431|-23097|-47421
+Samangulo|o|565|-3575|-44468
+Lagoa da Samambaia|o|1666|-9152|-37489
+Samambaia|o|2617|-22336|-44825
+Sítio Samambaia|o|1395|-7174|-35921
+Sambra|o|3205|-21379|-41651
+Sambaíba|o|772|-3670|-42018
+Sampaio|o|2903|-18766|-43088
+Samambaia|o|1825|-11352|-37853
+Sampaio|o|2431|-21141|-46154
+Samora|o|3092|-18785|-42660
+Sambaíba|o|787|-3615|-42564
+Sítio Samambaia|o|1408|-7781|-35917
+Sambaíba|o|1803|-10651|-36841
+Sambaíba|o|610|-5507|-44691
+Samambaia|o|800|-3756|-42256
+Sambaíba I|o|800|-3753|-42254
+Sambaíba II|o|800|-3744|-42241
+Samambaias|o|2832|-20410|-44231
+Samambaia|o|3741|-23182|-45547
+Sambaíba|o|769|-4700|-41814
+Sítio Samambaia|o|1278|-6793|-35567

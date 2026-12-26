@@ -1,0 +1,39 @@
+Jardim Carvalho|b|4931|-30055|-51146|23405
+Jardim Carvalho|b|4186|-25053|-50137|22606
+Carvalho|b|5122|-20476|-54620|2194
+Carvalho Bastos|b|4671|-30854|-51793|2185
+Vila Carvalho|b|3609|-21478|-46996|1536
+Carvão|b|3181|-22481|-43823|1351
+Carvalho|b|2630|-18989|-49457|87
+Carvalho de Brito|d|2902|-19878|-43870
+Carvoeiro|d|980|-3200|-39987
+Carvalho|d|1060|-4764|-40435
+Carvão|d|304|-187|-51354
+Carvão|p|1688|-9136|-35290
+Vila Carvalho|n|3908|-20487|-50015
+Sítio Carvalho 1|q|1520|-8142|-37618
+Sítio Carvalho 2|q|1520|-8142|-37624
+Carvalho|q|1520|-8090|-37641
+Carvalho de Almeida|p|2278|-19283|-44225
+Carvalhada|q|1527|-7831|-37996
+Carvoeiro|i|81|-1395|-61979
+Carvão|o|3191|-21842|-41341
+Carvão - Parque Aurora|o|3191|-21817|-41341
+Bairro dos Carvalhos|o|3523|-24020|-48619
+Carvalho|o|1074|-3525|-41205
+Lagoa do Carvão|o|1824|-11158|-38023
+Fazenda Carvalho|o|2178|-12874|-45998
+Carvão|o|1763|-10422|-37036
+Chácaras do Carvoeiro|o|3495|-22528|-48579
+Carvão|o|1753|-10337|-37098
+Sítio Carvão|o|1030|-6131|-38548
+Sítio Carvão II|o|1030|-6128|-38546
+Sítio Carvão III|o|1030|-6124|-38542
+Carvalho de Baixo|o|2891|-19915|-43126
+Carvalhos|o|2609|-20305|-44451
+Carvalho|o|898|-5454|-38284
+Bairro dos Carvalhos|o|3555|-22895|-46267
+Carvão|o|1825|-11381|-37854
+Comunidade Vila Carvalho|o|2276|-19605|-42843
+Carvalhos|o|847|-6978|-41271
+Carvalho|o|2932|-20779|-43655

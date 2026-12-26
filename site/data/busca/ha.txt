@@ -1,0 +1,174 @@
+Harmonia|b|4685|-29912|-51212|34740
+Havaí|b|2309|-19959|-43973|15879
+Hauer|b|4005|-25480|-49253|11846
+Conjunto Habitacional Requião I|b|4120|-23408|-51879|4864
+Parque Havaí|b|946|-3902|-38448|5233
+Vila Haro|b|5180|-20807|-51728|3981
+Conjunto Habitacional DR. Gilberto Rossetti - Cohab II|b|3609|-21495|-47011|5148
+Habitação|b|4451|-27836|-50317|3283
+Conjunto Habitacional Humberto Popolo|b|3352|-22915|-48439|3354
+Conjunto Habitacional Arnaldo Leotta de Mello|b|3352|-22866|-48424|3061
+Hamburgo Velho|b|4892|-29678|-51110|2487
+Conjunto Habitacional Jadir Marinho de Faria|b|2626|-20056|-44567|2986
+Conjunto Habitacional Morada Do Sol|b|3352|-22907|-48447|2386
+Conjunto Habitacional Paulino Carlos Filho|b|4120|-23395|-51899|1640
+Conjunto Habitacional Sol Nascente|b|4120|-23458|-51910|1621
+Conjunto Habitacional Euclides Figueiredo|b|3393|-21135|-48946|2252
+Conjunto Habitacional Armando De Barros Sobrinho|b|3352|-22895|-48434|2006
+Conjunto Habitacional Cidade Alta|b|4120|-23463|-51919|1270
+Conjunto Halley|b|3|-11422|-61470|1988
+Conjunto Habitacional "" Nenê Pereira Lima""|b|3609|||2087
+Conjunto Habitacional Itatiaia|b|4120|-23418|-51881|1069
+Conjunto Habitacional Engenheiro Francisco Blasi|b|3352|-22920|-48446|1488
+Conjunto Habitacional Antônio Záccaro|b|3393|-21144|-48952|1581
+Conjunto Habitacional Harry Amorim Costa|b|5155|-23044|-54200|2054
+Conjunto Habitacional Roque Ortiz Filho|b|3352|-22901|-48427|1414
+Conjunto Habitacional Araucária|b|3352|-22860|-48434|1414
+Conjunto Habitacional Joaquim Vernini|b|3352|-22904|-48432|1364
+Conjunto Habitacional Antônio Hermínio Delevedove|b|3352|-22880|-48425|1298
+Conjunto Habitacional Clemente Jorge Roncari|b|3352|-22904|-48427|1252
+Vila Hayden|b|3809|-23966|-46319|849
+Conjunto Habitacional Amaro Padilha - Inocoop|b|3870|-23367|-47864|1253
+Conjunto Habitacional Ângelo Gavioli|b|3393|-21131|-48997|1272
+Jardim Hantschel|b|4530|-26250|-49534|1828
+Conjunto Habitacional Doutor Gabriel do ó - Cohab I|b|3609|-21455|-47012|1361
+Conjunto Habitacional João Guimarães|b|2842|-17323|-44917|1292
+Conjunto Habitacional Gabriel Hernandes|b|3393|-21129|-49014|971
+Conjunto Habitacional SANENGE|b|4120|-23397|-51972|593
+Conjunto Habitacional Odercio de Matos|b|5155|-23068|-54215|1182
+Núcleo Habitacional Santa Felicidade-PROFILURB|b|4120|-23457|-51928|541
+Habitar Brasil|b|3|-11424|-61478|907
+Vila Havaí|b|2309|-19962|-43971|294
+Vila Harmonia|b|5006|-28394|-54969|1213
+Conj. Habit. Popular Altos Da Serra / Resid. Santa Helena|b|3352|-22926|-48439|714
+Conjunto Habitacional Nova Esperança|b|3|-11421|-61467|795
+Conjunto Habitacional Clóvis Machado|b|3532|-24121|-49350|987
+Conjunto Habitacional Peixe-Boi|b|117|-2633|-60939|1309
+Conjunto Habitacional Hermelindo Borgatto|b|3352|-22886|-48459|578
+Habitar Brasil|b|5306|-11885|-55513|488
+Conjunto Habitacional Ary Estevão|b|3609|-21459|-46991|722
+Haideé|b|5080|-28481|-50963|734
+Conjunto Habitacional Prefeito João Righini|b|3393|-21165|-48974|582
+Harmonia|b|4823|-29607|-51166|989
+Conjunto Habitacional SANENGE III|b|4120|-23448|-51898|356
+Conjunto Habitacional Frei Fidelis|b|3352|-22898|-48449|505
+Conjunto Habitacional Leandro Alarcão Dias|b|3352|-22912|-48425|503
+Conjunto Habitacional Anita Garibaldi|b|4388|-27304|-50568|757
+Conjunto Habitacional Felipe Mansur|b|2433|-19921|-48372|798
+Harmonia|b|4962|-29092|-53192|1142
+Conjunto Habitacional Mário Covas|b|3535|-23113|-48607|908
+Harmonia|b|4809|-29915|-50099|726
+Conjunto Habitacional Dr. Aglair da Silva|b|1331|-7316|-35336|743
+Conjunto Habitacional BNH 1º Plano|b|5155|-23077|-54198|528
+Conjunto Habitacional Sebastião Vitorino|b|1453|-7679|-36891|758
+Conjunto Habitacional Cristo Rei I e Cristo Rei II|b|3936|-24408|-53538|578
+Conjunto Habitacional Pedro Luis Boso/Manoel|b|3393|-21157|-48944|372
+Harmonia|b|4843|-27573|-51672|1020
+Conjunto Habitacional Nair de Freitas|b|3393|-21163|-48976|329
+Conjunto Habitacional Pedro Nechar|b|3393|-21160|-48945|328
+Conjunto Habitacional Soledade II|b|876|-7591|-40809|649
+Conjunto Habitacional Antonio N. Miziara|b|2433|-19918|-48371|489
+Conjunto Habitacional Ivo Paul Müller Sobrinho|b|3936|-24399|-53544|441
+Hammarstron|b|4807|-28396|-53900|329
+Conjunto Habitacional Boa Vista|b|5155|-23070|-54213|375
+Conjunto Habitacional Lidio Antunes Oliveira|b|2433|-19920|-48369|427
+Vila Haddad|b|3809|-23931|-46358|158
+Conjunto Habitacional Pedro Ferreira Filho|b|1453|-7676|-36893|454
+Conjunto Habitacional Maria José Viana|b|917|-4349|-38862|348
+Conjunto Habitacional João Stacciarini|b|2433|-19920|-48366|310
+Conjunto Habitacional Vila Nova|b|4229|-25795|-53299|377
+Conjunto Habitacional Primavera|b|3936|-24390|-53521|267
+Conjunto Habitacional|b|935|-6610|-39064|312
+Harmonia|b|4630|-29323|-53093|219
+Conjunto Habitacional Morada do Sol|b|3936|-24409|-53506|123
+Jardim Harmonia|b|3677|-22775|-47210|65
+Conjunto Habitacional Dona Jacinta|b|5289|-14494|-57007|218
+Conjunto Habitacional Olinda Joanina Rizzi Sperafico|b|3936|-24389|-53522|58
+Harmonia|d|5005|-31330|-52276
+Condomínio Chácaras Havaí|p|2805|-19132|-47215
+Conjunto Habitacional KL|p|966|-6305|-38773
+Conjunto Habitacional NH 2|p|966|-6363|-38795
+Conjunto Habitacional Três Bodegas|p|966|-6320|-38736
+Conjunto Habitacional São José dos Campos A|n|3824|-23255|-45829
+Núcleo Habitacional 1 - Área F|p|2639|-15121|-43948
+Núcleo Habitacional 2 (NS-2)|p|2639|-15156|-43947
+Núcleo Habitacional 2 - Área F|p|2639|-15152|-43924
+Conjunto Habitacional Popular de Ururaí|n|3191|-21799|-41388
+Conjunto Habitacional Vereador Jefferson da Silva "Jé"|n|3610|-23519|-46122
+Haras Pé de Serra I|n|1590|-9251|-40565
+Haras Pé de Serra II|n|1590|-9244|-40557
+Núcleo Habitacional N. 3|p|786|-3468|-42281
+Núcleo Habitacional N. 5|p|786|-3460|-42250
+Conjunto Habitacional Jardim João Domingos Netto|n|3731|-22073|-51378
+Chácaras Harmonia|n|3539|-23396|-47318
+Conjunto Habitacional Gadelha|n|967|-6423|-39271
+Núcleo Habitacional de Ceraima|n|1969|-14284|-42714
+Haka Piahu|i|475|-5658|-45493
+Harmonia|n|2259|-21355|-45976
+Haras Panorama|n|3832|-23576|-47173
+Haydee e Estância Seabra|n|3288|-22683|-46744
+Haras Larissa|n|3622|-22903|-47321
+Conjunto Habitacional Manoel Gomes|n|1062|-5867|-40583
+Condomínio Haras Patente|n|3547|-22714|-47022
+Conjunto Habitacional Nossa Senhora do Livramento|n|1065|-3303|-39267
+Conjunto Habitacional Conceição Lyra|n|1750|-9135|-36027
+Conjunto Habitacional Conceição Lyra 2|n|1750|-9133|-36028
+Conjunto Habitacional José Carlos Pedrosa|n|1750|-9102|-36068
+Condomínio Haras de Aldeia|n|1585|-7908|-35074
+Haj Rupa|i|232|-381|-55640
+Conjunto Habitacional Dracena K|n|3426|-21511|-51554
+Conjunto Habitacional Ismar vilela|n|177|-3758|-49572
+Conjunto Habitacional João Machado|n|465|-2903|-41918
+Condomínio Haras Residence|n|1930|-12360|-38819
+Conjunto Habitacional Carlos Alberto do Amaral (Toca dos Leões)|n|3265|-22441|-43714
+Hard Rock Hotel|n|1024|-3346|-39146
+Conjunto Habitacional Ivo Baranda|n|2258|-21831|-42700
+Conjunto Habitacional Prefeito Agostinho Nino Deperon|n|3785|-21842|-47250
+Conjunto Habitacional Pedro Lacerda Gontijo|n|2946|-20111|-45294
+Conjunto Habitacional Mato Grosso|n|461|-3247|-44598
+Conjunto Habitacional Novo Tamboril|n|1060|-4838|-40338
+Haiwau|i|137|2954|-63893
+Halikato U|i|137|3225|-63202
+Hatyanai|i|144|2501|-61766
+Haras do Sul|n|3398|-23221|-47975
+Hakti Jokri|i|172|-5129|-48844
+Haras Três Sinos|n|3280|-23484|-47283
+Conjunto Habitacional Agro-Urbano Rosas do Sol - CHAROS|o|5569|-15913|-47701
+Haras Jucurutu|o|5569|-15625|-48081
+Recanto Hashem/Núcleo Rural Quintas do Vale Verde|o|5569|-15539|-47656
+Conjunto Habitacional Abílio Egídio de Souza|n|3476|-23379|-48194
+Conjunto Habitacional Fernando França|n|1765|-10677|-36951
+Ham Yixux (Aldeia Verde)|i|2667|-17651|-41666
+Núcleo Habitacional José Sebastião Puppo|n|3427|-22427|-49398
+Conjunto Habitacional Santana do Mundaú|n|1736|-9181|-36221
+Conjunto Habitacional São Pedro|n|3343|-22125|-48464
+Conjunto Habitacional Socorro Marreiros|n|827|-6247|-41429
+Haihi|i|143|1853|-62277
+Hawarixa I|i|143|1885|-62327
+Conjunto Habitacional Vale Verde|n|2563|-20565|-43004
+Hawalora|i|5300|-10641|-50621
+Hawa Tymyra|i|425|-7124|-49178
+Conjunto Habitacional Odilon Milani|n|3429|-22438|-50193
+Conjunto Habitacional Mutirão|n|4167|-24617|-54224
+Conjunto Habitacional Água Viva|n|1746|-9538|-36425
+Hate ou Rairate|i|5254|-14583|-51977
+Conjunto Habitacional Joaquina de Enoque|n|696|-6979|-41347
+Conjunto Habitacional Francisco Mendes da Silva|n|3777|-22457|-51752
+Há mais tempo|a|689|-3948|-41968
+Conjunto Habitacional Prefeito José Angerry|n|794|-5682|-42729
+Núcleo Habitacional da Hidrelétrica Alecrim|u|3603|-24057|-47442
+Conjunto Habitacional São Francisco de Assis|o|3692|-23726|-47431
+Há Mais Tempo|o|686|-4292|-42480
+Núcleo Habitacional da Usina Eldorado (ETH)|u|5108|-22051|-54072
+Conjunto Habitacional Cocais|o|3390|-21796|-47011
+Condomínio Chácaras Habitat|o|5538|-14706|-47497
+Fazenda Harmonia|o|3910|-23083|-49736
+Conjunto Habitacional Anizio Aragão|o|1773|-9978|-37090
+Conjunto Habitacional São Domingos|o|763|-7693|-41553
+Havaí|o|908|-6137|-39991
+Comunidade Harmonia|o|3008|-21724|-44954
+Conjunto Habitacional José Pascomino Milagres|o|3020|-20790|-43330
+Hathor|o|382|-9726|-49842
+Conjunto Habitacional Dario Santos Durães|o|2547|-16117|-42515
+Conjunto Habitacional José Vieira Lima|o|1768|-10368|-37202
+Conjunto Habitacional Ascendino Paiva|o|3014|-20104|-42832

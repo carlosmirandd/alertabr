@@ -1,0 +1,63 @@
+Dona Clara|b|2309|-19860|-43940|9126
+Dona Zulmira|b|3067|-18911|-48314|4128
+Dona Dom|b|1607|-7943|-36204|7796
+Dona Carlota|b|4969|-29766|-52447|5120
+Donga Michiles|b|114|-3371|-57718|4106
+Jardim Dona Júlia|b|5309|-14612|-57505|2844
+Dona Edith de Campos Favaro|b|3677|-22749|-47181|2194
+Donatos|b|4977|-33514|-53361|3399
+Dona Maroca|b|2577|-19483|-46553|3385
+Dona Francisca|b|4548|-26214|-49379|2083
+Loteamento Donato Flores|b|3870|-23367|-47866|1254
+Dona Tereza|b|4671|-30845|-51806|1479
+Dona Francisca|b|4447|-26201|-48922|567
+Dona Rosinha|b|1073|-6789|-39280|1128
+Dona Antônia|b|3700|-22798|-47679|473
+Jardim Dona Anésia|b|3532|-24106|-49322|1044
+Dona Ana|b|2363|-19531|-49497|1346
+Jardim Dona Angelina|b|3263|-22249|-43696|637
+Jardim Dona Marta / Jardim Neuza Maria|b|3352|-22888|-48505|470
+Dona Beja|b|2287|-19619|-46933|471
+Jardim Dona Nicota De Barros|b|3352|-22882|-48438|330
+Dona Ziza|b|2787|-20378|-45657|652
+Dona Diva|b|2805|-18956|-46987|277
+Dona Rita|b|4626|-29365|-51943|344
+Dona Fiota|b|2449|-21188|-45450|434
+Dona Pierina|b|4229|-25786|-53315|271
+Dona Mercedes|b|4299|-26217|-51099|141
+Dona Jordina|b|4563|-28329|-49188|224
+Dona Joaquina do Pompéu|b|2850|-19208|-45035|35
+Dona América|d|3144|-21162|-41412
+Dona Mariana|d|3258|-22153|-42620
+Donato|d|1033|-4239|-40685
+Dona Otília|d|4958|-28102|-54938
+Dona Bilina|q|3242|-22918|-43511
+Dona Bilina 2|q|3242|-22927|-43514
+Dona Creia|p|3033|-19348|-44195
+Vila Dona Rita|p|5090|-30343|-51012
+Dona Maria|p|2110|-11504|-38298
+Condomínio Dona Ivone|n|3235|-22748|-43549
+Dona Catarina I|n|3586|-23432|-47232
+Dona Catarina II|n|3586|-23429|-47237
+Loteamento Dona Joaquina|n|2850|-18907|-45106
+Dona Guilherminda|q|3116|-18571|-39746
+Dona Geraldina|q|4925|-31440|-53095
+Dona Juscelina|q|425|-7155|-48691
+Dona Domicilia|q|390|-7224|-48620
+Dona Eva|q|390|-7214|-48665
+Dona Juscelina|q|390|-7147|-48609
+Dona Eunice|a|324|-5907|-48215
+Dona Antônia|a|1303|-7302|-34824
+Don Orione|o|3139|-19385|-40303
+Dona Maria do Cajari|o|302|-585|-52156
+Donato|o|1059|-5379|-38131
+Dona Helena|o|1307|-7141|-35114
+Dona Emília|o|3232|-20989|-42103
+Dona Belinha|o|4985|-27771|-54709
+Os Donatos|o|2945|-16541|-40208
+Vila da Dona Mocinha|o|2516|-22022|-46003
+Donzela|o|370|-8716|-47516
+Dona Isabel|o|2526|-18147|-43209
+Donatos|o|2546|-16934|-40744
+São Donato|o|4536|-26564|-53032
+Comunidade Dona Zilá|o|2827|-18362|-41588

@@ -1,0 +1,96 @@
+Jundiaí Mirim|b|3560|-23147|-46869|5634
+Junco|b|1057|-3676|-40363|4602
+Vila Junqueira|b|3801|-23691|-46510|2143
+Junqueira|b|2630|-18986|-49450|3810
+Junco|b|826|-7079|-41433|3746
+Junco|b|5201|-16099|-57687|2994
+Bairro Junqueira|b|3870|-23342|-47843|553
+Jung|b|4730|-28661|-53614|614
+Junco|b|896|-3589|-40549|804
+Jundiaizinho|b|3314|-23236|-46619|59
+Jundiapeba|d|3610|-23549|-46260
+Junco|d|2044|-9675|-40606
+Junco|d|2034|-11328|-40171
+Juncal|d|2523|-22771|-46285
+Junqueira|d|3618|-20821|-49867
+Junco de Minas|d|2695|-17943|-42195
+Jundiá|d|1554|-7988|-36582
+Junco|p|1062|-5965|-40345
+Junco|p|1953|-10550|-38737
+Juncal|p|611|-2288|-45271
+Junco da Lage Nova|p|1908|-10573|-39668
+Junco|p|1496|-8212|-39346
+Lagoa do Junco|p|2144|-10805|-39045
+Junco|p|2232|-11343|-39445
+Junco Novo|p|1893|-11792|-41543
+Junco|p|619|-4815|-44450
+Fazenda Jundiá|p|1720|-9301|-35497
+Junco|p|1510|-7821|-35715
+Jundiaí|i|5198|-15476|-52893
+Junquinho|q|1892|-13811|-42409
+Jundiaquara|n|3775|-23583|-47591
+Jundiba Cinta Vermelha|i|2280|-16747|-42037
+Jundiacanga|n|3299|-23571|-47680
+Jundiaquara|n|3299|-23574|-47601
+Povoado Juncal 2|q|467|-3364|-44780
+Juncado|n|3167|-19089|-40143
+Junco Manso|q|1009|-3236|-40159
+Junco Manso 1|q|1009|-3236|-40149
+Junco|q|861|-8362|-42258
+Lagoa do Junco|q|1805|-10928|-38197
+Junco|n|1756|-10785|-37378
+Junco|n|930|-4186|-40943
+Jundiaí - Jacarequara|q|205|-1519|-48109
+Lagoa do Junco|q|603|-3436|-43983
+Junco|a|1698|-8909|-35163
+Sítio Junco|o|989|-7178|-39262
+Sítio Junco I|o|989|-7174|-39261
+Sítio Junco II|o|989|-7176|-39257
+Junco|o|2490|-20003|-44935
+Junco|o|501|-4791|-43275
+Junquerlândia|o|5370|-17709|-48752
+Junco Custódio|o|1039|-5005|-39148
+Junco Novo|o|1039|-5005|-39120
+Junco Novo III|o|1039|-5042|-39151
+Lagoa do Junco|o|903|-4657|-37921
+Junco|o|1770|-11213|-37451
+Junco e Lustal|o|1062|-5956|-40349
+Juncal 01|o|2523|-22765|-46279
+Juncal 02|o|2523|-22755|-46268
+Junco|o|1585|-7855|-35168
+Junco|o|2064|-12933|-42669
+Fazenda Junco|o|2027|-10861|-39810
+Junco|o|582|-5727|-43454
+Junco|o|2098|-12836|-39043
+Junco|o|1806|-9941|-37250
+Junco Manso de Dentro|o|996|-3230|-40177
+Juncal|o|3699|-23039|-46345
+Junco|o|1796|-10402|-37282
+Junco|o|948|-3848|-40278
+Jundiá da Capelinha|o|1581|-8738|-35993
+Jundiá de Baixo|o|1581|-8751|-36008
+Sítio Jundiaí|o|1576|-7680|-35547
+Junqueira|o|3392|-20830|-51562
+Sítio Junco|o|1333|-6822|-35270
+Lagoa do Junco|o|2184|-11020|-41703
+Comunidade do Junco|u|2573|-19110|-49824
+Junco 2|o|1756|-10790|-37384
+Junco|o|2210|-13625|-42513
+Sítio Junco|o|929|-6558|-39395
+Sítio Junco|o|1382|-7290|-37955
+Jundiá de Cima|o|1554|-8011|-36605
+Junco|o|2084|-10689|-40981
+Sítio Junco|o|1640|-7848|-38123
+Junco I|o|1843|-12020|-44805
+Fazenda Junco|o|2156|-14236|-42140
+Sítio Junco 1|o|1510|-7827|-35711
+Sítio Junco 2|o|1510|-7825|-35719
+Lagoa do Junco|o|1582|-8909|-36691
+Junça|o|1799|-10579|-36655
+Lagoa do Junco|o|1799|-10480|-36623
+Fazenda Junqueira|o|5135|-23662|-54104
+Juncal|o|298|2203|-50858
+Junco|o|2395|-20604|-44799
+Junior Bomba|o|644|-3828|-45216
+Juncal|o|3010|-22737|-45897
+Junqueira|o|1820|-10342|-37375

@@ -1,0 +1,27 @@
+Charqueadas|b|4701|-29188|-51220|16310
+Charitas|b|3222|-22934|-43098|10509
+Charneca|b|1495|-8292|-35055|10989
+Charnequinha|b|1495|-8296|-35044|8208
+Charneca|b|2315|-20018|-44246|751
+Charrua|b|4663|-30138|-51981|1895
+Charqueada|b|3100|-20766|-41542|732
+Charrua Polidoro|i|4931|-30181|-51066
+Charco|p|2515|-14992|-42834
+Charco|q|643|-2936|-44972
+Charco|q|628|-2939|-44965
+Charqueada de Baixo|n|4056|-24493|-50710
+Charneca|o|2768|-19780|-44910
+Charretinha|o|2750|-21082|-42381
+Charqueadinha|l|4056|-24460|-50725
+Sítio Charquinoe|o|3310|-22602|-47116
+Charco|o|1494|-8700|-37255
+Charco|o|2060|-13829|-41881
+Charquinho|o|2515|-14973|-42846
+Charqueada|o|4827|-32589|-53313
+Sítio Charco Fechado|o|1674|-9634|-36744
+Charnecas|o|929|-6735|-39338
+Charquinho|o|2703|-22332|-45281
+Charneca|o|898|-5369|-38178
+Charco|o|2477|-22621|-45392
+Charco|o|2054|-13442|-40232
+Charneca|o|1053|-5371|-38208

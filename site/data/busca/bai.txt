@@ -1,0 +1,60 @@
+Bairro Alto|b|4005|-25411|-49207|42767
+Bairro da Paz|b|2162|-12929|-38375|20933
+Bairro E|b|3241|-22510|-41948|28713
+Bairro Aruana|b|1754|-11008|-37079|17517
+Cidade Baixa|b|4931|-30040|-51223|13014
+Bairro das Laranjeiras|b|3166|-20128|-40191|17109
+Bairro I|b|3241|-22482|-41918|25310
+Bairro G|b|3241|-22500|-41934|21123
+Bairro das Indústrias I|b|2309|-19967|-44007|7401
+Bairro B|b|3241|-22544|-41974|16192
+Bairro F|b|3241|-22516|-41923|15415
+Bairro A|b|3241|-22529|-41982|14744
+Bairro Novo do Carmelo|b|1501|-8021|-34981|12142
+Bairro Novo das Indústrias|b|2309|-19975|-43997|4560
+Bairro Novo|b|1575|-8002|-34843|7810
+Bairro D|b|3241|-22526|-41948|10033
+Bairro H|b|3241|-22495|-41909|9201
+Bairros Chácaras|b|3338|-23794|-46077|11870
+Bairro C|b|3241|-22522|-41970|6705
+Baía do Sol|b|169|-1069|-48351|3004
+Bairu|b|2663|-21739|-43350|3949
+Bairro dos Estados|b|1501|-8026|-34975|5964
+Baixa Grande|b|1652|-9734|-36672|4716
+Bairro de Fátima|b|3166|-20248|-40264|3143
+Bairro da Fonte|b|108|-7270|-64803|6950
+Bairro Novo|b|219|-1361|-48337|4666
+Baixa de Quintas|b|2162|-12964|-38492|1459
+Baixão|b|1652|-9749|-36670|2902
+Bairro das Indústrias II|b|2309|-19959|-44000|1119
+Bairro K|b|3241|-22456|-41884|2814
+Novo Bairro|b|171|-1344|-48243|3736
+Bairro Verde|b|3700|-22750|-47641|1927
+Novo Bairro|b|114|-3405|-57694|3620
+Baixo Grande|b|3252|-22858|-42058|3006
+Baixa União|b|16|-8773|-63906|1441
+Baiminas|b|3112|-20858|-41104|1764
+Bairro Novo|b|1607|-7953|-36203|1872
+Baixa Grande|b|1588|-8348|-36677|2206
+Bairro Industrial|b|19|-11717|-61792|2230
+Baixa da Ema|b|829|-3927|-41720|2827
+Bairro J|b|3241|-22425|-42007|1295
+Baixa Verde|b|182|-2253|-49502|1311
+Bairro de Fátima|b|3263|-22241|-43712|1603
+Novo Bairro|b|4467|-26770|-53198|2112
+Baixada da Itapuca|b|3237|-22473|-44484|1249
+Bairro Baixo|b|1757|-10913|-37037|1493
+Bairro L|b|3241|-22427|-41937|936
+Bairro Novo|b|3185|-21138|-41672|1565
+Cidade Baixa|b|4663|-30104|-51948|1671
+Bairro Elite|b|3237|-22472|-44476|809
+Bairro de Americana|b|3870|-23319|-47783|731
+Cidade Baixa|b|4992|-29953|-51716|1343
+Baixa Verde|b|1511|-8662|-35721|1009
+Bairro Novo|b|3166|-20059|-40189|349
+Baixão|b|760|-2843|-41812|1457
+Bairro Junqueira|b|3870|-23342|-47843|553
+Baixada|b|4168|-26237|-52672|566
+Baixada Fluminense|b|4593|-28515|-49325|944
+Bairro Velho|b|3532|-24118|-49344|714
+Bairro Bela Vista|b|3870|-23333|-47819|452

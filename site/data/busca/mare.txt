@@ -1,0 +1,39 @@
+Maré|b|3242|-22860|-43242|124832
+Marechal Hermes|b|3242|-22859|-43371|41507
+Marechal Rondon|b|2162|-12914|-38469|17312
+Marechal Rondon|b|934|-3776|-38625|18849
+Mar e Céu|b|3478|-23975|-46203|18085
+Marechal Rondon|b|4685|-29915|-51166|15251
+Marechal Floriano|b|4701|-29163|-51204|8766
+Jardim Marek|b|3801|-23675|-46492|4373
+Maresias|b|3833|-23784|-45566|6755
+Mares|b|2162|-12941|-38502|973
+Mar Grosso|b|4452|-28485|-48768|3050
+Maresia|b|114|-3400|-57715|1300
+Marechal Rondon|b|1|-9931|-63058|982
+Marechal|b|4114|-24570|-54039|1132
+Marechal Rondon 02|b|1|-9926|-63050|817
+Mar Azul|b|3105|-19918|-40104|179
+Marechal Rondon|b|138|2786|-60692
+Marechal Bormann|d|4377|-27190|-52651
+Marechal Rondon|d|5203|-13299|-58039
+Mar Grande|d|2237|-12994|-38704
+Nova Marechal Rondon|d|23|-10135|-65180
+Vila Mar|p|2079|-12396|-37913
+Marengo|p|616|-3150|-44377
+Mar do Norte|n|3241|-22442|-41864
+Mar Verde|n|3387|-23563|-45296
+Mar Vermelho|p|2531|-19199|-43075
+Mareta|p|1222|-6218|-35553
+Marechico|i|475|-5606|-45426
+Marekwa|i|5203|-13623|-58127
+Maretxa|i|121|-1199|-60190
+Distrito Marechal Rondon|n|23|-10135|-65181
+Marechal Castelo Branco|a|209|-5152|-49385
+Loteamento Maresias|l|5180|-20565|-51877
+Chácaras Mar de Minas|o|2281|-18856|-48080
+Mal Acabado|o|1817|-11063|-37182
+Lagoa dos Marenais|o|2515|-14873|-42782
+Marechal|o|3976|-25531|-53667
+Marechal Dutra|o|26|-9487|-63415
+Fazenda Maretas|o|2995|-18381|-42654

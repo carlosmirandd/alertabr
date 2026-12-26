@@ -1,0 +1,109 @@
+Nova Santa Marta|b|4970|-29683|-53858|12716
+Marta Helena|b|3067|-18879|-48269|7639
+Martins|b|3067|-18910|-48283|7233
+Martelos|b|2663|-21767|-43372|6932
+Martello|b|4359|-26795|-50986|13822
+Santa Martha|b|3174|-20289|-40310|8160
+São Martinho|b|4587|-28433|-49019|6732
+Martinica|b|5090|-30116|-51065|4531
+Santa Marta|b|5219|-15575|-56101|2026
+Santa Marta|b|4648|-29179|-51500|2890
+Marta Helena|b|2630|-18981|-49479|2242
+Santa Marta|b|4683|-29371|-50842|2329
+Martinelli|b|3115|-19528|-40655|929
+Santa Marta|b|4671|-30833|-51818|1142
+Martini|b|4873|-28468|-52821|1236
+Martini|b|4760|-28734|-52832|1248
+Santa Marta|b|4959|-30269|-54920|597
+Residencial Martins|b|5072|-29085|-53846|271
+Santa Marta|b|3105|-19872|-40082|65
+Martinésia|d|3067|-18748|-48420
+Martinho Prado Júnior|d|3611|-22289|-47134
+São Martinho|d|4969|-29505|-52423
+Martim Francisco|d|3612|-22525|-46955
+São Martinho|d|4222|-23197|-51441
+Martins Guimarães|d|2669|-20084|-45399
+Martinslândia|d|958|-4305|-40819
+Santa Marta|d|3128|-20513|-41717
+São Martinho d'Oeste|d|3279|-21575|-50274
+Martinópolis D'Oeste|d|4018|-24093|-52698
+Santa Marta (Brazlandia)|p|5569|-15532|-48188
+Martelo|q|2162|-12748|-38537
+Chácaras Martins|p|2804|-18639|-46342
+São Martins|p|501|-4831|-42931
+Martins|p|174|-1245|-46949
+Vila Martinho|p|223|-2001|-48645
+São Martinho|p|2683|-21646|-42579
+Martins|p|302|-579|-52296
+Parque São Martinho|n|3610|-23613|-46234
+Martins|p|285|-1242|-46952
+Santa Marta|p|731|-10234|-45181
+Martins Pinheiro|p|217|-791|-47565
+Centro dos Martins|p|561|-2594|-45966
+São Martinho|p|4409|-28379|-49021
+Martinópolis|p|5532|-14070|-49838
+Morro dos Martins|p|1211|-5100|-35760
+Jardim Santa Marta|n|3774|-23197|-47269
+Vila Martins|n|3774|-23163|-47270
+Mártires de Abril|a|169|-1093|-48388
+Martins Katukina 1|i|57|-7774|-72210
+Marta|q|156|-1697|-54941
+Comunidade Santa Marta do Lago do Elias|i|114|-3721|-58226
+Martinópolis|p|2547|-16064|-42481
+Comunidade Santa Marta|i|125|1414|-68419
+São Martinho|i|125|10|-68799
+Martinho Campos|q|3058|-21396|-45647
+Martinópolis|p|331|-7904|-48561
+Martins|q|621|-2802|-45068
+Lagoa dos Martins|q|872|-9230|-42783
+Martião|i|97|-2602|-65532
+São Martins|i|210|-6136|-57675
+São Martins|q|821|-8238|-41274
+Lagoa do Martinho|q|1921|-11200|-42022
+Santa Marta do Atapi|i|113|-3154|-64531
+Mártires d'Eldorado|a|1784|-10825|-37609
+Vila Martins|n|2976|-19422|-42155
+Martins|q|2646|-17181|-42203
+Martins|q|2944|-18418|-43244
+Vila Martins Pereira|a|147|1055|-60386
+São Martinho|o|3191|-22013|-41206
+Martírios|o|5381|-17813|-47417
+Mártires da Terra|a|431|-6081|-48128
+São Martinho|o|3883|-21891|-50450
+São Martins|o|1062|-5997|-40103
+Martins|o|2669|-20086|-45421
+São Martinho|l|4572|-28620|-49441
+Lagoa dos Martins|o|673|-4905|-42547
+Martins|o|3847|-22665|-46496
+Martins|o|2340|-20262|-44042
+Martins|o|2775|-20713|-44869
+Lagoa dos Martins|o|2845|-20350|-45945
+Santa Marta|o|2515|-14857|-42768
+Vila São Martins|o|1972|-12771|-40334
+Vila Martins|o|3595|-22066|-51159
+Santa Marta|o|1565|-8928|-40265
+Sítio Martins|o|1565|-9046|-40176
+Vila Martins|o|2595|-19576|-42118
+Sítio Martins dos Portela|o|939|-3630|-40876
+Martins|o|2796|-22601|-45883
+Lagoa dos Martins|o|938|-4322|-38421
+Martinzinho|o|4663|-30159|-51934
+Marta|o|4136|-25547|-48782
+Martins|o|828|-6752|-40789
+Martins|o|602|-2524|-45326
+Martins|o|2373|-20773|-45259
+Santa Marta|o|2559|-16629|-43304
+Martezona|o|2121|-12026|-39564
+Martins|o|2466|-20719|-45513
+Martins|o|2965|-19748|-43336
+Martins|o|2454|-18595|-42413
+Martins|o|3022|-20962|-43597
+Martins|o|2262|-18964|-42016
+Santa Marta|o|3328|-25060|-48558
+Martins|o|2839|-22495|-45497
+Martins|o|4307|-24694|-49533
+Vila Martins|o|2320|-22159|-44409
+Martin Ribeiro|o|813|-8690|-44133
+Vila Martins|o|3367|-21957|-51202
+Martins|o|2408|-21112|-44574
+Martins|o|2677|-20779|-43430

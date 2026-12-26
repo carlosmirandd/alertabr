@@ -1,0 +1,60 @@
+Várzea|b|1596|-8049|-34976|70946
+Vila Valqueire|b|3242|-22888|-43367|34024
+Vargem Pequena|b|3242|-22982|-43460|31307
+Valéria|b|2162|-12865|-38434|30817
+Vargem Grande|b|3242|-22972|-43492|21350
+Vasco da Gama|b|1596|-8012|-34919|26631
+Vasco da Gama|b|3242|-22891|-43227|14471
+Vaz Lobo|b|3242|-22859|-43328|10995
+Valentina|b|1337|-7198|-34847|20890
+Vale Quem Tem|b|882|-5050|-42740|16292
+Vale do Ipê|b|3183|-22704|-43341|19694
+Vale dos Lagos|b|2162|-12933|-38418|10204
+Varjão|b|1337|-7148|-34873|14290
+Vassoural|b|1509|-8299|-35967|16523
+Vila Valparaíso|b|3801|-23668|-46547|12490
+Valverde|b|3224|-22805|-43542|12007
+Vale dos Bandeirantes|b|2663|-21717|-43350|12990
+Vale do Jatobá|b|2309|-20008|-44038|7202
+Varjota|b|949|-3734|-38486|6703
+Vallim|b|3066|-19781|-47912|13201
+Vale das Pedrinhas|b|2162|-13008|-38481|6129
+Vale Encantado|b|3173|-20376|-40344|10053
+Val-de-Cães|b|169|-1387|-48476|7068
+Vale do Gavião|b|882|-5029|-42741|8184
+Distrito de Várzea Nova|b|1416|-7121|-34960|14624
+Vargem Grande|b|4176|-25446|-49175|14157
+Valter Cardozo Costa|b|1770|-11241|-37428|15165
+Vale do Sol|b|3700|-22688|-47711|7172
+Jardim Valo Verde|b|3434|-23655|-46808|8111
+Valparaíso|b|3166|-20198|-40262|5707
+Varadouro|b|1575|-8017|-34856|6566
+Várzea do Palácio|b|3479|-23472|-46500|4137
+Vargem do Bom Jesus|b|4398|-27446|-48436|5380
+Várzea|b|3260|-22413|-42967|7917
+Várzea da Matriz|b|903|-4559|-37760|10186
+Vale Verde|b|303|-48|-51101|5302
+Vargem Grande|b|4398|-27460|-48449|4899
+Vila Valença|b|3836|-23965|-46376|5672
+da Várzea|b|4451|-27836|-50308|7023
+Vale do Sol|b|1110|-5932|-35275|5842
+Vargem das Flores / C. H. Jalila C. Pedrosa|b|2315|-19929|-44175|4964
+Valparaíso|b|4347|-26953|-49079|5041
+Várzea das Moças|b|3247|-22901|-42974|3431
+Várzea Fria|b|1620|-7996|-35025|6907
+Vale dos Reis|b|3113|-20325|-40431|4129
+Vale do Jacuípe|b|1957|-12259|-39026|3240
+Nova Valverde|b|3113|-20319|-40391|3916
+Jardim do Vale|b|3475|-22779|-45182|5785
+Varginha|b|3811|-23783|-46491|2778
+Várzea|b|4987|-28645|-56019|6782
+Varadouro|b|1337|-7117|-34889|2469
+Valparaíso|b|11|-10871|-61920|4629
+Vale do Sol|b|2558|-18911|-41956|3584
+Várzea das Moças|b|3222|-22914|-42978|2799
+Vale do Piracanã|b|208|-4245|-55973|4386
+Várzea Grande|b|4788|-29420|-50863|6354
+Vargem de Fora|b|4398|-27448|-48458|2428
+Vale Verde|b|2558|-18831|-41951|3125
+Varginha|b|3223|-22306|-42498|3397
+Jardim Vazame|b|3434|-23658|-46801|2926

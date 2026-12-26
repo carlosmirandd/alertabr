@@ -1,0 +1,627 @@
+Itanhangá|b|3242|-22986|-43310|68537
+Itapuã|b|2162|-12940|-38358|60968
+Itaím|b|3479|-23474|-46397|29158
+Itaperi|b|949|-3789|-38551|22213
+Itararé|b|882|-5105|-42759|31857
+Itinga|b|2057|-12891|-38345|47854
+Itoupava Central|b|4347|-26794|-49091|38048
+Itapuã|b|3173|-20351|-40289|31611
+Praia de Itaparica|b|3173|-20371|-40304|28676
+Itinga|b|2162|-12879|-38357|15913
+Itapegica|b|3479|-23484|-46555|19328
+Itacaranha|b|2162|-12888|-38483|14997
+Itacorubi|b|4398|-27583|-48501|23593
+Jardim Itu|b|4931|-30020|-51138|17565
+Itaim|b|3871|-23033|-45524|25846
+Itaúna|b|3247|-22792|-43031|15737
+Itoupavazinha|b|4347|-26854|-49108|20779
+Itaoca|b|949|-3772|-38556|10544
+Itapoã|b|2309|-19838|-43959|9938
+Itaigara|b|2162|-12993|-38467|9261
+Itaum|b|4447|-26334|-48831|14449
+Itoupava Norte|b|4347|-26884|-49076|16957
+Itaipu|b|2309|-19991|-44050|7191
+Itinga|b|4328|-26410|-48798|23902
+Itaipu C|b|4030|-25449|-54568|12066
+Itaipu|b|3183|-22726|-43428|9707
+Itambé|b|934|-3721|-38646|10583
+Itinga|b|4447|-26382|-48824|8352
+Itapema|b|3478|-23933|-46300|10419
+Itaipu|b|3222|-22958|-43036|7862
+Itararé|b|3836|-23969|-46364|8792
+Jardim Itália|b|5219|-15599|-56061|6764
+Itália|b|4261|-25564|-49192|7683
+Itararé|b|3174|-20296|-40307|7377
+Itaipava|b|4436|-26944|-48737|7712
+Itaciba|b|3113|-20322|-40373|6930
+Itoupava Seca|b|4347|-26893|-49085|6581
+Ititioca|b|3222|-22899|-43072|5864
+Itapema do Norte|b|4439|-26068|-48618|13912
+Jardim Itália|b|4377|-27106|-52622|6611
+Jardim Itapuã|b|3700|-22754|-47662|5628
+Itapetinga|b|3314|-23193|-46558|7596
+Itaberaba|b|2044|-9471|-40472|6329
+Itararé|b|4970|-29674|-53796|5867
+Itanguá|b|3113|-20329|-40392|5296
+Itaipu A|b|4030|-25502|-54570|5616
+Itamarati|b|93|-4105|-63130|8836
+Itaóca|b|3247|-22779|-43061|3531
+Jardim Itapoan|b|3801|-23632|-46490|3669
+Itaúna II|b|119|-2647|-56744|7226
+Nova Itaparica|b|3173|-20376|-40318|3968
+Parque Itaipu|b|4120|-23451|-51977|3836
+Itapebussu|b|3125|-20663|-40508|5699
+Itapecerica|b|3871|-23065|-45537|4190
+Itararé|b|1293|-7253|-35880|3713
+Itatinga|b|3833|-23814|-45418|6473
+Itacolomi|b|2315|-19923|-44174|3363
+Itatiaia|b|2309|-19868|-44013|1762
+Residencial Itaparica|b|3173|-20356|-40305|2823
+Nova Itabuna|b|2003|-14812|-39304|3919
+Itachere|b|4987|-28638|-56009|5857
+Itaúna I|b|119|-2641|-56746|4775
+Itaquari|b|3113|-20329|-40362|2999
+Jardim Itapemirim|b|3112|-20857|-41155|3609
+Nova Itaituba|b|208|-4250|-55999|4062
+Residencial Itamaraty|b|5219|-15588|-56037|2237
+Nova Itanhaém - Interior|b|3519|-24162|-46773|4143
+Jardim Itália I e II, São Conrado e Botânico|b|4120|-23454|-51943|2568
+Itaperu|b|882|-5048|-42822|1925
+Vila Itapuca|b|3237|-22473|-44480|3689
+Itaunense|b|2626|-20097|-44612|4004
+Itacoatiara|b|3222|-22972|-43030|2209
+Itaguaí|b|3615|-24129|-46701|4481
+Itapemirim|b|3113|-20357|-40378|2371
+Itapoã|b|934|-3715|-38671|2315
+Nova Ituiutaba I|b|2630|-19014|-49453|3591
+Itaúna|b|3255|-22933|-42476|3706
+Itanhangá|b|5122|-20470|-54602|1641
+Itapecuruzinho|b|501|-4899|-43355|2993
+Itaiteua|b|169|-1270|-48446|1400
+Itacanema|b|1798|-10912|-37120|2636
+Itaville|b|3203|-22737|-42813|2476
+Itaguaçu|b|4398|-27614|-48592|1761
+Itaipu|b|4130|-25298|-54107|3927
+Jardim Itambi|b|3203|-22748|-42955|2378
+Vila Itoupava|b|4347|-26730|-49067|1972
+Itamarati|b|3203|-22724|-42901|2321
+Itapoã|b|5144|-22298|-53818|4508
+Jardim Itamarati|b|3352|-22859|-48463|2498
+Itapoã|b|1652|-9748|-36640|1989
+Itaóca|b|3615|-24104|-46691|3131
+Itaguá|b|3888|-23454|-45067|2693
+Itutinga-Pilões|b|3416|-23891|-46457|2467
+Itrapoã|b|3753|-23674|-46365|2424
+Novo Itabirito|b|2606|-20262|-43776|3018
+Itaíba|b|4379|-27242|-52042|2423
+Jardim Itararé|b|1293|-7261|-35875|1296
+Vila Itú|b|4978|-29186|-54880|2613
+Itapary|b|633|-2530|-44043|1359
+Vila Itiberê|b|4164|-25533|-48521|1645
+Itaputera|b|3105|-19830|-40283|1700
+Jardim Itamarati|b|2804|-18558|-46521|1388
+Nova Itanhaém - Praia|b|3519|-24170|-46762|1566
+Itambi|b|3203|-22734|-42955|1201
+Itaquanduba|b|3499|-23798|-45360|2301
+Itapoama|b|1495|-8297|-34956|1174
+Praia do Itamambuca|b|3888|-23398|-45002|1495
+Jardim Itália|b|5307|-12555|-55730|1356
+Jardim Itália|b|4032|-26053|-53047|1425
+Jardim de Itapoan|b|3677|-22767|-47143|1311
+Itapagé|b|4779|-27356|-53414|2021
+Italiana|b|4902|-28287|-53521|1738
+Jardim Itália|b|3|-11419|-61477|1110
+Jardim Itamarati|b|5260|-14790|-57281|2076
+Jardim Itália|b|4378|-28595|-49333|1937
+Itaipu B|b|4030|-25491|-54592|718
+Vila Nova Itatinga|b|3535|-23110|-48608|1804
+Itapocu|b|4328|-26555|-48722|1201
+Itaguassu|b|3499|-23802|-45361|1373
+Nova Itapira|b|3525|-22435|-46835|1013
+Itaparica|b|3105|-19972|-40145|830
+Itapetinga|b|1162|-5220|-37380|555
+Itaí|b|4746|-30004|-51301|990
+Nova Itália|b|4593|-28506|-49320|1113
+Itajacuru|b|3990|-25306|-49201|441
+Itapiruba|b|4422|-28328|-48713|602
+Itanema|b|3175|-22929|-44369|373
+Itapechinga|b|3353|-22971|-46583|363
+Jardim Itália|b|3352|-22857|-48455|337
+Jardim Itália|b|4471|-28832|-49641|881
+Jardim Itatiaia|b|3434|-23665|-46895|236
+Itaipú|b|4229|-25793|-53304|531
+Jardim Itália|b|4161|-24293|-53839|357
+Jardim Itamarati II|b|5260|-14789|-57278|373
+Itacolomy|b|2842|-17355|-44933|195
+Residencial Itamarati|b|5260|-14785|-57285|266
+Itatuba|b|3434|-23652|-46909|98
+Itaperu|b|3700|-22690|-47745|69
+Jardim d'Itália|b|3789|-22461|-47528|180
+Jardim Itália|b|4461|-27137|-51478|201
+Itaipu|b|4536|-26614|-53057|229
+Itapecerica|b|3499|-23908|-45457|79
+Nova Itabaiana|b|1331|-7335|-35320|92
+Vila Italiana|b|4732|-29517|-51986|112
+Jardim Itália|b|4351|-26733|-52385|175
+Itapocu|b|4383|-26430|-49227|94
+Itapoã|r|5569|-15745|-47761
+Residencial Ituiutaba|b|2630|-18999|-49448|28
+Itália|b|4880|-29214|-52036|97
+Itaim Bibi|d|3829|-23586|-46682
+Itaim Paulista|d|3829|-23498|-46401
+Itaquera|d|3829|-23540|-46454
+Itoupava|d|4347|-26724|-49067
+Itaiacoca|d|4186|-25119|-49907
+Itaipu Binacional|b|4030|-25436|-54553
+Itaipava|d|3229|-22384|-43108
+Itacolomi|d|4791|-29886|-50998
+Itaum|d|5134|-22090|-55347
+Itamotinga|d|2044|-9095|-40099
+Itapuã|d|5090|-30280|-51020
+Itaipuaçu|d|3215|-22965|-42957
+Itaoca|d|3112|-20727|-41134
+Itaibó|d|2039|-13942|-39740
+Itajuru|d|2039|-14065|-39950
+Itauninhas|d|3164|-18582|-40142
+Itapina|d|3115|-19533|-40815
+Itaipu de Araxá|d|2287|-19601|-47210
+Itamuri|d|2750|-20993|-42372
+Itapebussu|d|995|-4029|-38927
+Itajara|d|3207|-21313|-42025
+Itaí|d|4807|-28315|-53983
+Itaitu|d|2034|-11340|-40486
+Itapeipu|d|2034|-11316|-40352
+Itapicuru|d|2000|-11336|-41931
+Itaipaba|d|1017|-4184|-38585
+Itaquaraí|d|1883|-14039|-41733
+Itapará|d|4064|-25475|-51042
+Itapeim|d|918|-4356|-38117
+Itanorte|d|5203|-14316|-57968
+Itapixuna|d|162|-1143|-46365
+Itanagé|d|2060|-13709|-42021
+Itaperuna|d|3108|-18709|-40739
+Itaipava|d|3132|-20904|-40780
+Itapecoá|d|3132|-20890|-40993
+Itacurussá|d|3214|-23055|-43866
+Itabatã|d|2091|-18009|-39864
+Itaporanga|d|15|-11628|-61198
+Itachama|d|1837|-13027|-39722
+Itaó|d|4819|-29225|-55764
+Itira|d|2280|-16764|-42013
+Itatupã|d|202|-597|-51205
+Itamirim|d|2515|-14773|-42884
+Itaporã|d|2096|-12625|-39151
+Itaúnas|d|3116|-18420|-39709
+Itacava|d|1934|-12204|-38846
+Ituí|d|2980|-21542|-42911
+Itapeaçú|d|135|-2956|-58062
+Itororó do Paranapanema|d|3705|-22609|-51722
+Itaguá|d|923|-6960|-40325
+Itapera|d|536|-2575|-43769
+Itacima|d|957|-4138|-38753
+Itapura|d|2082|-11547|-40454
+Itacolomi|d|2435|-19002|-43520
+Itaió|d|4435|-26476|-49869
+Itajutiba|d|2595|-19433|-41901
+Itaiúba|d|3618|-20718|-49881
+Itupeva|d|2081|-17486|-40471
+Itacolomy|d|1070|-3630|-39548
+Itaci|d|2399|-21016|-46005
+Ituguaçu|d|1473|-8491|-36167
+Itabôa|d|3748|-24259|-48899
+Itaici|d|3147|-20530|-41513
+Itans|d|979|-4608|-38877
+Itamotinga|d|1925|-14584|-39619
+Itaguaçu|d|5545|-19013|-50681
+Itati|d|2028|-15022|-40069
+Itaqueri da Serra|d|3536|-22341|-47915
+Itamira|d|1848|-11715|-38229
+Itamarati|d|2253|-15578|-41406
+Itaimbé|d|3131|-19664|-40836
+Itaçu|d|3131|-19703|-40785
+Itajaí|d|2101|-14953|-40098
+Itapeúna|d|3430|-24595|-48218
+Itaim|d|2349|-22387|-45887
+Itaimbezinho|d|4654|-28646|-50594
+Itamaracá|d|956|-3873|-40367
+Itajubaquara|d|1964|-11402|-42664
+Itauninha|d|2920|-19398|-43021
+Itapiru|d|2901|-16520|-40442
+Itatiaia do Alto Bonito|d|2187|-11426|-39884
+Itatingui|d|1854|-15197|-39441
+Itanhi|d|2038|-11542|-37568
+Itaoca de Cima|d|3635|-24259|-49004
+Itajubá|d|4389|-26886|-53504
+Itaíba|d|4966|-28516|-53255
+Nova Itaípe|d|2132|-13122|-40205
+Itaquerê|d|5265|-15126|-53384
+Nova Itapirema|d|3634|-21077|-49543
+Itamira|d|3154|-18253|-40513
+Itapuca|d|4621|-28896|-52036
+Itabaiana|d|3146|-17939|-40548
+Itapiruçu|d|2790|-21461|-42352
+Itaiá|d|1959|-14879|-39916
+Itaboca|d|2934|-22045|-44080
+Itajubatiba|d|1298|-7022|-37651
+Itapanhoacanga|d|2269|-18785|-43432
+Itaúba|d|4765|-29295|-53189
+Vila Ituim|d|4871|-28557|-51347
+Itererê|d|3096|-22590|-45433
+Ita Endy|i|3829|-23462|-46777
+Itakupe|i|3829|-23447|-46763
+Itamatatuba|p|303|759|-50286
+Itaúna|p|1509|-8163|-36154
+Itaipu|p|2239|-14690|-40656
+Itapirema|p|2239|-14748|-40774
+Itapecirica|p|1897|-12471|-38192
+Vila Itainópolis|p|216|-5656|-49414
+Itamaracá|p|2003|-14931|-39376
+Itamoabo|q|2162|-12797|-38527
+Itaguará|p|653|-5001|-42963
+Itaquaciara|p|3521|-23769|-46854
+Itapacurazinho|p|208|-4437|-55830
+Itapema|p|1620|-8007|-35183
+Itirapuan|p|2680|-21303|-44931
+Itaperinha|p|1784|-10827|-37722
+Itaguaruna|p|1064|-3748|-40918
+Itapicuru|p|2196|-10413|-40187
+Itapéua|p|93|-4059|-63028
+Italma|p|1929|-11638|-39376
+Itaíba|p|2002|-12441|-40330
+Itaçú|p|292|-1253|-46313
+Itabrasil|p|2012|-16970|-39968
+Itaporanga|p|1722|-10225|-36569
+Itapema|p|2175|-12716|-38759
+Itinga|n|3848|-23581|-47532
+Chácaras Itapeti|p|3790|-23370|-46218
+Itapéua|p|255|-663|-47285
+Itapocu|q|4447|-26335|-48845
+Itiúba|p|2035|-13725|-39791
+Itajubá|p|195|-776|-47809
+Itatiaia|p|2780|-20492|-43600
+Itapera|p|2198|-9757|-41934
+Itaipu|p|608|-3114|-44221
+Itamirim de Baixo|p|608|-2920|-44231
+Itapicuru d'Água|p|2040|-9974|-38309
+Itaquera|p|147|-1112|-61584
+Itapecerica|p|2075|-12754|-38918
+Itaperacema|p|1067|-3802|-40933
+Itabocal|p|207|-1869|-47391
+Itaparica do Gama|p|1923|-10478|-38559
+Itapaí|p|1043|-4277|-38726
+Itapai II|p|1043|-4274|-38736
+Itans|p|1961|-10882|-45196
+Itacuruçá|p|217|-677|-47520
+Ituqui|q|264|-2459|-54688
+Itapicuru|p|1796|-10567|-37297
+Itatuaba|p|536|-2672|-43953
+Itareru|p|2232|-11364|-39280
+Itapetingui|p|1838|-12448|-38716
+Itacimirim|n|1897|-12620|-38050
+Itambé|q|5316|-15627|-56116
+Itã|p|141|1525|-60665
+Itabaí|p|2063|-15425|-40466
+Comunidade Itapuru|p|84|-4292|-61806
+Itapeba|p|3121|-18323|-40636
+Itans|p|563|-3129|-44921
+Novo Itamaraty|p|1896|-15326|-39540
+Itapicuru|p|1684|-10160|-36656
+Itaberoê|p|2030|-13679|-39126
+Itainzinho|p|821|-7981|-40877
+Itabiquari|p|643|-2844|-44814
+Itapicuru|p|2127|-10800|-40380
+Itã|p|1506|-7772|-37722
+Parque Itaipu|n|3813|-22065|-47806
+Itaty (Morro dos Cavalos)|i|4491|-27804|-48638
+Italegre|p|1858|-11868|-40247
+Itiúba|p|2212|-13580|-39221
+Itaúba|p|327|-5429|-47861
+Itapicuru|p|1924|-11060|-38562
+Itererezinho|p|463|-1569|-45098
+Itatuba|p|3825|-23825|-46975
+Itans|p|511|-3752|-44932
+Itapé|n|3759|-22315|-47701
+Itumirim|p|2033|-14692|-42071
+Italiano|p|540|-5069|-45605
+Itaipu|p|1010|-3854|-40811
+Itaubal|p|309|1581|-50903
+Itabocal|p|188|-937|-48229
+Itajura|p|188|-992|-48224
+Itapoã|i|1990|-15006|-39007
+Itapuã|i|1990|-15002|-39001
+Itaipavas|p|243|-6772|-48973
+Itaporanga|n|2137|-16664|-39143
+Alto Itacuruçá ou São Alto|q|151|-1891|-48926
+Itiúca|p|2099|-13585|-39051
+Itapicuru|p|1947|-13824|-41741
+Chácara Itaqui|n|3611|-22223|-46987
+Itabatinga|q|182|-2538|-49616
+Itabatinga 2|q|182|-2571|-49660
+Itapoçu|q|182|-2461|-49591
+Itapoçu 1|q|182|-2474|-49601
+Itabatinga M[edio|q|182|-2502|-49585
+Iterap I|i|11|-10653|-61777
+Iterap II|i|11|-10652|-61774
+Ita Aka|i|158|-3790|-52560
+Itapuama|i|158|-3648|-52367
+Itamarati|p|2045|-16878|-40011
+Residencial Itaembú|n|3534|-22960|-46761
+Fazenda Itapeva|p|3739|-23017|-47581
+Itapemirim|p|2234|-11539|-40372
+Itapuã|p|2234|-11573|-40337
+Recanto de Itumbiara/Recanto da Serra|n|5446|-18317|-49044
+Itaperinha Fuzuê|n|1784|-10928|-37689
+Itaqui|p|4047|-25320|-48522
+Chácaras Itamaraty I e II|n|3363|-23081|-45762
+Itamarati|n|5164|-22195|-55573
+Itaim|n|3587|-23285|-46644
+Praia de Itamambuca|n|3888|-23401|-45008
+Itahu|i|475|-5772|-45362
+Nova Itapecerica|p|2015|-12403|-37970
+Itacaiú|p|5360|-15029|-51299
+Jardim Itália|n|3540|-23153|-47075
+Itapew|i|533|-5874|-45974
+Itaquatiara|i|533|-5984|-45867
+Itabocal Ponte|q|284|-2370|-48074
+Itapecuru Baixo Trombetas|q|234|-1782|-55857
+Itararé|n|3435|-23787|-46817
+Jardim Itapoan|n|3622|-22929|-47252
+Itacoatiara de Piripiri|i|830|-4279|-41794
+Itaipava|p|3076|-15433|-42310
+Itanaronga|i|231|-4784|-50375
+Itaoenawa|i|231|-4582|-50248
+Itapeyga|i|231|-4791|-49932
+Itay'goa|i|231|-4692|-49806
+Itaygara|i|231|-4598|-50298
+Itacoãzinho|q|153|-1555|-48481
+Itacua Miri|q|153|-1496|-48367
+Itapuama|q|153|-1530|-48318
+Itacuanzinho|q|153|-1537|-48476
+Itamarata|i|270|-5535|-52677
+Itapema|i|270|-5629|-52685
+Itingá do Pará|n|196|-4437|-47539
+Chácaras Itália|n|3409|-22688|-47166
+Itaúba|i|112|-6202|-61976
+Comunidade Itacoatiara Mirim|i|125|-153|-67005
+Itapereira|i|125|-372|-66288
+Itapuranga|i|125|672|-67225
+Ituim|i|125|602|-69294
+Sitio Itamuzinho|i|125|-74|-67130
+Itabatinga Médio|q|166|-2709|-49456
+Itaperuçu|q|166|-2712|-49725
+Ituquara|q|166|-2790|-49666
+Itaperinha|q|659|-2806|-42385
+Itapuã|n|291|-829|-48140
+Itaquatiara|q|1860|-11346|-43214
+Condomínio Itaúna|n|4052|-23342|-51039
+Itapera|q|662|-2993|-45143
+Itacuapé|i|108|-7375|-64966
+Ituxi|i|108|-8151|-65432
+Itaxi Mirim|i|3227|-23255|-44658
+Itamarati|i|71|-8220|-70756
+Itaboca|i|80|-3753|-59386
+Itaguaçu|q|2060|-13598|-41927
+Itinga|n|3775|-23596|-47541
+Itiuba|q|1951|-12046|-38138
+Itapeky|i|157|580|-54246
+Itu Cachoeira|i|5239|-10952|-57287
+Itakamosi|n|3265|-22418|-43751
+Itamarandiba|q|2612|-17863|-42865
+Itapeti|n|3474|-23440|-46099
+Iteno|q|513|-1822|-44881
+Itapororoca|i|2165|-16338|-39014
+Itu|i|124|-2953|-69277
+Itaguá|i|3498|-24701|-47544
+Itapuã / Guanandi|i|3498|-24661|-47428
+Itabatinga Médio 1|q|222|-2502|-49582
+Itabatinga Médio 2|q|222|-2514|-49584
+de Itabatinga|q|222|-2550|-49629
+Itabatinga de Cima|q|222|-2537|-49614
+Itabatinga|q|222|-2577|-49506
+Itaboca|i|97|-2368|-66663
+Itamarati|n|1980|-14019|-39432
+Itambé|q|262|-1436|-47618
+Itapotã|i|5142|-22128|-54859
+Itekoum II|i|279|-3596|-51726
+Itaparana|i|118|-8575|-61183
+Itatuabinha|q|536|-2736|-43976
+Itatuabinha de Carrinho|q|536|-2736|-43976
+Itaboca|i|84|-4784|-62826
+Itaboca/Vila Nova|i|84|-4755|-62826
+Itahu|i|260|-1962|-46914
+Itaputyre / Itaputyri / Itaputyr / Ita Putyr|i|260|-1856|-47007
+Itawá|i|260|-1887|-46956
+Itacira Vila Conceição I|a|539|-5289|-47552
+Itacira: Vila Conceição II|a|539|-5273|-47517
+Itapeua|q|480|-2421|-44776
+Itamatatiuá|q|480|-2549|-44686
+Itambé|q|5210|-15263|-55613
+Itxeo|i|363|-12686|-50648
+Itaguara Parque|n|3704|-23411|-46976
+Itamoari|q|180|-2171|-46315
+Itapiranga|q|453|-2388|-44542
+Itamatatiua|q|453|-2545|-44664
+Itapera|q|453|-2190|-44431
+Itaperaí|q|453|-2472|-44626
+Itapuauá|q|453|-2231|-44581
+Itauaú|q|453|-2266|-44530
+Itaparana|i|89|-7486|-63780
+Itapá|i|89|-6454|-64491
+Itacurubá|q|1828|-8722|-39113
+Jardim Itaparica|n|3359|-21049|-50105
+Itererê|q|463|-1567|-45128
+Bairro Itararé|n|3280|-23565|-47260
+Iteitohaw|i|544|-5290|-45775
+Condomínio Itambé|n|2407|-20387|-46994
+Itabira|i|1691|-9072|-35708
+Itacutu|i|145|3437|-60190
+Itamoari|q|505|-2158|-46283
+Italiano|i|110|-3459|-60316
+Itaquerè|i|5202|-14428|-53236
+Itauba|i|133|-3239|-65214
+Itaqui|a|186|-1332|-48011
+Itai I|i|5303|-11256|-53221
+Itanema|n|4455|-28432|-49386
+Fazenda Itu|q|1126|-5530|-36815
+Itaparica 2|q|578|-3037|-44923
+Itaparica 3|q|578|-3042|-44920
+Itaparica|q|578|-3033|-44931
+Itapicuru|i|2972|-14804|-44250
+Itapitangui|n|3379|-24936|-47957
+Itaúba|i|103|-6498|-67988
+Nova Itália|i|75|-3410|-68225
+Itaquipé|q|590|-2585|-44963
+Itaboca 1|q|205|-1388|-47873
+Itaimbé|n|2138|-15746|-39543
+Iteno 1|q|647|-1737|-44908
+Iteno|q|647|-1747|-44902
+Itajuba|q|502|-1969|-44581
+Povoado Itapecuru|q|534|-2197|-44671
+Itapiranga|q|534|-2138|-44604
+Itapeua|q|493|-2863|-44658
+Itapunhenga|q|493|-2818|-44731
+Itapirema|a|11|-10897|-62004
+Itereré|l|3191|-21678|-41492
+Condomínio Nova Itália|n|5487|-16379|-49281
+Fazenda Itaipava|q|2248|-18961|-42441
+Condomínio Itapuã Residencial Park|n|3804|-21014|-50440
+Itamoari|q|482|-1799|-46311
+Itxala|i|5300|-10654|-50603
+Itamaracá|n|3881|-20279|-50920
+Itahy|i|176|-5997|-48629
+Jardim Itália|n|3769|-21365|-49480
+Itero|i|5186|-11758|-51703
+Chácaras de Itapuã|n|4275|-22981|-50924
+Itumirim|n|5343|-18519|-52093
+Itutinga Pilões|o|3811|-23823|-46509
+Itapema II|a|2175|-12715|-38786
+Itacarambizinho|i|2731|-14834|-44338
+Lagoa de Itaparica|a|2243|-10993|-42760
+Vila Ito|n|3746|-24640|-49003
+Itaiobaia|o|3166|-20143|-40360
+Itapeti 2|o|3610|-23396|-46180
+Novo Itapicuru|a|2021|-11148|-38295
+Itabaiana|a|1698|-8921|-35185
+Vila Itatinga|u|3338|-23776|-46111
+Itapicuru|o|1652|-9676|-36711
+Itamataí|l|1325|-6815|-35468
+Ita|a|3131|-19776|-40866
+Itariri|o|1990|-14703|-39137
+Itaporanga e Toco Azul|o|2137|-16584|-39333
+Itaiguara-Vila I|a|507|-5012|-47852
+Itaibo 6|o|2039|-13849|-39810
+Ita Recreio|o|3522|-23592|-48256
+Itauru|a|905|-4743|-40670
+Itambezinho|o|3970|-25318|-49686
+Itaquatiara|o|978|-3580|-39583
+Itaquatiara I|o|978|-3580|-39585
+Itapitocai|o|5079|-29967|-57174
+Itirapuan - Vale da Lua Azul|o|2680|-21276|-44886
+Itacuã|l|218|-995|-47687
+Itauacu|l|218|-632|-47736
+Itaperacima|o|1064|-3797|-40938
+Itapicuru|o|2034|-11257|-40524
+Itacaité|o|1483|-8374|-36412
+Itapoiacanga|o|3981|-24847|-50027
+Itupeva|o|3706|-22044|-47241
+Itupeva 2|o|3706|-22041|-47245
+Itapororó|o|4611|-29410|-56239
+Itoupava|l|3562|-24329|-47666
+Itinga|o|4578|-27309|-48724
+Sítio Itamatai 3|o|1325|-6819|-35463
+Itaporanga 2|o|1722|-10234|-36568
+Itaville|o|3187|-22483|-42708
+Itapeim I|o|918|-4286|-38132
+Itajuba|o|4342|-26693|-48709
+Fazenda Itapororoca|o|2086|-10486|-39487
+Itaimbé|o|5449|-15698|-49237
+Itapema|o|3397|-23222|-47754
+Itapicuru 2|o|2060|-13797|-41851
+Itapicuru dos Batista|o|2060|-13853|-41933
+Itapicuru dos Batistas|o|2060|-13852|-41936
+Itapicuru dos Dourados|o|2060|-13762|-41917
+Itapoã|l|2351|-19386|-44332
+Itaiquara|u|3863|-21480|-46809
+Bairro Itapirema|o|509|-4279|-43032
+Itaretama|o|4220|-25097|-49398
+Itopava|o|4220|-25018|-49433
+Fazenda Itiuba|o|1951|-12047|-38137
+Vila Itá|o|3875|-22932|-47790
+Itapecuru|o|2854|-15674|-43122
+Itapera|o|2125|-10395|-42486
+Sítio Itamatai 3|l|1387|-6805|-35470
+Itaperacema I|o|1067|-3800|-40935
+Sítio Itaperacima|o|1067|-3820|-40932
+Itaquari|o|1952|-12074|-37795
+Itariri|o|1952|-11762|-37899
+Itaperoroma Baixa|o|3103|-20762|-40760
+Itapeuna|o|3103|-20776|-40697
+Chácaras Itamembé|o|2426|-20364|-44680
+Fazenda Itapira|o|1013|-4633|-40427
+Itapicuru|o|2151|-13644|-42907
+Itaquipetuba|o|467|-3376|-44853
+Itimirim|o|3498|-24477|-47554
+Itapecuru|o|723|-3365|-41430
+Itapeba de Cima|o|1985|-12329|-43142
+Itaiguara|o|201|-4077|-49536
+Itaitinga|o|1835|-17377|-39571
+Itanhentiga|o|1835|-17424|-39244
+Itaperoá|o|1796|-10525|-37157
+Comunidade Itaperebar|o|118|-5317|-60738
+Itinga|o|3153|-20840|-40807
+Itaúna|o|489|-5915|-43800
+Itaparica|o|2051|-13107|-39214
+Itaquatiara|o|939|-3620|-40627
+Comunidade Itatuba|o|130|-5684|-63412
+Itiuba|o|1730|-10206|-36810
+Itapotiua|o|480|-2427|-44668
+Assentamento Itaúna|o|721|-5263|-41572
+Fazenda Itapicuru|o|2127|-10791|-40373
+Ita dos Leites 1|o|1506|-7777|-37716
+Ita dos Leites 2|o|1506|-7781|-37725
+Comunidade Itapuama|o|164|-3359|-55212
+Itapaiuna|o|164|-3247|-55166
+Itambe|o|2011|-14733|-39442
+Itinga|o|3630|-23224|-46408
+Bairro Itapeva|o|3667|-23335|-45653
+Loteamento Itapuã|o|4276|-23485|-50998
+Sítio Itapuvuçu|o|3546|-24705|-48039
+Comunidade Itacoai|o|79|-4364|-70215
+Itapecuru|o|1677|-9483|-36734
+Itarare|o|1884|-14952|-39247
+Itiuba|o|2169|-15389|-39341
+Itacolomi|o|1843|-11871|-44700
+Itajaizinho|o|2101|-14673|-40292
+Itaúna|o|743|-6179|-42225
+Itaipado|o|2226|-10590|-41006
+Itapira|o|2241|-11998|-43881
+Itopamirim de Baixo|o|3844|-24415|-47872
+Itaioca|o|2437|-21953|-45154
+Itaguaçu|o|4421|-28342|-48767
+Itapera|o|478|-3774|-45284
+Núcleo Itariru|o|3686|-24268|-47232
+Itataiba|o|3157|-20857|-40851
+Itapicuru|o|1964|-11524|-42450
+Vila Itaporanga|o|464|-3091|-45642
+Comunidade Itaguajé|o|4088|-24311|-53430
+Itaquatiara|o|2159|-8980|-38561
+Itajm|o|2095|-12156|-43265
+Itacurubi|o|2193|-10829|-40377
+Itapicuru|o|2193|-10804|-40379
+Itatiaia|o|2187|-11377|-39866
+Fazenda Itaconcau|o|1854|-15171|-39428
+Fazenda Itaquara|o|1854|-15155|-39450
+Itacoatiara|o|1794|-10290|-37547
+Sítio Itamatai 1|o|1387|-6806|-35463
+Sítio Itamatai 2|o|1387|-6813|-35474
+Itabaiana|o|1881|-12487|-43945
+Itaúna|o|3758|-21632|-50678
+Itatiaia|o|1711|-9470|-37782
+Itaperoa|o|1822|-10534|-37155
+Itaiçaba I|o|975|-4749|-37829
+Itapecerica|o|2015|-12365|-37975
+Itajuipe|o|1868|-14791|-39515
+Itaqui de Baixo|o|2627|-20688|-43575
+Itaim|o|2461|-22611|-46034
+Itaimbé|o|3347|-24269|-49130
+Itajuba Volta Grande|o|4933|-27528|-54675

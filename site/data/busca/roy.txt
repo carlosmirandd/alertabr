@@ -1,0 +1,3 @@
+Royal Park Residence|b|5155|-23059|-54183|671
+Royal Golf Residence|b|5155|-23055|-54181|160
+Condomínio Royal Garden|n|4267|-22749|-53203

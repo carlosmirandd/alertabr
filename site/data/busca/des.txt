@@ -1,0 +1,145 @@
+Nova Descoberta|b|1596|-8005|-34928|28697
+Desvio Rizzo|b|4701|-29204|-51236|18864
+Nova Descoberta|b|1163|-5827|-35198|10359
+Despraiado|b|5219|-15570|-56093|9268
+Desterro|b|1465|-7894|-34917|13126
+Desbravador|b|4377|-27055|-52602|2426
+Nova Descoberta|b|1522|-8357|-35235|3283
+Destilaria|b|1495|-8276|-35026|1397
+Descanso|b|3609|-21468|-46996|540
+Praia Deserta|b|3833|-23786|-45402|415
+Desembargador Drummond|b|2762|-19736|-43018|374
+Desengano|d|3139|-19628|-40315
+Deserto|d|978|-3515|-39494
+Desembargador Otoni|d|2483|-17695|-43333
+Desemboque|d|2904|-20016|-47021
+Descoberto|d|1936|-13761|-44220
+Despraiado|d|5070|-29166|-52935
+Descanso|p|501|-4937|-43164
+Descanso|p|1039|-4955|-38647
+Novo Destino|n|3824|-23142|-45942
+Desterro|p|2086|-10506|-39635
+Descoberta|p|958|-4243|-40870
+Desaperta|p|637|-3902|-44368
+Deserto|q|3191|-21713|-41574
+Nova Descoberta - Canecão|p|1781|-11063|-37290
+Destoque|p|2088|-11733|-41146
+Nova Descoberta|n|1590|-9143|-40324
+Deserto|q|934|-3743|-38746
+Novo Destino|p|1835|-17422|-39484
+Sítio do Desterro|p|1917|-12781|-39290
+Descoberto|p|1902|-11905|-41683
+Descoberto|p|1764|-10333|-37730
+Desapegado|p|906|-7324|-40159
+Descoberta|p|1878|-12857|-42714
+Descanso|p|2200|-11997|-39383
+Desconsolo|p|528|-5439|-43866
+Despropósito|p|2469|-22237|-45351
+Novo Destino|i|131|-3524|-64754
+Desejado|p|799|-9738|-43980
+Povoado Deserto|q|621|-2772|-44896
+Descansópolis / Rancho Alegre|n|3377|-22699|-45528
+Deserto Feliz|q|3245|-21298|-41221
+Desmatado|q|616|-3066|-44262
+Nova Descoberta|n|1781|-11049|-37300
+Nova Descoberta|i|1138|-5534|-35957
+Descanso|q|589|-3236|-45199
+Descoberta|q|2043|-11214|-41654
+Descoberta dos Pirocas|q|2043|-11192|-41655
+Deserto|n|1015|-4460|-38536
+Deserto|q|497|-3604|-44066
+Desaperta|q|588|-3170|-45369
+Novo Destino|i|63|-9026|-72866
+Deserto|q|595|-3711|-44079
+Descendência Sivirino|i|544|-5312|-45728
+Desterro|q|1777|-11537|-37537
+Despézio|n|3825|-23815|-46929
+Despraiado|q|3974|-25664|-52162
+Deserto|q|569|-1998|-44750
+Nova Descoberta|q|1125|-5808|-35522
+Dessano|i|105|-255|-69622
+Vila Nova Descoberta|n|1348|-6490|-35427
+Nova Descoberta|a|231|-5151|-50775
+Nova Descoberta|a|1076|-5349|-36974
+Nova Descoberta|i|1135|-5534|-35959
+Centro do Designo|a|793|-4318|-42957
+Destilaria Maciapé|a|1728|-8965|-35432
+Desterro|o|1057|-3689|-40541
+Nova Descoberta|a|1126|-5479|-36732
+Destilaria|u|5152|-21338|-55424
+Povoado Descanso|o|501|-4937|-43171
+Desidério 2|l|1681|-9763|-36850
+Desterro|o|978|-3492|-39501
+Destilaria Santa Inês|o|3843|-21084|-48032
+Destacamento Militar de Porto Índio|o|5128|-17669|-57756
+Desejo|o|475|-5171|-45146
+Desterro|o|506|-4209|-43436
+Desvio Blauth|o|4768|-29247|-51448
+Desvio Gomes|o|3263|-22336|-43907
+Desterro|o|1628|-7893|-35726
+Desterro|o|1007|-5418|-38545
+Desterro II|o|1007|-5430|-38529
+Destilaria Porto Alegre|u|1671|-8898|-35668
+Deserto|o|921|-7565|-38910
+Despertar|a|364|-9036|-48523
+Destilaria|o|1673|-10162|-36347
+Destilaria Alvorada|u|1513|-8023|-35226
+Desengano|o|977|-3657|-39589
+Sítio Descanso|o|999|-7475|-38743
+Sítio Descanso I|o|999|-7473|-38746
+Descoberto|o|4048|-25897|-48715
+Descanso|l|964|-4956|-38643
+Descoberta I|o|958|-4248|-40872
+Descanso|o|899|-3129|-39660
+Deserto|o|1821|-10684|-37792
+Desterro|o|2064|-13060|-42772
+Desce e Sobe|o|1862|-14953|-40545
+Destilaria Alcomat|u|5205|-14268|-59238
+Descoberta|o|972|-4661|-40991
+Desidério|o|1681|-9764|-36844
+Destilaria São Gonçalo|u|1688|-9042|-35286
+Deserto|o|1624|-8349|-37061
+Destilaria Baía Formosa|u|1088|-6409|-35055
+Deserto|o|793|-4257|-42653
+Desvio Machado|o|4696|-29269|-51471
+Deserto|o|829|-3655|-41588
+Descida dos Negros|o|986|-7580|-39241
+Descida dos Negros I|o|986|-7580|-39232
+Deserto|o|1806|-10032|-37448
+Fazenda Nova Descoberta|o|2206|-9482|-40897
+Assentamento Deserto|o|689|-3951|-42026
+Despraiado|o|4558|-28367|-49799
+Descoberta dos Quileus|o|2043|-11198|-41668
+Deserto|o|1060|-4753|-40332
+Descoberto 2|o|1902|-11905|-41676
+Descoberto II|o|1902|-11907|-41674
+Destilaria Roteiro|u|1733|-9897|-35978
+Novo Destino|o|146|4175|-60799
+Descalvado|o|4288|-24837|-50480
+Fazenda Nova Descoberta|o|2113|-10958|-41034
+Nova Descoberta|o|640|-7132|-45752
+Descanso I|o|675|-6270|-42790
+Descanso II|o|675|-6286|-42776
+Sítio Descoberto|o|1049|-7126|-39826
+Descanso|o|1621|-7634|-35521
+Nova Descoberta|o|1777|-11418|-37574
+Desterro|o|1928|-12867|-39241
+Novo Destino|o|1002|-5687|-39236
+Deserto de Baixo|o|871|-5711|-42931
+Descoberta|o|1034|-4661|-40990
+Desterro|o|896|-3625|-40533
+Desterro|o|1964|-11575|-42488
+Sítio Desterro|o|1242|-7490|-37630
+Fazenda Destino 1|o|1635|-8179|-39319
+Fazenda Destino 2|o|1635|-8181|-39324
+Fazenda Destino 3|o|1635|-8182|-39328
+Deserto I|o|477|-3092|-43446
+Deserto II|o|477|-3080|-43427
+Descoberto|o|1968|-14591|-42081
+Nova Descoberta|o|780|-8692|-41436
+Sítio Deserto|o|1427|-7312|-38384
+Sítio Deserto 2|o|1427|-7308|-38371
+Despique|o|4906|-29578|-51443
+Desempenhado|o|2721|-20114|-46245
+Assentamento Deserto|o|812|-7858|-42761
+Destocado|o|2948|-19260|-43283

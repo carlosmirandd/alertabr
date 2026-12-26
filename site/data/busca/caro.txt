@@ -1,0 +1,43 @@
+Jardim Carolina|b|1416|-7161|-34985|3436
+Carolina|b|4970|-29677|-53820|2616
+Caroba|b|4451|-27804|-50381|2712
+Carolina|b|4974|-30881|-55490|1716
+Caroba|b|942|-4421|-40899|2208
+Vila Carola|b|3972|-24060|-52385|937
+Jardim Carolina|b|5250|-14728|-56335|1217
+Carolino Barrosa|b|3130|-20350|-41647|331
+Jardim Carolina|b|3936|-24407|-53506|216
+Caroba|d|1905|-12698|-38479
+Caroba|d|2947|-15412|-42599
+Caroá|p|1590|-8648|-40685
+Carobeira|p|1990|-14691|-39085
+Caropotós|p|1535|-8187|-35626
+Caroalina|p|1624|-8273|-37562
+Caroba|p|1999|-12082|-38798
+Lagoa do Caroá 2|p|1527|-7904|-37731
+Lagoa do Caroá|p|1506|-7903|-37730
+Caroba|p|1756|-10833|-37375
+Carovi|p|4689|-28920|-54704
+Caroçal do Cururu|i|210|-6827|-57434
+Caroazal|q|2184|-10990|-41731
+Caroá|q|1921|-11131|-42209
+Carolina|i|68|-9307|-70361
+Fazenda Carolina|q|5468|-13260|-47293
+Caroara|q|776|-10301|-44132
+Caroba|a|898|-5536|-38427
+Fazenda Caroucha|o|1994|-12064|-39510
+Caroba|o|2060|-13632|-41927
+Caroá|o|2064|-12969|-42548
+Caroba|o|1625|-8549|-35217
+Carola Horto Florestal|o|4709|-30003|-51526
+Carobinha|o|486|-3818|-42766
+Carolina|o|829|-3869|-41863
+Fazenda Caroba|o|1999|-12044|-38798
+Sítio Caroá|o|1646|-7830|-35946
+Carobe de Cima|o|1551|-7672|-35044
+Carobe do Meio|o|1551|-7659|-35035
+Caroba I|o|898|-5521|-38419
+Caroba II|o|898|-5521|-38409
+Vila Novo Caroebe|o|142|1053|-59582
+Caroca|o|2610|-17464|-41598
+Carolina|o|4956|-27769|-52724

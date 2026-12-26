@@ -1,0 +1,68 @@
+Brisamar|b|1337|-7115|-34839|7247
+Brisamar|b|3173|-20358|-40313|1397
+Alto Brilhante|b|1062|-6007|-40290|2598
+Brigadeira|b|4685|-29872|-51150|1143
+Brilhante|b|129|-4240|-69941|1640
+Brígida|b|5085|-29608|-52182|1503
+Residencial Parque Brizon|b|3|-11418|-61451|1211
+Alto Brilhante|b|1038|-5845|-40696|1480
+Vila Brígida|b|3182|-22527|-44185|639
+Jardim Brilhante|b|5280|-15813|-54400|919
+de Brida|b|4593|-28514|-49311|373
+Brisas de Atalaia|b|1757|-10921|-37013|250
+Britador|b|4507|-27037|-51220|63
+Brilhante II Leste|p|4436|-27027|-48793
+Brilhante II Sul|p|4436|-27067|-48798
+Brito|p|931|-4308|-38363
+Brigadeiro Tobias|n|3848|-23503|-47373
+Brigadeiro Tobias II|n|3848|-23507|-47329
+Briona Ii|p|808|-7021|-41969
+Briolândia|p|4154|-24042|-50899
+Santa Brígida|n|4970|-29678|-53690
+Brito Velho|p|1760|-10719|-37501
+Condomínio Jardim Brisa de Atibaia|n|3587|-23229|-46608
+Brianorte|p|5321|-12286|-57343
+Brisas|q|2196|-10441|-40192
+Brilho do Sol|q|662|-3045|-45168
+Brinquinho|q|1821|-10739|-37887
+Brito|q|611|-2423|-45336
+Brito|q|453|-2216|-44416
+Briquituba|n|3280|-23514|-47234
+Brilho do Sol|i|145|3548|-60320
+Brito|n|975|-4699|-37833
+Brilhante|l|4436|-27009|-48826
+Brilhante II Norte|l|4436|-27055|-48808
+Brisa d'Oeste I|n|3766|-20202|-51012
+Novo Brioso|n|3458|-20803|-50182
+Brilhante|a|1609|-8940|-39904
+Bridão Brasileiro|a|5216|-10203|-51572
+Brinco de Ouro|a|1138|-5359|-35880
+Brito 2|o|1293|-7298|-35723
+Brilhante I|o|4436|-27002|-48796
+Brilhante II|o|4436|-27037|-48804
+Britinho|o|1784|-10878|-37553
+Brilho do Sol|a|1186|-5099|-36880
+Brilho do Sol II|a|1186|-5123|-36839
+Santa Brigida|o|2002|-12512|-40384
+Bringe|o|1953|-10564|-39017
+Brito II|o|966|-6450|-38889
+Brinco Soim|o|2243|-11218|-43084
+Brilhante|o|980|-3068|-39854
+Brita|o|2185|-12437|-38894
+Lagoa do Brito|o|1908|-10663|-39537
+Brinco|o|2075|-12764|-38967
+Fazenda Britos|o|2036|-10124|-40250
+Dos Britos|o|3563|-23903|-47010
+Brilhante|o|968|-5421|-40251
+Povoado Brido|o|580|-2621|-45058
+Brisa|o|2634|-19462|-43922
+Brito|o|2190|-12690|-39179
+Brito|o|1330|-7297|-35721
+Brincos|o|1921|-11204|-41966
+Brilhante|o|627|-6328|-43105
+Brigadeiro|o|2283|-20697|-42548
+Alto Brilhante|o|797|-6799|-41050
+Briosa|o|2048|-13624|-41472
+Brito|o|1328|-7445|-38474
+Brito 2|o|1328|-7440|-38482
+Brito|o|1257|-7068|-36936

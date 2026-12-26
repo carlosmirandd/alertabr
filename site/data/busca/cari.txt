@@ -1,0 +1,68 @@
+Jardim Carioca|b|3242|-22806|-43193|20374
+Cariacica Sede|b|3113|-20266|-40414|7376
+Carianos|b|4398|-27662|-48538|5248
+Carimã|b|4030|-25584|-54546|5290
+Carijós|b|4424|-26881|-49229|6840
+Cariru|b|2600|-19492|-42529|3813
+Jardim Carioca|b|3191|-21745|-41324|2237
+Carité|b|989|-7197|-39293|1162
+Vila Carioca|b|5180|-20814|-51713|1503
+Cariri|b|713|-4819|-42162|1899
+Morro da Carioca|b|3175|-23009|-44322|539
+Carioca|d|2794|-19822|-44767
+Carimã|d|1480|-8855|-35331
+Caripi|d|203|-1152|-47505
+Caricé|d|1548|-7532|-35081
+Cariparé|d|2149|-11514|-45043
+Cariutaba|d|947|-6822|-39524
+Caririmirim|d|1626|-7555|-39498
+Caridade|p|1293|-7270|-35792
+Cariman|p|216|-5753|-49957
+Vila Caripi|p|204|-2027|-48978
+Cariongo I|p|568|-3476|-44575
+Cariongo II|p|568|-3463|-44589
+Cariatá|p|1331|-7311|-35398
+Carié|p|1666|-9192|-37515
+Lagoa da Caridade|p|877|-7668|-42162
+Caripare|q|1865|-12120|-45001
+Cariri|p|538|-4668|-44916
+Caris|p|975|-4736|-37782
+Cariacá|q|2196|-10504|-40129
+Cariacá|q|1874|-13247|-43387
+Loteamento Caribea|n|15|-11644|-61190
+Carioguinho|q|616|-3193|-44369
+Cariongo 2|q|616|-3200|-44366
+Cariongo|q|616|-3210|-44363
+Carijo|q|5272|-15851|-56580
+Cariongo|q|467|-3474|-44611
+Condomínio Caribe|n|3392|-20753|-51598
+Caridade|q|562|-3594|-43276
+Carira|i|1555|-9188|-38230
+Carixino|i|123|-331|-65984
+Cariolando|n|1734|-9598|-35834
+Carimã|a|774|-4813|-42521
+Caritá|a|2040|-10221|-38286
+Caripetuba|o|151|-1650|-48911
+Cariá|o|151|-1740|-49004
+Carita|o|1817|-10972|-37149
+Sítio Cariatá 1|l|1331|-7311|-35388
+Fazenda Carimbamba|o|3573|-22891|-45039
+Cariri|o|899|-3208|-39716
+Cariri I|o|899|-3203|-39716
+Cariongo II|o|467|-3472|-44610
+Cariá|o|277|-1478|-49545
+Sítio Cariatá|o|1331|-7316|-35392
+Carioca|o|4443|-28745|-49174
+Carioca|o|2163|-11982|-39037
+Cariri|o|2097|-13200|-39451
+Cariri de Lameu|o|2097|-13292|-39456
+Cariri|o|1730|-10120|-36761
+Cariçoba|o|947|-6985|-39465
+Caridade de Baixo|o|2941|-20823|-45012
+Caridade de Cima|o|2941|-20840|-44951
+Sítio Cariatá|o|1362|-7312|-35409
+Vila Carioca|o|5173|-23865|-54725
+Cariri|o|2109|-10368|-38358
+Caripina|o|781|-4382|-41623
+Carimba|o|2404|-22004|-44521
+Carioca|o|2748|-19197|-43322

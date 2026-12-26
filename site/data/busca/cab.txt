@@ -1,0 +1,360 @@
+Cabuçu|b|3479|-23411|-46539|78035
+Cabula|b|2162|-12961|-38459|21825
+Cabuçu|b|3224|-22779|-43543|29731
+Cabanagem|b|169|-1368|-48434|22563
+Alto do Cabrito|b|2162|-12911|-38475|15654
+Cabana do Pai Tomás|b|2309|-19947|-43999|14704
+Cabral|b|4005|-25407|-49251|13723
+Cabula VI|b|2162|-12955|-38439|10014
+Cabo Branco|b|1337|-7133|-34822|8268
+Cabral|b|3221|-22822|-43419|11260
+Cabo Luiz Quevedo|b|5079|-29774|-57115|7940
+Cabuís|b|3221|-22804|-43404|6824
+Vila Cabral|b|1293|-7244|-35867|4583
+Cabuís II|b|3221|-22808|-43400|4749
+Cabral|b|882|-5082|-42801|2423
+Cabral|b|3237|-22455|-44442|4386
+Cabanga|b|1596|-8080|-34895|1831
+Cabralzinho|b|303|25|-51118|2721
+Cabreúva|b|5122|-20450|-54623|1985
+Cabuçu|b|3203|-22825|-42894|2423
+Cabatan|b|934|-3724|-38675|1845
+Cabeçudas|b|4452|-28443|-48818|3777
+do Cabral|b|3174|-20316|-40347|1452
+Cabaceira|b|1628|-7842|-35758|2411
+Cabeçudas|b|4436|-26926|-48637|1129
+Cabaceiras|b|921|-7514|-38986|1400
+Cabiúnas|b|3211|-22282|-41729|364
+Caboclos|b|1022|-4142|-38850|624
+Cabeceiras|b|1001|-7309|-38929|305
+Cabuçu|b|3809|-23889|-46235|18
+Cabuçu de Cima|b|3479|-23374|-46513
+Cabeceira da Jiboia|d|2239|-15066|-40803
+Caburi|d|119|-2462|-57100
+Cabeceira do Apa|d|5164|-22039|-55873
+Cabreiro|d|903|-4631|-37826
+Caboto|d|1905|-12751|-38500
+Cabrália|d|2124|-12855|-41842
+Cabanas|d|1497|-8410|-36336
+Cabaças dos Martins|d|1301|-7550|-38624
+Cabrito|d|898|-5403|-38297
+Cabuçu|d|2192|-12778|-38770
+Cabeceira do Sana|p|3211|-22279|-42157
+Cabeceira da Bacaba|p|501|-5103|-43141
+Cabeceira da Ihuma|p|501|-5022|-43053
+Centro das Cabeceiras|p|501|-5052|-43558
+Cabresto|p|168|-1671|-48497
+Cabrita|p|1817|-10957|-37131
+Cabeça do Russo|p|1778|-10631|-37488
+Cabo Rocha|q|4931|-30050|-51211
+Cabeça da Vaca|p|2201|-11559|-38991
+Cabral|p|3256|-22700|-43750
+Cabeceiras|p|913|-7327|-39348
+Sítio Cabeceiras|p|913|-7319|-39344
+Cabeça da Onça|p|940|-5458|-40915
+Cabaceiras|p|1929|-11537|-39350
+Caboclo|p|476|-2748|-42928
+Cabeça Preta|p|992|-5158|-38028
+Vila de Cabeceira|p|292|-1188|-46334
+Cabeceira do Igarapé-Açu|p|185|-1706|-47042
+Cabeça de Vaca|p|1567|-7828|-35488
+Cabeça da Vaca|p|2177|-12468|-39280
+Lagoa dos Cabrinhas|p|659|-2774|-42396
+Cabral|p|3225|-22697|-43753
+Cabeça Seca|p|1027|-5372|-39737
+Cabeludas|p|2198|-9977|-41345
+Lagoa das Cabras|p|2168|-11155|-39333
+Cabeceira Grande|p|2178|-12665|-45022
+Cabanas|p|324|-5484|-48260
+Cabo do Campo|p|1641|-8708|-37300
+Alto da Cabeceira|q|2239|-14730|-40807
+Cabaçal|p|210|-7212|-57065
+Cabeceira da Moreninha|p|4234|-24959|-54267
+Cabeceira do Amorim|i|264|-2797|-55225
+Cabeça do Homem|p|1917|-12819|-39344
+Cabral|p|2082|-11490|-40548
+Cabrocha|p|2232|-11331|-39430
+Cabeça Dantas|p|1758|-11182|-37583
+Cabeleiro|p|2106|-11342|-38482
+Cabeceira|p|1160|-6121|-35421
+Cabaceira|p|1678|-9864|-36606
+Cabeceiras|p|1678|-9872|-36612
+Morro dos Caboclos|p|654|-4619|-44715
+Cabo do Pasto|p|1684|-10070|-36541
+Cabeça do Negro|p|2146|-12506|-39658
+Sítio Cabelo|p|1506|-7785|-37740
+Caboclo|p|1467|-8482|-40936
+Cabeceira da Forquilha|p|1950|-15709|-41017
+Cabeceira das Araras|n|3813|-21886|-47907
+Cabaceira|p|2200|-12103|-39352
+Cabaço|p|1212|-5913|-35701
+Centro dos Caboclos|p|596|-4750|-45072
+Caboré de Baixo|p|1551|-7646|-35029
+Cabeceira do Rio|p|2230|-12015|-41058
+Cabeça Gorda|p|638|-5157|-48456
+Caboclo Marcelino|i|1990|-14993|-39010
+Cabeceira Grande|p|495|-6120|-47328
+Cabano|q|2857|-22337|-45949
+Cabanas do Lago|n|3237|-22402|-44429
+Cabaceiro|p|860|-3827|-42412
+Cabeceira Ityaoce|i|5309|-14405|-58787
+Cabeceira do Buriti|i|5309|-14161|-58865
+Cabeceira do Juruena|i|5309|-14476|-59059
+Cabeceira do Papagaio|i|5309|-14448|-58828
+Cabeceira do Sacre|i|5309|-14479|-58690
+Cabeceira do Urubu|i|5309|-14229|-58441
+Cabloco|p|1264|-7593|-35954
+Cabeceira da Mata|p|5364|-15880|-46815
+Cabeçeiras|p|781|-4394|-41568
+Cabeça de Boi|i|533|-5839|-45590
+Caboclo|i|533|-5967|-45832
+Vila Cabaçal|p|5220|-15470|-57895
+Cabeceira do Centro|q|476|-2818|-42830
+Cabano|q|2642|-15117|-44390
+Cabano 2|q|2642|-15116|-44400
+Cabano 3|q|2642|-15130|-44398
+Cabeça Dantas|p|1657|-9590|-36458
+Cabo do Campo|i|1588|-8349|-36870
+Caboclos do Açú|i|1076|-5732|-37057
+Cabeça d'Água|p|818|-5875|-42403
+Cabeça da Onça|i|125|564|-69803
+Cabeçudo|i|125|731|-67494
+Cabori|i|125|372|-67303
+Comunidade Cabari|i|125|-61|-67156
+Cabeceira do Uxi|q|232|-1883|-55339
+Cabeceira do Mata|q|232|-1981|-55279
+Caboclo|p|691|-7359|-40945
+Cabral|q|3227|-23271|-44716
+Cabaraquara|n|4048|-25837|-48573
+Caboclo 2|q|611|-2315|-45378
+Caboclo|q|611|-2314|-45380
+Cabeceira do Ribeirão da Folha|q|2377|-17692|-42510
+Cabeceira|p|752|-7353|-40757
+Cabaça|i|460|-5162|-46763
+Nova Cabeceira|i|460|-5100|-46570
+Caboclo|q|1546|-8859|-37287
+Cabeceira do Maranhão|q|82|-3030|-57175
+Cabeceira do Piauí|q|82|-2968|-57240
+Cabeceira do Jabuti|i|5304|-13319|-58557
+Cabanil|q|513|-1821|-44875
+Caboclo|q|1739|-9535|-37521
+Caboronga|q|1999|-12007|-38766
+Cabeceira do Azul|i|5267|-14276|-54540
+Cabeça do Nego|q|1934|-12242|-38760
+Cabeceira do Ribeirão|q|2726|-17514|-42295
+Cabeceiras|q|2726|-17512|-42294
+Cabeludo|q|3081|-17716|-46761
+Cabelo de Negro|a|1162|-5243|-37561
+Sítio Cabaceira|q|1467|-8523|-41069
+Sítio Cabaceira-Araça|q|1467|-8525|-41065
+Cabeça de Vaca 1|q|1958|-10713|-40090
+Cabeça de Vaca I|q|1958|-10736|-40134
+Caboge|q|1924|-11101|-38511
+Cabeceirinha|i|5200|-11442|-58315
+Cabeceira|q|463|-1608|-45083
+Caburé|q|562|-3573|-43276
+Cabeça da Onça|i|544|-5549|-45658
+Cabaceira|q|2608|-15104|-44098
+Cabaceiras|q|2608|-15105|-44102
+Cabeceira do Brejo|q|1877|-11992|-41338
+Caboclo|n|926|-4233|-39173
+Cabaceira|q|876|-7673|-40810
+Caboclo|i|684|-8400|-45021
+Cabeceira|i|5156|-21161|-55772
+Caboronga|q|1851|-12125|-38183
+Cabeceiras dos Cavalos|a|501|-5052|-43532
+Cabeceira do Santana|q|5252|-15737|-56421
+Cabeceiras|q|1879|-13406|-42424
+Cabeça dos Mendes|q|1077|-5520|-36518
+Cabeça dos Mendes, Aroeira e Curralinho|q|1077|-5497|-36505
+Cabeceira do Salto|q|2331|-15152|-44688
+Cabeceira de Rancharia|q|2331|-15283|-44662
+Cabanil|q|647|-1688|-44955
+Caboclo|q|2132|-13076|-40263
+Cabeceira Verde|i|444|-9563|-48009
+Cabeceira Água Fria|i|444|-9704|-48126
+Cabeceira do Capão|q|2274|-17665|-42287
+Fazenda das Cabras|o|3375|-22881|-46862
+Cabeceira da Pedra / Cachoeira de Pedra|i|5227|-15469|-53850
+Cabeceira 2|q|720|-7698|-40819
+Cabeceira|q|720|-7700|-40813
+Caboclo|q|825|-8146|-41906
+Caboclo|q|3510|-24503|-48578
+Caboio|o|3191|-21957|-41210
+Cabeceiras|o|2743|-16615|-43918
+Cabeceiras dois|o|2743|-16595|-43916
+Alto da Cabaceira|o|1590|-9440|-40560
+Sítio Cabeceiras de Baixo|l|913|-7313|-39345
+Comunidade Cabeceira do Almoço|o|5295|-16318|-54928
+Cabeceira do Melquiades|o|2558|-18826|-42223
+Cabuçu|o|3215|-22880|-42886
+Fazenda Cabeceira|o|1834|-11943|-38414
+Cabeceira de São Pedro|o|3048|-17833|-41599
+Caboclo|o|941|-7130|-39366
+Cabreiro|o|941|-7169|-39511
+Sítio Cabeceiras de Mundaú I|o|978|-3600|-39600
+Sítio Cabeceiras do Mundaú|o|978|-3605|-39601
+Cabeça Branca|o|2304|-21186|-43756
+Bairro da Cabiúna|o|3313|-22691|-50412
+Cabiúna|o|3313|-22691|-50412
+Cabeceira da Cabeluda|o|2698|-20242|-42180
+Alto do Caboclo|o|1535|-8250|-35586
+Cabeleira de Cima|l|2106|-11329|-38487
+Cabo de Ferro|o|593|-2718|-45158
+Caboclo|o|1483|-8232|-36397
+Sítio Cabojé|o|1483|-8275|-36430
+Cabaças|o|940|-5085|-40860
+Cabaças I|o|940|-5080|-40869
+Cabaças II|o|940|-5077|-40869
+Cabreiro I|o|903|-4637|-37870
+Cabaceiro|o|1716|-9475|-36499
+Caboclinhos|o|893|-2958|-40077
+Cabeceira da Prata|o|476|-2890|-42898
+Cabeça do Boi|o|1770|-11235|-37435
+Cabeça de Boi|o|1588|-8321|-36617
+Cabeça do Poço|o|1953|-10596|-38979
+Fazenda Caboré|o|1953|-10567|-38741
+Sítio Caboclo|o|966|-6399|-38624
+Sítio Caboclo I|o|966|-6391|-38626
+Sítio Caboclo II|o|966|-6406|-38624
+Cabeça de Negro|o|1522|-8375|-35338
+Fazenda Caboge|o|1750|-9173|-36068
+Caboclo|o|1325|-6870|-35407
+Fazenda Caboclo|o|2177|-12488|-39263
+Cabeça da Ilha|o|1860|-10577|-42649
+Cabeça Chata|o|673|-4905|-42556
+Cabeceiras|l|814|-5794|-43034
+Caba Saco|o|2483|-18137|-43478
+Cabaceira|o|2194|-12394|-41934
+Cabeceira do Rio do Antonio|o|2035|-13664|-39845
+Cabeça do Surubim|o|2243|-11015|-42930
+Lagoa das Cabaças|o|2060|-13936|-41994
+Povoado Cabaça|o|548|-4553|-45095
+Cabeça da Vaca|o|1795|-10213|-37470
+Cabeça do Boi|o|1795|-10111|-37450
+Cabaceira|o|2064|-12932|-42908
+Cabeça Danta|o|2064|-12986|-42887
+Caboclinho|o|872|-9024|-42738
+Cabeça do Boi|o|2040|-9883|-38875
+Cabral|o|823|-4434|-41567
+Sítio Caboré|l|1329|-7368|-37504
+Caboclos|o|972|-4688|-40963
+Cabeceira da Mucura|o|656|-5829|-44783
+Sítio Cabaças|o|1618|-7957|-38697
+Cabaças|o|2027|-10871|-39950
+Cabaceiro|o|1991|-11763|-38449
+Cabiola|o|2135|-12306|-38207
+Cabeceira|o|564|-5370|-43411
+Cabaceira|o|2021|-11077|-38136
+Lagoa dos Caboclos|o|943|-2932|-40263
+Santa Cabeça|o|3364|-22658|-44935
+Cabeça do Boi|o|488|-3965|-42825
+Cabeça da Ladeira|o|1544|-7528|-40254
+Cabeça da Onça|l|1792|-10352|-36989
+Cabrais|o|2946|-20158|-45199
+Cabeça do Negro|o|1934|-12180|-38702
+Caboto|o|2098|-12963|-38944
+Cabeça da Serra|o|2118|-10650|-37932
+Cabana dos Pirineus|o|5388|-15832|-48748
+Cabade|o|1469|-8824|-35570
+Cabaceiro|o|1674|-9660|-36708
+Cabras|o|1972|-12789|-40165
+Cabochard|o|2232|-11332|-39431
+Cabaceira|o|1504|-8819|-36258
+Cabeceira da Tabatinga|o|615|-3313|-42994
+Caboclo|o|5062|-29479|-50859
+Cabaceiro|o|1749|-9963|-37022
+Sítio Cabeços|o|1749|-9901|-36930
+Cabeca de Porco|o|2110|-11488|-38409
+Lagoa dos Cabocos|o|2216|-11413|-38882
+Caboclo|o|2182|-12867|-39101
+Cabeceira Mato Grande|o|3061|-17205|-42834
+Cabral|o|1812|-11086|-37496
+Sítio Cabeça do Negro|o|1016|-6360|-39079
+Sítio Cabeça do Negro I|o|1016|-6355|-39086
+Sítio Cabeça do Negro II|o|1016|-6361|-39084
+Sítio Cabeça do Negro III|o|1016|-6356|-39086
+Cabanos|o|2184|-11203|-41910
+Cabaceira|o|1044|-4089|-40608
+Cabaceira I|o|1044|-4093|-40618
+Cabaceira II|o|1044|-4097|-40605
+Cabaceira de Baixo|o|1044|-4090|-40598
+Cabeceira|o|572|-3213|-43671
+Cabeceira do Arruda|o|572|-2886|-43824
+Cabeça do Boi|o|2200|-12086|-39238
+Cabra Assada|o|1250|-6831|-38398
+Cabeçudo|o|5377|-13028|-46703
+Cabeceira|o|870|-5588|-40941
+Cabaceira|o|2210|-13555|-42600
+Cabaito|o|2210|-13485|-42691
+Cabeceira das Perobas|o|2954|-19964|-42941
+Cabeceiras II|o|631|-4936|-43742
+Povoado Cabeceirinha|o|471|-1611|-45076
+Cabaceiras|o|2025|-12654|-39762
+Cabeça de Vaca 1|o|1554|-8125|-36633
+Cabeça de Vaca 2|o|1554|-8132|-36636
+Cabeça de Vaca|o|1012|-7057|-39689
+Sítio Cabral|o|1671|-9007|-35754
+Cabeceirinha|o|3696|-22746|-46573
+Comunidade Caburini|o|113|-3159|-64776
+Cabeceira da Pedra|o|2891|-20019|-43164
+Caboclo|o|1845|-10423|-38236
+Cabeceira de São José|o|3130|-20316|-41661
+Cabeceira do São João|o|1942|-12257|-44230
+Sítio Cabrito|o|898|-5436|-38373
+Sítio Cabrito I|o|898|-5435|-38379
+Cabeça da Pedra|o|1829|-11677|-37995
+Cabeceira do Alegre|o|2559|-16578|-42711
+Cabaças|o|2226|-10575|-40935
+Sítio Cabeça Dantas|o|1612|-8768|-35940
+Centro do Caboclo|o|629|-3550|-46278
+Caboclo|o|896|-3601|-40509
+Caboclo I|o|896|-3598|-40513
+Cabeça d'Água|o|2108|-12785|-42067
+Cabelo do Negro|o|905|-4727|-40803
+Cabelo do Negro I|o|905|-4720|-40800
+Cabelo do Negro II|o|905|-4715|-40799
+Cabeça de Paquivira|o|1731|-9226|-36364
+Cabaceiro|o|1773|-9945|-37109
+Cabeça do Boi II|o|1773|-10155|-37279
+Cabaças|o|2760|-15505|-41602
+Cabra|o|2157|-13118|-42305
+Cabeceira do Magú|o|617|-3254|-42617
+Cabaçais|o|3837|-23674|-47855
+Cabeça do Boi|o|2188|-13020|-39510
+Cabeleira|o|2563|-20592|-43034
+Lagoa do Caboclo|o|677|-9230|-43028
+Cabeceira do Santana|o|2929|-20071|-41945
+Fazenda Cabo Verde|o|2071|-14324|-41751
+Cabaceiras|o|2879|-16037|-42796
+Cabeceiras|o|860|-3803|-42392
+Cabeças|o|753|-6987|-41083
+Fazenda Cabaça|o|2102|-11559|-39681
+Sítio Cabeça do Boi|o|987|-7741|-39023
+Sítio Cabeça do Boi I|o|987|-7749|-39043
+Cabeceiras|o|3253|-21869|-42067
+Cabeceira|o|2103|-13867|-39652
+Cabeceiras|o|800|-3802|-42387
+Cabreiro|o|781|-4361|-41618
+Cabeceira das Furnas|o|2593|-18931|-47809
+Sítio Cabeça de Boi|o|1372|-7274|-37784
+Alto Cabeceira do Lontra|o|4144|-25923|-53221
+Cabeceira do Lontra|o|4144|-25914|-53240
+Cabeceira do Tigre|o|4307|-24751|-49278
+Cabeludo 1|o|1277|-7185|-38059
+Cabeludo 2|o|1277|-7191|-38067
+Centro do Cabral|o|655|-3774|-45594
+Cabeças|o|2526|-18150|-43242
+Cabeceira da Cruz|o|2803|-15995|-44195
+Cabeceira do Facão|o|2913|-20268|-42774
+Cabeça da Onça|o|1343|-6544|-37960
+Caboclo|o|850|-9106|-42933
+Cabeça de Boi|o|750|-6452|-42294
+Cabeceira dos Almeidas|o|2808|-18361|-42814
+Assentamento Cabaceira|o|890|-7244|-41856
+Sítio Cabeça do Boi|o|1393|-7655|-37030
+Cabeceira|o|1918|-12340|-44861
+Cabeceira do Bananal|o|2961|-18819|-42298
+Assentamento Cabiza|o|812|-7948|-42955
+Cabeçote|o|2432|-22191|-45488
+Cabeça de Boi|o|2615|-19401|-43394

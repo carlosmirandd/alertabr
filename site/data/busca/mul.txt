@@ -1,0 +1,114 @@
+Multirão|b|158|-3168|-52206|16903
+Mulde|b|4424|-26866|-49239|3709
+Multirão|b|72|-10662|-68485|749
+Mulungu de Minas|d|2854|-15688|-43092
+Mulungu|d|1604|-8429|-36529
+Mulungu|d|1032|-5836|-39377
+Mulungú|d|969|-4823|-40806
+Mulata|p|225|-1731|-54006
+Mulungu|p|977|-3743|-39589
+Mulungu|p|971|-4311|-40524
+Mulungu|p|2082|-11312|-40883
+Mulungu da Zabelê|p|1998|-12379|-41662
+Mulungu 1|p|1576|-7687|-35638
+Mulungu|p|1753|-10225|-37030
+Mulunguzinho|p|1253|-6892|-35342
+Mulata|q|501|-4922|-43394
+Mulungu|p|1033|-4302|-40523
+Mulungu|q|1900|-10228|-41033
+Mulungu 1|i|1602|-8320|-38905
+Mulungu 2|i|1602|-8310|-38894
+Mulungu 3|i|1602|-8307|-38889
+Mulateiro|i|70|-10417|-69687
+Mulungu|q|1952|-11840|-38009
+Mulungú dos Pires|q|1998|-12291|-41597
+Mulunguzinho|a|1162|-5276|-37190
+Fazenda Mulungu|i|1482|-8642|-39053
+Mulungu|q|1839|-11448|-41692
+Mulungu|q|1876|-12727|-41867
+Mulungu|q|2235|-11203|-41028
+Mulungú|q|2092|-11970|-41641
+Mulungu|a|978|-3548|-39428
+Lagoa do Mulungu|q|866|-9188|-42678
+Novo Mulungu|a|1804|-9757|-37720
+Muliterno|i|4872|-28358|-51714
+Mulungu|l|1483|-8171|-36458
+Mulungu|o|2044|-9352|-40287
+Mulungu|o|1652|-9799|-36687
+Mulungu 2|o|1652|-9796|-36686
+Mulungu|a|1182|-5350|-36542
+Mulatão|o|978|-3482|-39509
+Mulatão I|o|978|-3472|-39498
+Mulungu I|o|978|-3545|-39440
+Mulungu II|o|978|-3599|-39626
+Mulungu|o|1039|-5012|-38865
+Mulungu I|o|1039|-5014|-38862
+Fazenda Mulungu|o|1883|-14064|-41732
+Sítio Mulata|o|966|-6316|-38603
+Sítio Mulata II|o|966|-6319|-38613
+Sítio Mulata III|o|966|-6321|-38616
+Sítio Mulungu|o|966|-6387|-38991
+Fazenda Mulungu|o|2153|-10781|-38478
+Mulungu|o|1494|-8629|-37124
+Mulungu 1|o|2134|-14566|-40475
+Mulungu|o|2086|-10439|-39388
+Mulungu|o|2064|-12944|-42495
+Mulungu de Veredinha|o|2064|-12899|-42662
+Mulungu I|o|971|-4306|-40517
+Mulungu II|o|971|-4304|-40517
+Mulata|o|509|-4371|-42979
+Sítio Mulungu|o|1027|-5462|-39819
+Multirão|o|510|-6033|-44273
+Mulungu|o|1029|-3854|-39214
+Mulungu I|o|1029|-3900|-39194
+Mulungu|o|1488|-7811|-35664
+Mulungu - Sítio Oitero|o|1488|-7811|-35666
+Mulungu|o|1991|-11609|-38427
+Mulunguzinho|o|1991|-11591|-38415
+Mulungu da Gruta|o|2088|-11035|-41347
+Sítio Mulungu|o|1365|-7907|-37167
+Sítio Mulungu 2|o|1365|-7923|-37166
+Sítio Mulungu 1|o|1523|-7613|-39873
+Sítio Mulungu 2|o|1523|-7609|-39876
+Mulatinho|o|1321|-7006|-35825
+Sítio Mulatinha|o|1321|-7003|-35818
+Mulungu|o|1048|-3567|-40133
+Mulungu|o|1013|-4680|-40601
+Mulungu I|o|1013|-4681|-40592
+Mulungu da Lagoa Preta|o|2118|-10643|-37896
+Mulatas 1|o|1647|-7715|-35381
+Mulatas 2|o|1647|-7714|-35387
+Mulungu|o|2043|-11242|-41537
+Mulungu|o|1633|-7899|-36167
+Mulungu|o|1749|-9813|-36948
+Mulato|o|304|-597|-51589
+Mulungu 2|o|1576|-7683|-35632
+Fazenda Mulungu|o|1738|-8970|-36021
+Mulatinha|o|1710|-9512|-37325
+Sítio Mulungu|o|906|-7276|-40148
+Sítio Mulungu I|o|906|-7278|-40148
+Sítio Mulungu II|o|906|-7278|-40147
+Sítio Mulungu III|o|906|-7271|-40149
+Sítio Mulungu|o|1474|-8309|-35436
+Mulungu Velho|o|960|-4412|-40524
+Mulungu de Baixo|o|1040|-6150|-39131
+Mulungu de Baixo I|o|1040|-6158|-39125
+Mulungu de Baixo II|o|1040|-6156|-39119
+Mulungu de Cima|o|1040|-6151|-39138
+Mulungu|o|2191|-11582|-38429
+Mulungu 1|o|1559|-8660|-36383
+Mulungu 2|o|1559|-8671|-36380
+Mulungu|o|1003|-3438|-40006
+Mulungu I|o|1003|-3439|-40002
+Sítio Mulungu|o|1357|-7135|-35748
+Mulungu|o|895|-6660|-40296
+Sítio Mulungu|o|1606|-7872|-38160
+Mulungu|o|1922|-9011|-39131
+Mulungu|o|2157|-13040|-42270
+Mulungu 2|o|2157|-13030|-42274
+Mulungu|o|1818|-10813|-37571
+Mulungu|o|1026|-4184|-39474
+Mulungu|o|1459|-6540|-38560
+Sítio Mulunguzinho|o|1459|-6659|-38532
+Sítio Mulungu|o|1461|-7686|-35639
+Mulatas|o|1759|-10488|-36557

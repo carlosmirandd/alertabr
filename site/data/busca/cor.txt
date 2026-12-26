@@ -1,0 +1,60 @@
+Coroado|b|111|-3090|-59968|53002
+Cordovil|b|3242|-22820|-43294|34668
+Cordeiro|b|1596|-8050|-34927|37660
+Cordeiros|b|4436|-26886|-48702|49769
+Corredor|b|3531|-23446|-46347|42671
+Coronel Aparício Borges|b|4931|-30077|-51177|18966
+Coronel Antonino|b|5122|-20420|-54589|20457
+Coroa do Meio|b|1754|-10966|-37044|20579
+Corumbá|b|3224|-22707|-43474|12813
+Córrego Grande|b|4398|-27601|-48506|12723
+Córrego do Jenipapo|b|1596|-8003|-34937|8086
+Coração Eucarístico|b|2309|-19924|-43990|6505
+Coração de Jesus|b|2309|-19946|-43951|5064
+Coréia|b|3217|-22777|-43438|6904
+Nova Corumbá|b|5128|-19048|-57653|8242
+Vila Coringa|b|3182|-22528|-44176|6268
+Coreia|b|2044|-9416|-40497|5134
+Cordoeira|b|3223|-22290|-42528|5556
+Coral|b|4451|-27810|-50304|5141
+Santa Corona|b|4701|-29209|-51173|3533
+Coramara|b|3112|-20833|-41149|4149
+Coronel Raimundo Augusto Lima|b|991|-6755|-38970|7815
+Coração de Jesus|b|1057|-3680|-40348|3869
+Coroado|b|3125|-20670|-40522|4184
+Coronel Brito|b|5085|-29614|-52172|5186
+Corumbá|b|3519|-24190|-46820|4183
+Correnteza|b|109|-3306|-60610|4241
+Parque Corrientes|b|3191|-21745|-41353|2439
+Córrego Novo|b|2600|-19466|-42589|3032
+Jardim Coronel|b|3519|-24154|-46838|3797
+Coronel Jorge T. de Oliveira|b|11|-10896|-61905|3533
+Coração|b|303|13|-51183|2045
+Corumbiara|b|2309|-20009|-44014|1123
+Vila Cortes|b|3259|-22730|-42719|4753
+Coronel Francisco Correia Lima|b|991|-6754|-38959|3986
+Coronel Nassuca|b|4793|-30121|-51330|2716
+Córrego Dantas|b|3223|-22272|-42580|1889
+Coronel Manoel Salustino|b|1108|-6263|-36526|2940
+Coronel Maranhão|b|1636|-7509|-35326|2822
+Corta Vento|b|3260|-22421|-42986|1541
+Coronel Borges|b|3112|-20855|-41096|1260
+Córrego Caçador|b|3049|-19560|-42653|1474
+Corridas|b|4485|-28385|-49278|2227
+Coração Eucarístico|b|2804|-18562|-46545|1123
+Córrego Alto|b|2456|-19477|-42620|1223
+Corrente|b|1051|-4037|-40866|1455
+Coronel Marcial Gonçalves Terra|b|5072|-29093|-53817|1866
+Correia Velho|b|4164|-25532|-48527|905
+Nova Corrente|b|731|-10432|-45181|1548
+Corticeira|b|4412|-26458|-48917|1228
+Coroado|b|2388|-20733|-42020|1395
+Córrego dos Rodrigues|b|903|-4562|-37737|959
+Coruja|b|909|-6865|-39864|1300
+Coração de Jesus|b|996|-3123|-40161|1127
+Corcovado|b|3888|-23479|-45184|641
+Coronel Bezerril|b|1000|-3536|-40459|1100
+Córrego das Pedras|b|2762|-19773|-43010|1009
+Coronel Siqueira Campos|b|1478|-8436|-37056|542
+Coroados|b|4887|-28775|-51618|733
+Coração de Jesus|b|926|-4235|-39194|693

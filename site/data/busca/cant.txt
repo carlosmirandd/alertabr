@@ -1,0 +1,287 @@
+Canto do Forte|b|3726|-24008|-46403|24684
+Praia do Canto|b|3174|-20299|-40293|15109
+Cantagalo|b|3222|-22919|-43056|9853
+Canto|b|4398|-27586|-48586|6509
+Cantinho do Céu|b|3166|-20208|-40279|4236
+Canto do Mar|b|3833|-23717|-45430|5052
+Canta Galo|b|4528|-27197|-49642|4766
+Cantagalo|b|3175|-23024|-44168|2735
+Cantão|b|5275|-15239|-59333|3691
+Canto da Várzea|b|826|-7087|-41479|3002
+Canto da Lagoa|b|4398|-27617|-48482|954
+Cantagalo|b|3182|-22544|-44196|1427
+Canto Grande|b|4349|-27202|-48497|2113
+Canto do Cedro|b|5085|-29618|-52227|1543
+Canteiro|b|3263|-22277|-43741|1479
+Canto do Sabiá|b|2309|-19825|-43958|379
+Canto da Praia|b|4437|-27089|-48605|970
+Canto do Lamim|b|4398|-27444|-48475|375
+Canto da Saudade|b|3236|-22101|-41467|1070
+Canto dos Araçás|b|4398|-27590|-48461|333
+Cantagalo|b|817|-2894|-41754|490
+Canto Krewer|b|5083|-29393|-51265|824
+Canto Alegre|b|909|-6885|-39868|454
+Canto da Cruz|b|1021|-4758|-37959|589
+Canto Verde|b|5016|-29623|-54183|294
+Canto|b|958|-4144|-40757|201
+Vila Cantidiano Duarte|b|5115|-22296|-53262|191
+Canto|d|939|-3548|-40591
+Canta Galo de Botumirim|d|2334|-17043|-43137
+Cantazal|p|303|801|-50691
+Canto do Engenho|p|2743|-16907|-44072
+Cantinho do Senhor dos Aflitos|p|1865|-11998|-44969
+Canto do Cocho|p|508|-4684|-43811
+Canto|p|2201|-11563|-39005
+Canto|p|1045|-4978|-38016
+Canta Galo|p|1905|-12629|-38482
+Lagoa do Canto|p|1716|-9378|-36712
+Cantagalo|p|1929|-11551|-39160
+Cantinho|p|1929|-11593|-39298
+Lagoa do Canto|p|1007|-4570|-38293
+Sítio Canto Grande|p|992|-5178|-38198
+Praia do Canto Verde|p|918|-4320|-37932
+Canto|p|2064|-13242|-42678
+Canto da Palmeira|p|745|-3845|-42113
+Cantinho|p|1566|-8701|-36269
+Cantinho|p|2905|-16158|-41958
+Lagoa do Canto|p|872|-9070|-42663
+Canto do Saco|p|465|-3131|-41998
+Canto|p|605|-2416|-44034
+Canto Bom|p|582|-5832|-43428
+Canto do Papagaio|p|1153|-5147|-36555
+Cantagalo|p|2450|-16504|-44089
+Canta Galo|p|1835|-17510|-39571
+Canto|p|2216|-11443|-39046
+Lagoa do Canto|p|2216|-11488|-38911
+Canto Grande|p|640|-6984|-45678
+Lagoa do Canto|p|1870|-15106|-41231
+Cantos|p|1955|-10600|-38181
+Canto Escuro|p|1069|-3651|-39464
+Cantinho|p|2131|-11627|-40734
+Canto Escuro|p|1066|-3651|-39447
+Cantão das Lombas|q|5090|-30023|-50708
+Canto Escuro|p|1671|-8939|-35754
+Canto do Riacho|p|2070|-14243|-43626
+Cantinho|p|2228|-14736|-42814
+Lagoa do Canto|p|1677|-9379|-36713
+Cantagalo|p|892|-4266|-38686
+Lagoa do Canto|p|871|-5710|-42853
+Cantagalo|p|3810|-22597|-45686
+Canto de Moça|p|1125|-5735|-35476
+Canto Virado|q|501|-4709|-42954
+Canto Alegre|p|1407|-7366|-35474
+Canto Alegre 2|p|1407|-7364|-35463
+Canto Grande|p|1077|-5400|-36831
+Canto Sujo|p|617|-3163|-42542
+Cantagalo|n|3387|-23598|-45395
+Cantinho|p|834|-8519|-41197
+Cantareira|n|3587|-23357|-46589
+Canto|p|1370|-7480|-38026
+Lagoa do Canto|p|1213|-5861|-35627
+Canto do Rio|i|533|-5885|-45988
+Fazenda Canto|i|1716|-9397|-36586
+Fazenda Canto 2|i|1716|-9396|-36594
+Cantinho|q|476|-2732|-42825
+Canta Galo|q|541|-3349|-44478
+Cantagalo|q|276|-1559|-47871
+Cantagalo 2|q|276|-1574|-47874
+Cantagalo 3|q|276|-1598|-47858
+Cantanhede|q|621|-2897|-45154
+Canto da Capoeira|q|661|-3564|-43833
+Canto Fazenda Frade|q|808|-6991|-41970
+Cantinho|q|808|-6872|-42156
+Canto Escuro 2|i|86|-8644|-67357
+Canto Bom|i|460|-5512|-46691
+Canto da Mata|i|2139|-16926|-39201
+Canto da Penha|n|4404|-28053|-48715
+Canta Galo 1|q|1763|-10533|-37012
+Canto do Agostinho/Cágado|q|5272|-16096|-56709
+Canto da Amizade|n|4546|-27688|-48818
+Cantagalo|q|3116|-18592|-39734
+Canta Galo|i|146|4186|-60548
+Canto da Siriema|n|2634|-19562|-43785
+Canto da Siriema Vip|n|2634|-19541|-43773
+Canta Galo|i|120|-7797|-67089
+Canta Galo 2|q|643|-2928|-45175
+Canta Galo|q|643|-2923|-45155
+Cantanhêde|q|643|-2897|-45153
+Canto Lago|q|585|-2722|-42534
+Canto|i|1691|-9027|-35754
+Canta Galo|q|631|-5095|-43732
+Cantinho|n|1942|-12231|-44361
+Cantinho|q|1442|-7548|-36718
+Cantão Kwapore|i|444|-9602|-48109
+Cantagalo|o|4931|-30201|-51021
+Canto do Ferreira|a|506|-3785|-43638
+Sítio Canto|n|1370|-7473|-38031
+Canto Fazenda Frade|q|859|-6991|-41962
+Cantinho|o|882|-4985|-42634
+Cantinho do Sul|o|882|-5190|-42697
+Cantinho do Lazer|n|3451|-22912|-50696
+Canto do Engenho|o|3191|-22055|-41227
+Canto Grande|o|934|-3869|-38812
+Assentamento Canto Flor|a|1469|-8783|-35604
+Canto da Cruz|a|703|-3216|-41865
+Lagoa do Canto 2|l|1716|-9392|-36694
+Cantagalo|a|602|-2634|-45288
+Condomínio Canto das Águas|o|2600|-19430|-42634
+Lagoa Canto Grande|o|3139|-19263|-39950
+Canto dos Tucanos|o|2848|-21735|-46565
+Cantagalo|o|3522|-23773|-48209
+Cantagalo|o|2857|-22187|-45986
+Canto Escuro|o|1834|-12232|-38404
+Cantinho|l|1779|-11327|-37747
+Alto do Cantinho|l|1566|-8708|-36271
+Canto da Ilha de Cima|a|1211|-5103|-35790
+Canto Comprido|a|1102|-5180|-36878
+Canta Galo|o|2176|-13027|-39165
+Povoado Canto Alegre|o|473|-7624|-46062
+Canto das Águas|o|2626|-20099|-44552
+Cantinho|l|786|-3486|-42319
+Cantagalo|o|2611|-22470|-45406
+Sítio Canto 2|l|1695|-9724|-36455
+Cantarém|a|802|-6914|-42655
+Canto Bom|o|475|-5710|-45180
+Canto Bom I|o|475|-5659|-45170
+Alto do Cantinho|o|2201|-11609|-39056
+Cantinho|o|2201|-11617|-39054
+Condomínio Cantagalo|o|3087|-20806|-42879
+Sítio Cantinho|o|903|-4538|-37722
+Cantinho|o|1900|-10419|-40308
+Sítio Canto|o|1045|-4995|-38029
+Cantagalo|o|1905|-12624|-38476
+Lagoa do Canto|o|1883|-14058|-41915
+Canto Rico|o|1716|-9475|-36506
+Canto Grande|o|414|-10159|-48462
+Cantinho do Céu|o|476|-3025|-43008
+Canto da Várzea|o|830|-4349|-41854
+Sítio Canto III|o|966|-6419|-39040
+Sítio do Canto II|o|966|-6435|-39050
+Sítio do Canto III|o|966|-6419|-39041
+Canto Grande|o|992|-5168|-38225
+Canto dos Gonçalves|l|2847|-21724|-45994
+Cantagalo|o|2851|-20545|-42890
+Cantinho|o|613|-4133|-45637
+Canto da Siriema|l|2710|-19343|-45063
+Canto dos Carneiros|l|2703|-22307|-45228
+Cantinho|o|2956|-16080|-44707
+Lagoa do Canto|o|1860|-11038|-43131
+Canto Escuro|o|686|-4276|-42580
+Canto da Palmeira|o|686|-4113|-42440
+Canto do Sindor|o|686|-4333|-42348
+Canto do Junco|o|3245|-21357|-41026
+Sítio Canto II|o|1352|-6599|-35161
+Canto Alegre|o|894|-6135|-39577
+Cantinho da Planesa|o|774|-4889|-42689
+Canto Redondo|o|899|-3115|-39665
+Canto Redondo I|o|899|-3114|-39670
+Canta Galo|o|4981|-29705|-50478
+Cantinho|o|661|-3513|-43879
+Cantinho|o|2064|-13061|-42891
+Cantinho|o|971|-4355|-40609
+Sítio Cantinho|o|1566|-8687|-36267
+Canto Bom|o|510|-6010|-44000
+Cantagalo|o|2340|-20153|-44127
+Canto do Curimatan|o|465|-2944|-41957
+Canto dos Ferreiras|o|465|-3053|-41953
+Cantinho|o|823|-4393|-41496
+Canta Galo|o|616|-3144|-44266
+Santa Cantilha|o|587|-4629|-44621
+Canto dos Negros|o|486|-3663|-42965
+Lagoa do Canto Dois|o|2150|-11967|-39446
+Lagoa do Canto I|o|2150|-11865|-39447
+Canta Galo|o|4159|-25633|-50075
+Canto d'Água|l|566|-3575|-42607
+Cantinho|o|582|-5412|-43653
+Lagoa do Canto|o|1804|-10007|-37691
+Canta Galo|o|1934|-12196|-38712
+Canta Galo|o|689|-4097|-41989
+Canto Vazante|o|367|-8715|-48624
+Sítio Cantinho|o|1332|-7276|-38145
+Canto Verde|o|1838|-12395|-38736
+Canto Alegre|o|1632|-8749|-35233
+Canto Alegre 1|o|1632|-8743|-35223
+Canto Alegre|o|963|-3966|-40864
+Canto Grande|o|499|-7234|-47436
+Cantinho|o|615|-3415|-42640
+Cantinho|o|2971|-16028|-43956
+Lagoa do Canto|o|914|-4349|-38589
+Canto Escuro de Dentro|o|1070|-3641|-39457
+Canto Escuro de Dentro I|o|1070|-3639|-39450
+Canto Escuro de Dentro II|o|1070|-3634|-39455
+Canto Escuro de Dentro III|o|1070|-3630|-39455
+Canto Escuro de Dentro IV|o|1070|-3629|-39455
+Canto Escuro de Dentro V|o|1070|-3632|-39453
+Canto Escuro de Dentro VI|o|1070|-3627|-39453
+Canto Escuro de Dentro VII|o|1070|-3625|-39454
+Canta Galo|o|703|-3388|-41737
+Canto do Cajueiro|o|703|-3201|-41878
+Canto do Morro|o|703|-3126|-41781
+Canto da Vargem|o|474|-6687|-42943
+Canta Galo|o|1982|-14004|-39631
+Canta Galo|o|1950|-15692|-40780
+Fazenda Canto|o|1482|-8687|-39143
+Sítio Canto|o|1691|-9029|-35753
+Canto do Gato|o|631|-4924|-43559
+Canto|o|929|-6631|-39641
+Canto I|o|929|-6628|-39635
+Canto II|o|929|-6627|-39630
+Canto III|o|929|-6624|-39626
+Canto da Cacimba|o|1909|-9849|-38941
+Canto Escuro I|o|1066|-3651|-39452
+Canto Escuro III|o|1066|-3645|-39447
+Canto Escuro V|o|1066|-3651|-39454
+Canta Galo|o|1928|-12756|-39179
+Canta Galo|o|511|-3774|-44913
+Cantagalo|o|3205|-21370|-41677
+Canta Galo|o|1071|-3332|-40820
+Assentamento Canto dos Pássaros|o|1605|-8485|-40247
+Cantagalo|o|2290|-21430|-46180
+Canto|o|1549|-7389|-37080
+Lagoa do Canto|o|2148|-11469|-39439
+Canto|o|871|-5796|-42771
+Condomínio Cantos da Mata|o|2575|-19444|-42245
+Cantinho 1|o|831|-3942|-42732
+Canto do Rio|o|2843|-21254|-42978
+Canto Alegre II|o|1407|-7358|-35457
+Canta Galo|o|2108|-12789|-42091
+Cantinho|o|907|-4380|-39028
+Cantinho|o|2058|-12239|-41388
+Cantofre|o|764|-7536|-41520
+Sítio Canta Galo|o|1626|-7632|-39499
+Canto da Ilha|o|617|-3142|-42503
+Canta Galo|o|3485|-21767|-49111
+Fazenda Cantagalo|o|2817|-15416|-44125
+Canto dos Pintos|o|718|-9350|-43295
+Cantinho|o|705|-4368|-42533
+Canto dos Bezerras|o|765|-7586|-43095
+Cantinho|o|1459|-6585|-38622
+Canto|o|762|-6867|-41773
+Cantinho do Céu|o|2849|-19588|-41420
+Canto Comprido|o|707|-3009|-41288
+Canto Grande|o|787|-3611|-42515
+Canto da Onça|o|975|-4718|-37775
+Sítio Cantofas|o|1336|-6499|-37831
+Canto do Rio|o|607|-5904|-47423
+Cantagalo|o|4847|-29716|-50156
+Sítio Cantins|o|900|-6782|-39957
+Canta Galo|o|2451|-19196|-44338
+Cantinho do Céu|o|2588|-21175|-44936
+Canto Escuro|o|2215|-12280|-38653
+Cantagalo|o|3008|-21731|-44964
+Cantinho|o|370|-8260|-47870
+Canto Alegre|o|810|-7448|-40827
+Canto de Lages|o|945|-5939|-38405
+Canto|o|2839|-22515|-45523
+Povoado Cantinho|o|481|-4570|-44780
+Lagoa do Canto|o|847|-6973|-41286
+Canto do Atalho|o|719|-3492|-41761
+Canto do Brejo|o|650|-6471|-43596
+Cantagalo|o|2555|-22694|-45901
+Cantinhos|o|751|-6619|-42640
+Cantinho|o|1343|-6574|-37862
+Canto da Umburana|o|890|-7243|-41799
+Canto|o|815|-7080|-41639
+Cantinho|o|5486|-13904|-46991
+Canto dos Hilários|o|4741|-29371|-49875
+Canto dos Magnus|o|4741|-29321|-49857

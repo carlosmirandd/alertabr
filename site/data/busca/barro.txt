@@ -1,0 +1,436 @@
+Barroso|b|949|-3822|-38513|31467
+Barros Filho|b|3242|-22835|-43364|20444
+Barro|b|1596|-8099|-34952|30565
+Vila Barros|b|3479|-23447|-46504|18247
+Barro Branco|b|3199|-22635|-43244|19506
+Barro Duro|b|1696|-9617|-35720|14389
+Barrocas|b|1162|-5165|-37331|16766
+Barro Vermelho|b|3247|-22841|-43078|9142
+Barro Vermelho|b|1163|-5799|-35208|8439
+Barro Preto|b|2309|-19922|-43953|5457
+Alto Barroca|b|2309|-19934|-43969|4397
+Barrocão|b|976|-3896|-38527|14376
+Barro Vermelho|b|3183|-22738|-43382|7131
+Barro Vermelho|b|3174|-20295|-40298|7212
+Barroca|b|2309|-19933|-43964|2677
+Barro Vermelho II|b|3247|-22843|-43070|3273
+Barro Branco|b|941|-7245|-39379|5148
+Barro Vermelho|b|2176|-12983|-39291|4086
+Barroso|b|3260|-22441|-42964|1855
+Barro Branco|b|3753|-23705|-46382|1836
+Barro Branco|b|3166|-20166|-40271|969
+Barro Preto|b|4261|-25577|-49172|1025
+Barro Branco|b|4412|-26543|-48979|1797
+Chácara Barros|b|3352|-22868|-48445|1209
+Barro|b|1636|-7513|-35323|1566
+Barroso|b|3263|-22239|-43705|1334
+Barro Vermelho|b|4485|-28349|-49295|1847
+Barro Branco|b|1020|-3980|-40701|1433
+Barro Vermelho|b|996|-3128|-40148|688
+Barro Preto|b|4530|-26276|-49526|485
+Barro Vermelho|b|5262|-14683|-52356|551
+Centro de Barro Branco|b|4455|-28417|-49411|658
+Barro Vermelho|b|1128|-5634|-36863|654
+Fazenda Barros|b|4657|-29603|-51920|168
+Barro Duro|b|2057|-12821|-38359|47
+Barro Vermelho|d|4791|-29943|-50896
+Barro Alto|d|967|-6449|-39386
+Lagoa do Barro|d|1477|-7769|-40368
+Barro Vermelho|d|4666|-30141|-53159
+Barro Duro|d|659|-2896|-42308
+Barrocas|d|972|-4633|-40843
+Barro Vermelho|d|1944|-9434|-39780
+Barro Preto|d|1048|-3497|-40048
+Lagoa do Barro|d|914|-4350|-38544
+Barro Branco|d|4455|-28413|-49421
+Barrocão|d|2559|-16405|-43228
+Lagoa do Barro|d|969|-4846|-40840
+Novo Barro Preto|d|4303|-24166|-50301
+Barrocão de Jequitaí|d|2648
+Barrocão de Baixo|p|1865|-12224|-45059
+Barrocão de Cima|p|1865|-12249|-45079
+Barro Vermelho|p|817|-2883|-41804
+Barro Vermelho|p|501|-4745|-43085
+Barro Duro|p|1205|-5839|-35410
+Barro Vermelho|p|2120|-9638|-38282
+Barro Preto|p|1778|-10708|-37376
+Barrocas|p|967|-6249|-39076
+Barro Branco|p|612|-3951|-45430
+Barro Vermelho|p|612|-3863|-45451
+Barro Branco|p|475|-5367|-45239
+Barro|p|2201|-11615|-39010
+Barro Branco I|p|913|-7318|-39250
+Barro Vermelho|p|913|-7302|-39349
+Barro Vermelho I|p|913|-7302|-39355
+Barro Vermelho|p|940|-5387|-40764
+Barrolândia|p|1874|-13270|-43131
+Barro Duro|p|2002|-12306|-40376
+Barro Branco|p|2704|-20440|-43304
+Barroca|p|2704|-20435|-43241
+Lagoa do Barro|p|1074|-3472|-41126
+Comunidade Barro Alto|p|112|-5970|-61473
+Barro Vermelho|p|2153|-10759|-38591
+Barro Vermelho|p|1860|-10922|-42997
+Barro Branco|p|2079|-12482|-37987
+Barro Branco|p|3246|-21496|-41786
+Barro Preto|p|637|-4113|-44470
+Barro Branco|p|1614|-8347|-36082
+Barroso|n|3610|-23673|-46224
+Barro Filho|p|592|-3821|-45492
+Lagoa do Barro|p|785|-3012|-41503
+Barro Branco|p|3228|-22371|-43411
+Barrocas|q|2239|-14984|-40821
+Lagoa do Barro|p|2144|-10910|-39136
+Barrocão|p|786|-3677|-42511
+Barro Vermelho|p|2014|-15119|-40672
+Barro Vermelho|p|1693|-9840|-36385
+Barro Preto|p|1200|-6394|-35434
+Sítio Barro|n|989|-7164|-39282
+Barro Vermelho|p|2111|-12066|-43064
+Barroso|p|480|-2479|-44767
+Barro Preto|p|1747|-9626|-36509
+Barro|p|1583|-7974|-39748
+Sítio Barro Vermelho|p|1694|-9745|-36753
+Barro Preto|q|2044|-9475|-40499
+Barro Preto|p|1808|-11062|-37770
+Barro Vermelho|p|950|-4417|-37894
+Barrocas|p|562|-3716|-43195
+Barro Vermelho|n|1652|-9776|-36598
+Barro Vermelho|p|596|-4800|-45039
+Alto dos Barros|p|523|-5706|-44089
+Barro Preto|p|523|-5660|-43967
+Sítio Barroso|p|1040|-6215|-39117
+Barro Branco|p|505|-2458|-46335
+Comunidade Barro Alto|p|110|-3400|-60425
+Barro Branco|p|2140|-11334|-42024
+Barrocão|p|1871|-11615|-38771
+Lagoa do Barro|p|1830|-10650|-38005
+Barroso|p|2246|-20216|-42517
+Barro Vermelho|p|772|-3374|-42108
+Barro Vermelho|p|953|-4011|-40748
+Barro Vermelho|p|871|-5720|-42773
+Barroquinha|p|2099|-13598|-38999
+Barro Preto|q|2039|-13849|-40091
+Barro Vermelho|p|962|-4787|-38787
+Barroca|p|1113|-6290|-35282
+Lagoa do Barro|p|2109|-10368|-38389
+Barro Branco|p|1512|-7688|-39259
+Barro Branco|p|2531|-19290|-42813
+Barro Vermelho|p|760|-2878|-41805
+Barro Preto|n|3870|-23305|-47817
+Barro Amarelo|p|3689|-23223|-48047
+Comunidade dos Barros|p|2807|-20835|-42923
+Barro Branco|n|2604|-19694|-43300
+Barro Vermelho|q|508|-4729|-44195
+Barro Preto|p|330|-7229|-47930
+Barro Preto|n|2794|-19813|-44591
+Barro Alto 2|n|967|-6451|-39394
+Barros|q|593|-2405|-45263
+Barrocão|p|2648|-17184|-44312
+Barrocão de Baixo|q|2034|-11032|-40559
+Barrocão|q|2034|-11026|-40565
+Barrocão Velho|q|2034|-11050|-40513
+Barroso|p|532|-5426|-44287
+Sítio Barros|p|1037|-5683|-38200
+Barrocas|q|1900|-10203|-40993
+Barro Vermelho|i|129|-3798|-69468
+Barro Preto|p|1149|-6166|-36091
+Barro Vermelho|q|2642|-15340|-45303
+Barro Preto|q|541|-3253|-44379
+Vila Barroso|n|2548|-20380|-48921
+Barro Branco|i|613|-4852|-46089
+Barro|p|845|-6925|-41474
+Sítio Barro Branco|q|1613|-8401|-36416
+Sítio Barro Branco 2|q|1613|-8404|-36413
+Sítio Barro Branco 3|q|1613|-8397|-36414
+Barro Vermelho|i|980|-2949|-39822
+Barrocão|q|1487|-9174|-36755
+Barrocadas|n|4981|-30007|-50569
+Barro Vermelho|q|661|-3610|-43620
+Lagoa de Barro|q|2639|-15223|-43325
+Barrocas|q|2040|-10014|-38375
+Barro Vermelho|q|1614|-8244|-36099
+Barro Branco|i|460|-4864|-46093
+Barro Branco II|i|460|-5287|-46727
+Barro Marelo|i|460|-5105|-46204
+Barro Vermelho|q|1911|-11191|-40135
+Sítio Lagoa Barro|q|1546|-9049|-37171
+Barro Branco|i|5282|-12686|-52617
+Barroso|q|1898|-14057|-39280
+Barro Alto|i|124|-2943|-69524
+Barro|q|2117|-12609|-43167
+Barro Branco|n|4264|-25344|-54220
+Barro Branco|q|2142|-13468|-39510
+Barro Branco I|i|210|-6316|-57737
+Barro Velho|i|210|-6466|-57448
+Barro Vermelho Kabitutu|i|210|-6836|-57632
+Barro Vermelho do Rio das Tropas|i|210|-6452|-57460
+Lagoa do Barro|q|2043|-11270|-41519
+Barro Vermelho|q|2076|-14165|-39274
+Barrocão Entre Serras|i|1631|-9098|-38194
+Barros|i|1631|-9097|-38149
+Barro Branco|q|2310|-19214|-42484
+Barro Vermelho|q|821|-8001|-41021
+Barro Branco|q|2124|-12820|-41820
+Barro Alto|i|132|-2788|-67677
+Barro Alto II|i|132|-2785|-67674
+Barro Branco|q|2017|-12908|-38666
+Barro Vermelho|q|643|-2871|-44900
+Barro Preto|q|1650|-9294|-37888
+Barro Preto 2|q|1650|-9294|-37880
+Barro Preto|q|1561|-7864|-35336
+Barro Preto|n|2954|-19935|-42881
+Barro Duro|q|1984|-11547|-41977
+Barro Vermelho|q|1977|-11554|-42226
+Barrocão de Cima|q|2084|-11017|-40542
+Barro Alto|i|110|-3447|-60394
+Lagoa do Barro|q|1839|-11308|-41481
+Barro Branco|n|3220|-21026|-42010
+Barro Vermelho|q|4947|-29766|-53299
+Barrocas|n|2152|-10898|-38335
+Barro Vermelho|q|2204|-12761|-43311
+Barro Alto|q|1866|-11763|-41908
+Barro Vermelho|q|2421|-15505|-45399
+Barro Preto|i|5165|-20726|-57347
+Barros|q|600|-3110|-44049
+Barro Preto|q|2920|-19454|-43079
+Barro Vermelho|i|5190|-8765|-57586
+Barro Preto|n|4291|-23641|-49970
+Barro Preto|i|4428|-26746|-52511
+Barro Preto|n|1786|-10684|-37531
+Barros|n|1595|-7723|-37854
+Barro Branco|n|2305|-20386|-43030
+Barro Vermelho|n|1657|-9558|-36502
+Barroca|o|1957|-12126|-39033
+Barrocãozinho|o|2743|-16660|-43740
+Barro Vermelho|o|2239|-15183|-40957
+Barro Amarelo 1|a|5324|-16255|-48514
+Barro Amarelo 2|a|5324|-16254|-48519
+Barro Alto|o|1057|-3681|-40472
+Barro|o|501|-4909|-43516
+Barro Alto|l|1609|-8966|-39920
+Barro Vermelho|o|978|-3531|-39535
+Barrocada|o|2680|-21152|-45000
+Barro Preto|u|4370|-27465|-51659
+Barro Filho|o|612|-3823|-45489
+Lagoa do Barro|o|826|-7135|-41473
+Fazenda Barro|o|2201|-11608|-39005
+Sítio Barro Vermelho|o|913|-7296|-39349
+Sítio Barro Vermelho I|o|913|-7300|-39345
+Barroca do Falero|o|2196|-10393|-40231
+Fazenda Barro|o|2196|-10506|-40188
+Barro Branco|o|924|-4384|-39289
+Barro Branco I|o|924|-4393|-39292
+Barroquinha|o|2641|-16023|-43379
+Barro Vermelho|o|1716|-9396|-36510
+Fazenda Barrocão|o|1929|-11593|-39240
+Lagoa do Barro|o|1929|-11601|-39216
+Barro Vermelho|o|992|-5180|-38186
+Barro Vermelho|o|613|-4582|-46050
+Barrocão|o|954|-3268|-41284
+Barro Preto|o|1494|-8543|-37125
+Barro de Fátima|l|1246|-7001|-35523
+Barro Branco|o|3967|-25218|-48875
+Barroquinha|o|1051|-4086|-40868
+Barro Preto|o|686|-4163|-42448
+Barro Vermelho|l|4409|-28309|-49020
+Barro Vermelho|o|2194|-12389|-41775
+Barros Outeiro Paulo Macaco|o|621|-2870|-45162
+Sítio Barroso|o|1735|-9342|-37243
+Barros|o|894|-6069|-39474
+Barrocas|o|1821|-10799|-37840
+Barrocão|o|661|-3644|-43753
+Barro Branco|o|3244|-21479|-42175
+Barro Duro|o|2064|-12945|-42937
+Barro Cortado|o|5057|-29292|-49811
+Barro Preto|o|1779|-11244|-37726
+Barro Alto|o|1023|-3487|-38948
+Barroso|o|1023|-3509|-38996
+Barroso I|o|1023|-3511|-38992
+Barro Preto|o|2319|-20970|-45572
+Sítio Barro Vermelho|l|1670|-9578|-36588
+Barro Vermelho|o|1073|-6605|-39220
+Povoado Barro Vermelho|o|637|-3873|-44540
+Barrocas|o|1908|-10722|-39509
+Barroca|o|2040|-10012|-38370
+Barroncos 1|o|1488|-7767|-35566
+Barroncos 2|o|1488|-7766|-35562
+Barroncos 3|o|1488|-7768|-35559
+Barroncos 4|o|1488|-7761|-35551
+Barrocas|o|808|-7053|-41918
+Barrocão de Baixo|o|808|-6884|-42281
+Barro Preto|o|1681|-9845|-36767
+Barro Vermelho|o|1681|-9833|-36783
+Barrocas|o|1681|-9863|-36843
+Barroca|o|1944|-8799|-39738
+Barro Vermelho|l|4330|-28295|-49021
+Barro Preto|o|4182|-24765|-51679
+Sítio Barro Vermelho|o|1624|-8124|-37525
+Barro|o|1024|-3433|-39140
+Barro Branco|o|4071|-25066|-49515
+Barro|o|2135|-12396|-38186
+Barro Branco|o|324|-5416|-48224
+Sítio Barro|o|1698|-8913|-35166
+Barro Branco|o|793|-4088|-42831
+Barroca|o|1923|-10573|-38287
+Sítio Barros|o|991|-6743|-38863
+Barrocão|o|1059|-5217|-38219
+Barroso|o|2388|-20776|-42196
+Barro Branco|o|2907|-19935|-43372
+Barro Vermelho|o|1496|-8432|-39403
+Barro Preto|o|4057|-25328|-50615
+Barrocão|o|488|-4037|-42973
+Barrocão II|o|488|-4032|-42979
+Barroso|o|3184|-22240|-42438
+Barroso 2|o|3184|-22241|-42448
+Barroca Funda|o|2142|-13397|-39339
+Barro Branco|o|3371|-24688|-48092
+Barro Branco|o|1629|-7589|-37433
+Barro Vermelho|o|1014|-5506|-40875
+Barro Roxo|o|3167|-19096|-40217
+Barro Vermelho|o|5068|-29706|-51654
+Barro Alto|o|1985|-11988|-43341
+Barro Vermelho|o|928|-6976|-39227
+Lagoa do Barro|o|1840|-14621|-41002
+Barro Preto|o|1674|-9603|-36691
+Sítio Barro|o|923|-7025|-40389
+Barro Branco|o|4244|-25490|-54398
+Barro Vermelho|o|1902|-11760|-41720
+Sítio Barrocão|o|1332|-7371|-38207
+Barro Preto|o|2397|-20145|-44697
+Barroca|o|456|-4186|-44398
+Barro Vermelho|o|1683|-9533|-36597
+Barro Preto|o|2299|-20295|-45985
+Barroca Branca|o|2971|-15822|-44053
+Barroca Dantas|o|454|-4488|-43560
+Barro Branco|o|914|-4320|-38553
+Barro Branco I|o|914|-4313|-38557
+Lagoa de Barro|o|1256|-6894|-35757
+Barro Vermelho|o|3860|-21526|-47129
+Barroada|o|1967|-12581|-39044
+Lagoa do Barro 1|o|1514|-8192|-35486
+Lagoa do Barro 2|o|1514|-8192|-35484
+Barro Vermelho|o|981|-4736|-39578
+Barro Vermelho I|o|981|-4737|-39582
+Lagoa do Barro|o|2116|-13581|-42370
+Barro Vermelho|o|591|-4339|-44305
+Barro Branco|o|1038|-5773|-40665
+Barroca Funda|o|1941|-11573|-38187
+Barrocão|o|703|-3197|-41944
+Barro I|l|679|-6110|-41773
+Barro Branco|o|721|-5305|-41530
+Barroca dos Santos|o|1333|-6806|-35289
+Barro Preto|o|1694|-9853|-36762
+Barro Vermelho|o|1694|-9740|-36762
+Sítio Barro Vermelho|o|1623|-7674|-39302
+Barroca Funda|o|3515|-23872|-49090
+Barro Branco|o|636|-4463|-44535
+Barro do Sotero II|o|942|-4325|-40908
+Barro Branco|o|565|-3831|-44494
+Barro Branco|o|1924|-11093|-38561
+Barro Preto|o|2810|-18641|-42580
+Barro Amarelo|o|2332|-22206|-46202
+Barrocas|o|2210|-13536|-42681
+Barro Branco|o|2954|-19864|-43050
+Barro Branco|o|1069|-3709|-39401
+Barro Branco I|o|1069|-3714|-39403
+Barrocão|o|585|-2852|-42570
+Povoado Barro Branco|o|631|-5015|-43629
+Barro Branco|o|1977|-11567|-42221
+Barroso|o|1040|-6210|-39093
+Barroso I|o|1040|-6213|-39088
+Barroso II|o|1040|-6218|-39097
+Sítio Barroso I|o|1040|-6220|-39116
+Lagoa do Barro|o|951|-3713|-40859
+Lagoa do Barro I|o|951|-3714|-40854
+Barro Branco|o|3052|-21207|-43074
+Barro Preto de Baixo|o|3884|-21356|-51514
+Barro Preto de Cima|o|3884|-21386|-51542
+Barro Preto do Meio|o|3884|-21366|-51527
+Barro Branco|o|3546|-24707|-48068
+Sítio Barro Branco|o|1666|-9108|-37517
+Barro Branco|o|1871|-11565|-38831
+Lagoa do Barro|o|2164|-9738|-38151
+Barrocão|o|761|-6681|-41844
+Barro Preto|o|2333|-21592|-46387
+Barroso|o|2891|-19917|-43077
+Barroquinha dos Fiéis|o|916|-2978|-41136
+Barroquinha dos Fiéis I|o|916|-2984|-41136
+Lagoa do Barro|o|916|-2928|-41120
+Barro Branco|o|1772|-10506|-37561
+Barro Preto|o|2609|-20456|-44492
+Barro Branco|o|2290|-21434|-46205
+Barro Vermelho|o|1857|-12392|-44516
+Sítio Barro Vermelho|o|1326|-7175|-35356
+Barroca|o|2562|-20789|-45911
+Barro Branco|o|1010|-3915|-40724
+Barrocão|o|1783|-10473|-36854
+Barro Preto|o|2823|-19946|-45003
+Barro Vermelho|o|1727|-9277|-37271
+Barrocão|o|2090|-13250|-41452
+Sítio Barro Branco|o|1745|-9337|-37515
+Barro Vermelho I|o|962|-4800|-38768
+Barro Vermelho II|o|962|-4803|-38761
+Sítio Barro Branco|o|1736|-9187|-36164
+Barro Vermelho|o|2875|-20956|-44206
+Barroca dos Salvinos|o|997|-3225|-40667
+Barro Preto|o|2395|-20583|-44876
+Barro Amarelo|o|1847|-10558|-40291
+Barro Branco|o|2619|-19159|-41868
+Barro Vermelho|o|1011|-4355|-38978
+Barros|o|1033|-4271|-40514
+Barro Branco|o|530|-3431|-46074
+Barro Vermelho|o|603|-3428|-43966
+Barro Branco|o|1481|-8609|-35824
+Barro Vermelho|o|2157|-13103|-42309
+Barro Preto|o|2080|-13809|-42879
+Barroca|o|705|-4402|-42353
+Povoado Barro Vermelho|o|516|-4069|-42954
+Barro Amarelo|o|2610|-17407|-41646
+Barro|o|2236|-12997|-39365
+Barro Branco|o|2286|-19902|-45184
+Sítio Barro Vermelho|o|1028|-7819|-39031
+Sítio Barro Vermelho|o|1366|-6962|-35449
+Barro Branco|o|805|-4027|-42625
+Barros|o|2807|-20838|-42920
+Assentamento Barro Vermelho|o|835|-9536|-44591
+Lagoa do Barro|o|2104|-13095|-40130
+Barro Preto|o|1949|-12894|-39563
+Barro Branco|o|2481|-20623|-44353
+Barro Rodrigues|o|3752|-24074|-48352
+Lagoa do Barro|o|2048|-13442|-41646
+Barro dos Marianos|o|900|-6754|-39969
+Barro Branco|o|2679|-17921|-45090
+Barro Branco|o|3250|-21368|-41979
+Barroquinha|o|695|-4387|-42105
+Barrocão|o|3882|-22836|-46757
+Barro Alto|o|370|-8794|-47405
+Sítio Barrocas|o|1068|-6633|-38815
+Barro Vermelho|o|2631|-21238|-44856
+Barro Vermelho|o|4293|-24952|-49104
+Barro Preto|o|1986|-11761|-39245
+Barro Vermelho|o|1797|-10100|-37028
+Sítio Barro Vermelho|o|1399|-6658|-35322
+Sítio Barro Vermelho 2|o|1399|-6660|-35318
+Barroca|o|698|-3203|-41611
+Barrocas|o|698|-3203|-41611
+Barro Preto|o|2470|-20351|-44412
+Fazenda Barro Branco|o|1687|-8851|-35498
+Barro Vermelho|o|679|-6202|-41830
+Barrocadas|o|2651|-21960|-45254
+Barrocão|o|862|-3842|-41887
+Barros|o|2503|-21026|-43235
+Barro Branco|o|2556|-18823|-42489
+Sítio Barrocas|o|1542|-7669|-37433
+Fazenda Barro Branco|o|1833|-14140|-39914
+Barroadas|o|2338|-19004|-42658
+Barro Amarelo|o|2808|-18449|-42827
+Barro Branco|o|845|-6914|-41442
+Barro Branco|o|3053|-22403|-46140
+Barrocão|o|815|-7106|-41730
+Barrocão|o|1918|-12284|-44872
+Barrolândia|o|374|-13041|-48563
+Barroso|o|2677|-20813|-43514
+Barro Vermelho|o|1421|-7635|-36367
+Barro Vermelho|o|4972|-30315|-54076
+Barrocas|o|824|-8189|-42214

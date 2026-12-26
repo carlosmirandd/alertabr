@@ -1,0 +1,78 @@
+Sarandi|b|4931|-29980|-51126|51539
+Saracuruna|b|3199|-22675|-43252|44560
+Saramandaia|b|2162|-12974|-38468|9879
+Saraiva|b|3067|-18921|-48264|9217
+Saramanta|b|633|-2553|-44197|11068
+Vila Sarney Filho I|b|633|-2556|-44167|4259
+Sarinha Alcântara|b|2003|-14812|-39280|4084
+Vila Sarney Filho II|b|633|-2564|-44166|2029
+Parque Sarapuí|b|3199|-22779|-43280|1305
+Saramandaia|b|1539|-7842|-34909|2554
+Vila Sarnambi|b|633|-2545|-44062|1297
+Sardim Santa Clara|b|3609|-21475|-46997|895
+Saraiva|b|2315|-19921|-44230|340
+Sargaços|b|2851|-20377|-42900|81
+Santa Sara|b|4401|-27042|-50927|7
+Sarandira|d|2663|-21831|-43188
+Novo Sarandi|d|4290|-24565|-53907
+Saraiva|d|4969|-29497|-52348
+Nova Sardenha|d|4768|-29242|-51412
+Sarandi|d|4987|-28461|-55855
+Novo Sarandi|d|5026|-27947|-52775
+Sarandi|d|4237|-25841|-53481
+Vila Sarandi|p|216|-5160|-49048
+Sarandi|p|5446|-18361|-49369
+Vila Sarapui|p|223|-1938|-48784
+Sarapuí dos Antunes|p|3692|-23767|-47526
+Sarapuí dos Luzes|p|3692|-23800|-47521
+Sariema|p|1824|-10922|-38137
+Sardoal|p|3226|-22332|-43276
+Saracura|q|264|-2432|-54610
+Saracura 2|q|264|-2393|-54616
+Saracura|p|2202|-11345|-40295
+Sarã Mirawê|i|2137|-16350|-39017
+Saramandaia|p|3635|-24194|-48945
+Saramem CJ|p|1759|-10478|-36427
+Sarapuí|q|2231|-13473|-39133
+Sardinha Nova|i|475|-5683|-45351
+Sardinha Velha|i|475|-5726|-45315
+Vila dos Sargentos|n|3706|-21993|-47365
+Sarapejuk|i|232|-387|-55858
+Sarapejuk Hemba|i|232|-454|-55780
+Sarue|q|1609|-8588|-40000
+Sarywa|i|121|-1042|-60328
+Sarobal|i|210|-6508|-58301
+Sarilândia|q|2242|-13633|-39489
+Sarnambi|q|628|-3007|-44889
+Sarizal|i|5215|-12696|-59987
+Sarandí|q|1839|-11448|-41624
+Sarandi|o|5457|-16361|-48252
+Saramandaia|a|491|-5568|-46962
+Sítio Sarampo|o|1535|-8286|-35604
+Sargento|o|2034|-11142|-40588
+Comunidade Saraca|o|101|-2981|-60604
+Saraiva|o|1074|-3425|-41126
+Saraiva|a|820|-5215|-42545
+Sarapuí de Cima|o|3692|-23819|-47396
+Sarapuí dos Soares|o|3692|-23822|-47486
+Sarapuí dos Torres|o|3692|-23799|-47426
+Saramandaia|o|1860|-10910|-43137
+Sarafina|o|2064|-12896|-42553
+Sarafina|o|2040|-10031|-38560
+Loteamento Sardela|o|3645|-21558|-49235
+Sítio Sargento|o|985|-4837|-37843
+Vila Saramem|l|1759|-10477|-36418
+Saraiva|o|5000|-31880|-51863
+Praia do Sardinha|o|500|-1074|-46014
+Saruê|o|2030|-13785|-39215
+Sarapó|o|1044|-4157|-40596
+Sariema|o|1760|-10766|-37490
+Sarandi|o|2210|-13523|-42562
+Nova Sarandi|o|4396|-26811|-52196
+Saramanta|o|905|-4748|-40786
+Saranzal|o|663|-5237|-48022
+Comunidade de Saracura|o|105|-1769|-66749
+Sítio Sariema|o|1408|-7755|-35909
+Assentamento Sarapó|o|1426|-6906|-38023
+Sarapo|o|1347|-7376|-36918
+Sarandy|o|3016|-21809|-42905

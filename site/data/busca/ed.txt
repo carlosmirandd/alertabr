@@ -1,0 +1,45 @@
+Éden|b|3249|-22791|-43398|56192
+Edson Queiroz|b|949|-3777|-38462|24869
+Educandos|b|111|-3142|-60012|11457
+Jardim Santo Eduardo|b|3434|-23672|-46800|11626
+Edson Passos|b|3217|-22795|-43428|13192
+Eduardo Gomes|b|1817|-10928|-37123|15230
+Vila Eduardo|b|1590|-9386|-40486|6706
+Edmundo Rodrigues|b|948|-3802|-40266|6008
+Eduardo Braga I|b|102|-3129|-58424|3090
+Eduardo Braga II|b|102|-3123|-58422|2938
+Edson Lobo de Mesquita|b|1050|-4343|-40146|3886
+Santa Edwiges|b|3475|-22764|-45197|2403
+Centro Educacional|b|5158|-22246|-53357|3120
+Santa Edwiges|b|1652|-9735|-36659|1217
+Jardim do Éden|b|208|-4302|-55965|1451
+do Éden|b|114|-3369|-57727|1381
+Residencial Santa Edwiges|b|2630|-18993|-49437|1105
+Eduardo Braga|b|90|-4872|-66903|1489
+Edgar Antônio Moreira|b|2317|-21726|-43066|1109
+Educacional|b|4730|-28618|-53607|476
+Edvar Ferreira Ponte|b|951|-3766|-40827|566
+Edson Lira Paula|b|1594|-8818|-36010|337
+Conjunto Eduardo Braga|b|117|-2630|-60938|161
+Jardim do Éden|b|5058|-30068|-50168|79
+Edi Amaral da Costa|b|4925|-31422|-53103|31
+Santo Eduardo|d|3191|-21221|-41463
+Edmundo Monte Coelho|b|1057|-3688|-40379
+Eduardo Xavier da Silva|d|4080|-24411|-49625
+Edgard Melo|d|2619|-19216|-41930
+Santa Edwiges I e II / Todos os Santos|n|3823|-20731|-49448
+Loteamento Eduardo Abdelnur|n|3813|-22041|-47930
+Santo Eduardo|p|3155|-21180|-40986
+Jardim Novo Éden|n|3790|-23338|-46229
+Santa Edwiges|n|3294|-22823|-45226
+Edilândia|n|5388|-15780|-48533
+Loteamento Santa Edwiges|n|1540|-7827|-37516
+Educandário|n|3322|-22700|-44321
+Loteamento Novo Éden|n|1690|-10008|-36032
+Edite Xavier|a|1835|-17498|-39499
+Edimilson Oliveira|a|1764|-10336|-37654
+Edmundo Vieira Gusmão|a|2045|-16909|-40080
+Comunidade Santo Eduardo|o|131|-3616|-64274
+Lagoa do Eduardo|o|2178|-12722|-44711
+Santa Edwiges|o|619|-4692|-44545
+Centro do Eduardo|o|532|-5379|-44345

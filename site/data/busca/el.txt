@@ -1,0 +1,144 @@
+Eldorado|b|3419|-23727|-46623|42712
+Jardim Elvira|b|3654|-23503|-46797|10446
+Ellery|b|949|-3723|-38563|6784
+Eloy Chaves|b|3560|-23186|-46962|11280
+Parque Eldorado|b|3199|-22642|-43299|8981
+Eldorado|b|3166|-20148|-40260|8059
+Santo Elias|b|3217|-22770|-43425|11257
+Elsa|b|5090|-30019|-51011|9394
+Eliane|b|3247|-22849|-42957|4130
+Jardim Elite|b|3700|-22741|-47638|5386
+Eldorado|b|2663|-21732|-43364|4821
+Eletronorte|b|16|-8795|-63898|4937
+Jardim Eldorado|b|4701|-29113|-51121|4927
+Elcione Barbalho|b|264|-2444|-54755|3979
+Eldorado|b|16|-8785|-63867|3056
+Jardim Eldorado|b|21|-12738|-60120|5214
+Parque Eldorado|b|3191|-21715|-41303|2640
+Jardim Eldorado|b|5219|-15588|-56050|2008
+Eldorado|b|4377|-27065|-52639|2715
+Eldorado|b|1652|-9743|-36668|2391
+Elpídio Volpini|b|3112|-20824|-41131|2258
+Loteamento Elias Silva|b|4358|-27121|-48928|2123
+Elesbão|b|308|-53|-51190|2063
+Vila Elmira|b|3182|-22539|-44139|1746
+Jardim Elizabete|b|4419|-28723|-49292|2422
+Elvamar|b|2558|-18870|-41937|1417
+Parque Eldorado|b|3335|-20937|-48502|2152
+Parque Eldorado 1|b|4746|-30091|-51656|2599
+Elizabeth|b|4807|-28382|-53928|1949
+Eldorado|b|4164|-25529|-48525|1456
+Eldorado|b|54|-11004|-68751|2582
+Jardim Elizabeth|b|4378|-28604|-49335|2330
+Élbio Vieira Vargas|b|4991|-30352|-54341|1329
+Jardim Eldorado|b|3393|-21148|-48946|1043
+Jardim Santa Eliza|b|3352|-22913|-48477|955
+Residencial Eldorado|b|2630|-18992|-49443|1041
+Eldorado|b|2804|-18602|-46510|883
+Residencial Eldorado|b|4746|-30001|-51317|1416
+Eldorado|b|5047|-29631|-50794|1221
+Elza Nader|b|3125|-20623|-40438|861
+Jardim Novo Eldorado|b|5135|-23777|-54280|2026
+Bairro Elite|b|3237|-22472|-44476|809
+Parque Eldorado 3|b|4746|-30121|-51651|1178
+Parque Eldorado 2|b|4746|-30109|-51639|1132
+Eldorado|b|3|-11446|-61429|823
+Jardim Eldorado|b|2805|-18960|-47008|819
+Eldorado|b|2388|-20734|-42014|1105
+da Vila Elizabeth|b|5072|-29084|-53822|1238
+Santo Elias|b|117|-2632|-60949|1291
+Vila Elizabeth|b|3335|-20941|-48496|733
+Vila Elisa Trevisan|b|5045|-28622|-52879|933
+Elândia|b|2630|-18991|-49462|398
+Eldorado|b|2449|-21185|-45453|927
+Vila Elizabeth|b|3416|-23879|-46425|328
+Jardim Eldorado|b|3056|-21686|-45261|370
+Santo Eloy|b|2456|-19508|-42633|325
+Eldorado|b|4|-13191|-60832|531
+Residencial Eldorado|b|1|-9892|-63033|264
+Elisa|b|4483|-28639|-49507|435
+Elite|b|4708|-28063|-53058|422
+Eligio Canestrini|b|4959|-30247|-54926|196
+Jardim Elisa|b|3434|-23650|-46834|96
+Eletroacre|b|59|-8175|-70359|169
+Condomínio Elias Júlio Matuck|b|3056|-21674|-45260|119
+Eldorado|b|2626|-20063|-44570|73
+Eldorado|b|3071|-16062|-46258|239
+Parque Eldorado 4|b|4746|-30144|-51635|99
+Vila Elizabeth|b|3237|-22471|-44452|60
+Eliseu Gomes de Lucena|b|921|-7511|-38994|61
+Eleonora Haenssgen|b|4732|-29515|-52001|39
+Santa Eliza|d|4298|-23527|-53466
+Eleutério|d|3525|-22328|-46724
+Parque Eldorado|d|4746|-30114|-51641
+Eletra|d|4990|-29315|-50681
+Novo Eldorado|d|5310|-12755|-56380
+Santa Elvira|d|5242|-16164|-54797
+Elvas|d|3050|-21157|-44126
+Eliza|d|4310|-23753|-53624
+Elias J. Curi|p|4046|-25351|-51366
+Vila Elim|p|223|-2806|-49376
+Jardim Novo Eldorado|n|3848|-23486|-47388
+Loteamento Eldorado|p|5175|-20980|-54748
+Santa Elisa|p|2183|-12566|-38653
+Eliseu I|p|2056|-11477|-41769
+El Dorado|p|1469|-8740|-35529
+Bairro dos Elias|p|3467|-24250|-48510
+Sítio Eldorado|n|3539|-23377|-47271
+Núcleo Eldorado|p|464|-3053|-45696
+Bairro Elihu Root|n|3304|-22305|-47333
+Parque Residencial Eldorado|n|3363|-23080|-45718
+Eliene|i|475|-5710|-45225
+Condomínio Eldorado|n|5535|-16055|-48094
+Santa Eliza|n|3540|-23182|-47110
+Vila Santa Elisa|p|3095|-21724|-42577
+Chácaras Eldorado|n|3790|-23249|-46221
+Elshaday|i|5183|-14229|-52130
+Chácaras Eldorado - Guarapuã|n|3423|-22264|-48392
+Eleoterio|q|2310|-19188|-42474
+Eleotéreo 3|q|2310|-19163|-42487
+Eleotéreo 1|q|2310|-19194|-42483
+Eleotéreo 2|q|2310|-19174|-42507
+Santa Ella|n|3297|-23390|-47128
+Elizier|q|861|-8361|-42259
+Loteamento Eldorado|n|1527|-7861|-37956
+Condomínio do Elvis|n|2691|-19804|-45723
+Centro do Elias|q|636|-4346|-44516
+Santa Elvira|q|562|-3631|-43321
+Elísio|q|675|-6345|-42769
+El Betel|i|544|-5520|-45573
+Santo Elias Ranguity|i|117|-1964|-61301
+Condomínio Eldorado|l|3067|-18994|-48447
+Eldorado|n|4483|-28653|-49528
+Eldorado|n|4117|-23750|-51250
+Conjunto Eldorado|n|4075|-23415|-53385
+Eldorado dos Carajás|a|1152|-5933|-35379
+Elisa Ramaro|o|882|-4923|-42851
+El Shaday|a|460|-4944|-46888
+Condomínio Eldorado|l|2805|-19121|-47241
+Eldourado dos Carajás|a|1693|-9881|-36476
+Chácaras El Shaday|o|2490|-20196|-44853
+Vila Élvio|u|3692|-23821|-47385
+Fazenda Santa Eliza|o|3611|-22136|-47003
+Eldorado dos Carajás|a|1292|-7927|-36890
+Jardim Elite|o|3706|-21954|-47470
+Vila Elbron|o|476|-2786|-42821
+Chácaras Eldorado e Jaguari|o|3409|-22693|-47150
+Vila Eliete|o|613|-4424|-46098
+Sítio Santo Elias|o|1067|-3881|-40904
+Fazenda Santa Elizabeth|o|3418|-22031|-47704
+Elizeu 2|o|2056|-11479|-41777
+Assentamento Eldorado|o|1469|-8742|-35528
+Fazenda Recanto El Shaday|o|2043|-11242|-41537
+Chácaras Elita|o|2397|-20066|-44781
+Elim|o|456|-4220|-44410
+Comunidade Santo Elias|o|120|-8375|-67362
+Chácaras Eldorado|o|2672|-18707|-46418
+Vila Eldorado|o|45|-12156|-63448
+Santo Elias|o|738|-5267|-42618
+Elizeu|o|2046|-11153|-41939
+Fazenda Elo I|o|5386|-18679|-52784
+Assentamento Eldorado dos Carajás|o|1660|-9207|-36032
+Elóis|o|3002|-20206|-45027
+Bairro dos Elói|o|3882|-22863|-46672
+Conjunto Elvira Barbosa de Souza|o|1775|-10168|-37310

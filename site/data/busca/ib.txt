@@ -1,0 +1,87 @@
+Ibura|b|1596|-8120|-34932|45448
+Ibirapuera|b|2239|-14841|-40857|17032
+Ibiza|b|158|-3231|-52254|10425
+Ibes|b|3173|-20350|-40315|6148
+Ibiraquera|b|4422|-28132|-48655|4368
+Ibitiquara|b|3112|-20846|-41110|2463
+IBC|b|3112|-20856|-41147|1810
+Vila Parque Ibituruna|b|2558|-18884|-41943|1340
+Ibirapuitã|b|4611|-29786|-55771|1640
+Ibirapuera|b|129|-4237|-69936|1247
+Ibiapaba|b|749|-6763|-43014|1169
+Ibirapuera|b|4477|-28642|-49207|810
+Nova Ibaretama|b|962|-4817|-38822|224
+Ibitioca|d|3191|-21824|-41472
+Ibitiruna|d|3700|-22775|-47962
+Ibitu|d|3329|-20614|-48766
+Ibituporanga|d|3204|-22764|-43790
+Ibicuí|d|4974|-30784|-55166
+Ibiapaba|d|940|-5052|-40924
+Ibuguaçu|d|954|-3353|-41266
+Ibiraba|d|1860|-10791|-42823
+Ibuaçu|d|920|-4825|-39788
+Ibitiguaçu|d|3244|-21503|-42080
+Ibicatu|d|1073|-6775|-39479
+Ibiranhém|d|2091|-17851|-40174
+Ibatuí|d|1951|-11890|-38162
+Ibicuí|d|4367|-27539|-51171
+Ibiratinga|d|1625|-8521|-35260
+Ibicuí|d|4819|-29396|-56672
+Ibiranga|d|1548|-7377|-35239
+Ibitiúva|d|3708|-20999|-48329
+Ibituba|d|3107|-19690|-41018
+Ibicaba|d|3097|-20010|-41236
+Iborepi|d|991|-6842|-38975
+Ibiporanga|d|3861|-20477|-49574
+Ibiaçu|d|2076|-14258|-39265
+Ibicuitaba|d|965|-4740|-37313
+Ibipira|d|567|-6420|-44589
+Ibitiranga|d|1506|-7668|-37688
+Ibó|d|1482|-8623|-39240
+Ibó|d|1828|-8631|-39247
+Ibirajá|d|2016|-17187|-40167
+Ibicuã|d|1032|-5929|-39431
+Ibiaporã|d|2093|-12053|-40806
+Ibitira|d|2710|-19421|-45153
+Ibitiruí|d|3101|-20602|-40858
+Ibitupã|d|1976|-14520|-39861
+Ibitira|d|2156|-14205|-42111
+Ibitunane|d|1964|-11563|-42743
+Ibiajara|d|2157|-12985|-42218
+Ibipetum|d|1995|-11799|-42640
+Ibiaci|d|4196|-22939|-51023
+Ibitiguira|d|2132|-13226|-40151
+Ibipeba|d|3253|-21787|-42030
+Ibaré|d|4839|-30789|-54259
+Ibeapicu|p|1533|-7626|-34900
+Ibarité|p|3987|-23793|-52643
+Ibuaçu|p|954|-3324|-41121
+Ibacazinho|p|662|-3210|-44971
+Ibiporanga|p|1989|-14633|-40065
+Ibiracema|p|3982|-25357|-53294
+Ibicatu|n|3568|-22199|-47263
+Ibucuí da Armada|q|4974|-30767|-55127
+Residencial Ibiúna|n|3492|-23644|-47225
+Ibozinho|i|1828|-8567|-39295
+Chácaras Ibituruna|n|3707|-22387|-49138
+Ibirama Kiriri do Acre|i|2355|-21892|-46410
+Ibipeba|q|1863|-11738|-42081
+Ibicuí- Santa Rita de Cássia|n|5052|-29610|-49929
+Ibutunã|i|410|-10477|-50483
+Sítio Iboaçu|l|1064|-3739|-40944
+Fazenda Ibicatu|o|3329|-20557|-48473
+Ibirocai|o|5079|-29994|-56347
+Ibuaçu Velho|o|954|-3340|-41136
+Ibacar|o|662|-3176|-45012
+Ibacazinho II|o|662|-3217|-44964
+Ibitirama|o|3617|-21218|-48445
+Ibiratanha|o|919|-3026|-40307
+Ibicaraba|o|3100|-20614|-41607
+Fazenda Ibituruna|o|2362|-21669|-46167
+Ibituruna|o|2362|-21669|-46167
+Ibiúna|o|3845|-20792|-48773
+Fazenda Ibicoara|o|2090|-13224|-41344
+Chácaras Fazenda Ibirisu|o|2964|-19956|-44879
+Fazenda Ibiporã|o|3831|-22844|-49819
+Ibiratanha de Cima|o|755|-7168|-41386
+Ibituruna|o|2338|-18960|-42702

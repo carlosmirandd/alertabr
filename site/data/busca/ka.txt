@@ -1,0 +1,257 @@
+Kayser|b|4701|-29186|-51200|6929
+Jardim Karaíba|b|3067|-18946|-48266|4237
+Jardim Karla|b|4176|-25422|-49146|5769
+Conjunto Residencial Karina|b|4120|-23418|-51891|802
+Cidade Kariris|b|913|-7272|-39306|1148
+Kasper|b|4467|-26791|-53197|1462
+Recanto Kakogawa|b|4120|-23376|-51943|474
+Kaspereit|b|4533|-26827|-49340|344
+Kalipety|i|3829|-23901|-46647
+Karay Rexakã - Brilho do Sol|i|3829|-23929|-46674
+Kariri-xocó|i|5569|-15749|-47914
+Kalunga|q|5569|-15898|-48123
+Kakané Porã|i|4005|-25604|-49328
+Kaingang Uãn Ká|i|4931|-30230|-51059
+Kanegae|p|3880|-22924|-45569
+Karipuna|i|16|-9755|-64318
+Karitiana|i|16|-9296|-64002
+Kassupá-Salamãe|i|16|-8797|-63839
+Kawapu|i|16|-9575|-66377
+Kaingang Forqueta|i|4701|-29256|-51260
+Kadjonhoro|i|240|-6468|-51037
+Karim|p|2030|-13769|-39266
+Kaingang Três Soita|i|4970|-29662|-53731
+Kaingang Oré Kupri|i|5090|-30171|-51066
+Kaingang Horto do Cassino|i|4949|-32170|-52162
+Karanda’Ty (Parque da Matriz)|i|4667|-29950|-51087
+Kaarima|i|158|-5264|-54484
+Kamaratayá|i|158|-5424|-54481
+Kamau|i|158|-7353|-54824
+Kamure|i|158|-7527|-54852
+Karabari / Krabari / Krabati / Kranbari|i|158|-8155|-54698
+Kararaô|i|158|-3901|-52816
+Karema|i|158|-7211|-53673
+Kawatum|i|158|-8483|-54593
+Kariri de Poço Dantas/Umari|i|941|-7120|-39515
+Karo Muybu|i|208|-5029|-56790
+Kaigang Sór Mág|i|4648|-29142|-51536
+Kariri-Chocó da Bahia|i|2120|-9423|-38199
+Kalanaza|i|5309|-14316|-58226
+Kamae|i|5309|-14333|-58233
+Katyola Winã|i|5309|-14001|-58089
+Ka'a Kyr|i|239|-2989|-47359
+Kaakyr|i|239|-2759|-46713
+Kaapytep Pehar / Ka A Piterpehar / Ka'A Piterpehar|i|239|-2753|-46694
+Kaapyter Pehar|i|239|-2989|-47359
+Katxipiri|i|109|-3184|-60648
+Kakime|i|21|-11364|-60360
+Kamanawa|i|57|-7773|-72242
+Kabaney|i|3|-11199|-61114
+Kamakã Grayra|i|2513|-19858|-44313
+Kantian|n|3523|-23966|-48921
+Kanai / Kanai Atikun|i|183|-6538|-49916
+Kall|i|475|-5697|-45239
+Karine|i|475|-5711|-45323
+Kanata-Aeitu|i|131|-3362|-64635
+Kankantri|i|234|2233|-55970
+Karapawa|i|234|2262|-55963
+Kaspakuro / Kaspakuru|i|234|-608|-56808
+Kauru Entu|i|234|2264|-55978
+Katwuaru|i|234|-891|-57659
+Kacaia|i|99|-6584|-61821
+Kacaia / Kaoata / Piraha|i|99|-6426|-61709
+Kaotá|i|99|-6660|-61877
+KAATE|i|270|-5560|-52260
+Kakumre|i|270|-7289|-51751
+Kamure|i|270|-7393|-52627
+Kanaã|i|270|-5631|-52283
+Kapotnhinore|i|270|-9675|-52258
+Karapa|i|270|-5876|-52492
+Kato|i|270|-5455|-52575
+Kawatire II|i|270|-7719|-52755
+kamoktidjam|i|270|-7524|-52674
+Kamaiuá|i|112|-5767|-61452
+Kampinho|i|112|-8006|-61982
+Kaingang|i|4463|-26114|-49801
+Kapaimam|i|232|2290|-55862
+Kasingary|i|232|-225|-55790
+Kanacuri|i|108|-7796|-66529
+Katrimbó|i|2086|-10561|-39300
+Karanai|i|80|-3450|-59267
+Karanai - Estrada Novo Ceu|i|80|-3457|-59269
+Kamuxirenda|i|666|-3219|-45962
+Kamakã Mangoió|i|2340|-20148|-44072
+Kamicuã|i|86|-8737|-67413
+Katispero|i|86|-8699|-67407
+Karyba|i|147|-358|-61331
+Karypa|i|147|-728|-60336
+Kaaté|i|460|-5311|-46529
+Kaazu|i|460|-5350|-46507
+Kary|i|460|-4922|-46649
+Katitú|i|460|-5123|-46572
+Katu|i|460|-5084|-46728
+Kamuta|i|302|1020|-53138
+Karavovõ|i|302|801|-52927
+Kabakro|i|161|-4052|-51372
+Kameridjam / Kameridjan|i|161|-3877|-51361
+Kamoinoron|i|161|-4337|-51092
+Kambeba Tupy 2|i|126|-4218|-69409
+Kawa|i|87|-4864|-59907
+Kaywe|i|87|-4209|-59265
+Kapoto|i|5270|-9763|-53246
+Kaweretxiko / Kaberetiko|i|5270|-10434|-53067
+Kaximi|i|121|-1191|-60327
+Kaytola wina|i|5304|-14000|-58090
+Kalunga|q|5480|-14470|-48474
+Karapoto 2|i|1743|-10003|-36619
+Karapotó Plak-O|i|1743|-10010|-36618
+Karopotó|i|1743|-9931|-36547
+Kayassu|i|5282|-11432|-53102
+Kahapa|i|305|3537|-51767
+Kamarumã|i|305|3380|-51300
+Kamuyuwá|i|305|3471|-51503
+Karibuene|i|305|3343|-51304
+Kariá|i|305|3435|-51727
+Kaxiuahí|i|305|3307|-51342
+Kaaguy Poty|i|3498|-24685|-47485
+Kary|i|484|-4817|-46567
+Kadibaneia|i|5267|-14041|-54090
+Kaiahoalo / Kayaroalo|i|5267|-14329|-54475
+Kaikuma|i|5267|-14391|-54650
+Kayaravale|i|5267|-14302|-54702
+Kapinawa Quiridalho|i|1537|-8580|-37420
+Kambiaw / Juazeiro|i|1541|-8771|-37954
+Jardim Kaburuá|i|210|-6479|-57751
+Kaba|i|210|-6546|-57673
+Kaba Biboy|i|210|-6305|-57784
+Kaba Biorebu|i|210|-6286|-57732
+Kaba Buyat Um|i|210|-6270|-57772
+Kaba Cug|i|210|-6456|-58238
+Kabitutu|i|210|-6845|-57643
+Kaburua|i|210|-6631|-57734
+Karapanatuba|i|210|-6302|-57729
+Karo Baxebu|i|210|-6787|-58460
+Karo Cug Watpu|i|210|-6684|-57632
+Karo Exembú|i|210|-6536|-57443
+Katô|i|210|-6646|-57630
+Kauwiter|i|210|-8905|-57301
+Nova Kabitutu|i|210|-6824|-57626
+Nova Karapanatuba|i|210|-6261|-57733
+Kaikoe|i|5153|-20232|-56272
+Kalunga|q|5465|-13522|-48220
+Kaylane|i|5214|-9771|-59423
+Kamôktikô|i|279|-3820|-51528
+Kapiau|i|137|2673|-63836
+Kataroa|i|137|2956|-63890
+Kauwé|i|146|4506|-61108
+Kairuko|i|84|-4708|-62309
+Kadjatnhoro|i|5248|-9654|-53645
+Loteamento Katiça|n|3332|-21909|-50746
+Kassawa|i|115|-1102|-58035
+Kakuri|i|120|-7676|-66670
+Kasiri|i|120|-7846|-67106
+Kasirian|i|120|-7972|-66922
+Kassiri|i|120|-7832|-67133
+Kassirik|i|120|-7660|-66963
+Kayryko|i|120|-7329|-66806
+kasiriã|i|120|-8027|-66949
+Kariri-Xoco|i|1730|-10174|-36834
+Kaxiwera|i|363|-12425|-50619
+Kateiokuare Parkateje|i|172|-5137|-48857
+Kaxatikretikateje|i|172|-5169|-48922
+Ka'aguy Mirim|i|3603|-24264|-47326
+Karieisu|i|5215|-13754|-60140
+Kata Kata 2|i|81|1433|-64188
+Katanapiwei|i|81|963|-62653
+Kawani|i|81|1595|-63312
+Karu|i|544|-5453|-45583
+Kamkrokrok|i|155|-6667|-50761
+Kanariá|i|74|-3095|-64929
+Kaxiwé|i|376|-11349|-50695
+Kaiputá|i|150|4212|-60537
+Kamaa|i|117|-1763|-60927
+Kamy|i|117|-1789|-60781
+Karatina|i|117|-1478|-61143
+Kareb Syna|i|117|-1552|-60593
+Kalisi|i|136|4079|-64398
+Kalisse|i|136|4075|-64385
+Kamakau|i|136|3855|-64442
+Katarrinha|i|136|3973|-64441
+Kantaruré - Baixa das Pedras|i|1965|-9159|-38413
+Kantaruré - Batida|i|1965|-9154|-38382
+Kapiwanawey|i|79|-7045|-72387
+Kawia|i|79|-5860|-70557
+Kanhamo|i|110|-3716|-60487
+Kairos|i|5202|-14232|-53281
+Kameredjam|i|191|-7743|-50920
+Kanwá|i|191|-7748|-50895
+Kayapó|i|191|-7940|-50969
+Ka'Aguy Poty / Vista Alegre|i|4875|-27342|-52869
+Kaingang (Cotrisal)|i|4875|-27357|-52789
+Kaisury|i|297|863|-52500
+Kanikãni|i|297|1209|-52912
+Kanãã|i|297|845|-52595
+Kapanao|i|297|968|-52480
+Karapijuty|i|297|1162|-52828
+Kasiriwa|i|297|1123|-52576
+Kapey|i|366|-8449|-47667
+Kaingang de Cruzeiro do Sul / Coqueiro Grande|i|4732|-29495|-52040
+Katuau|i|142|499|-59354
+kaigang goj kussug|i|4692|-29713|-51326
+Kalunga|q|5333|-14137|-47519
+Kamaçari|i|5247|-11018|-53366
+Kampina|i|106|-2911|-65831
+Kalunga|q|402|-12617|-47870
+Kalunga do Mimoso|q|402|-13090|-47572
+Karuazu|i|1718|-9285|-38013
+Karinfã|i|4309|-26256|-52782
+Kaingang da Vila Conceição|i|4926|-27349|-52978
+Kaingang da Vila Cruzeiro|i|4926|-27345|-53019
+Kaingang do Bairro Pró-Morar|i|4926|-27341|-53041
+Kaingang e Guarani de Pinhalzinho|i|4926|-27348|-52998
+Kalunga|q|326|-12920|-46953
+Kalunga do Mimoso|q|326|-13204|-47352
+Kanaã|i|5224|-11240|-53753
+Kanine|i|5224|-11571|-53554
+Kawairup|i|5224|-11227|-53275
+Kayassu|i|5224|-11519|-53868
+Katiu Gria|i|4945|-27500|-53671
+Kalunga Engenho Dois|q|5383|-13583|-47471
+Kalunga|q|5383|-13246|-47646
+Kalunga Festejo Vão de Almas|q|5383|-13444|-47298
+Kalunga Festejo Vão do Moleque|q|5383|-13349|-47452
+Kalunga Salina|q|5383|-13162|-47569
+Kalwani Paraíso / Kaluwani Paraíso / Kaluane Paraíso|i|5226|-12737|-52971
+Kamayurá|i|5226|-12155|-53433
+Kamitatualo (Batovi) / Kamitatuwalu (Batovi) / Batovi|i|5226|-12992|-53977
+Kawpyna|i|5226|-12963|-53146
+Kabarewun|i|5190|-8194|-57661
+Kaigang I|i|4428|-26732|-52462
+Kaigang II|i|4428|-26671|-52436
+Kanoê|i|6|-12830|-61109
+Karehú|i|444|-9493|-48322
+Kâkaka|i|444|-9328|-48244
+Karl Marx|a|1784|-10868|-37579
+Kaigang Goj Vêso|i|4815|-27224|-53312
+Kaingang de Iraí|i|4815|-27195|-53236
+Kaprankrere|i|241|-7849|-49988
+Karakati|i|554|-6010|-46753
+Kariri-Xocó|i|1737|-10141|-36822
+Kalunga|q|5468|-13260|-46882
+Kamii|i|5292|-10802|-52761
+Kaiagang Vila do Incra/Sertão|i|5035|-28046|-52244
+Kalunga|q|5389|-14153|-48074
+Karugwa e Aldeia Indígena Ywy Pyhaú|i|3323|-23604|-49584
+Ka''aguy Poty|i|4765|-29307|-53216
+Kalunga|q|5486|-13444|-47100
+Kawana|a|289|-4014|-47608
+Kana Mihay / Retirinho|i|2393|-19048|-43120
+Kalunga Ribeirão dos Bois|q|5552|-13469|-47207
+Kalunga|q|5552|-13774|-47262
+Kaingang|i|4855|-28279|-52175
+Assentamento Katu Vilany|o|903|-4696|-37703
+Assentamento Kamalau|o|786|-3646|-42442
+Karrao|o|2397|-20084|-44823
+Conjunto Kaokita|o|3332|-21940|-50709
+Bairro Kantian|o|3748|-24297|-48846
+Kaind|o|2593|-19032|-47808

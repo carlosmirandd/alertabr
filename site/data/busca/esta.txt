@@ -1,0 +1,298 @@
+Estácio|b|3242|-22917|-43204|23260
+Estância Velha|b|4685|-29917|-51144|30519
+Jardim do Estádio|b|3801|-23694|-46516|14666
+Estados|b|4020|-25678|-49331|24847
+Estados Unidos|b|3066|-19748|-47915|17594
+Estados|b|1337|-7114|-34856|10326
+Estância|b|1596|-8084|-34930|7408
+Jardim dos Estados|b|5316|-15633|-56179|9929
+Jardim dos Estados|b|5122|-20459|-54599|4299
+dos Estados|b|138|2842|-60676|4524
+Bairro dos Estados|b|1501|-8026|-34975|5964
+Estação|b|3933|-25569|-49396|5760
+Estação|b|3531|-23483|-46341|4048
+Estância Monazítica|b|3166|-20145|-40188|3005
+Morro do Estado|b|3222|-22899|-43120|3111
+Dos Estados|b|4046|-25386|-51479|4282
+Jardim dos Estados|b|5128|-19034|-57658|5058
+Estância Pinhais|b|4176|-25437|-49198|4400
+Estação Velha|b|1293|-7231|-35887|2824
+dos Estados|b|4424|-26904|-49227|4508
+Estância Lynce|b|3314|-23131|-46550|3276
+Estação Nova|b|1501|-8021|-35001|3219
+dos Estados|b|4379|-27214|-52050|2639
+Estamparia|b|3182|-22549|-44163|2032
+dos Estados|b|4337|-26993|-48652|2138
+Estação|b|3252|-22832|-42103|2352
+Estancinha|b|1770|-11291|-37449|2161
+Estância do Sereno PTB|b|2315|-20012|-44144|1110
+Estância|b|2287|-19609|-46926|1651
+Estação|b|3202|-22834|-42225|2358
+Estação|b|4864|-29699|-51506|1756
+Estação|b|978|-3495|-39583|1352
+Jardim Novo Estado|b|14|-10710|-62262|1892
+da Estação|b|4593|-28535|-49321|1903
+Estação|b|830|-4273|-41785|1043
+Estação|b|4333|-26961|-49365|2022
+Estação|b|1330|-7299|-35612|1402
+Estação|b|4819|-29135|-56558|1092
+Estação Luzerna|b|4415|-27146|-51477|1285
+Estância de Embuarama|b|3434|-23639|-46849|542
+dos Estados|b|4764|-29490|-51957|1016
+dos Estados|b|4629|-30087|-51734|1285
+Estação|b|713|-4832|-42162|840
+Estação|b|4692|-29684|-51318|1358
+Jardim Estados Unidos|b|2630|-18979|-49492|544
+Estação|b|701|-4131|-41774|1090
+Estação|b|2762|-19765|-43027|765
+Estação|b|821|-8136|-41145|667
+Estação|b|4586|-27295|-49782|937
+Estância Rio Grande|b|3801|-23757|-46369|125
+Estância|b|5058|-30028|-50253|303
+Estância do Sereno Sede|b|2315|-19995|-44162|116
+Estância Grande|b|5090|-30021|-50986|144
+dos Estados|b|5108|-22150|-53767|402
+da Estação|b|4624|-29627|-50932|439
+Estação|b|4964|-29434|-51507|393
+Estancia dos Reis|b|3056|-21689|-45270|82
+Jardim dos Estados|b|5108|-22158|-53779|55
+Estância Vila Verde|b|3335|-20925|-48509|26
+Estância Ubaitaba|b|3345|-23267|-47746|21
+Estácio|b|3499|-23838|-45233|6
+Estância Grande|d|4617|-29990|-51047
+Estância Nova|d|5085|-29655|-52094
+Estância Velha|d|5058|-30038|-50263
+Estandarte|d|496|-1416|-45523
+Estação Cocal|d|4477|-28602|-49244
+Estaca Zero|p|882|-5061|-42678
+Estância|p|5450|-17567|-51882
+Estância|p|2611|-22472|-45419
+Condomínio Estância Paraíso|n|3375|-22798|-47039
+Condomínio Estância Ouro Verde|n|3754|-21276|-47760
+Estaleiro|n|2448|-19809|-44132
+Estância Bom Tempo|n|4102|-23366|-51222
+Estaleiro de Cima|p|2040|-9952|-38380
+Estancia Chaparral|n|3823|-20651|-49350
+Estância Beira Rio / Oasis / Galileia|n|3823|-20724|-49394
+Estância Bela Vista (Lagoa)|n|3823|-20831|-49319
+Estância Bortoluzzo|n|3823|-20892|-49314
+Estância Primavera|n|3823|-20744|-49342
+Estância Primavera II|n|3823|-20832|-49294
+Estância Santa Maria|n|3823|-20866|-49392
+Estância Santo Antônio/Distrito Industrial Carlos Arnaldo S.|n|3823|-20728|-49344
+Estância São Manoel|n|3823|-20699|-49330
+Estância São Marcos|n|3823|-20864|-49383
+Estância São Pedro|n|3823|-20862|-49379
+Estância São Pedro / São Felício|n|3823|-20718|-49401
+Estância Lago Azul|n|3700|-22665|-47775
+Estância Vista Alegre|n|3700|-22812|-47738
+Estância Balneária Águas Virtuosas|n|3334|-22397|-49099
+Novo Estado|p|454|-4475|-43601
+Estância Piratininga 2|n|3851|-23676|-46294
+Estância Tijuco Preto|n|3851|-23661|-46286
+Estância dos Pinheirais|n|3851|-23626|-46285
+Condomínio Estância Ouro Verde|n|3570|-22677|-47489
+Condomínio Estância Paraíso|n|3570|-22591|-47314
+Estância dos Atalaias|n|3570|-22603|-47333
+Estância Árvore da Vida|n|3850|-22858|-47337
+Estância Hidromineral Santa Eliza|n|3502|-23176|-47116
+Estância Paraíso|n|3593|-22095|-49896
+Estância Santa Bárbara|n|3593|-22239|-49889
+Novo Estado|p|675|-6445|-42692
+Estação Ferroviária Doutor Laércio C. Prates|n|3298|-21224|-50513
+Sítio Estação|p|1362|-7328|-35493
+Estamos Unidos|p|814|-5603|-43032
+Estância|n|5546|-16751|-49124
+Estanhado|p|831|-3974|-42772
+Estância Parque|n|3314|-23085|-46573
+Estação Martim Afonso|p|3686|-24235|-47269
+Estância da Colina|n|3774|-23190|-47356
+Estância Soave|n|3553|-22232|-48528
+Estado|p|2240|-12382|-41168
+Jardim dos Estados III|n|4181|-25482|-49066
+Bairro da Estação|p|3410|-20495|-49803
+Condomínio Estância Cabral|n|3963|-23359|-51255
+Estaleiro Atlântico Sul / Complexo Industrial de Suape|n|1543|-8395|-34967
+Estância Água-Viva|n|3657|-23043|-49853
+Estancinha|n|1784|-10928|-37501
+Estância Lady Elisa|n|3587|-23266|-46535
+Estância Figueira|n|3376|-23183|-46756
+Estância São Paulo|n|3376|-23201|-46724
+Estância Campo Verde|n|3492|-23642|-47273
+Estacada|p|1312|-6751|-35344
+Chácaras Estância das Águas|n|3622|-22918|-47262
+Chácaras Estância dos Reis|n|3622|-22954|-47235
+Estância das Siriemas|n|3622|-22947|-47350
+Estancia Nazaré|q|2642|-15451|-44349
+Parque dos Estados|n|3575|-23087|-46962
+Estância Aralu - Gleba 2|n|3790|-23353|-46265
+Estância da Figueira|q|4684|-31142|-52483
+Estação (Rio Purus)|i|108|-7335|-65147
+Estância Beira Rio|n|3551|-21057|-47817
+Estância Tropical|n|3775|-23609|-47589
+Estaca Zero|p|778|-5762|-42616
+Estância Alvorada|n|3552|-23129|-46699
+Estância Bela Vista - Yporanga|n|3552|-23157|-46686
+Estância Comandante Bairros - Estâncias Maria Luiza|n|3552|-23142|-46712
+Estância Diory|n|3552|-23171|-46658
+Estância Nossa Senhora Aparecida - Estância São João|n|3552|-23157|-46700
+Estância Santa Lucia / Weekend - Campos de João Lucio|n|3552|-23149|-46707
+Estância São Miguel|n|3552|-23166|-46690
+Estância São Paulo|n|3552|-23185|-46724
+Estância Pontal|n|3730|-21843|-52179
+Fazenda do Estado|n|3119|-20365|-41064
+Condomínio Estância Amália|n|3733|-21406|-49719
+Condomínio Estância Primavera|n|3733|-21406|-49731
+Estância Barreirinho|n|3733|-21520|-49752
+Estaca Zero|q|589|-3130|-45309
+Estaca Serrote|q|1556|-7850|-35662
+Estação|i|107|-2897|-67294
+Condomínio Estância Beira Rio|n|5330|-16098|-48371
+Sítio do Estado|n|3861|-20610|-49633
+Estância do Bosque|n|3423|-22587|-48311
+Estação Pareci / Estação Rondon|i|5222|-14151|-56935
+Estância Monte Alto|n|3466|-20782|-49252
+Estância São Paulo|n|3466|-20792|-49269
+Estâncias da Mata|n|2634|-19504|-43910
+Estancia da Oncinha|n|3280|-23486|-47296
+Estaleiro|i|45|-12336|-62816
+Estaca Zero II|l|882|-5073|-42674
+Estância de Ubá|n|3536|-22297|-47802
+Estância Favoretto|n|4276|-22945|-50992
+Estância Cristal|n|3404|-22999|-48014
+Condomínio Estância do Espírito Santo|n|3350|-21621|-49178
+Condomínio Estação|n|2290|-21328|-46118
+Parque das Estâncias|n|3624|-22902|-46793
+Estância Alves|n|3395|-20888|-49270
+Estância Bortoluzzo|n|3395|-20893|-49311
+Estância Trevo|n|3395|-20909|-49296
+Estância Náutica Branda|n|3463|-21512|-49687
+Estância do Vale Rio Dourado|n|3463|-21483|-49690
+Estância Beira Rio|n|3389|-20032|-50005
+Estação|i|106|-2988|-66192
+Estância Tropical|n|3413|-20424|-47477
+Estação Pereiras|n|3689|-23037|-47945
+Condomínio Estância Oggi|n|3804|-20950|-50522
+Estância Bacuri|n|3509|-20700|-49384
+Estância Veneza|n|3509|-20688|-49388
+Estância Esplanada|n|3769|-21373|-49471
+Estância Recanto Dourado|n|4275|-22859|-50850
+Estância do Campo|n|2549|-19351|-44058
+Estação de Carrancas|n|2402|-21519|-44738
+Condomínio Estância da Mata|o|2448|-19834|-44109
+Estância Bela Vista|n|3432|-21156|-49064
+Estância Pica-Pau Amarelo|o|3823|-20789|-49288
+Estância Pingo d'Água I|o|3823|-20744|-49307
+Estância Pingo d'Água II|o|3823|-20745|-49307
+Estância Ponte Grande|o|3823|-20882|-49368
+Estância San Luiz II|o|3823|-20705|-49300
+Estância San Luiz III|o|3823|-20693|-49301
+Estância São Roque|o|3823|-20721|-49308
+Estância Vitória|o|3823|-20728|-49368
+Praia do Estaleiro 1|l|3888|-23341|-44885
+Praia do Estaleiro 2|l|3888|-23347|-44880
+Estância Piratininga|o|3851|-23686|-46297
+Estancia Paraíso 2|o|3570|-22602|-47306
+Estância Arco-Íris|o|3570|-22559|-47336
+Estância Bandeirantes|o|3570|-22597|-47451
+Estância Bela Vista|o|3570|-22554|-47297
+Estância Colina Azul|o|3570|-22586|-47302
+Estância Colina Verde|o|3570|-22572|-47302
+Estância Jacarandá|o|3570|-22608|-47324
+Estância Jaguarandi|o|3570|-22685|-47473
+Estância Paraty|o|3570|-22571|-47332
+Estância Paraíso|o|3570|-22592|-47314
+Estância Planalto|o|3570|-22561|-47320
+Estância Primavera 1|o|3570|-22570|-47351
+Estância Primavera 2|o|3570|-22568|-47351
+Estância Real|o|3570|-22589|-47314
+Estância Recreio-Geada|o|3570|-22588|-47468
+Estância Santa Marina|o|3570|-22592|-47337
+Estância Sete Copas|o|3570|-22666|-47477
+Estância Tilápia|o|3570|-22576|-47314
+Estância Vale dos Ipês|o|3570|-22584|-47303
+Estância Vida e Natureza|o|3570|-22607|-47447
+Estância Água Viva|o|3570|-22596|-47338
+Estância Balneária Concórdia|o|3813|-21908|-47806
+Fazenda do Estado|o|3593|-22005|-49922
+Fazenda do Estado I|o|3593|-22002|-49916
+Estâncias Gafanhoto|o|2490|-20104|-44847
+Estação Calambau|o|5457|-16527|-47804
+Comunidade Estação Afonso Camargo|o|4046|-25446|-51447
+Estação Guia Lopes|l|5111|-20435|-55853
+Condomínio Estância Alpina|o|2763|-20208|-43908
+Estância Estoril|o|2763|-20189|-43908
+Estância Estoril II|o|2763|-20183|-43909
+Estância Santa Inês|o|4635|-31292|-54306
+Estancinha II|o|1784|-10954|-37507
+Condomínio Estância Campo Alegre|o|2513|-19765|-44356
+Estação São Thomé|o|3056|-21809|-45117
+Estância Araras|o|3003|-20872|-46933
+Nova Estância|o|1770|-11164|-37392
+Estância da Lagoa|l|4714|-30168|-50260
+Estação Ferroviária Pradópolis|l|3725|-21316|-48136
+Estância Lago Azul|l|2765|-19264|-47644
+Residencial Estância Macaúbas|o|3822|-21624|-46874
+Estaleiro|o|4048|-25902|-48775
+Estância Solar das Águas|o|5560|-14485|-49097
+Estância das Águas|o|2938|-22220|-45696
+Estância|o|3847|-22551|-46592
+Parque das Estâncias|o|3847|-22552|-46595
+Fazenda Estância|o|3438|-22235|-46825
+Estado|o|657|-1555|-45525
+Estação Experimental de Itambé|o|1548|-7407|-35178
+Condomínio Estância Lamonato|o|3733|-21427|-49740
+Estácio|o|2088|-11619|-40928
+Estância Boa Vista|o|3828|-23877|-47908
+Estância Rio Verde|o|2426|-20326|-44725
+Estância Santa Inês|o|2426|-20465|-44791
+Condomínio Estância do Lago|o|2433|-20033|-48189
+Sítio Estaca|o|1556|-7853|-35671
+Estância Macaúba|o|2904|-19995|-47406
+Vila Estância|o|277|-1364|-49697
+Estado|o|1806|-9880|-37455
+Estancia dos Vieiras|o|2637|-22239|-46674
+Bairro da Estação|o|4212|-24645|-50910
+Estado|o|2106|-11310|-38538
+Condomínio Estâncias do Lago|o|2397|-20250|-44753
+Estâncias Belvedere|l|2596|-19495|-44408
+Estancia Gurita|o|3466|-20707|-49128
+Estância Alecrim|o|3466|-20772|-49213
+Estância Barbosa|o|3466|-20763|-49252
+Estância Nossa Senhora Aparecida|o|3466|-20784|-49173
+Estância Campestre|o|2634|-19352|-43652
+Estaleiro|o|1597|-7984|-35783
+Estância Amizade|o|3561|-21487|-51439
+Estância Seleções|o|3515|-23720|-49117
+Estaca Zero|o|927|-3926|-40459
+Estância São José|o|2407|-20459|-46854
+Estação Ferroviária|o|4384|-27566|-50350
+Estaca|o|2617|-22344|-44819
+Estância Patrocínio|o|3675|-20608|-47322
+Estância Patrocínio II|o|3675|-20604|-47312
+Condomínio Estância das Graças|o|2529|-18791|-44995
+Estância Palmeiras|o|3395|-20883|-49252
+Novo Estado|o|627|-6475|-42871
+Estância Mandijuba|o|4014|-23706|-52124
+Estância dos Ypês|o|2351|-19318|-44364
+Estaleiro|o|649|-6366|-44180
+Estância Amizade|o|3762|-20027|-49836
+Estação de Prados|o|2859|-21130|-44055
+Estâncias Curva do Rio|o|2533|-19895|-44362
+Estação|o|2758|-21106|-44580
+Estância do Bosque|o|5534|-16508|-49285
+Estacada|o|2112|-12039|-38655
+Fazenda Estacada|o|2112|-12041|-38656
+Sítio Estaca Cortada|o|1368|-6934|-38397
+Estância Pirulito|o|3509|-20672|-49405
+Estância Alamanda|o|3634|-21026|-49505
+Estância Paraíso|o|3634|-21008|-49493
+Estância Selecta|o|3456|-22283|-49539
+Estação Piratini|o|4659|-28576|-54946
+Estacada 2|o|1312|-6758|-35343
+Estância Cavalinno|o|3289|-22140|-47673
+Estância Mossoroca|o|4642|-30208|-57186
+Estaca Zero|o|726|-5190|-42349
+Sítio Estacada|o|1319|-6751|-35352
+Chácaras Estância das Águas|o|5461|-17939|-48684
+Estância do Côco|o|388|-10124|-48963

@@ -1,0 +1,385 @@
+Barreiro|b|169|-1414|-48486|22441
+Barreiras|b|2162|-12944|-38459|16847
+Barreirinha|b|4005|-25370|-49259|15986
+Barreiros|b|4559|-27576|-48608|24432
+Barreto|b|3222|-22865|-43102|18699
+Barreiro|b|2309|-19978|-44019|9518
+Barreiro|b|3543|-21239|-48325|7146
+Barreira do Triunfo|b|2663|-21655|-43426|3488
+Residencial Barreiro|b|2804|-18545|-46535|2685
+Barreira Cravo|b|3266|-22495|-44084|1799
+Barreiros|b|3048|-17896|-41505|2099
+Barreira|b|3255|-22896|-42480|1950
+Barreiro|b|3353|-22958|-46685|1381
+Barreiros|b|4455|-28377|-49446|1002
+Barreiras|b|839|-7561|-45249|440
+Barreirinho|b|2287|-19627|-46948|98
+Barreiro dos Alcântaras|b|909|-6863|-39850|148
+Barreiro|b|2287|-19646|-46952|36
+Barreiros|b|3499|-23764|-45346|28
+Barreiro de Sete Lagoas|d|3033|-19447|-44326
+Barrento|d|978|-3312|-39514
+Barreiras|d|967|-6327|-39331
+Barreiro|d|4807|-28450|-53935
+Barreira dos Vianas|d|903|-4701|-37781
+Barreiro da Raiz|d|2641|-16047|-43278
+Barreiros|d|1051|-4020|-41003
+Barreiros|d|2150|-11597|-39518
+Barreiro|d|4154|-24170|-51278
+Barreirinho|d|5026|-27866|-52995
+Barreiros|d|1006|-5107|-40049
+Barretos de Alvinópolis|d|2268|-20058|-43194
+Barreiros|d|1036|-7050|-40134
+Barreiro Branco|d|2413|-15391|-43116
+Barretos|d|4687|-28305|-51443
+Barrerinha|i|111|-2683|-60326
+Comunidade Barreirinha|i|111|-2665|-60327
+Chácara Barreto|q|4931|-29972|-51223
+Barreira Velha|p|476|-2821|-42880
+Barreiro Preto|p|1852|-11178|-38945
+Barreiro|p|2170|-13312|-44006
+Barreirinho|p|2168|-11311|-39599
+Barreirinha|p|465|-2838|-42038
+Barreiras|p|1004|-7364|-39207
+Barreiro da Palha|p|2854|-15576|-43038
+Barreiras|p|157|-1367|-52896
+Alto das Barreiras|p|1944|-8770|-39663
+Barreiro|p|2280|-16790|-41914
+Comunidade Barreira do Andirá|p|82|-2769|-56819
+Barreiros|p|467|-3422|-44791
+Nova Barreira do Campo|p|263|-9229|-50213
+Barreiro do Rio Pardo|q|2239|-15416|-40936
+Barreiras|p|1153|-5081|-36492
+Barreiros|p|1001|-7252|-38833
+Barreira|p|615|-3468|-42546
+Barreiro|n|3871|-23104|-45585
+Barreiro|p|2216|-11431|-38976
+Barreirinho|p|2738|-15151|-42979
+Barreto do Jorge|p|947|-6814|-39612
+Barreirão|p|5377|-12993|-46643
+Barreiras|p|523|-5527|-43845
+Barreiros|p|1286|-6581|-35819
+Barreiros|p|1012|-7060|-39637
+Barreiro|p|2073|-10664|-44115
+Barrero|p|1843|-12045|-44644
+Barreiro|p|1866|-11807|-41962
+Barreiras|q|1865|-12119|-45001
+Barreiros|p|962|-4788|-38719
+Barreiros|p|2873|-21535|-42385
+Barreiro|p|2095|-12208|-43254
+Barreiras|n|208|-4091|-55689
+Barreiro dos Docas|p|677|-9145|-42989
+Vila Barreiro|p|2602|-22089|-46092
+Barreiro|p|3635|-24185|-48941
+Barretinho|n|2768|-19911|-44986
+Barretos|n|2768|-19917|-44965
+Barreira|p|2477|-22558|-45239
+Barreiro|p|412|-10521|-47504
+Barreirinha|q|469|-4215|-44630
+Bairro Barreiro Cabral|p|3752|-24147|-48353
+Barreiros|p|2538|-17104|-42356
+Barreiros|p|3328|-24795|-48468
+Barreiro dos Doucas|p|699|-9142|-42986
+Barreira da Missão de Cima|i|131|-3393|-64636
+Barreira da Missão do Meio|i|131|-3400|-64625
+Barreirinha do Caiambé|i|131|-3648|-64527
+Barreirinha|i|129|-4022|-69486
+Barrerão|q|2641|-15491|-43288
+Barreirinho|q|2642|-15476|-44412
+Barreiro|q|2642|-15467|-44427
+Barreiro do Alegre|q|2642|-15402|-44288
+Barreiro Alegre|q|2642|-15380|-44277
+Barreirinha|i|114|-3720|-57216
+Barreiras|q|541|-3284|-44338
+Barreira Alta|i|125|231|-69573
+Barreiras|p|1295|-7864|-36513
+Barreira|q|2956|-15966|-44861
+Barreiro II|i|662|-3106|-45150
+Barreiras|n|1852|-11064|-39047
+Barreiro Rico|n|3397|-23203|-47796
+Barreiro Grilo|q|2377|-17518|-42549
+Barreiro da Pedra|q|872|-9202|-42701
+Barrerinho|q|872|-9182|-42740
+Barreiro I|i|460|-4999|-46686
+do Barreiro|i|460|-5005|-46694
+Barreiro Grande|q|2197|-13764|-43599
+Barreiras|n|1024|-3422|-39140
+Barreiras|q|2561|-18945|-42927
+Sítio Barreiro|p|1313|-7593|-38183
+Barreiro|q|5272|-15743|-56490
+Barreiro Grande|q|2117|-12580|-43105
+Barreira do Campo|n|263|-9294|-50046
+Barrero|i|5197|-15083|-57130
+Vila Barreto|n|5068|-29870|-51712
+Barreirinha|i|466|-4900|-46018
+Barreiro de Arara|i|0|-12058|-62544
+Barreiro|q|2124|-13176|-41932
+Barreiro de Inubia|q|2124|-13144|-41781
+Barreiro|q|1506|-7931|-37711
+Barreira Branca|i|363|-12434|-50210
+Barreirinho|q|1467|-8516|-41052
+Barreiras|q|1958|-10640|-40165
+Barreira da Pedra|q|1958|-10744|-40132
+Barreira da Pedra I e Ii|q|1958|-10746|-40133
+Barreiro|q|453|-2426|-44541
+Barreira da Reserva|i|81|-1673|-61779
+Barreirinha I|i|544|-5503|-45543
+Barreirinha II|i|544|-5506|-45543
+Barrerinha|i|544|-5506|-45540
+Barrerinha / Progresso|i|544|-5453|-45594
+Barreira|q|471|-1737|-45115
+Barreiros|q|1921|-11136|-42106
+Barreirinha|i|150|4334|-60283
+Barreira Vermelha|q|505|-2158|-46282
+Novo Barreiro|i|5202|-14314|-53170
+Barreirinho, Água Verde e Canudos|q|2228|-14578|-42650
+Barreiro do Melo|o|5569|-15975|-47518
+Barreiros|o|5569|-16020|-47796
+Barreiras|q|1305|-7042|-38011
+Barreirinho|q|2355|-21859|-46388
+Barreiro|q|2205|-10333|-38064
+Barreiro|q|569|-2077|-44790
+Barreiras|n|2123|-9936|-38095
+Barreirinho|q|1866|-11809|-41952
+Barreiros|q|2225|-11382|-42096
+Barreiro|i|2972|-14871|-44279
+Barreiro 3|i|2972|-14859|-44294
+Barreira Bananeira|i|46|-11657|-63014
+Barreiros|q|2009|-11118|-42358
+Barreiro|q|5252|-15769|-56472
+Barreirinho|i|5132|-20841|-55178
+Barreiro Preto|q|1964|-11709|-42593
+Barretinho|n|3764|-22894|-45315
+Barreira|q|603|-3363|-43967
+Barreiras do Boqueirão|n|1688|-9124|-35277
+Bairro Barreiro|n|3804|-20832|-50682
+Barreirinho|n|3493|-20345|-49179
+Barreiro|i|444|-9398|-48258
+Barreiro Rio Verde|q|3082|-15614|-43599
+Bairro Barreiro|n|3806|-22812|-45652
+Barreiro|q|2334|-16872|-42845
+Barreiro|q|2467|-16864|-42830
+Barreiro|q|859|-6927|-41883
+Barreiros|o|882|-5459|-42782
+Barreiro|a|686|-4223|-42551
+Barreiro do Otávio|a|686|-4122|-42453
+Sítio Barreto|o|1293|-7275|-35722
+Barreiras|o|2743|-16370|-43879
+Barreiro|o|934|-3617|-38818
+Sítio Barreiros|l|1622|-8113|-38098
+Barreiro Cocal|a|192|-5905|-49565
+Barreiros|l|1900|-10550|-40448
+Barreiro Branco|o|653|-5031|-42942
+Fazenda Barreiro|o|2848|-21744|-46556
+Barreiro|o|2804|-18661|-46587
+Barreira|o|941|-7175|-39469
+Barreira 1|o|941|-7176|-39471
+Barreiro Grande|o|941|-7362|-39477
+Comunidade Barreiro|o|3928|-23499|-51504
+Fazenda Barreiro|o|5381|-17905|-47648
+Barreiro|o|2604|-19688|-43219
+Barreiras|o|508|-4908|-44308
+Barreiro|o|508|-4418|-43601
+Barreiro de Cima|o|2680|-21144|-44992
+Barreiros 2|l|1629|-7594|-37523
+Barreiros|o|1622|-8118|-38109
+Barreiros 1|o|1622|-8099|-38068
+Barreiro|o|2698|-20191|-41979
+Barreiro Grande|l|2971|-15955|-43988
+Barreirinho|o|3573|-22659|-45167
+Comunidade Barreira Branca|o|131|-3904|-65157
+Barreiros I|o|940|-5458|-40750
+Barreiros II|o|940|-5456|-40749
+Barreiro|a|755|-7253|-41367
+Barreiro|l|4136|-25482|-48788
+Barreirinho|a|2573|-18902|-49854
+Barrerinha|o|830|-4403|-41695
+Barreiro do Tejuco|o|2642|-15551|-44594
+Povoado Barreira|o|512|-4311|-44166
+Barreiro Preto|o|294|-7135|-49903
+Barreiro da Pedra|o|2153|-10643|-38520
+Fazenda Barreira Grande|o|2153|-10702|-38391
+Barreiro Branco|o|921|-7435|-38927
+Barreiro|o|3692|-23675|-47439
+Barreira|o|1852|-11078|-39054
+Barreiro Branco|o|1852|-11280|-38990
+Barreira|o|2086|-10376|-39488
+Barreiras 2|o|2086|-10371|-39486
+Barreirinho|o|2194|-12450|-41751
+Barreiro|o|2060|-13667|-41930
+Fazenda Barreiro|o|2060|-14030|-42037
+Barreiras|o|899|-3071|-39681
+Barreiras I|o|899|-3066|-39680
+Barreiras II|o|899|-3076|-39682
+Barreiro Grande|o|2064|-12922|-42650
+Barreiro dos Côcos|o|745|-3626|-42161
+Barreira|o|2271|-22095|-46632
+Sítio Barreiras|o|1027|-5576|-39740
+Barreiros|o|510|-5912|-44156
+Barreiro do Café|o|872|-9003|-42786
+Barreado|o|2340|-20221|-44155
+Barreiro de Baixo|o|2340|-20251|-44012
+Barreiro de Cima|o|2340|-20251|-43991
+Barreiro|o|1073|-6805|-39383
+Barreiro|o|2775|-20691|-44714
+Barrerinha|o|248|-2545|-54091
+Barreiro Dantas|o|2854|-15704|-43117
+Barreiro Dantas 2|o|2854|-15718|-43128
+Barreiros|o|1837|-13011|-39627
+Barreiro|o|5354|-16879|-49005
+Chácaras Barreiro|o|5354|-16875|-48983
+Chácaras Barreiro Vermelho|o|5354|-16896|-49000
+Sítio Barreiras|o|1618|-7979|-38775
+Sítio Barreiros 1|o|1618|-7990|-38761
+Sítio Barreiros 2|o|1618|-7968|-38737
+Barreiras|o|919|-3050|-40130
+Barreiras I|o|919|-3053|-40124
+Barreiras II|o|919|-3053|-40128
+Barreiras I|o|1024|-3415|-39136
+Barreirinho|l|2687|-15850|-44303
+Barreiro|o|564|-5438|-43120
+Fazenda Barreiro|o|3269|-22010|-46892
+Barreiro do Espinheiro|o|1899|-9493|-43184
+Barreiro de Rosa|o|2117|-12903|-42941
+Barreiro|o|4110|-25817|-49303
+Sítio Barreiros|o|986|-7697|-39138
+Sítio Barreiros I|o|986|-7698|-39136
+Barreira|o|2946|-20023|-45380
+Barreirão|o|731|-10557|-45107
+Barreiros|o|1796|-10517|-37185
+Barreiro Fundo|o|2171|-12994|-43917
+Barreiro do Pau d'Arco|o|545|-5352|-47207
+Bairro do Barreiro|o|3866|-23454|-49289
+Barreiro|o|2978|-15368|-42171
+Barreiro|o|2397|-20263|-44653
+Barreiro|o|499|-7337|-47449
+Bairro Barreiro|o|3291|-23528|-48470
+Barreiro|o|2387|-20953|-43844
+Barreiro Raso|o|2971|-15872|-44106
+Barreira Vermelha|o|1646|-7869|-36001
+Sítio Barreiras|o|1678|-9858|-36721
+Barreirinho|o|2149|-11771|-44786
+Sítio Barreiras|o|1703|-9182|-37759
+Barreira Grande|o|1281|-7538|-34911
+Barreira da Benvinda|o|5542|-12905|-50509
+Barreiras|o|1042|-5056|-38022
+Barreiras I|o|1042|-5068|-38024
+Barreiras II|o|1042|-5063|-38035
+Barreiras III|o|1042|-5064|-38025
+Barreiras IV|o|1042|-5062|-38026
+Barreiras V|o|1042|-5067|-38027
+Barreiras VI|o|1042|-5068|-38024
+Barreiro|o|2622|-20487|-45160
+Barreiro|o|2111|-12040|-43087
+Barreiro|o|2116|-13580|-42107
+Barreiras 1|o|1473|-8489|-36212
+Barreiras 2|o|1473|-8485|-36209
+Barreiro|o|3061|-17287|-42804
+Barreiro de Baixo|o|3061|-17296|-42796
+Barreirinho|o|1753|-10219|-37074
+Barreira Vermelha|o|496|-1718|-45849
+Barreirão Farto|o|3437|-22517|-47195
+Barreiras|o|1941|-11525|-38091
+Barreiro|o|906|-7132|-40095
+Barreiros|o|4136|-25483|-48799
+Barreiro de Minas|o|2866|-18078|-46169
+Barreiros|o|1035|-7586|-39073
+Barreirinha|o|602|-2598|-45309
+Barreiro|o|767|-7408|-41230
+Barreiros I|o|1047|-7262|-40446
+Sítio Barreiros|o|1047|-7262|-40449
+Sítio Barreiros|o|1286|-6579|-35826
+Sítio Barreiros III|o|1286|-6588|-35816
+Barreiras|o|1867|-11490|-39094
+Fazenda Barreirinho|o|2228|-14577|-42651
+Vila Barreira|o|3683|-20167|-47295
+Barreiro|o|2224|-14191|-39552
+Barreiro|o|1871|-11642|-38781
+Barreiro|o|2126|-14422|-42591
+Fazenda Barreiro|o|2126|-14422|-42591
+Barreirinha|o|194|-1824|-55075
+Barreto|o|1357|-7270|-35724
+Barreiras|o|1572|-8192|-38817
+Barreiro de Baixo|o|2073|-10782|-44001
+Barreira|o|2246|-20251|-42497
+Barreiros|o|1071|-3332|-40615
+Fazenda Barreirão|o|3894|-21229|-49351
+Barreirinho|o|2562|-20779|-45960
+Barreiro|o|2562|-20761|-45904
+Assentamento Barreiro|o|743|-6000|-42294
+Barreiro|o|1939|-12116|-44265
+Barreira Funda|o|814|-5959|-42880
+Barreiro|o|2823|-19977|-45111
+Barreira|o|2894|-18327|-42954
+Barreiro|o|2466|-20917|-45565
+Barreiro da Ema|o|2009|-10257|-42364
+Barreiras|o|2099|-13608|-38989
+Barreiro|o|627|-5974|-43268
+Barreiro|o|2349|-22365|-45764
+Barreiras|o|2964|-20066|-44818
+Barreiro|o|2964|-20043|-44779
+Barreiras Brancas|o|937|-4830|-39181
+Barreiro|o|3064|-16299|-44887
+Barreiro|o|2586|-19885|-44780
+Barreiros|o|907|-4395|-39020
+Barreiros I|o|907|-4400|-39021
+Barreiros II|o|907|-4395|-39024
+Barreira|o|2395|-20513|-44855
+Barreira dos Felix|o|2395|-20611|-44845
+Barreiras|o|1773|-10055|-37060
+Barreiros|o|803|-5457|-42785
+Assentamento Barreiro|o|764|-7433|-41544
+Barreiro do Aluíso|o|551|-6154|-43392
+Barreiro do Guara|o|1901|-13165|-44209
+Barreirinho|o|2817|-15593|-44147
+Barreiro da Chiquinha|o|718|-9301|-43242
+Barreiro dos Ribeiros|o|801|-3383|-42052
+Barreiro|o|2563|-20586|-42932
+Barreira|o|3002|-20171|-45068
+Lagoa do Barreiro|o|677|-9185|-42990
+Barreiras|o|2195|-14448|-43185
+Barreiras de Boqueirão|o|1688|-9132|-35290
+Barreiras do Boqueirão 2|o|1688|-9136|-35297
+Barreiros|o|1490|-9003|-36486
+Barreiro|o|2276|-19581|-42732
+Barreirão de Minas|o|2673|-17873|-46410
+Barreiro da Ema|o|1036|-7117|-40077
+Barreirinho|o|3306|-22051|-49061
+Barreirinho|o|2477|-22461|-45336
+Barreiro|o|2477|-22484|-45359
+Barreiras|o|2329|-20240|-44156
+Barreiro Preto|o|3082|-15508|-43569
+Barreiro Pereira|o|3752|-24132|-48367
+Fazenda Barreiro|o|3480|-21463|-48004
+Barreiro|o|2588|-21141|-44982
+Barreiro de Baixo|o|2588|-21141|-44982
+Barreiras|o|1634|-9040|-36630
+Barreirinho|o|4152|-24497|-51894
+Sítio Barreiros|o|1595|-7754|-37833
+Barreiro Branco|o|879|-6914|-41441
+Sítio Lagoa Barrenta|o|1372|-7168|-37753
+Barreiro Rico|o|3292|-22697|-48154
+Barreiro|o|2931|-19210|-43717
+Barreto|o|2305|-20279|-43166
+Bairro do Barreiro|o|3691|-21548|-50704
+Barreira|o|2320|-22283|-44506
+Barreirinho|o|2773|-17398|-43285
+Barreiro Grande|o|2900|-16372|-42277
+Barreiro|o|2549|-19402|-44127
+Barreiros|o|783|-6443|-41443
+Barretina|o|2338|-19065|-42638
+Barretina de Baixo|o|2338|-19062|-42687
+Barreiro|o|2682|-17078|-42798
+Barreiro|o|758|-9177|-43570
+Barreirinho|o|730|-8817|-42510
+Barreiro|o|2977|-16588|-44581
+Barreira Grande|o|2914|-18839|-42414
+Barreiras|o|2914|-18851|-42414
+Assentamento Barreirinho|o|702|-8225|-42758
+Barreirinho|o|2656|-17645|-44026
+Barreiro Grande|o|2656|-17578|-44013
+Barreiro|o|2459|-21073|-44225
+Comunidade Barreirinho|o|5279|-15469|-57315
+Barreiro|o|2777|-19706|-44661
+Sítio Barrento|o|1290|-6943|-37811
+Barreirinhas|o|809|-5772|-42596

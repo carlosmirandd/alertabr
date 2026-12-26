@@ -1,0 +1,62 @@
+Corredor|b|3531|-23446|-46347|42671
+Córrego Grande|b|4398|-27601|-48506|12723
+Córrego do Jenipapo|b|1596|-8003|-34937|8086
+Correnteza|b|109|-3306|-60610|4241
+Córrego Novo|b|2600|-19466|-42589|3032
+Córrego Dantas|b|3223|-22272|-42580|1889
+Córrego Caçador|b|3049|-19560|-42653|1474
+Córrego Alto|b|2456|-19477|-42620|1223
+Corrente|b|1051|-4037|-40866|1455
+Correia Velho|b|4164|-25532|-48527|905
+Nova Corrente|b|731|-10432|-45181|1548
+Córrego dos Rodrigues|b|903|-4562|-37737|959
+Córrego das Pedras|b|2762|-19773|-43010|1009
+Correnteza|b|821|-8144|-41151|462
+Corredor da Balança|b|4991|-30323|-54358|206
+Córrego do Fubá|b|2470|-20391|-44332|82
+Córrego dos Melquíades|d|2558|-18827|-42223
+Córregos do Bernardo|d|2558|-18806|-42159
+Córrego do Ouro|d|3211|-22258|-41978
+Córrego dos Monos|d|3112|-20870|-41207
+Correia de Freitas|d|3928|-23617|-51346
+Correia de Almeida|d|2304|-21301|-43625
+Córrego Rico|d|5509|-15173|-47771
+Córrego do Barro|d|2794|-19729|-44490
+Córrego dos Fernandes|d|903|-4580|-37875
+Córrego Rico|d|3543|-21291|-48265
+Córrego Fundo|d|1065|-3361|-39356
+Correntinho|d|2561|-18670|-42775
+Corrente|d|986|-7668|-39154
+Córrego do Ouro|d|2369|-21369|-45779
+Córregos|d|2435|-18885|-43501
+Córrego|d|914|-4297|-38571
+Córrego Januário|d|2595|-19585|-42073
+Corredeira|d|3702|-22055|-49627
+Correntezas|d|3257|-22474|-42391
+Córrego da Prata|d|3194|-21865|-42485
+Córrego de São Mateus|d|1133|-6100|-35548
+Córrego Dantas do Suaçuí|d|2995|-18239|-42532
+Córrego da Onça|p|5569|-15972|-47963
+Córrego do Arrozal|p|5569|-15647|-47733
+Corre Água|p|303|753|-50825
+Córrego do Alexandre|p|934|-3690|-38732
+Córrego Falso|p|2490|-20046|-44993
+Corredor|p|1652|-9688|-36733
+Córrego do Bebedouro|p|3112|-20871|-41225
+Córrego d'Antas|p|2848|-21735|-46604
+Córrego Novo|p|450|-4769|-47055
+Córrego da Chica|p|3207|-21328|-41670
+Córrego d'Água|p|3105|-19714|-40278
+Córrego|p|967|-6320|-39260
+Corredores|p|940|-5355|-40781
+Córrego da Nica|p|903|-4546|-37725
+Córrego do Retiro|p|903|-4610|-37657
+Córrego da Catita|p|1045|-4935|-37927
+Córrego das Varas|p|893|-2939|-40122
+Córrego de Ana Veríssimo|p|893|-2884|-40034
+Córrego da Ramada|p|1065|-3309|-39348
+Córregos dos Furtado|p|1065|-3311|-39324
+Córrego do Pântano|p|918|-4234|-38161
+Córrego do Sal|p|918|-4344|-37942
+Corre Fresco|q|453|-2299|-44625
+Corre Quatro|o|1753|-10272|-37130

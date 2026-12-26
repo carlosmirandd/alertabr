@@ -1,0 +1,3 @@
+Observatório|b|3903|-23015|-46957|634
+Obra de Maria|i|5198|-15428|-52904
+Vila Obede|o|533|-5839|-46175

@@ -3,41 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sobre o alertabr</title>
-<meta name="description" content="O alertabr mostra num mapa os avisos meteorológicos do INMET, os focos de calor do INPE e notícias de risco de todos os 5.570 municípios do Brasil.">
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="pagina.css">
+<title>Sobre o AlertaBR e de onde vêm os dados</title>
+<meta name="description" content="O que o AlertaBR mostra, como ler o mapa, de onde vem cada dado, com que precisão, e o que ele não sabe.">
+<link rel="canonical" href="https://alertabr.arimtech.com.br/sobre">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AlertaBR"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sobre o AlertaBR e de onde vêm os dados">
+<meta property="og:description" content="O que o AlertaBR mostra, como ler o mapa, de onde vem cada dado, com que precisão, e o que ele não sabe.">
+<meta property="og:url" content="https://alertabr.arimtech.com.br/sobre"><meta property="og:image" content="https://alertabr.arimtech.com.br/previas/br.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16191c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script>try { var t = localStorage.getItem("alertabr-tema"); if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t; } catch (e) {}</script>
+<link rel="preload" href="/fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/pagina.css">
 </head>
-<body>
-<main>
-<header><a class="voltar" href="./">← Voltar ao mapa</a></header>
-<h1>Sobre o alertabr</h1>
-<p class="meta">Mapa ao vivo de avisos de tempo severo, queimadas e outros riscos naturais, município por município.</p>
-
-<p>O alertabr junta num só lugar informações que já são públicas, mas ficam espalhadas: os <b>avisos meteorológicos do INMET</b> (chuva forte, tempestade, onda de calor, baixa umidade, vendaval...), os <b>focos de calor detectados por satélite pelo INPE</b>, <b>alertas globais de terremotos, ciclones e enchentes</b> que atingem o Brasil e as <b>notícias</b> de veículos e órgãos oficiais sobre esses assuntos. Você escolhe o seu município (ou toca no mapa) e vê o que está valendo hoje, o que vem pela frente e o que a imprensa local está noticiando.</p>
-
+<body class="texto">
+<a class="pula" href="#texto">Ir para o texto</a>
+<header class="cab"><div><a class="marca" href="/" aria-label="AlertaBR, voltar para o mapa"><img src="/icons/favicon.svg" alt="" width="34" height="34"><span>AlertaBR</span></a><a class="bot" href="/">Abrir o mapa</a></div></header>
+<main class="pag" id="texto">
+<h1>Sobre o AlertaBR</h1>
+<p class="abertura">O AlertaBR junta em um só mapa o que fica espalhado em vários sites públicos: avisos do tempo, situação dos rios, áreas de risco, focos de calor e tremores de terra. Você procura a sua cidade, o seu bairro ou o seu CEP e vê o que vale agora, o que vem por aí e o que fazer.</p>
+<div class="grade-pag">
+<nav class="indice" aria-label="Nesta página"><a href="#emergencia">Não é um serviço oficial</a><a href="#ler">Como ler o mapa</a><a href="#fontes">De onde vem cada dado</a><a href="#precisao">Com que precisão</a><a href="#fora">O que não está aqui</a><a href="#dados">Como os dados chegam</a><a href="#creditos">Código aberto e créditos</a><a href="#anuncios">Publicidade</a><a href="#contato">Correções e contato</a></nav>
+<div class="corpo">
+<section id="emergencia">
+<h2>Não é um serviço oficial</h2>
+<p>Os dados podem atrasar ou falhar, e o mapa é uma simplificação. Em emergência, ligue e siga as orientações das autoridades da sua cidade.</p>
+<div class="fones"><a class="fone" href="tel:199"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.25 1.5v-.75a.75 .75 0 0 1 1.5 0v.75a.75 .75 0 0 1-1.5 0zM18.75 4.5a.75 .75 0 0 0 .53-.22l.75-.75a.75 .75 0 0 0-1.06-1.06l-.75 .75a.75 .75 0 0 0 .53 1.28zM4.72 4.28a.75 .75 0 0 0 1.06-1.06l-.75-.75a.75 .75 0 0 0-1.06 1.06zM21.75 16.5v2.25a1.5 1.5 0 0 1-1.5 1.5h-16.5a1.5 1.5 0 0 1-1.5-1.5v-2.25a1.5 1.5 0 0 1 1.5-1.5v-3a8.25 8.25 0 0 1 8.31-8.25c4.52 .03 8.19 3.78 8.19 8.34v2.91a1.5 1.5 0 0 1 1.5 1.5zM12.63 8.24c1.78 .3 3.12 1.91 3.12 3.76a.75 .75 0 0 0 1.5 0c0-2.57-1.88-4.82-4.38-5.24a.75 .75 0 1 0-.24 1.48zM20.25 18.75v-2.25h-16.5v2.25h16.5z"/></svg><b>199</b><span>Defesa Civil</span></a><a class="fone" href="tel:193"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.95 10.97l-1.32-3.28a1.49 1.49 0 0 0-1.39-.94h-3.24v-.75a.75 .75 0 0 0-1.5 0v6h-14.25a.75 .75 0 0 0-.75 .75v4.5a1.5 1.5 0 0 0 1.5 1.5h1.59a3 3 0 0 0 5.82 0h4.68a3 3 0 0 0 5.82 0h1.59a1.5 1.5 0 0 0 1.5-1.5v-6a.74 .74 0 0 0-.05-.28zM7.5 19.5a1.5 1.5 0 1 1 1.5-1.5a1.5 1.5 0 0 1-1.5 1.5zM18 19.5a1.5 1.5 0 1 1 1.5-1.5a1.5 1.5 0 0 1-1.5 1.5zM18 10.5v-2.25h3.24l.9 2.25zM2.25 9a.75 .75 0 0 0 0 1.5h12a.75 .75 0 0 0 0-1.5h-1.5v-2.25h1.5a.75 .75 0 0 0 0-1.5h-12a.75 .75 0 0 0 0 1.5h1.5v2.25zM9 6.75h2.25v2.25h-2.25zM5.25 6.75h2.25v2.25h-2.25z"/></svg><b>193</b><span>Bombeiros</span></a></div>
+</section>
+<section id="ler">
+<h2>Como ler o mapa</h2>
+<dl class="itens">
+<div class="sinal-linha"><span class="losango s2" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.63 15.75h-2.21l-1.35 2.25h2.43a.75 .75 0 0 1 .64 1.14l-2.25 3.75a.75 .75 0 0 1-1.28-.78l1.57-2.61h-2.43a.75 .75 0 0 1-.64-1.14l1.57-2.61h-3.47c-2.7 0-4.94-2.15-4.96-4.84a4.88 4.88 0 0 1 3.5-4.71a.38 .38 0 0 1 .47 .45a8.67 8.67 0 0 0-.22 1.54a.76 .76 0 0 0 .69 .81h.06a.77 .77 0 0 0 .76-.72a7.13 7.13 0 1 1 7.12 7.47z"/></svg></span><div><dt>Aviso valendo agora</dt><dd>Placa cheia. As cores são as do INMET: amarelo é perigo potencial, laranja é perigo e vermelho é grande perigo. O aviso vale para o município inteiro, e não para uma rua.</dd></div></div>
+<div class="sinal-linha"><span class="losango prev s2" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.63 15.75h-2.21l-1.35 2.25h2.43a.75 .75 0 0 1 .64 1.14l-2.25 3.75a.75 .75 0 0 1-1.28-.78l1.57-2.61h-2.43a.75 .75 0 0 1-.64-1.14l1.57-2.61h-3.47c-2.7 0-4.94-2.15-4.96-4.84a4.88 4.88 0 0 1 3.5-4.71a.38 .38 0 0 1 .47 .45a8.67 8.67 0 0 0-.22 1.54a.76 .76 0 0 0 .69 .81h.06a.77 .77 0 0 0 .76-.72a7.13 7.13 0 1 1 7.12 7.47z"/></svg></span><div><dt>Aviso que ainda vai começar</dt><dd>Placa clara com a borda colorida. A página da cidade diz o dia e a hora em que ele começa.</dd></div></div>
+<div class="sinal-linha"><span class="losango s2" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.2l9.6 8.6c.3 .3 .4 .6 .4 1v3.4c-.9 .5-1.8 .7-2.7 .7c-2.6 0-4.6-2.1-7.3-2.1s-4.7 2.1-7.3 2.1c-.9 0-1.8-.2-2.7-.7v-3.4c0-.4 .1-.7 .4-1zM21.12 15.78a1.13 1.13 0 0 1-.15 1.59c-1.71 1.41-3.25 1.9-4.64 1.9c-1.86 0-3.46-.87-4.87-1.63c-2.35-1.28-4.2-2.28-6.99 .03a1.13 1.13 0 1 1-1.44-1.73c3.96-3.29 7.03-1.62 9.51-.28c2.35 1.28 4.2 2.29 6.99-.03a1.13 1.13 0 0 1 1.59 .15zM21.12 19.78a1.13 1.13 0 0 1-.15 1.59c-1.71 1.41-3.25 1.91-4.64 1.91c-1.86 0-3.46-.88-4.87-1.64c-2.35-1.28-4.2-2.28-6.99 .03a1.13 1.13 0 1 1-1.44-1.73c3.96-3.29 7.03-1.62 9.51-.28c2.35 1.28 4.2 2.29 6.99-.03a1.13 1.13 0 0 1 1.59 .15z"/></svg></span><div><dt>Rio fora do normal</dt><dd>É a situação que o Serviço Geológico do Brasil dá para cada estação: atenção é possibilidade moderada de inundação e alerta é possibilidade elevada.</dd></div></div>
+<div class="sinal-linha"><span class="losango prev s0" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.2 1.6h2.8c.26 0 .5 .11 .64 .32l4.56 6.08l-1.6 8l4.8 3.2l1.31 2.62c.1 .2 .02 .44-.17 .53c-.07 .03-.13 .05-.18 .05h-12.16c-.88 0-1.6-.72-1.6-1.6v-17.6c0-.88 .72-1.6 1.6-1.6zM15.09 8.05l3.6 1.2c.24 .08 .43 .25 .51 .49l1.22 3.67c.14 .41-.08 .88-.52 1.01l-3.72 1.24c-.2 .07-.42 .05-.61-.04l-2.32-1.17c-.34-.16-.51-.55-.43-.9l1.24-4.94c.1-.43 .55-.69 .96-.58c.04 0 .05 0 .07 .02zM17.6 19.73v-1.91c0-.3 .18-.57 .45-.72l2.16-1.07c.33-.17 .77-.08 .99 .23l1.49 2c.27 .35 .19 .84-.16 1.12c0 0-.02 .01-.03 .01l-1.49 1.01c-.15 .08-.29 .13-.45 .13h-2.16c-.45 0-.8-.35-.8-.8z"/></svg></span><div><dt>Área de risco mapeada</dt><dd>Lugar que técnicos do Serviço Geológico visitaram e desenharam no mapa. Município sem área mapeada não está livre de risco: ele pode só não ter sido visitado.</dd></div></div>
+<div class="sinal-linha"><span class="losango prev s0" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.44 1.67a.75 .75 0 0 0-1.18 .32l-2.06 5.67l-2.27-2.2a.75 .75 0 0 0-1.12 .09c-2.03 2.66-3.06 5.33-3.06 7.95a8.25 8.25 0 0 0 16.5 0c0-5.57-4.76-10.12-6.81-11.83zM17.24 14.38a5.4 5.4 0 0 1-4.37 4.36a.72 .72 0 0 1-.12 .01a.75 .75 0 0 1-.12-1.49c1.55-.26 2.87-1.58 3.13-3.14a.75 .75 0 0 1 1.48 .26z"/></svg></span><div><dt>Foco de calor</dt><dd>Ponto quente visto por satélite. Não é incêndio confirmado, e o mesmo fogo costuma aparecer em vários satélites no mesmo dia.</dd></div></div>
+</dl>
+</section>
+<section id="fontes">
+<h2>De onde vem cada dado</h2>
+<dl class="itens lado">
+<div><dt>Avisos do tempo</dt><dd><a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">INMET</a>, avisos em vigor e previstos.<small>Lidos a cada 5 minutos.</small></dd></div>
+<div><dt>Situação dos rios</dt><dd><a href="https://sace.sgb.gov.br/" target="_blank" rel="noopener">SACE</a>, do Serviço Geológico do Brasil (SGB): 226 estações em 19 bacias.<small>Lida a cada 25 minutos. O nível é buscado de novo quando você abre a cidade.</small></dd></div>
+<div><dt>Áreas de risco</dt><dd><a href="https://geoportal.sgb.gov.br/" target="_blank" rel="noopener">Serviço Geológico do Brasil</a>: 18.936 áreas de enchente e de deslizamento em 1.602 municípios.<small>Contagem de 25/12/2026. O desenho de cada área é buscado no SGB quando você abre a cidade.</small></dd></div>
+<div><dt>Municípios mais suscetíveis</dt><dd><a href="https://www.gov.br/casacivil/pt-br/assuntos/cadastro-de-municipios-suscetiveis-a-eventos-de-enxurradas-e-inundacoes/documentos" target="_blank" rel="noopener">Casa Civil da Presidência</a>, Nota Técnica 2/2025: 2.095 municípios.<small>É um cadastro de planejamento, e não um aviso.</small></dd></div>
+<div><dt>Focos de calor</dt><dd><a href="https://terrabrasilis.dpi.inpe.br/queimadas/portal/" target="_blank" rel="noopener">INPE, Programa Queimadas</a>, últimas 24 horas, somando todos os satélites.<small>Lidos a cada 5 minutos.</small></dd></div>
+<div><dt>Tremores de terra</dt><dd><a href="https://sismo.iag.usp.br/" target="_blank" rel="noopener">Centro de Sismologia da USP</a> e Rede Sismográfica Brasileira, últimos 90 dias.<small>Lidos de hora em hora.</small></dd></div>
+<div><dt>Nuvens</dt><dd><a href="https://nasa-gibs.github.io/gibs-api-docs/" target="_blank" rel="noopener">NASA GIBS</a>, imagem infravermelha do satélite GOES-East, da NOAA.<small>Uma imagem a cada 10 minutos, com cerca de meia hora de atraso.</small></dd></div>
+<div><dt>Previsão hora a hora</dt><dd><a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a>, o instituto de meteorologia da Noruega (<a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY 4.0</a>).<small>É um modelo global e serve de referência. Os avisos oficiais continuam sendo os do INMET.</small></dd></div>
+<div><dt>Municípios, bairros e população</dt><dd><a href="https://www.ibge.gov.br/" target="_blank" rel="noopener">IBGE</a>: malha municipal, distritos, localidades, bairros do Censo 2022 e estimativa de população de 2026.</dd></div>
+<div><dt>Ruas e rios de perto</dt><dd><a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a>, com dados do <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</dd></div>
+<div><dt>Endereço e CEP</dt><dd><a href="https://photon.komoot.io/" target="_blank" rel="noopener">Photon</a>, com dados do OpenStreetMap, <a href="https://viacep.com.br/" target="_blank" rel="noopener">ViaCEP</a> e <a href="https://brasilapi.com.br/" target="_blank" rel="noopener">BrasilAPI</a>.</dd></div>
+<div><dt>O que fazer</dt><dd>Orientações de órgãos públicos, com o link da fonte no fim de cada guia. Os telefones são os da <a href="https://www.gov.br/anatel/pt-br/regulado/numeracao/codigos-nacionais/servicos-de-utilidade-publica-e-de-emergencia" target="_blank" rel="noopener">lista da Anatel</a>.</dd></div>
+<div><dt>Notícias</dt><dd>Agência Brasil, Agência Minas, Cemaden, Ministério da Integração, INPE, g1, MetSul, ((o))eco, ClimaInfo, CNN Brasil, Folha, Metrópoles, Gazeta do Povo, Correio 24 Horas, NSC Total, A Crítica, Jornal de Brasília, Canal Rural e buscas do Google Notícias e do Bing Notícias.<small>Só o título, o nome do veículo e o link. A matéria fica no site de origem.</small></dd></div>
+<div><dt>Desastres no mundo que tocam o Brasil</dt><dd><a href="https://www.gdacs.org/" target="_blank" rel="noopener">GDACS</a> (ONU e União Europeia) e <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a>.<small>Aparecem junto das notícias.</small></dd></div>
+</dl>
+</section>
+<section id="precisao">
+<h2>Com que precisão</h2>
+<ul class="pontos">
+<li>As divisas dos municípios vêm da malha intermediária do IBGE. Ao abrir uma cidade, o site busca o contorno dela na qualidade máxima do IBGE.</li>
+<li>O nível do rio é o do ponto onde fica a estação. Na sua rua pode ser diferente.</li>
+<li>O foco de calor é o centro de um quadrado da imagem do satélite, e não o endereço do fogo.</li>
+<li>Quando uma fonte sai do ar, o site mostra a última leitura e diz de que horas ela é. Se a leitura do INMET parar por mais de 3 horas, o site deixa de dizer que não há aviso.</li>
+</ul>
+</section>
+<section id="fora">
+<h2>O que não está aqui</h2>
+<ul class="pontos">
+<li>Ordens da defesa civil do seu município, sirenes, abrigos e ruas interditadas. Siga os canais da prefeitura.</li>
+<li>Alagamento de rua na hora em que acontece. Nenhuma das fontes informa isso para o país todo.</li>
+<li>Os alertas de deslizamento e de inundação do Cemaden, que ficam no <a href="https://painelalertas.cemaden.gov.br/" target="_blank" rel="noopener">painel do próprio órgão</a>.</li>
+</ul>
+<p style="margin-top:14px">Para receber avisos no celular, mande o seu CEP por SMS para <b>40199</b>. É de graça, e quem avisa é a Defesa Civil da sua região.</p>
+</section>
+<section id="dados">
 <h2>Como os dados chegam</h2>
-<p>Um programa automático (o <i>relay</i>) consulta as fontes a cada poucos minutos, monta um arquivo único e o publica. O site lê esse arquivo, então a página abre rápido e funciona mesmo em conexões lentas. Se uma fonte sair do ar, o site continua mostrando o último dado bom dela e avisa que a fonte está fora. O código é aberto (licença MIT) e está em <a href="https://github.com/carlosmirandd/alertabr" rel="noopener">github.com/carlosmirandd/alertabr</a>.</p>
-
-<h2>Fontes</h2>
-<table>
-<tr><th>O quê</th><th>Fonte</th></tr>
-<tr><td>Avisos meteorológicos</td><td><a href="https://alertas2.inmet.gov.br/" rel="noopener">INMET</a></td></tr>
-<tr><td>Focos de calor</td><td><a href="https://terrabrasilis.dpi.inpe.br/queimadas/portal/" rel="noopener">INPE – Programa Queimadas</a></td></tr>
-<tr><td>Previsão do tempo por município (temperatura, condição e próximos dias)</td><td><a href="https://api.met.no/" rel="noopener">MET Norway</a> (Instituto Meteorológico da Noruega), dados sob licença CC BY 4.0. É um modelo global: serve de referência, e os avisos oficiais continuam sendo os do INMET.</td></tr>
-<tr><td>Limites dos municípios</td><td><a href="https://www.ibge.gov.br/" rel="noopener">IBGE</a> (malhas simplificadas para carregar rápido)</td></tr>
-<tr><td>Terremotos, ciclones, enchentes e incêndios de grande porte</td><td><a href="https://www.gdacs.org/" rel="noopener">GDACS</a> (ONU/União Europeia) e <a href="https://earthquake.usgs.gov/" rel="noopener">USGS</a></td></tr>
-<tr><td>Notícias</td><td>Agência Brasil, Agência Minas, Cemaden, Ministério da Integração, INPE, g1, MetSul, ((o))eco, ClimaInfo, CNN Brasil, Folha, Metrópoles, Gazeta do Povo, Correio 24 Horas, NSC Total, A Crítica, Jornal de Brasília, Canal Rural e buscas do Google Notícias e do Bing Notícias. Mostramos só o título, o nome do veículo e o link; a matéria completa fica no site de origem.</td></tr>
-</table>
-
-<h2>Limites importantes</h2>
-<div class="caixa"><p style="margin:0">O alertabr <b>não substitui</b> os canais oficiais. Os dados podem atrasar ou falhar, e o mapa é uma simplificação. Em caso de emergência ligue <b>199</b> (Defesa Civil) ou <b>193</b> (Bombeiros) e siga as orientações das autoridades locais. As notícias são de responsabilidade dos veículos que as publicam.</p></div>
-
+<p>Um programa automático lê as fontes a cada poucos minutos, monta arquivos pequenos e publica. O site lê esses arquivos, e não as fontes, então uma fonte fora do ar não derruba a página. Depois da primeira visita, ele também abre sem internet, com a última leitura que chegou.</p>
+</section>
+<section id="creditos">
+<h2>Código aberto e créditos</h2>
+<p>O código do AlertaBR é aberto, com licença MIT, e está em <a href="https://github.com/carlosmirandd/alertabr" target="_blank" rel="noopener">github.com/carlosmirandd/alertabr</a>. Ele usa o mapa <a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre GL JS</a>, a letra <a href="https://overpassfont.org/" target="_blank" rel="noopener">Overpass</a> (feita a partir da letra das placas de estrada) e desenhos do <a href="https://phosphoricons.com/" target="_blank" rel="noopener">Phosphor</a> e do <a href="https://github.com/rapideditor/temaki" target="_blank" rel="noopener">Temaki</a>. A lista completa, com as licenças, está em <a href="https://github.com/carlosmirandd/alertabr/blob/main/THIRD-PARTY.md" target="_blank" rel="noopener">THIRD-PARTY.md</a>.</p>
+<p lang="en">We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).</p>
+<p>O AlertaBR não é afiliado nem endossado por nenhuma das instituições citadas nesta página.</p>
+</section>
+<section id="anuncios">
 <h2>Publicidade</h2>
-<p>O alertabr é gratuito. Para cobrir os custos, o site pode exibir anúncios do Google em uma faixa separada na parte de baixo da tela, sem cobrir o mapa nem os botões. Os anúncios não influenciam o que aparece nos alertas. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
-
+<p>O AlertaBR é gratuito. Para cobrir os custos, o site pode mostrar anúncios do Google em uma faixa separada, na parte de baixo da tela, sem cobrir o mapa nem os botões. Os anúncios não influenciam o que aparece nos avisos. Veja a <a href="/privacidade">política de privacidade</a>.</p>
+</section>
+<section id="contato">
 <h2>Correções e contato</h2>
-<p>Achou um erro, um município no lugar errado ou uma notícia fora do assunto? Abra um chamado em <a href="https://github.com/carlosmirandd/alertabr/issues" rel="noopener">github.com/carlosmirandd/alertabr/issues</a>.</p>
+<p>Achou um erro, um município no lugar errado ou uma notícia fora do assunto? Abra um chamado em <a href="https://github.com/carlosmirandd/alertabr/issues" target="_blank" rel="noopener">github.com/carlosmirandd/alertabr/issues</a>.</p>
+</section>
+</div>
+</div>
 </main>
+<footer class="pe"><div class="rodape"><p>O AlertaBR não é um serviço oficial: em emergência, siga a Defesa Civil.</p><nav aria-label="Sobre o site"><a href="/">Mapa</a><a href="/guia">O que fazer</a><a href="/sobre">Sobre e fontes</a><a href="/privacidade">Privacidade</a><a href="https://github.com/carlosmirandd/alertabr" target="_blank" rel="noopener">Código aberto</a></nav></div></footer>
 </body>
 </html>

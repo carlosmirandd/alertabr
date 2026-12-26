@@ -1,0 +1,137 @@
+Embaré|b|3809|-23970|-46315|35934
+Emaús|b|1110|-5881|-35243|23481
+Vila Emil|b|3217|-22785|-43422|14522
+Embratel|b|16|-8750|-63882|6586
+Emiliano Perneta|b|4176|-25418|-49191|8039
+Vila Ema|b|3836|-23993|-46491|5310
+Embu|b|3990|-25313|-49210|4561
+Parque das Emas|b|5244|-13073|-55943|5245
+Empresa|b|5047|-29673|-50778|6197
+Jardim Santa Emília|b|3434|-23663|-46800|3330
+Emboguaçu|b|4164|-25533|-48533|3560
+Jardim Emílio Carlos|b|3434|-23665|-46796|1900
+Jardim Novo Embu|b|3434|-23651|-46861|1569
+Emerêncio|b|189|-8276|-49268|2365
+Embrapa|b|882|-5034|-42795|698
+Emílio Brandi|b|5079|-29772|-57059|1168
+Embu-Mirim|b|3434|-23667|-46839|848
+Jardim Santa Emilia|b|3870|-23353|-47861|1064
+Emílio Moreira|b|119|-2638|-56737|1075
+Parque Emboaba|b|5058|-29980|-50228|1235
+Centro Empresarial|b|3105|-19843|-40266|971
+Embuema|b|3434|-23646|-46845|676
+Embratel|b|3|-11436|-61426|842
+Emílio Zuñeda|b|4611|-29798|-55808|923
+Embu Colonial|b|3434|-23667|-46879|541
+Santa Emília|b|2388|-20739|-42020|899
+Emboca|b|1136|-6384|-37350|899
+Emílio Droppa|b|4730|-28626|-53601|401
+Centro Empresarial Castello Branco|b|3345|-23302|-47658|373
+Emidinho|b|2787|-20374|-45655|331
+Emancipação|b|4624|-29614|-50932|179
+Emiliano Trindade Prestes|b|5078|-29048|-55142|204
+Recanto das Emas|r|5569|-15905|-48076
+Distrito Empresarial|b|3066|-19693|-47977|13
+Morro Embaré|b|3809|-23956|-46359
+Parque Empresarial|b|3066|-19723|-47978
+Emboabas|d|2973|-21293|-44121
+Santa Emília|d|5085|-29521|-52189
+Emboraí|d|162|-1095|-46472
+Emaús|d|1014|-5517|-40859
+Ema|d|1031|-4051|-38298
+Ematuba|d|968|-5199|-40178
+Ema|d|973|-5777|-38345
+Empresarial|b|4461|-27125|-51459
+Emboraisinho|p|174|-1275|-46610
+Emboacica|p|1946|-12601|-38137
+Embira|p|1943|-12683|-39155
+Emboaca|p|1065|-3208|-39313
+Embira 2|p|1722|-10099|-36429
+Emburuaca|p|162|-1054|-46645
+Ema|p|774|-4856|-42501
+Embiribas|p|689|-4188|-41952
+Lagoa da Ema|p|2144|-10679|-39124
+Embiruçu|p|1519|-8621|-35932
+Embiruçu|p|2726|-17315|-42404
+Jardim Embaré|n|3813|-21966|-47939
+Emília|p|2207|-11913|-41864
+Emparedado|p|675|-6415|-42680
+Vila Emilton|p|596|-4834|-45092
+Embura|l|3829|-23903|-46727
+Jardim Emicol|n|3539|-23322|-47348
+Sítio Embaúba|q|1531|-8978|-36459
+Empoeira|p|2174|-12606|-39565
+Emanuelle|i|475|-5718|-45308
+Emaú|i|129|-4295|-69626
+Embiratanha|p|855|-5956|-42638
+Empossado|p|3093|-18429|-42324
+Embaúba|i|112|-5900|-61698
+Embu|q|2956|-16047|-44590
+Emboque|p|2484|-20495|-43261
+Distrito Empresarial Michiyoshi Suzuki|n|3786|-22877|-49671
+Lagoa das Emas|q|872|-9234|-42774
+Empresinha|i|87|-4250|-59276
+Embauzinho|n|3364|-22616|-45001
+Embaú|n|3364|-22611|-45042
+Embiara|q|1888|-12656|-38892
+Embiara de Cima|q|1888|-12646|-38910
+Emanuel|i|5267|-13873|-53877
+Empata Viagem|q|2076|-14182|-39205
+Emparedado|q|2726|-17382|-42135
+Empoeira|q|2114|-13981|-43168
+Emanoel|i|544|-5612|-45448
+Embaixada Verde|i|297|966|-52655
+Embaixada de Cristo|i|297|1061|-52505
+Embaúba dos Pombos|q|2156|-14274|-41991
+Nova Empresa|i|60|-9256|-72028
+Emília de Moraes|q|4703|-31719|-52835
+Ema|q|5552|-13776|-47264
+Parque das Emmas|o|1590|-9426|-40553
+Assentamento Emília Tavares|l|1817|-10990|-37114
+Emanoel II|a|1804|-9739|-37720
+Embiral|o|539|-5460|-47569
+Emboque|o|3063|-21089|-42866
+Emboabas|l|2357|-22710|-45999
+Embrapa|u|4690|-31804|-52411
+Fazenda Empyreo|o|3568|-22237|-47397
+Embau Mirim|o|3415|-22567|-45089
+Empoeira|o|599|-5335|-44454
+Empaturrado Cedro|o|4048|-25897|-48676
+Santa Emilia|o|587|-4523|-44604
+Empoçado|o|3097|-20038|-41105
+Emparedado|o|785|-3263|-41377
+Embauba|o|2165|-16248|-39373
+Emaús I|o|1014|-5546|-40837
+Emaús II|o|1014|-5557|-40863
+Emaús III|o|1014|-5548|-40851
+Emaús IV|o|1014|-5540|-40860
+Lagoa de Emiliano|o|2056|-11383|-41871
+Sítio Emas|o|1001|-7333|-38986
+Sítio Emburana|o|1570|-8935|-37634
+Emas|o|1332|-7329|-38125
+Fazenda Embira|o|1704|-9101|-35611
+Emília da Silva|o|2726|-17458|-42329
+Ema|o|1581|-8617|-36053
+Santa Emilia|o|636|-4378|-44583
+Emparedado|o|2810|-18479|-42538
+Eme|o|2876|-19172|-41299
+Ema dos Bernardes|o|1032|-5964|-39483
+Ema dos Marinheiros|o|1032|-5950|-39485
+Ema dos Marinheiros I|o|1032|-5953|-39485
+Empossados|o|3467|-24255|-48596
+Empedrado|o|2253|-15489|-41428
+Embocana|o|2226|-10435|-41023
+Ema|o|1745|-9400|-37531
+Ema|o|733|-8858|-44268
+Empuerinha|o|1881|-12466|-43854
+Alto da Ema|o|1668|-9447|-37278
+Embebedado|o|1408|-7753|-35882
+Sítio Embebedado 1|o|1645|-7754|-35879
+Sítio Embebedado 2|o|1645|-7752|-35877
+Empoeira|o|2538|-17077|-42340
+Emparedada|o|694|-8036|-40789
+Emboaba|o|5036|-30495|-51598
+Embira|o|1775|-10222|-37279
+Sítio Emas|o|1285|-7134|-37097
+Ema|o|380|-9820|-46939
+Embiara|o|5481|-15073|-49969

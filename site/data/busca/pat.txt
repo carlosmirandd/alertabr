@@ -1,0 +1,260 @@
+Patamares|b|2162|-12947|-38404|21086
+Patagônia|b|2239|-14879|-40863|26076
+Jardim Patrícia|b|3067|-18912|-48324|10836
+Patrimônio|b|3067|-18935|-48287|5882
+Patronato|b|3247|-22832|-43075|3876
+Pátria Nova|b|4892|-29697|-51131|4272
+São Patrício|b|3166|-20146|-40199|1878
+Patronato|b|4970|-29700|-53829|1973
+Patricia Gomes|b|934|-3754|-38654|1250
+Parque Residencial Patrícia|b|4120|-23413|-51900|1191
+Patriarcas|b|940|-5164|-40668|1262
+Paturá|b|3125|-20621|-40443|1015
+Paturi|b|1064|-3720|-40981|1142
+Patos|b|1073|-6790|-39291|1407
+Patronato|b|1013|-4703|-40563|740
+Pataquira|b|124|-3106|-67952|735
+Patrimônio|b|4469|-26627|-49017|768
+Patrimônio Nice|b|3936|-24327|-53693|447
+Patrimônio Silveirópolis|b|3936|-24294|-53573|437
+Patrimônio de Terra Nova do Piquiri|b|3936|-24269|-53499|430
+Patrimônio Engenheiro Azaury|b|3936|-24492|-53568|336
+Pataxós|b|3434|-23661|-46836
+Patos|d|1057|-3757|-40033
+Patriarca|d|1057|-3593|-40274
+Patrocínio de Caratinga|d|2389|-19765|-41936
+Patacas|d|902|-3980|-38360
+Patos Velhos|d|4197|-25374|-50982
+Patrimônio do Ouro|d|3114|-20553|-41095
+Patamuté|d|1944|-9413|-39472
+Patrimônio|d|2860|-19525|-48497
+Patos dos Liberatos|d|938|-4284|-38535
+Nova Pátria|d|3729|-22218|-51641
+Pataíba|d|1831|-11696|-38742
+Patrimônio Regina|p|4102|-23435|-51176
+Patrimônio Selva|p|4102|-23418|-51123
+Patos|p|1509|-7998|-35932
+Patrocínio|p|208|-6966|-56478
+Vila Patalino|p|174|-983|-46786
+Patos|p|1041|-5269|-39430
+Patamuté|p|1289|-6961|-38536
+Patos|p|1007|-4671|-38445
+Condomínio Chácaras Patrimonial Campestre|n|3754|-21157|-47692
+Patal|p|162|-1084|-46634
+Patrimônio|p|3227|-23318|-44725
+Patos|p|980|-2996|-39739
+Patrimônio Aquidabã|p|4116|-23585|-51904
+Patrimônio dos Paivas|p|2950|-21401|-43633
+Patu|p|1779|-11193|-37775
+Patos|p|624|-5547|-44238
+Patrimônio São José|p|3162|-19040|-40615
+Pataqueira|p|658|-2202|-45357
+Patos|p|985|-4802|-37856
+Patrimônio|p|207|-1959|-47304
+Patos|p|582|-5758|-43300
+Lagoa dos Patos|q|2239|-14713|-40708
+Patrimônio São Vicente|p|5465|-13615|-48348
+Patos do Ituqui|q|264|-2542|-54333
+Paturi|p|963|-3910|-40933
+Sítio Patos|p|1749|-9969|-37062
+Patrimônio|p|1160|-6106|-35319
+Patrimônio|p|1581|-8647|-36017
+Patos do Abaeté|p|2245|-19001|-45551
+Patauá|p|274|-857|-47175
+Pataxó|i|2558|-18792|-42070
+Patos Ii|q|2044|-9430|-40515
+Patrimônio Yara|p|3917|-23939|-54020
+Patioba|p|525|-5234|-44359
+Lagoa dos Patos|q|2057|-12894|-38304
+Patrimônio Santa Mariana do Sul|p|4113|-24415|-51623
+Pataxó|p|1126|-5626|-36833
+Patrimônio|p|528|-5329|-43968
+Patos|p|1529|-7993|-35935
+Pataxó Campo do Boi|i|2137|-16871|-39230
+Patrimônio de Jardim Florestal|p|4085|-24166|-51800
+Patrimônio de Pouso Alegre|p|4085|-24114|-51734
+Patrocínio|p|498|-4691|-44331
+Vila Patauateua|p|205|-1448|-47806
+Pati|p|617|-3216|-42548
+Patauateua|q|182|-2421|-49325
+Paturais|p|1690|-9950|-36091
+Patrimônio Ivaína|p|4232|-23080|-53346
+Patrimônio do Vaz|p|3992|-23533|-50439
+Patizal|i|475|-5704|-45234
+Pata|p|1266|-7565|-36275
+Patrimônio do Carmo|n|3832|-23643|-47088
+Patauá|i|131|-3490|-64758
+Condomínio Patrimônio do Jahú|n|3492|-23660|-47182
+Patos 2|q|1900|-10183|-40908
+Patos 3|q|1900|-10185|-40893
+Patos 1|q|1900|-10182|-40921
+Patinzal|i|533|-5812|-45973
+Patizal|i|533|-5903|-45983
+Pataua|q|234|-1505|-56048
+São Patrício|q|541|-3235|-44367
+Patakuá|i|112|-5866|-61283
+Patauá|q|232|-1920|-55360
+Patauá Umirizal|q|232|-1910|-55229
+Pataua do São José|q|232|-1917|-55269
+Patrimônio do Bis|n|3149|-18559|-40338
+Pataxó Hã Hã Hãe (Kanã Iriri)|i|3227|-23044|-44647
+Patauá|i|80|-3449|-59285
+Patos|q|2060|-13693|-41833
+Patos de Irerê|p|1431|-7787|-38107
+Patrimônio da Serra|n|2950|-21486|-43505
+São Patrício|q|616|-3235|-44365
+Bairro dos Patinhos|n|3733|-21503|-49740
+Sítio Patos|i|1743|-10008|-36624
+Sítio Patos 2|i|1743|-10010|-36630
+Patiá|i|124|-3244|-67902
+Patos|q|570|-3569|-45372
+Vila Patizal|i|466|-5201|-46285
+Patauazal|i|210|-7279|-58059
+Lagoa dos Patos|q|2056|-11490|-41869
+Pato|i|146|3749|-60529
+Patizal|i|445|-6217|-47628
+Os Patos|q|563|-3039|-45008
+Patiburi|i|1869|-15938|-39163
+Patauateua|q|235|-1508|-47238
+Patos|q|1958|-10647|-40116
+Patauá|q|81|-1717|-61971
+Patativa|i|145|3789|-59797
+Patioba|q|1782|-10615|-36989
+Patauá|i|113|-1842|-65871
+Pataway Renda|i|576|-2869|-45894
+Patawa|i|297|1144|-52683
+Patané|q|1086|-6176|-35129
+Lagoa dos Patos|q|2092|-11932|-41604
+Patrão-Mór de Baixo|n|3143|-19474|-40463
+Patoa|i|103|-6285|-67885
+Recanto da Patioba|i|2019|-15938|-39516
+Pataxó|i|2248|-19007|-42295
+Patrimônio São José|n|4117|-23826|-51267
+Patrimônio Columbia|n|3953|-23711|-51859
+Patrimônio da Penha|n|3118|-20584|-41761
+Patrimônio de Nova Colômbia|n|3647|-22404|-49895
+Patrimônio São Jorge|n|3852|-20529|-50984
+Pátria Livre|a|1862|-14846|-40656
+Pataxó Encontro das Águas|i|2393|-19063|-43110
+Patizinho|a|1952|-11774|-37962
+Patos 2|o|1509|-8007|-35937
+Paty|a|648|-6293|-46660
+Patrocínio|o|3223|-22312|-42666
+Fazenda Patricia|o|2003|-14840|-39286
+Patrocínio|o|1416|-7096|-35043
+Patrimônio da Areia|o|3164|-18635|-40277
+Patrimônio da Areia 2|o|3164|-18632|-40277
+Patrimônio|o|2304|-21210|-43857
+Patativa do Assaré|a|1711|-9494|-37852
+Patrimônio dos Carneiros|o|2750|-21026|-42329
+Patu de Cima|l|1055|-5557|-39422
+Patos|o|2196|-10421|-40156
+Patrimônio Caramuru|o|4222|-23364|-51307
+Patos|o|1929|-11545|-39332
+Fazenda Patos|o|1578|-7956|-40079
+Pati|o|476|-3053|-43123
+Patinhos|o|1007|-5068|-38255
+Patos I|o|1007|-4693|-38385
+Patos II|o|1007|-4674|-38445
+Sítio Patos|o|1007|-5092|-38423
+Sítio Patos II|o|1007|-5092|-38426
+Pata Choca - Mameluco|o|1522|-8354|-35276
+Patos|o|1824|-11112|-38079
+Patrimonio Oratório|o|3149|-18411|-40459
+Patrimônio Perdido|o|3149|-18588|-40433
+Patrimônio Perdido 2|o|3149|-18591|-40433
+Patrimônio BR-101|o|3227|-23327|-44731
+Sítio Patos|o|1636|-7526|-35253
+Morro dos Patos|o|980|-2996|-39736
+Morro dos Patos I|o|980|-3000|-39738
+Patos I|o|980|-3009|-39746
+Patos II|o|980|-3008|-39743
+Patrimônio|o|894|-6118|-39200
+Morro do Pato|o|1795|-10103|-37432
+Patis|o|745|-3774|-42114
+Lagoa dos patos|o|872|-8992|-42747
+Pataqueira|o|608|-3106|-44193
+Patrimônio|l|645|-5328|-43962
+Fazenda Novo Patrocínio|o|1653|-9529|-36080
+Patrimônio dos Cajos|o|4182|-24740|-51735
+Patricio Feitosa|o|1762|-9647|-37919
+Paturi|o|1762|-9820|-37950
+Patins|o|2135|-12432|-38377
+Patrimônio da Penha|o|3107|-19755|-41050
+Patrimônio do Divino|o|3107|-19562|-40966
+Patos|o|1025|-6085|-40728
+Sítio Patos|o|991|-6888|-39169
+Sítio Patos II|o|991|-6662|-38956
+Sítio Patos III|o|991|-6668|-38956
+Sítio Patos IV|o|991|-6665|-38957
+Sítio Patos V|o|991|-6669|-38958
+Sítio Pátio|o|991|-6709|-39072
+Patos|o|1059|-5224|-38119
+Patos Carias|o|1059|-5424|-38024
+Lagoa dos Patos|o|2426|-20340|-44697
+Patos|o|467|-3635|-44711
+Patrimônio São Benedito|o|3381|-22904|-50488
+Patrimônio do Café|o|4050|-23890|-50185
+Pato Branco|o|1804|-9859|-37611
+Patos|o|1804|-9926|-37656
+Patos à Margem do Rio|o|1804|-9751|-37481
+Centro Patizal|o|466|-4938|-45584
+Sítio Patos|o|928|-7112|-39202
+Patizal|o|689|-4186|-41932
+Patos|o|2056|-11484|-41875
+Patioba|o|2242|-13550|-39681
+Patrimônio São José|o|5505|-17103|-49054
+São Patrício|o|497|-3572|-44409
+Patu de Baixo|o|1055|-5563|-39423
+Sítio Patos 2|o|1749|-9966|-37060
+Patrocínio|o|654|-4466|-44630
+Sítio Patos|o|1738|-9014|-36023
+Patiobinha|o|2182|-12891|-39095
+Patos dos Silva|o|938|-4262|-38369
+Patuá|o|715|-8135|-43065
+Patrimônio de São Miguel|o|4302|-23792|-49735
+Patagônia|o|5179|-20690|-55006
+Recanto Patury|o|5179|-20294|-55242
+Povoado Patioba|o|544|-5217|-45683
+Patis|o|2230|-12057|-41167
+Patrimônio dos Crentes|o|505|-2382|-46378
+Patrimônio São Benedito|o|4079|-22923|-51572
+Pato|o|926|-4229|-39248
+Fazenda Patos|o|2033|-14833|-42303
+Lagoa dos Patos|o|1791|-10034|-37494
+Patos|o|2152|-11099|-38410
+Patrício|o|537|-3736|-45107
+Patos|o|1895|-10958|-40302
+Patos|o|3951|-25190|-48961
+Patos|o|1727|-9253|-37256
+Patrimônio Três Corações|o|4214|-23348|-49825
+Patrimônio dos Abreus|o|4214|-23325|-49806
+Patrimônio Água da Mula|o|4214|-23346|-49792
+Paturi|o|1799|-10522|-36607
+Patos|o|627|-6184|-43220
+Patos|o|1947|-13852|-41715
+Fazenda Pati|o|1851|-12124|-38275
+Patrício|o|1891|-14322|-40865
+Patos|o|764|-7329|-41531
+Patamute|o|677|-9276|-42982
+Paturais 2|o|1690|-9945|-36101
+Patos|o|566|-3572|-42635
+Patizal|o|787|-3545|-42468
+Lagoa dos Patos|o|2087|-11943|-43037
+Fazenda Patioba|o|2112|-12037|-38674
+Pati|o|2112|-12013|-38689
+Patioba|o|2112|-12036|-38674
+Patrimônio|o|2298|-19259|-43969
+Sítio Patos|o|1061|-6647|-39709
+Sítio Patos I|o|1061|-6647|-39712
+Sítio Patos II|o|1061|-6650|-39714
+Sítio Patos III|o|1061|-6655|-39718
+Patrimonio|o|2122|-12157|-38585
+Patu|o|1429|-7194|-35330
+Patu 1|o|1429|-7200|-35319
+Sítio Patu|o|1429|-7188|-35328
+Patrimônio|o|2423|-20944|-43428
+Patos|o|790|-7092|-44002
+Patos|o|690|-7964|-41849
+Patos|o|1820|-10342|-37372
+Patos|o|748|-7499|-41760

@@ -1,0 +1,91 @@
+São Roque|b|4648|-29135|-51529|8910
+São Roque|b|4030|-25556|-54545|4815
+São Roque|b|2003|-14773|-39281|5581
+São Roque|b|3479|-23462|-46503|2182
+São Roque|b|3543|-21268|-48334|5513
+Roque|b|16|-8773|-63886|2399
+São Roque|b|4168|-26259|-52696|2005
+São Roque|b|5219|-15583|-56056|504
+São Roque|b|4768|-29219|-51340|1098
+São Roque|b|996|-3123|-40155|1386
+São Roque|b|4385|-28767|-49421|604
+São Roque|b|3314|-23133|-46654|579
+São Roque|d|4910|-28319|-52389
+São Roque do Chopim|d|4168|-26095|-52646
+Roque|d|593|-2763|-45281
+São Roque|d|4114|-24708|-54073
+São Roque do Paraguaçu|d|2075|-12855|-38846
+São Roque|b|4401|-27102|-50915
+São Roque|d|4562|-26502|-52815
+São Roque|d|4209|-25695|-53556
+São Roque|d|942|-4379|-40830
+São Roque|d|1925|-14718|-39566
+São Roque Novo|d|3344|-23066|-48172
+São Roque da Fartura|d|3270|-21837|-46744
+São Roque|d|4450|-27229|-51576
+Centro do Roque|p|475|-5143|-44835
+São Roque|p|1929|-11594|-39415
+São Roque|p|1994|-12301|-39491
+São Roque|p|621|-2705|-44883
+São Roque|p|616|-3152|-44279
+São Roque|p|3135|-18910|-40009
+Comunidade do Roque|p|90|-5089|-67206
+São Roque do Pico|p|4050|-23737|-50234
+São Roque|p|1972|-12761|-40292
+São Roque|p|580|-2703|-44892
+São Roque do Paratiji|p|2146|-12451|-39416
+Bairro São Roque I|p|3748|-24239|-48775
+São Roque|p|2230|-12073|-40984
+Roque|p|761|-6616|-41798
+São Roque|p|4409|-28308|-49001
+São Roque do Pinhal|p|4089|-23490|-49832
+São Roque dos Macacos|p|2236|-13014|-39343
+São Roque|q|593|-2800|-45268
+Vila São Roque|p|2053|-12438|-40778
+Vila Roque Barbudo|n|3362|-23281|-47077
+São Roque|q|661|-3608|-43755
+São Roque|q|611|-2211|-45208
+São Roque da Terra Rocha|n|3162|-18912|-40507
+São Roque|i|124|-3083|-68966
+Loteamento São Roque|n|4234|-24992|-54217
+São Roque|q|461|-3288|-44594
+São Roque 3|q|461|-3298|-44595
+São Roque 2|q|461|-3293|-44595
+São Roque e Condomínio Buriti|n|5548|-16318|-48413
+São Roque|q|4626|-29310|-51932
+Sítio São Roque|n|3398|-23178|-47833
+São Roque|i|81|-1360|-62514
+São Roque|q|2050|-14045|-42106
+São Roque|q|2903|-18807|-43105
+São Roque|q|4073|-24896|-50926
+São Roque|q|4517|-29249|-50088
+Bairro dos Roque|q|3913|-24687|-48844
+São Roque|i|5065|-27643|-52869
+São Roque|q|4845|-29236|-50024
+São Roque|a|324|-5505|-48047
+São Roque|o|653|-5215|-42919
+São Roque|o|3522|-23752|-48217
+São Roque 2|o|3522|-23745|-48211
+Roque|l|1556|-7890|-35661
+São Roque|o|3523|-23998|-48571
+Centro dos Roque|o|612|-3997|-45515
+Bairro São Roque II|l|3748|-24245|-48769
+São Roque|o|659|-2825|-42409
+São Roque|o|4010|-25807|-53021
+São Roque Figueira de Melo|o|4780|-29273|-51584
+São Roque 2|o|3135|-18905|-40013
+São Roque 3|o|3135|-18906|-40014
+São Roque|o|2751|-19982|-41504
+Sítio Roque|o|1556|-7889|-35651
+São Roque|o|2446|-19259|-41459
+São Roque|o|1767|-11528|-37699
+Fazenda São Roque|o|1691|-9046|-35805
+Sítio São Roque|o|1011|-4282|-38977
+Fazenda São Roque|o|2236|-13028|-39347
+São Roque|o|4775|-29004|-52300
+São Roque|o|566|-3501|-42722
+São Roque|o|644|-3860|-45283
+São Roque|o|2749|-22686|-46311
+São Roque|o|2054|-13390|-40291
+Roque|o|2839|-22543|-45536
+São Roque|o|5035|-28016|-52373

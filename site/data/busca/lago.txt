@@ -1,0 +1,238 @@
+Lago Azul|b|111|-2952|-59998|61754
+Lagoa Azul|b|1163|-5724|-35259|55607
+Lagoa Redonda|b|949|-3825|-38460|30410
+Lagoa|b|3242|-22972|-43209|18676
+Lagoa Nova|b|1163|-5825|-35212|35725
+Parque do Lago|b|5316|-15671|-56085|23259
+Lagomar|b|3211|-22309|-41711|24382
+Jardim do Lago|b|3560|-23219|-46863|18888
+Lagoinha|b|3224|-22802|-43605|14183
+Lagoa|b|2309|-19810|-44000|7831
+Lagoinha Leblon|b|2309|-19806|-43995|5758
+Lagoa Grande|b|1957|-12248|-38940|8738
+Lagoa do Mato|b|1162|-5205|-37360|11218
+Lagoinha|b|16|-8765|-63852|8989
+Lagoa Salgada|b|1957|-12265|-38912|7032
+Lagoa Seca|b|1163|-5807|-35211|5628
+Lagoinha II|b|3247|-22822|-42980|4424
+Lagoinha|b|2309|-19908|-43943|3115
+Lagoa|b|4398|-27605|-48473|5052
+Lagoa Seca|b|989|-7248|-39320|6349
+Lagoa das Flores|b|2239|-14828|-40793|5383
+Lagoa|b|16|-8776|-63864|4592
+Lagoinha|b|3247|-22827|-42978|3423
+Lagoão|b|4158|-26468|-52008|9155
+Lagoinha|b|3067|-18930|-48258|3252
+Lagoa Pequena|b|4398|-27660|-48478|3183
+Lagoa de Carapebus|b|3166|-20224|-40219|3157
+Jardim dos Lagos|b|4793|-30114|-51359|5752
+Lagoa Jacaraípe|b|3166|-20129|-40209|2801
+Lago da Vaca|b|303|86|-51042|2891
+Lago Azul|b|4762|-29669|-51190|5547
+Lagoão|b|4329|-28963|-49497|4515
+Lagoinha|b|3223|-22284|-42544|3057
+Lagoa Azul|b|5219|-15636|-55998|1950
+Lagoa|b|3211|-22388|-41843|2499
+Residencial Lagoa|b|2315|-19935|-44210|2091
+Lagoa do Sapo|b|3209|-22648|-43665|3181
+Lagoinha|b|946|-3896|-38440|3263
+Lagoa|b|4064|-25501|-50666|3497
+Lagoa do Banana|b|934|-3639|-38751|1548
+Lagoa Azul|b|303|17|-51168|1380
+Lagoa Grande|b|2804|-18601|-46519|1940
+Lagoa Azul|b|2630|-18978|-49487|2260
+Lagoa do Toco|b|1045|-4923|-37973|2435
+Lagoa Santa|b|2558|-18838|-41977|1541
+Lagoa da Prata|b|817|-2966|-41786|1763
+Alto da Lagoa|b|4064|-25487|-50669|2120
+Lagoinha|b|958|-4149|-40745|2342
+Conjunto Lagoa|b|2309|-19868|-43998|541
+Lagoa do Meio|b|3139|-19374|-40063|1327
+Lagoa Nova|b|1628|-7834|-35774|1680
+Lagoinha|b|2804|-18579|-46522|1140
+Lagoinha|b|3888|-23518|-45197|1312
+Centro Lagoa|b|5058|-29985|-50140|1505
+Lagoa de Dentro|b|1293|-7200|-35956|725
+Lagoa Funda|b|3125|-20652|-40502|972
+Lagoinha do Norte|b|4398|-27392|-48425|571
+Lago Azul|b|3181|-22467|-43852|1005
+Morro da Lagoa|b|3173|-20497|-40365|518
+Cidade dos Lagos|b|4046|-25345|-51470|705
+Jardim do Lago|b|3393|-21136|-48988|451
+Lago Novo|b|86|-8754|-67374|346
+Parque do Lago|b|5229|-9957|-54897|313
+Lago Verde|b|934|-3760|-38673|64
+Jardim do Lago|b|3060|-18608|-48697|116
+Lago Norte|r|5569|-15717|-47883
+Lago Sul|r|5569|-15841|-47870
+Lago do Limão|d|101|-3184|-60343
+Lago Preto|d|85|-3211|-57948
+Lago Azul|p|2281|-18387|-48295
+Vila do Lago|p|259|-1388|-48148
+Lago|p|1916|-8886|-40917
+Jardim do Lago|n|3824|-23242|-45841
+Lago das Cutias|p|548|-4523|-45137
+Recanto do Lago|n|3823|-20720|-49334
+Lago do Papagaio|q|303|787|-50652
+Lago Bonito|p|658|-2314|-45491
+Núcleo Lago Negro|n|3700|-22742|-47702
+Lago Sul|n|3334|-22393|-49070
+Comunidade Lago Preto|p|85|-3210|-57948
+Lago Grande|p|141|-891|-61922
+Lago das Roseiras|n|2490|-20247|-44770
+Lago Limpo|p|550|-4055|-44889
+Lago Novo|p|309|1381|-50682
+Lago Atibaia|n|3314|-23097|-46636
+Chácara Lago Azul|n|3611|-22320|-46890
+Comunidade Lago do Anamã|p|76|-3509|-61579
+Lago do Cana|i|102|-3172|-58924
+Lago do Serpa|q|102|-3097|-58482
+Lago de Serpa|q|102|-3108|-58456
+Lago Grande|p|5300|-9996|-50297
+Lago do Sol|n|2626|-20139|-44526
+Recanto do Lago|n|2626|-20127|-44524
+Lago Azul|n|3370|-23385|-46922
+Lago Grande|p|634|-4956|-44561
+Recanto do Lago|n|3587|-23332|-46615
+Lago de dentro|p|481|-4653|-44762
+Lago Varre Vento|q|234|-1507|-56144
+Lago do Ajudante|q|234|-1442|-56377
+Lago do Ajudante 2|q|234|-1447|-56376
+Lago Flexal|q|234|-1511|-56259
+Lago do Moura|q|234|-1431|-56475
+Lago São Domingos|p|371|-5719|-47501
+Comunidade Lago do Santo|i|114|-3767|-57228
+do Lago do Uruapiara|i|99|-6299|-61918
+Lago Branco|i|490|-4832|-46103
+Lago Grande|q|232|-1916|-55516
+Lago Dourado - Ranchos Geraldo Lemos|n|5516|-18690|-50342
+Lago do Recurso|i|108|-7485|-64897
+Lago do Acara|i|80|-3865|-59587
+Lago do Cuia|i|80|-3494|-59211
+Lago do Iguapenu|i|80|-3547|-59179
+Lago do Iguapenuzinho 2|i|80|-3469|-59138
+Lago do Pauru|i|80|-3661|-59679
+Lago do Soares|i|80|-3476|-58966
+do Lago Itauba|i|80|-3670|-59739
+do Lago do Iauaçu|i|80|-3394|-59181
+do Lago do Mastro 1|i|80|-3373|-59130
+do Lago do Mastro 2|i|80|-3383|-59136
+do Lago do Mastro 3|i|80|-3383|-59138
+do Lago do Mastro 5|i|80|-3387|-59138
+do Lago do Mastro 6|i|80|-3390|-59139
+do Lago do Mastro 7|i|80|-3395|-59140
+do Lago do Mastro 8|i|80|-3398|-59142
+do Lago do Soares|i|80|-3474|-58964
+Comunidade Lago do Limão / Lago do Barata|i|80|-3700|-59188
+Lago dos Paturis|n|3680|-22248|-48780
+Lago Serra da Mesa / Ranchos Rio Vai e Vem / Córrego Criminoso|n|5560|-14161|-48882
+Lago Serra da Mesa / Ranchos Rio da Mula|n|5560|-14280|-48984
+Lago Novo|i|70|-10635|-70081
+Lago das Garças|n|3645|-21592|-49252
+Lago São João|i|95|-6701|-70001
+do Lago do Arari|i|87|-4764|-59993
+Lago do Cabeçudo|i|91|-3833|-59833
+do Lago Castanho 1|i|91|-3740|-60432
+Lago Grande|i|124|-3111|-67993
+Lago Grande 2|i|124|-3109|-68005
+Lago do Caruará|i|124|-3062|-68075
+Lago Azul|i|5207|-12830|-52827
+Lago do Caioé|i|116|-3884|-58712
+Lago do Junco|i|210|-6310|-57787
+Lago do Angico|q|2056|-11473|-41808
+Lago Verde|i|146|4564|-60798
+Lago da Onça|q|654|-4606|-44657
+Lago do Suuma|i|84|-3824|-61297
+Lago Grande|q|591|-4419|-44220
+Lago Grande|i|132|-2434|-67451
+Lago do Mato|q|643|-2925|-44905
+Lago do Coco|q|565|-3725|-44563
+Lago de Corumbá IV|n|5324|-16273|-48451
+Lago de Corumbá IV Condomínio Vista Bela|n|5324|-16211|-48468
+Lago de Corumbá IV Serra do Ouro|n|5324|-16250|-48443
+Lago das Pedras|i|81|-1638|-61684
+Lago das Pombas / Nova Esperança|i|81|-1878|-62536
+Lago do Anauini|i|81|-789|-63264
+Lago do Barro|i|81|-1472|-61617
+Lago Grande|i|81|-1155|-62550
+Lago Inhanra|i|81|-474|-63639
+Condomínio Lago Azul e Condomínio Recanto Shangri-lá|n|3359|-21107|-50160
+Jardim do Lago|n|3359|-21098|-50121
+Residencial Lago Azul|n|3359|-21104|-50163
+Lago|q|463|-1601|-45142
+Condomínio Lago Azul|n|3443|-23398|-49576
+Lago de Alvarães|i|74|-3200|-64822
+Lago Tambaqui|i|79|-4395|-70981
+Lago do Caxias|i|79|-4442|-71347
+Lago Jaraqui|i|110|-3448|-60426
+Lago do Barrigudo|i|110|-4099|-60991
+Lago Oeste (Chapadinha)|o|5569|-15603|-47769
+Condomínio Lago do Sol|n|2545|-20281|-49155
+Condomínio Lago Verde|l|3067|-19075|-47934
+Lago dos Cisnes|n|2529|-18799|-44961
+Lago do Salvador|q|555|-4620|-44488
+Recanto Lago Dourado|n|3463|-21504|-49692
+Lago Preto|i|106|-2798|-65843
+Lago do Sapateiro|q|534|-2095|-44658
+Lago Lindo|i|60|-9307|-71914
+Lago Novo|i|53|-10636|-70075
+Lago Novo|i|68|-9238|-70284
+Condomínio Lago Azul|n|3769|-21348|-49478
+Condomínio Lago Azul|n|5421|-18653|-50185
+Lago Dourado|n|4000|-25567|-53133
+Lago Azul/Nova Reforma|a|1740|-9351|-35674
+Lago Azul/Nova Reforma 2|a|1740|-9353|-35680
+Lago Bonito|q|5268|-12293|-50969
+Lago Azul|a|504|-2431|-46225
+Chácaras do Lago|o|3077|-21499|-45538
+Lago da Onça|o|469|-4241|-44533
+Loteamento Lago Azul|o|3657|-23057|-49890
+Comunidade do Lago Mirini|o|131|-3446|-64519
+Comunidade Lago de Coari|o|93|-4127|-63463
+Lago dos Peixes|l|628|-2964|-44823
+Condomínio Lago da Barra|o|3547|-22667|-46965
+Chácaras do Lago|o|3058|-21496|-45537
+Lago São Domingos|o|3790|-23318|-46330
+Comunidade Lago Juruti Miri I|o|212|-2287|-56203
+Comunidade Lago Juruti Miri II|o|212|-2266|-56187
+Comunidade Lago juruti Miri III|o|212|-2254|-56192
+Comunidade do Lago do Soares|o|80|-3477|-58970
+Lago do Pauru 2|o|80|-3646|-59677
+Chácaras Lago Serra da Mesa 01|o|5560|-14520|-49053
+Chácaras Lago Serra da Mesa 02|o|5560|-14542|-49019
+Povoado Lago Verde|o|637|-3957|-44591
+Lago do Castanhal|o|147|-826|-61833
+Lago Água Boa|o|147|-800|-61821
+Lago Grande|o|95|-7169|-70818
+Comunidade Lago Grande Ipiranga|o|82|-2776|-56980
+Lago do Mato|o|658|-1936|-45216
+Fazenda do Lago Azul|o|3828|-23869|-48093
+Comunidade do lago do purupuru 1|o|91|-3382|-59734
+Comunidade Lago Serrado|o|90|-4738|-66737
+Chácaras do Lago|o|2433|-20024|-48197
+Comunidade do Lago do Anta|o|116|-3616|-58301
+Comunidade do Lago do Samaúma|o|116|-3730|-58901
+Lago Azul|o|588|-2826|-45294
+Bairro do Lago|o|3897|-21161|-50921
+Lago dos Torres|o|594|-3821|-45128
+Lago do Boi|o|2216|-11428|-39032
+Comunidade do Lago do Jari|o|130|-5264|-62632
+Comunidade do Lago do Macuna|o|130|-5476|-64064
+Lago Verde|o|721|-5373|-41458
+Lago|o|572|-2920|-43646
+Lago do Sigismundo|o|517|-4880|-45007
+Lago do Boi|o|636|-4283|-44702
+Lago do Boi I|o|636|-4290|-44698
+Lago do Baiano|o|596|-4720|-44913
+Lago do Curimataú|o|1268|-6661|-35528
+Lago do Maraã Lado Direito|o|113|-2073|-65881
+Condomínio Lago Azul|o|3974|-25626|-51934
+Lago do Urso|o|3686|-24158|-47263
+Lago da União|o|438|-5647|-47707
+Lago d'Água|o|1964|-11475|-42490
+Condomínio Lago Azul|o|4196|-22811|-51144
+Lago do Pote|o|549|-4602|-45028
+Lago Verde|o|415|-5532|-47786
+Sítio do Lago|o|2346|-16102|-47312
+Lago Azul|o|2958|-19892|-49775
+Lago Dourado|o|3872|-23290|-49246

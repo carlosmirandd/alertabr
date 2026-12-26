@@ -1,0 +1,399 @@
+Rudge Ramos|b|3811|-23659|-46568|40309
+Rubem Berta|b|4931|-30014|-51097|27930
+Vila Ruy Barbosa / Jardim Cruzeiro|b|2162|-12932|-38499|15351
+Nova Rússia|b|4186|-25084|-50179|15801
+Rua Nova|b|1957|-12251|-38977|12197
+Alto da Rua XV|b|4005|-25427|-49251|8102
+Parque Rui Barbosa|b|3191|-21785|-41331|4779
+Rui Pinto Bandeira|b|3112|-20840|-41184|3558
+Rubina|b|1539|-7880|-34908|4177
+Rui Sanglard|b|3223|-22252|-42519|3124
+Rubem Braga|b|3112|-20828|-41121|2559
+Rurópolis Centro|b|1543|-8518|-35124|2703
+Rui Barbosa|b|4864|-29677|-51462|2509
+Vila Rubim|b|3174|-20320|-40347|1210
+Vila Rural|b|1539|-7813|-34927|1664
+Rústico|b|3266|-22522|-44113|1087
+Rui Barbosa|b|5267|-14453|-54048|2355
+Rubelândia|b|564|-5530|-43206|2028
+Rui Ramos|b|5079|-29773|-57068|1261
+Vila Rute|b|4164|-25514|-48532|965
+Rui Ramos|b|4611|-29766|-55784|829
+Rui Barbosa|b|4626|-29381|-51967|1015
+Rui Barbosa|b|129|-4229|-69933|595
+Parque da Rua do Porto|b|3700|-22723|-47656|227
+Ruschel|b|4427|-26992|-53541|759
+Rui Barbosa|b|5135|-23792|-54282|663
+Russinha e Residencial Russinha IAPEP|b|830|-4303|-41776|351
+Rua do Fogo|b|3252|-22807|-42117|281
+Rubens Arrais Maia|b|1004|-7250|-39156|388
+Rutzen|b|4630|-29335|-53083|407
+Rudiador|b|684|-7876|-45224|323
+Rubião Júnior|d|3352|-22891|-48496
+Ruralminas|d|3069|-16617|-46580
+Ruilândia|d|3607|-20922|-49535
+Rua Nova|d|2220|-11054|-38925
+Rua Nova|d|1268|-6720|-35540
+Núcleo Rural Casa Grande|p|5569|-15952|-48086
+Núcleo Rural Boa Esperança|p|5569|-15835|-48253
+Núcleo Rural Cariru|p|5569|-15909|-47518
+Núcleo Rural Lago Oeste|p|5569|-15600|-47963
+Núcleo Rural Lamarão|p|5569|-15968|-47500
+Núcleo Rural Rajadinha|p|5569|-15747|-47663
+Núcleo Rural Rajadinha III|p|5569|-15727|-47655
+Núcleo Rural Sarandi|p|5569|-15581|-47744
+Núcleo Rural São José|p|5569|-15704|-47372
+Loteamento Rural Horto das Oliveiras|p|5090|-30337|-51004
+Rua Nova|p|508|-4870|-44347
+Vila Rural Gralha Azul|p|4032|-26084|-53197
+Russinhas|p|1535|-8153|-35459
+Vila Rural Amanhecer|p|3987|-23893|-52639
+Ruilândia|p|1953|-10584|-39128
+Vila Rural|p|4130|-25318|-54063
+Rua Joaquim de Oliveira Silva (Freitas)|n|3824|-23111|-45932
+Rufino|p|1852|-11321|-39028
+Rua da Palha|p|1852|-11223|-38984
+Vila Rural Canarinho|p|4010|-25733|-53097
+Vila Rural Verdes Campos|p|4010|-25787|-53036
+Rumo Novo|p|2243|-10626|-42617
+Rubião|p|3214|-22884|-44011
+Rua do Escritório|p|2064|-13016|-42559
+Bairro dos Rubins|p|3847|-22665|-46545
+Vila Rural Ivainópolis|p|4074|-24247|-51616
+Comunidade Novo Rumo|p|121|-1589|-60152
+Rua Nova|p|1739|-9474|-37469
+Vila Rural Corte de Ouro|p|4057|-25169|-50638
+Vila Rural Verdes Campos|p|4264|-25442|-54234
+Rua da Palha|p|2004|-14351|-39183
+Vila Rural Chave de Ouro|p|4154|-24188|-50897
+Rua Nova|p|1717|-9679|-37409
+São Rufo|p|563|-3155|-44936
+Rumo|p|580|-2710|-44944
+Rumo de Cima|p|580|-2700|-44948
+Ruinha de São Cristóvão|p|2011|-14682|-39413
+Rua Nova|p|180|-2027|-46262
+Rumo|p|628|-2945|-44925
+Vila Rural Antonio Cunha|p|4287|-24206|-54044
+Vila Rural São José|p|4287|-24200|-54010
+Vila Rural Teolândia|p|3979|-23415|-49648
+Rui Barbosa|p|525|-5029|-44026
+Ruinha dos Três Braços|p|1925|-14564|-39553
+Vila Rural Santo Tomazela|p|4062|-24048|-53770
+Vila Rural do Avencal|p|4061|-24997|-50605
+Rua Santa Verônica|p|3781|-23491|-45892
+Vila Rural Ouro Verde|p|4162|-23259|-52613
+Vila Rural Boa Vista|p|4006|-23990|-50503
+Vila Rural Alto Espigão|n|4290|-24600|-53778
+Rua Nova|p|1731|-9341|-36610
+Vila Rural Agostinho Teixeira|p|4279|-23752|-51123
+Vila Rural II|p|4279|-23760|-51059
+Vila Rural Progresso|p|3942|-26216|-53639
+Rua Sete de Setembro|n|3896|-22980|-46949
+Rua do Campo|p|1688|-9140|-35288
+Rumo|p|2172|-12029|-38847
+Ruinha|p|2248|-19116|-42540
+Rua Bragança|n|3753|-23695|-46369
+Vila Rural Francisco Tozzi|p|3992|-23570|-50578
+Condomínio Rural|n|239|-3008|-47410
+Rua Califórnia|n|1543|-8383|-35043
+Rurópolis|n|1543|-8413|-35071
+Vila Rural Pedro Kloster Júnior|n|3972|-24013|-52411
+Vila Rural 1|n|4166|-22972|-52571
+Vila Rural 2|n|4166|-23078|-52665
+Vila Rural Nova Vida|n|4166|-23052|-52436
+Vila Rural Santa Mônica|n|4166|-23015|-52639
+Vila Rural São João|n|4166|-23038|-52442
+Vila Rural Santa Teresinha|p|4040|-22946|-52749
+Vila Rural das Orquídeas|p|4270|-23929|-50569
+Rua 10|p|700|-4546|-42092
+Rumo dos Amaral 2|q|593|-2772|-45257
+Rumo dos Abreus|q|593|-2640|-45134
+Rumo dos Amaral|q|593|-2777|-45220
+Rua Nova|q|3087|-20778|-42881
+Vila Rural Água Branca|p|4077|-23713|-50040
+Condomínio da Rua Dourado|n|3572|-21546|-49663
+Vila Rural Serraria Queimada|p|4042|-23489|-50022
+Rua Teotonio Ferreira|i|125|-111|-67084
+Núcleo Rural Santos Dumont|l|5569|-15667|-47626
+Núcleo Rural Sussuaruna|l|5569|-15946|-47419
+Núcleo Rural Coperbrás|u|5569|-15760|-47548
+Ruivo|n|3692|-23691|-47409
+Rumo|q|621|-2845|-45038
+Vila Rural Recanto do Sol|p|4090|-23448|-50258
+Rua José Carlos Pace|n|3761|-23745|-46361
+Rua das Samambaias|n|3761|-23746|-46366
+Vila Rural de Cupira|q|1609|-8776|-39717
+Vila Rural de Inhanhum|q|1609|-8772|-39696
+Vila Rural Lerroville II|a|4102|-23688|-51084
+Rubanam|i|83|-6280|-70630
+Rubiacea|i|460|-5491|-46661
+Rua Kaya|i|59|-9049|-71444
+Rua dos Alemão|n|4555|-27293|-48832
+Vila Rural|n|4108|-23261|-52015
+Vila Rural Gregório Rank|n|4182|-24780|-51679
+Vila Rural Josefa Boschen|n|4182|-24727|-52045
+Vila Rural Rio XV|n|4182|-24621|-51871
+Vila Rural Tarcilo Ferreira Messias|n|4182|-24736|-51787
+Rua dos Negros|q|1762|-9641|-37931
+Rural Village|n|2662|-19960|-44374
+Rufino Francisco|q|5480|-14480|-48459
+Rumo|q|513|-1827|-44751
+Rumo 2|q|513|-1748|-44886
+da Rua 357|q|4546|-27696|-48787
+da Rua Jacob Knabben|q|4546|-27693|-48781
+da Rua Princesa Leopoldina|q|4546|-27722|-48811
+Vila Rural Sol Nascente|p|4043|-23309|-52764
+Condomínio Rural Magnatas Clube de Lazer e Preservação Ecológica|n|4110|-25754|-49296
+Rumo|q|652|-4328|-44060
+Vila Rural Esperança|n|4143|-23155|-52186
+Rua de Palha|q|2076|-14228|-39095
+Rua do Jorro|q|1931|-11791|-37621
+Rua Humberto Cardoso|n|1785|-10801|-37130
+Rubinho|q|2726|-17450|-42232
+Russinha|i|821|-8257|-41210
+Rua da Granja|q|453|-2399|-44411
+Rua da União|q|453|-2394|-44410
+Rua do Fogo|q|1894|-13493|-39045
+Rua Nova Arariba|n|3603|-24319|-47560
+Vila Rural Nova Jerusalém|n|4285|-23762|-52474
+Rua Gomes|n|3667|-23374|-45668
+Rua do Jorro|q|1924|-11107|-38519
+Rua da Mata|q|1984|-11548|-41982
+Loteamento Ruschel|n|4438|-27133|-53707
+Rua de Palha|q|2028|-14985|-40023
+Condomínio Santa Ruth|n|4276|-23060|-50991
+Condomínio Rural Vivendas da Serra|o|5569|-15668|-47802
+Núcleo Rural Boqueirão A|o|5569|-15785|-47758
+Núcleo Rural Boqueirão B|o|5569|-15786|-47750
+Núcleo Rural Capão Comprido (EC S. Bartolomeu)|o|5569|-15910|-47742
+Núcleo Rural Capão Seco|o|5569|-15958|-47544
+Núcleo Rural Capão da Erva|o|5569|-15736|-47721
+Núcleo Rural Córrego Urubu - Lago Norte|o|5569|-15708|-47851
+Núcleo Rural Córrego do Arrozal|o|5569|-15638|-47727
+Núcleo Rural Córrego do Meio|o|5569|-15686|-47709
+Núcleo Rural Fazenda Larga|o|5569|-15548|-47456
+Núcleo Rural Guilhada|o|5569|-15948|-47744
+Núcleo Rural Monjolo|o|5569|-15933|-48085
+Núcleo Rural Morumbi|o|5569|-15529|-47636
+Núcleo Rural Nova Betânia - Jardim Botânico|o|5569|-15962|-47800
+Núcleo Rural Pipiripau - Fazenda Paraná|o|5569|-15504|-47500
+Núcleo Rural Pipiripau II|o|5569|-15535|-47512
+Núcleo Rural Ponte Alta|o|5569|-16042|-48103
+Núcleo Rural Rio Preto e Cooperativa Agrícola Rio Preto|o|5569|-15764|-47492
+Núcleo Rural do Cerqueira|o|5569|-15766|-47754
+Rua Sirilo Marin / Núcleo Rural Córrego do Arrozal|o|5569|-15645|-47727
+Rua Sivinal - NR Córrego do Arrozal|o|5569|-15642|-47717
+Rua Vó Anita / Núcleo Rural Córrego do Arrozal|o|5569|-15642|-47728
+Rumo|q|569|-2025|-44758
+Rural Barreirinho|q|2652|-16764|-41172
+Rua do Juazeiro|q|1866|-11763|-41915
+Rumo|n|2005|-13214|-41070
+Vila Rural das Rosas|n|3935|-23380|-50862
+Vila Rural João Torrenho Roldan|n|4233|-23005|-51876
+Russinha|q|600|-3218|-44046
+Vila Rural Alexandre Barão|l|4102|-23516|-51066
+Vila Rural Esperança (Irerê)|l|4102|-23530|-51174
+Vila Rural da Luz de Guairacá|l|4102|-23600|-50991
+Vila Rural das Orquídeas de Guaravera|l|4102|-23586|-51198
+Ruahipe|i|143|2625|-63173
+Ruahipe 2|i|143|2635|-63179
+Vila Rural Monte Alto|n|4163|-22895|-52153
+Rumo I|q|2172|-12032|-38852
+Vila Rural Gralha Azul|n|4250|-23343|-52466
+Vila Rural de Itambé|n|4069|-23690|-51999
+Vila Rural Nova Olímpia|n|4148|-23482|-53104
+Vila Rural Ifzaak Rabin|n|4054|-23245|-51842
+Vila Rural Bela Vista|n|3921|-23101|-52797
+Condomínio Rural Esplanada de Viamão|l|5090|-30188|-50912
+Condomínio Rural Laredo|l|5090|-30189|-50941
+Vila Rural Angelim Avanci|n|4195|-23291|-52203
+Vila Rural Silvio Faccin|n|4195|-23259|-52154
+Vila Rural José Venâncio Sobrinho|n|4137|-23124|-51693
+Residencial Rubinéia|n|3766|-20181|-50989
+Vila Rural|n|4138|-22937|-51813
+Vila Rural Wilson Volpato I|n|4138|-22901|-51804
+Vila Rural Wilson Volpato II|n|4138|-22904|-51802
+Vila Rural Novos Caminhos|a|4158|-26431|-52025
+Rufinópolis|n|3084|-19741|-48381
+Rua Floresta|l|3175|-22902|-44346
+Condomínio Rural Tasso Jereissati|a|999|-7392|-38695
+Vila Rural Antônio Picoli|n|4155|-23386|-52167
+Vila Rural Ernesto Sgorlon|n|4183|-23252|-51593
+Vila Rural Manoel Citrica Espinosa|n|4183|-23227|-51598
+Rumo à Independência|a|2168|-11330|-39779
+Vila Rural Raio de Luz|a|3936|-24459|-53594
+Vila Rural Antônio Tomazini|n|4028|-23067|-51935
+Vila Rural|n|3958|-22762|-51711
+Condomínio Rural Hollywood|o|2743|-16798|-43749
+Vila Rural Água Viva|l|4032|-25988|-53017
+Rua dos Nogueiras|o|934|-3700|-38749
+Vila Rural Senhor Bom Jesus|a|3930|-24112|-49896
+Vila Rural União|a|3930|-24006|-49836
+Vila Rural Lagoão|a|3986|-25823|-52589
+Vila Rural Novo Horizonte|a|4302|-23856|-49818
+Vila Rural Sol Nascente|a|4302|-23815|-49779
+Rua Grande|o|2490|-20124|-44977
+Vila Rural Três Pinheiros|a|4112|-25994|-52217
+Núcleo Rural Diamante|a|1877|-11959|-41277
+Condomínio Rural e Clube Naútico Toledo|l|4114|-24507|-54318
+Vila Rural Santa Clara|l|4114|-24520|-54082
+Rumo Novo|a|2181|-13710|-43868
+Rua Piauí|l|613|-3981|-45663
+Vila Rural|o|4046|-25208|-51557
+Vila Rural Novo Texas|l|4078|-23194|-49974
+Vila Rural Ventania|a|4303|-24223|-50207
+Vila Rural Júlio Oliveira Cardoso|o|3929|-23464|-51375
+Vila Rural Dom Pedro Urkia|o|4298|-23534|-53455
+Vila Rural São Carlos|o|4298|-23770|-53178
+Vila Rural Tukugiro Fujihara|o|4298|-23591|-53389
+Vila Rural Unidos|l|4096|-25401|-52446
+Vila Rural Nova Esperança|a|4291|-23643|-50020
+Rua Nova Taboca|o|469|-4116|-44700
+Vila Rural Candeias|l|4036|-24162|-53032
+Russinho|l|904|-4504|-38694
+Rua Doze - Vargem Alegre|o|3181|-22487|-43899
+Condomínio Rural - Lajeado Bonito|l|4154|-24156|-50785
+Rural Minas|o|3069|-16713|-46512
+Condomínio Rural Lagoas da Serra|o|2389|-19764|-42097
+Condomínio Rural Recanto das Águas|o|2389|-19759|-42098
+Rumo|o|506|-4087|-43452
+Vila Rural Nossa Terra|o|3987|-23632|-52573
+Vila Rural da Paz|o|4222|-23186|-51437
+Vila Rural Alberto Carraro|a|3997|-26229|-52010
+Vila Rural Povo Irmão|a|4083|-23800|-50095
+Vila Rural Julio Detoni|l|3917|-23832|-53828
+Rua Preta 1|o|1588|-8310|-36620
+Rua Preta 2|o|1588|-8306|-36621
+Vila Rural Ismael Pinto Siqueira|l|4019|-23911|-51361
+Rua Vai Quem Quer|o|3187|-22595|-42882
+Vila Rural Estrela do Norte|l|4286|-22726|-52592
+Vila Rural Três Morrinhos|l|4286|-22755|-52631
+Rufo|o|1860|-10632|-42934
+Vila Rural Pinheirinho|o|4197|-25182|-51006
+Vila Rural Barreirinha|a|3993|-23635|-50131
+Rua da Urtiga|o|1795|-10258|-37524
+Russia|o|2064|-13270|-42690
+Rua da Palha|o|2168|-11142|-39461
+Russinha|o|465|-2978|-41892
+Vila Rural|l|3920|-22712|-51293
+Vila Rural Nova Morada|l|3941|-24042|-51961
+Vila Rural Lanças|o|4080|-24471|-49598
+Vila Rural Caminho dos Lagos|l|4256|-25733|-52925
+Assentamento Rua Nova|l|1690|-9996|-36046
+Vila Rural|l|4058|-25560|-51129
+Vila Rural|o|2336|-16370|-44665
+Rufinadas|o|3828|-23969|-47910
+Rua Nova|o|785|-3140|-41378
+Ruinha|o|1898|-14073|-39321
+Rumo|o|467|-3570|-44812
+Vila Rural|o|4179|-25660|-51666
+Vila Rural de Vera Cruz do Oeste|l|4304|-25044|-53878
+Vila Rural Gralha Azul|l|4294|-23872|-52908
+Vila Rural Sol Nascente|l|4294|-23953|-52843
+Rua Viviane|o|3498|-24676|-47461
+Rusilha|o|1584|-8074|-35448
+Vila Rural Flor d`Oeste|o|4036|-24213|-53132
+Vila Rural Boa Esperança|l|3912|-23320|-50316
+Vila Rural Santa Helena Velha|o|4234|-24933|-54368
+Vila Rural Sub Sede|o|4234|-24791|-54287
+Rua dos Oliveiras|o|2043|-11273|-41685
+Vila Rural São Francisco|o|4297|-24502|-52962
+Rumo Perdido|o|2242|-13585|-39788
+Vila Rural Menino Jesus|l|4075|-23396|-53402
+Vila Rural Xetás|l|4075|-23348|-53408
+Rua Ebenezer|o|2514|-20688|-41850
+Vila Rural Vista Alegre|l|4249|-22709|-51775
+Vila Rural Odilon Rodrigues Leite|o|4277|-23589|-49784
+Vila Rural Sagrada Família|o|4100|-22927|-53113
+Vila Rural Vai Quem Quer|o|4100|-22909|-53240
+Vila Rural Raios de Sol|o|4180|-24533|-49967
+Vila Rural José Fernandes Jardim|l|4310|-23725|-53548
+Vila Rural Santa Casturina|o|4288|-24609|-50676
+Vila Rural Alphaville|o|3924|-22996|-50267
+Vila Rural Recanto Feliz|o|3924|-22941|-50274
+Rua Waldemar Werner|o|4420|-26806|-48882
+Vila Rural O Sol Nasce para Todos|l|4204|-23843|-52162
+Rua das Flores|o|3630|-23173|-46434
+Rua dos Machados|o|2400|-20571|-44703
+Rua Sumidouro|o|3603|-24202|-47484
+Vila Rural|o|3995|-24813|-53253
+Ruinha|o|2223|-14290|-39338
+Rua Nova|o|525|-5257|-44297
+Rua da Estação|o|1594|-8874|-36081
+Fazenda Rural Zebu|o|505|-3348|-46878
+Rua Nova|o|1782|-10535|-36917
+Rua do Osso|o|1789|-10726|-37087
+Vila Rural Porta do Céu|l|4198|-24246|-53098
+Vila Rural II Sebastião Coelho do Carmo|l|4098|-24062|-51650
+Ruinha|o|1976|-14947|-40023
+Rua da Palha|o|2041|-13205|-39546
+Vila Rural Alvorada|o|4107|-24298|-52589
+Vila Rural Itio Kondo 1|o|4147|-22781|-52924
+Vila Rural Itio Kondo 2|o|4147|-22793|-52926
+Vila Rural Itio Kondo 3|o|4147|-22798|-52926
+Condomínio Rural da Maity|o|495|-6145|-47330
+Rua do Capão|o|627|-6446|-42875
+Condomínio Rural La Plata|o|2964|-20038|-44838
+Vila Rural Aris Machado|o|4085|-24199|-51667
+Vila Rural João Alfredo Peixoto de Alencar|o|4135|-24059|-53054
+Vila Rural|o|4251|-23658|-50827
+Vila Rural 3 Placas|o|4065|-24418|-52136
+Vila Rural Padre João Sega|l|4004|-24005|-51431
+Vila Rural Dito Segatto|o|4254|-24041|-51872
+Assentamento Rural Unidos com Deus Venceremos|o|2817|-15645|-44453
+Vila Rural Morro Alto|o|4034|-26403|-51319
+Vila Rural Joaquim G. de Souza|o|3941|-24028|-52138
+Vila Rural Maria Gonçalves Virginio|o|3941|-23984|-51975
+Rua Rui Barbosa|o|1341|-7378|-35230
+Vila Rural Luiz Beleze|o|3964|-23688|-51510
+Vila Rural João Corsini|o|4011|-23346|-53327
+Rua dos Crentes|o|487|-4505|-45776
+Vila Rural Nova Esperança|o|4053|-23383|-53554
+Vila Rural Primavera|o|4053|-23377|-53623
+Vila Rural Nossa Senhora Aparecida|o|4236|-23134|-53251
+Rumo 1|o|2172|-12033|-38851
+Rua do Fogo|o|1855|-13118|-39110
+Vila Rural Santa Cruz|o|4232|-22994|-53302
+Vila Rural Bem-te-vi|o|4031|-24073|-53897
+Rural Marisa|o|4266|-23780|-51950
+Vila Rural Vida Feliz|o|4266|-23817|-51807
+Vila Rural Terra da Mãe de Deus|o|4295|-24731|-53534
+Vila Rural Primavera|o|4304|-24974|-53979
+Vila Rural|o|4305|-25908|-53025
+Fazenda Rua de Augusto|o|1904|-11897|-39221
+Vila Rural Cruzeirinho|o|4029|-24318|-53357
+Vila Rural Renascer|l|4247|-23504|-50641
+Vila Rural Nova Jerusalém|o|4172|-23912|-53404
+Comunidade Rural da Várzea|o|2566|-21327|-42944
+Vila Rural Quatro Marcos|o|4118|-22695|-53013
+Vila Rural|o|4156|-24836|-53911
+Vila Rural|o|3927|-25953|-50210
+Sítio Rua da Palha|o|1302|-6887|-37584
+Vila Rural|o|4037|-25044|-52044
+Vila Rural José Ferreira de Oliveira|o|4310|-23723|-53580
+Vila Rural Elias Abraão|o|4082|-24127|-52755
+Vila Rural|o|4169|-26183|-50974
+Vila Rural|o|4095|-24883|-52425
+Vila Rural Areia Branca|o|4228|-23617|-49685
+Vila Rural Verde Vida|o|4274|-25374|-54046
+Vila Rural|o|4007|-22674|-52848
+Vila Rural Gralha Azul|o|4044|-22993|-51645
+Vila Rural|o|4009|-24999|-54122
+Vila Rural Sol Nascente|o|4149|-23600|-50744
+Assentamento Rural Paraterra Fazenda Cultivar|o|2314|-15598|-41765
+Vila Rural Vila Feliz|o|4184|-23141|-52949
+Vila Rural Palmeiras|o|4260|-24824|-54089
+Vila Rural Cândido José Melinski|o|4098|-24078|-51646
+Vila Rural Guilherme dos Santos|o|3957|-24163|-53531
+Condomínio Rural Residencial da Paz|o|4097|-22906|-50654
+Vila Rural Nossa Senhora Aparecida|o|4072|-22725|-52876
+Vila Rural Nossa Senhora do Rocio|o|4072|-22771|-52900
+Vila Rural Recanto Verde|o|3925|-23205|-51954
+Vila Rural Ribeirão Grande|o|4230|-23277|-50436
+Rua Nova|o|2482|-21110|-43513
+Vila Rural Godoy Moreira|o|4035|-24098|-51893
+Vila Rural Nossa Terra|o|3943|-23130|-50193
+Loteamento Rua Pedro de Oliveira|o|3391|-21280|-47159
+Vila Rural Esperança|o|4246|-22745|-52350
+Vila Rural Modelo|o|4262|-23393|-52632
+Vila Rural 21 de Dezembro|o|4015|-23731|-53834

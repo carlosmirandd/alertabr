@@ -1,0 +1,462 @@
+Poço|b|1696|-9661|-35721|19504
+Poço|b|1596|-8036|-34923|5542
+Poção|b|5219|-15606|-56088|3330
+Poço Rico|b|2663|-21766|-43336|2953
+Recanto do Poço|b|1283|-7020|-34841|3814
+Poço Fundo|b|4358|-27118|-48905|2426
+Poço Fundo|b|3252|-22860|-42107|2284
+Poço Grande|b|4406|-26918|-48902|2268
+Poço|b|1283|-7020|-34833|1970
+Poço Redondo|b|1045|-4927|-37949|1112
+Poço Negro|b|3990|-25259|-49191|688
+Poço Três|b|4629|-30076|-51738|1816
+Poço Rico|b|4486|-27504|-50125|1598
+Poço Um|b|4385|-28640|-49437|508
+Vila Poço Verde|b|1544|-7650|-40139|998
+Poço 5|b|4663|-30118|-51954|899
+Poço Comprido|b|967|-6375|-39282|445
+Poço Verde|b|3187|-22467|-42653|264
+Poço Imperial|b|916|-3012|-41140|420
+Poço Escuro|b|1060|-4954|-40544|276
+Poço da Pedra|b|915|-7179|-38773|127
+Poço|b|3499|-23774|-45236|5
+Poço Fundo|d|1607|-7957|-36346
+Poço|d|921|-7586|-38869
+Poço Fundo|d|4907|-29654|-50909
+Poço da Pedra|d|920|-4849|-39751
+Poço Comprido|d|899|-3252|-39795
+Poços|d|2147|-9589|-42520
+Poço Doce|d|1023|-3441|-39112
+Poço de Fora|d|1944|-9613|-39794
+Poço das Pedras|d|923|-6987|-40354
+Poço Grande|d|990|-6478|-39699
+Poço do Boi|d|1587|-8514|-37019
+Poção de Afrânio|d|1467|-8690|-41295
+Poço Comprido|d|1516|-9040|-36398
+Poço da Onça|d|1003|-3621|-39889
+Poço Verde|d|1010|-3928|-40812
+Poço Comprido|d|1608|-8106|-40555
+Poço|d|1846|-12299|-39197
+Poço Central|d|1856|-14355|-39617
+Pocinho|d|3941|-24091|-51945
+Poço Preto|d|4433|-26286|-50883
+Poções de Paineiras|d|2786|-18877|-45411
+Poço da Cruz 4|p|1590|-9216|-40328
+Poço Verde|p|2239|-15154|-41018
+Poço Verde|p|934|-3846|-38781
+Poção|p|2044|-9753|-40170
+Poço da Pedra|p|1652|-9665|-36616
+Sítio Poção|p|1652|-9703|-36586
+Poço de Pedra|p|1205|-5802|-35439
+Poço da Cerca|p|1622|-8206|-38523
+Poção da Juçara|p|612|-3852|-45526
+Poço de Pedra|p|1916|-9046|-41033
+Poço Verde|p|1485|-8213|-35721
+Poções|p|1943|-12692|-39105
+Poço|p|2153|-10740|-38607
+Poço da Clara|p|1824|-10909|-38153
+Poço Redondo|p|2220|-11063|-38896
+Poção|p|2220|-10981|-38933
+Poço Grande|p|1852|-11253|-39105
+Poço|p|2086|-10548|-39340
+Poço Grande|p|2194|-12448|-41784
+Poção II|p|713|-4798|-42191
+Poço Comprido|p|1636|-7479|-35424
+Poço Novo 1|p|1470|-9126|-36991
+Poço Dantas|p|1566|-8637|-36282
+Poço Cercado|p|1073|-6901|-39399
+Pocinhos|p|1908|-10548|-39769
+Poço de Isauro|p|1084|-5628|-37818
+Poço|p|1681|-9837|-36822
+Poço do Bode|p|1618|-7844|-38765
+Poço Cercado|p|1025|-6089|-40662
+Poço verde|p|1743|-9911|-36613
+Poço do Baixão|p|1899|-9429|-43418
+Poço do Angico|q|1590|-8921|-40312
+Poço do Pau|p|1584|-7948|-35546
+Pocinhos 1|p|1629|-7576|-37541
+Poço da Cruz|p|1537|-8511|-37713
+Poço do Boi|p|1537|-8421|-37606
+Poços dos Amaros|p|689|-4106|-41997
+Poção|p|200|-1894|-47112
+Poço do Vieira|p|2221|-10080|-39552
+Poço Comprido 1|p|1568|-7482|-35428
+Poções|p|2971|-15902|-44017
+Poço Verde|p|1678|-9912|-36616
+Pocinho|p|1678|-9830|-36660
+Poço da Gameleira|p|2110|-11541|-38365
+Sítio Poço Branco|p|1703|-8936|-37822
+Poços|p|4443|-28702|-49122
+Poços|p|2111|-12027|-43034
+Poço Dantas|p|3061|-17276|-42884
+Pocinho|p|4420|-26907|-48863
+Poço Comprido|p|1760|-10710|-37516
+Poço Verde|p|581|-6385|-43911
+Poço do Boi|p|1521|-8515|-40637
+Poço|p|583|-6197|-43924
+Poço do Juá|p|2199|-12833|-43938
+Poço do Cosmo|p|1536|-9128|-36837
+Poção|p|631|-5155|-43981
+Pocinhos|p|2191|-11530|-38583
+Poço Bonito|p|2213|-11843|-40770
+Sítio Poços de Cima|p|1457|-7258|-37215
+Poço Escuro|p|892|-4189|-38637
+Poço do Quilombo|p|2233|-11523|-40027
+Poço|p|2225|-11406|-42085
+Poção Comprido|p|485|-4422|-45022
+Poço Terreiro|p|1788|-10635|-37323
+Poço da Cacimba|p|1713|-9514|-37146
+Poção|p|1670|-9695|-36581
+Poço Verde|p|526|-5080|-44200
+Poços|p|1755|-11272|-37563
+Poção|p|701|-4143|-41879
+Poço do Boi|p|1665|-10029|-36747
+Poço da Lagoa|p|1665|-10009|-36734
+Poço Comprido|n|1607|-7956|-36319
+Pocinhas|p|4293|-24997|-49084
+Poço de Pedras|q|506|-3859|-43232
+Poço do Marco|p|1658|-9797|-37180
+Sítio Poço Comprido|p|1282|-7419|-36340
+Poço dos Bois|p|1766|-10289|-36910
+Poços|n|1900|-10498|-40398
+Poço da Pedra|q|1900|-10203|-40761
+Poço Velho|i|533|-5348|-46207
+Poço Fundo|q|234|-1234|-56198
+Poço da Pedra|i|1602|-8327|-38912
+Poço da Pedra 2|i|1602|-8334|-38919
+Pocinho|p|671|-7158|-40821
+Poço Comprido|p|1712|-10051|-36755
+Pocinhos|n|921|-7480|-39022
+Poço Grande|n|3880|-22968|-45636
+Poçãozinho|p|1761|-10171|-37031
+Poço Doce|q|1613|-8513|-36396
+Poço Doce 2|q|1613|-8510|-36389
+Poço|q|2060|-13913|-41893
+Pocinhos|n|4388|-27317|-50514
+Poção|q|193|-1648|-50214
+do Poção|q|233|-2765|-49797
+Bairro Pocinho|n|3828|-23859|-48163
+Poção Santo Antônio|q|2117|-12832|-43275
+Lagoa do Poço|n|1121|-6297|-35223
+Poço 4|i|1541|-8656|-37892
+Poço Verde|i|1541|-8779|-37717
+Poço Dantas|q|1541|-8921|-37831
+Poços|n|904|-4414|-38700
+Poço D'antas|q|1631|-8996|-37853
+Poças|n|1931|-11803|-37542
+Poço de Sal|q|1717|-9709|-37328
+Poções|q|1717|-9734|-37259
+Poções|q|2540|-16211|-43417
+Pocinhos|q|2540|-16184|-43448
+Poções 2|q|2540|-16204|-43429
+Poço do Boi|n|1678|-9901|-36652
+Poço de Colônia|q|3032|-18465|-43544
+Poço Salgado|q|861|-8360|-42258
+Sítio Poço Dantas|q|1703|-8922|-37826
+Poções|q|2738|-15226|-43199
+Poções|q|1885|-10664|-43576
+Poças|q|2100|-10854|-39447
+Poços do Lunga|q|1747|-9563|-36570
+Poço do Boi|i|1482|-8656|-38995
+Poço dos Cavalos|i|1006|-4888|-39994
+Poção|i|45|-12337|-62826
+Poça|q|3546|-24603|-48125
+Poços|n|1518|-8097|-35674
+Poço|i|1965|-9344|-38471
+Fazenda Poço Claro|o|5569|-15992|-47512
+Pocinhos do Rio Verde|n|2355|-21936|-46423
+Poço|q|2073|-10811|-44117
+Poça|q|3430|-24611|-48130
+Poco do Mato Pankará|i|1507|-8356|-38673
+Poço D'antas|q|1851|-12228|-38112
+Poços do Lunga|q|1670|-9568|-36571
+Poço da Areia|i|1718|-9199|-38113
+Poção|q|603|-3494|-44008
+Poção|q|2920|-19453|-43116
+Poções|q|2420|-17040|-42589
+Poço do Novilho|q|1490|-9000|-36593
+Poço do Cachorro|q|742|-8763|-41759
+Poço do Serrote|a|1622|-8004|-38384
+Poço D'antas|q|314|-11621|-47290
+Poço Grande|q|3913|-24691|-48643
+Poço D'antas|q|2900|-16312|-42101
+Poções|q|2413|-15256|-43179
+Poção|o|882|-5208|-42696
+Poço D'antas|q|866|-9268|-42642
+Poço dos Cavalos 1|q|1545|-8783|-38738
+Poço dos Cavalos 2|q|1545|-8783|-38728
+Poções|q|1715|-9717|-37271
+Poço do Angico|q|1379|-7436|-38073
+Poço Salgado|q|771|-8444|-42392
+Poção|a|2198|-10188|-42040
+Poço Novo|a|793|-4409|-42615
+Poço Novo|o|2743|-16473|-43781
+Poço da Cruz 2|o|1590|-9212|-40324
+Poço da Cruz 3|o|1590|-9209|-40337
+Poço do Canto|o|1590|-9012|-40405
+Poço Grande|a|1584|-8036|-35472
+Poço Longe|a|2160|-12086|-40570
+Poço Dantas|o|1509|-8063|-36059
+Poço Velho|o|1509|-8123|-36046
+Poço Novo|a|1089|-5230|-37704
+Poço do Tabosa|o|934|-3605|-38798
+Poço do Tabosa I|o|934|-3608|-38799
+Poço do Tabosa II|o|934|-3609|-38798
+Povoado Pocinho|o|4186|-25072|-49840
+Sítio Poções|o|989|-7173|-39271
+Sítio Poções I|o|989|-7172|-39270
+Sítio Poções II|o|989|-7174|-39269
+Lagoa do Poção|o|1652|-9700|-36615
+Poço da pedra 2|o|1652|-9660|-36621
+Sítio Poço de Baixo|o|1652|-9843|-36614
+Sítio Poção 2|o|1652|-9693|-36597
+Poço da Onça|a|1939|-11765|-44091
+Poção|o|3139|-19487|-40178
+Poço Fundo|o|653|-5264|-42841
+Poço Dantas|o|2039|-13734|-40049
+Poção|o|501|-4599|-42889
+Poço Verde|o|978|-3450|-39606
+Poço Verde I|o|978|-3449|-39612
+Poço Verde II|o|978|-3448|-39620
+Poço Verde III|o|978|-3443|-39620
+Poço Verde IV|o|978|-3438|-39625
+Poço Verde V|o|978|-3443|-39634
+Poço Verde VI|o|978|-3449|-39637
+Poço Verde VII|o|978|-3451|-39638
+Poções|o|5410|-15486|-47178
+Poço Sagrado - Barro|o|1620|-8042|-35158
+Sítio Poço Comprido|o|1377|-6961|-37264
+Poço da Lama 1|o|1607|-7954|-36310
+Poço da Lama 2|o|1607|-7947|-36300
+Poço Frio 1|o|1622|-7981|-38184
+Poço Frio 2|o|1622|-7969|-38209
+Poço do Negro|o|1622|-8338|-38426
+Poço de Areia|o|1064|-3830|-41069
+Poço de Areia I|o|1064|-3839|-41054
+Poço de Areia II|o|1064|-3836|-41049
+Poço da Pedra|o|1041|-5393|-39217
+Poço da Serra|o|1041|-5244|-39150
+Poço da Serra I|o|1041|-5242|-39169
+Poções|o|506|-3466|-43406
+Poço de Pedras|a|1658|-9724|-37223
+Poço dos Cavalos|l|1597|-8021|-35899
+Poça d'Água|l|3061|-17407|-42592
+Poço|o|924|-4402|-39333
+Poço da Areia|o|1900|-10390|-41012
+Poço dos Borges|o|1900|-10576|-40527
+Poço Verde|o|1045|-4892|-37909
+Poço Verde I|o|1045|-4903|-37918
+Poço Verde II|o|1045|-4898|-37914
+Poço Verde III|o|1045|-4912|-37923
+Poço de Onça|o|1045|-4978|-37916
+Poço de Onça II|o|1045|-4979|-37923
+Poço de Onça III|o|1045|-4975|-37923
+Poço da Onça|o|1716|-9455|-36566
+Fazenda Poço da Cruz|o|1578|-8074|-40112
+Poço dos porcos|l|979|-4576|-38951
+Sítio Poços|o|1289|-6877|-38491
+Sítio Poços 1|o|1289|-6887|-38492
+Poço da Pedra|o|1007|-5255|-38563
+Poço da Pedra II|o|1007|-5250|-38564
+Poço da Serra|o|1007|-5154|-38564
+Poço da Serra I|o|1007|-5149|-38558
+Poço da Serra II|o|1007|-5165|-38576
+Poção|o|1485|-8269|-35850
+Poções de Baixo|o|1953|-10599|-39009
+Poções de Cima|o|1953|-10588|-39014
+Poço da Pedra|o|966|-6399|-38993
+Poço da Pedra II|o|966|-6401|-38997
+Poço da Pedra III|o|966|-6406|-39004
+Poço Comprido|o|512|-3919|-44018
+Poço d'Água|o|1994|-12324|-39471
+Poço Verde|o|3058|-21467|-45506
+Fazenda Poço das Varas|o|2153|-10718|-38401
+Poço das Varas|o|2153|-10712|-38408
+Poço Escuro|o|2177|-12513|-39303
+Poços das Ovelhas 1|o|1494|-8605|-37009
+Poços das Ovelhas 2|o|1494|-8594|-36997
+Pocinha|o|3822|-21611|-46981
+Poção|o|3149|-18821|-40572
+Poço Comprido|o|1492|-7965|-36316
+Poço da Lama|o|1492|-7953|-36301
+Poço Comprido|o|1613|-8419|-36474
+Assentamento Poço dos Negros|o|673|-4920|-42358
+Poço do Capim|o|1852|-11252|-39061
+Poções|o|2321|-17185|-43812
+Poço Salgado|o|2086|-10497|-39220
+Poção|a|1918|-12247|-44683
+Sítio Poço da Pedra|o|1735|-9404|-37183
+Poço Domingo|o|599|-5365|-44512
+Poço Dantas|o|894|-6240|-39542
+Poço Dantas|o|1821|-10779|-37922
+Poço Verde|o|1795|-10135|-37383
+Poço Novo 2|o|1470|-9135|-36990
+Sítio Poco|o|971|-4276|-40795
+Poço das Pedras|o|1023|-3505|-38969
+Poço II|o|872|-9052|-42834
+Sítio Poço dos Paus|o|1073|-6850|-39220
+Pocinho|o|4220|-25224|-49263
+Poço Agrícola|o|1029|-3774|-39286
+Poço Agrícola I|o|1029|-3773|-39293
+Poço Agrícola II|o|1029|-3774|-39289
+Poço Agrícola III|o|1029|-3773|-39287
+Poço Frio|o|1029|-3758|-39267
+Poço Frio I|o|1029|-3763|-39273
+Poço Frio II|o|1029|-3760|-39274
+Poço Frio III|o|1029|-3765|-39273
+Poço da Pedra|o|1005|-5723|-39876
+Poção|o|302|-784|-51943
+Sítio Poços|o|1944|-8792|-39659
+Poço Dantas|o|2178|-13053|-44681
+Poço Grande|o|4159|-25564|-50184
+Poços|o|919|-2996|-40213
+Poços I|o|919|-3009|-40202
+Poço Verde|o|1762|-9561|-37951
+Fazenda Poções|o|793|-4145|-42795
+Poço Cercado I|o|1025|-6097|-40648
+Poço Doce|o|943|-2870|-40316
+Poço Doce I|o|943|-2904|-40296
+Poço Doce II|o|943|-2894|-40308
+Poço Doce III|o|943|-2902|-40298
+Poço Doce IV|o|943|-2907|-40294
+Poço Salgado|o|1048|-3360|-40300
+Sítio Poço|o|991|-6709|-39021
+Sítio Poço I|o|991|-6711|-39016
+Poço do Angico|o|1496|-8379|-39378
+Poço de Areia|o|1528|-8655|-38463
+Fazenda Poço|o|2515|-14885|-42835
+Poço Verde|o|488|-3935|-42878
+Poço Grande|o|1532|-8015|-35456
+Poço Preto|o|1804|-9985|-37665
+Poço do Boi|o|1592|-8178|-35377
+Pocinhos|o|1629|-7573|-37547
+Poções|o|622|-3377|-42533
+Sítio Poço|o|928|-7107|-39183
+Poção|o|689|-4116|-42001
+Fazenda Poço da Pedra|o|2144|-10807|-39128
+Poço Dantas|o|2144|-10826|-39217
+Poço da Pedra|o|2144|-10796|-39124
+Poço da Cachoeira|o|1633|-7836|-36022
+Pocinhos|o|948|-3907|-40182
+Poço Comprido|o|1695|-9770|-36471
+Sítio Poção|o|1695|-9711|-36434
+Poço|o|2232|-11335|-39445
+Poço Comprido 2|o|1568|-7489|-35440
+Poça da Volta|o|1717|-9709|-37343
+Poço Grande|o|1717|-9725|-37345
+Poço d'Anta|o|2133|-14552|-40543
+Poço do Boi 2|o|1587|-8520|-36990
+Poço Claro I|o|4435|-26303|-49871
+Poço Claro II|o|4435|-26265|-49849
+Poço Fundo|o|3251|-22166|-42891
+Pocinhos|o|909|-6819|-39870
+Pocinhos I|o|909|-6816|-39869
+Poço|o|2216|-11513|-38890
+Pocinhos|o|1042|-5075|-38039
+Pocinhos I|o|1042|-5076|-38041
+Poço da Onça|o|1042|-5005|-37928
+Fazenda Poço da Pedra|o|981|-4698|-39619
+Poços|o|1710|-9489|-37276
+Poços Preto|o|1473|-8484|-36023
+Fazenda Poções|o|2124|-12935|-41841
+Poço d'Anta|o|586|-4642|-45256
+Poço Grande|o|1527|-7825|-37839
+Poço da Volta|o|1753|-10233|-37044
+Fazenda Poções|o|2722|-16331|-41439
+Poço d'Anta|o|1885|-10595|-43624
+Poço de Pedra|o|1885|-10248|-43460
+Fazenda Poços|o|1926|-14337|-44567
+Poço dos Cavalos|l|1500|-8075|-38061
+Poço Cumprido|o|2184|-10924|-41566
+Poço do Fumo|o|1583|-8179|-39732
+Poço da Pedra|o|1058|-5792|-39117
+Poço|o|1958|-10750|-40098
+Poço d'Água|o|1958|-10699|-40198
+Poço Verde do Xavier|o|581|-6391|-43892
+Poço Verde|o|1250|-6901|-38395
+Fazenda Poço da Piranha|o|1828|-8601|-39285
+Poço da Tábua|o|979|-4560|-38897
+Poço Redondo|o|1063|-3822|-39529
+Poço Danta|o|675|-6200|-42797
+Poço Danta|o|596|-4686|-44985
+Pocinho de Cima|o|3467|-24164|-48562
+Poço Grande|o|3562|-24246|-47623
+Sítio Poço da Pedra|o|1040|-6246|-39173
+Sítio Poço da Pedra I|o|1040|-6248|-39174
+Sítio Poço da Pedra III|o|1040|-6256|-39173
+Sítio Poço de Pedra II|o|1040|-6248|-39178
+Pocinho|o|2025|-12843|-39711
+Poções|o|1793|-10484|-36600
+Poços 2|o|1518|-8087|-35662
+Poções|o|2228|-14604|-42643
+Poço Grande|o|1871|-11657|-38792
+Pocalpa 2|o|67|-7853|-72736
+Poço Verde|o|546|-5004|-44631
+Poços de Baixo|o|1457|-7240|-37203
+Poços de Cima|o|1457|-7261|-37219
+Poço Comprido|o|2126|-14334|-42621
+Poço d'Água|o|2073|-10659|-44107
+Poço do Pato|o|2073|-10666|-44085
+Poço Novo|o|1942|-12171|-44197
+Poço Frio dos Souza|o|4175|-26118|-49450
+Poço da Pedra|o|2050|-14176|-42225
+Poço do Pedro|o|2382|-16137|-43655
+Poço Grande|o|1863|-11914|-42047
+Poço Escuro I|o|892|-4192|-38642
+Poço Escuro II|o|892|-4248|-38688
+Poço Dantas|o|1605|-8390|-40210
+Poções|o|2529|-18725|-44941
+Poço Bonito|o|528|-5291|-44224
+Fazenda Poço do Canto|o|1577|-8418|-39660
+Poços|o|2092|-12139|-41406
+Poço da Gia|o|1841|-12874|-41262
+Poço da Onça|o|2241|-11733|-44105
+Poção|o|2894|-18192|-42966
+Poço do Mato|o|2208|-12624|-44114
+Poção|o|485|-4426|-45014
+Poço|o|2351|-19318|-44471
+Poço|o|1879|-13335|-42627
+Poço Dantas|o|590|-2581|-44941
+Poções|o|590|-2591|-44863
+Poço do Touro|o|1713|-9523|-37137
+Poço da Abelha|o|1670|-9581|-36614
+Poço Verde|o|551|-5931|-43561
+Poços dos Cavalos de Cima|o|1591|-8211|-36685
+Poco do Coelho|o|1475|-8912|-36290
+Poçãozinho|o|2817|-15496|-44234
+Poço Vermelho|o|1026|-4165|-39261
+Poção das Cruz|o|549|-4620|-45006
+Poço Dantas|o|2071|-14432|-41797
+Poço de Pau|o|1366|-7028|-35502
+Poço de Pedra|o|1366|-7029|-35496
+Poço de Pedra 2|o|1366|-7023|-35504
+Poço Verde|o|1404|-6492|-37678
+Poço Verde 2|o|1404|-6486|-37682
+Poço|o|835|-9514|-44612
+Poço Salgado|o|1711|-9338|-37816
+Poço de Pedra|o|779|-4470|-42577
+Poços da Água|o|779|-4393|-42528
+Poço do João|o|1315|-7340|-37117
+Poço da Lagoa 2|o|1665|-10009|-36739
+Poços|o|1061|-6711|-39803
+Poços 1|o|1061|-6708|-39798
+Poção|o|2439|-15305|-44452
+Fazenda Poço do Carro|o|2065|-9121|-39065
+Poço Redondo|o|1368|-6914|-38342
+Poção|o|634|-5081|-44523
+Poço Escuro|o|1385|-6879|-35574
+Pocinhos|o|1445|-7176|-35634
+Pocinhos 1|o|1445|-7171|-35643
+Fazenda Poço Dantas|o|1986|-11678|-39146
+Sítio Poções|o|1317|-7370|-38410
+Poções|o|2649|-19294|-44002
+Sítio Poço Dantas|o|1627|-7605|-37591
+Sítio Poço Dantas - Barro Branco|o|1627|-7611|-37579
+Poço de Vaca 1|o|1601|-7940|-35616
+Poço de Vaca 2|o|1601|-7938|-35614
+Poço do Pau 1|o|1601|-7944|-35544
+Poço do Pau 2|o|1601|-7940|-35552
+Poço Grande|o|777|-9229|-43152
+Sítio Poço das Pedras|o|1424|-7399|-36424
+Bairro do Pocinho|o|3347|-24315|-49162
+Assentamento Pocinho|o|714|-7529|-43647

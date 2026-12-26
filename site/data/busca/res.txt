@@ -1,0 +1,610 @@
+Restinga|b|4931|-30147|-51145|62448
+Residencial Integração|b|3067|-18912|-48206|16135
+Parque Residencial Piracicaba|b|3700|-22676|-47706|11136
+Resgate|b|2162|-12962|-38464|5946
+Residencial Coxipó|b|5219|-15651|-56032|7256
+Parque Residencial Laranjeiras|b|3166|-20199|-40250|7254
+Residencial Centro da Serra|b|3166|-20117|-40286|6131
+Residencial Jacaraípe|b|3166|-20135|-40206|5653
+Resistência|b|3174|-20273|-40319|6811
+Ressacada|b|4436|-26931|-48675|7070
+Residencial 2000|b|3066|-19773|-47868|6361
+Parque Residencial Juazeiro|b|2044|-9495|-40465|6201
+Vila Resende|b|3700|-22709|-47657|4924
+Parque Residencial Tubarão|b|3166|-20151|-40238|4420
+Parque Residencial Vinte E Quatro De Maio|b|3352|-22933|-48444|7049
+Residencial Vista do Mestre|b|3166|-20188|-40276|4188
+Conjunto Residencial Guaiapó|b|4120|-23411|-51871|4379
+Ressacada|b|4398|-27669|-48528|3893
+Residencial Sorriso|b|2804|-18569|-46541|5712
+Parque Residencial Tuiuti|b|4120|-23402|-51894|3784
+Residencial São Carlos|b|5219|-15584|-56051|3115
+Residencial Jequitibás|b|5306|-11996|-55519|4559
+Jardim Residencial Planície|b|3191|-21722|-41300|3399
+Ressaca|b|3314|-23109|-46536|4996
+Parque Residencial Cidade Nova|b|4120|-23397|-51930|3516
+Residencial Itaparica|b|3173|-20356|-40305|2823
+Residencial Cidade Jardim|b|3393|-21170|-48964|4565
+Conjunto Residencial Ney Braga|b|4120|-23394|-51968|2826
+Residencial Santa Inês|b|5219|-15590|-56056|2386
+Residencial Gramado|b|3067|-18874|-48291|2294
+Residencial Itamaraty|b|5219|-15588|-56037|2237
+Conjunto Residencial Inocente Vila Nova Júnior|b|4120|-23453|-51963|2602
+Residencial Jardim das Oliveiras|b|21|-12728|-60136|3708
+Parque Residencial Mestre Álvaro|b|3166|-20163|-40270|2063
+Parque Residencial Quebec|b|4120|-23389|-51937|2213
+Residencial Anuar Pacha|b|3393|-21156|-48938|3295
+Residencial Lagoa|b|2315|-19935|-44210|2091
+Setor Residencial Norte|b|5306|-11851|-55501|2548
+Residencial Doutor Pedro Paschoal|b|3335|-20917|-48484|3678
+Residencial Vila Bela|b|5307|-12565|-55710|3069
+Residencial Canaã|b|2630|-18985|-49437|3166
+Residencial Barreiro|b|2804|-18545|-46535|2685
+Residencial Gramado|b|2804|-18617|-46500|2676
+Parque Residencial Aeroporto|b|4120|-23441|-51895|1911
+Conjunto Residencial João de Barro Champagnat|b|4120|-23399|-51886|1838
+Residencial Souza Lima|b|3335|-20924|-48463|3318
+Residencial Agudo Romão 2|b|3393|-21144|-49001|2648
+Restinga|b|4463|-26122|-49828|3403
+Setor Residencial Sul|b|5306|-11861|-55504|2024
+Conjunto Residencial Hermann Moraes de Barros|b|4120|-23381|-51941|1558
+Residencial Nadime Derze|b|2630|-18985|-49428|2537
+Residencial Taquaril|b|2315|-19929|-44205|1532
+Residencial Antônia Santaella|b|3335|-20948|-48455|2725
+Conjunto Residencial Branca de Jesus Camargo Vieira|b|4120|-23402|-51896|1473
+Residencial Centenário|b|3335|-20945|-48463|2653
+Conjunto Residencial João de Barro Itaparica|b|4120|-23395|-51889|1440
+Conjunto Residencial Léa Leal|b|4120|-23411|-51905|1426
+Residencial Del Lorenzi|b|3345|-23293|-47665|2721
+Residencial Bebedouro|b|3335|-20930|-48474|2524
+Parque Residencial Serra Negra|b|3352|-22865|-48431|1992
+Residencial São Carlos|b|3335|-20967|-48465|2456
+Residencial Esplanada|b|3393|-21125|-49016|2118
+Residencial União|b|3335|-20970|-48471|2435
+Residencial Diolfen Martani|b|3393|-21140|-48994|2079
+Residencial Veredas|b|2626|-20075|-44558|2161
+Residencial Ipê|b|5155|-23069|-54218|2723
+Conjunto Residencial Angelo Palmas|b|4120|-23456|-51941|1243
+Residencial Jardim Ypê|b|3352|-22855|-48460|1747
+Parque Residencial Patrícia|b|4120|-23413|-51900|1191
+Residencial Sol Nascente|b|5155|-23070|-54190|2435
+Conjunto Residencial João de Barro Cidade Canção|b|4120|-23463|-51909|1125
+Residencial Universitário|b|5184|-9903|-56098|2147
+Residencial Pioneiro Odwaldo Bueno Netto|b|4120|-23462|-51923|1048
+Residencial Florença|b|3759|-22366|-47528|1312
+Residencial Drummond|b|2630|-18965|-49443|1656
+Residencial Paraíso|b|3393|-21163|-48953|1559
+Residencial Aroldo Fanaia|b|5201|-16094|-57661|1667
+Residencial Village|b|5307|-12535|-55742|1479
+Residencial Astória|b|3870|-23304|-47817|1472
+Residencial Jardim Copacabana|b|2630|-18986|-49495|1529
+Jardim Residencial Indaiá|b|3789|-22451|-47547|2556
+Residencial Figueiras|b|2558|-18885|-41987|1087
+Parque Residencial Agudo Romão|b|3393|-21147|-48991|1437
+Residencial Vale do Sol|b|3335|-20915|-48496|1631
+Residencial Morro do Sol|b|2626|-20090|-44583|1465
+Conjunto Residencial Rodolpho Bernardi|b|4120|-23389|-51904|879
+Residencial Portal dos Ipês|b|2630|-18980|-49440|1410
+Residencial Pedro Maia|b|3335|-20950|-48466|1567
+Parque Residencial Esplanada|b|3345|-23273|-47677|1659
+Residencial Alvorada|b|1|-9891|-63015|1375
+Conjunto Residencial Governador Parigot de Souza|b|4120|-23417|-51886|822
+Residencial Santanense|b|2626|-20083|-44607|1339
+Conjunto Residencial Karina|b|4120|-23418|-51891|802
+Residencial Parati II|b|3335|-20927|-48486|1425
+Residencial Monjolo|b|2804|-18582|-46486|1080
+Residencial Mantovani|b|3870|-23363|-47867|1126
+Parque Residencial Nova Almeida|b|3166|-20051|-40222|662
+Residencial São Geraldo|b|2626|-20093|-44595|1212
+Residencial Saint Pastous|b|4611|-29800|-55746|1362
+Residencial Parque Brizon|b|3|-11418|-61451|1211
+Parque Residencial Santo Antônio|b|3335|-20964|-48471|1265
+Parque Residencial Colina das Estrelas|b|3870|-23369|-47796|1048
+Residencial Santa Edwiges|b|2630|-18993|-49437|1105
+Residencial Ordália Borges|b|2917|-19314|-47537|2103
+Conjunto Residencial Antônio Mariz|b|1331|-7335|-35335|1808
+Residencial Colina do Sol|b|3393|-21115|-48959|1010
+Residencial Eldorado|b|2630|-18992|-49443|1041
+Residencial Eldorado|b|4746|-30001|-51317|1416
+Residencial Rassim Dibe|b|3335|-20916|-48494|1127
+Condomínio Residencial Buritis|b|2630|-18979|-49436|1005
+Residencial Montserrat|b|2315|-19949|-44246|610
+Residencial Portal|b|5155|-23075|-54190|1237
+Residencial Alphaville|b|5307|-12533|-55739|869
+Residencial Hércules Pereira Hortal|b|3335|-20945|-48471|1022
+Residencial Pedro Monteleone|b|3393|-21161|-48993|881
+Residencial São Francisco|b|686|-4233|-42270|1187
+Residencial Pomar|b|2456|-19511|-42597|876
+Residencial Alto dos Pinheiros|b|3532|-24124|-49351|1169
+Residencial Juliatti de Carvalho|b|3393|-21117|-48941|831
+Conjunto Residencial João de Barro Porto Seguro II|b|4120|-23451|-51901|527
+Residencial Cristo Redentor|b|3182|-22534|-44165|710
+Residencial Novo Horizonte|b|2626|-20085|-44588|845
+Residencial Sebastião Moraes|b|3393|-21119|-48948|799
+Residencial Alvorada|b|3870|-23348|-47861|776
+Residencial Atlanta|b|3870|-23345|-47873|773
+Residencial Parati I|b|3335|-20920|-48494|882
+Residencial Maripa|b|5306|-11893|-55511|584
+Residencial Pedra linda|b|2456|-19479|-42626|756
+Restinga Seca|b|4451|-27761|-50316|638
+Conjunto Residencial João de Barro - Cidade Alta I|b|4120|-23469|-51908|460
+Ressaca|b|3888|-23430|-45090|761
+Residencial Santa Paula|b|3393|-21139|-49000|699
+Reserva Técnica|b|5259|-13816|-56077|803
+Residencial 13 de Maio|b|5229|-9950|-54925|1042
+Residencial Carneiro|b|11|-10861|-61902|590
+Conjunto Residencial Souza Santos|b|3352|-22896|-48438|557
+Conjunto Residencial João de Barro - Cidade Alta II|b|4120|-23468|-51909|385
+Conjunto Residencial João de Barro Porto Seguro I|b|4120|-23452|-51901|373
+Residencial Nobre|b|3115|-19546|-40633|564
+Parque Residencial Irmãos Furquim|b|3335|-20960|-48471|666
+Jardim Residencial Iporanga|b|3789|-22455|-47549|978
+Residencial Villa Di Capri|b|3352|-22860|-48458|500
+Residencial Vitória|b|3345|-23293|-47659|657
+Residencial Europark|b|3870|-23332|-47845|504
+Residencial Portinari|b|5155|-23049|-54194|677
+Conjunto Residencial Luis Félix de Almeida|b|1331|-7338|-35342|886
+Ressaca|b|3434|-23661|-46907|370
+Residencial Spazio Verdes / Chácara Capão Bonito|b|3352|-22887|-48470|446
+Residencial Isabela|b|3393|-21140|-48990|480
+Residencial Ponte Alta|b|3182|-22538|-44127|408
+Residencial Maria Luiza Peres de Faria|b|3393|-21115|-48966|462
+Parque Residencial Guedes|b|3870|-23359|-47839|432
+Residencial Brasília|b|5306|-11846|-55487|348
+Residencial Franciscano|b|3335|-20964|-48475|509
+Restinga|b|4611|-29786|-55806|509
+Residencial Flora Ville|b|3345|-23286|-47648|527
+Residencial Abdias Monteiro|b|830|-4270|-41786|508
+Conjunto Residencial Planville|b|4120|-23395|-51958|262
+Residencial Fazendinha|b|2456|-19485|-42635|420
+Residencial São Marcos|b|3870|-23377|-47791|392
+Residencial San Conrado|b|3335|-20953|-48492|461
+Reserva Indígena|b|3175|-22879|-44388|340
+Parque Residencial do Arroio Duro|b|4671|-30865|-51812|481
+Residencial Nova Jacuí|b|4962|-29087|-53225|899
+Residencial Oasis II|b|5155|-23073|-54190|506
+Residencial Nunes|b|3535|-23106|-48622|657
+Reserve Du Moulin|b|3833|-23777|-45411|386
+Restinga|b|4846|-29590|-55478|788
+Residencial Victor Gonçalves de Souza|b|2626|-20066|-44597|300
+Residencial San Remo|b|3393|-21146|-48963|266
+Conjunto Residencial Bela Vista|b|3936|-24382|-53528|393
+Residencial Eldorado|b|1|-9892|-63033|264
+Residencial Primavera|b|3393|-21135|-48990|246
+Residencial Centenário|b|5006|-28414|-54936|350
+Residencial das Mangueiras ou Simplesmente R das Mangueiras|b|5184|-9911|-56102|283
+Residencial Indaiá|b|3352|-22938|-48467|186
+Resener|b|4494|-27071|-53155|377
+Residencial Pioneiro Honorato Vecchi|b|4120|-23460|-51923|114
+Residencial Primavera|b|2630|-18981|-49486|185
+Residencial Athenas|b|5155|-23049|-54208|231
+Residencial São Francisco|b|3335|-20962|-48474|189
+Residencial Pôr do Sol|b|5250|-14723|-56313|308
+Residencial Martins|b|5072|-29085|-53846|271
+Residencial Itamarati|b|5260|-14785|-57285|266
+Reserva da Serra|b|4683|-29380|-50839|154
+Jardim Residencial Butiá|b|4786|-28024|-54358|198
+Residencial Jardins|b|2433|-19929|-48380|140
+Parque Residencial Jardins|b|3115|-19504|-40647|66
+Residencial Morumbi|b|5155|-23054|-54188|77
+Residencial Monte Verde|b|2630|-18972|-49487|57
+Residencial Ituiutaba|b|2630|-18999|-49448|28
+Residencial Progresso|b|3056|-21707|-45278|17
+Ressaca Buriti|d|4979|-28320|-54446
+Restinga Seca|d|4979|-28221|-54350
+Residência Fuck|d|4476|-26710|-50292
+Condomínio Residencial Asa Branca|n|5569|-15950|-48168
+Condomínio Residencial Imperial (INCRA 7)|n|5569|-15757|-48111
+Condomínio Residencial Nova Betânia|n|5569|-15937|-48232
+Residencial Buriti I|n|5569|-15947|-48232
+Residencial Califórnia|n|5569|-15884|-47994
+Residencial Cooperville|n|5569|-15780|-48045
+Residencial Floresta Nacional|n|5569|-15694|-48092
+Conjunto Residencial Km 09 Rodovia PA 136|p|186|-1233|-47924
+Comunidade Ressaca do Pesqueiro|p|109|-3355|-60505
+Centro de Ressocialização de Ariquemes|p|1|-9788|-63080
+Residencial Jaguari|n|3375|-22874|-46976
+Residencial Jatibela|n|3375|-22864|-47015
+Residencial Terras do Barão|n|3375|-22778|-47090
+Residencial Vinícius de Morais|n|882|-5086|-42693
+Residencial Fazenda Jequitibá|n|3848|-23574|-47519
+Residencial Jardim|n|3848|-23434|-47526
+Residencial Reserva Ipanema|n|3848|-23438|-47533
+Reserva Aruanã Floresta|n|3824|-23225|-45830
+Reserva Rudá|n|3824|-23228|-45827
+Residencial Araçá|n|3824|-23246|-45824
+Residencial Cajuru 1|n|3824|-23228|-45790
+Residencial Cajuru 3|n|3824|-23229|-45792
+Residencial Colinas|n|3824|-23224|-45792
+Residencial Colinas do Parahyba|n|3824|-23096|-45826
+Residencial Juritis/Residencial Jatobá|n|3824|-23255|-45827
+Residencial Pinheirinho dos Palmares II|n|3824|-23250|-45802
+Residencial Portal dos Pássaros|n|3824|-23224|-45850
+Residencial Solar das Pitangueiras|n|3824|-23246|-45825
+Condomínio Residencial Sun Lake|n|4102|-23360|-51208
+Residencial Reserva do Parque|n|16|-8699|-63881
+Residencial Veneza|n|3191|-21803|-41352
+Residencial Buona Vita|n|3823|-20901|-49392
+Residencial Colina Azul / Núcleo da Esperança / Santa Inês|n|3823|-20867|-49397
+Residencial Mais Viver|n|3823|-20727|-49385
+Assentamento Residencial Monte Cristo|n|138|2876|-60711
+Ressaca da Pedreira|q|303|244|-50960
+Condomínio Residencial Aruã|n|3610|-23470|-46261
+Condomínio Residencial Aruã Brisas|n|3610|-23480|-46270
+Residencial Monterey Ville|n|3610|-23417|-46230
+Condomínio Reserva Taquaral I|n|3700|-22779|-47587
+Residencial Montes Claros|n|2743|-16789|-43887
+Residencial Lagoa de Pedra / Nina Liberato|n|1509|-8271|-36034
+Residencial Luiz Bezerra Torres|n|1509|-8288|-36059
+Residencial Neuza Garcia|n|1509|-8239|-35963
+Residencial Reserva Indianópolis|n|1509|-8303|-35939
+Residencial Porto dos Sonhos|n|3452|-20539|-47332
+Restinga Grossa|p|3516|-23582|-49083
+Resplendor|p|200|-2527|-47117
+Condomínio Residencial Solar das Paineras|n|2880|-19717|-44135
+Conjunto Residencial Humaitá|n|3836|-23950|-46457
+Parque Residencial Samambaia|n|3851|-23615|-46316
+Conjunto Residencial São Benedito|n|3570|-22571|-47294
+Residencial Castanheira|n|3570|-22695|-47448
+Residencial Colinas do Engenho|n|3570|-22567|-47473
+Residencial Marina Guarujá|n|3478|-23923|-46211
+Residencial Los Álamos II|n|3411|-23674|-47001
+Ressaca|n|3411|-23681|-46909
+Ressaca 2|n|3411|-23672|-46910
+Residencial Alphaville|n|3266|-22539|-44041
+Residencial Jardim Mariana|n|3266|-22518|-44051
+Resfriado|p|721|-5308|-41524
+Residencial Deputado José Zavaglia|n|3813|-22047|-47923
+Vila Resende|p|2016|-17032|-40436
+Vila Restauração|p|63|-9059|-72247
+Residencial Jequitibá|n|3544|-23344|-46065
+Residencial Vista das Araucárias|n|3544|-23327|-45926
+Parque Residencial Tancredi / Jardim Iate Clube Campinas|n|3285|-22731|-47264
+Residencial Inaê|n|3285|-22698|-47383
+Residencial Jacy|n|3285|-22697|-47382
+Residencial Tainá|n|3285|-22699|-47384
+Residencial Serra Dourada|n|3593|-22257|-49985
+Conjunto Residencial Agreste|n|1652|-9691|-36695
+Conjunto Residencial Mundo Novo|n|1652|-9710|-36753
+Residencial das Flores|n|3524|-23548|-46971
+Restinga|q|3186|-22737|-42047
+Condomínio Residencial Ecoville Prudente|n|3731|-22149|-51433
+Residencial Alta Vista|n|3731|-22070|-51373
+Residencial Daiane|n|3731|-22044|-51346
+Condomínio Residencial Morada Além do Horizonte|n|4910|-28303|-52347
+Condomínio Residencial Gan Éden Maricá|n|3215|-22862|-42779
+Condomínio Residencial Córrego Azul|n|3298|-21090|-50562
+Reserva Aquarius / Residencial Laranjeiras|n|3298|-21179|-50420
+Residencial Aimoré|n|3298|-21158|-50489
+Residencial Alphaville Araçatuba|n|3298|-21244|-50408
+Residencial Ankara|n|3298|-21169|-50479
+Residencial Barcelona|n|3298|-21170|-50427
+Residencial Costa Azul|n|3298|-21066|-50372
+Residencial Paquerê|n|3298|-21161|-50482
+Residencial Sunset Village|n|3353|-22947|-46594
+Residencial Terras de Santa Cruz|n|3353|-22958|-46609
+Reserva Pataxó da Jaqueira|i|2137|-16371|-39037
+Residencial Aurora das Mansões|n|5546|-16791|-49122
+Parque Residencial Kurumin|n|3539|-23414|-47307
+Parque Residencial Quinta das Laranjeiras|n|3539|-23399|-47324
+Residencial Altos de Itu|n|3539|-23385|-47301
+Residencial Sete Quedas e Chácaras Sete Quedas|n|3539|-23218|-47344
+Residencial Chico Narrina|n|151|-1733|-48839
+Reserva Nova Atibaia|n|3314|-23135|-46601
+Residencial Jerônimo de Camargo|n|3314|-23139|-46602
+Residencial Portofino Atibaia|n|3314|-23077|-46562
+Residencial Gênesis I|n|3795|-23447|-46865
+Residencial Scenic Alphaville|n|3795|-23448|-46891
+Residencial Valville|n|3795|-23443|-46885
+Residencial Delfim Verde|n|3521|-23734|-46847
+Ressaca|n|3521|-23685|-46892
+Bairro da Ressaca|p|3837|-23659|-47694
+Conjunto Residencial Professor Milton Severino|n|3304|-22336|-47353
+Residencial Morada do Sol / Chácaras Granja São Francisco|n|3304|-22333|-47356
+Residencial Vida Nova Araras|n|3304|-22327|-47340
+Residencial Antônio Pereira Barros|n|174|-1054|-46723
+Residencial Vita Verdi|n|3896|-22977|-46970
+Residencial Ecopark|n|3870|-23279|-47823
+Residencial Vida Nova Tatuí|n|3870|-23391|-47839
+Condomínio Resort|n|4181|-25438|-49037
+Condomínio Residencial|n|3534|-23007|-46875
+Condomínio Residencial Sete Lagos|n|3534|-22953|-46842
+Reserva Santa Rosa|n|3534|-23034|-46833
+Residencial Ecologie|n|3534|-22942|-46707
+Residencial Itaembú|n|3534|-22960|-46761
+Residencial Paradiso|n|3534|-22933|-46816
+Ressaca|p|2130|-15003|-41610
+Residencial Jacarandá|n|3340|-21314|-50372
+Residencial Jequitibá|n|3340|-21314|-50367
+Residencial Panorâmico|n|5410|-14775|-47349
+Residencial Villa Franca|n|3677|-22789|-47111
+Residencial Manacapuru|n|109|-3252|-60650
+Residencial Valle do Açaí|n|450|-4933|-47440
+Residencial Jenipapo|n|1784|-10887|-37518
+Residencial Cruzeiro|n|1607|-7940|-36186
+Residencial Esmeralda Park|n|3313|-22644|-50467
+Parque Residencial Alvorada / Vila Menino Jesus / Vila Paraíba|n|3363|-23072|-45713
+Parque Residencial Eldorado|n|3363|-23080|-45718
+Residencial Jequitibá|n|3363|-23065|-45715
+Conjunto Residencial Mantiqueira|n|3587|-23371|-46573
+Parque Residencial Igapó|n|3587|-23378|-46621
+Parque Residencial Sossego|n|3587|-23362|-46569
+Residencial Belópolis|n|3587|-23364|-46614
+Residencial Socimar|n|3587|-23316|-46594
+Residencial Floresta|n|3612|-22474|-46950
+Residencial Raquel de Queiroz|n|1039|-4963|-39058
+Residencial Santa Fé|n|4548|-26250|-49332
+Residencial Louzinho Monteiro|n|826|-7059|-41474
+Residencial Nossa Senhora Aparecida|n|826|-7096|-41468
+Residencial Vila Bela|n|1483|-8338|-36384
+Restinga|p|1658|-9813|-37297
+Residencial Campo de Toscana|n|3903|-23042|-46955
+Residencial Recanto das Canjaranas|n|3903|-23020|-46951
+Residencial Águas Claras|n|2196|-10489|-40162
+Residencial Antilhas|n|3492|-23632|-47349
+Residencial Ibiúna|n|3492|-23644|-47225
+Residencial Lagoa Verde de Ibiúna|n|3492|-23650|-47259
+Residencial Park 2|n|3492|-23631|-47226
+Residencial Raposo Tavares|n|3492|-23646|-47180
+Ressaca|n|3492|-23672|-47298
+Condomínio Residencial Pousada das Garças|n|3572|-21532|-49655
+Residencial Himalaia|n|3572|-21704|-49754
+Residencial Santana|n|3572|-21645|-49728
+Residencial Ventura|n|3572|-21694|-49778
+Condomínio Reserva do Vale|n|3415|-22575|-44980
+Residencial Jardim dos Metalúrgicos|n|3415|-22573|-44987
+Parque dos Resedas|n|3540|-23159|-47091
+Reserva Mont Serrat|n|3540|-23130|-47079
+Reserva Tocantins|n|3540|-23085|-47035
+Residencial Fazenda da Grama|n|3540|-23060|-47081
+Residencial Green Park|n|3540|-23195|-47099
+Residencial Loteamento da Prata|n|3540|-23064|-47068
+Residencial Montes Claros|n|3540|-23187|-47075
+Residencial Paineiras|n|3540|-23167|-47027
+Residencial Parque das Videiras|n|3540|-23185|-47024
+Residencial Pecan|n|3540|-23187|-47041
+Residencial Pollyana|n|3540|-23193|-47067
+Residencial Rio das Pedras|n|3540|-23136|-47078
+Residencial Roma|n|3540|-23178|-47021
+Residencial S. J. do Rib (Caf VII) / P dos Cafezais|n|3540|-23175|-47107
+Residencial Vila Aparecida I e II|n|3540|-23114|-47124
+Nova Ressureição|i|129|-3793|-69432
+Nova Ressurreição|i|129|-3796|-69432
+Residencial São Jorge / Bairro dos Pinheiros|n|3525|-22459|-46825
+Restinga de Cima|p|2895|-20928|-44356
+Residencial Maria Zeneide|n|101|-3179|-60139
+Residencial Nova Manaus|n|101|-3207|-60143
+Reserva da Fazenda|n|3435|-23826|-46796
+Residencial Monterrey|n|3622|-22919|-47256
+Residencial Parque do Café I|n|3622|-22925|-47259
+Residencial Parque do Café II|n|3622|-22924|-47262
+Residencial Carmen do Prado Leite|n|1770|-11292|-37449
+Residencial Cidade Jardim|n|1770|-11237|-37461
+Residencial Ecoville|n|1770|-11247|-37455
+Residencial Recanto Verde|n|1770|-11238|-37410
+Resende|i|1588|-8343|-36890
+Conjunto Residencial Dom Manuel Palmeira da Rocha|n|1588|-8382|-36728
+Residencial Green Ville I|n|3345|-23308|-47635
+Residencial Green Ville II|n|3345|-23301|-47640
+Residencial Solaris|n|3345|-23345|-47672
+Residencial Vida Nova 2|n|3345|-23253|-47673
+Residencial Vida Nova 3|n|3345|-23252|-47672
+Residencial Sol Nascente II|n|231|-4234|-49927
+Loteamento Reserva da Barra|n|3547|-22665|-46952
+Residencial Ana Helena|n|3547|-22660|-46944
+Residencial Riviera Ibitinguense|n|3491|-21875|-48896
+Residencial Milton Amorim|n|541|-3370|-44355
+Residencial Monte Castelo|n|3409|-22626|-47179
+Residencial Guadalajara|n|1585|-7946|-35111
+Residencial Laura Bandeira de Melo|n|1585|-7923|-35155
+Condomínio Residencial West Country Residence|n|1573|-8102|-35168
+Residencial Jardim Europa|n|10|-10471|-62467
+Residencial Jardim Primavera|n|10|-10462|-62450
+Reserva Santa Isabel|n|3575|-23083|-46936
+Residencial Domingo Juvenil|n|291|-864|-48100
+Residencial San Diego|n|3900|-23638|-47028
+Residencial Sítio Maravilha|n|3586|-23438|-47228
+Residencial Jardim de Liz|n|673|-5042|-42496
+Residencial Bethânia|n|2930|-19422|-42534
+Condomínio Residentiel YY Été Et Hiver e Condomínio Villa Real|n|3377|-22707|-45574
+Condomínio Residencial Laranjeiras|n|3227|-23338|-44670
+Residencial Timbaubinha|n|1636|-7499|-35327
+Residencial Aroeiras|n|3426|-21477|-51505
+Residencial Sol Nascente|n|3426|-21503|-51550
+Residencial Sol Nascente II|n|3426|-21501|-51548
+Restinga|q|4094|-25721|-49678
+Residencial Nossa Senhora Santana|n|1821|-10729|-37800
+Residencial Vale das Rosas|n|287|-6768|-51190
+Residencial Pérolas de Itabaianinha|n|1779|-11283|-37805
+Residencial Analy|n|5105|-23079|-55239
+Residencial Recanto do Bosque|n|3847|-22548|-46537
+Residencial Morada do Sol|n|3730|-21729|-52042
+Residencial Por do Sol|q|608|-2929|-44259
+Conjunto Residencial Colinas do Arizona|n|1681|-9896|-36822
+Residencial Santa Julia|n|3788|-20274|-50947
+Residencial Caueira II|n|1781|-11234|-37242
+Residencial Vale dos Vinhedos|n|4780|-29210|-51556
+Condomínio Residencial Riviera Garden|n|4108|-23369|-52080
+Condomínio Residencial Ana Carolina|n|3412|-21316|-47743
+Residencial Alto da Boa vista|n|3412|-21332|-47717
+Residencial Fazenda Santa Maria|n|3412|-21275|-47756
+Condomínio Residencial Village da Serra|n|3299|-23571|-47704
+Residencial Terras do Sol Poente|n|3299|-23572|-47602
+Residencial Village Ipanema I|n|3299|-23492|-47570
+Residencial Village Ipanema II / Saint Charbel|n|3299|-23487|-47560
+Residencial Sítio das Rosas|n|3474|-23331|-46099
+Residencial Vale do Sol|n|3364|-22635|-45028
+Residencial Morada dos Pássaros|n|3760|-22803|-47586
+Parque Residencial das Posses|n|3842|-22606|-46736
+Residencial Suiza Park|n|3842|-22604|-46720
+Residencial João Cartomante|n|723|-3462|-41576
+Residencial PE Everaldo|n|723|-3465|-41577
+Restinga|i|210|-7206|-58138
+Residencial Vista Verde|n|3699|-23083|-46430
+Núcleo Residencial Usina Junqueira|n|3496|-19994|-47798
+Residencial Lazer Costa Esmeralda|n|3516|-23283|-49124
+Conjunto Residencial Raimundo Nonato Lopes|n|1708|-9257|-35993
+Condomínio Reserva do Valle|n|3230|-22570|-44052
+Residencial Lazer Porto Taquari|n|3866|-23477|-49179
+Residencial Doutor José Trindade|n|1758|-11151|-37612
+Residencial Green Ville|n|3423|-22578|-48309
+Bairro da Ressaca|n|4180|-24510|-49987
+Residencial Cidade Jardim|n|3803|-22593|-46912
+Conjunto Residencial Engenheiro José Monte Sobral|n|1785|-10789|-37159
+Residencial Park Boa Vista|n|3495|-22514|-48586
+Residencial Vila Verde|n|3702|-22013|-49453
+Residencial Colinas|n|3297|-23504|-47006
+Residencial São João|n|861|-8363|-42219
+Condomínio Residencial Eco Ville|n|3332|-21911|-50736
+Conjunto Residencial Armando Lyra|n|1738|-9034|-36040
+Residencial Delta Ville|n|3561|-21497|-51443
+Residencial Califórnia|n|3722|-22819|-45248
+Condomínio Residencial Garden Village|n|3742|-22204|-51293
+Residencial Veneza|n|3742|-22202|-51291
+Residencial II (Residencial dos Ipês)|n|3713|-22104|-50229
+Residencial Lagoa Bonita I|n|3437|-22490|-47168
+Residencial Lagoa Bonita III|n|3437|-22505|-47184
+Residencial Portal do Lago|n|3437|-22501|-47179
+Residencial Pedreiras|n|572|-2850|-44042
+Residencial Mundo Novo|n|1694|-9711|-36753
+Residencial Lage Grande|n|1808|-11123|-37656
+Residencial Volta|n|1808|-11127|-37671
+Residencial Vista Linda|n|3431|-23082|-47302
+Residencial Lago Azul|n|3359|-21104|-50163
+Residencial Praia Bella|n|3359|-21101|-50168
+Residencial San Diego|n|3359|-21056|-50117
+Residencial Ronaldo Amaral|n|1516|-9141|-36313
+Parque Residencial dos Imigrantes|n|3483|-22616|-47065
+Residencial Van Den Broek|n|3483|-22613|-47066
+Residencial Parque Flamboyant - Residencial Primavera|n|3707|-22382|-49130
+Condomínio Residencial Bella Arte|o|5569|-15988|-48076
+Residencial Taboquinha|o|5569|-15845|-47793
+Vila Residencial|n|2765|-19201|-47694
+Conjunto Residencial Otávio Gomes|n|1667|-9403|-36086
+Condomínio Reserva Rio Grande|n|2545|-20193|-49102
+Conjunto Residencial Carlos Moura|n|1719|-9457|-35561
+Residencial Salobro|n|1560|-8731|-36172
+Residencial Maranho|n|3427|-22401|-49408
+Residencial Village Serrano|n|3810|-22706|-45761
+Resfriado|q|498|-4559|-44279
+Residencial Analu|n|3853|-20982|-49038
+Residencial Guarantã / Jardim Santo Expedito|n|3343|-22170|-48512
+Loteamento Residencial Francisco de Assis Vieira Filho|n|3764|-22893|-45304
+Residencial Nova Era|n|3764|-22895|-45308
+Residencial Francisca Trindade|n|764|-7433|-41473
+Vila Residencial de Peixoto|n|2580|-20306|-47072
+Reserva do Apucaraninha|i|4279|-23762|-50913
+Residencial Jardim Vivendas|n|3632|-20702|-50042
+Reserva do Alto|n|3428|-21229|-47982
+Conjunto Residencial Raimundo Nonato Lopes|n|1660|-9254|-35996
+Residencial Bosque do Saguí|n|3413|-20456|-47423
+Residencial Beira Rio|n|3804|-20831|-50547
+Residencial Natural Vale I e II|n|3804|-20921|-50575
+Residencial Parque Jupiazinho|n|3676|-21141|-51785
+Residencial Palmas Del Rey|n|3306|-22166|-49025
+Residencial Primaveras|n|3306|-22027|-48873
+Resina|q|1759|-10470|-36423
+Residencial Jabuticabas|n|2597|-18763|-44389
+Reserva Indígenas Ka'aguy Pa'um (Varzinha)|i|4695|-29731|-50239
+Residencial Santo Antônio|n|3806|-22824|-45682
+Conjunto Residencial Maria José Correia Fontan|n|1721|-9375|-36382
+Conjunto Residencial Prefeito José Joaquim da Silva|n|1721|-9376|-36379
+Residencial Eco Park|n|3769|-21404|-49520
+Residencial Morumbi|n|3769|-21247|-49524
+Reserva Fazenda São Francisco|n|3549|-23318|-45720
+Residencial Córrego do Jacu|n|3779|-20019|-50793
+Loteamento Residencial Park Borá|n|3598|-21209|-49529
+Residencial Pinheiros do Lago|n|3275|-23570|-47843
+Residencial Chernoviz|n|2301|-21724|-46401
+Residencial Village Tietê|n|3767|-21409|-49596
+Residencial Village Tietê II|n|3767|-21410|-49595
+Residencial San Marino|n|3462|-21337|-50164
+Residencial Ouro Verde|n|3766|-20167|-50989
+Residencial Primavera I|n|3766|-20178|-51003
+Residencial Rubinéia|n|3766|-20181|-50989
+Residencial Vila Nova|n|3613|-22943|-47544
+Residencial Nova Parisi|n|3674|-20314|-50005
+Condomínio Residencial Vitória|n|3355|-21151|-50172
+Parque Residencial Vale das Águas|n|4541|-28026|-49122
+Reserva Indígena Toldo Guarani|i|4647|-27504|-52669
+Resina|o|2239|-15408|-41006
+Residencial Atlanta Park|o|3452|-20596|-47378
+Resistente|a|2242|-13620|-39548
+Residencial Canaã|o|3570|-22682|-47444
+Residencial Chácara da Barra|o|3570|-22640|-47486
+Residencial Loiolas|o|3570|-22616|-47324
+Residencial São José|o|3570|-22584|-47311
+Residencial da Laje|o|5520|-17727|-50882
+Residencial Alvimar Mourão|o|2490|-20225|-44899
+Residência|l|2040|-10179|-38282
+Residencial Laguna Castelan|o|3553|-22359|-48642
+Residencial São Bento do Jardim|o|3896|-22980|-46949
+Residencial Alto do Vale|o|3929|-23366|-51484
+Residencial Parque Monterrey|o|3929|-23426|-51481
+Residencial Cachoeirinha|o|5381|-18089|-47997
+Residencial Belarmino|o|2763|-20058|-43818
+Residencial Grand Ville|o|2802|-20727|-46550
+Ressaca|o|3056|-21595|-45331
+Residências da Agropecuária Carboni|o|4359|-26765|-51171
+Condomínio Reserva do Corumbá|o|5535|-16215|-48316
+Assentamento Residência|o|830|-4448|-41814
+Residencial São Pedro|o|3687|-21270|-50080
+Loteamento Reserva do Jaguary|o|3547|-22711|-46987
+Vila Residencial Belo Monte|u|293|-3118|-51739
+Residencial Francisco Vieira|o|1750|-9179|-36033
+Residencial Serra Verde|o|3058|-21491|-45545
+Residencial Estância Macaúbas|o|3822|-21624|-46874
+Resina|o|1852|-11289|-39023
+Condomínio Residencial Gran Royalle|o|2930|-19440|-42500
+Residencial Serra da Mesa|o|5560|-14511|-49058
+Residencial Solar das Águas|o|3847|-22612|-46504
+Residencial Recanto Ville|o|2632|-19822|-50320
+Residencial Tronqueira|o|2632|-19830|-50213
+Residencial Buena Vista|o|2352|-19785|-43626
+Condomínio Residencial Solar das Palmeiras|o|4108|-23330|-52716
+Resfriado|o|697|-9228|-44469
+Residencial Morada do Sol|o|2433|-20054|-48249
+Reservas do Bosque|o|3319|-20887|-49438
+Residencial Portal dos Nobres|o|3605|-21143|-51085
+Residencial Parque dos Ypês|o|3693|-23831|-47780
+Residencial Bela Vista|o|3699|-22983|-46347
+Residencial Santa Fé|o|3699|-23017|-46384
+Povoado Residência|o|1060|-4846|-40537
+Condomínio Residencial Real Ville|o|2397|-20293|-44715
+Residencial jardins|o|2397|-20214|-44730
+Ressaca|o|2387|-21048|-43819
+Residencial Mirante das Águas|o|3373|-21257|-47265
+Reserva dos Lagos|l|2596|-19499|-44332
+Ressaca I|o|3803|-22614|-47006
+Ressaca II|o|3803|-22628|-47004
+Residencial Ecológico Campo das Vertentes|o|2400|-20588|-44693
+Reserva Natural das Águas|o|3926|-25405|-48772
+Residencial Florais das Palmeiras|o|3359|-21057|-50111
+Reserva|o|525|-5174|-44160
+Resfriado|o|2407|-20528|-47041
+Resistência Camponesa|o|738|-5338|-42743
+Residencial Vila das Tulipas|o|3483|-22645|-47038
+Ressaca|o|2070|-14159|-43663
+Loteamento Residencial Cidade Jardim|o|2979|-18520|-42735
+Reserva|o|2703|-22308|-45294
+Ressacada II|o|4459|-27082|-49498
+Residencial Terras de São Lázaro|o|2621|-19896|-49518
+Condomínio Residencial Palmas do Paiol|o|3555|-22962|-46371
+Residencial San Lorenzo|o|3555|-22959|-46313
+Condomínio Residencial Casa e Campo|o|2964|-19999|-44847
+Resende|o|2816|-22205|-45387
+Condomínio Residencial Eco Paraíso|o|3902|-22215|-49860
+Residencial Beira Rio I|o|4196|-22896|-50954
+Fazenda Restinga|o|2733|-19845|-45466
+Residencial Ronda|o|5107|-22217|-52703
+Resfriado|o|2679|-17979|-44751
+Residencial Bueno|o|5500|-18782|-50476
+Restinga RSG-020|o|3745|-20653|-47432
+Restinga de Baixo|o|2895|-20913|-44335
+Residencial Nova Floresta|o|2708|-19639|-42605
+Residencial Cuscoville|o|3289|-22117|-47685
+Condomínio Reserva Rio dos Bois|o|5403|-17301|-49651
+Residencial Beira Rio|o|2777|-19770|-44808
+Residencial Jardim Arco-Íris|o|3782|-20085|-50977
+Residencial Sanrubi|o|3782|-20089|-50982
+Ressacada|o|3031|-21809|-44471

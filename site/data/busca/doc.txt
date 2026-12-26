@@ -1,0 +1,10 @@
+Morro Doce|b|2850|-19159|-45054|1482
+Doce Grande|d|4205|-26022|-49429
+Lagoa Doce|p|2110|-11483|-38397
+Condomínio Doce Mar|n|3602|-22550|-48384
+Lagoa Doce 1|l|1610|-7826|-35860
+Morro Doce|o|486|-3618|-42694
+Doce Fino|o|4205|-25968|-49442
+Docura|o|1937|-10256|-37939
+Lagoa Doce 2|o|1610|-7817|-35860
+Fazenda Lagoa Doce|o|2152|-10975|-38399

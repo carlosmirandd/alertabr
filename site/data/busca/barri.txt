@@ -1,0 +1,126 @@
+Barris|b|2162|-12986|-38513|4343
+Barril|b|4779|-27348|-53391|1315
+Barrilense|b|4779|-27338|-53386|288
+Barrinha|b|3234|-22422|-44277|224
+Barrinha|d|5063|-27788|-54183
+Barrinha do Paraíso|d|2978|-15184|-41837
+Barrinha|d|1046|-6519|-39766
+Barrinha|d|5027|-27533|-53298
+Barrinha|d|2696|-15132|-42978
+Barrinha|p|1162|-5168|-37422
+Barrinha do Cambão|p|2044|-9397|-40446
+Barriguda|p|501|-5021|-43392
+Barrinha|p|3063|-21100|-43006
+Barrinha|p|893|-2815|-40352
+Barrinha de Cima|p|893|-2835|-40188
+Barriguda|p|512|-3943|-44019
+Barriga|p|1824|-11074|-38009
+Barrinha|i|16|-9546|-66271
+Sítio Barrinha|p|1059|-5226|-38169
+Barrinha|p|1915|-13986|-44047
+Barrinha|q|2044|-9463|-40552
+Barriguda|p|2164|-9702|-38229
+Barriguda|p|2148|-11474|-39378
+Barriguda da Brasília|p|2226|-10683|-41393
+Barriguda do Doutor|p|2226|-10736|-41360
+Barriguda do Luis Bruno|p|2226|-10711|-41432
+Barriguda dos Lima|p|2226|-10727|-41416
+Barriguda dos Potes|p|2226|-10761|-41359
+Barriguda|p|1947|-13842|-41727
+Barrinha|p|933|-4691|-40253
+Barrinha|p|792|-3680|-42669
+Sítio Barrinhos|p|1414|-7461|-37937
+Barrinha|q|1874|-13256|-43436
+Barrigudo|i|99|-6513|-62039
+Barriguda|q|541|-3325|-44326
+Barriguda 2|q|541|-3335|-44325
+Barrinha|q|3245|-21431|-41027
+Barrinha|n|2060|-13668|-41811
+Barriguda|i|460|-5442|-46704
+Barrinha do São Francisco|q|2197|-13264|-43441
+Barriguda|i|1589|-9109|-38232
+Barrigas|p|881|-6668|-42184
+Barriguda|q|1014|-5610|-40792
+Barriguda (1)|i|1060|-4857|-40157
+Barriguda (2)|i|1060|-4855|-40156
+Barriguda|q|1060|-4815|-40156
+Barriguda|q|2207|-12045|-41701
+Barrinha|n|3825|-23866|-46930
+Barriguda dos Bidós|q|1839|-11442|-41426
+Barriguda 1|i|1572|-8019|-38765
+Barriguda 2|i|1572|-8024|-38764
+Fazenda Barriguda|i|1572|-8016|-38761
+Barriguda|q|2090|-12720|-41571
+Barrinha|n|707|-2914|-41386
+Barrinha|q|888|-7646|-41508
+Barrinha 3|l|1607|-7954|-36242
+Barrinha da Conceição|o|2044|-9463|-40553
+Barrinha|l|1492|-7958|-36240
+Barrinha|o|2039|-13863|-39825
+Barriga|o|2120|-9670|-38225
+Barrigudinha|o|469|-4233|-44704
+Barrinha 2|o|1607|-7952|-36252
+Barriguda|o|924|-4468|-39071
+Barrinha de Cima I|o|893|-2827|-40197
+Barrinha de Cima II|o|893|-2825|-40203
+Barrinha de Cima III|o|893|-2831|-40193
+Barrinha de Cima IV|o|893|-2838|-40190
+Barrinha de Cima V|o|893|-2838|-40190
+Barrinha|o|922|-2893|-40997
+Barriguda|o|1953|-10541|-39063
+Barrinha Norte|o|1065|-3278|-39249
+Barrinha Norte I|o|1065|-3279|-39244
+Barrinha Norte II|o|1065|-3279|-39250
+Sítio Barrigos|o|1051|-4006|-40881
+Sítio Barrigos I|o|1051|-4008|-40881
+Fazenda Barriguda|o|1735|-9427|-37247
+Barrinha|o|971|-4386|-40716
+Barrinha I|o|971|-4395|-40713
+Barrinha II|o|971|-4401|-40713
+Barrinha III|o|971|-4404|-40713
+Barrinha IV|o|971|-4406|-40713
+Fazenda Barrinha|o|3438|-22124|-46797
+Sítio Barriguda|o|1520|-8340|-37710
+Assentamento Barriguda|o|808|-7065|-42228
+Barriguda|o|2854|-15707|-43015
+Barriguda do Insono|o|587|-4578|-44531
+Barriguda|o|2088|-11286|-40948
+Barriguda|o|2280|-16823|-41946
+Sítio Barrigudinha|o|1523|-7552|-39561
+Barriguda|o|1902|-11699|-41728
+Barriguda II|o|1902|-11702|-41737
+Barrigudas|o|2971|-15972|-43970
+Barrica|o|1070|-3584|-39524
+Barrica I|o|1070|-3583|-39526
+Sítio Barriguda|o|1703|-9151|-37835
+Barriguda|o|2216|-11540|-38987
+Barriguda de Baixo|o|1597|-8074|-35877
+Barriguda de Cima|o|1597|-8078|-35883
+Barriguda|o|2116|-13609|-42162
+Fazenda Barrinha|o|2722|-16205|-41474
+Fazenda Barriguda|o|2100|-10825|-39387
+Barrinha|o|1623|-7695|-39415
+Barriguda 1|o|1604|-8400|-36591
+Barriguda 2|o|1604|-8392|-36583
+Barriguda|o|979|-4469|-39066
+Barriguda|o|565|-3771|-44326
+Loteamento da Barrinha|o|4273|-24093|-49447
+Barriguda|o|1677|-9417|-36777
+Barriguda|o|2126|-14344|-42625
+Povoado Barriguda|o|619|-4843|-44602
+Barriguda|o|1471|-8444|-36736
+Barrinha|o|1863|-12079|-41973
+Barriguda|o|1876|-12778|-41743
+Barriguda da Francisca|o|2226|-10701|-41416
+Sítio Barriguda|o|1745|-9376|-37544
+Barrinha|o|452|-2764|-42119
+Barrinha|o|1882|-11986|-42561
+Barriguda|o|2718|-15489|-42889
+Barriguda|o|905|-4712|-40813
+Barriguda|o|1773|-10053|-37263
+Barriguda|o|1611|-7398|-37427
+Barrinha|o|1881|-12383|-43938
+Barriguda|o|1642|-7675|-37257
+Sítio Barriguda 1|o|1264|-7551|-35916
+Sítio Barrinhos 1|o|1414|-7460|-37945
+Barriguda|o|1411|-7734|-38549

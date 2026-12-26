@@ -1,0 +1,40 @@
+Cangulo|b|3199|-22695|-43229|12042
+Canguiri|b|3990|-25378|-49134|3425
+Cangalheiro|b|501|-4873|-43358|3697
+Cango|b|4032|-26069|-53053|2208
+Cangaíba|b|3113|-20302|-40410|400
+Cangaiba|d|3829|-23507|-46532
+Canguera|d|3832|-23603|-47164
+Cangati|d|1005|-5894|-39598
+Cangas|d|5272|-16083|-56568
+Cangati|d|1058|-5566|-38964
+Cangas|d|428|-11295|-47909
+Cangandu 2|p|1652|-9786|-36591
+Cangandu|p|1652|-9793|-36581
+Cangote|p|476|-2963|-42829
+Cangueri de Fora|p|4421|-28298|-48760
+Fazenda Cangula|q|1834|-12174|-38493
+Cangalha|q|1892|-13844|-42391
+Bairro da Canguera|n|3385|-23490|-47722
+Cangandu de Baixo|l|1652|-9802|-36579
+Cangume|q|3520|-24609|-48794
+Canguçu|a|1862|-14961|-40647
+Cangandu 3|o|1652|-9808|-36577
+Cangandu 4|o|1652|-9801|-36574
+Cangandu de Baixo 2|o|1652|-9809|-36591
+Cangumbar de Cima|o|508|-4621|-43871
+Cangalhas|o|922|-2911|-40954
+Cangalhas I|o|922|-2918|-40955
+Cangalhas II|o|922|-2923|-40955
+Cangati de Baixo|o|1005|-5881|-39585
+Fazenda Cangalha|o|2221|-10175|-39520
+Cangaia|o|935|-6550|-39042
+Cangalha|o|2111|-12050|-42865
+Cangucu|o|1926|-14533|-45258
+Sítio Canga|o|929|-6520|-39374
+Cangalheiro|o|2268|-20069|-43005
+Canguzo|o|2268|-20133|-43037
+Vila Cangueira|o|4061|-25077|-50525
+Canga Quebrada|o|4775|-28962|-52372
+Cangalheiros|o|2329|-20262|-44247
+Assentamento Cangalha|o|782|-5486|-42686

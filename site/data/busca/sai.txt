@@ -1,0 +1,25 @@
+Saic|b|4377|-27109|-52629|3336
+Residencial Saint Pastous|b|4611|-29800|-55746|1362
+Saibreira|b|4806|-29579|-50788|669
+Saiqui|b|4683|-29321|-50776|512
+Parque Saint’Hilaire|b|5090|-30104|-51095|112
+Saí|d|4553|-26218|-48666
+Saicã|d|4665|-30028|-55095
+Saia Velha|p|5569|-16043|-47931
+Saí-Mirim|p|4439|-26128|-48692
+Said Salomão|n|138|2888|-60688
+Bairro Saival|p|3296|-24343|-48840
+São Saite|p|2065|-9066|-38897
+Fazenda Sai Cinza|i|210|-6219|-57829
+Sai-Cinza|i|210|-6299|-57836
+Saimara - Pasisiwyry|i|297|1178|-52915
+Saidão da Fumaça|i|5226|-12264|-53353
+Loteamento Saint Paul|n|3518|-21969|-48858
+Parque Saint Patrick|o|3813|-21996|-47831
+Sairé|o|1535|-8283|-35643
+Fazenda Saint Maarten|o|3899|-21778|-46853
+Saibreira da Lança|o|4180|-24536|-49905
+Saída Alegria a Esperantinópolis|o|596|-4803|-44908
+Sairi|o|1071|-3245|-40829
+Saída para Bandeira|o|2657|-15848|-40446
+Saiqui|o|2709|-22518|-45164

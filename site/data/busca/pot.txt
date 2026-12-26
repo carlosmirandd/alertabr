@@ -1,0 +1,42 @@
+Potengi|b|1163|-5755|-35249|48596
+Parque Potira|b|934|-3759|-38631|28186
+Potecas|b|4559|-27579|-48644|8016
+Parque Poti|b|882|-5112|-42738|4656
+Poti Velho|b|882|-5037|-42830|3385
+Potyra|b|2456|-19475|-42650|1775
+Fazenda Potreiro|b|4463|-26151|-49790|92
+Poty|b|1586|-7879|-34846
+Potunduva|d|3553|-22366|-48672
+Poti|d|940|-5092|-40824
+Potreiro|d|2260|-21143|-43694
+Poton|p|3048|-17928|-41478
+Potengy|p|1723|-10442|-36401
+Potuvera|n|3521|-23753|-46903
+Potyjara|i|940|-5224|-40712
+Potreiro Grande|q|4684|-31240|-52619
+Potikro / Potkro|i|161|-3975|-51390
+Potkrore / Potikrere|i|236|-6964|-50938
+Poto Velho|q|636|-4384|-44670
+Potozinho|q|636|-4384|-44664
+Potyguara de Jucás|i|1006|-4798|-40066
+Potrero Guaçu|i|5162|-23934|-55399
+Potes|q|859|-6933|-41887
+Pote|o|653|-5337|-42915
+Pote I|o|653|-5332|-42912
+Potengi|a|1187|-6056|-35807
+Potengi|a|1217|-6040|-35783
+Potengi|a|1145|-6036|-35819
+Sítio Potó|o|1067|-3823|-40934
+Sítio Potós|o|1067|-3825|-40947
+Sítio Potós de Baixo|o|1067|-3825|-40960
+Sítio Potós de Baixo I|o|1067|-3826|-40954
+Sítio Potós de Baixo II|o|1067|-3828|-40955
+Potreiro Bonito|o|4900|-27897|-53267
+Potó|o|517|-4905|-45014
+Potengi|o|1723|-10400|-36393
+Poterrão|o|2295|-18046|-41184
+Potreirinho|o|3951|-25215|-49161
+Lagoa dos Potes|o|677|-9150|-43085
+Potinga|o|4047|-25239|-48548
+Potreiro Grande|o|5032|-30680|-51678
+Potreiro Grande|o|4851|-30366|-51516

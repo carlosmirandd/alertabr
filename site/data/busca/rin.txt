@@ -1,0 +1,76 @@
+Rincão|b|1162|-5205|-37295|10901
+Rincão|b|4892|-29676|-51146|5019
+Rincão de Ilhéus|b|4762|-29663|-51149|6198
+Jardim Rina|b|3801|-23647|-46496|2143
+Rincão Comprido|b|4680|-29680|-52779|4102
+Rincão Bonito|b|5118|-21116|-56482|3893
+Rincão|b|3990|-25365|-49146|1228
+Rincão Gaúcho|b|4762|-29646|-51148|1646
+Rincão da Serra|b|5086|-29715|-52529|1117
+Rincão da Saudade|b|4762|-29644|-51193|322
+Rincão da Cruz|d|4916|-31505|-52587
+Rincão dos Mendes|d|4979|-28333|-54205
+Rincão dos Meotti|d|4979|-28289|-54145
+Rincão dos Roratos|d|4979|-28211|-54304
+Rincão de São Pedro|d|5006|-28390|-55105
+Rincão dos Pintos|d|5006|-28450|-54599
+Rincão del Rei|d|4950|-29892|-52389
+Rincão dos Kroeff|d|4990|-29477|-50371
+Rinaré|d|912|-5348|-39045
+Rincão Maciel|d|4786|-27959|-54410
+Rincão dos Mellos|d|4786|-28075|-54488
+Rincão dos Paivas|d|4984|-27948|-53678
+Rincão do Cristóvão Pereira|d|4869|-31065|-51166
+Rincão do Ivaí|d|4962|-29104|-53376
+Rincão Comprido|d|4935|-27947|-55222
+Rincão dos Moraes|d|5010|-28608|-54491
+Rincão Vermelho|d|4958|-27953|-55278
+Rincão do Appel|d|4920|-29252|-53302
+Rincão Comprido|d|5070|-29084|-52841
+Rincão dos Toledos|d|4679|-28927|-53039
+Rincão da Estrela|d|4765|-29212|-53183
+Rincão do Tigre|d|4651|-28516|-53848
+Rincão Doce|d|4983|-28433|-52708
+Rincão do Segredo|d|4613|-28117|-52851
+Rincão|n|3411|-23640|-46958
+Rincão da Natureza|n|4791|-29891|-50950
+Rincão dos Fernandes|q|5079|-30044|-56436
+Rincão do Irapuazinho|q|4666|-30489|-53114
+Rincao do Feixo|q|4094|-25696|-49638
+Rincão das Almas|q|5005|-31222|-51985
+Rincão dos Negros|q|4959|-30312|-55186
+Rincão da Chirca|q|4959|-30283|-55522
+Rincão dos Negros|q|4950|-29916|-52506
+Rincão dos Farias|q|4664|-30655|-53488
+Rincão dos Costas|p|4825|-29097|-53045
+Rincão|n|3861|-20525|-49658
+Rincão da Faxina|q|4925|-31634|-53010
+Rincão do Couro|q|4925|-31702|-52939
+Rincão do Quilombo|q|4925|-31776|-53054
+Rincão dos Martinianos|q|4947|-29781|-53376
+Rincão do Santo Inácio|q|4885|-29386|-53452
+Rincão dos Martinianos|q|4994|-29619|-53458
+Rincão das Flores|o|4701|-29009|-50858
+Rincão dos Caixões|q|4825|-29111|-52989
+Rincão Feliz|l|3790|-23351|-46244
+Fazenda Rincão Comprido|o|4046|-25364|-51742
+Rincão dos Menezes|o|4666|-29970|-52922
+Rincão dos Linhares|o|4950|-29958|-52422
+Rincão dos Seixas|o|4664|-30547|-53440
+Rincão Alegre|o|4110|-25925|-49374
+Rincão São José|o|5048|-29749|-51885
+Rincão|o|4289|-25799|-49128
+Rincão dos Bastos|o|4832|-29503|-53702
+Rincão dos Baldissera|o|4947|-29847|-53335
+Rincão Santa Cruz|o|4646|-29106|-52671
+Rincão São João|o|4787|-29852|-50769
+Rincão do Progresso|o|4633|-28463|-53957
+Rincão dos Pinheiros|o|4718|-28187|-53551
+Rincão dos Machados|o|4776|-29973|-53359
+Rincão dos Facões|o|4713|-30765|-52000
+Rincão dos Valos|o|4778|-28933|-53170
+Rincão Bonito|o|4704|-29708|-52947
+Rincão da Figueira|o|4891|-29803|-52971
+Rincão dos Costa|o|4825|-29001|-53106
+Rincão dos Pires|o|4812|-27915|-54019
+Rincão dos Muller|o|4857|-28258|-54665

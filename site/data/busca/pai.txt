@@ -1,0 +1,146 @@
+Paiaguás|b|5316|-15671|-56170|9909
+Paiol|b|3221|-22812|-43397|10334
+Jardim Paineiras|b|2663|-21767|-43355|5450
+Paiaguás|b|5219|-15561|-56082|4335
+Paiva Ramos|b|3654|-23473|-46794|2805
+Paineiras|b|3827|-22747|-48549|4961
+Paineiras|b|3260|-22404|-42973|2852
+Paiol Grande|b|4753|-27639|-52318|2588
+Paiva|b|1495|-8257|-34943|1366
+Pai André|b|1798|-10913|-37153|1277
+Paizinho Maria|b|1108|-6268|-36502|2065
+Paissandu|b|1596|-8064|-34898|568
+das Paineiras|b|3060|-18597|-48692|2135
+Jardim das Paineiras|b|4385|-28720|-49365|903
+Pai Geraldo|b|501|-4857|-43336|515
+Paiol Velho|b|3903|-23058|-46955|400
+Paiquerê|b|4329|-28951|-49379|192
+Jardim das Paineiras|b|5072|-29069|-53851|126
+Paiquerê|d|4102|-23526|-51083
+Pains|d|4970|-29750|-53705
+Paiaguás|d|5128|-18042|-56008
+Paiolinho|d|2847|-21859|-45899
+Paiol|d|2033|-14650|-42300
+Pai João|d|907|-4453|-39005
+Paiol|n|3829|-23787|-46760
+Paissandu|p|264|-2333|-55442
+Pai João|p|1953|-10554|-39053
+Paiaia|p|2177|-12496|-39378
+Paineiras|p|3692|-23821|-47591
+Pai Mané|p|972|-4557|-40746
+Paiol do Centro|p|582|-5587|-43539
+Condomínio Paiolzinho|n|3452|-20462|-47302
+Bairro Paiol|n|3871|-23199|-45443
+Pai Domingos|p|1395|-7150|-35925
+Sítio Paiolzinho|n|3447|-23571|-46353
+Paiol|p|2090|-13252|-41513
+Paineiras de Itu|n|3539|-23234|-47381
+Paiol Grande|p|3810|-22681|-45701
+Comunidade Pai João|p|1102|-5319|-36825
+Pai Mané|p|1676|-9360|-37013
+Loteamento Paineiras Living Club|n|3534|-22979|-46729
+Paineiras|n|3677|-22779|-47098
+Paiol|p|2048|-13552|-41524
+Paixão|p|2048|-13427|-41664
+Nova Paiterey - Linha 14|i|3|-11229|-61186
+Paineira de Mairiporã|n|3587|-23269|-46639
+Parque das Paineiras|n|1152|-5936|-35316
+Paineira|p|3755|-23898|-49539
+Paiol Grande|n|3492|-23740|-47192
+Paiol Pequeno|n|3492|-23656|-47200
+Residencial Paineiras|n|3540|-23167|-47027
+Pai Chicô|p|887|-6549|-42178
+Paiol de Baixo|n|3967|-25220|-48904
+Condomínio das Paineiras|n|3819|-20564|-47857
+Fazenda Paineirão|n|3362|-23359|-47098
+Vila Paiol|q|4094|-25700|-49615
+Paissandu 2|q|608|-3062|-44194
+Paissandu|q|608|-3061|-44199
+Paï Pavyterã|i|5120|-22590|-54899
+Paiol|q|664|-3708|-44992
+Fazenda Pai João|i|1528|-8537|-38075
+Paiol|q|467|-3475|-44663
+Paikum|i|5267|-14306|-54611
+Paixão|q|256|-834|-48598
+Chácara das Paineiras|n|3742|-22232|-51338
+Paiol Queimado|i|4112|-25974|-52351
+Paiol do Meio|n|3825|-23884|-46977
+Paiol|i|110|-3819|-60673
+Pairakae|i|297|1176|-52488
+Pairary|i|297|978|-52443
+Pai José|q|2156|-14354|-42067
+Paiol Velho|n|3810|-22768|-45688
+Paiol|q|2420|-16971|-42607
+Paiol|q|2467|-16700|-42803
+Paiol de Barro|i|4393|-26762|-52567
+Paiol|l|2680|-21147|-45041
+Pai Amado|o|2239|-14878|-41081
+Comunidade Pai André|o|5316|-15763|-56147
+Paivas|o|2490|-20297|-44861
+Paineiras|u|3132|-20955|-40953
+Painha|o|2214|-17497|-39842
+Paivas|o|2794|-19921|-44588
+Paiol de Baixo|o|2475|-18865|-44737
+Paiol de Cima|o|2475|-18848|-44663
+Sítio de Paivas|o|2259|-21359|-46025
+Pai Tome|o|1953|-10522|-38980
+Pai Miguel|o|1994|-12234|-39619
+Fazenda Pai Miguel|o|2220|-11129|-38780
+Paissandu|o|686|-4187|-42483
+Paineiras|o|3384|-24105|-48262
+Praia do Pai João|l|4869|-31097|-50762
+Paiolão|o|3996|-23348|-50566
+Paineiras|o|2289|-20234|-45575
+Paiol|o|2775|-20634|-44720
+Sítio Pai Gonsalo|o|1681|-9708|-36800
+Chácara das Paineiras|o|3733|-21516|-49748
+Paiol Velho|o|793|-4113|-42777
+Paião|o|3474|-23440|-45999
+Paina|o|3971|-25298|-49451
+Centro do Paiol|o|582|-5565|-43542
+Paiol do Rio|o|582|-5759|-43109
+Paivas|o|2426|-20306|-44864
+Pai Morro Agudo|o|1013|-4533|-40512
+Paiol Velho|o|3228|-22379|-43439
+Paiol|o|2142|-13493|-39458
+Pai Domingos 1|o|1345|-7148|-35917
+Pai Domingos 2|o|1345|-7154|-35914
+Paiol Grande|o|2357|-22819|-46203
+Recanto da Paineiras|o|3563|-23900|-47112
+Comunidade Paiucaua|o|118|-5201|-60484
+Paiaia|o|2106|-11337|-38451
+Fazenda Paiquere|o|4180|-24357|-50104
+Assentamento Paissandu|o|981|-4531|-39499
+Paiolinho|o|2676|-22031|-45455
+Sítio Pai Antônio|o|1016|-6352|-39075
+Sítio Pai Antônio II|o|1016|-6355|-39076
+Morro da Paina|o|3630|-23182|-46409
+Pai Antônio|o|1808|-11069|-37734
+Paiaia|o|1767|-11484|-37700
+Paivinha|o|3467|-24227|-48483
+Paiolinho|o|2799|-22381|-44882
+Pai Felipe|o|1871|-11604|-38786
+Paiol Grande|o|3555|-22961|-46381
+Sítio Pai João|o|896|-3608|-40602
+Pai Mandu|o|1790|-10629|-37346
+Paiol|o|803|-5361|-42788
+Pai Joaquim|o|2157|-13091|-42171
+Paineira|o|3261|-22168|-42146
+Paiaia|o|2193|-10902|-40406
+Bairro das Paineiras|o|3826|-23245|-45299
+Pai João|o|2563|-20481|-43044
+Pai Tomaz|o|2563|-20607|-42986
+Sítio Paizinho|o|1242|-7525|-37671
+Paios|o|1036|-7101|-40048
+Paiol|o|2933|-22125|-46356
+Paineira|o|3752|-24111|-48347
+Paiol do Cunha|o|2305|-20317|-42973
+Paineiras|o|3741|-23238|-45499
+Pai João|o|1343|-6555|-37942
+Paivas|o|2814|-20227|-45139
+Paineiras|o|2713|-18404|-42948
+Paiol|o|2484|-20512|-43220
+Paixão|o|4759|-27301|-54079
+Condomínio Paia|o|5464|-15042|-48633
+Paissandu|o|1422|-6764|-37927
+Paiol|o|3096|-22580|-45392

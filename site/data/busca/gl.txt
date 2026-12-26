@@ -1,0 +1,96 @@
+Glória|b|4931|-30081|-51194|15248
+Glória|b|2309|-19903|-44008|12537
+Glaucia|b|3183|-22755|-43347|19632
+Glória|b|3242|-22919|-43174|7120
+Glória|b|5316|-15634|-56148|17665
+Glória|b|4447|-26296|-48873|12557
+Novo Glória|b|2309|-19905|-44014|6814
+Alto da Glória|b|4005|-25420|-49262|6242
+Glória|b|111|-3122|-60035|4535
+Glória|b|3173|-20332|-40312|6399
+Glória|b|3211|-22388|-41808|6580
+Glória|b|3726|-24006|-46435|5810
+da Glória|b|4347|-26969|-49057|5302
+Glória|b|653|-5149|-42848|6625
+Glebas Califórnia|b|3700|-22723|-47684|4247
+Jardim Glória|b|2663|-21753|-43358|3190
+Glória|b|5122|-20474|-54613|2635
+Morro da Glória|b|2663|-21750|-43354|3040
+Glória|b|4975|-27848|-54475|4995
+Glória|b|4807|-28375|-53907|4427
+Nova Glória|b|1532|-8000|-35300|5529
+Alto da Glória|b|4158|-26478|-52012|2731
+Glória|b|4897|-29902|-50269|2752
+Jardim Glória|b|4648|-29176|-51527|1869
+Morro da Glória II|b|3175|-22995|-44309|1498
+Parque Glória V|b|3393|-21126|-48945|1663
+Parque Glória III|b|3393|-21123|-48954|1560
+Alto da Glória|b|4064|-25469|-50638|1939
+Parque Glória IV|b|3393|-21121|-48952|1358
+Glória|b|5080|-28501|-50946|1618
+Morro da Glória I|b|3175|-22998|-44312|1065
+Parque Glória VI|b|3393|-21124|-48941|1052
+Parque Glória I|b|3393|-21125|-48957|985
+Gleba Colégio|b|3187|-22608|-42757|1101
+Glória|b|5066|-27458|-53919|1448
+Alto da Glória|b|1795|-10216|-37397|1177
+Parque Glória II|b|3393|-21125|-48954|685
+Glória|b|4984|-27845|-53771|1413
+Glória|b|4533|-26941|-49367|1399
+Glória|b|3162|-19021|-40532|682
+Jardim Glória|b|5250|-14713|-56331|868
+Alto da Glória|b|4576|-27100|-51246|1049
+Glucostark|b|4732|-29526|-51981|888
+Glória|b|4780|-29248|-51535|544
+Morro da Glória|b|4593|-28527|-49318|599
+Alto da Glória|b|4168|-26235|-52711|268
+Gleba Ribeira|b|3187|-22593|-42752|318
+Da Glória|b|134|-2525|-57736|380
+Glicério|d|3211|-22230|-42043
+Glaura|d|2782|-20298|-43643
+Glória de Cataguases|d|2409|-21264|-42681
+Glória|d|5057|-29248|-49855
+Glória|d|4764|-29553|-51880
+Glucínio|d|2922|-18210|-42339
+Senhora da Glória|d|2949|-18453|-44172
+Nova Glória|p|251|-8222|-50015
+Nova Glória|p|2171|-12963|-44073
+Gleba Jacaré|p|228|-4920|-49269
+Glebas Califórnia|n|3780|-22741|-47440
+Gleba 9|p|4124|-25103|-52373
+Gloria|i|97|-2644|-65985
+Gleba|n|3495|-22522|-48540
+Glória de Deus|i|63|-9454|-72589
+Vila Glória|q|468|-2834|-44077
+Gleba/Barroso|i|33|-12572|-60806
+Gleba 16|n|3676|-21222|-51842
+Santa Glória|i|5227|-15584|-53870
+Glória Monteiro Scardin|n|5123|-21734|-56876
+Santa Glória|i|5254|-14568|-52319
+Gleba Usina 3 Bocas|o|4102|-23376|-51077
+Gleba Usina Três Bocas|o|4102|-23379|-51082
+Glória|o|3191|-21822|-41497
+Gleba Rio Vermelho|o|5295|-16503|-54696
+Gleba Mercedes 5|o|5306|-11589|-55665
+Gleba Catitu|l|253|-4797|-48594
+Gleba Piryneos|o|11|-10795|-61967
+Glória|a|630|-6643|-47120
+Glória|l|3265|-22254|-43394
+Gleba Burareiro|o|1|-10060|-62619
+Fazenda Glória|o|1520|-8103|-37558
+Fazenda Globo|o|3274|-22676|-49184
+Núcleo Gleba Ouro Verde|o|5144|-22277|-53957
+Gleba Sol|o|5214|-9536|-59341
+Glória|o|3251|-22169|-42919
+Globo Aves|o|3536|-22227|-47781
+Gleba Seca|o|3884|-21344|-51553
+Gleba Paraná|o|67|-7851|-72767
+Bairro Glória|o|3729|-21902|-51463
+Glória|o|2290|-21416|-46158
+Glorinha|o|4557|-29266|-49843
+Glória|o|3253|-21810|-42087
+Fazenda da Glória|o|3805|-22158|-46715
+Gleba 4|o|4282|-23436|-53140
+Glória|o|2895|-21030|-44269
+Glória das Virgens|o|1692|-8948|-35500
+Assentamento Gleba Nova Esperança|o|5148|-22646|-53947

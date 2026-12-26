@@ -1,0 +1,16 @@
+Parque das Árvores|b|1110|-5904|-35219|6607
+Árvores Verdes|b|882|-5039|-42728|2258
+Arvoredo|b|4379|-27210|-52032|1551
+Recanto Árvore Grande|b|3352|-22929|-48484|139
+Árvore Só|d|4977|-33135|-52957
+Arvoredo|n|3570|-22587|-47332
+Arvores Verdes|p|707|-3013|-41385
+Arvinha|q|5035|-28057|-52388
+Arvoredo|l|512|-3935|-44175
+Arvoredo|o|940|-5331|-40569
+Arvoredo|o|920|-5166|-39760
+Fazenda Arvore|o|1944|-8663|-39638
+Árvore Alta|o|1249|-7455|-34882
+Árvore Bonita|o|2487|-20517|-42107
+Arvoredo|o|933|-4708|-40129
+Árvores Verdes|o|724|-4655|-42049

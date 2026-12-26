@@ -1,0 +1,170 @@
+Gardênia Azul|b|3242|-22959|-43351|20490
+Garcia|b|2162|-12992|-38513|11490
+Garcia|b|4347|-26942|-49063|15612
+Garapu|b|1495|-8283|-35018|11519
+Vila Garrido|b|3173|-20340|-40339|8011
+Garoto|b|3173|-20338|-40313|3576
+Garça Torta|b|1696|-9579|-35671|1890
+Garças|b|2309|-19838|-43999|1228
+Vila Garcia|b|2804|-18578|-46505|2610
+Alto do Garrote|b|934|-3681|-38708|1878
+Garcias|b|2626|-20096|-44604|2877
+Garrote|b|934|-3652|-38728|1122
+Garibaldi|b|4730|-28649|-53612|1318
+Garcez|b|5201|-16108|-57713|782
+Gardênia|b|2630|-18951|-49460|655
+Garghetti|b|4570|-27164|-52314|984
+Garibaldi|b|4806|-29541|-50786|787
+Garuva Acima|b|4405|-26005|-48868|833
+Garibaldina|b|4780|-29208|-51526|548
+Vila Garcia|b|4629|-30055|-51711|620
+Garibaldi|b|830|-4275|-41770|301
+Garatucaia|b|3175|-23033|-44176|180
+Recanto das Garças|b|2558|-18835|-41876|144
+Jardim das Garças|b|3870|-23342|-47860|164
+Garça Branca ( Cohab Nova )|b|5230|-16343|-53770|309
+Parque das Garças|b|3801|-23793|-46439|34
+Garapocaia|b|3499|-23747|-45344|2
+Garcias|d|5180|-20606|-52215
+Garapuava|d|3069|-16086|-46558
+Garrafão|d|3159|-20153|-40946
+Garças|d|899|-3154|-39754
+Gardênia|d|3740|-22627|-50905
+Garcia|d|4322|-27484|-48991
+Garimpo de São Tomé|p|303|779|-50687
+Garimpo Alto Bonito I|p|216|-5846|-50237
+Garimpo Alto Bonito II|p|216|-5848|-50242
+Garimpo Água Branca|p|208|-6381|-56280
+Garimpo Bom Futuro|p|1|-9807|-63534
+Gargantilha|n|3375|-22779|-46949
+Garimpo Socotó|p|1900|-10314|-40260
+Garcia|p|1470|-8983|-37002
+Alto do Garrote|p|1748|-9899|-36337
+Vila Garapu|p|5207|-13499|-52455
+Garrote 1|i|934|-3664|-38721
+Garimpo Castanheira|p|210|-7256|-57157
+Garimpo São José|p|210|-6130|-57401
+Garrafão|p|224|-2670|-54585
+Garimpo Itatá|p|279|-3644|-51894
+Garimpo Ressaca|p|279|-3576|-51937
+Garrafinha|p|497|-3632|-44351
+Garimpo da Cotia|p|192|-5989|-49530
+Garcias|p|2737|-18578|-49037
+Garça Branca|p|5269|-16803|-54101
+Garimpo do Vila Nova|p|306|410|-51737
+Garangau|p|1760|-10816|-37458
+Garimpo de Capoeirana|p|2762|-19700|-43080
+Garrota|p|1040|-6167|-39157
+Garapa de Cima|p|892|-4224|-38647
+Garrota|p|540|-5134|-45561
+Garimpinho|n|322|-7331|-49225
+Parque das Garças/Parque Residencial Atibaia|n|3314|-23093|-46569
+Chácara das Garças|n|3795|-23426|-46931
+Gargalheiras|p|1075|-6424|-36609
+Garimpo|p|1229|-6437|-38167
+Vila Garcia|n|3843|-21152|-48025
+Vila Garambéu|p|4706|-30612|-51701
+Parque das Garças|n|3475|-22791|-45269
+Garrota Morta|p|1083|-6210|-37981
+Garrote|q|2196|-10450|-40038
+Vila Garimpo|q|234|-1468|-56396
+Garrote Morto|i|1602|-8325|-38910
+Garimpo do Bandeira|n|2548|-20125|-48762
+Garrote|i|112|-6144|-61540
+Garcias|n|3692|-23700|-47388
+Gargaú|n|3245|-21578|-41062
+Garapa|q|2088|-11222|-41361
+Garcia|q|1898|-14004|-39099
+Garcia|q|2076|-13902|-38957
+Condomínio Residencial Garden Village|n|3742|-22204|-51293
+Garrida|q|643|-2825|-44870
+Garapuá|q|1894|-13475|-38920
+Garajaú|i|1828|-8662|-39330
+Garapa|q|1839|-11187|-41369
+Recanto das Garças|n|2264|-21283|-46163
+Garganta|n|4538|-28675|-49137
+Garapuá|q|1841|-12792|-41330
+Garden Ville|n|2351|-19378|-44334
+Recanto das Garças|n|3719|-23238|-48101
+Garrafão|q|603|-3315|-44035
+Comunidade Alto Garça|n|5230|-16289|-53585
+Garças|i|5227|-15712|-53075
+Garapa|q|737|-7956|-40712
+Garapa|o|1957|-12076|-39013
+Garimpo Rio Marupazinho|l|208|-7370|-57168
+Garimpo Tocantizinho|l|208|-6061|-56297
+Recanto das Garças|o|3452|-20441|-47350
+Gargaú|o|1416|-7060|-34952
+Garimpo Paxiúba|l|210|-6169|-57391
+Garimpo Porto Seguro|l|210|-6174|-57390
+Garimpo do Galo|l|279|-3581|-51921
+Garimpo Eldorado do Rio Juma/Grota Rica|l|118|-6701|-60132
+Garopa|o|2201|-11705|-39046
+Fazenda Garrote|o|2196|-10450|-40038
+Gárzea|o|924|-4512|-39365
+Sítio Garça|o|1045|-4956|-37946
+Garimpo|o|512|-3894|-44154
+Garça|o|2322|-19726|-45363
+Garanhuns|o|921|-7507|-38962
+Garrafão|o|3201|-22475|-42987
+Garrafas|o|662|-3118|-45279
+Garabu|o|3149|-18551|-40450
+Garrote|o|1492|-7969|-36174
+Lagoa do Garimpo|o|2655|-18291|-45922
+Garrote|o|509|-4372|-43038
+Recanto das Garças|o|2271|-21935|-46581
+Garangau|o|1779|-11170|-37759
+Assentamento Nova Garça|o|872|-8957|-42621
+Garrincho|o|872|-8931|-42603
+Garimpo da Baixinha|o|1908|-10964|-39328
+Garapa|o|5354|-17059|-48936
+Garoupa|o|2135|-12382|-38216
+Garapé de Areia|o|658|-2168|-45575
+Garimpinho|o|5480|-14400|-47912
+Garuva Nova|o|4573|-29064|-49728
+Fazenda Garabu|o|1740|-9293|-35568
+Fazenda Garapu|o|1303|-7307|-34896
+Bairro de Gardênia I|o|3740|-22620|-50903
+Bairro de Gardênia II|o|3740|-22615|-50903
+Garrote|o|1804|-9813|-37516
+Garrote do Emeliano|o|1804|-9934|-37690
+Fazenda Garrote|o|2144|-10737|-39133
+Vila Garrincha|o|1917|-12776|-39293
+Chácaras Garapa 1|o|5505|-17113|-48908
+Chácaras Garapa 2|o|5505|-17136|-48925
+Bairro dos Garcias|o|3296|-24445|-48930
+Garranchinho|o|2106|-11335|-38574
+Garapu 1|o|1249|-7320|-34904
+Garapu 2|o|1249|-7323|-34902
+Garapu 3|o|1249|-7325|-34900
+Garapa|o|1710|-9539|-37224
+Os Garcia|o|2676|-22022|-45325
+Garapa|o|584|-6523|-43983
+Garrote|o|979|-4561|-38992
+Garrote I|o|979|-4567|-38989
+Garrote II|o|979|-4573|-38989
+Garrote|o|912|-5168|-38675
+Garimpo da Lavra|o|5395|-14514|-49992
+Garrota I|o|1040|-6162|-39144
+Garrota II|o|1040|-6160|-39145
+Chácara Garbeline|o|3884|-21427|-51532
+Garimpo Novo Astro|o|5253|-9199|-58317
+Garapa de Baixo|o|892|-4233|-38626
+Garapa de Baixo I|o|892|-4233|-38632
+Garcias|o|2373|-20775|-45197
+Garganta|o|895|-6661|-40565
+Garganta I|o|895|-6690|-40541
+Garcias|o|2327|-22478|-46167
+Garatuba|o|1799|-10519|-36516
+Garoupa|o|1851|-12185|-38201
+Garrote|o|1890|-11201|-40374
+Garapa|o|2188|-13013|-39498
+Garajau|o|3092|-18893|-42592
+Recanto das Garças|o|2478|-20403|-46873
+Garajuva|o|4466|-28872|-49479
+Garcias|o|3862|-23886|-47551
+Garcia I|o|4318|-27693|-48842
+Povoado Garrote|o|1686|-9674|-37236
+Garimpinho|o|419|-6375|-48156
+Sítio Garrancho|o|1390|-6384|-38514
+Sítio Garrancho 1|o|1390|-6374|-38507

@@ -1,0 +1,46 @@
+Baixo Grande|b|3252|-22858|-42058|3006
+Bairro Baixo|b|1757|-10913|-37037|1493
+Baixo Amuado|b|4454|-27214|-49742|254
+Lagoa de Baixo|d|2900|-16289|-42426
+Sítio de Baixo|p|2086|-10485|-39520
+Lagoa de Baixo|p|2158|-11586|-37888
+Jardim de Baixo|p|950|-4490|-37793
+Baixo Quartel|n|3139|-19539|-40089
+Baixo de São Miguel|p|1184|-5524|-35703
+Baixo Itacuruçá|q|151|-1835|-48948
+Baixo Giqui|p|975|-4753|-37782
+Fazenda de Baixo|p|1109|-6133|-38428
+Baixo Grande|i|99|-6296|-61847
+Lagoa de Baixo|p|758|-9327|-43720
+Baixo do Tamanduá 2|q|1735|-9349|-37289
+Baixo do Tamanduá 3|q|1735|-9354|-37294
+Baixo do Tamanduá|q|1735|-9346|-37280
+Baixo Amazonas|i|59|-9399|-71252
+Baixo Amazonas Burici|i|59|-9410|-71279
+Baixo Grande|q|658|-2133|-45344
+Baixo Ipanema|q|190|-1715|-47967
+Praia de Baixo|q|453|-2296|-44632
+Baixo Mapaé|i|150|5154|-60508
+Baixo Sossego|n|3133|-19904|-40897
+Baixo Sambura|i|4428|-26713|-52501
+Lagoa de Baixo|l|978|-3491|-39458
+Lagoa de Baixo|l|1483|-8210|-36450
+Baixo|o|151|-1777|-48907
+Baixo Pinheiral|l|4355|-28226|-49101
+Baixo Giqui|l|985|-4756|-37781
+Sítio Baixo|o|903|-4770|-37580
+Lagoa de Baixo|l|2207|-12054|-41575
+Sítio Baixo|o|1602|-8216|-39217
+Baixo Piauí|o|1673|-10128|-36348
+Baixo São Sebastião|o|3159|-20077|-40701
+Baixo Pongal|o|3103|-20783|-40749
+Lagoa de Baixo|o|943|-2894|-40235
+Morro de Baixo|o|497|-3586|-44317
+Lagoa de Baixo|o|2796|-22491|-45734
+Baixona 1|o|2230|-12042|-40919
+Lagoa de Baixo|o|1983|-12486|-42270
+Baixo Seco|o|503|-2188|-44893
+Baixo Padre Eterno|o|4971|-29475|-50917
+Lagoa de Baixo|o|1447|-6746|-35405
+Baixo do São Francisco|o|720|-7718|-40806
+Baixo Arara|o|4413|-26397|-53428

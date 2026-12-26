@@ -1,0 +1,101 @@
+Aero Rancho|b|5122|-20520|-54647|36374
+Aeroclube|b|1337|-7087|-34843|14226
+Aerolândia|b|949|-3775|-38514|9368
+Aeroporto|b|949|-3774|-38530|8995
+Aeroporto|b|1162|-5197|-37369|18437
+Parque Aeroporto|b|3211|-22341|-41754|15687
+Aeroporto|b|1754|-10986|-37075|11279
+Aeroporto|b|3066|-19759|-47970|9637
+Aeroporto Velho|b|264|-2446|-54717|9566
+Aeroclube|b|16|-8796|-63858|7344
+Aeroporto|b|882|-5063|-42821|5972
+Aeroporto|b|989|-7214|-39278|6992
+Parque Aeroportuário|b|303|57|-51081|5603
+Jardim Aeroporto|b|208|-4238|-56003|7698
+Aeroporto|b|138|2850|-60689|4493
+Aeroporto|b|281|-2939|-48942|8675
+Jardim Aeroporto|b|1267|-7149|-34940|8134
+Aeroporto|b|5128|-19019|-57667|6109
+Aeroporto|b|2287|-19560|-46957|5219
+Aeroporto|b|2663|-21792|-43385|2931
+Aeroporto|b|2309|-19851|-43952|1617
+Aeroporto|b|3112|-20830|-41176|3613
+Aeroporto|b|3475|-22791|-45207|3773
+Aeroporto|b|4102|-23331|-51138|2037
+Aeroporto|b|169|-1142|-48455|1325
+Jardim Aeroporto|b|14|-10731|-62250|4487
+Parque Residencial Aeroporto|b|4120|-23441|-51895|1911
+Aeroporto|b|5185|-17322|-53230|5666
+Jardim Aeroporto|b|3972|-24017|-52348|2929
+Aeroporto|b|1957|-12203|-38907|1475
+Aeroporto|b|2626|-20097|-44597|2817
+Vila Aeroporto|b|2309|-19847|-43947|931
+Aero Clube|b|3266|-22500|-44083|1854
+Jardim Aeroporto|b|3352|-22943|-48452|2255
+Aeroclube|b|4864|-29717|-51490|2907
+Aeroporto|b|4032|-26056|-53068|2384
+Jardim Aeroporto|b|4064|-25503|-50655|2659
+Aeroporto|b|3125|-20646|-40491|1779
+Aerolândia|b|116|-3894|-59078|2886
+Aeroporto|b|3115|-19523|-40644|1616
+Aeroporto Internacional|b|3479|-23433|-46473|708
+Aeroporto|b|697|-9066|-44366|2124
+Aeroporto|b|4158|-26474|-51975|1781
+Jardim Aeroporto|b|5229|-9960|-54912|2087
+Aeroporto|b|58|-11039|-68726|2405
+Aeroporto|b|4168|-26217|-52690|1355
+Vila Aeroporto Jaraguá|b|2309|-19856|-43959|428
+Aeronáutica|b|3475|-22780|-45228|1206
+Aerolândia|b|826|-7079|-41475|1048
+Aeroporto|b|3989|-26399|-52361|1891
+Aeroporto I|b|731|-10452|-45139|1368
+Jardim Aeroporto|b|3870|-23333|-47867|782
+Aeroporto|b|4753|-27662|-52276|797
+Aeroporto II|b|731|-10454|-45146|1151
+Vila Aeroporto|b|3335|-20930|-48496|711
+Aeroporto|b|2805|-18880|-47018|641
+Aeroporto|b|3607|-20811|-49490|696
+Aeroporto|b|1034|-4740|-40925|1227
+Vila Jardim Aeroporto|b|5140|-23693|-54564|1161
+Aeroporto|b|3077|-21579|-45465|494
+Jardim Aeroporto|b|5197|-15060|-57185|781
+Aeroporto|b|2388|-20741|-42016|747
+Aeroporto|b|3560|-23181|-46946|290
+Aeroporto|b|5296|-14839|-56441|934
+Jardim Aeroporto|b|5309|-14642|-57459|443
+Aeroporto|b|5079|-29782|-57044|425
+Aeroporto|b|5250|-14711|-56334|810
+Aeroporto|b|2304|-21259|-43768|372
+Aeroporto|b|5200|-12119|-57996|702
+Aeroporto|b|1051|-4040|-40885|423
+Aeroporto|b|3988|-23387|-52953|655
+Aeroporto|b|4359|-26788|-50949|317
+Aeroporto|b|5080|-28511|-50919|121
+AE|b|3345|-23279|-47666|106
+Aeroporto|b|4164|-25540|-48532|65
+Aeroporto|b|4598|-27001|-51143|82
+Jardim Aeroporto|b|2433|-19925|-48368|30
+Aeroporto|b|3237|-22479|-44479|6
+Aeroporto|b|2802|-20732|-46648|5
+Aeroporto|b|2162|-12915|-38331
+Aeroporto|b|3174|-20259|-40282
+Aeroporto|p|483|-3940|-46590
+Aeroporto/Bairro da Lagoa|n|3285|-22756|-47259
+AE|p|267|-687|-48046
+Aeroporto|i|4910|-28238|-52321
+Aeroporto|p|3065|-19730|-42112
+Condomínio Aeronáutico Vale Eldorado|n|3353|-23006|-46638
+Jardim Novo Aeroporto|n|3522|-23588|-47974
+Jardim Aeroporto|n|3612|-22394|-46916
+Aeroporto|i|533|-5820|-46116
+Aeroclube|n|3880|-22946|-45593
+Jardim Aeroporto|n|3269|-22082|-46973
+Aeka|i|0|-12076|-62580
+Setor Aeroporto|n|5384|-15338|-49613
+Aeroporto|i|4962|-29118|-53211
+Condomínio Aerovilas|o|2490|-20241|-44805
+Aeroporto Novo|o|476|-2764|-42804
+Aeroporto|o|2775|-20714|-44866
+Aeroporto|o|1938|-13379|-44618
+Bairro Aeroporto|o|4277|-23666|-49808
+Aeroporto da Baunilha|o|2588|-21232|-44948
