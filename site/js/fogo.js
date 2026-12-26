@@ -1,6 +1,5 @@
 // Focos de calor do INPE. O mesmo fogo aparece várias vezes por dia (cada satélite passa em um horário): por isso o mapa junta as detecções por quadradinho de ~1 km. Sem DOM.
 export const FAIXAS = [1, 2, 4, 10, 25]; // detecções no município: 1, 2 a 3, 4 a 9, 10 a 24, 25 ou mais
-export const NOME_FAIXA = ["1", "2 a 3", "4 a 9", "10 a 24", "25 ou mais"];
 export const faixa = (n) => (n <= 0 ? 0 : n === 1 ? 1 : n < 4 ? 2 : n < 10 ? 3 : n < 25 ? 4 : 5);
 
 let P = null;

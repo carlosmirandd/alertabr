@@ -5,7 +5,7 @@ import * as Fogo from "./fogo.js";
 import * as Rios from "./rios.js";
 import * as Tremores from "./tremores.js";
 import { formas, exato } from "./dados.js";
-import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, creditos as textoCreditos, poeDica, umOuDois, desenhaRio, desenhaPino, my, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
+import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, CALOR, rampaCalor, folgaCalor, pesoFoco, mx, my, creditos as textoCreditos, poeDica, umOuDois, desenhaRio, desenhaPino, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
 import { cor, $, calmo } from "./tela.js";
 
 const LETRA = ["Overpass Semibold"], NEGRITO = ["Overpass Bold"], VAZIO = { type: "FeatureCollection", features: [] }, NADA = "rgba(0,0,0,0)";
@@ -19,7 +19,7 @@ const zoom = (...p) => ["interpolate", ["linear"], ["zoom"], ...p], dobra = (...
 
 export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, aoSetor = () => {}, aoFalhar = () => {}, dica = () => "" }) {
   const ml = await biblioteca(), caixaDica = $(".dica", el), credito = $(".credito", el), raiz = location.origin;
-  let c = cena, C = {}, camadaPosta = "", posto = new Uint8Array(L.total()), pronto = false, solto = false, perto = false, selPosta = -1, tremPosto = 0, fogoPosto = 0, rioPosto = 0, quadros = [], naTela = -1, apontado = -1, comAgua = false;
+  let c = cena, C = {}, camadaPosta = "", posto = new Uint8Array(L.total()), pronto = false, solto = false, perto = false, selPosta = -1, tremPosto = 0, fogoPosto = 0, rioPosto = 0, folgaFogo = 1, quadros = [], naTela = -1, apontado = -1, comAgua = false;
   const cores = () => { el.dataset.camada = c.camada; for (const n of CORES) C[n] = cor(n, el); }; cores();
 
   // ---------- camadas, de baixo para cima ----------
@@ -27,6 +27,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   const forca = (longe) => (longe ? zoom(6, 0.6, 8, 0.36, 10, 0.2, 12, 0.13) : zoom(5.5, 1, 8, 0.72, 10, 0.5, 12, 0.36)); // quanto mais perto, mais a cor deixa ver o mapa embaixo
   const corDoLugar = () => { const k = c.i >= 0 ? classes(c)[c.i] : 0; return k ? paleta(c.camada, el)[k - 1] : NADA; };
   const menosA = (i) => ["all", [">=", ["get", "h"], ["step", ["zoom"], 9e5, 5.6, 25e4, 6.4, 8e4, 7.2, 25e3, 8, 0]], ["!=", ["get", "i"], i]]; // nomes das cidades conforme o tamanho, menos a escolhida, que tem letreiro próprio
+  const pinturaCalor = () => ["interpolate", ["linear"], ["heatmap-density"], ...rampaCalor(el, folgaFogo).flatMap(([q, tinta, op]) => [q, tinta + Math.round(op * 255).toString(16).padStart(2, "0")])], forcaCalor = () => zoom(...CALOR.forca.map((x, k) => (k % 2 ? x * folgaFogo : x)));
   const camadas = () => [
     { id: "fundo", type: "background", paint: { "background-color": C.agua } },
     { id: "viz-borda", type: "line", source: "vizinhos", layout: { "line-join": "round" }, paint: { "line-color": C.vizinho, "line-width": dobra(3, 1, 12, 330) } }, // cobre a fresta entre o desenho dos vizinhos (1:50 milhões) e a nossa fronteira, que é bem mais fina
@@ -40,6 +41,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     { id: "sel-f", type: "fill", source: "sel", paint: { "fill-color": corDoLugar(), "fill-antialias": false, "fill-opacity": forca(false) } },
     { id: "trama", type: "fill", source: "mun", "source-layer": "mun", layout: { visibility: "none" }, paint: { "fill-pattern": "hachura", "fill-antialias": false, "fill-opacity": ["case", ["==", ["feature-state", "k"], 3], 1, 0] } },
     { id: "toque", type: "fill", source: "mun", "source-layer": "mun", paint: { "fill-color": C.tinta, "fill-antialias": false, "fill-opacity": ["case", ["boolean", ["feature-state", "h"], false], 0.14, 0] } },
+    { id: "calor", type: "heatmap", source: "focos", maxzoom: 8, layout: { visibility: "none" }, paint: { "heatmap-weight": ["min", 1, ["+", 0.4, ["*", 0.12, ["get", "n"]]]], "heatmap-radius": zoom(...CALOR.raio), "heatmap-intensity": forcaCalor(), "heatmap-opacity": zoom(...CALOR.some), "heatmap-color": pinturaCalor() } },
     { id: "fio", type: "line", source: "mun", "source-layer": "lim", minzoom: 5, filter: ["==", ["get", "t"], 1], paint: { "line-color": C.fio, "line-width": zoom(5, 0.3, 7, 0.7, 11, 1.4), "line-opacity": zoom(5, 0.35, 6.5, 1) } },
     { id: "divisa", type: "line", source: "mun", "source-layer": "lim", filter: ["==", ["get", "t"], 2], layout: { "line-join": "round", "line-cap": "round" }, paint: { "line-color": C.divisa, "line-width": zoom(3, 0.7, 6, 1.2, 10, 2) } },
     { id: "costa", type: "line", source: "mun", "source-layer": "lim", filter: ["==", ["get", "t"], 3], layout: { "line-join": "round" }, paint: { "line-color": C.costa, "line-width": zoom(3, 0.8, 8, 1.3) } },
@@ -50,7 +52,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     { id: "setor-l", type: "line", source: "setores", paint: { "line-color": ["match", ["get", "agua"], 1, C["setor-agua"], C["setor-terra"]], "line-width": zoom(9, 1.2, 14, 2.4) } },
     { id: "sel-casca", type: "line", source: "sel", layout: { "line-join": "round" }, paint: { "line-color": C.papel, "line-width": zoom(4, 4.5, 10, 6.5), "line-opacity": 0.95 } },
     { id: "sel", type: "line", source: "sel", layout: { "line-join": "round" }, paint: { "line-color": C.tinta, "line-width": zoom(4, 2, 10, 3) } },
-    { id: "focos", type: "circle", source: "focos", minzoom: 5, layout: { visibility: "none" }, paint: { "circle-color": C.f4, "circle-radius": zoom(5, 1.8, 8, 4, 12, 9), "circle-stroke-color": C.papel, "circle-stroke-width": zoom(5, 0.4, 8, 1.2), "circle-opacity": zoom(5, 0.75, 7, 0.95) } },
+    { id: "focos", type: "circle", source: "focos", minzoom: 6, layout: { visibility: "none", "circle-sort-key": ["get", "n"] }, paint: { "circle-color": C.f4, "circle-radius": zoom(...CALOR.bola.map((x, k) => (k % 2 ? ["*", x, ["+", 0.85, ["*", 0.04, ["min", 12, ["get", "n"]]]]] : x))), "circle-stroke-color": C.papel, "circle-stroke-width": zoom(6, 0.6, 8, 1.3), "circle-opacity": zoom(...CALOR.ponto), "circle-stroke-opacity": zoom(...CALOR.ponto) } },
     { id: "rios-n", type: "circle", source: "rios", minzoom: 4.6, filter: ["==", ["get", "s"], 0], layout: { visibility: "none" }, paint: { "circle-color": C.chuva, "circle-radius": zoom(4.6, 2.4, 9, 6), "circle-stroke-color": C.papel, "circle-stroke-width": 1.5 } },
     { id: "rios-f", type: "symbol", source: "rios", filter: [">", ["get", "s"], 0], layout: { visibility: "none", "icon-image": ["concat", "rio", ["get", "s"]], "icon-size": zoom(3, 0.72, 7, 1), "icon-allow-overlap": true, "symbol-sort-key": ["get", "s"] } },
     { id: "tremores", type: "circle", source: "tremores", layout: { visibility: "none", "circle-sort-key": ["get", "m"] }, paint: { "circle-color": C.tremor, "circle-opacity": 0.62, "circle-radius": ["interpolate", ["linear"], ["get", "m"], 1, 4, 3, 10, 5, 22], "circle-stroke-color": C.papel, "circle-stroke-width": 1.8 } },
@@ -102,10 +104,10 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     c = nova; if (!pronto) return; const k = classes(c);
     if (camadaPosta !== c.camada) {
       if ((camadaPosta === "nuvens") !== (c.camada === "nuvens")) recolore(); camadaPosta = c.camada; for (const [id, p] of [["cor", "fill-color"], ["cor-costura", "line-color"]]) m.setPaintProperty(id, p, pinturaCor(c.camada));
-      ve("trama", c.camada === "avisos" && TRAMA.matches); ve("focos", c.camada === "fogo"); ve("rios-n", c.camada === "enchentes"); for (const id of ["tremores", "trem-n"]) ve(id, c.camada === "tremores"); creditos();
+      ve("trama", c.camada === "avisos" && TRAMA.matches); for (const id of ["calor", "focos"]) ve(id, c.camada === "fogo"); ve("rios-n", c.camada === "enchentes"); for (const id of ["tremores", "trem-n"]) ve(id, c.camada === "tremores"); creditos();
     }
     for (let i = 0; i < k.length; i++) if (k[i] !== posto[i]) m.setFeatureState({ source: "mun", sourceLayer: "mun", id: L.cod(i) }, { k: k[i] }); posto = k;
-    if (c.camada === "fogo" && Fogo.pronto() && fogoPosto !== Fogo.quando()) { fogoPosto = Fogo.quando(); m.getSource("focos").setData(Fogo.geojson()); }
+    if (c.camada === "fogo" && Fogo.pronto() && fogoPosto !== Fogo.quando()) { fogoPosto = Fogo.quando(); m.getSource("focos").setData(Fogo.geojson()); folgaFogo = folgaCalor(Fogo.todos().map((o) => ({ x: mx(o.lon), y: my(o.lat), p: pesoFoco(o.n) }))); m.setPaintProperty("calor", "heatmap-intensity", forcaCalor()); m.setPaintProperty("calor", "heatmap-color", pinturaCalor()); }
     const comRios = c.camada === "enchentes" || (c.camada === "avisos" && !c.semRios); ve("rios-f", comRios); // no mapa de avisos entram os rios fora do normal; numa hora futura não, porque a leitura é de agora
     const rioAgora = (Rios.quandoGerado() || 1) + (Rios.vale() ? "" : " velho"); if (comRios && Rios.todas().length && rioPosto !== rioAgora) { rioPosto = rioAgora; m.getSource("rios").setData(pontos(Rios.todas().map((e) => [e.lon, e.lat, { s: Rios.sinal(e), e: e.n }]))); }
     if (c.camada === "tremores" && Tremores.todos().length && tremPosto !== Tremores.todos()[0].t) { tremPosto = Tremores.todos()[0].t; m.getSource("tremores").setData(pontos(Tremores.todos().map((t, n) => [t.lon, t.lat, { m: t.mag, n }]))); }
@@ -147,7 +149,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   const some = () => { ultimo = null; caixaDica.hidden = true; acende(-1); }; m.on("mouseout", some); m.on("movestart", some);
   m.on("click", umOuDois((e) => { // o duplo clique, quem trata é a própria biblioteca
     const dedo = e.originalEvent.pointerType === "touch" || !fino.matches, { i, f } = embaixo(e.point, dedo ? 14 : 4);
-    if (f && f.camada === "setor-f") return aoSetor(f); if (f && f.camada.startsWith("rios")) return aoEscolher(Rios.todas()[f.e].mun[0]); if (f && f.camada === "tremores") return aoEscolher(Tremores.todos()[f.n].i);
+    if (f && (f.camada === "setor-f" || (f.camada === "focos" && i === c.i))) return aoSetor(f); if (f && f.camada.startsWith("rios")) return aoEscolher(Rios.todas()[f.e].mun[0]); if (f && f.camada === "tremores") return aoEscolher(Tremores.todos()[f.n].i);
     if (i < 0) return; if (dedo && m.getZoom() < 5.4 && c.i < 0 && c.u !== L.uf(i)) return aoEstado(L.uf(i)); aoEscolher(i); // com o dedo, no Brasil inteiro, primeiro abre o estado: município ali tem 2 ou 3 pixels
   }));
   tela.addEventListener("keydown", (e) => { if (e.key !== "Enter") return; const { i } = embaixo(m.project(m.getCenter())); if (i >= 0) aoEscolher(i); });

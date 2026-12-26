@@ -16,7 +16,7 @@ export function criaPontinhos(cv, svg, { aoEscolher = () => {} } = {}) {
     if (!vivo || !v) return; const [cx, cy] = tela(V.x0, V.y0); Object.assign(svg.style, { left: cx + "px", top: cy + "px", width: V.l * v.e + "px" });
     ctx.clearRect(0, 0, W, H); if (!cena || !L.pronto()) return;
     if (!px.length) for (let i = 0; i < L.total(); i++) { const [lo, la] = L.sede(i); px.push(mx(lo)); py.push(my(la)); }
-    const k = classes(cena), cores = pal[cena.camada], r = Math.max(1.35, Math.min(9, v.e / 5200)), quem = cena.i >= 0 ? null : cena.u;
+    const k = classes(cena, true), cores = pal[cena.camada], r = Math.max(1.35, Math.min(9, v.e / 5200)), quem = cena.i >= 0 ? null : cena.u;
     for (let n = 0; n <= cores.length; n++) { // do mais fraco ao mais forte: o grave fica por cima
       ctx.beginPath(); const raio = n ? r * 1.25 : r * 0.8;
       for (let i = 0; i < k.length; i++) { if (k[i] !== n || (quem && L.uf(i) !== quem)) continue; const x = (px[i] - v.x) * v.e + W / 2, y = (py[i] - v.y) * v.e + H / 2; if (x < -9 || y < -9 || x > W + 9 || y > H + 9) continue; ctx.moveTo(x + raio, y); ctx.arc(x, y, raio, 0, 7); }

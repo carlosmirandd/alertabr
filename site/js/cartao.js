@@ -102,7 +102,7 @@ function rodape(x, M, w, C, l) { // só cita a fonte do que coube no cartão
   const f = [M.fonte, ...new Set(l.map((b) => b.fonte).filter(Boolean))].join(". "), t = linhas(x, f, w, 500, 11.5, 2); return { peso: 100, antes: 13, h: 17 + t.length * 14.5, faz: (X, Y) => { escreve(x, M.url.replace(/\/$/, ""), X, Y + 13, 700, 15, C.elo); escreve(x, t, X, Y + 29, 500, 11.5, C.tinta2, 14.5); } };
 }
 async function mapaDe(M, h, folga, D) { // o mesmo mapa do site, parado, no tema claro
-  const el = document.createElement("div"); el.className = "mapa-foto claro"; el.style.width = W + "px"; el.style.height = h + "px"; el.inert = true; el.innerHTML = `<div class="gl"></div><div class="dica" hidden></div><p class="credito"></p>`; document.body.append(el); let m = null;
+  if (M.mapa.camada === "fogo") await Dados.focos().catch(() => {}); const el = document.createElement("div"); el.className = "mapa-foto claro"; el.style.width = W + "px"; el.style.height = h + "px"; el.inert = true; el.innerHTML = `<div class="gl"></div><div class="dica" hidden></div><p class="credito"></p>`; document.body.append(el); let m = null;
   try {
     const { criaMapa } = await import("./mapa-2d.js"), a = M.mapa, c = { camada: a.camada, sev: a.sev || (D.P ? A.gravidades(D.P) : null), filtro: 0, u: a.u || 0, i: a.i ?? -1, ponto: a.ponto || null, setores: null, eu: null, f: D.estado && D.estado.f, D };
     m = await criaMapa(el, { cena: c, alvo: a.i >= 0 ? { i: a.i } : a.u ? { u: a.u } : { br: true }, folga, aoEscolher() {}, aoEstado() {}, dens: U }); return await m.foto();

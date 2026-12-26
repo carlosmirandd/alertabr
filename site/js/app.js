@@ -14,8 +14,9 @@ import { $, $$, poe, troca, recado, calmo, lateral, largo, escuro } from "./tela
 import * as Rios from "./rios.js";
 import * as Risco from "./risco.js";
 import * as Tremores from "./tremores.js";
+import * as Fogo from "./fogo.js";
 import { esc } from "./texto.js";
-import { frase, vezes } from "./pecas.js";
+import { frase, vezes, num } from "./pecas.js";
 import { SITE } from "./titulos.js";
 
 const { D } = Dados, C = window.ALERTABR || {}, raiz = document.documentElement;
@@ -74,7 +75,7 @@ async function ligaMapa(tipos = temWebgl() ? ["./mapa.js", "./mapa-2d.js"] : [".
   const falhou = (e) => { if (caiu) return; caiu = true; console.warn(tipo + " não abriu:", e); if (mapa && mapa === novo) mapa = null; try { novo && novo.fecha(); } catch (x) { /* já caiu */ } $("#mapa").classList.remove("pronto"); pontinhos.volta(); if (nuvens) nuvens.solta(); ligaMapa(resto); };
   try {
     const M = await import(tipo);
-    novo = await M.criaMapa($("#mapa"), { cena: cena(), alvo: alvo(), folga: folga(), dica, aoEscolher: (i) => vai(L.caminho(i) + sufixo(), { doMapa: true }), aoEstado: (u) => vai(L.caminhoUf(u) + sufixo()), aoSetor: (s) => recado(textoSetor(s), 9000), aoFalhar: falhou });
+    novo = await M.criaMapa($("#mapa"), { cena: cena(), alvo: alvo(), folga: folga(), dica, aoEscolher: (i) => vai(L.caminho(i) + sufixo(), { doMapa: true }), aoEstado: (u) => vai(L.caminhoUf(u) + sufixo()), aoSetor: (s) => recado(s.camada === "focos" ? textoFoco(s) : textoSetor(s), 9000), aoFalhar: falhou });
     mapa = novo; enquadra(); await novo.primeira; if (caiu) return; $("#mapa").classList.add("pronto"); setTimeout(() => { if (mapa === novo) pontinhos.para(); }, 500); pintaMapa(); controleNuvens();
   } catch (e) { falhou(e); }
 }
@@ -82,12 +83,14 @@ function semMapa() { mapa = null; $("#mapa").classList.remove("pronto"); $("#map
 function dica(i, f) { // o que aparece ao passar o mouse
   if (f && f.camada === "setor-f") return `<b>${f.agua ? "Área de enchente" : "Área de deslizamento"}</b>Risco ${f.muito ? "muito alto" : "alto"}`;
   if (f && f.camada.startsWith("rios")) { const e = Rios.todas()[f.e]; return `<b>${esc(e.nome)}</b>${esc(e.rio)}${!Rios.vale() ? ": sem leitura recente" : (e.sit > 0 ? " " + Rios.estado(e) : Rios.temSituacao(e) ? ": normal" : ": sem cota de referência") + (e.nivel != null ? ", " + Rios.metros(e.nivel) : "")}`; }
+  if (f && f.camada === "focos") return `<b>${i >= 0 ? esc(L.nomeCompleto(i)) : "Foco de calor"}</b>${esc(textoFoco(f))}`;
   if (f && f.camada === "tremores") { const t = Tremores.todos()[f.n]; return `<b>Magnitude ${Tremores.magnitude(t)}</b>${esc(L.nomeCompleto(t.i))}, ${Q.dia(t.t)}`; }
   if (i < 0) return ""; const nome = `<b>${esc(L.nomeCompleto(i))}</b>`;
   if (E.camada === "fogo") { const n = D.estado ? D.estado.f[i] || 0 : 0; return nome + (n ? vezes(n, "foco de calor", "focos de calor") + " em 24 horas" : "Nenhum foco de calor"); }
   if (E.camada === "enchentes") { const r = D.risco && Risco.doMunicipio(i); return nome + (r && r.sgb ? `${vezes(r.sgb.setores, "área de risco mapeada", "áreas de risco mapeadas")}` : "Sem área mapeada pelo SGB"); }
   if (E.camada === "tremores") return nome; const s = Lista.situacaoDe(i, D.P, E.t || Date.now()); return nome + (s.sev ? `<i class="s s${s.sev}"></i>` : "") + esc(s.texto);
 }
+const textoFoco = ({ k }) => { const o = Fogo.todos()[k], z = L.fuso(o.i); return `Foco visto ${Q.dia(o.t, z)}, às ${Q.hora(o.t, z)}${o.n > 1 ? `. Os satélites viram este ponto ${num(o.n)} vezes em 24 horas` : ""}.`; };
 const textoSetor = (s) => `${s.agua ? "Área de enchente" : "Área de deslizamento"}, risco ${s.muito ? "muito alto" : "alto"}${s.local ? ". " + s.local : ""}${s.pessoas ? `. ${vezes(s.pessoas, "pessoa", "pessoas")}` : ""}. Serviço Geológico do Brasil.`;
 const sufixo = () => (E.camada === "avisos" ? "" : "?mapa=" + E.camada);
 

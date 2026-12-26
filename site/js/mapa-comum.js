@@ -21,14 +21,25 @@ export function caixaDe(fc) { // caixa de um GeoJSON
   const b = [180, 90, -180, -90], anda = (x) => { if (typeof x[0] === "number") { b[0] = Math.min(b[0], x[0]); b[1] = Math.min(b[1], x[1]); b[2] = Math.max(b[2], x[0]); b[3] = Math.max(b[3], x[1]); } else x.forEach(anda); };
   fc.features.forEach((x) => anda(x.geometry.coordinates)); return b;
 }
-export function classes(c) { // cor de cada município conforme a camada: índice 0 (sem cor) a 5
+export function classes(c, pontos = false) { // cor de cada município conforme a camada: índice 0 (sem cor) a 5. O fogo só pinta município no mapa de pontos: nos outros ele é mancha e foco
   const k = new Uint8Array(L.total());
   if (c.camada === "avisos" && c.sev) for (let i = 0; i < k.length; i++) k[i] = !c.filtro || c.sev[i] === c.filtro ? c.sev[i] : 0;
-  if (c.camada === "fogo" && c.f) for (let i = 0; i < k.length; i++) k[i] = Fogo.faixa(c.f[i]);
+  if (pontos && c.camada === "fogo" && c.f) for (let i = 0; i < k.length; i++) k[i] = Fogo.faixa(c.f[i]);
   if (c.camada === "enchentes" && Risco.pronto()) for (const i in Risco.setoresPorMun()) k[i] = faixaSetores(Risco.setoresPorMun()[i][0]);
   return k;
 }
 export const paleta = (camada, el) => (camada === "fogo" ? [1, 2, 3, 4, 5].map((n) => cor("f" + n, el)) : camada === "enchentes" ? [1, 2, 3, 4, 5].map((n) => cor("r" + n, el)) : [cor("s1", el), cor("s2", el), cor("m3", el)]);
+// Mancha de calor dos focos: a densidade é a do "heatmap" do MapLibre, e o mapa em canvas repete a mesma conta. As listas são "zoom, valor, zoom, valor..."
+// Um foco sozinho soma perto de 0,3 e os lugares mais cheios passam de 30: por isso as paradas da cor vão crescendo, e não de tanto em tanto
+export const CALOR = { raio: [3, 7, 5, 15, 8, 46], forca: [2.5, 0.032, 3, 0.045, 5, 0.08, 7, 0.14, 8, 0.2], some: [6.6, 1, 8, 0], ponto: [6, 0, 7.2, 1], bola: [6, 1.9, 8, 4.2, 12, 9.5], lado: 11 / 8192, cheio: 60 };
+export const pesoFoco = (n) => Math.min(1, 0.4 + n * 0.12), tamanhoFoco = (n) => 0.85 + Math.min(n, 12) * 0.04; // foco visto mais vezes pesa mais e é maior
+const PARADAS = [[0, 1, 0], [0.0045, 1, 0.4], [0.011, 1, 0.95], [0.05, 2, 0.96], [0.17, 3, 0.98], [0.5, 4, 1], [1, 5, 1]]; // densidade, cor, opacidade
+export const rampaCalor = (el, folga = 1) => PARADAS.map(([d, n, op], k) => [k < 3 ? d * folga : d, cor("f" + n, el), op]);
+export const degradeCalor = () => { const l = PARADAS.slice(2), a = Math.log(l[0][0]); return l.map(([d, n]) => `var(--f${n}) ${Math.round((1 - Math.log(d) / a) * 100)}%`).join(", "); }; // a mesma escala, para a legenda
+export function folgaCalor(l) { // no tempo das queimadas há dez vezes mais focos: a escala cede, para o mapa não virar uma mancha só. l = [{ x, y, p }], no quadrado 0 a 1 do mapa
+  if (!l.length) return 1; const g = new Map(), k = (o) => Math.floor(o.x / CALOR.lado) * 1e5 + Math.floor(o.y / CALOR.lado); for (const o of l) g.set(k(o), (g.get(k(o)) || 0) + o.p);
+  const v = Float64Array.from(l, (o) => g.get(k(o))).sort(); return Math.max(0.35, Math.min(1, CALOR.cheio / v[Math.floor((v.length - 1) * 0.95)]));
+}
 export const CORES = ["agua", "terra", "vizinho", "fio", "divisa", "costa", "rotulo", "halo", "veu", "tinta", "papel", "tinta2", "s1", "s2", "s3", "m3", "trama", "chuva", "tremor", "elo", "f4", "setor-agua", "setor-terra"];
 
 export const creditos = (perto, nuvens) => [`<a href="https://www.ibge.gov.br/" target="_blank" rel="noopener">IBGE</a>`, perto ? `<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> Dados do <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>` : "", nuvens ? "Imagens: NASA GIBS e NOAA GOES-East" : ""].filter(Boolean).join(", ");

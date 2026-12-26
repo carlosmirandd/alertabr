@@ -1,7 +1,7 @@
 import test from "node:test"; import assert from "node:assert/strict"; import { gunzipSync } from "node:zlib";
 import { abreTile } from "../site/js/mvt.js"; import * as Risco from "../site/js/risco.js"; import { bruto, existe, json, L } from "./comum.mjs";
-globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.document ??= { documentElement: { dataset: {} }, querySelector: () => null, addEventListener() {} }; // o módulo das nuvens também desenha botões
-const Sat = await import("../site/js/satelite.js"), Ceu = await import("../site/js/ceu.js");
+globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.window ??= globalThis; globalThis.location ??= { hostname: "", search: "" }; globalThis.document ??= { documentElement: { dataset: {} }, querySelector: () => null, addEventListener() {} }; // o módulo das nuvens também desenha botões
+const Sat = await import("../site/js/satelite.js"), Ceu = await import("../site/js/ceu.js"), Mapa = await import("../site/js/mapa-comum.js");
 
 test("malha: os quadros do mapa existem e abrem, com os municípios pela posição", () => {
   const [z, x, y] = [7, 48, 72]; let b = bruto(`malha/${z}/${x}/${y}.pbf`); if (b[0] === 0x1f) b = gunzipSync(b); // o quadro onde fica Niterói
@@ -29,6 +29,11 @@ test("nuvens: céu limpo é transparente, nuvem alta é branca e só o topo de t
   assert.equal(Ceu.tom(20)[3], 0); let antes = -1; for (let t = 6; t >= -90; t -= 2) { const [, , , a] = Ceu.tom(t); assert.ok(a >= antes); antes = a; } // quanto mais fria, mais cobre
   for (const t of [-10, -30, -45]) { const [r, g, b] = Ceu.tom(t); assert.ok(Math.min(r, g, b) > 245, `${t} graus devia ser branco`); } for (const t of [-62, -75, -85]) { const [r, g, b] = Ceu.tom(t); assert.ok(b > g + 60 && r > g + 40, `${t} graus devia ser roxo`); }
   const px = new Uint8ClampedArray(256 * 256 * 4).fill(255); for (let n = 0; n < px.length; n += 4) { const c = n % 1024 < 512 ? [120, 120, 120] : [255, 60, 0]; px.set(c, n); } Ceu.pinta(px); assert.ok(px[3] < 8, "chão quente some"); assert.ok(px[1023] > 230 && px[1021] < px[1022], "topo a 58 graus negativos fica roxo e cobre o mapa");
+});
+test("fogo: o mapa mostra os pontos, não o município inteiro, e a escala cede em dia de muita queimada", () => {
+  const f = new Array(L.total()).fill(0); f[7] = 40; assert.equal(Mapa.classes({ camada: "fogo", f })[7], 0); assert.ok(Mapa.classes({ camada: "fogo", f }, true)[7] > 0); // só o mapa de pontos, usado enquanto o de verdade não abre, pinta município
+  const lugar = (n, x) => Array.from({ length: n }, () => ({ x, y: 0.6, p: 1 })); assert.equal(Mapa.folgaCalor([]), 1); assert.equal(Mapa.folgaCalor(lugar(30, 0.35)), 1); assert.equal(Mapa.folgaCalor(lugar(120, 0.35)), 0.5); assert.equal(Mapa.folgaCalor(lugar(9000, 0.35)), 0.35);
+  assert.match(Mapa.degradeCalor(), /^var\(--f1\) 0%, .*var\(--f5\) 100%$/);
 });
 test("áreas de risco: setor em que o ponto está, e 'sem setor' separado de 'sem risco'", () => {
   Risco.instala(json("data/risco.json")); assert.equal(Risco.doEstado(0).setores, 18936); assert.equal(Risco.doEstado(0).municipios, 1602); const q = (x, y, l) => ({ type: "Polygon", coordinates: [[[x, y], [x + l, y], [x + l, y + l], [x, y + l], [x, y]]] });

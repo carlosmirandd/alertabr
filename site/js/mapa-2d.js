@@ -7,10 +7,15 @@ import * as Rios from "./rios.js";
 import * as Tremores from "./tremores.js";
 import { formas, exato } from "./dados.js";
 import { abreTile } from "./mvt.js";
-import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, creditos, poeDica, umOuDois, desenhaRio, desenhaPino, mx, my, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
+import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, CALOR, pesoFoco, tamanhoFoco, rampaCalor, folgaCalor, creditos, poeDica, umOuDois, desenhaRio, desenhaPino, mx, my, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
 import { cor, $, calmo as semMovimento } from "./tela.js";
 
 const TAU = Math.PI * 2, LENTO = 24; // desenho que passa de 24 ms não é refeito a cada quadro
+function tabelaCalor(rampa) { // 1.024 cores prontas, da densidade 0 à 1. O índice é a raiz da densidade, para sobrar passo onde há um foco só
+  const t = new Uint8ClampedArray(4096), l = rampa.map(([d, c, op]) => [d, ...[1, 3, 5].map((k) => parseInt(c.slice(k, k + 2), 16) * op), op]); let k = 0;
+  for (let n = 0; n < 1024; n++) { const d = (n / 1023) ** 2; while (k < l.length - 2 && d > l[k + 1][0]) k++; const [a, b] = [l[k], l[k + 1]], q = Math.min(1, (d - a[0]) / (b[0] - a[0])), m = a.map((x, j) => x + (b[j] - x) * q); if (m[4] > 0) for (let j = 0; j < 4; j++) t[n * 4 + j] = j < 3 ? m[j + 1] / m[4] : m[4] * 255; }
+  return new Uint32Array(t.buffer);
+}
 const entre = (z, ...p) => { // valor entre paradas de zoom: entre(z, 5, 1, 9, 3)
   if (z <= p[0]) return p[1]; for (let k = 2; k < p.length; k += 2) if (z <= p[k]) return p[k - 1] + ((p[k + 1] - p[k - 1]) * (z - p[k - 2])) / (p[k] - p[k - 2]); return p[p.length - 1];
 };
@@ -89,6 +94,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
       f.globalAlpha = entre(z, PERTO, 0.3, 8.1, 1); f.fillStyle = C.agua; f.fill(T.agua); f.globalAlpha *= 0.8; f.strokeStyle = C.costa; f.lineWidth = dobra(z, 8, 1, 14, 5) * u; f.stroke(T.rio); f.lineWidth = dobra(z, 8, 0.2, 14, 1.6) * u; f.stroke(T.corrego);
       if (z > 14) { f.globalAlpha = entre(z, 14, 0, 14.6, 0.2); f.fillStyle = C.divisa; f.fill(T.casa); } f.strokeStyle = C.papel; for (let n = 4; n > 0; n--) { const [z0, a, z1, b] = LARGURA[n]; if (z < z0) continue; f.globalAlpha = 0.93; f.lineWidth = dobra(z, z0, a, z1, b) * u; f.stroke(T.via[n]); } f.globalAlpha = 1;
     });
+    if (c.camada === "fogo") calor(q);
     if (ceu.on >= 0) { if (folha2.width !== fw || folha2.height !== fh) { folha2.width = fw; folha2.height = fh; } f = alto; f.globalAlpha = 1; f.setTransform(1, 0, 0, 1, 0, 0); f.clearRect(0, 0, fw, fh); f.lineJoin = f.lineCap = "round"; }
     cada(f, q, MUN, (T, u) => {
       const risco = (n, tinta, larg, op = 1) => { f.globalAlpha = op; f.strokeStyle = tinta; f.lineWidth = larg * u; f.stroke(T.lim[n]); };
@@ -100,9 +106,22 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     if (sel) solta(f, q, sel, (u) => { f.strokeStyle = C.papel; f.lineWidth = entre(z, 4, 4.5, 10, 6.5) * u; f.stroke(sel.p); f.strokeStyle = C.tinta; f.lineWidth = entre(z, 4, 2, 10, 3) * u; f.stroke(sel.p); });
     f.setTransform(d, 0, 0, d, 0, 0); marca(q); letras(q, ruas); fim(q); f = baixo; custo = custo * 0.6 + (performance.now() - t0) * 0.4;
   }
+  const mesa = document.createElement("canvas"); let tintas = null, tintasDe = "", mesaDe = "", cede = 1;
+  function calor(q) { // mancha onde há muitos focos juntos: espalha cada foco num quadro menor, em duas passadas, e amplia com suavização
+    const z = v.z, op = entre(z, ...CALOR.some); if (op <= 0 || !focos.length) return; const raio = entre(z, ...CALOR.raio), passo = Math.max(1.5, raio / 4.5), R = raio / passo, n = Math.ceil(R), w = Math.ceil(q.w / passo) + 2 * n + 1, h = Math.ceil(q.h / passo) + 2 * n + 1, chave = [v.x, v.y, z, q.w, q.h, fogoPosto, C.f4].join();
+    if (chave !== mesaDe) {
+      mesaDe = chave; const a = new Float32Array(w * h), b = new Float32Array(w * h), cheia = new Uint8Array(h), nu = Float32Array.from({ length: 2 * n + 1 }, (_, k) => Math.exp(-4.5 * ((k - n) / R) ** 2)), I = entre(z, ...CALOR.forca) * cede * 0.3989;
+      for (const o of focos) { const x = (o.x * q.E + q.ox) / passo + n - 0.5, y = (o.y * q.E + q.oy) / passo + n - 0.5, i = Math.floor(x), j = Math.floor(y); if (i < 0 || j < 0 || i >= w - 1 || j >= h - 1) continue; const s = x - i, t = y - j, k = j * w + i; a[k] += o.p * (1 - s) * (1 - t); a[k + 1] += o.p * s * (1 - t); a[k + w] += o.p * (1 - s) * t; a[k + w + 1] += o.p * s * t; cheia[j] = cheia[j + 1] = 1; }
+      for (let j = 0; j < h; j++) if (cheia[j]) for (let i = 0; i < w; i++) { const p = a[j * w + i]; if (p) for (let k = Math.max(0, i - n), f = Math.min(w - 1, i + n); k <= f; k++) b[j * w + k] += p * nu[k - i + n]; }
+      a.fill(0); for (let j = 0; j < h; j++) if (cheia[j]) for (let k = Math.max(0, j - n), f = Math.min(h - 1, j + n); k <= f; k++) { const p = nu[k - j + n], de = j * w, ate = k * w; for (let i = 0; i < w; i++) a[ate + i] += b[de + i] * p; }
+      if (tintasDe !== C.f4 + cede) { tintasDe = C.f4 + cede; tintas = tabelaCalor(rampaCalor(el, cede)); } if (mesa.width !== w || mesa.height !== h) { mesa.width = w; mesa.height = h; }
+      const x = mesa.getContext("2d"), im = x.createImageData(w, h), px = new Uint32Array(im.data.buffer); for (let k = 0; k < px.length; k++) if (a[k] > 0) px[k] = tintas[(Math.sqrt(Math.min(1, a[k] * I)) * 1023) | 0]; x.putImageData(im, 0, 0);
+    }
+    f.save(); f.setTransform(d, 0, 0, d, 0, 0); f.globalAlpha = op; f.imageSmoothingEnabled = true; f.imageSmoothingQuality = "high"; f.drawImage(mesa, -n * passo, -n * passo, w * passo, h * passo); f.restore();
+  }
   function marca(q) { // focos, rios e tremores
     const z = v.z, X = (o) => o.x * q.E + q.ox, Y = (o) => o.y * q.E + q.oy, dentro = (x, y) => x > -30 && y > -30 && x < q.w + 30 && y < q.h + 30, bola = (x, y, r, tinta, op, casca) => { f.beginPath(); f.arc(x, y, r, 0, TAU); f.globalAlpha = op; f.fillStyle = tinta; f.fill(); f.globalAlpha = 1; f.lineWidth = casca; f.strokeStyle = C.papel; f.stroke(); };
-    if (c.camada === "fogo" && z >= 5 && focos.length) { const r = entre(z, 5, 1.8, 8, 4, 12, 9); f.fillStyle = C.f4; f.strokeStyle = C.papel; f.lineWidth = entre(z, 5, 0.4, 8, 1.2); for (const o of focos) { const x = X(o), y = Y(o); if (!dentro(x, y)) continue; f.beginPath(); f.arc(x, y, r, 0, TAU); f.fill(); f.stroke(); } }
+    if (c.camada === "fogo" && z >= CALOR.ponto[0] && focos.length) { const r = entre(z, ...CALOR.bola); f.fillStyle = C.f4; f.strokeStyle = C.papel; f.lineWidth = entre(z, 6, 0.6, 8, 1.3); f.globalAlpha = entre(z, ...CALOR.ponto); for (const o of focos) { const x = X(o), y = Y(o); if (!dentro(x, y)) continue; f.beginPath(); f.arc(x, y, r * o.g, 0, TAU); f.fill(); f.stroke(); } f.globalAlpha = 1; }
     for (const o of marcas) { const x = X(o), y = Y(o); if (!dentro(x, y)) continue; if (o.camada === "tremores") bola(x, y, (o.r = entre(o.m, 1, 4, 3, 10, 5, 22)), C.tremor, 0.62, 1.8); else if (!o.s) { if (z >= 4.6) bola(x, y, (o.r = entre(z, 4.6, 2.4, 9, 6)), C.chuva, 1, 1.5); else o.r = 0; } else { const e = entre(z, 3, 0.72, 7, 1); o.r = 15 * e; f.save(); f.translate(x, y); f.scale(e, e); desenhaRio(f, o.s, C); f.restore(); } }
   }
   function fim(q) { // o pino do endereço e o "você está aqui" ficam por cima de tudo
@@ -222,6 +241,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     const E = escala(), x = v.x + (X - W / 2) / E, y = v.y + (Y - H / 2) / E; let achado = null, perto = 1e9, i = -1;
     for (const s of setores) if (prova.isPointInPath(s.p, (x - s.ox) * s.S, (y - s.oy) * s.S, "evenodd")) achado = { camada: "setor-f", ...s.dados };
     for (const o of marcas) { const m = Math.hypot((o.x - x) * E, (o.y - y) * E); if (o.r && m <= o.r + raio && m < perto) { perto = m; achado = { camada: o.camada, ...o.dados }; } }
+    if (c.camada === "fogo" && v.z >= CALOR.ponto[2] - 0.6) { const r = entre(v.z, ...CALOR.bola) + raio; for (const o of focos) { const m = Math.hypot((o.x - x) * E, (o.y - y) * E); if (m <= r && m < perto) { perto = m; achado = { camada: "focos", k: o.k }; } } }
     const z = Math.max(MUN.min, Math.min(MUN.max, Math.floor(v.z + 1e-6))), n = 2 ** z; if (x >= MUN.caixa[0] && x <= MUN.caixa[2] && y >= MUN.caixa[1] && y <= MUN.caixa[3]) for (const T of melhores(MUN, z, Math.floor(x * n), Math.floor(y * n))) { const t = 2 ** T.z, ux = (x * t - T.x) * T.ext, uy = (y * t - T.y) * T.ext; for (const o of T.mun) if (ux >= o.b[0] && ux <= o.b[2] && uy >= o.b[1] && uy <= o.b[3] && prova.isPointInPath(o.p, ux, uy)) i = o.i; }
     return { i, f: achado };
   }
@@ -231,7 +251,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   tela.addEventListener("pointerleave", some);
   const toca = umOuDois((p, dedo) => clica(p, dedo), (p) => { solto = true; voa(zoomEm(p[0], p[1], v.z + 1), semMovimento() ? 0 : 260); });
   function clica([X, Y], dedo) {
-    const { i, f: o } = embaixo(X, Y, dedo ? 14 : 4); if (o && o.camada === "setor-f") return aoSetor(o); if (o && o.camada.startsWith("rios")) return aoEscolher(Rios.todas()[o.e].mun[0]); if (o && o.camada === "tremores") return aoEscolher(Tremores.todos()[o.n].i);
+    const { i, f: o } = embaixo(X, Y, dedo ? 14 : 4); if (o && (o.camada === "setor-f" || (o.camada === "focos" && i === c.i))) return aoSetor(o); if (o && o.camada.startsWith("rios")) return aoEscolher(Rios.todas()[o.e].mun[0]); if (o && o.camada === "tremores") return aoEscolher(Tremores.todos()[o.n].i);
     if (i < 0) return; if (dedo && v.z < 5.4 && c.i < 0 && c.u !== L.uf(i)) return aoEstado(L.uf(i)); aoEscolher(i);
   }
 
@@ -240,7 +260,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   function pinta(nova) {
     c = nova; const novas = classes(c); if (camadaPosta !== c.camada) { camadaPosta = c.camada; cores(); pal = paleta(c.camada, el); versao++; } if (novas.some((x, n) => x !== k[n])) versao++; k = novas;
     marcas = c.camada === "enchentes" || (c.camada === "avisos" && !c.semRios) ? (c.camada === "avisos" ? Rios.fora() : Rios.todas()).map((e) => ({ x: mx(e.lon), y: my(e.lat), s: Rios.sinal(e), camada: "rios", dados: { e: e.n } })).sort((a, b) => a.s - b.s) : c.camada === "tremores" ? Tremores.todos().map((t, n) => ({ x: mx(t.lon), y: my(t.lat), m: t.mag, n, camada: "tremores", dados: { n } })) : [];
-    if (c.camada === "fogo" && Fogo.pronto() && fogoPosto !== Fogo.quando()) { fogoPosto = Fogo.quando(); focos = Fogo.geojson().features.map((q) => ({ x: mx(q.geometry.coordinates[0]), y: my(q.geometry.coordinates[1]) })); }
+    if (c.camada === "fogo" && Fogo.pronto() && fogoPosto !== Fogo.quando()) { fogoPosto = Fogo.quando(); focos = Fogo.todos().map((o, k) => ({ x: mx(o.lon), y: my(o.lat), k, n: o.n, p: pesoFoco(o.n), g: tamanhoFoco(o.n) })).sort((a, b) => a.n - b.n); cede = folgaCalor(focos); }
     if (selPosta !== c.i) {
       const i = (selPosta = c.i), poe = (geo) => { if (selPosta === i) { sel = contorno(geo); versao++; suja(); } }; sel = null; versao++; let bom = false;
       if (i >= 0) { formas(L.sigla(i)).then((q) => { if (!bom) poe(q.de(L.cod(i))); }, () => { if (selPosta === i && !bom) selPosta = -2; }); exato(i).then((q) => { bom = true; poe(q); }, () => {}); }

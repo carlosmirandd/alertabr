@@ -13,6 +13,7 @@ import { GUIA, ORDEM, guiasDe as GUIAS } from "./guia-dados.js";
 import { esc, capitaliza } from "./texto.js";
 import { ico, losango } from "./icones.js";
 import { D, meusLugares, velho } from "./dados.js";
+import { degradeCalor } from "./mapa-comum.js";
 import { num, gente, vezes, municipios, frase, fora, secao, vazio, osso, sinal, aviso, fone, linkGuia, linhaLugar, nomeLugar, hrefLugar, leitura, comPartilha } from "./pecas.js";
 
 const PASSO = 3; // horas por coluna da régua
@@ -139,11 +140,11 @@ function mapeadas(K) {
 export const faixaSetores = (n) => (n <= 0 ? 0 : n < 4 ? 1 : n < 10 ? 2 : n < 25 ? 3 : n < 60 ? 4 : 5);
 
 // ---------- fogo ----------
-function legendaFogo(K) { const r = D.estado && D.estado.resumo; return `<h3 class="cola">Focos por município, no mapa</h3>${escada("f", Fogo.NOME_FAIXA, "Focos por município")}${comPartilha(leitura(D))}${!K.u && r && r.focosRef != null ? `<p class="peq" style="margin-top:10px">O mesmo fogo é visto por vários satélites no dia. Só no satélite de referência do INPE foram ${num(r.focosRef)}: é com esse número que se compara um dia com outro.</p>` : ""}`; }
+function legendaFogo(K) { const r = D.estado && D.estado.resumo; return `<div class="rampa" role="img" aria-label="Escala de cores do mapa: quanto mais escura a mancha, mais focos juntos."><i style="background-image:linear-gradient(to right, ${degradeCalor()})"></i><span>Um foco</span><span>Muitos focos juntos</span></div><p>Cada foco é um ponto quente que o satélite viu. Aproxime o mapa para ver um por um.</p>${comPartilha(leitura(D))}${!K.u && r && r.focosRef != null ? `<p class="peq" style="margin-top:10px">O mesmo fogo é visto por vários satélites no dia. Só no satélite de referência do INPE foram ${num(r.focosRef)}: é com esse número que se compara um dia com outro.</p>` : ""}`; }
 function ondeQueima(K) {
   if (!D.estado) return osso(60, 4); const l = Fogo.maiores(D.estado.f, K.E.todas ? 30 : 8, K.dentro), max = l.length ? l[0].n : 1;
   if (!l.length) return secao("Onde queima mais", vazio(`Nenhum foco de calor detectado ${L.noEstado(K.u)} nas últimas 24 horas.`));
-  return secao("Onde queima mais", `<ul class="lista">${l.map(({ i, n }) => `<li><a class="linha" href="${L.caminho(i)}?mapa=fogo" style="grid-template-columns:1fr auto"><span><b>${esc(K.u ? L.nome(i) : L.nomeCompleto(i))}</b><span class="barra" style="--cor:var(--f${Fogo.faixa(n)});display:block;width:${Math.max(2, (n / max) * 100).toFixed(1)}%"></span></span><span class="num">${num(n)}</span></a></li>`).join("")}</ul>`, `Fonte: ${fora("https://terrabrasilis.dpi.inpe.br/queimadas/portal/", "INPE, Programa Queimadas")}. Foco é um ponto quente visto do espaço: pode ser incêndio, queima autorizada ou uma indústria. Viu fogo no mato? Ligue 193.`);
+  return secao("Onde queima mais", `<ul class="lista">${l.map(({ i, n }) => `<li><a class="linha" href="${L.caminho(i)}?mapa=fogo" style="grid-template-columns:1fr auto"><span><b>${esc(K.u ? L.nome(i) : L.nomeCompleto(i))}</b><span class="barra" style="--cor:var(--f3);display:block;width:${Math.max(2, (n / max) * 100).toFixed(1)}%"></span></span><span class="num">${num(n)}</span></a></li>`).join("")}</ul>`, `Fonte: ${fora("https://terrabrasilis.dpi.inpe.br/queimadas/portal/", "INPE, Programa Queimadas")}. Foco é um ponto quente visto do espaço: pode ser incêndio, queima autorizada ou uma indústria. Viu fogo no mato? Ligue 193.`);
 }
 // ---------- tremores ----------
 export const linhaTremor = (x, km = null) => `<li><div class="linha"><span class="bola" style="--d:${Math.max(10, 8 + x.mag * 6).toFixed(0)}px" aria-hidden="true"></span><span><b>Magnitude ${Tremores.magnitude(x)}</b><small>${esc(L.nomeCompleto(x.i))}${km != null ? `, a ${num(km)} km daqui` : ""}</small><small>${capitaliza(Q.dia(x.t))}, às ${Q.hora(x.t)}. ${capitaliza(Tremores.sentido(x.mag))}</small></span></div></li>`;
