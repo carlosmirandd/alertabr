@@ -68,14 +68,19 @@ function extremos(v) { // máxima e mínima de cada trecho de 24 h, sem números
 function picosChuva(c) { const out = []; let ini = -1; for (let k = 0; k <= c.length; k++) { const m = k < c.length && c[k] >= 0.1; if (m && ini < 0) ini = k; if (!m && ini >= 0) { let p = ini; for (let q = ini; q < k; q++) if (c[q] > c[p]) p = q; if (c[p] >= 0.5 && (!out.length || p - out[out.length - 1] >= 3)) out.push(p); ini = -1; } } return out; }
 
 // ---------- régua do rio: nível de agora contra as cotas oficiais ----------
-export function rio(e, { w = 128, h = 178 } = {}) {
+export function rio(e, { w = 136, h = 178 } = {}) {
   const cotas = (e.cotas || []).map((c, k) => (c ? { c, k } : null)).filter(Boolean), alto = Math.max(e.nivel || 0, ...cotas.map((c) => c.c)) * 1.07 || 100, baixo = Math.min(0, e.nivel ?? 0), y = (v) => 6 + (1 - (v - baixo) / (alto - baixo)) * (h - 12), base = h - 6, L = 30;
-  let out = "", rot = "", ult = Infinity; const passo = [10, 25, 50, 100, 200, 250, 500, 1000].find((p) => (alto - baixo) / p <= 12) || 2000;
+  let out = "", rot = ""; const passo = [10, 25, 50, 100, 200, 250, 500, 1000].find((p) => (alto - baixo) / p <= 12) || 2000;
   for (let v = Math.ceil(baixo / passo) * passo, k = 0; v < alto; v += passo, k++) out += k % 2 ? "" : `<rect class="dente" x="0" y="${f1(y(Math.min(alto, v + passo)))}" width="9" height="${f1(y(v) - y(Math.min(alto, v + passo)))}"/>`;
   out = `<rect class="haste" x="0" y="6" width="${L}" height="${h - 12}" rx="3"/>` + out;
   if (e.nivel != null) out += `<rect class="agua" x="9" y="${f1(y(e.nivel))}" width="${L - 9}" height="${f1(base - y(e.nivel))}"/><path class="nivel" d="M0 ${f1(y(e.nivel))}H${L + 6}"/>`;
-  for (const { c, k } of [...cotas].reverse()) { const yy = y(c); out += `<path class="cota" d="M${L + 2} ${f1(yy)}H${w}"/>`; }
-  for (const { c, k } of cotas) { let yy = y(c) - 4; if (yy > ult - 13) yy = ult - 13; ult = yy; rot += `<text x="${w}" y="${f1(Math.max(10, yy))}" text-anchor="end">${["Atenção", "Alerta", "Inundação", "Severa"][k]} <tspan class="forte">${metro(c)}</tspan></text>`; }
+  const rs = cotas.map((o) => ({ ...o, y: y(o.c), r: y(o.c) })).sort((p, q) => p.c - q.c); // r = a altura do rótulo; cotas próximas afastam os rótulos, e o traço faz a ligação
+  for (let n = 1; n < rs.length; n++) rs[n].r = Math.min(rs[n].r, rs[n - 1].r - 15);
+  for (let n = rs.length - 1, teto = 7; n >= 0; n--) { rs[n].r = Math.max(rs[n].r, teto); teto = rs[n].r + 15; }
+  for (const o of rs) {
+    out += `<path class="cota" d="M${L} ${f1(o.y)}h3L${L + 9} ${f1(o.r)}h3"/>`;
+    rot += `<text x="${L + 15}" y="${f1(o.r + 4)}">${["Atenção", "Alerta", "Inundação", "Severa"][o.k]}</text><text class="forte" x="${w}" y="${f1(o.r + 4)}" text-anchor="end">${metro(o.c)}</text>`;
+  }
   return `<svg class="regua-rio" viewBox="0 0 ${w} ${h}" role="img" aria-label="Nível do rio${e.nivel != null ? ": " + metro(e.nivel) + " metros" : " sem leitura"}. ${cotas.map(({ c, k }) => `Cota de ${COTAS[k].toLowerCase()}: ${metro(c)} metros`).join(". ")}.">${out}${rot}</svg>`;
 }
 const metro = (cm) => (cm / 100).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 2 });

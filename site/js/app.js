@@ -43,7 +43,13 @@ function pinta() {
   camadas(); controleNuvens(); pintaMapa();
 }
 const larga = (el) => el.clientWidth >= 620;
-function camadas() { for (const r of $$('input[name="mapa"]')) r.checked = r.value === E.camada; }
+let camadaVista = "";
+function camadas() {
+  for (const r of $$('input[name="mapa"]')) r.checked = r.value === E.camada;
+  if (camadaVista === E.camada) return;
+  const fila = $(".camadas"), b = $(`input[name="mapa"][value="${E.camada}"]`).parentElement; // a camada escolhida nunca fica escondida fora da tela
+  fila.scrollTo({ left: b.offsetLeft - (fila.clientWidth - b.offsetWidth) / 2, behavior: camadaVista && !calmo() ? "smooth" : "auto" }); camadaVista = E.camada;
+}
 
 // ---------- mapa ----------
 function cena() { // o que o mapa precisa saber para se desenhar
@@ -55,7 +61,7 @@ function pintaMapa() { if (marcado) return; marcado = true; requestAnimationFram
 const alvo = () => (E.vista === "mun" ? (E.lugar && E.lugar.lat != null ? { ponto: [E.lugar.lon, E.lugar.lat], i: E.i } : { i: E.i }) : E.so ? { lista: E.so.lista } : E.lu ? { u: E.lu } : { br: true });
 function folga() { // o pedaço do mapa que os painéis não cobrem
   const b = 14 + parseFloat(getComputedStyle(raiz).getPropertyValue("--ad-h") || 0);
-  if (lateral.matches) return { left: 24, right: (largo.matches && aberta() ? 420 : 0) + 64, top: 64, bottom: b + 10 };
+  if (lateral.matches) return { left: 44, right: (largo.matches && aberta() ? 420 : 0) + 64, top: innerHeight < 500 ? 52 : 64, bottom: b + (innerHeight < 500 ? 22 : 10) };
   return { left: 18, right: 18, top: 126, bottom: Math.min(innerHeight * 0.62, daVez().visivel()) + b };
 }
 let ultimoAlvo = "";

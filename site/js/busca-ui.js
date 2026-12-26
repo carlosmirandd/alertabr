@@ -22,7 +22,7 @@ export function criaBusca({ vai, localiza, perto, aoMudar = () => {} }) {
   const marca = (i) => { const s = situacaoDe(i); return s.sev ? losango(s.risco, s.sev, s.prev ? "prev" : "") : ico("pino"); };
   const situ = (i) => { const s = situacaoDe(i); return s.sev ? `<span class="so-leitor">. ${esc(s.texto)}</span>` : ""; };
   const deUf = (u) => ({ nome: esc(L.NOME_UF[u]), sub: `Estado, ${municipios(L.daUf(u).length)}`, frente: ico("mapa"), href: L.caminhoUf(u) });
-  const deMun = (i, q = "") => ({ nome: q ? B.realce(L.nome(i), q) : esc(L.nome(i)), sub: `${esc(L.NOME_UF[L.uf(i)])}${situ(i)}`, frente: marca(i), href: L.caminho(i), fim: L.hab(i) >= 1e4 ? num(L.hab(i) / 1e3) + " mil hab." : "" });
+  const deMun = (i, q = "") => ({ nome: q ? B.realce(L.nome(i), q) : esc(L.nome(i)), sub: `${esc(L.NOME_UF[L.uf(i)])}${situ(i)}`, frente: marca(i), href: L.caminho(i), fim: L.hab(i) >= 1e6 ? (L.hab(i) / 1e6).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " mi hab." : L.hab(i) >= 1e4 ? num(L.hab(i) / 1e3) + " mil hab." : "" });
   const deLugar = (r, q) => ({ nome: B.realce(r.nome, q), sub: esc(B.localDe(r)) + situ(r.i), frente: marca(r.i), href: `${L.caminho(r.i)}/${L.slug(r.nome)}` });
   const dePonto = (p) => ({ nome: esc(p.nome), sub: esc(p.onde), frente: ico("pino"), ponto: p, href: "#endereco" });
   const deSalvo = (l) => { const i = L.posicao(l.c); return { nome: esc(nomeLugar(l)), sub: esc(situacaoDe(i).texto), frente: marca(i), href: hrefLugar(l) }; };

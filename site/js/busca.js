@@ -3,7 +3,7 @@ import * as L from "./lugares.js";
 import { normaliza, semAcento, GENERICAS, LIGACAO, esc } from "./texto.js";
 
 export const TIPO = { b: "Bairro", d: "Distrito", r: "Região administrativa", p: "Povoado", l: "Lugarejo", n: "Núcleo urbano", u: "Núcleo rural", a: "Agrovila", i: "Aldeia indígena", q: "Comunidade quilombola", o: "Localidade" };
-const PESO_TIPO = { b: 4, r: 5, d: 4, p: 2, n: 2, i: 2, q: 2, a: 1, l: 1, u: 1, o: 0 };
+const PESO_TIPO = { b: 2, r: 2, d: 2, p: 1, n: 1, i: 1, q: 1, a: .5, l: .5, u: .5, o: 0 };
 
 // ---------- o que a pessoa digitou ----------
 export function interpreta(q) {
@@ -16,8 +16,8 @@ export function interpreta(q) {
     if (L.dentroDoBrasil(b, a)) return { tipo: "ponto", lon: b, lat: a };
     if (L.dentroDoBrasil(a, b)) return { tipo: "ponto", lon: a, lat: b }; // colou longitude antes da latitude
   }
-  const n = normaliza(t), palavras = n.split(" ").filter(Boolean);
-  return palavras.length ? { tipo: "texto", n, palavras, uteis: palavras.filter((p) => !LIGACAO.has(p)), rua: /^(rua|r|avenida|av|travessa|tv|estrada|estr|rodovia|rod|alameda|praca|largo|beco|ladeira|servidao)\b/.test(semAcento(t).toLowerCase()) } : { tipo: "vazio" };
+  const n = normaliza(t), palavras = n.split(" ").filter(Boolean), sem = n.replace(/^(bairro|cidade|municipio|distrito|povoado) (d[eoa]s? )?(?=..)/, ""); // "bairro centro", "cidade de santos"; mas "cidade de deus" é nome mesmo, e vale o que casar melhor
+  return palavras.length ? { tipo: "texto", n, palavras, sem: sem !== n ? sem : "", uteis: palavras.filter((p) => !LIGACAO.has(p)), rua: /^(rua|r|avenida|av|travessa|tv|estrada|estr|rodovia|rod|alameda|praca|largo|beco|ladeira|servidao)\b/.test(semAcento(t).toLowerCase()) } : { tipo: "vazio" };
 }
 
 // Damerau-Levenshtein com corte: "Niteori" e "Niterio" ainda acham Niterói
@@ -46,11 +46,16 @@ function monta() {
   MUN = Object.assign(j.n.map((n, i) => { const t = normaliza(n); return { t, p: t.split(" "), pop: Math.log10((j.h[i] || 1) + 1) }; }), { j });
   EST = L.UFS.map((u) => { const t = normaliza(L.NOME_UF[u]); return { u, t, s: L.SIGLA[u].toLowerCase(), p: [...t.split(" "), L.SIGLA[u].toLowerCase()] }; });
 }
+// Quem procura um nome repetido quase sempre quer o lugar onde mora mais gente: a ordem segue a população, e o lugar sem população publicada entra com uma parte da do município.
+const FATIA = { d: 0.1, r: 0.3, b: 0.02 };
+const gente = (x) => Math.log10(1 + (x.hab || (FATIA[x.t] ? Math.min(120000, 10 ** MUN[x.i].pop * FATIA[x.t]) : 200)));
 const comeca = (palavras, k) => palavras.some((p) => p.startsWith(k));
 const ufDe = (u) => EST.find((e) => e.u === u);
 
+const semRepetir = (l, chave) => { const v = new Set(); return l.sort((a, b) => b.pontos - a.pontos).filter((r) => { const k = chave(r); return !v.has(k) && v.add(k); }); };
 export function cidades(q, perto = null, max = 12) {
   monta(); const c = typeof q === "string" ? interpreta(q) : q; if (c.tipo !== "texto") return [];
+  if (c.sem) return semRepetir([...cidades({ ...c, sem: "" }, perto, max), ...cidades(c.sem, perto, max).map((r) => ({ ...r, pontos: r.pontos - 4 }))], (r) => r.tipo + (r.i ?? r.u)).slice(0, max);
   const { n, uteis, palavras } = c, usa = uteis.length ? uteis : palavras, out = [];
   // estados: "rj", "rio de janeiro", "pernambuco"
   for (const e of EST) {
@@ -78,11 +83,14 @@ export function cidades(q, perto = null, max = 12) {
       if (d <= lim + 0.5 && d <= 2.5) out.push({ tipo: "mun", i, pontos: 46 - d * 12 + bonus(i), quase: true });
     }
   }
-  // "rua gavião peixoto niterói": a cidade citada no fim do texto também serve de resposta
-  if (palavras.length > 1 && !out.some((o) => o.pontos >= 50)) for (let k = 1; k < palavras.length; k++) {
-    const resto = palavras.slice(k), u = resto.length > 1 && EST.find((e) => e.s === resto[resto.length - 1]), alvo = (u ? resto.slice(0, -1) : resto).join(" ");
-    const l = []; MUN.forEach((m, i) => { if (m.t === alvo && (!u || L.uf(i) === u.u) && !achou.has(i)) l.push({ tipo: "mun", i, pontos: 36 + bonus(i), parte: true }); });
-    if (l.length) { out.push(...l.sort((a, b) => b.pontos - a.pontos).slice(0, 3)); break; }
+  // "rua gavião peixoto niterói", "porto alegre centro": a cidade citada no fim ou no começo do texto também serve de resposta
+  if (palavras.length > 1 && !out.some((o) => o.pontos >= 50)) {
+    const citada = (ps) => {
+      const u = ps.length > 1 && EST.find((e) => e.s === ps[ps.length - 1]), alvo = (u ? ps.slice(0, -1) : ps).join(" "), l = [];
+      MUN.forEach((m, i) => { if (m.t === alvo && (!u || L.uf(i) === u.u) && !achou.has(i)) l.push({ tipo: "mun", i, pontos: 36 + bonus(i), parte: true }); });
+      return l.sort((a, b) => b.pontos - a.pontos).slice(0, 3);
+    };
+    for (let k = 1; k < palavras.length; k++) { const l = [...citada(palavras.slice(k)), ...citada(palavras.slice(0, -k))]; if (l.length) { out.push(...l); break; } }
   }
   return out.sort((a, b) => b.pontos - a.pontos).slice(0, max);
 }
@@ -104,26 +112,28 @@ export function criaLugares({ indice, carrega }) { // indice() -> {folhas, nos};
   }
   async function procura(q, perto = null, max = 12) {
     monta(); const c = typeof q === "string" ? interpreta(q) : q; if (c.tipo !== "texto") return [];
+    if (c.sem) { const [a, b] = await Promise.all([procura({ ...c, sem: "" }, perto, max), procura(c.sem, perto, max)]); return semRepetir([...a, ...b.map((r) => ({ ...r, pontos: r.pontos - 4 }))], (r) => r.i + r.nome).slice(0, max); }
     await pegaIndice();
     const { n, uteis, palavras } = c, usa = uteis.length ? uteis : palavras;
     let chaves = usa.filter((k) => k.length >= 2 && !GENERICAS.has(k)); if (!chaves.length) chaves = usa.filter((k) => k.length >= 2);
-    if (usa[0]?.length >= 2 && !chaves.includes(usa[0])) chaves.push(usa[0]); // "centro campinas", "vila isabel"
-    const ids = [...new Set(chaves.slice(0, 4).map(chaveDe).filter(Boolean))]; if (!ids.length) return [];
+    for (const k of [usa[0], usa[usa.length - 1]]) if (k?.length >= 2 && !chaves.includes(k)) chaves.unshift(k); // "centro niterói", "porto alegre centro", "vila isabel"
+    const ids = [...new Set(chaves.slice(0, 5).map(chaveDe).filter(Boolean))]; if (!ids.length) return [];
     const partes = await Promise.allSettled(ids.map(fatia)); if (partes.every((p) => p.status === "rejected")) throw new Error("busca fora do ar");
     const vistos = new Set(), out = [];
     for (const p of partes) if (p.status === "fulfilled") for (const x of p.value) {
       const id = x.i + "|" + x.n; if (vistos.has(id)) continue; vistos.add(id);
       let pts = 0;
-      if (x.n === n) pts = 80; else if (x.n.startsWith(n)) pts = 58;
+      if (x.n === n) pts = 72; else if (x.n.startsWith(n)) pts = 69;
       else {
-        const m = MUN[x.i], e = ufDe(L.uf(x.i)); let noNome = 0, noLugar = 0, tudo = true, erro = 0; const casou = [];
+        const m = MUN[x.i], e = ufDe(L.uf(x.i)); let noNome = 0, noLugar = 0, forte = 0, tudo = true, erro = 0; const casou = [];
         for (const k of usa) {
-          if (comeca(x.p, k)) { noNome++; casou.push(k); } else if (comeca(m.p, k) || e.s === k || (k.length >= 4 && comeca(e.p, k))) noLugar++;
+          if (comeca(x.p, k)) { noNome++; casou.push(k); } else if (comeca(m.p, k) || e.s === k || (k.length >= 4 && comeca(e.p, k))) { noLugar++; if (!GENERICAS.has(k)) forte++; }
           else { const lim = folga(k.length); let d = 9; if (lim) for (const w of x.p) d = Math.min(d, distancia(k, w, lim), w.length > k.length ? distancia(k, w.slice(0, k.length), lim) + 0.5 : 9); if (d <= lim) { erro += d; noNome++; casou.push(k); } else { tudo = false; break; } }
         }
-        if (tudo && noNome) { const so = x.p.filter((w) => !LIGACAO.has(w)).join(" "), dito = casou.join(" "); pts = (so === dito ? 80 : so.startsWith(dito) ? 56 : 44) + noLugar * 6 - erro * 16; }
+        // só palavra comum no nome não basta: "nova iguaçu" não é a Nova América de Nova Iguaçu
+        if (tudo && noNome) { const so = x.p.filter((w) => !LIGACAO.has(w)).join(" "), dito = casou.join(" "); pts = (so === dito ? 72 : (so.startsWith(dito) ? 62 : 46) - (noLugar && casou.every((k) => GENERICAS.has(k)) ? 14 : 0)) + forte * 10 - erro * 16; }
       }
-      if (pts > 0) out.push({ tipo: "lugar", nome: x.nome, t: x.t, i: x.i, lat: x.lat, lon: x.lon, hab: x.hab, pontos: pts + (x.hab ? Math.log10(x.hab + 1) * 2 : x.t === "d" || x.t === "r" ? MUN[x.i].pop * 1.4 : 0) + PESO_TIPO[x.t] + MUN[x.i].pop * 1.4 + (perto ? Math.max(0, 18 - L.km(perto, L.sede(x.i)) / 20) : 0) });
+      if (pts > 0) out.push({ tipo: "lugar", nome: x.nome, t: x.t, i: x.i, lat: x.lat, lon: x.lon, hab: x.hab, pontos: pts + gente(x) * 3 + PESO_TIPO[x.t] + (perto ? Math.max(0, 18 - L.km(perto, L.sede(x.i)) / 20) : 0) });
     }
     return out.sort((a, b) => b.pontos - a.pontos).slice(0, max);
   }

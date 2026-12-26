@@ -1,5 +1,5 @@
 import test from "node:test"; import assert from "node:assert/strict";
-import { BACIAS, chaveValida, estacoesDoMapa, relatorio } from "../shared/sace.mjs"; import { situacoes, niveis } from "../relay/rios.mjs"; import * as Rios from "../site/js/rios.js"; import { json, ESTRELA } from "./comum.mjs";
+import { BACIAS, chaveValida, estacoesDoMapa, relatorio } from "../shared/sace.mjs"; import { situacoes, niveis } from "../relay/rios.mjs"; import * as Rios from "../site/js/rios.js"; import { rio } from "../site/js/regua.js"; import { json, ESTRELA } from "./comum.mjs";
 
 const T = Date.parse("2026-12-25T19:30:00-03:00"), H = 3600e3, MIN = 6e4;
 const marca = (id, cor) => `const popupContent${id} = "x"; L.circleMarker([-29.5, -51.9], { fillColor: "${cor}" })`;
@@ -25,4 +25,12 @@ test("site: 226 estações; leitura velha não acende placa nem diz que está no
   const e = Rios.doMunicipio(ESTRELA)[0].e, est = Object.fromEntries(Rios.todas().map((x) => [x.k, [0]])); est[e.k] = [2, 1750, Math.round(T / MIN), []]; est["bacia.que.nao.existe"] = [3];
   assert.ok(Rios.poe({ v: 1, gerado: Date.now() - H, est })); assert.ok(Rios.vale()); assert.equal(Rios.foraEm(ESTRELA).length, 1); assert.equal(Rios.sinal(e), 2);
   Rios.poe({ v: 1, gerado: Date.now() - 7 * H, est }); assert.ok(!Rios.vale()); assert.equal(Rios.foraEm(ESTRELA).length, 0); assert.equal(Rios.sinal(e), 0); assert.equal(Rios.poe({ v: 2 }), false);
+});
+test("régua: os nomes das cotas nunca se encostam nem saem do desenho, em nenhuma estação", () => {
+  Rios.instala(json("data/estacoes.json")); let vistas = 0;
+  for (const e of Rios.todas()) for (const nivel of [null, 40, e.cotas ? Math.max(...e.cotas) * 1.2 : 900]) {
+    const svg = rio({ ...e, nivel }), y = [...svg.matchAll(/<text class="forte" x="136" y="([\d.]+)"/g)].map((m) => +m[1]).sort((a, b) => a - b); if (y.length > 1) vistas++;
+    assert.ok(!/NaN|undefined/.test(svg), e.k); assert.ok(y.every((v) => v >= 11 && v <= 178), `${e.k}: ${y}`); for (let n = 1; n < y.length; n++) assert.ok(y[n] - y[n - 1] >= 14.8, `${e.k}: ${y}`);
+  }
+  assert.ok(vistas > 400);
 });

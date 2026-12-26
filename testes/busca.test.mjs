@@ -24,4 +24,12 @@ test("bairros, distritos e povoados: 96 mil lugares em fatias, com a cidade cert
   assert.ok((await acha("icarai niteroi"))[0] === "Icaraí|Niterói, RJ"); assert.ok((await acha("copacabana")).includes("Copacabana|Rio de Janeiro, RJ")); assert.ok((await acha("copacabna")).includes("Copacabana|Rio de Janeiro, RJ"), "erro de digitação");
   assert.equal((await lugares.acha(NITEROI, "icarai")).nome, "Icaraí", "endereço /rj/niteroi/icarai"); assert.equal(await lugares.acha(NITEROI, "nao-existe-aqui"), null); assert.ok(lugares.total() > 96000);
 });
+test("nome repetido: primeiro onde mora mais gente, sem tapar as cidades que começam igual", async () => {
+  const lugares = B.criaLugares({ indice: async () => json("data/busca/indice.json"), carrega: async (n) => texto(`data/busca/${n}.txt`) });
+  const acha = async (q, perto) => B.junta(B.cidades(q, perto), await lugares.procura(q, perto)).map((r) => (r.tipo === "mun" ? L.nomeCompleto(r.i) : r.tipo === "uf" ? "UF " + L.SIGLA[r.u] : `${r.nome}|${L.nomeCompleto(r.i)}`));
+  const sj = await acha("são josé"); assert.deepEqual(sj.slice(0, 3), ["São José, SC", "São José dos Campos, SP", "São José do Rio Preto, SP"]);
+  assert.ok((await acha("barra")).slice(0, 8).includes("Barra da Tijuca|Rio de Janeiro, RJ")); assert.ok(!(await acha("nova iguaçu")).slice(0, 2).some((x) => x.includes("|")), "bairro não passa na frente da cidade com o nome exato");
+  assert.equal((await acha("centro", L.sede(NITEROI)))[0], "Centro|Niterói, RJ", "perto da pessoa vem antes");
+  for (const [q, certo] of [["icarai", "Icaraí|Niterói, RJ"], ["niteroi icarai", "Icaraí|Niterói, RJ"], ["bairro icaraí", "Icaraí|Niterói, RJ"], ["porto alegre centro", "Centro Histórico|Porto Alegre, RS"], ["copacabana rio", "Copacabana|Rio de Janeiro, RJ"], ["cidade de santos", "Santos, SP"], ["cidade de deus rio de janeiro", "Cidade de Deus|Rio de Janeiro, RJ"], ["município de niterói", "Niterói, RJ"], ["rua gavião peixoto niterói", "Niterói, RJ"]]) assert.equal((await acha(q))[0], certo, q);
+});
 test("o nome de fora nunca vira HTML", () => { assert.ok(!/<img/.test(B.realce("<img src=x onerror=alert(1)>", "img"))); });
