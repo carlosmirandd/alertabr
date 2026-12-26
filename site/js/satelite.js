@@ -2,10 +2,11 @@
 // Ao abrir só vem a imagem mais nova. As outras são baixadas quando a pessoa pede o movimento ou arrasta o controle.
 import * as Q from "./quando.js";
 import { ico } from "./icones.js";
+import { nuvemDe, degrade } from "./ceu.js";
 import { $ } from "./tela.js";
 
 const BASE = "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/", CAMADA = "GOES-East_ABI_Band13_Clean_Infrared/default/", GRADE = "GoogleMapsCompatible_Level6";
-const QUANTAS = 9, PASSO = 30 * Q.MIN, RITMO = 420, PAUSA = 1200, VALE = 8 * Q.MIN; // 9 imagens, uma a cada meia hora
+const QUANTAS = 9, PASSO = 30 * Q.MIN, RITMO = 560, PAUSA = 1500, VALE = 8 * Q.MIN; // 9 imagens, uma a cada meia hora
 
 export function instantes(xml) { // lista de horários que a NASA publica ("início/fim/PT10M,..."): tem buracos, por isso nunca se soma 10 minutos no escuro
   const faixas = (/<(?:\w+:)?Domain>([^<]+)</.exec(xml) || [])[1] || "", ms = (s) => Date.parse(s.length === 10 ? s + "T00:00:00Z" : s), l = [];
@@ -18,6 +19,7 @@ export function escolhe(todos, n = QUANTAS, passo = PASSO) { // a mais nova e, a
   return l;
 }
 const iso = (t) => new Date(t).toISOString().slice(0, 19) + "Z", dia = (t) => new Date(t).toISOString().slice(0, 10);
+export const pedido = (agora) => `${BASE}1.0.0/${CAMADA}${GRADE}/all/${dia(agora - Q.DIA)}--${dia(agora + Q.DIA)}.xml`; // o fim é amanhã: a NASA lê a data como meia-noite UTC, e pedindo até hoje a lista parava às 21h de Brasília da véspera
 
 export function criaNuvens() {
   let mapa = null, posto = "", horas = [], k = 0, lido = 0, lendo = null, relogio = 0, tocando = false, erro = false, fuso = -3, chegaram = 0; const els = new Set();
@@ -33,20 +35,20 @@ export function criaNuvens() {
   }
   function noMapa() { // põe no mapa a lista atual, se ainda não estiver lá
     const chave = horas.join(); if (!mapa || !horas.length || posto === chave) return; posto = chave;
-    mapa.quadros(horas.map((t) => ({ url: `${BASE}${CAMADA}${iso(t)}/${GRADE}/{z}/{y}/{x}.png`, zoom: 6 }))); mapa.mostraQuadro(k);
+    mapa.quadros(horas.map((t) => ({ id: "nuvem" + t, url: `${BASE}${CAMADA}${iso(t)}/${GRADE}/{z}/{y}/{x}.png`, zoom: 6, faz: nuvemDe }))); mapa.mostraQuadro(k);
   }
   function le() { // horários novos: a NASA publica uma imagem a cada 10 minutos, com cerca de meia hora de atraso
-    if (lendo || Date.now() - lido < VALE) return lendo; const agora = Date.now(), url = `${BASE}1.0.0/${CAMADA}${GRADE}/all/${dia(agora - Q.DIA)}--${dia(agora)}.xml`, c = new AbortController(), prazo = setTimeout(() => c.abort(), 15000);
+    if (lendo || Date.now() - lido < VALE) return lendo; const url = pedido(Date.now()), c = new AbortController(), prazo = setTimeout(() => c.abort(), 15000);
     return (lendo = fetch(url, { signal: c.signal }).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }).then((x) => { const novas = escolhe(instantes(x)); if (!novas.length) throw new Error("sem horário"); const noFim = k >= horas.length - 1; lido = Date.now(); erro = false; if (novas.join() !== horas.join()) { para(false); horas = novas; k = noFim ? horas.length - 1 : Math.min(k, horas.length - 1); } }).catch(() => { erro = !horas.length; lido = Date.now() - VALE + 45e3; }).finally(() => { clearTimeout(prazo); lendo = null; noMapa(); mostra(); }));
   }
   function para(diz = true) { clearTimeout(relogio); tocando = false; if (diz) mostra(); }
   function toca() {
     tocando = true; chegaram = 0; const t0 = Date.now(); for (let n = 0; n < horas.length; n++) mapa.carrega(n);
     const espera = () => { if (!tocando || !mapa) return; chegaram = horas.filter((_, n) => mapa.carregou(n)).length; mostra(); if (chegaram === horas.length || Date.now() - t0 > 20000) { chegaram = horas.length; k = horas.length - 1; return anda(); } relogio = setTimeout(espera, 150); };
-    const anda = () => { if (!tocando || !mapa) return; k = (k + 1) % horas.length; mapa.mostraQuadro(k); mostra(); relogio = setTimeout(anda, k === horas.length - 1 ? PAUSA : RITMO); }; espera();
+    const anda = () => { if (!tocando || !mapa) return; k = (k + 1) % horas.length; mapa.mostraQuadro(k, true); mostra(); relogio = setTimeout(anda, k === horas.length - 1 ? PAUSA : RITMO); }; espera();
   }
   function monta(el) {
-    el.innerHTML = `<div class="nuvem"><button type="button" class="nuvem-toca" aria-pressed="false" aria-label="Ver as últimas 4 horas em movimento">${ico("play")}</button><div class="nuvem-regua"><input type="range" min="0" max="1" step="1" value="1" aria-label="Horário da imagem do satélite" data-f="nuvem"><div class="nuvem-horas" aria-hidden="true"><span></span><span></span></div></div></div><p class="estado nuvem-diz" role="status"></p>`;
+    el.innerHTML = `<div class="nuvem"><button type="button" class="nuvem-toca" aria-pressed="false" aria-label="Ver as últimas 4 horas em movimento">${ico("play")}</button><div class="nuvem-regua"><input type="range" min="0" max="1" step="1" value="1" aria-label="Horário da imagem do satélite" data-f="nuvem"><div class="nuvem-horas" aria-hidden="true"><span></span><span></span></div></div></div><p class="estado nuvem-diz" role="status"></p><div class="ceu-escala" data-camada="nuvens" role="img" aria-label="Escala de cores: branco é nuvem alta, roxo é nuvem de temporal, com o topo abaixo de 50 graus negativos."><i style="background-image:${degrade()}"></i><span>Nuvem baixa</span><span>Nuvem alta</span><span>Nuvem de temporal</span></div>`;
     $("button", el).addEventListener("click", () => (tocando ? para() : toca())); $("input", el).addEventListener("input", (e) => { para(false); k = +e.target.value; mapa.carrega(k); mapa.mostraQuadro(k); mostra(); });
   }
   return {

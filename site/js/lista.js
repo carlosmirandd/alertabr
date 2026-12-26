@@ -153,7 +153,7 @@ function tremores(K) {
   return `<h2>Do mais novo ao mais antigo</h2><ul class="lista">${l.slice(0, K.E.todas ? 200 : 12).map((x) => linhaTremor(x)).join("")}</ul>${comPartilha("")}<p class="fonte">Fonte: ${fora("https://sismo.iag.usp.br/", "Centro de Sismologia da USP, Rede Sismográfica Brasileira")}. Horário de Brasília. A maioria dos tremores no Brasil é fraca e não é sentida.</p>`;
 }
 // ---------- nuvens ----------
-export const nuvens = () => `<div class="ctl-nuvens"></div><h3>Como ler</h3><p>Branco e cinza são nuvens comuns. As cores aparecem onde o topo da nuvem está muito alto e gelado: é ali que costuma haver temporal.</p><p class="fonte">Imagem infravermelha do ${fora("https://nasa-gibs.github.io/gibs-api-docs/", "NASA GIBS")}, com atraso de cerca de meia hora. Mostra nuvem, não chuva medida no chão.</p>`;
+export const nuvens = () => `<div class="ctl-nuvens"></div><p>Quanto mais branca, mais alta é a nuvem. O roxo marca os topos abaixo de 50 graus negativos: é ali que costuma haver temporal.</p><p class="fonte">Imagem infravermelha do ${fora("https://nasa-gibs.github.io/gibs-api-docs/", "NASA GIBS")}, com atraso de cerca de meia hora. Mostra nuvem, não chuva medida no chão.</p>`;
 
 export function corpo(K) { // -> [[chave, html, classe], ...]
   const c = K.E.camada, base = [["fones", fones(K.u)], ["celular", celular()]], fim = [["rodape", rodape()]];

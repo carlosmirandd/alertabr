@@ -39,7 +39,7 @@ export function tempo(hs, avisos, { lat, lon, fuso = -3, agora = Date.now(), pas
   for (const [a, b] of noites(hs.t0 - HORA / 2, fim - HORA / 2, lat, lon)) fundo += `<rect class="noite" x="${f1(Math.max(0, x(a)))}" y="${y0}" width="${f1(Math.min(w, x(b)) - Math.max(0, x(a)))}" height="${base - y0}"/>`;
   for (let k = 0; k < n; k++) {
     const t = hs.t0 + k * HORA, hh = Q.noFuso(t, fuso).getUTCHours();
-    if (hh === 0 || k === 0) { if (k) linhas += `<path class="grade" d="M${k * passo} 4V${base}"/>`; const ate = n - k; if (ate > 3) txt += `<text class="forte" x="${k * passo + (k ? 6 : 2)}" y="13">${Q.dia(t, fuso, agora).replace(/^./, (c) => c.toUpperCase())}</text>`; }
+    if (hh === 0 || k === 0) { if (k) linhas += `<path class="grade" d="M${k * passo} 4V${base}"/>`; if (n - k > 3 && (k || (24 - hh) * passo > 40)) txt += `<text class="forte" x="${k * passo + (k ? 6 : 2)}" y="13">${Q.dia(t, fuso, agora).replace(/^./, (c) => c.toUpperCase())}</text>`; }
     if (hh % 3 === 0) txt += `<text x="${k * passo + passo / 2}" y="${H - 5}" text-anchor="middle">${hh}h</text>`;
   }
   // avisos do INMET no período

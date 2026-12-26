@@ -58,7 +58,7 @@ function cena() { // o que o mapa precisa saber para se desenhar
 }
 let marcado = false;
 function pintaMapa() { if (marcado) return; marcado = true; requestAnimationFrame(() => { marcado = false; if (!L.pronto()) return; const c = cena(); if (mapa) mapa.pinta(c); else pontinhos.pinta(c); }); }
-const alvo = () => (E.vista === "mun" ? (E.lugar && E.lugar.lat != null ? { ponto: [E.lugar.lon, E.lugar.lat], i: E.i } : { i: E.i }) : E.so ? { lista: E.so.lista } : E.lu ? { u: E.lu } : { br: true });
+const alvo = () => (E.vista === "mun" ? { i: E.i, ponto: E.lugar && E.lugar.lat != null ? [E.lugar.lon, E.lugar.lat] : null, longe: E.camada === "nuvens" } : E.so ? { lista: E.so.lista } : E.lu ? { u: E.lu } : { br: true });
 function folga() { // o pedaço do mapa que os painéis não cobrem
   const b = 14 + parseFloat(getComputedStyle(raiz).getPropertyValue("--ad-h") || 0);
   if (lateral.matches) return { left: 44, right: (largo.matches && aberta() ? 420 : 0) + 64, top: innerHeight < 500 ? 52 : 64, bottom: b + (innerHeight < 500 ? 22 : 10) };
@@ -66,7 +66,7 @@ function folga() { // o pedaço do mapa que os painéis não cobrem
 }
 let ultimoAlvo = "";
 function enquadra(forca = false) { // leva o mapa ao lugar; quando só o painel mudou de altura, ajusta a margem sem mexer se a pessoa já arrastou o mapa
-  if (!pronta) return; const a = alvo(), k = JSON.stringify([a.br, a.u, a.i, a.ponto, a.lista && a.lista.length]); const novo = forca || k !== ultimoAlvo; ultimoAlvo = k; (mapa || pontinhos).leva(a, folga(), { novo, calmo: calmo() });
+  if (!pronta) return; const a = alvo(), k = JSON.stringify([a.br, a.u, a.i, a.ponto, a.longe, a.lista && a.lista.length]); const novo = forca || k !== ultimoAlvo; ultimoAlvo = k; (mapa || pontinhos).leva(a, folga(), { novo, calmo: calmo() });
 }
 const temWebgl = () => { try { const c = document.createElement("canvas"); const g = c.getContext("webgl2") || c.getContext("webgl"); const sim = !!g; g?.getExtension("WEBGL_lose_context")?.loseContext(); return sim; } catch (e) { return false; } };
 async function ligaMapa(tipos = temWebgl() ? ["./mapa.js", "./mapa-2d.js"] : ["./mapa-2d.js"]) { // com placa de vídeo, MapLibre; sem ela, o mapa em canvas; se nada abrir, ficam os pontos
@@ -123,7 +123,7 @@ async function aplica(r, { ponto = null, navega = false, volta = false } = {}) {
   }
   if (E.vista === "mun") { if (!E.lugar || E.lugar.slug) Dados.lembra(Dados.chaveDe(E.i, E.lugar)); Lugar.abre(E, pede); }
   document.title = Rotas.titulo(E, E.lugar && E.lugar.slug ? E.lugar.nome : ""); const can = $('link[rel="canonical"]'); if (can) can.href = SITE + Rotas.escreve({ ...E, camada: "avisos", lugar: "" }); // a página do bairro mostra a situação da cidade
-  pinta(); enquadra();
+  pinta(); enquadra(); if (abre && camadaNova && !mudou && (lateral.matches || elLugar.classList.contains("lendo"))) fLugar.vai(2); // a seção da camada nova sobe para o começo: a leitura vai junto
   if (navega && mudou && (abre || eraAberta)) { const t = $(abre ? "#t-lugar" : "#t-lista"); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); } }
 }
 function carregaCamada() {

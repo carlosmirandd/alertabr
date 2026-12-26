@@ -20,11 +20,12 @@ const rgb = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 
 const BAIRRO = new Set(["village", "hamlet", "suburb", "quarter", "neighbourhood"]);
 
 export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, aoSetor = () => {}, dica = () => "", dens = 0 }) { // dens = pontos por pixel, quando não é a tela que manda (cartão de compartilhar)
-  const tela = document.createElement("canvas"), g = tela.getContext("2d"), folha = document.createElement("canvas"), f = folha.getContext("2d", { alpha: false }), prova = document.createElement("canvas").getContext("2d"), caixaDica = $(".dica", el), credito = $(".credito", el);
+  const tela = document.createElement("canvas"), g = tela.getContext("2d"), folha = document.createElement("canvas"), baixo = folha.getContext("2d", { alpha: false }), folha2 = document.createElement("canvas"), alto = folha2.getContext("2d"), misto = document.createElement("canvas"), fusao = misto.getContext("2d"), prova = document.createElement("canvas").getContext("2d"), caixaDica = $(".dica", el), credito = $(".credito", el);
   tela.className = "plano"; tela.tabIndex = 0; tela.setAttribute("role", "region"); tela.setAttribute("aria-label", "Mapa. Setas movem, mais e menos mudam o zoom, Enter abre o município do centro."); $(".gl", el).replaceChildren(tela);
+  let f = baixo; // onde se desenha agora. Com as nuvens ligadas, o chão vai na folha de baixo e as linhas e letras na de cima: as nuvens passam no meio sem refazer nenhuma das duas
   let c = cena, C = {}, pal = [], k = new Uint8Array(L.total()), versao = 0, W = 0, H = 0, d = 1, v = null, solto = false; // v = centro (Mercator de 0 a 1) e zoom, na escala do MapLibre
-  let sel = null, selPosta = -1, setores = [], setoresDe = null, marcas = [], vizinhos = null, acesa = -1, comRuas = false, ceu = { lista: [], on: -1 };
-  const cores = () => { for (const n of CORES) C[n] = cor(n, el); }; cores();
+  let sel = null, selPosta = -1, setores = [], setoresDe = null, marcas = [], vizinhos = null, acesa = -1, comRuas = false, ceu = { lista: [], on: -1, de: -1, t0: 0 };
+  const cores = () => { el.dataset.camada = c.camada; for (const n of CORES) C[n] = cor(n, el); }; cores();
   const escala = (z = v.z) => 512 * 2 ** z, prende = (q) => ({ x: Math.max(0.2, Math.min(0.46, q.x)), y: Math.max(0.42, Math.min(0.64, q.y)), z: Math.max(LONGE, Math.min(16.5, q.z)) });
 
   // ---------- tiles ----------
@@ -75,7 +76,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   let feita = null, custo = 8;
   function desenha() {
     const t0 = performance.now(), mar = custo > LENTO ? 140 : 0, w = W + 2 * mar, h = H + 2 * mar, fw = Math.round(w * d), fh = Math.round(h * d); if (folha.width !== fw || folha.height !== fh) { folha.width = fw; folha.height = fh; }
-    const q = vista(w, h), z = v.z, ruas = z >= PERTO && !!OFM.url, longe = !!sel, forca = longe ? entre(z, 6, 0.6, 8, 0.36, 10, 0.2, 12, 0.13) : entre(z, 5.5, 1, 8, 0.72, 10, 0.5, 12, 0.36); feita = { ...v, w: fw / d, h: fh / d }; caixas = [];
+    const q = vista(w, h), z = v.z, ruas = z >= PERTO && !!OFM.url, longe = !!sel, forca = longe ? entre(z, 6, 0.6, 8, 0.36, 10, 0.2, 12, 0.13) : entre(z, 5.5, 1, 8, 0.72, 10, 0.5, 12, 0.36); feita = { ...v, w: fw / d, h: fh / d, ceu: ceu.on >= 0 }; caixas = [];
     f.globalAlpha = 1; f.setTransform(1, 0, 0, 1, 0, 0); f.fillStyle = C.agua; f.fillRect(0, 0, fw, fh); f.lineJoin = "round"; f.lineCap = "round";
     if (vizinhos && z < 12) solta(f, q, vizinhos, (u) => { f.strokeStyle = C.vizinho; f.lineWidth = dobra(z, 3, 1, 12, 330) * u; f.stroke(vizinhos.p); f.fillStyle = C.vizinho; f.fill(vizinhos.p); if (z < 7) { f.strokeStyle = C.fio; f.lineWidth = 0.7 * u; f.stroke(vizinhos.p); } });
     if (ruas) cada(f, q, OFM, (T) => { f.fillStyle = C.terra; f.fillRect(0, 0, T.ext, T.ext); }); // com a água do OpenStreetMap na tela, o fundo é terra: a costa fica exata
@@ -88,7 +89,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
       f.globalAlpha = entre(z, PERTO, 0.3, 8.1, 1); f.fillStyle = C.agua; f.fill(T.agua); f.globalAlpha *= 0.8; f.strokeStyle = C.costa; f.lineWidth = dobra(z, 8, 1, 14, 5) * u; f.stroke(T.rio); f.lineWidth = dobra(z, 8, 0.2, 14, 1.6) * u; f.stroke(T.corrego);
       if (z > 14) { f.globalAlpha = entre(z, 14, 0, 14.6, 0.2); f.fillStyle = C.divisa; f.fill(T.casa); } f.strokeStyle = C.papel; for (let n = 4; n > 0; n--) { const [z0, a, z1, b] = LARGURA[n]; if (z < z0) continue; f.globalAlpha = 0.93; f.lineWidth = dobra(z, z0, a, z1, b) * u; f.stroke(T.via[n]); } f.globalAlpha = 1;
     });
-    satelite(q);
+    if (ceu.on >= 0) { if (folha2.width !== fw || folha2.height !== fh) { folha2.width = fw; folha2.height = fh; } f = alto; f.globalAlpha = 1; f.setTransform(1, 0, 0, 1, 0, 0); f.clearRect(0, 0, fw, fh); f.lineJoin = f.lineCap = "round"; }
     cada(f, q, MUN, (T, u) => {
       const risco = (n, tinta, larg, op = 1) => { f.globalAlpha = op; f.strokeStyle = tinta; f.lineWidth = larg * u; f.stroke(T.lim[n]); };
       if (z >= 5) risco(1, C.fio, entre(z, 5, 0.3, 7, 0.7, 11, 1.4), entre(z, 5, 0.35, 6.5, 1)); risco(2, C.divisa, entre(z, 3, 0.7, 6, 1.2, 10, 2)); if (!ruas || z < 8.6) risco(3, C.costa, entre(z, 3, 0.8, 8, 1.3), ruas ? entre(z, PERTO, 1, 8.6, 0) : 1); f.globalAlpha = 1;
@@ -97,7 +98,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     if (c.u) for (const [tinta, a, b] of [[C.papel, 3.6, 5.4], [C.tinta, 1.5, 2.4]]) cada(f, q, MUN, (T, u) => { if (T.uf[c.u]) { f.strokeStyle = tinta; f.lineWidth = entre(z, 4, a, 8, b) * u; f.stroke(T.uf[c.u]); } });
     for (const s of setores) solta(f, q, s, (u) => { f.fillStyle = f.strokeStyle = s.agua ? C["setor-agua"] : C["setor-terra"]; f.globalAlpha = s.muito ? 0.72 : 0.5; f.fill(s.p, "evenodd"); f.globalAlpha = 1; f.lineWidth = entre(z, 9, 1.2, 14, 2.4) * u; f.stroke(s.p); });
     if (sel) solta(f, q, sel, (u) => { f.strokeStyle = C.papel; f.lineWidth = entre(z, 4, 4.5, 10, 6.5) * u; f.stroke(sel.p); f.strokeStyle = C.tinta; f.lineWidth = entre(z, 4, 2, 10, 3) * u; f.stroke(sel.p); });
-    f.setTransform(d, 0, 0, d, 0, 0); marca(q); letras(q, ruas); fim(q); custo = custo * 0.6 + (performance.now() - t0) * 0.4;
+    f.setTransform(d, 0, 0, d, 0, 0); marca(q); letras(q, ruas); fim(q); f = baixo; custo = custo * 0.6 + (performance.now() - t0) * 0.4;
   }
   function marca(q) { // focos, rios e tremores
     const z = v.z, X = (o) => o.x * q.E + q.ox, Y = (o) => o.y * q.E + q.oy, dentro = (x, y) => x > -30 && y > -30 && x < q.w + 30 && y < q.h + 30, bola = (x, y, r, tinta, op, casca) => { f.beginPath(); f.arc(x, y, r, 0, TAU); f.globalAlpha = op; f.fillStyle = tinta; f.fill(); f.globalAlpha = 1; f.lineWidth = casca; f.strokeStyle = C.papel; f.stroke(); };
@@ -132,8 +133,10 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     const z = v.z, noQuadro = (x, y) => x > -40 && y > -20 && x < q.w + 40 && y < q.h + 20;
     if (c.camada === "tremores") for (const o of marcas) { const x = o.x * q.E + q.ox, y = o.y * q.E + q.oy; caixas.push([x - o.r, y - o.r, x + o.r, y + o.r]); if (z >= 4.4 && noQuadro(x, y)) letreiro(x, y + o.r + 9, Tremores.magnitude(Tremores.todos()[o.n]), 12, { peso: 700, vao: 1, outros: false }); }
     for (const o of marcas) if (o.s) { const x = o.x * q.E + q.ox, y = o.y * q.E + q.oy; caixas.push([x - 9, y - 9, x + 9, y + 9]); }
+    const sel = c.i >= 0 && z >= 4.4 ? ordem.find((o) => o.i === c.i) : null; // a cidade escolhida sempre tem nome: embaixo do contorno enquanto ela é pequena na tela, no meio dela depois
+    if (sel) { const b = L.caixa(c.i), alto = my(b[3]) * q.E + q.oy, pe = my(b[1]) * q.E + q.oy; letreiro(sel.x * q.E + q.ox, pe - alto > 64 ? sel.y * q.E + q.oy : pe + 13, L.nome(c.i), Math.round(entre(z, 5, 13, 9, 15.5, 13, 18) * 2) / 2, { peso: 700, halo: 1.8 }); }
     if (z < 5.6) for (const u of L.UFS) { const [lo, la] = L.rotuloUf(u), x = mx(lo) * q.E + q.ox, y = my(la) * q.E + q.oy; if (noQuadro(x, y)) letreiro(x, y, L.SIGLA[u], Math.round(entre(z, 3, 11, 5, 15) * 2) / 2, { peso: 700, vao: 0, halo: 1.6, outros: false }); }
-    if (z >= 4.8) { const min = z < 5.6 ? 9e5 : z < 6.4 ? 25e4 : z < 7.2 ? 8e4 : z < 8 ? 25e3 : 0; for (const o of ordem) { if (o.h < min) break; const x = o.x * q.E + q.ox, y = o.y * q.E + q.oy; if (!noQuadro(x, y)) continue; const t = entre(z, 5, o.h >= 5e5 ? 13 : 11, 9, o.h >= 5e5 ? 18 : o.h >= 1e5 ? 15 : 13, 13, o.h >= 5e5 ? 22 : 16); letreiro(x, y, L.nome(o.i), Math.round(t * 2) / 2); } }
+    if (z >= 4.8) { const min = z < 5.6 ? 9e5 : z < 6.4 ? 25e4 : z < 7.2 ? 8e4 : z < 8 ? 25e3 : 0; for (const o of ordem) { if (o.h < min) break; if (o === sel) continue; const x = o.x * q.E + q.ox, y = o.y * q.E + q.oy; if (!noQuadro(x, y)) continue; const t = entre(z, 5, o.h >= 5e5 ? 13 : 11, 9, o.h >= 5e5 ? 18 : o.h >= 1e5 ? 15 : 13, 13, o.h >= 5e5 ? 22 : 16); letreiro(x, y, L.nome(o.i), Math.round(t * 2) / 2); } }
     if (!ruas || z < 9.5) return; const linhas = [], nomes = [];
     cada(f, q, OFM, (T, u) => { const e = 1 / u, n = 2 ** T.z, bx = (T.x / n) * q.E + q.ox, by = (T.y / n) * q.E + q.oy; for (const o of T.nomes) nomes.push({ x: bx + o.x * e, y: by + o.y * e, n: o.n, r: o.r }); for (const o of T.linhas) if (o.rio || z >= 13.2) linhas.push({ n: o.n, rio: o.rio, l: o.l.map(([x, y]) => [bx + x * e, by + y * e]) }); });
     if (z >= 10.5) for (const o of nomes.sort((a, b) => a.r - b.r)) if (noQuadro(o.x, o.y)) letreiro(o.x, o.y, o.n, Math.round(entre(z, 10.5, 11.5, 14, 14) * 2) / 2, { tinta: C.tinta2, vao: 6, halo: 1.4, outros: false });
@@ -141,13 +144,26 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   }
 
   // ---------- satélite ----------
+  const FUSAO = 460, CEU = [mx(-100), my(25), mx(-15), my(-60)];
   function azulejos(n, w = W, h = H) { // as imagens de um horário que cobrem a tela
-    const o = ceu.lista[n]; if (!o) return []; const q = vista(w, h), z = Math.max(0, Math.min(o.zoom, Math.round(v.z + 1))), t = 2 ** z, l = [], cx = [mx(-100), my(25), mx(-15), my(-60)];
-    for (let y = Math.floor(Math.max(cx[1], -q.oy / q.E) * t); y <= Math.floor(Math.min(cx[3], (h - q.oy) / q.E) * t); y++) for (let x = Math.floor(Math.max(cx[0], -q.ox / q.E) * t); x <= Math.floor(Math.min(cx[2], (w - q.ox) / q.E) * t); x++) {
-      const id = z + "/" + x + "/" + y; let im = o.m.get(id); if (!im) { im = new Image(); im.crossOrigin = "anonymous"; im.onload = im.onerror = () => { im.veio = true; suja(); }; im.src = o.url.replace("{z}", z).replace("{y}", y).replace("{x}", x); o.m.set(id, im); } l.push({ im, x: x / t, y: y / t, lado: 1 / t });
+    const o = ceu.lista[n]; if (!o || !v) return []; const q = vista(w, h), z = Math.max(0, Math.min(o.zoom, Math.round(v.z + 0.8))), t = 2 ** z, l = [];
+    for (let y = Math.floor(Math.max(CEU[1], -q.oy / q.E) * t); y <= Math.floor(Math.min(CEU[3], (h - q.oy) / q.E) * t); y++) for (let x = Math.floor(Math.max(CEU[0], -q.ox / q.E) * t); x <= Math.floor(Math.min(CEU[2], (w - q.ox) / q.E) * t); x++) {
+      const id = z + "/" + x + "/" + y; let im = o.m.get(id); if (!im) { im = { veio: false, cv: null, z, x, y }; o.m.set(id, im); o.faz(o.url.replace("{z}", z).replace("{y}", y).replace("{x}", x)).then((b) => { im.cv = b; }, () => { setTimeout(() => o.m.delete(id), 20000); }).then(() => { im.veio = true; pedeQuadro(); }); } l.push(im);
     } return l;
   }
-  function satelite(q) { if (ceu.on < 0) return; f.save(); f.setTransform(1, 0, 0, 1, 0, 0); f.globalAlpha = 0.86; for (const a of azulejos(ceu.on, q.w, q.h)) { if (!a.im.veio || !a.im.naturalWidth) continue; const X = Math.round((a.x * q.E + q.ox) * d), Y = Math.round((a.y * q.E + q.oy) * d); f.drawImage(a.im, X, Y, Math.round(((a.x + a.lado) * q.E + q.ox) * d) - X, Math.round(((a.y + a.lado) * q.E + q.oy) * d) - Y); } f.restore(); }
+  function poeNuvens(x, q, n, op) { // enquanto o quadro certo não chega, serve o de um zoom vizinho do mesmo horário
+    const o = ceu.lista[n], l = azulejos(n, q.w, q.h), falta = l.some((a) => !a.cv), z = l.length ? l[0].z : 0, usa = falta ? [...o.m.values()].filter((a) => a.cv && a.z !== z).sort((a, b) => Math.abs(b.z - z) - Math.abs(a.z - z)) : []; x.globalAlpha = op;
+    if (falta) for (const a of l) if (!a.cv) for (const b of usa) { const k = 2 ** (a.z - b.z); if (k >= 1 && Math.floor(a.x / k) === b.x && Math.floor(a.y / k) === b.y) { const L0 = 256 / k; borda(a, q, (X, Y, w, h) => x.drawImage(b.cv, (a.x % k) * L0, (a.y % k) * L0, L0, L0, X, Y, w, h)); break; } }
+    for (const a of l) if (a.cv) borda(a, q, (X, Y, w, h) => x.drawImage(a.cv, X, Y, w, h)); x.globalAlpha = 1;
+  }
+  const borda = (a, q, faz) => { const t = 2 ** a.z, X = Math.round(((a.x / t) * q.E + q.ox) * d), Y = Math.round(((a.y / t) * q.E + q.oy) * d); faz(X, Y, Math.round((((a.x + 1) / t) * q.E + q.ox) * d) - X, Math.round((((a.y + 1) / t) * q.E + q.oy) * d) - Y); };
+  function nuvens(x) { // um horário vira o outro aos poucos. As duas imagens somadas dão sempre 100%, então nada pisca no meio
+    const q = vista(W, H), p = ceu.de < 0 ? 1 : Math.min(1, (performance.now() - ceu.t0) / FUSAO); x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high";
+    if (p >= 1) { ceu.de = -1; poeNuvens(x, q, ceu.on, 1); } else {
+      if (misto.width !== tela.width || misto.height !== tela.height) { misto.width = tela.width; misto.height = tela.height; } fusao.globalCompositeOperation = "source-over"; fusao.clearRect(0, 0, misto.width, misto.height); fusao.imageSmoothingQuality = "high"; const s = p * p * (3 - 2 * p);
+      poeNuvens(fusao, q, ceu.de, 1 - s); fusao.globalCompositeOperation = "lighter"; poeNuvens(fusao, q, ceu.on, s); x.drawImage(misto, 0, 0); pedeQuadro();
+    } x.restore();
+  }
 
   // ---------- um quadro por vez ----------
   let quadroId = 0, mov = null, sujo = true, ultimo = 0, refez = 0; const dedos = new Map();
@@ -162,7 +178,8 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   function descoberto() { const e = escala() / escala(feita.z), E = escala(), x = (feita.x - v.x) * E + W / 2, y = (feita.y - v.y) * E + H / 2, w = (feita.w * e) / 2, h = (feita.h * e) / 2; return e > 1.9 || e < 0.6 || x - w > 0 || y - h > 0 || x + w < W || y + h < H; } // a imagem pronta já não cobre a tela, ou ficou borrada demais
   function compoe() {
     const E = escala(), e = E / escala(feita.z), x = (feita.x - v.x) * E + W / 2, y = (feita.y - v.y) * E + H / 2; g.setTransform(d, 0, 0, d, 0, 0); g.globalAlpha = 1; g.fillStyle = C.agua; g.fillRect(0, 0, W, H);
-    if (e === 1 && feita.x === v.x && feita.y === v.y && feita.w === folha.width / d) { g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(folha, Math.round((tela.width - folha.width) / 2), Math.round((tela.height - folha.height) / 2)); } else g.drawImage(folha, x - (feita.w * e) / 2, y - (feita.h * e) / 2, feita.w * e, feita.h * e);
+    const igual = e === 1 && feita.x === v.x && feita.y === v.y && feita.w === folha.width / d, poe = (im) => { if (igual) { g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(im, Math.round((tela.width - im.width) / 2), Math.round((tela.height - im.height) / 2)); g.setTransform(d, 0, 0, d, 0, 0); } else g.drawImage(im, x - (feita.w * e) / 2, y - (feita.h * e) / 2, feita.w * e, feita.h * e); };
+    poe(folha); if (ceu.on >= 0) { nuvens(g); if (feita.ceu) poe(folha2); }
     if (acesa >= 0) cada(g, vista(W, H), MUN, (T) => { g.fillStyle = C.tinta; g.globalAlpha = 0.14; for (const o of T.mun) if (o.i === acesa) g.fill(o.p); });
   }
 
@@ -221,7 +238,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   // ---------- a cena ----------
   let focos = [], fogoPosto = 0, camadaPosta = "";
   function pinta(nova) {
-    c = nova; const novas = classes(c); if (camadaPosta !== c.camada) { camadaPosta = c.camada; pal = paleta(c.camada, el); versao++; } if (novas.some((x, n) => x !== k[n])) versao++; k = novas;
+    c = nova; const novas = classes(c); if (camadaPosta !== c.camada) { camadaPosta = c.camada; cores(); pal = paleta(c.camada, el); versao++; } if (novas.some((x, n) => x !== k[n])) versao++; k = novas;
     marcas = c.camada === "enchentes" || (c.camada === "avisos" && !c.semRios) ? (c.camada === "avisos" ? Rios.fora() : Rios.todas()).map((e) => ({ x: mx(e.lon), y: my(e.lat), s: Rios.sinal(e), camada: "rios", dados: { e: e.n } })).sort((a, b) => a.s - b.s) : c.camada === "tremores" ? Tremores.todos().map((t, n) => ({ x: mx(t.lon), y: my(t.lat), m: t.mag, n, camada: "tremores", dados: { n } })) : [];
     if (c.camada === "fogo" && Fogo.pronto() && fogoPosto !== Fogo.quando()) { fogoPosto = Fogo.quando(); focos = Fogo.geojson().features.map((q) => ({ x: mx(q.geometry.coordinates[0]), y: my(q.geometry.coordinates[1]) })); }
     if (selPosta !== c.i) {
@@ -246,7 +263,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
       const t0 = Date.now(), olha = () => { const perto = v.z >= PERTO; if (perto) chegaPerto(); if (Date.now() - t0 > 6000 || (completo(MUN) && vizinhos && letra && (c.i < 0 || sel) && (!perto || OFM.caiu || (OFM.url && completo(OFM))))) { desenha(); compoe(); return ok(tela); } setTimeout(olha, 50); }; olha();
     }),
     areas(fc, fo) { poeSetores(fc); const b = caixaDe(fc); solto = true; voa(enquadra(b, respiro(fo, W, H), 14), semMovimento() ? 0 : 800); },
-    quadros(lista) { ceu = { lista: lista.map((q) => ({ ...q, m: new Map() })), on: -1 }; credito.innerHTML = creditos(!!OFM.url, lista.length); suja(); },
-    carrega(n) { azulejos(n); }, mostraQuadro(n) { ceu.on = n; suja(); }, carregou: (n) => { const l = azulejos(n); return l.length > 0 && l.every((a) => a.im.veio); },
+    quadros(lista) { const antes = new Map(ceu.lista.map((q) => [q.id, q])); ceu = { lista: lista.map((q) => antes.get(q.id) || { ...q, m: new Map() }), on: -1, de: -1, t0: 0 }; credito.innerHTML = creditos(!!OFM.url, lista.length); suja(); }, // horário que continua na lista não é baixado de novo
+    carrega(n) { azulejos(n); }, mostraQuadro(n, suave = false) { if (n === ceu.on) return; const liga = ceu.on < 0; ceu.de = suave && !semMovimento() ? ceu.on : -1; ceu.on = n; ceu.t0 = performance.now(); if (liga || !feita || !feita.ceu) suja(); else pedeQuadro(); }, carregou: (n) => { const l = azulejos(n); return l.length > 0 && l.every((a) => a.veio); },
   };
 }

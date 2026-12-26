@@ -15,7 +15,7 @@ export function caixaDoAlvo(a) { // o que enquadrar
   if (a.ponto) { const [x, y] = a.ponto, d = 0.022; return [x - d, y - d, x + d, y + d]; }
   if (a.i >= 0) return L.caixa(a.i); if (a.lista) return L.caixaDe(a.lista); if (a.u) return L.caixaDe(L.daUf(a.u).filter((i) => L.cod(i) !== NORONHA)); return BRASIL;
 }
-export const zoomMaximo = (a) => (a.ponto ? 13.2 : a.i >= 0 ? 11.5 : 9);
+export const zoomMaximo = (a) => (a.longe ? 6.7 : a.ponto ? 13.2 : a.i >= 0 ? 11.5 : 9); // longe: a região em volta da cidade, para ver as nuvens chegando
 export const respiro = (f, W, H) => { const top = Math.min(f.top, H * 0.4); return { left: Math.min(f.left, W * 0.45), right: Math.min(f.right, W * 0.45), top, bottom: Math.min(f.bottom, H - top - 90) }; }; // a margem dos painéis nunca come o mapa todo
 export function caixaDe(fc) { // caixa de um GeoJSON
   const b = [180, 90, -180, -90], anda = (x) => { if (typeof x[0] === "number") { b[0] = Math.min(b[0], x[0]); b[1] = Math.min(b[1], x[1]); b[2] = Math.max(b[2], x[0]); b[3] = Math.max(b[3], x[1]); } else x.forEach(anda); };

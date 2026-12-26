@@ -5,11 +5,11 @@ import * as Fogo from "./fogo.js";
 import * as Rios from "./rios.js";
 import * as Tremores from "./tremores.js";
 import { formas, exato } from "./dados.js";
-import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, creditos as textoCreditos, poeDica, umOuDois, desenhaRio, desenhaPino, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
-import { cor, $ } from "./tela.js";
+import { classes, paleta, caixaDoAlvo, caixaDe, zoomMaximo, respiro, creditos as textoCreditos, poeDica, umOuDois, desenhaRio, desenhaPino, my, CORES, PERTO, RUAS, LONGE } from "./mapa-comum.js";
+import { cor, $, calmo } from "./tela.js";
 
 const LETRA = ["Overpass Semibold"], NEGRITO = ["Overpass Bold"], VAZIO = { type: "FeatureCollection", features: [] }, NADA = "rgba(0,0,0,0)";
-let lib = null;
+let lib = null, protocolo = false, faz = null; // faz = quem transforma a imagem da NASA em nuvem
 const biblioteca = () => (lib ||= new Promise((ok, erro) => { // 800 KB: só depois que a página já está de pé
   const c = document.createElement("link"); c.rel = "stylesheet"; c.href = "/vendor/maplibre-gl.css"; document.head.prepend(c);
   const s = document.createElement("script"); s.src = "/vendor/maplibre-gl.js"; s.onload = () => ok(window.maplibregl); s.onerror = () => { lib = null; erro(new Error("biblioteca do mapa não carregou")); }; document.head.append(s);
@@ -19,13 +19,14 @@ const zoom = (...p) => ["interpolate", ["linear"], ["zoom"], ...p], dobra = (...
 
 export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, aoSetor = () => {}, aoFalhar = () => {}, dica = () => "" }) {
   const ml = await biblioteca(), caixaDica = $(".dica", el), credito = $(".credito", el), raiz = location.origin;
-  let c = cena, C = {}, camadaPosta = "", posto = new Uint8Array(L.total()), pronto = false, solto = false, perto = false, selPosta = -1, tremPosto = 0, fogoPosto = 0, rioPosto = 0, quadros = [], apontado = -1, comAgua = false;
-  const cores = () => { for (const n of CORES) C[n] = cor(n); }; cores();
+  let c = cena, C = {}, camadaPosta = "", posto = new Uint8Array(L.total()), pronto = false, solto = false, perto = false, selPosta = -1, tremPosto = 0, fogoPosto = 0, rioPosto = 0, quadros = [], naTela = -1, apontado = -1, comAgua = false;
+  const cores = () => { el.dataset.camada = c.camada; for (const n of CORES) C[n] = cor(n, el); }; cores();
 
   // ---------- camadas, de baixo para cima ----------
-  const pinturaCor = (camada) => { const p = paleta(camada); return ["match", ["coalesce", ["feature-state", "k"], 0], ...p.flatMap((x, n) => [n + 1, x]), NADA]; };
+  const pinturaCor = (camada) => { const p = paleta(camada, el); return ["match", ["coalesce", ["feature-state", "k"], 0], ...p.flatMap((x, n) => [n + 1, x]), NADA]; };
   const forca = (longe) => (longe ? zoom(6, 0.6, 8, 0.36, 10, 0.2, 12, 0.13) : zoom(5.5, 1, 8, 0.72, 10, 0.5, 12, 0.36)); // quanto mais perto, mais a cor deixa ver o mapa embaixo
-  const corDoLugar = () => { const k = c.i >= 0 ? classes(c)[c.i] : 0; return k ? paleta(c.camada)[k - 1] : NADA; };
+  const corDoLugar = () => { const k = c.i >= 0 ? classes(c)[c.i] : 0; return k ? paleta(c.camada, el)[k - 1] : NADA; };
+  const menosA = (i) => ["all", [">=", ["get", "h"], ["step", ["zoom"], 9e5, 5.6, 25e4, 6.4, 8e4, 7.2, 25e3, 8, 0]], ["!=", ["get", "i"], i]]; // nomes das cidades conforme o tamanho, menos a escolhida, que tem letreiro próprio
   const camadas = () => [
     { id: "fundo", type: "background", paint: { "background-color": C.agua } },
     { id: "viz-borda", type: "line", source: "vizinhos", layout: { "line-join": "round" }, paint: { "line-color": C.vizinho, "line-width": dobra(3, 1, 12, 330) } }, // cobre a fresta entre o desenho dos vizinhos (1:50 milhões) e a nossa fronteira, que é bem mais fina
@@ -53,8 +54,9 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     { id: "rios-n", type: "circle", source: "rios", minzoom: 4.6, filter: ["==", ["get", "s"], 0], layout: { visibility: "none" }, paint: { "circle-color": C.chuva, "circle-radius": zoom(4.6, 2.4, 9, 6), "circle-stroke-color": C.papel, "circle-stroke-width": 1.5 } },
     { id: "rios-f", type: "symbol", source: "rios", filter: [">", ["get", "s"], 0], layout: { visibility: "none", "icon-image": ["concat", "rio", ["get", "s"]], "icon-size": zoom(3, 0.72, 7, 1), "icon-allow-overlap": true, "symbol-sort-key": ["get", "s"] } },
     { id: "tremores", type: "circle", source: "tremores", layout: { visibility: "none", "circle-sort-key": ["get", "m"] }, paint: { "circle-color": C.tremor, "circle-opacity": 0.62, "circle-radius": ["interpolate", ["linear"], ["get", "m"], 1, 4, 3, 10, 5, 22], "circle-stroke-color": C.papel, "circle-stroke-width": 1.8 } },
-    { id: "nomes", type: "symbol", source: "nomes", minzoom: 4.8, filter: [">=", ["get", "h"], ["step", ["zoom"], 9e5, 5.6, 25e4, 6.4, 8e4, 7.2, 25e3, 8, 0]], layout: { "text-field": ["get", "n"], "text-font": LETRA, "text-size": ["interpolate", ["linear"], ["zoom"], 5, ["step", ["get", "h"], 11, 5e5, 13], 9, ["step", ["get", "h"], 13, 1e5, 15, 5e5, 18], 13, ["step", ["get", "h"], 16, 5e5, 22]], "symbol-sort-key": ["-", ["get", "h"]], "text-padding": 5, "text-max-width": 8, "text-variable-anchor": ["center", "top", "bottom"], "text-line-height": 1.05 }, paint: { "text-color": C.rotulo, "text-halo-color": C.halo, "text-halo-width": 1.5, "text-halo-blur": 0.3 } },
+    { id: "nomes", type: "symbol", source: "nomes", minzoom: 4.8, filter: menosA(c.i), layout: { "text-field": ["get", "n"], "text-font": LETRA, "text-size": ["interpolate", ["linear"], ["zoom"], 5, ["step", ["get", "h"], 11, 5e5, 13], 9, ["step", ["get", "h"], 13, 1e5, 15, 5e5, 18], 13, ["step", ["get", "h"], 16, 5e5, 22]], "symbol-sort-key": ["-", ["get", "h"]], "text-padding": 5, "text-max-width": 8, "text-variable-anchor": ["center", "top", "bottom"], "text-line-height": 1.05 }, paint: { "text-color": C.rotulo, "text-halo-color": C.halo, "text-halo-width": 1.5, "text-halo-blur": 0.3 } },
     { id: "ufs", type: "symbol", source: "ufs", maxzoom: 5.6, layout: { "text-field": ["get", "n"], "text-font": NEGRITO, "text-size": zoom(3, 11, 5, 15), "text-allow-overlap": false, "text-padding": 0 }, paint: { "text-color": C.rotulo, "text-halo-color": C.halo, "text-halo-width": 1.6 } },
+    { id: "sel-n", type: "symbol", source: "nome-sel", minzoom: 4.4, layout: { "text-field": ["get", "n"], "text-font": NEGRITO, "text-size": zoom(5, 13, 9, 15.5, 13, 18), "text-anchor": ["match", ["get", "p"], 0, "top", "center"], "text-offset": ["match", ["get", "p"], 0, ["literal", [0, 0.45]], ["literal", [0, 0]]], "text-allow-overlap": true, "text-max-width": 8, "text-line-height": 1.05, "text-padding": 5 }, paint: { "text-color": C.rotulo, "text-halo-color": C.halo, "text-halo-width": 1.8 } },
     { id: "trem-n", type: "symbol", source: "tremores", minzoom: 4.4, layout: { visibility: "none", "text-field": ["number-format", ["get", "m"], { locale: "pt-BR", "min-fraction-digits": 1, "max-fraction-digits": 1 }], "text-font": NEGRITO, "text-size": 12, "text-offset": [0, 1.5], "text-anchor": "top", "text-optional": true }, paint: { "text-color": C.rotulo, "text-halo-color": C.halo, "text-halo-width": 1.6 } },
     { id: "ponto", type: "symbol", source: "ponto", layout: { "icon-image": "pino", "icon-anchor": "bottom", "icon-allow-overlap": true, "icon-ignore-placement": true } },
     { id: "eu-halo", type: "circle", source: "eu", paint: { "circle-color": C.elo, "circle-opacity": 0.2, "circle-radius": 18 } },
@@ -81,8 +83,8 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
     transformRequest: (url, tipo) => (tipo === "Glyphs" && !/\/(0-255|256-511|8192-8447)\.pbf$/.test(url) ? { url: url.replace(/\d+-\d+\.pbf$/, "256-511.pbf") } : { url }), // letra que a fonte não tem é pulada, sem derrubar o resto do rótulo
     style: { version: 8, glyphs: raiz + "/fonts/{fontstack}/{range}.pbf", layers: camadas(), sources: {
       mun: { type: "vector", tiles: [raiz + "/malha/{z}/{x}/{y}.pbf"], minzoom: 1, maxzoom: 8, bounds: [-74.2, -34, -28.6, 5.4] }, vizinhos: geo(raiz + "/data/vizinhos.json", { maxzoom: 7 }),
-      nomes: geo(pontos(Array.from({ length: L.total() }, (_, i) => [...L.rotulo(i), { n: L.nome(i), h: L.hab(i) || 1 }]))), ufs: geo(pontos(L.UFS.map((u) => [...L.rotuloUf(u), { n: L.SIGLA[u] }]))),
-      sel: geo(VAZIO), setores: geo(VAZIO), focos: geo(VAZIO), rios: geo(VAZIO), tremores: geo(VAZIO), ponto: geo(VAZIO), eu: geo(VAZIO) } },
+      nomes: geo(pontos(Array.from({ length: L.total() }, (_, i) => [...L.rotulo(i), { n: L.nome(i), h: L.hab(i) || 1, i }]))), ufs: geo(pontos(L.UFS.map((u) => [...L.rotuloUf(u), { n: L.SIGLA[u] }]))),
+      sel: geo(VAZIO), "nome-sel": geo(VAZIO), setores: geo(VAZIO), focos: geo(VAZIO), rios: geo(VAZIO), tremores: geo(VAZIO), ponto: geo(VAZIO), eu: geo(VAZIO) } },
   });
   m.touchZoomRotate.disableRotation(); m.keyboard.disableRotation(); m.scrollZoom.setWheelZoomRate(1 / 150); const tela = m.getCanvas(); tela.setAttribute("aria-label", "Mapa. Setas movem, mais e menos mudam o zoom, Enter abre o município do centro.");
 
@@ -99,7 +101,7 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
   function pinta(nova) {
     c = nova; if (!pronto) return; const k = classes(c);
     if (camadaPosta !== c.camada) {
-      camadaPosta = c.camada; for (const [id, p] of [["cor", "fill-color"], ["cor-costura", "line-color"]]) m.setPaintProperty(id, p, pinturaCor(c.camada));
+      if ((camadaPosta === "nuvens") !== (c.camada === "nuvens")) recolore(); camadaPosta = c.camada; for (const [id, p] of [["cor", "fill-color"], ["cor-costura", "line-color"]]) m.setPaintProperty(id, p, pinturaCor(c.camada));
       ve("trama", c.camada === "avisos" && TRAMA.matches); ve("focos", c.camada === "fogo"); ve("rios-n", c.camada === "enchentes"); for (const id of ["tremores", "trem-n"]) ve(id, c.camada === "tremores"); creditos();
     }
     for (let i = 0; i < k.length; i++) if (k[i] !== posto[i]) m.setFeatureState({ source: "mun", sourceLayer: "mun", id: L.cod(i) }, { k: k[i] }); posto = k;
@@ -112,9 +114,13 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
       const i = (selPosta = c.i), poe = (g) => { if (selPosta === i) { m.getSource("sel").setData(g); fora(i); } }, fora = (x) => { for (const id of ["cor", "cor-costura"]) m.setFilter(id, x >= 0 ? ["!=", ["id"], L.cod(x)] : null); m.setPaintProperty("cor", "fill-opacity", forca(x >= 0)); };
       if (i < 0) { m.getSource("sel").setData(VAZIO); fora(-1); } else { let bom = false; formas(L.sigla(i)).then((f) => { if (!bom) poe(f.de(L.cod(i))); }, () => { if (selPosta === i && !bom) selPosta = -2; }); exato(i).then((g) => { bom = true; poe(g); }, () => {}); } // o do site chega antes; o do IBGE, mais fino, entra por cima
       if (i < 0 || !c.setores) m.getSource("setores").setData(VAZIO);
+      m.setFilter("nomes", menosA(i)); if (i < 0) m.getSource("nome-sel").setData(VAZIO); else { const b = L.caixa(i), [lo, la] = L.rotulo(i), n = L.nome(i), cabe = Math.ceil(Math.log2(64 / (512 * (my(b[1]) - my(b[3]))))); m.getSource("nome-sel").setData(pontos([[lo, b[1], { n, p: 0 }], [lo, la, { n, p: 1 }]])); m.setFilter("sel-n", ["==", ["get", "p"], ["step", ["zoom"], 0, cabe, 1]]); } // o nome fica embaixo do contorno enquanto a cidade é pequena na tela
     }
     m.setPaintProperty("sel-f", "fill-color", corDoLugar());
     m.getSource("ponto").setData(c.ponto && !(c.eu && c.ponto[0] === c.eu[0] && c.ponto[1] === c.eu[1]) ? pontos([c.ponto]) : VAZIO); m.getSource("eu").setData(c.eu ? pontos([c.eu]) : VAZIO);
+  }
+  function recolore() { // o tema mudou, ou o mapa passou a ser "visto do espaço", que tem cores próprias
+    cores(); imagens(); for (const l of [...camadas(), ...(perto ? doPerto().map((x) => x[0]) : []), ...(comAgua ? [chao()] : [])]) if (m.getLayer(l.id)) for (const [p, x] of Object.entries(l.paint || {})) m.setPaintProperty(l.id, p, x); if (comAgua) m.setPaintProperty("costa", "line-opacity", costaPerto);
   }
   function creditos() { credito.innerHTML = textoCreditos(perto, quadros.length); }
   function chegaPerto() { // só quem se aproxima baixa as ruas
@@ -161,14 +167,18 @@ export async function criaMapa(el, { cena, alvo, folga, aoEscolher, aoEstado, ao
 
   return {
     m, pinta, leva, primeira, tamanho: () => m.resize(), zoom: (d) => { solto = true; m.easeTo({ zoom: m.getZoom() + d, duration: 260 }); },
-    tema() { cores(); if (!pronto) return; imagens(); for (const l of [...camadas(), ...(perto ? doPerto().map((x) => x[0]) : []), ...(comAgua ? [chao()] : [])]) if (m.getLayer(l.id)) for (const [p, v] of Object.entries(l.paint || {})) m.setPaintProperty(l.id, p, v); if (comAgua) m.setPaintProperty("costa", "line-opacity", costaPerto); camadaPosta = ""; pinta(c); },
+    tema() { if (!pronto) return cores(); recolore(); camadaPosta = c.camada === "nuvens" ? "nuvens" : ""; for (const [id, p] of [["cor", "fill-color"], ["cor-costura", "line-color"]]) m.setPaintProperty(id, p, pinturaCor(c.camada)); pinta(c); },
     areas(fc, f) { m.getSource("setores").setData(fc); const b = caixaDe(fc); solto = true; const cam = m.cameraForBounds([[b[0], b[1]], [b[2], b[3]]], { padding: respiro(f, tela.clientWidth, tela.clientHeight), maxZoom: 14 }); if (cam) m.easeTo({ ...cam, duration: 800 }); },
     quadros(lista) { // imagens de satélite, uma fonte por horário: trocar de hora é só trocar a opacidade. Cada uma só é baixada quando pedida
-      for (const id of quadros) { if (m.getLayer(id)) m.removeLayer(id); if (m.getSource(id)) m.removeSource(id); } prontos.clear(); quadros = lista.map((q, n) => "nuvem" + n);
-      lista.forEach((q, n) => { m.addSource(quadros[n], { type: "raster", tiles: [q.url], tileSize: 256, maxzoom: q.zoom, bounds: [-100, -60, -15, 25] }); m.addLayer({ id: quadros[n], type: "raster", source: quadros[n], layout: { visibility: "none" }, paint: { "raster-opacity": 0, "raster-opacity-transition": { duration: 0 }, "raster-fade-duration": 0 } }, "fio"); }); creditos();
+      if (lista.length && !protocolo) { protocolo = true; ml.addProtocol("nuvem", (r, corta) => faz(r.url.replace(/^nuvem:/, "https:"), corta.signal).then((data) => ({ data }))); } if (lista.length) faz = lista[0].faz;
+      const ids = lista.map((q) => q.id); for (const id of quadros) if (!ids.includes(id)) { if (m.getLayer(id)) m.removeLayer(id); if (m.getSource(id)) m.removeSource(id); prontos.delete(id); } quadros = ids; naTela = -1;
+      lista.forEach((q) => { if (m.getSource(q.id)) return; m.addSource(q.id, { type: "raster", tiles: [q.url.replace(/^https:/, "nuvem:")], tileSize: 294, maxzoom: q.zoom, bounds: [-100, -60, -15, 25] }); m.addLayer({ id: q.id, type: "raster", source: q.id, layout: { visibility: "none" }, paint: { "raster-opacity": 0, "raster-fade-duration": 0 } }, "fio"); }); creditos();
     },
     carrega(n) { ve(quadros[n], true); },
-    mostraQuadro(n) { ve(quadros[n], true); quadros.forEach((id, k) => m.getLayer(id) && m.setPaintProperty(id, "raster-opacity", k === n ? 0.86 : 0)); },
+    mostraQuadro(n, suave = false) { // o velho começa a sumir um instante depois de o novo aparecer: é o que deixa o brilho das nuvens quase igual durante a troca
+      if (n === naTela) return; const velho = quadros[naTela], muda = (id, op, duration, delay) => { if (!m.getLayer(id)) return; m.setPaintProperty(id, "raster-opacity-transition", { duration, delay }); m.setPaintProperty(id, "raster-opacity", op); }, anda = suave && !calmo(); naTela = n; ve(quadros[n], true);
+      quadros.forEach((id, k) => muda(id, k === n ? 1 : 0, anda && (k === n || id === velho) ? 340 : 0, anda && id === velho ? 90 : 0));
+    },
     carregou: (n) => prontos.has(quadros[n]),
     fecha: () => m.remove(),
   };

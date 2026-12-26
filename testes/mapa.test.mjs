@@ -1,7 +1,7 @@
 import test from "node:test"; import assert from "node:assert/strict"; import { gunzipSync } from "node:zlib";
 import { abreTile } from "../site/js/mvt.js"; import * as Risco from "../site/js/risco.js"; import { bruto, existe, json, L } from "./comum.mjs";
 globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.document ??= { documentElement: { dataset: {} }, querySelector: () => null, addEventListener() {} }; // o módulo das nuvens também desenha botões
-const Sat = await import("../site/js/satelite.js");
+const Sat = await import("../site/js/satelite.js"), Ceu = await import("../site/js/ceu.js");
 
 test("malha: os quadros do mapa existem e abrem, com os municípios pela posição", () => {
   const [z, x, y] = [7, 48, 72]; let b = bruto(`malha/${z}/${x}/${y}.pbf`); if (b[0] === 0x1f) b = gunzipSync(b); // o quadro onde fica Niterói
@@ -10,6 +10,19 @@ test("malha: os quadros do mapa existem e abrem, com os municípios pela posiç�
 test("satélite: horários com buraco nunca são inventados", () => {
   const H = 3600e3, t0 = Date.parse("2026-12-25T12:00:00Z"), iso = (t) => new Date(t).toISOString().slice(0, 19) + "Z", l = Sat.instantes(`<Domain>${iso(t0)}/${iso(t0 + 2 * H)}/PT10M,${iso(t0 + 3 * H)}/${iso(t0 + 4 * H)}/PT10M</Domain>`);
   assert.equal(l.length, 13 + 7); const e = Sat.escolhe(l, 9, 30 * 6e4); assert.equal(e.at(-1), t0 + 4 * H); assert.ok(e.every((x) => l.includes(x))); assert.equal(new Set(e).size, e.length);
+});
+test("satélite: a lista é pedida até amanhã, senão a imagem mais nova para às 21h da véspera", () => {
+  assert.match(Sat.pedido(Date.parse("2026-12-26T01:34:00Z")), /\/2026-12-25--2026-12-27\.xml$/); // 22h34 do dia 25 em Brasília
+});
+test("nuvens: a cor da NASA volta a ser temperatura, pela tabela oficial", () => {
+  const tabela = [[197, 197, 197, -19.1], [100, 100, 100, 18.5], [1, 1, 1, 56.9], [0, 255, 255, -19.6], [0, 21, 105, -30.6], [0, 255, 0, -41.1], [255, 255, 0, -51.1], [255, 0, 0, -61.1], [26, 0, 0, -70.1], [27, 27, 27, -72.1], [204, 204, 204, -79.1], [255, 127, 203, -81.1], [127, 0, 127, -91.1]]; // cor, temperatura
+  for (const [r, g, b, t] of tabela) assert.ok(Math.abs(Ceu.temperatura(r, g, b) - t) < 1, `${r},${g},${b}: ${Ceu.temperatura(r, g, b)} em vez de ${t}`);
+  assert.ok(Ceu.temperatura(0, 0, 0) > 30, "fora do disco da Terra não há nuvem"); assert.ok(Number.isNaN(Ceu.temperatura(200, 100, 60)), "cor que não está na tabela não vira nuvem");
+});
+test("nuvens: céu limpo é transparente, nuvem alta é branca e só o topo de temporal tem cor", () => {
+  assert.equal(Ceu.tom(20)[3], 0); let antes = -1; for (let t = 6; t >= -90; t -= 2) { const [, , , a] = Ceu.tom(t); assert.ok(a >= antes); antes = a; } // quanto mais fria, mais cobre
+  for (const t of [-10, -30, -45]) { const [r, g, b] = Ceu.tom(t); assert.ok(Math.min(r, g, b) > 245, `${t} graus devia ser branco`); } for (const t of [-62, -75, -85]) { const [r, g, b] = Ceu.tom(t); assert.ok(b > g + 60 && r > g + 40, `${t} graus devia ser roxo`); }
+  const px = new Uint8ClampedArray(256 * 256 * 4).fill(255); for (let n = 0; n < px.length; n += 4) { const c = n % 1024 < 512 ? [120, 120, 120] : [255, 60, 0]; px.set(c, n); } Ceu.pinta(px); assert.ok(px[3] < 8, "chão quente some"); assert.ok(px[1023] > 230 && px[1021] < px[1022], "topo a 58 graus negativos fica roxo e cobre o mapa");
 });
 test("áreas de risco: setor em que o ponto está, e 'sem setor' separado de 'sem risco'", () => {
   Risco.instala(json("data/risco.json")); assert.equal(Risco.doEstado(0).setores, 18936); assert.equal(Risco.doEstado(0).municipios, 1602); const q = (x, y, l) => ({ type: "Polygon", coordinates: [[[x, y], [x + l, y], [x + l, y + l], [x, y + l], [x, y]]] });
