@@ -21,6 +21,8 @@ export function dia(t, fuso = -3, agora = Date.now()) { // "hoje", "amanhã", "s
   if (n === 0) return "hoje"; if (n === 1) return "amanhã"; if (n === -1) return "ontem";
   return `${n > 1 && n < 7 ? SEMANA[d.getUTCDay()] + ", " : ""}${d2(d.getUTCDate())}/${d2(d.getUTCMonth() + 1)}`;
 }
+export const doDia = (n, fuso = -3) => n * DIA - fuso * HORA; // número do dia -> o instante em que ele começa
+const diaSeco = (t, fuso, agora) => dia(t, fuso, agora).replace(/,.*/, ""); // "segunda": nos próximos 6 dias o nome basta
 export const diaCurto = (t, fuso = -3) => CURTO[noFuso(t, fuso).getUTCDay()];
 export const semanaDe = (iso) => new Date(iso + "T12:00:00Z").getUTCDay();
 export const CURTOS = CURTO, SEMANAS = SEMANA;
@@ -30,6 +32,17 @@ export function ate(t, fuso = -3, agora = Date.now()) {
   const d = noFuso(t, fuso), q = dia(t, fuso, agora);
   if (d.getUTCHours() === 23 && d.getUTCMinutes() >= 55) return `até o fim ${q === "hoje" ? "do dia" : q === "amanhã" ? "de amanhã" : "de " + q}`;
   return `até ${q === "hoje" ? "" : q + ", "}${q === "hoje" ? "as " : "às "}${hora(t, fuso)}${q === "hoje" ? " de hoje" : ""}`;
+}
+// as mesmas frases para as linhas de lista, onde o espaço é curto: "até as 18h", "até segunda, 18h", "até o fim de amanhã"
+export function ateCurto(t, fuso = -3, agora = Date.now()) {
+  const d = noFuso(t, fuso), q = diaSeco(t, fuso, agora), hoje = q === "hoje";
+  if (d.getUTCHours() === 23 && d.getUTCMinutes() >= 55) return hoje ? "até o fim do dia" : `até o fim de ${q}`;
+  return hoje ? `até as ${hora(t, fuso)}` : `até ${q}, ${hora(t, fuso)}`;
+}
+export function janelaCurta(ini, fim, fuso = -3, agora = Date.now()) { // "amanhã o dia todo", "amanhã até as 12h", "de amanhã até segunda, 18h"
+  const a = noFuso(ini, fuso), b = noFuso(fim, fuso), cheio = a.getUTCHours() === 0 && a.getUTCMinutes() < 5, fecha = b.getUTCHours() === 23 && b.getUTCMinutes() >= 55, q = diaSeco(ini, fuso, agora);
+  if (diaDe(ini, fuso) !== diaDe(fim, fuso)) return `de ${q}${cheio ? "" : ", " + hora(ini, fuso)} ${ateCurto(fim, fuso, agora)}`;
+  return `${q} ${cheio && fecha ? "o dia todo" : cheio ? "até as " + hora(fim, fuso) : fecha ? "a partir das " + hora(ini, fuso) : `das ${hora(ini, fuso)} às ${hora(fim, fuso)}`}`;
 }
 export function de(t, fuso = -3, agora = Date.now()) {
   const d = noFuso(t, fuso), q = dia(t, fuso, agora);

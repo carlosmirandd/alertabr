@@ -36,10 +36,13 @@ export function criaFolha(el, { aoParar = () => {} } = {}) {
       parada = k; el.classList.remove("lendo"); el.scrollTo({ top: alturas()[k], behavior: suave && !calmo() ? "smooth" : "instant" }); if (!suave || calmo()) { medidas(); aoParar(visivel()); } else indo = k;
     },
     alterna: () => f.vai(parada === 0 ? 1 : parada === 1 ? 2 : 0),
-    mede() { // a espiada mostra o cabeçalho e a primeira seção, seja qual for o tamanho deles
-      if (!viva() || el.scrollTop > meio.offsetTop + 4) return; const s = $(".miolo", corpo), a = s && (s.classList.contains("duas") ? s.firstElementChild?.firstElementChild : s.firstElementChild); if (!a) return;
-      const m = a.querySelector("[data-espia]") || a, h = Math.round(Math.min(innerHeight * 0.46, Math.max(180, innerHeight - 330), Math.max(132, m.getBoundingClientRect().bottom - corpo.getBoundingClientRect().top + 14)));
+    mede() { // a espiada mostra o cabeçalho, as abas e a situação (data-espia); numa aba sem ela, só o começo do texto
+      if (!viva() || el.scrollTop > meio.offsetTop + 4) return; const s = $(".miolo", corpo), a = $(".painel:not([hidden])", s) || s, m = $("[data-espia]", a), topo = corpo.getBoundingClientRect().top;
+      const pe = m ? m.getBoundingClientRect().bottom + 14 : $(".cabeca", corpo).getBoundingClientRect().bottom + 66, h = Math.round(Math.min(innerHeight * 0.46, Math.max(180, innerHeight - 330), Math.max(132, pe - topo)));
       if (Math.abs(h - (parseFloat(el.style.getPropertyValue("--espia")) || 0)) > 1) { el.style.setProperty("--espia", h + "px"); if (parada === 1 && !tocando) el.scrollTop = meio.offsetTop; medidas(); aoParar(visivel()); }
+    },
+    topo() { // trocou de aba: a leitura recomeça do alto. No celular a folha fica na altura em que estava, ou sobe se só espiava
+      if (el.hidden) return; if (lateral.matches) { el.scrollTop = 0; return; } if (parada === 0) return f.vai(1); if (el.scrollTop > cheia()) { el.classList.remove("lendo"); el.scrollTop = cheia(); medidas(); }
     },
     guarda() { guardada = { t: el.scrollTop, parada }; },
     volta() { if (guardada) { el.classList.toggle("lendo", viva() && guardada.t > cheia() + 2); el.scrollTop = guardada.t; parada = guardada.parada; } medidas(); if (viva()) aoParar(visivel()); },

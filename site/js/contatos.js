@@ -4,7 +4,7 @@ export const FONES = {
   193: { nome: "Bombeiros", quando: "Fogo, resgate, afogamento", ico: "bombeiro" },
   192: { nome: "SAMU", quando: "Alguém passou mal ou se feriu", ico: "samu" },
   190: { nome: "Polícia Militar", quando: "Crime ou perigo na rua", ico: "policia" },
-  191: { nome: "Polícia Rodoviária Federal", quando: "Acidente em rodovia federal", ico: "estrada" },
+  191: { nome: "Polícia Rodoviária Federal", curto: "PRF, rodovias", quando: "Acidente em rodovia federal", ico: "estrada" },
   188: { nome: "Linha da Vida", quando: "Conversa e apoio emocional, 24 horas", ico: "coracao" },
 };
 export const ORDEM_FONES = [199, 193, 192, 190, 191, 188];

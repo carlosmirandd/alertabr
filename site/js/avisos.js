@@ -1,6 +1,6 @@
 // Avisos do INMET: junta repetidos, diz quais valem em cada hora e conta municípios e pessoas. Sem DOM.
 import { semAcento } from "./texto.js";
-import { deBrasilia, HORA } from "./quando.js";
+import { deBrasilia, diaDe, doDia, HORA, DIA } from "./quando.js";
 
 export const GRAVIDADE = { 1: "Perigo potencial", 2: "Perigo", 3: "Grande perigo" }; // nomes oficiais do INMET (amarelo, laranja e vermelho)
 export const SEM_AVISO = "Sem aviso";
@@ -82,6 +82,21 @@ export function serie(P, t0, horas = 72, passo = 3, dentro = null) {
   const out = [];
   for (let h = 0; h <= horas; h += passo) { const s = gravidades(P, t0 + h * HORA), n = [0, 0, 0, 0]; for (let i = 0; i < s.length; i++) if (!dentro || dentro(i)) n[s[i]]++; out.push({ h, n }); }
   return out;
+}
+// Quadro dos próximos dias: uma linha por tipo de aviso, uma coluna por dia e, em cada cruzamento, a pior gravidade e quantos municípios
+export function quadro(lista, { dentro = null, fuso = -3, agora = Date.now(), max = 5 } = {}) {
+  const hoje = diaDe(agora, fuso), tipos = new Map(); let ultimo = hoje + 3;
+  for (const a of lista) for (let d = Math.max(hoje, diaDe(a.ini, fuso)), fim = Math.min(hoje + max - 1, diaDe(a.fim - 1, fuso)); d <= fim; d++) {
+    const o = tipos.get(a.t) || tipos.set(a.t, { t: a.t, risco: a.risco, sev: 0, n: 0, dias: {} }).get(a.t), c = (o.dias[d] ||= { sev: 0, mun: new Set() });
+    if (a.sev > c.sev) c.sev = a.sev; for (const i of a.mun) if (!dentro || dentro(i)) c.mun.add(i); if (d > ultimo) ultimo = d;
+  }
+  const linhas = [...tipos.values()]; for (const o of linhas) for (const c of Object.values(o.dias)) { c.n = c.mun.size; delete c.mun; o.sev = Math.max(o.sev, c.sev); o.n = Math.max(o.n, c.n); }
+  return { dias: Array.from({ length: ultimo - hoje + 1 }, (_, k) => hoje + k), linhas: linhas.sort((x, y) => y.sev - x.sev || y.n - x.n) };
+}
+export function doCruzamento(lista, t, d, { fuso = -3, agora = Date.now() } = {}) { // os avisos de um tipo num dia, os municípios e a hora daquele dia em que mais gente está sob ele (0 = agora)
+  const a0 = doDia(d, fuso), l = lista.filter((a) => a.t === t && a.ini < a0 + DIA && a.fim > Math.max(a0, agora)), soma = (h) => l.reduce((n, a) => n + (vigente(a, h) ? a.n : 0), 0);
+  const horas = [a0 + 12 * HORA, ...l.map((a) => Math.max(a.ini, a0))].filter((h) => h > agora), t1 = soma(agora) && a0 <= agora ? 0 : horas.reduce((m, h) => (soma(h) > soma(m) ? h : m), horas[0] || 0);
+  return { lista: l, ids: new Set(l.map((a) => a.id)), mun: [...new Set(l.flatMap((a) => [...a.mun]))], hora: t1 };
 }
 export function estados(a, ufDe) { // estados de um aviso, do que tem mais municípios para o que tem menos
   const c = {}; for (const i of a.mun) { const u = ufDe(i); c[u] = (c[u] || 0) + 1; }

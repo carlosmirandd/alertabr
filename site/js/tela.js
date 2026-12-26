@@ -4,12 +4,28 @@ export const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
 // Troca o miolo de um painel seção por seção: só mexe no que mudou, então a rolagem, o foco e os avisos abertos ficam como estavam
 // partes: [[chave, html, classe], ...] ou, em duas colunas, [{ coluna: [[...]] }, ...]
-export function poe(el, partes) {
-  if (partes.some((p) => p.coluna)) {
-    el.classList.add("duas");
-    partes.forEach((p, k) => { let c = el.children[k]; if (!c || !c.classList.contains("coluna")) { c = document.createElement("div"); c.className = "coluna"; el.children[k] ? el.children[k].replaceWith(c) : el.append(c); } listra(c, p.coluna); });
-    while (el.children.length > partes.length) el.lastElementChild.remove();
-  } else { if (el.classList.contains("duas")) { el.classList.remove("duas"); el.textContent = ""; } listra(el, partes); }
+export function poe(el, partes) { if ($(":scope > .painel", el)) el.textContent = ""; enche(el, partes); }
+function enche(el, partes) {
+  const colunas = partes.some((p) => p.coluna); if (el.classList.contains("duas") !== colunas) { el.classList.toggle("duas", colunas); el.textContent = ""; }
+  if (!colunas) return listra(el, partes);
+  partes.forEach((p, k) => { let c = el.children[k]; if (!c) { c = document.createElement("div"); el.append(c); } c.className = p.inteira ? "coluna inteira" : "coluna"; listra(c, p.coluna); });
+  while (el.children.length > partes.length) el.lastElementChild.remove();
+}
+// Painel em abas: { abas: [{ aba, nome, marca, partes }], fim: [partes que ficam embaixo de qualquer aba] }. Devolve a aba que ficou à vista.
+// O texto das outras continua na página (hidden="until-found"): a busca do navegador (Ctrl+F) acha a palavra e abre a aba dela
+export function poeAbas(folha, { abas, fim = [] }, quer) {
+  const fila = $(".abas", folha), miolo = $(".miolo", folha), atual = abas.some((a) => a.aba === quer) ? quer : abas[0].aba, foco = fila.contains(document.activeElement);
+  troca(fila, abas.map((a) => `<button type="button" role="tab" class="aba" id="${folha.id}-${a.aba}" data-acao="aba" data-v="${a.aba}">${a.nome}${a.marca || ""}</button>`).join(""));
+  for (const b of fila.children) { const sim = b.dataset.v === atual; if (b.getAttribute("aria-selected") !== String(sim)) { b.setAttribute("aria-selected", sim); b.tabIndex = sim ? 0 : -1; if (sim) { if (foco) b.focus({ preventScroll: true }); fila.scrollLeft = b.offsetLeft - (fila.clientWidth - b.offsetWidth) / 2; } } }
+  if (miolo.classList.contains("duas")) { miolo.classList.remove("duas"); miolo.textContent = ""; }
+  const velhos = new Map([...miolo.children].map((c) => [c.dataset.s, c])); let aqui = miolo.firstElementChild;
+  for (const a of [...abas, null]) {
+    const chave = a ? "aba-" + a.aba : "fim"; let p = velhos.get(chave); velhos.delete(chave);
+    if (!p) { p = document.createElement("div"); p.dataset.s = chave; if (a) { p.className = "painel"; p.setAttribute("role", "tabpanel"); p.setAttribute("aria-labelledby", `${folha.id}-${a.aba}`); } }
+    enche(p, a ? a.partes : fim); if (a) { const some = a.aba !== atual; if (some !== !!p.hidden) p.hidden = some ? "until-found" : false; }
+    if (p !== aqui) miolo.insertBefore(p, aqui); else aqui = aqui.nextElementSibling;
+  }
+  for (const p of velhos.values()) p.remove(); return atual;
 }
 const feito = new WeakMap(); // seção -> html já posto
 function listra(el, partes) {

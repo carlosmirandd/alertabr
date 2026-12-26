@@ -10,7 +10,7 @@ import * as Guia from "./guia.js";
 import { criaFolha } from "./folha.js";
 import { criaBusca } from "./busca-ui.js";
 import { criaPontinhos } from "./mapa-ponto.js";
-import { $, $$, poe, troca, recado, calmo, lateral, largo, escuro } from "./tela.js";
+import { $, $$, poe, poeAbas, troca, recado, calmo, lateral, largo, escuro } from "./tela.js";
 import * as Rios from "./rios.js";
 import * as Risco from "./risco.js";
 import * as Tremores from "./tremores.js";
@@ -20,7 +20,7 @@ import { frase, vezes, num } from "./pecas.js";
 import { SITE } from "./titulos.js";
 
 const { D } = Dados, C = window.ALERTABR || {}, raiz = document.documentElement;
-const E = { vista: "br", u: 0, i: -1, lugar: null, risco: "", camada: "avisos", lu: 0, t: 0, t0: Date.now(), sev: 0, so: null, todas: false, maisNoticias: false };
+const E = { vista: "br", u: 0, i: -1, lugar: null, risco: "", camada: "avisos", lu: 0, t: 0, t0: Date.now(), sev: 0, so: null, todas: false, maisNoticias: false, aba: { lista: "agora", lugar: "agora" }, cel: "" }; // cel = o quadrinho escolhido no quadro dos próximos dias
 let mapa = null, pontinhos = null, busca = null, eu = null, visitas = 0, pronta = false; // eu = onde a pessoa disse que está (só na memória)
 
 const fLista = criaFolha($("#f-lista"), { aoParar: () => enquadra() }), fLugar = criaFolha($("#f-lugar"), { aoParar: () => enquadra() });
@@ -29,20 +29,33 @@ const aberta = () => E.vista === "mun" || E.vista === "guia", daVez = () => (abe
 // ---------- pintar ----------
 let marcada = false;
 const pede = () => { if (!marcada) { marcada = true; requestAnimationFrame(() => { marcada = false; pinta(); }); } };
+function monta(folha, r, qual) { // painel em abas ou, no índice dos guias, corrido
+  if (r.abas) E.aba[qual] = poeAbas(folha, r, E.aba[qual]); else { troca($(".abas", folha), ""); poe($(".miolo", folha), r); }
+}
 function pinta() {
   if (!L.pronto()) return; const lista = $("#f-lista"), lugar = $("#f-lugar"), agora = Date.now();
   if (!E.t && (agora - E.t0 > 10 * Q.MIN || agora < E.t0)) E.t0 = agora;
   if (!lista.hidden) {
-    const K = Lista.contexto(E); troca($(".cabeca", lista), Lista.cabeca(K)); poe($(".miolo", lista), Lista.corpo(K, larga(lista))); Lista.desenhaRegua(lista, K); fLista.mede();
+    const K = Lista.contexto(E); troca($(".cabeca-topo", lista), Lista.cabeca(K)); monta(lista, Lista.corpo(K, larga(lista)), "lista"); Lista.desenhaRegua(lista, K); fLista.mede();
   }
   if (aberta()) {
-    const cab = $(".cabeca", lugar), miolo = $(".miolo", lugar);
-    if (E.vista === "guia") { troca(cab, Guia.cabeca(E)); poe(miolo, Guia.corpo(E, larga(lugar))); }
-    else if (!(E.lugar && E.lugar.espera)) { const K = Lugar.contexto(E); troca(cab, Lugar.cabeca(E)); poe(miolo, Lugar.corpo(K, larga(lugar))); ligaHoras(); }
+    const cab = $(".cabeca-topo", lugar);
+    if (E.vista === "guia") { troca(cab, Guia.cabeca(E)); monta(lugar, Guia.corpo(E, larga(lugar)), "lugar"); }
+    else if (!(E.lugar && E.lugar.espera)) { const K = Lugar.contexto(E); troca(cab, Lugar.cabeca(E)); monta(lugar, Lugar.corpo(K, larga(lugar)), "lugar"); ligaHoras(); }
     fLugar.mede();
   }
-  camadas(); controleNuvens(); pintaMapa();
+  soEste(); camadas(); controleNuvens(); pintaMapa();
 }
+// ---------- abas ----------
+const lembraAba = () => history.replaceState({ ...history.state, abas: { ...E.aba } }, ""); // só no histórico do navegador: voltar e recarregar abrem na mesma aba
+function trocaAba(folha, nova, foco = false) {
+  const qual = folha.id === "f-lista" ? "lista" : "lugar", velha = E.aba[qual], f = qual === "lista" ? fLista : fLugar, ordem = $$("[role=tab]", folha).map((b) => b.dataset.v); if (!ordem.includes(nova)) return;
+  if (nova !== velha) { E.aba[qual] = nova; if (qual === "lista" && velha === "previsao") agoraMesmo(); lembraAba(); pinta(); }
+  const p = $(".painel:not([hidden])", folha); if (nova !== velha && p && !calmo()) { const d = ordem.indexOf(nova) > ordem.indexOf(velha) ? 14 : -14; p.animate([{ opacity: 0, transform: `translateX(${d}px)` }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.22, .8, .24, 1)" }); }
+  f.topo(); if (foco) $("[role=tab][aria-selected=true]", folha)?.focus({ preventScroll: true });
+}
+function agoraMesmo() { E.t = 0; E.cel = ""; E.so = null; } // o mapa volta para a situação de agora, com todos os avisos
+document.addEventListener("beforematch", (e) => { const p = e.target.closest(".painel"); if (p) trocaAba(p.closest(".folha"), p.dataset.s.slice(4)); }); // a busca do navegador achou a palavra numa aba fechada
 const larga = (el) => el.clientWidth >= 620;
 let camadaVista = "";
 function camadas() {
@@ -96,20 +109,20 @@ const sufixo = () => (E.camada === "avisos" ? "" : "?mapa=" + E.camada);
 
 // ---------- navegar ----------
 function vai(url, { ponto = null, doMapa = false, troca: sub = false } = {}) {
-  const u = new URL(url, location.href), r = Rotas.le(u), st = { n: visitas + 1, ponto }; let destino = u.pathname + u.search;
+  const u = new URL(url, location.href), r = Rotas.le(u), st = { n: visitas + 1, ponto, abas: { lista: E.aba.lista, lugar: "agora" } }; let destino = u.pathname + u.search;
   if (r.troca || r.nao) destino = Rotas.escreve(r);
   if (sub || destino === location.pathname + location.search || (doMapa && E.vista === "mun")) { st.n = visitas; history.replaceState(st, "", destino); } else { history.pushState(st, "", destino); visitas++; }
   return aplica(r, { ponto, navega: true });
 }
 function voltar() { if (visitas > 0) history.back(); else vai(E.vista === "guia" && E.risco ? "/guia" : (E.lu ? L.caminhoUf(E.lu) : "/") + sufixo(), { troca: true }); }
-addEventListener("popstate", (e) => { visitas = (e.state && e.state.n) || 0; if (L.pronto()) aplica(Rotas.le(), { ponto: e.state && e.state.ponto, navega: true, volta: true }); });
+addEventListener("popstate", (e) => { visitas = (e.state && e.state.n) || 0; if (L.pronto()) aplica(Rotas.le(), { ponto: e.state && e.state.ponto, abas: e.state && e.state.abas, navega: true, volta: true }); });
 
-async function aplica(r, { ponto = null, navega = false, volta = false } = {}) {
+async function aplica(r, { ponto = null, navega = false, volta = false, abas = null } = {}) {
   const eraAberta = aberta(), antes = [E.vista, E.i, E.risco, E.lugar && (E.lugar.slug || E.lugar.lat)].join(), camadaNova = r.camada !== E.camada, listaAntes = E.lu;
-  if (camadaNova) { E.t = 0; E.sev = 0; E.so = null; E.todas = false; }
+  if (camadaNova) { agoraMesmo(); E.sev = 0; E.todas = false; E.aba.lista = "agora"; }
   E.camada = r.camada; E.vista = r.vista; E.i = r.i; E.u = r.u; E.risco = r.risco; if (r.vista === "br") E.lu = 0; if (r.vista === "uf") E.lu = r.u;
-  if (E.lu !== listaAntes) { E.todas = false; E.maisNoticias = false; E.so = null; }
-  if (r.vista === "mun") E.so = null;
+  if (E.lu !== listaAntes) { E.todas = false; E.maisNoticias = false; E.so = null; E.cel = ""; if (E.t && E.aba.lista !== "previsao") E.t = 0; }
+  if (r.vista === "mun") agoraMesmo();
   E.lugar = r.vista !== "mun" ? null : ponto ? { ...ponto } : r.lugar ? { slug: r.lugar, nome: "", espera: true } : null;
   if (r.nao) recado("Essa página não existe. Procure o lugar pelo nome.");
   if (camadaNova || r.vista !== "br") carregaCamada();
@@ -117,7 +130,8 @@ async function aplica(r, { ponto = null, navega = false, volta = false } = {}) {
   // painéis
   const abre = aberta(), mudou = antes !== [E.vista, E.i, E.risco, r.lugar || (ponto && ponto.lat)].join(), elLista = $("#f-lista"), elLugar = $("#f-lugar");
   if (abre && !eraAberta) fLista.guarda(); raiz.classList.toggle("tem-lugar", abre); elLugar.hidden = !abre; elLista.hidden = abre && !largo.matches;
-  if (abre && mudou) { const m = $(".miolo", elLugar); poe(m, []); elLugar.classList.remove("lendo"); elLugar.classList.toggle("entra", !eraAberta && navega && !volta); fLugar.vai(E.vista === "guia" ? 2 : 1, false); if (lateral.matches) elLugar.scrollTop = 0; }
+  if (abas && !abre) E.aba.lista = abas.lista;
+  if (abre && mudou) { E.aba.lugar = (abas && abas.lugar) || "agora"; poe($(".miolo", elLugar), []); elLugar.classList.remove("lendo"); elLugar.classList.toggle("entra", !eraAberta && navega && !volta); fLugar.vai(E.vista === "guia" ? 2 : 1, false); if (lateral.matches) elLugar.scrollTop = 0; }
   if (!abre && eraAberta) fLista.volta(); else if (!abre && listaAntes !== E.lu) { if (lateral.matches) elLista.scrollTop = 0; else fLista.vai(Math.min(1, fLista.parada), false); }
 
   if (E.lugar && E.lugar.espera) { // bairro ou distrito: o índice diz o nome certo e onde fica
@@ -126,7 +140,8 @@ async function aplica(r, { ponto = null, navega = false, volta = false } = {}) {
   }
   if (E.vista === "mun") { if (!E.lugar || E.lugar.slug) Dados.lembra(Dados.chaveDe(E.i, E.lugar)); Lugar.abre(E, pede); }
   document.title = Rotas.titulo(E, E.lugar && E.lugar.slug ? E.lugar.nome : ""); const can = $('link[rel="canonical"]'); if (can) can.href = SITE + Rotas.escreve({ ...E, camada: "avisos", lugar: "" }); // a página do bairro mostra a situação da cidade
-  pinta(); enquadra(); if (abre && camadaNova && !mudou && (lateral.matches || elLugar.classList.contains("lendo"))) fLugar.vai(2); // a seção da camada nova sobe para o começo: a leitura vai junto
+  if (E.vista === "mun" && camadaNova && !mudou) { E.aba.lugar = ["enchentes", "fogo", "tremores"].includes(E.camada) ? "riscos" : "agora"; if (lateral.matches) elLugar.scrollTop = 0; } // a aba acompanha o que o mapa passou a mostrar
+  pinta(); lembraAba(); enquadra();
   if (navega && mudou && (abre || eraAberta)) { const t = $(abre ? "#t-lugar" : "#t-lista"); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); } }
 }
 function carregaCamada() {
@@ -142,9 +157,16 @@ const ACOES = {
   puxa: () => daVez().alterna(),
   volta: voltar,
   sev: (b) => { const s = +b.dataset.v; E.sev = E.sev === s ? 0 : s; pede(); },
-  agora: () => { E.t = 0; pede(); $("#regua-in")?.focus({ preventScroll: true }); },
-  "so-aviso": (b) => { const ids = new Set(b.dataset.v.split(",")), l = D.P.lista.filter((a) => ids.has(String(a.id))), mun = new Set(l.flatMap((a) => [...a.mun])); E.so = { ids, nome: frase(l[0].t), lista: [...mun] }; E.sev = 0; if (l[0].ini > Date.now()) E.t = l[0].ini + 60e3; if (!lateral.matches) fLista.vai(0); soEste(); pinta(); enquadra(true); },
-  "tira-so": () => { E.so = null; E.t = 0; soEste(); pinta(); enquadra(true); },
+  aba: (b) => trocaAba(b.closest(".folha"), b.dataset.v, true),
+  dia: (b) => { // um quadrinho do quadro: aquele aviso, naquele dia, no mapa
+    const v = b.dataset.v; if (E.cel === v) { agoraMesmo(); pinta(); return enquadra(true); } agoraMesmo(); E.cel = v;
+    if (E.camada === "avisos") { const c = Lista.daCelula(Lista.contexto(E), v); E.so = { ids: c.ids, nome: frase(c.t), lista: c.mun }; E.t = c.hora; } pinta(); enquadra(true);
+    if (lateral.matches) requestAnimationFrame(() => $(".painel:not([hidden]) .do-dia", elLista)?.scrollIntoView({ block: "nearest", behavior: calmo() ? "instant" : "smooth" })); // o texto do aviso abre embaixo do quadro: traz para a vista
+  },
+  tabela: () => { Lugar.S.tabela = !Lugar.S.tabela; pede(); },
+  agora: () => { agoraMesmo(); pinta(); enquadra(true); $("#regua-in")?.focus({ preventScroll: true }); },
+  "so-aviso": (b) => { if (E.camada !== "avisos") trocaCamada("avisos"); const ids = new Set(b.dataset.v.split(",")), l = D.P.lista.filter((a) => ids.has(String(a.id))), mun = new Set(l.flatMap((a) => [...a.mun])); E.so = { ids, nome: frase(l[0].t), lista: [...mun] }; E.sev = 0; if (l[0].ini > Date.now()) E.t = l[0].ini; else E.t = 0; if (!lateral.matches) fLista.vai(0); pinta(); enquadra(true); },
+  "tira-so": () => { const foco = $("#so-este").contains(document.activeElement); agoraMesmo(); pinta(); enquadra(true); if (foco) $("#t-lista")?.focus({ preventScroll: true }); },
   todas: () => { E.todas = true; pede(); },
   "mais-noticias": () => { if (E.vista === "mun") Lugar.S.maisNoticias = true; else E.maisNoticias = true; pede(); },
   tenta: () => { Lugar.S.chave = ""; Lugar.abre(E, pede); pede(); },
@@ -154,24 +176,29 @@ const ACOES = {
   tema: () => { const novo = escuro() ? "claro" : "escuro"; raiz.dataset.tema = novo; try { localStorage.setItem("alertabr-tema", novo); } catch (e) { /* vale só nesta visita */ } corDoTopo(); },
   instala: () => instala(),
   localiza: () => localiza(),
-  mais: () => (mapa || pontinhos).zoom(1), menos: () => (mapa || pontinhos).zoom(-1), brasil: () => { if (E.vista === "br" && !E.so) return enquadra(true); E.so = null; soEste(); vai("/" + sufixo()); },
+  mais: () => (mapa || pontinhos).zoom(1), menos: () => (mapa || pontinhos).zoom(-1), brasil: () => { if (E.vista === "br" && !E.so) return enquadra(true); agoraMesmo(); vai("/" + sufixo()); },
   recolhe: (b) => { const f = raiz.classList.toggle("sem-lado"); b.setAttribute("aria-expanded", !f); b.setAttribute("aria-label", f ? "Mostrar a coluna" : "Esconder a coluna"); if (mapa) mapa.tamanho(); enquadra(true); },
 };
-function soEste() { const p = $("#so-este"); p.hidden = !E.so; if (E.so) $("span", p).textContent = "Só " + E.so.nome.toLowerCase() + " no mapa"; }
+function soEste() { // a etiqueta sobre o mapa: qual aviso e de que hora, sempre que não for a situação de agora
+  const p = $("#so-este"), f = E.lu ? L.fuso(L.posicao(L.CAPITAL[E.lu])) : -3, q = E.t ? `${Q.dia(E.t, f)} às ${Q.hora(E.t, f)}` : ""; p.hidden = !(E.so || E.t) || E.camada !== "avisos"; if (p.hidden) return;
+  $("span", p).textContent = E.so ? `Só ${E.so.nome.toLowerCase()}${q ? ", " + q : " no mapa"}` : q[0].toUpperCase() + q.slice(1);
+}
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-acao]"); if (b) { e.preventDefault(); return ACOES[b.dataset.acao]?.(b, e); }
   const a = e.target.closest("a[href]"); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute("download") || a.origin !== location.origin || !L.pronto()) return;
   if (/^\/(sobre|privacidade)/.test(a.pathname) || (a.pathname === location.pathname && a.hash)) return; e.preventDefault(); vai(a.pathname + a.search);
 });
 document.addEventListener("change", (e) => { if (e.target.name === "mapa") trocaCamada(e.target.value); });
-function trocaCamada(c) { if (c === E.camada) return; const url = Rotas.escreve({ ...E, camada: c, lugar: E.lugar && E.lugar.slug }); soEste(); history.replaceState(history.state, "", url); aplica(Rotas.le(), { ponto: E.lugar && !E.lugar.slug ? E.lugar : null }); const f = daVez(); if (!lateral.matches && f.parada === 2) f.vai(1); $("#so-este").hidden = true; }
+function trocaCamada(c) { if (c === E.camada) return; const url = Rotas.escreve({ ...E, camada: c, lugar: E.lugar && E.lugar.slug }); history.replaceState(history.state, "", url); aplica(Rotas.le(), { ponto: E.lugar && !E.lugar.slug ? E.lugar : null }); const f = daVez(); if (!lateral.matches && f.parada === 2) f.vai(1); }
 document.addEventListener("input", (e) => {
-  if (e.target.id === "regua-in") { const r = e.target.closest(".regua"), K = { ...Lista.contexto(E) }; Lista.marcaRegua(r, K.fuso); E.t = Lista.horaDaRegua(r); pede(); }
+  if (e.target.id === "regua-in") { const r = e.target.closest(".regua"), f = E.lu ? L.fuso(L.posicao(L.CAPITAL[E.lu])) : -3; Lista.marcaRegua(r, f); agoraMesmo(); E.t = Lista.horaDaRegua(r); pede(); }
   if (e.target.id === "hora-in") { const rolo = $("#rolo-tempo"), k = +e.target.value, n = +e.target.max; rolo.scrollLeft = (k / n) * (rolo.scrollWidth - rolo.clientWidth); mostraHora(k); }
 });
 document.addEventListener("keydown", (e) => {
+  const tab = e.target.closest?.("[role=tab]"), rumo = { ArrowRight: 1, ArrowLeft: -1, Home: -99, End: 99 }[e.key]; // as setas andam entre as abas
+  if (tab && rumo && !e.metaKey && !e.ctrlKey && !e.altKey) { const l = $$("[role=tab]", tab.parentElement), k = l.indexOf(tab) + rumo; e.preventDefault(); return trocaAba(tab.closest(".folha"), l[Math.abs(rumo) > 1 ? (rumo < 0 ? 0 : l.length - 1) : (k + l.length) % l.length].dataset.v, true); }
   const digitando = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) && document.activeElement.type !== "range"; if (digitando || e.metaKey || e.ctrlKey || e.altKey || $("dialog[open]")) return;
-  if (e.key === "/") { e.preventDefault(); busca.abre(); } else if (e.key === "Escape") { if (E.so) ACOES["tira-so"](); else if (aberta()) voltar(); }
+  if (e.key === "/") { e.preventDefault(); busca.abre(); } else if (e.key === "Escape") { if (E.so || E.t) ACOES["tira-so"](); else if (aberta()) voltar(); }
 });
 
 // ---------- hora a hora: a leitura acompanha a rolagem, o ponteiro do mouse ou o teclado ----------
@@ -225,7 +252,7 @@ addEventListener("resize", () => { clearTimeout(tTela); tTela = setTimeout(mudou
 let lendo = null, ultima = 0;
 function atualiza() {
   if (lendo) return lendo; ultima = Date.now();
-  return (lendo = Dados.estado().then((novo) => { if (novo) { if (E.so && ![...E.so.ids].some((x) => D.P.lista.some((a) => String(a.id) === x))) { E.so = null; soEste(); } document.dispatchEvent(new Event("alertabr-pronto")); } pede(); }, () => { document.dispatchEvent(new Event("alertabr-erro")); pede(); }).finally(() => { lendo = null; }));
+  return (lendo = Dados.estado().then((novo) => { if (novo) { if (E.so && ![...E.so.ids].some((x) => D.P.lista.some((a) => String(a.id) === x))) agoraMesmo(); document.dispatchEvent(new Event("alertabr-pronto")); } pede(); }, () => { document.dispatchEvent(new Event("alertabr-erro")); pede(); }).finally(() => { lendo = null; }));
 }
 const cadaMinuto = () => { if (document.hidden) return; atualiza(); if (aberta() && E.vista === "mun") Lugar.abre(E, pede); for (const f of [Dados.rios, Dados.tremores, Dados.noticias, ...(D.focos ? [Dados.focos] : [])]) f().then(pede, () => {}); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - ultima > 45e3) cadaMinuto(); });
@@ -233,10 +260,10 @@ addEventListener("online", cadaMinuto); addEventListener("offline", () => recado
 
 (async function comeca() {
   largura = innerWidth; pontinhos = criaPontinhos($("#mapa .pontinhos"), $("#mapa .contorno"), { aoEscolher: (i) => vai(L.caminho(i) + sufixo(), { doMapa: true }) }); busca = criaBusca({ vai: (u, o) => vai(u + (u.startsWith("/guia") || u.includes("?") ? "" : sufixo()), o), localiza, perto: () => eu || (E.vista === "mun" ? L.sede(E.i) : null) }); const avisos = atualiza();
-  try { await Dados.base(); } catch (e) { $("#f-lista .miolo").innerHTML = `<div class="vazio"><b>Não deu para carregar a lista de municípios.</b> Confira a internet e abra a página de novo. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).</div>`; document.dispatchEvent(new Event("alertabr-erro")); return; }
+  try { await Dados.base(); } catch (e) { $("#f-lista .abas").textContent = ""; $("#f-lista .miolo").innerHTML = `<div class="vazio"><b>Não deu para carregar a lista de municípios.</b> Confira a internet e abra a página de novo. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).</div>`; document.dispatchEvent(new Event("alertabr-erro")); return; }
   const r = Rotas.le(), st = history.state || {}; visitas = st.n || 0; if (r.troca || r.nao) history.replaceState({ n: visitas }, "", Rotas.escreve(r)); else history.replaceState({ ...st, n: visitas }, "", location.pathname + location.search);
   pronta = true; await Promise.race([avisos, new Promise((f) => setTimeout(f, 250))]); // quase sempre os avisos chegam junto: a tela nasce pronta
-  await aplica(r, { ponto: st.ponto }); raiz.classList.add("de-pe"); if (!aberta()) fLista.vai(0, false);
+  await aplica(r, { ponto: st.ponto, abas: st.abas }); raiz.classList.add("de-pe"); if (!aberta()) fLista.vai(0, false);
   ligaMapa(); const folgado = window.requestIdleCallback || ((f) => setTimeout(f, 300));
   folgado(() => { for (const f of [Dados.rios, Dados.tremores, Dados.noticias, Dados.risco]) f().then(pede, () => {}); }); setInterval(cadaMinuto, C.INTERVALO || 60e3);
 })();

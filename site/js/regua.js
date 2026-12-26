@@ -10,7 +10,7 @@ import { HORA } from "./quando.js";
 const f1 = (x) => Math.round(x * 10) / 10;
 const topo = (x, y, w, h, r) => { r = Math.min(r, w / 2, h); return `M${f1(x)} ${f1(y + h)}v${f1(-(h - r))}q0 ${-r} ${r} ${-r}h${f1(w - 2 * r)}q${r} 0 ${r} ${r}v${f1(h - r)}z`; }; // canto redondo só na ponta do dado
 
-// ---------- próximas 72 horas: quantos municípios em cada gravidade, de 3 em 3 horas ----------
+// ---------- próximos dias: quantos municípios em cada gravidade, de 3 em 3 horas ----------
 export function brasil(s, { t0, w = 340, h = 92, fuso = -3, passo = 3 } = {}) {
   const n = s.length, p = w / n, larg = Math.min(24, p - 2), max = Math.max(1, ...s.map((x) => x.n[1] + x.n[2] + x.n[3])), alt = h - 14, base = h, e = alt / max;
   let g = `<path class="grade" d="M0 ${14.5}H${w}M0 ${base + 0.5}H${w}"/><text class="topo-y" x="${w}" y="9.5" text-anchor="end">${num(max)} ${max === 1 ? "município" : "municípios"}</text>`, barras = "", eixo = "";
@@ -33,7 +33,8 @@ export const passoX = (n, w) => w / n;
 // ---------- hora a hora: temperatura em cima, chuva embaixo, no mesmo eixo de tempo ----------
 export function tempo(hs, avisos, { lat, lon, fuso = -3, agora = Date.now(), passo = 24 } = {}) {
   const n = hs.temp.length, w = n * passo, x = (t) => ((t - hs.t0) / HORA) * passo + passo / 2, fim = hs.t0 + n * HORA;
-  const faixas = avisos.filter((a) => a.fim > hs.t0 && a.ini < fim).slice(0, 4), hf = faixas.length ? faixas.length * 23 + 5 : 0, y0 = 20 + hf, hT = 78, molhado = hs.chuva.some((c) => c >= 0.1), hC = molhado ? 46 : 0, yC = y0 + hT + (molhado ? 18 : 6), base = yC + hC, H = base + 22;
+  const linhasAv = [], faixas = avisos.filter((a) => a.fim > hs.t0 && a.ini < fim).sort((a, b) => a.ini - b.ini || b.sev - a.sev).map((a) => { let k = linhasAv.findIndex((f) => f <= a.ini); if (k < 0) k = linhasAv.push(0) - 1; linhasAv[k] = a.fim; return { a, k }; }).filter(({ k }) => k < 4); // avisos que não se cruzam dividem a mesma fileira
+  const nf = Math.min(4, linhasAv.length), hf = nf ? nf * 23 + 5 : 0, y0 = 20 + hf, hT = 64, molhado = hs.chuva.some((c) => c >= 0.1), hC = molhado ? 40 : 0, yC = y0 + hT + (molhado ? 18 : 6), base = yC + hC, H = base + 22;
   const mi = Math.min(...hs.temp), ma = Math.max(...hs.temp), y = (v) => y0 + 16 + (1 - (v - mi) / (ma - mi || 1)) * (hT - 32);
   let fundo = "", linhas = "", txt = "";
   for (const [a, b] of noites(hs.t0 - HORA / 2, fim - HORA / 2, lat, lon)) fundo += `<rect class="noite" x="${f1(Math.max(0, x(a)))}" y="${y0}" width="${f1(Math.min(w, x(b)) - Math.max(0, x(a)))}" height="${base - y0}"/>`;
@@ -44,7 +45,7 @@ export function tempo(hs, avisos, { lat, lon, fuso = -3, agora = Date.now(), pas
   }
   // avisos do INMET no período
   let av = "";
-  faixas.forEach((a, k) => { const xa = Math.max(0, x(a.ini) - passo / 2), xb = Math.min(w, x(a.fim) - passo / 2), yy = 20 + k * 23, larg = Math.max(8, xb - xa); av += `<g class="s${a.sev}"><rect class="fx" x="${f1(xa)}" y="${yy}" width="${f1(larg)}" height="20" rx="4"/><text class="fxt" x="${f1(xa + 8)}" y="${yy + 14.5}">${larg > 90 ? esc(frase(a.t)) + (larg > 260 ? ", " + GRAVIDADE[a.sev].toLowerCase() : "") : ""}</text></g>`; });
+  faixas.forEach(({ a, k }) => { const xa = Math.max(0, x(a.ini) - passo / 2), xb = Math.min(w, x(a.fim) - passo / 2), yy = 20 + k * 23, larg = Math.max(8, xb - xa); av += `<g class="s${a.sev}"><rect class="fx" x="${f1(xa)}" y="${yy}" width="${f1(larg)}" height="20" rx="4"/><text class="fxt" x="${f1(xa + 8)}" y="${yy + 14.5}">${larg > 90 ? esc(frase(a.t)) + (larg > 260 ? ", " + GRAVIDADE[a.sev].toLowerCase() : "") : ""}</text></g>`; });
   // temperatura: linha e só os extremos com número
   const pts = hs.temp.map((v, k) => [k * passo + passo / 2, y(v)]), linha = "M" + pts.map((p) => p.map(f1).join(" ")).join("L");
   let marcas = "";
@@ -56,7 +57,7 @@ export function tempo(hs, avisos, { lat, lon, fuso = -3, agora = Date.now(), pas
     hs.chuva.forEach((c, k) => { if (c < 0.1) return; const a = Math.max(2, c * ec); ch += `<path class="chuva" d="${topo(k * passo + 3, base - a, passo - 6, a, 4)}"/>`; });
     for (const k of picosChuva(hs.chuva)) ch += `<text class="forte" x="${Math.min(w - 20, Math.max(20, k * passo + passo / 2))}" y="${f1(base - Math.max(2, hs.chuva[k] * ec) - 4)}" text-anchor="middle">${milimetros(hs.chuva[k])}</text>`;
   } else ch = `<path class="grade" d="M0 ${base + 0.5}H${w}"/>`;
-  return { w, h: H, passo, svg: `<svg style="width:${w}px;height:${H}px" viewBox="0 0 ${w} ${H}" role="img" aria-label="Temperatura e chuva hora a hora nas próximas ${n} horas: mínima de ${Math.round(mi)} e máxima de ${Math.round(ma)} graus. ${molhado ? "Há chuva prevista." : "Sem chuva prevista."} Os números estão na tabela logo abaixo."><g>${fundo}${linhas}${av}</g><path class="linha-temp" d="${linha}"/><g class="pontas">${marcas}</g>${ch}${txt}<g class="ponteiro" style="--x:${passo / 2}px"><path d="M0 ${y0}V${base}"/></g></svg>` };
+  return { w, h: H, passo, svg: `<svg style="width:${w}px;height:${H}px" viewBox="0 0 ${w} ${H}" role="img" aria-label="Temperatura e chuva hora a hora nas próximas ${n} horas: mínima de ${Math.round(mi)} e máxima de ${Math.round(ma)} graus. ${molhado ? "Há chuva prevista." : "Sem chuva prevista."} Os números estão na tabela, no botão acima."><g>${fundo}${linhas}${av}</g><path class="linha-temp" d="${linha}"/><g class="pontas">${marcas}</g>${ch}${txt}<g class="ponteiro" style="--x:${passo / 2}px"><path d="M0 ${y0}V${base}"/></g></svg>` };
 }
 export const milimetros = (c) => `${c >= 10 ? Math.round(c) : f1(c).toLocaleString("pt-BR")} mm`;
 const ehPico = (v, k) => { const a = v[Math.max(0, k - 1)], b = v[Math.min(v.length - 1, k + 1)]; return v[k] >= a && v[k] >= b && !(v[k] === a && v[k] === b); };
